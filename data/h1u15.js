@@ -634,7 +634,7 @@ ICA.addUnit({
      "id": "h1u15-l1-x2",
      "after": 3,
      "type": "match",
-     "q": "Match each line of a card with the question that it answers.",
+     "q": "You write a short card about a home before you plan its month. Match each line of the card with the question it answers.",
      "pairs": [
       [
        "What matters",
@@ -687,25 +687,25 @@ ICA.addUnit({
      "id": "h1u15-l1-x4",
      "after": 5,
      "type": "spot",
-     "q": "Here’s a card for the three kettles. Tap the parts that are **guesses or judgments**, not facts.",
+     "q": "Here are some notes about three housemates, two students and a train conductor. Tap the parts that are **guesses or judgments**, not facts.",
      "ask": "a guess or a judgment",
      "parts": [
       {
        "t": "Three housemates share one fridge.",
        "flag": false,
-       "why": "You can find this fact in the table."
+       "why": "This is something anyone can check, so it’s a fact."
       },
       " ",
       {
        "t": "The students are probably messy.",
        "flag": true,
-       "why": "Nothing on the card says so. Some students even iron their napkins."
+       "why": "Nothing shows that this is true. Some students even iron their napkins."
       },
       " ",
       {
        "t": "Each pays 90 units a month for food.",
        "flag": false,
-       "why": "The table gives this number, so it’s a fact."
+       "why": "This is a number that anyone in the home can check, so it’s a fact."
       },
       " ",
       {
@@ -1168,7 +1168,7 @@ ICA.addUnit({
      "id": "h1u15-l2-x5",
      "after": 4,
      "type": "mcq",
-     "q": "It’s the 1st of the month. A housemate looks at your calendar and says, “You have five empty evenings. You could do a course!” What’s the best answer for this plan?",
+     "q": "It’s the 1st, and you’ve just planned your month. A housemate says, “You have five empty evenings. You could do a course!” What’s the best answer?",
      "options": [
       {
        "t": "“You’re right, empty evenings are wasted time.”",
@@ -1561,7 +1561,7 @@ ICA.addUnit({
      "id": "h1u15-l3-x1",
      "after": 1,
      "type": "sort",
-     "q": "It’s Friday evening. Where does each food go on the pantry list?",
+     "q": "It’s Friday evening. Which foods should you use first, and which can wait?",
      "buckets": [
       "Use first",
       "Can wait"
@@ -1627,11 +1627,11 @@ ICA.addUnit({
      "id": "h1u15-l3-x3",
      "after": 2,
      "type": "mcq",
-     "q": "Why do they cook only enough rice for Wednesday, but extra lentils?",
+     "q": "A family cooks extra lentils on Wednesday, but only enough rice for one meal. Why is that a sensible plan?",
      "options": [
       {
        "t": "Because lentils are better for you than rice",
-       "why": "The plan doesn’t say that one food is better for you. It’s about time and storage."
+       "why": "The plan isn’t saying that one food is better for you. It’s about time and storage."
       },
       {
        "t": "Because Thursday’s supper uses lentils, and cooked rice has a shorter time",
@@ -1640,11 +1640,11 @@ ICA.addUnit({
       },
       {
        "t": "Because rice can’t be put into a fridge",
-       "why": "You can put cooked rice into a fridge if you cool it fast. The ninth floor does it on Monday."
+       "why": "You can put cooked rice into a fridge if you cool it fast."
       },
       {
-       "t": "Because the grandson doesn’t like rice, and he chooses the dishes on Wednesday",
-       "why": "Nothing on the page says so. You’d only be guessing."
+       "t": "Because one child doesn’t like rice, and that child chooses Wednesday’s dishes",
+       "why": "Nothing says so. You’d only be guessing."
       }
      ]
     },
@@ -1704,7 +1704,7 @@ ICA.addUnit({
      "id": "h1u15-l3-x6",
      "after": 4,
      "type": "spot",
-     "q": "Here’s a plan for the ramp, a home **without a fridge**. Tap the parts that don’t fit this kitchen.",
+     "q": "Here’s a food plan for a home **without a fridge**. Tap the parts that don’t fit this kitchen.",
      "ask": "doesn’t fit this kitchen",
      "parts": [
       {
@@ -2212,7 +2212,7 @@ ICA.addUnit({
      "id": "h1u15-l4-x1",
      "after": 1,
      "type": "order",
-     "q": "The washing machine stops. Put the four questions in order.",
+     "q": "The washing machine stops. Put these four questions in order, from the first to ask to the last.",
      "items": [
       {
        "t": "Is anyone in danger, or can it wait until tomorrow?",
@@ -2236,7 +2236,7 @@ ICA.addUnit({
      "id": "h1u15-l4-x2",
      "after": 2,
      "type": "number",
-     "q": "A household has 450 units coming in and 430 going out. A surprise costs 55. They take 30 from the jar and lower no other line. How much is still missing?",
+     "q": "A home has 450 units coming in and 430 going out. A surprise costs 55. They take 30 from their savings jar and cut no other costs. How much is still missing?",
      "answer": 5,
      "tol": 0,
      "unit": "units",
@@ -2260,11 +2260,11 @@ ICA.addUnit({
      "id": "h1u15-l4-x3",
      "after": 2,
      "type": "mcq",
-     "q": "The blue door’s total went from 460 to 520, but no more money was earned. How can the page still balance?",
+     "q": "A home gets 480 units a month and planned to spend 460. A surprise brings the spending to 520, and nobody earns more. How can the plan still balance?",
      "options": [
       {
        "t": "The rent was paid later than usual",
-       "why": "The rent line is 130 in both columns."
+       "why": "Paying the rent later doesn’t bring in any new money."
       },
       {
        "t": "40 units came in from the jar, and the 20 that were left over are used",
@@ -2276,8 +2276,8 @@ ICA.addUnit({
        "why": "Even in one month, the missing money has to come from somewhere. Here, it comes from the jar."
       },
       {
-       "t": "The glasses are left out, because they’re a surprise",
-       "why": "The glasses have a line of their own, with 90 units."
+       "t": "The surprise is left out, because nobody planned it",
+       "why": "The surprise is part of the 520, so it can’t be left out."
       }
      ]
     },
@@ -2322,7 +2322,7 @@ ICA.addUnit({
      "id": "h1u15-l4-x5",
      "after": 5,
      "type": "mcq",
-     "q": "Two people solve the same surprise. One takes 10 units from fun. The other takes 10 units from gifts for relatives, after a phone call. Both pages add up. Which is the better solution?",
+     "q": "Two people each have a surprise cost of 10 units. One takes it from fun money, the other from gifts for relatives, after a phone call. Both plans add up. Which is better?",
      "options": [
       {
        "t": "The first, because fun always comes last",
@@ -2863,11 +2863,11 @@ ICA.addUnit({
      "id": "h1u15-l5-x5",
      "after": 7,
      "type": "order",
-     "q": "Put this short look back in an order that’s kind and useful.",
+     "q": "A household talks about how its month went. Put these sentences in a kind and useful order.",
      "items": [
       {
        "t": "“The Sunday soups were the best part.”",
-       "why": "The look back begins with something good."
+       "why": "It’s kind to begin with something good."
       },
       {
        "t": "“Week 3 was heavy, because two of us had a cold.”",
@@ -2887,13 +2887,13 @@ ICA.addUnit({
      "id": "h1u15-l5-x6",
      "after": 5,
      "type": "spot",
-     "q": "Someone has sent you a page to read before they finish it. Tap the parts that would **not work in real life**.",
+     "q": "Someone asks you to check their plan for the month. Tap the parts that would **not work in real life**.",
      "ask": "wouldn’t work",
      "parts": [
       {
        "t": "On Mondays, my roommate cooks, because I have class.",
        "flag": false,
-       "why": "The page names one evening and one person, and it gives a reason."
+       "why": "The plan names one evening and one person, and it gives a reason."
       },
       " ",
       {
@@ -2982,7 +2982,7 @@ ICA.addUnit({
    "id": "h1u15-q01",
    "lesson": "h1u15-l1",
    "level": 1,
-   "q": "What’s on a household card?",
+   "q": "Before you plan a home’s month, you write a “household card.” What’s on it?",
    "options": [
     {
      "t": "Seven short lines about the people and their home",
@@ -2999,7 +2999,7 @@ ICA.addUnit({
     },
     {
      "t": "The food for the whole month",
-     "why": "Meals go into room 3 of the page."
+     "why": "Meals come later in the plan. The card describes the people and the home."
     }
    ]
   },
@@ -3007,7 +3007,7 @@ ICA.addUnit({
    "id": "h1u15-q02",
    "lesson": "h1u15-l1",
    "level": 1,
-   "q": "Which two lines of the card help you most to decide what to protect and where to begin?",
+   "q": "A “household card” has short lines about a home. Which two lines help you most to decide what to protect and where to begin?",
    "options": [
     {
      "t": "Who and where",
@@ -3024,7 +3024,7 @@ ICA.addUnit({
     },
     {
      "t": "The money and the surprise jar",
-     "why": "You’ll need the numbers in Lesson 4. Other lines tell you what the people care about."
+     "why": "The numbers matter for the budget. Other lines tell you what the people care about."
     }
    ]
   },
@@ -3032,7 +3032,7 @@ ICA.addUnit({
    "id": "h1u15-q03",
    "lesson": "h1u15-l1",
    "level": 2,
-   "q": "A card says: “Uncle, 71, drives a taxi three days a week.” Which sentence is a guess?",
+   "q": "A household card says: “Uncle, 71, drives a taxi three days a week.” Which sentence is a guess?",
    "options": [
     {
      "t": "He’s 71.",
@@ -3082,7 +3082,7 @@ ICA.addUnit({
    "id": "h1u15-q05",
    "lesson": "h1u15-l1",
    "level": 3,
-   "q": "Someone plans for a neighbor who lives alone, and writes under “what’s hard”: “Loneliness.” The neighbor has never said this. What’s the best next step?",
+   "q": "Someone writes a household card for a neighbor who lives alone. Under “what’s hard,” they put “Loneliness.” The neighbor has never said this. What’s the best next step?",
    "options": [
     {
      "t": "Leave it, because people who live alone are usually lonely",
@@ -3107,7 +3107,7 @@ ICA.addUnit({
    "id": "h1u15-q06",
    "lesson": "h1u15-l1",
    "level": 3,
-   "q": "A freelancer’s income was 610, 430, 700 and 450 units in the last four months. What’s the most careful number for the card?",
+   "q": "A freelancer’s income was 610, 430, 700 and 450 units in the last four months. What’s the most careful number to plan the next month with?",
    "options": [
     {
      "t": "About 550, the average",
@@ -3124,7 +3124,7 @@ ICA.addUnit({
     },
     {
      "t": "2,190, the total",
-     "why": "2,190 is the money from four months together. The card needs the number for one month."
+     "why": "2,190 is the money from four months together. A month plan needs the number for one month."
     }
    ]
   },
@@ -3182,7 +3182,7 @@ ICA.addUnit({
    "id": "h1u15-q09",
    "lesson": "h1u15-l2",
    "level": 2,
-   "q": "Two weeks have passed since the granddaughter took over Thursday supper. Which sentence shows that it’s a **whole job**?",
+   "q": "A girl of 14 is now in charge of her family’s Thursday supper. Which sentence shows that she does the **whole job**?",
    "options": [
     {
      "t": "“Tell me what to cook, and I’ll cook it.”",
@@ -3207,7 +3207,7 @@ ICA.addUnit({
    "id": "h1u15-q10",
    "lesson": "h1u15-l2",
    "level": 2,
-   "q": "Why does a plan with no white days usually break?",
+   "q": "Why does a month plan with no free days usually break?",
    "options": [
     {
      "t": "Because calendars are never correct",
@@ -3218,7 +3218,7 @@ ICA.addUnit({
      "why": "You don’t have to fill your free evenings with new jobs."
     },
     {
-     "t": "Because white days bring luck",
+     "t": "Because free days bring luck",
      "why": "It’s a nice idea, but the reason is more practical."
     },
     {
@@ -3257,7 +3257,7 @@ ICA.addUnit({
    "id": "h1u15-q12",
    "lesson": "h1u15-l2",
    "level": 3,
-   "q": "A couple’s map shows work on five days, care for a parent on three evenings, and one R. They want to add a choir on a care evening. What should they look at first?",
+   "q": "In a week, a couple works on five days, cares for a parent on three evenings and rests on only one. They want to add a choir on a care evening. What should they look at first?",
    "options": [
     {
      "t": "Which song the choir is learning",
@@ -3307,10 +3307,10 @@ ICA.addUnit({
    "id": "h1u15-q14",
    "lesson": "h1u15-l3",
    "level": 1,
-   "q": "Why does the blue door eat the trout on Saturday?",
+   "q": "A family buys a trout at the market on Saturday morning. Why is it best to eat it that evening?",
    "options": [
     {
-     "t": "Fresh fish is fragile, and Saturday is market day",
+     "t": "Fresh fish is fragile, so it shouldn’t wait",
      "ok": true,
      "why": "They bring the fish home from the market that morning, and they cook it soon, because it doesn’t keep long."
     },
@@ -3320,11 +3320,11 @@ ICA.addUnit({
     },
     {
      "t": "The freezer box is only for vegetables",
-     "why": "They also keep stew in the freezer box, so that isn’t the reason."
+     "why": "A freezer can hold other food too, so that isn’t the reason."
     },
     {
      "t": "Saturday is the day with the least time for cooking",
-     "why": "If they had little time, they’d cook something quicker. Look at where the fish comes from."
+     "why": "If they had little time, they’d cook something quicker. Think about how long fresh fish keeps."
     }
    ]
   },
@@ -3445,7 +3445,7 @@ ICA.addUnit({
     },
     {
      "t": "Which money do we use?",
-     "why": "This is the last of the four questions. First you need to know the time and the price."
+     "why": "You ask this last. First you need to know how urgent it is and what it costs."
     },
     {
      "t": "Can we get a loan today?",
@@ -3457,7 +3457,7 @@ ICA.addUnit({
    "id": "h1u15-q20",
    "lesson": "h1u15-l4",
    "level": 1,
-   "q": "The plan says 480 in and 460 out. What does “left: 20” mean?",
+   "q": "A month plan shows 480 units coming in and 460 going out. What does “left: 20” mean?",
    "options": [
     {
      "t": "20 units are missing",
@@ -3482,7 +3482,7 @@ ICA.addUnit({
    "id": "h1u15-q21",
    "lesson": "h1u15-l4",
    "level": 2,
-   "q": "A surprise costs 70. There are 30 in the jar, 15 were going into the jar this month, and 10 would be left over. How much is still missing?",
+   "q": "A surprise costs 70. You have 30 in your savings jar. You planned to add 15 to it this month, and 10 would be left over. How much is still missing?",
    "options": [
     {
      "t": "40 units",
@@ -3507,20 +3507,20 @@ ICA.addUnit({
    "id": "h1u15-q22",
    "lesson": "h1u15-l4",
    "level": 2,
-   "q": "Why did the blue door pay for new lenses and not for new glasses?",
+   "q": "A grandmother’s glasses broke. To save money, her family paid only for new lenses, not for new glasses. Why was this possible?",
    "options": [
     {
      "t": "The frame wasn’t broken, so the smaller repair was enough",
      "ok": true,
-     "why": "This is question 2: can it be smaller?"
+     "why": "It helps to ask if the cost can be smaller, for example with a repair."
     },
     {
      "t": "New glasses take longer",
-     "why": "The story doesn’t say that time was the reason."
+     "why": "Time isn’t the point here. A smaller repair saves money."
     },
     {
-     "t": "The grandson chose them",
-     "why": "The grandson found the broken glasses, but he didn’t choose the repair."
+     "t": "A grandchild chose them",
+     "why": "Who chose doesn’t explain why a smaller repair made sense."
     },
     {
      "t": "Lenses are free in many countries for people over 65",
@@ -3532,11 +3532,11 @@ ICA.addUnit({
    "id": "h1u15-q23",
    "lesson": "h1u15-l4",
    "level": 3,
-   "q": "A page says: in 500, from the jar 50, out 555. What’s true?",
+   "q": "A month plan says: 500 units in, 50 from the savings jar, 555 out. What’s true?",
    "options": [
     {
      "t": "It balances, because 555 is close to 550",
-     "why": "555 is close to 550, but the page doesn’t balance. The shop will want the other 5."
+     "why": "555 is close to 550, but the plan doesn’t balance. The shop will want the other 5."
     },
     {
      "t": "5 units are missing",
@@ -3557,7 +3557,7 @@ ICA.addUnit({
    "id": "h1u15-q24",
    "lesson": "h1u15-l4",
    "level": 3,
-   "q": "A carer’s surprise costs 30. The page balances if she takes 30 from the paid helper, or 15 from fun and 15 from the jar. The card says that she’s had no rest for weeks. Which reason is the strongest?",
+   "q": "A carer has had no rest for weeks. A surprise costs 30. She can take 30 from the money for a paid helper, or 15 from fun and 15 from her jar. Which reason is the strongest?",
    "options": [
     {
      "t": "“Cut the helper, because that’s one simple change instead of two.”",
@@ -3565,7 +3565,7 @@ ICA.addUnit({
     },
     {
      "t": "“Cut the helper, because everyone could do more.”",
-     "why": "The card says that she’s had no rest for weeks, so she can’t do more."
+     "why": "She’s had no rest for weeks, so she can’t do more."
     },
     {
      "t": "“Use fun and the jar, because round numbers look nicer.”",
@@ -3574,7 +3574,7 @@ ICA.addUnit({
     {
      "t": "“Use fun and the jar, because the helper is how she gets rest.”",
      "ok": true,
-     "why": "The card says that she needs rest, and the money adds up."
+     "why": "She needs rest, and the money adds up."
     }
    ]
   },
@@ -3599,7 +3599,7 @@ ICA.addUnit({
     },
     {
      "t": "Did it win a prize somewhere?",
-     "why": "A prize doesn’t tell you whether the project fits your Tuesdays."
+     "why": "A prize doesn’t tell you whether the project fits your week."
     }
    ]
   },
@@ -3657,7 +3657,7 @@ ICA.addUnit({
    "id": "h1u15-q28",
    "lesson": "h1u15-l5",
    "level": 2,
-   "q": "Which care line is ready for real life?",
+   "q": "Which line in a family’s care plan is ready for real life?",
    "options": [
     {
      "t": "“Somebody should check on Grandpa sometimes.”",
@@ -3682,7 +3682,7 @@ ICA.addUnit({
    "id": "h1u15-q29",
    "lesson": "h1u15-l5",
    "level": 3,
-   "q": "Two finished pages are very different. One home eats noodles from a stall three times a week. The other bakes all its bread. Both have reasons, rest and sums that add up. How does the checklist treat them?",
+   "q": "Two month plans differ a lot: one home often eats noodles from a stall, the other bakes its bread. Both have reasons, rest and correct sums. A checklist scores care, realism and reasons. What happens?",
    "options": [
     {
      "t": "The bread home gets more points, because baking takes more work",
@@ -3707,7 +3707,7 @@ ICA.addUnit({
    "id": "h1u15-q30",
    "lesson": "h1u15-l5",
    "level": 3,
-   "q": "On look-back day, somebody says, “We never did the patch. I’m hopeless.” Which answer helps most?",
+   "q": "At the end of the month, someone says, “We never patched those pants. I’m hopeless.” Which answer helps most?",
    "options": [
     {
      "t": "“Yes, you should have started on time.”",

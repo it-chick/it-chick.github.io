@@ -641,7 +641,7 @@ ICA.addUnit({
      "id": "s1u2-l1-x3",
      "after": 3,
      "type": "mcq",
-     "q": "In the 2006 study, why is the test after **five minutes** so important for us?",
+     "q": "In a 2006 study, people read a text again or recalled it. After five minutes, reading again won. After a week, recall won. Why does the five-minute result matter to us?",
      "options": [
       {
        "t": "It proves that reading again is a waste of time",
@@ -666,7 +666,7 @@ ICA.addUnit({
      "id": "s1u2-l1-x4",
      "after": 4,
      "type": "match",
-     "q": "Match each method with the rating that it got in the 2013 review.",
+     "q": "A 2013 review rated study methods. Match each method with the rating that it got.",
      "pairs": [
       [
        "Testing yourself",
@@ -727,7 +727,7 @@ ICA.addUnit({
      "id": "s1u2-l1-x6",
      "after": 6,
      "type": "mcq",
-     "q": "You close the page, and nothing comes. What’s the best next step?",
+     "q": "You close the page to recall what you read, and nothing comes. What’s the best next step?",
      "options": [
       {
        "t": "Stop, because recall doesn’t suit you",
@@ -1101,7 +1101,7 @@ ICA.addUnit({
      "id": "s1u2-l2-x3",
      "after": 2,
      "type": "match",
-     "q": "One review only. Match each goal with the most sensible gap.",
+     "q": "You’ll review only once. Match each goal with the most sensible gap before that review.",
      "pairs": [
       [
        "A quiz one week from now",
@@ -1111,7 +1111,7 @@ ICA.addUnit({
       [
        "Remembering for two or three months",
        "About ten days",
-       "This goal is between the two results in the table, so a week or two is a sensible guess."
+       "This goal is longer than a week but much shorter than a year, so a week or two is a sensible guess."
       ],
       [
        "Remembering for a year",
@@ -1521,7 +1521,7 @@ ICA.addUnit({
      "id": "s1u2-l3-x1",
      "after": 2,
      "type": "sort",
-     "q": "Name the kind only. Don’t calculate.",
+     "q": "What do you have to do in each problem? Don’t calculate.",
      "buckets": [
       "Take a part off",
       "Add a part",
@@ -1639,7 +1639,7 @@ ICA.addUnit({
      "id": "s1u2-l3-x5",
      "after": 6,
      "type": "match",
-     "q": "Four situations, three lessons. Match each with the idea that helps most.",
+     "q": "Match each study situation with the idea that helps most.",
      "pairs": [
       [
        "You keep confusing two similar road signs",
@@ -1667,7 +1667,7 @@ ICA.addUnit({
      "id": "s1u2-l3-x6",
      "after": 7,
      "type": "spot",
-     "q": "Someone describes a study evening. Tap the parts that show **mixing**, as this lesson uses the word.",
+     "q": "Someone describes a study evening. Tap the parts that show **mixing** as a way of studying.",
      "ask": "is mixing",
      "parts": [
       {
@@ -2098,7 +2098,7 @@ ICA.addUnit({
       },
       {
        "t": "A few days later, explain it once more",
-       "why": "With this step, you add spacing, which you know from Lesson 2."
+       "why": "With this step, you add spacing: you come back to it after a gap."
       }
      ]
     },
@@ -2466,7 +2466,7 @@ ICA.addUnit({
      "id": "s1u2-l5-x4",
      "after": 5,
      "type": "match",
-     "q": "Match each job with the trick that fits it best.",
+     "q": "Match each thing to remember or understand with the trick that fits it best.",
      "pairs": [
       [
        "Ten points of a talk, in a fixed order",
@@ -2960,7 +2960,7 @@ ICA.addUnit({
      "id": "s1u2-l6-x3",
      "after": 2,
      "type": "order",
-     "q": "Put the steps for using one card in order.",
+     "q": "Put the steps for using one flashcard in order.",
      "items": [
       {
        "t": "Read the question",
@@ -2988,7 +2988,7 @@ ICA.addUnit({
      "id": "s1u2-l6-x4",
      "after": 2,
      "type": "sort",
-     "q": "It’s Monday. Where does each card go? Pile 1 is for tomorrow. All other piles are for later.",
+     "q": "It’s Monday, and you’re going through your flashcards. Where does each card go? Pile 1 is for tomorrow. All other piles are for later.",
      "buckets": [
       "Pile 1: tomorrow",
       "A later pile"
@@ -3025,7 +3025,7 @@ ICA.addUnit({
      "id": "s1u2-l6-x5",
      "after": 3,
      "type": "mcq",
-     "q": "You’ve answered a card correctly for the first time. What’s the best thing to do with it?",
+     "q": "You’ve answered a flashcard correctly for the first time. What’s the best thing to do with it?",
      "options": [
       {
        "t": "Take it out for good, to save time",
@@ -3050,7 +3050,7 @@ ICA.addUnit({
      "id": "s1u2-l6-x6",
      "after": 6,
      "type": "match",
-     "q": "Cards alone aren’t enough for these goals. Match each one with what to add.",
+     "q": "Flashcards alone aren’t enough for these goals. Match each one with what to add.",
      "pairs": [
       [
        "Order food in a new language",
@@ -3464,7 +3464,7 @@ ICA.addUnit({
      "id": "s1u2-l7-x1",
      "after": 0,
      "type": "match",
-     "q": "From the whole unit: match each situation with the idea that helps.",
+     "q": "Match each study problem with the idea that helps.",
      "pairs": [
       [
        "I’ve read it four times and still can’t say it",
@@ -3492,7 +3492,7 @@ ICA.addUnit({
      "id": "s1u2-l7-x2",
      "after": 1,
      "type": "sort",
-     "q": "Is this topic a good size for ten cards?",
+     "q": "Is this topic a good size for ten flashcards?",
      "buckets": [
       "Good size",
       "Too big for now"
@@ -3529,7 +3529,7 @@ ICA.addUnit({
      "id": "s1u2-l7-x3",
      "after": 3,
      "type": "spot",
-     "q": "Here are the fronts of five cards for a new café job. Tap the ones that **need repair**.",
+     "q": "Here are the fronts of five flashcards for a new café job. Tap the ones that **need repair**.",
      "ask": "needs repair",
      "parts": [
       {
@@ -3592,7 +3592,7 @@ ICA.addUnit({
      "id": "s1u2-l7-x5",
      "after": 4,
      "type": "mcq",
-     "q": "Day 5 is Wednesday. You were ill and slept all day. It’s now Friday. What does the plan say?",
+     "q": "Your study plan has rounds on days 1, 2, 5, 12 and 14. Day 5 was Wednesday, but you were ill. It’s now Friday. What’s the best move?",
      "options": [
       {
        "t": "Write ten new cards, because the old ones are too old now",
@@ -3617,7 +3617,7 @@ ICA.addUnit({
      "id": "s1u2-l7-x6",
      "after": 5,
      "type": "mcq",
-     "q": "On day 2, someone got 9 of 10 right. On day 12, they got 7 of 10. How should they read this?",
+     "q": "On day 2 of a study plan, someone got 9 of 10 cards right. On day 12, after a week without them, they got 7. How should they read this?",
      "options": [
       {
        "t": "They’re getting worse, so the cards don’t work",
@@ -3800,7 +3800,7 @@ ICA.addUnit({
    "id": "s1u2-q05",
    "lesson": "s1u2-l1",
    "level": 3,
-   "q": "A review gave highlighting a “low” rating. Which reading of this is fair?",
+   "q": "A big review of study methods gave highlighting a “low” rating. Which reading of this is fair?",
    "options": [
     {
      "t": "Anyone who highlights will do badly in an exam",
@@ -3812,7 +3812,7 @@ ICA.addUnit({
     },
     {
      "t": "Highlighting works as well as testing yourself if you use enough different colors",
-     "why": "The lesson doesn’t say this, and the review rated testing yourself much higher."
+     "why": "More colors don’t change much, and the review rated testing yourself much higher."
     },
     {
      "t": "Alone, it does little for memory, but it can help you find a line",
@@ -3834,7 +3834,7 @@ ICA.addUnit({
     {
      "t": "Feeling sure isn’t good evidence, so both should test themselves",
      "ok": true,
-     "why": "In the study, the people who read again felt more confident, but the people who practiced recall remembered more later."
+     "why": "In a study, the people who read again felt more confident, but the people who practiced recall remembered more later."
     },
     {
      "t": "The second person should stop, because difficult practice is a bad sign",
@@ -3850,7 +3850,7 @@ ICA.addUnit({
    "id": "s1u2-q07",
    "lesson": "s1u2-l2",
    "level": 1,
-   "q": "What does **spacing** mean in this unit?",
+   "q": "In studying, what does **spacing** mean?",
    "options": [
     {
      "t": "Leaving empty lines between your notes",
@@ -3992,7 +3992,7 @@ ICA.addUnit({
     },
     {
      "t": "It’s right for facts, but only if you study at the same hour of the day",
-     "why": "The lesson doesn’t say anything about the hour of the day."
+     "why": "These results are about the number of days between sessions, not the hour of the day."
     }
    ]
   },
@@ -4000,7 +4000,7 @@ ICA.addUnit({
    "id": "s1u2-q13",
    "lesson": "s1u2-l3",
    "level": 1,
-   "q": "What does **mixing** mean in this lesson?",
+   "q": "In studying, what does **mixing** mean?",
    "options": [
     {
      "t": "Studying with music or a video on at the same time",
@@ -4025,7 +4025,7 @@ ICA.addUnit({
    "id": "s1u2-q14",
    "lesson": "s1u2-l3",
    "level": 1,
-   "q": "For which kind of learning did mixing help **most** in the review of 59 studies?",
+   "q": "A review of 59 studies looked at mixing. For which kind of learning did it help **most**?",
    "options": [
     {
      "t": "Lists of separate words",
@@ -4050,7 +4050,7 @@ ICA.addUnit({
    "id": "s1u2-q15",
    "lesson": "s1u2-l3",
    "level": 2,
-   "q": "A beginner learns the first chord on a guitar today. What fits this lesson best?",
+   "q": "A beginner learns the first chord on a guitar today. What’s the best way to practice?",
    "options": [
     {
      "t": "Mix eight chords from the first minute, in random order",
@@ -4063,7 +4063,7 @@ ICA.addUnit({
     },
     {
      "t": "Practice the chord while reading messages between tries",
-     "why": "The messages only interrupt you. In this lesson, mixing means something else."
+     "why": "The messages only interrupt you. That isn’t what mixing means."
     },
     {
      "t": "Learn the names of all the chords and don’t play yet",
@@ -4100,7 +4100,7 @@ ICA.addUnit({
    "id": "s1u2-q17",
    "lesson": "s1u2-l3",
    "level": 3,
-   "q": "After a week of mixed practice, someone says, “My blocks felt much smoother. I’m going back.” What’s the most useful reply?",
+   "q": "After a week of mixed practice, someone says, “Blocks, with one kind at a time, felt much smoother. I’m going back.” What’s the most useful reply?",
    "options": [
     {
      "t": "Smooth practice always means that you’ve learned more",
@@ -4109,7 +4109,7 @@ ICA.addUnit({
     {
      "t": "Compare them with a test after a few days, not by the feeling",
      "ok": true,
-     "why": "In the painting study, people felt that one method was better, but they learned more with the other."
+     "why": "In a study with paintings, people felt that one method was better, but they learned more with the other."
     },
     {
      "t": "Never use blocks again, because mixing is better for everything",
@@ -4287,8 +4287,8 @@ ICA.addUnit({
      "why": "The names are correct, but this person doesn’t use the idea for anything."
     },
     {
-     "t": "“Lesson 2 said that spacing has strong evidence.”",
-     "why": "This is true, but the person only repeats what the lesson said."
+     "t": "“My teacher said that spacing has strong evidence.”",
+     "why": "This is true, but the person only repeats what they heard."
     },
     {
      "t": "“Spacing means that there are spaces.”",
@@ -4350,7 +4350,7 @@ ICA.addUnit({
    "id": "s1u2-q27",
    "lesson": "s1u2-l5",
    "level": 2,
-   "q": "In your palace, you keep missing the thread on the table. What’s the best change?",
+   "q": "You use a memory palace to remember seven things, but you keep forgetting the thread on the table. What’s the best change?",
    "options": [
     {
      "t": "Move to a new home, with a better table",
@@ -4425,7 +4425,7 @@ ICA.addUnit({
    "id": "s1u2-q30",
    "lesson": "s1u2-l5",
    "level": 3,
-   "q": "An actor learns a long part. A friend says, “Learning by heart is old-fashioned. Understanding is enough.” What fits this lesson?",
+   "q": "An actor learns a long part. A friend says, “Learning by heart is old-fashioned. Understanding is enough.” What’s the best view?",
    "options": [
     {
      "t": "The friend is right, since exact words never matter",
@@ -4600,7 +4600,7 @@ ICA.addUnit({
    "id": "s1u2-q37",
    "lesson": "s1u2-l7",
    "level": 1,
-   "q": "What should you do right before you write your cards?",
+   "q": "What should you do right before you write your flashcards?",
    "options": [
     {
      "t": "Copy the most important sentences word for word",
@@ -4625,7 +4625,7 @@ ICA.addUnit({
    "id": "s1u2-q38",
    "lesson": "s1u2-l7",
    "level": 1,
-   "q": "In the two-week plan, what happens to a card that you miss?",
+   "q": "A two-week flashcard plan has rounds on days 1, 2, 5, 12 and 14. What should happen to a card that you miss?",
    "options": [
     {
      "t": "It leaves the set for good",
@@ -4675,7 +4675,7 @@ ICA.addUnit({
    "id": "s1u2-q40",
    "lesson": "s1u2-l7",
    "level": 2,
-   "q": "Your set has ten cards, and all of them start with “What is…?”. What’s the most useful change?",
+   "q": "Your set has ten flashcards, and all of them start with “What is…?”. What’s the most useful change?",
    "options": [
     {
      "t": "Add ten more cards that start with “What is…?”",

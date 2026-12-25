@@ -283,7 +283,7 @@ ICA.addUnit({
       {t:"Emails are always more formal than conversations, so tone is lost", why:"Many emails are informal, and people still misread their tone."},
       {t:"People read emails more slowly than they listen", why:"People can misread the tone of an email whether they read it slowly or quickly."},
       {t:"Email apps remove punctuation that shows feeling", why:"Email apps don’t remove punctuation. The problem is that you can’t put your voice and face into an email."}]},
-    {id:"w1u7-l2-x2", after:2, type:"match", q:"Match each tone dial with a message that is at the far end of it.", pairs:[
+    {id:"w1u7-l2-x2", after:2, type:"match", q:"Match each kind of tone with a message that sounds that way.", pairs:[
       ["Very cold","“k.”","One letter without a greeting has very little warmth."],
       ["Very indirect","“I was wondering if at some point it might be possible…”","The writer only hints at the request, so the reader has to find it."],
       ["Very formal","“We hereby acknowledge receipt of your correspondence.”","These words sound distant and old-fashioned."],
@@ -586,7 +586,7 @@ ICA.addUnit({
     {h:"More key words", body:[{terms:["non-apology","over-apologizing","complaint-message","requested-remedy","complaint-vs-criticism"]}]}
    ],
    try:[
-    {id:"w1u7-l4-x1", after:2, type:"sort", q:"Would you usually use the **direct** or the **indirect** order for each piece of bad news?", buckets:["Direct","Indirect"], items:[
+    {id:"w1u7-l4-x1", after:2, type:"sort", q:"For each piece of bad news, would you usually use the **direct** order (the news first) or the **indirect** order (the news a bit later)?", buckets:["Direct","Indirect"], items:[
       {t:"Telling your team the printer is broken until Monday", b:0, why:"This is small, practical news, and people want to know it fast."},
       {t:"Telling a job applicant they didn’t get the job", b:1, why:"Not getting a job is big, personal news, so a short, honest buffer can help."},
       {t:"Telling neighbors the water will be off on Tuesday", b:0, why:"The neighbors need to plan. If the news comes late in the message, some of them will miss it."},
@@ -770,7 +770,7 @@ ICA.addUnit({
       {t:"Low-context writing is always better", why:"Neither style is better, because readers are different."},
       {t:"They describe tendencies, so you should meet the person and mirror how they write", ok:true, why:"Look at how this reader writes. Don’t guess from their name or country."},
       {t:"You should guess a reader’s style from their name", why:"A name tells you very little about how someone writes."}]},
-    {id:"w1u7-l5-x7", after:8, type:"sort", q:"Does each line **travel well** to readers from other places, or might it **confuse** them?", buckets:["Travels well","Might confuse"], items:[
+    {id:"w1u7-l5-x7", after:8, type:"sort", q:"Will readers in other places understand each line easily, or might it **confuse** them?", buckets:["Easy to understand","Might confuse"], items:[
       {t:"Please reply by Friday, May 8.", b:0, why:"The reader gets a day and a date with the month in words, so it’s clear everywhere."},
       {t:"Let’s touch base next week.", b:1, why:"“Touch base” is an idiom. “Let’s talk next week” is clearer."},
       {t:"The call is at 3 p.m. Nairobi time.", b:0, why:"The reader knows which time zone you mean and doesn’t have to guess."},
@@ -955,7 +955,7 @@ ICA.addUnit({
       {t:"Thanks for asking about the hall. I checked the calendar this morning.", why:"After two sentences, the reader still doesn’t know the answer."},
       {t:"The hall is very popular, especially in spring.", why:"The reader gets background, but not an answer."},
       {t:"Let me tell you a bit about how bookings work here.", why:"The reader has to wait even longer for the answer."}]},
-    {id:"w1u7-q06", lesson:"w1u7-l1", level:3, q:"Dmitri sends one email to his whole team about three things: the new holiday dates, a broken coffee machine, and a question for the manager only about his own pay. What is wrong?", options:[
+    {id:"w1u7-q06", lesson:"w1u7-l1", level:3, q:"Dmitri sends one email to his whole team about three things: the new holiday dates, a broken coffee machine, and a question about his own pay that is only for the manager. What is wrong?", options:[
       {t:"Nothing: one email is faster to write and to send than three separate emails", why:"One email is faster to send, but it’s harder to answer. And the whole team would see a private question."},
       {t:"It is too short", why:"The length isn’t the problem. Look at the three topics."},
       {t:"It mixes unrelated topics, and the pay question shouldn’t go to everyone", ok:true, why:"Dmitri should write a separate message about each topic, and send it only to the right people."},
@@ -970,7 +970,7 @@ ICA.addUnit({
       {t:"A space between paragraphs", why:"Spaces between paragraphs are part of the layout, not the tone."},
       {t:"The time that passes between sending a message and getting the first reply", why:"The time before the first reply is the response time."},
       {t:"A gap in a sentence where a word is missing", why:"A missing word is a mistake in the sentence. It has nothing to do with tone."}]},
-    {id:"w1u7-q09", lesson:"w1u7-l2", level:2, q:"Which is the warmest way to say the same thing?", options:[
+    {id:"w1u7-q09", lesson:"w1u7-l2", level:2, q:"Which is the warmest way to say that an invoice is missing?", options:[
       {t:"You failed to include the invoice.", why:"“You failed” blames the reader."},
       {t:"Invoice missing.", why:"Two words without a greeting or a request sound cold."},
       {t:"Obviously the invoice should be included.", why:"“Obviously” can make the reader feel slow."},
@@ -995,7 +995,7 @@ ICA.addUnit({
       {t:"Send it at once, before he calms down", why:"People often regret an angry reply that they sent right away."},
       {t:"Copy the whole team into the reply, so that everyone can see what really happened", why:"With the whole team watching, the argument would probably get worse."},
       {t:"Never reply to anything that annoys him", why:"Some messages need an answer. He should wait and then reply calmly."}]},
-    {id:"w1u7-q14", lesson:"w1u7-l2", level:2, q:"The three tone dials are separate. Which message is **formal** and still **warm**?", options:[
+    {id:"w1u7-q14", lesson:"w1u7-l2", level:2, q:"Which message is **formal** and still **warm**?", options:[
       {t:"Your request has been processed in line with our current maintenance policy.", why:"The message is formal but distant. The writer doesn’t thank the reader or say anything personal."},
       {t:"yay, the elevator works again!! thanks for waiting, everyone 🎉", why:"The message is warm, but it’s very casual."},
       {t:"Elevator repaired. Contact the office with any further issues.", why:"The message is short and cool, without any kind words."},
@@ -1025,7 +1025,7 @@ ICA.addUnit({
       {t:"A short reply that says you got the message and when you will answer", ok:true, why:"The writer knows that you got the message and when to expect an answer."},
       {t:"A reply sent to everyone in the thread", why:"To answer everyone in the thread, you use Reply All."},
       {t:"An automatic reply that your email app sends while you are away on vacation", why:"An automatic message like this is called an out-of-office reply."}]},
-    {id:"w1u7-q20", lesson:"w1u7-l3", level:2, q:"When you write an inline reply, what should you do?", options:[
+    {id:"w1u7-q20", lesson:"w1u7-l3", level:2, q:"You write your answers inside the other person’s email (an inline reply). What should you do?", options:[
       {t:"Show your answers only in a different color", why:"Some apps and screen readers don’t show colors, so not everyone could find your answers."},
       {t:"Delete the questions so the reply is shorter", why:"Without the questions, the reader can’t tell what each answer belongs to."},
       {t:"Say at the top that your answers are under each question", ok:true, why:"The reader then knows where to look."},

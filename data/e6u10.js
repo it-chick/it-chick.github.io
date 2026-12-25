@@ -81,12 +81,12 @@ ICA.addUnit({
       ["The native-speaker, local and lingua franca models","A published review of his book names three models: an exonormative native-speaker model, an endonormative nativized model and a lingua franca model."],
       ["The pidgin, the expanded pidgin and the creole, from Unit 7","These are contact languages (Unit 7), so they aren’t teaching models."]
     ]),
-    {id:"e6u10-l1-x2", type:"sort", q:"Which model does each description fit best?", buckets:["Native-speaker model","Local-standard model","Lingua franca model"], items:[
+    {id:"e6u10-l1-x2", type:"sort", q:"English classes can aim at different models of English. Which model does each description fit best?", buckets:["Native-speaker model","Local-standard model","Lingua franca model"], items:[
       {t:"Learners aim at General American or Southern British English", b:0, why:"General American and Southern British English are first-language reference varieties, so this is a native-speaker (exonormative) model."},
       {t:"Learners aim at the educated English of their own country, with local teachers as models", b:1, why:"The norms come from inside the community, so this is a local-standard (endonormative) model."},
-      {t:"The goal is to be understood by many kinds of speaker, with priorities for the features that matter most", b:2, why:"Unit 8 described this idea. English is a lingua franca here, so being understood matters most."},
+      {t:"The goal is to be understood by many kinds of speaker, with priorities for the features that matter most", b:2, why:"English is a lingua franca here, so being understood by many kinds of speaker matters most."},
       {t:"Exams and textbooks name one first-language variety for spelling and sound", b:0, why:"When exams and books name a first-language standard as the target, they’re using a native-speaker model."},
-      {t:"There is no single fixed target, because ELF is not one variety", b:2, why:"This is one of the limits of the lingua franca model, as Unit 8 explained."},
+      {t:"There is no single fixed target, because ELF is not one variety", b:2, why:"This is one of the limits of the lingua franca model: it has no single fixed target."},
       {t:"The variety has been described in dictionaries and grammars and has accepted local norms", b:1, why:"A local standard needs dictionaries and grammars that describe it, and people who accept its norms."}
     ]},
     {id:"e6u10-l1-x3", type:"order", q:"Put the steps of a short plan for choosing a model in order, from first to last.", items:[
@@ -194,7 +194,7 @@ ICA.addUnit({
     M("e6u10-l2-x1","Which statement best defines functional load?",1,[
       ["The number of lessons that a teacher spends on a sound","The number of lessons is part of a teacher’s plan. Functional load is a property of the language."],
       ["The amount of work that a sound contrast does to keep words apart","If a contrast keeps many words apart, it has a high functional load."],
-      ["How strongly an accent is heard by a listener","How strong an accent sounds to a listener is called accentedness, which is a different idea (Units 1 and 9)."],
+      ["How strongly an accent is heard by a listener","How strong an accent sounds to a listener is called accentedness, which is a different idea."],
       ["The number of speakers who use a sound","To find the functional load, you look at words. The number of speakers doesn’t matter."]
     ]),
     {id:"e6u10-l2-x2", type:"sort", q:"In the proposal of Unit 8, which items are a priority for intelligibility, and which can vary?", buckets:["Priority for intelligibility","Can vary"], items:[
@@ -208,12 +208,12 @@ ICA.addUnit({
       {t:"Dark *l*", b:1, why:"Dark *l* isn’t in the Core, so speakers can vary here."}
     ]},
     {id:"e6u10-l2-x3", type:"number", q:"A teacher wrote eight word pairs: pin/bin, thigh/thy, pat/bat, ice/eyes, ether/either, rope/robe, light/right, teeth/teethe. How many of the pairs differ in /p/ and /b/?", answer:3, tol:0, unit:"pairs", why:"Pin/bin, pat/bat and rope/robe differ only in /p/ and /b/. In the first two, the sound is at the start of the word, and in rope/robe it’s at the end.", wrongs:[{v:2, tol:0, why:"You counted only the pairs with the sound at the start. The contrast also counts at the end, as in rope/robe."},{v:8, tol:0, why:"You counted every pair, but the other five pairs differ in other sounds."}], hint2:"Look for pairs that differ in /p/ and /b/ and in nothing else."},
-    {id:"e6u10-l2-x4", type:"match", q:"Match each person or idea to what it says.", pairs:[
+    {id:"e6u10-l2-x4", type:"match", q:"Match each researcher’s work to the right description.", pairs:[
       ["Levis (2005)","Names the nativeness principle and the intelligibility principle","These two principles are different goals for teaching pronunciation."],
       ["Catford (1987)","Made ranked lists of contrasts from minimal-pair counts","Catford’s lists are an early source for the idea of functional load."],
       ["Munro and Derwing (2006)","An exploratory study of high-load and low-load changes","In this study, listeners rated speech with high-load changes as less comprehensible."],
       ["Jenkins (2000)","The Lingua Franca Core","Jenkins based the Core on talk between speakers of English as an additional language."],
-      ["Munro and Derwing (1995)","Accent, comprehensibility and intelligibility are related but partly independent","Unit 9 described this study."]
+      ["Munro and Derwing (1995)","Accent, comprehensibility and intelligibility are related but partly independent","Their study showed that a speaker can have a strong accent and still be understood."]
     ]},
     {id:"e6u10-l2-x5", type:"order", q:"A learner says *rice* when she means *lice*. Put the teacher’s feedback steps in a sensible order.", items:[
       {t:"Listen for the meaning of the whole sentence", why:"Think about the meaning first, because the context may already show which word she means."},
@@ -223,7 +223,7 @@ ICA.addUnit({
       {t:"Praise the part that worked", why:"If you name the part that worked, the learner knows what to keep."}
     ]},
     {id:"e6u10-l2-x6", type:"spot", q:"A teacher wrote these notes. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Functional load can be explored by counting minimal pairs.", flag:false, why:"Counting minimal pairs is a simple method, and researchers also use more detailed ones."}, " ", {t:"A contrast with low functional load never matters.", flag:true, why:"A low-load contrast can still matter in a particular sentence. Functional load only helps you see where practice time may do the most good."}, " ", {t:"Munro and Derwing (2006) gave final proof of the functional load principle.", flag:true, why:"Munro and Derwing’s study was exploratory, and one review calls the result a preliminary confirmation."}, " ", {t:"I can give feedback without telling a learner to lose an accent.", flag:false, why:"You can give feedback on one feature and explain why it matters."}, " ", {t:"The two *th* sounds are low priority in both the Core and the functional load lists.", flag:false, why:"The Core and the functional load lists both treat these sounds as less urgent."}, " ", {t:"Learners must follow the Core, even when their exam asks for something else.", flag:true, why:"The Core is only a proposal about priorities. A learner may prepare for what an exam asks for."}, "”"
+      "“", {t:"Functional load can be explored by counting minimal pairs.", flag:false, why:"Counting minimal pairs is a simple method, and researchers also use more detailed ones."}, " ", {t:"A contrast with low functional load never matters.", flag:true, why:"A low-load contrast can still matter in a particular sentence. Functional load only helps you see where practice time may do the most good."}, " ", {t:"Munro and Derwing (2006) gave final proof of the functional load principle.", flag:true, why:"Munro and Derwing’s study was exploratory, and one review calls the result a preliminary confirmation."}, " ", {t:"I can give feedback without telling a learner to lose an accent.", flag:false, why:"You can give feedback on one feature and explain why it matters."}, " ", {t:"The two *th* sounds are low priority in both the Lingua Franca Core and the functional load lists.", flag:false, why:"The Core and the functional load lists both treat these sounds as less urgent."}, " ", {t:"Learners must follow the Lingua Franca Core, even when their exam asks for something else.", flag:true, why:"The Core is only a proposal about priorities. A learner may prepare for what an exam asks for."}, "”"
     ]},
     M("e6u10-l2-x7","You will hear a speaker from Sydney. Whatever you hear, which statement is the most careful?",2,[
       ["“This speaker has a low-load accent, so the speech must be easy to understand.”","Contrasts have a functional load, but speakers and accents don’t. A clip also can’t show how easy the speech is for every listener."],
@@ -341,12 +341,12 @@ ICA.addUnit({
       {t:"Present one speaker as the accent of a whole country", b:1, why:"The speaker is one person, and one clip can’t show how a whole country speaks."},
       {t:"Ask learners to check their notes with the text", b:0, why:"Learners check with the text in one of the steps of the listening cycle."}
     ]},
-    {id:"e6u10-l3-x3", type:"order", q:"Put the steps of the listening cycle in order.", items:[
+    {id:"e6u10-l3-x3", type:"order", q:"Put these steps of a listening lesson in a sensible order.", items:[
       {t:"Predict from the topic", why:"When learners predict first, they’re better prepared to listen."},
       {t:"Listen for the gist", why:"Listen for the main idea before you listen for details."},
       {t:"Listen for details", why:"It’s easier to catch details once you understand the gist."},
       {t:"Check with the text", why:"With the text, learners can check what they heard."},
-      {t:"Say what helped", why:"The cycle ends when learners think about what helped them. They don’t give a score."}
+      {t:"Say what helped", why:"The lesson ends when learners think about what helped them. They don’t give a score."}
     ]},
     {id:"e6u10-l3-x4", type:"match", q:"Match each source to the correct note.", pairs:[
       ["Speech Accent Archive","Licensed CC BY-NC-SA 4.0: credit it and use it non-commercially","In this archive, every speaker reads the same paragraph."],
@@ -443,21 +443,21 @@ ICA.addUnit({
    try:[
     M("e6u10-l4-x1","A student writes, “She is having two brothers.” The first question a teacher should ask is:",1,[
       ["“Who taught you this mistake?”","This question blames the learner, and it doesn’t describe the form."],
-      ["“Is this form regular, and is it documented for a variety?”","Start by describing the form. The progressive with stative verbs is documented for Indian English (Unit 5)."],
+      ["“Is this form regular, and is it documented for a variety?”","Start by describing the form. The progressive with stative verbs is documented for Indian English."],
       ["“How many marks will I take off?”","Marks come at the end, when you know what the task needs."],
       ["“Which first-language speaker would say this?”","This question asks about a person, but the teacher should look at the form first."]
     ]),
-    {id:"e6u10-l4-x2", type:"sort", q:"Is each form a feature of a variety that eWAVE or the earlier units document, or is it more likely a slip?", buckets:["Documented feature of a variety","Slip or inconsistency"], items:[
-      {t:"The tag *isn’t it?* used for many subjects (Indian English)", b:0, why:"eWAVE documents this tag for Indian English (Unit 5)."},
-      {t:"*I’m after eating* for “I have just eaten” (Irish English)", b:0, why:"Irish English has a regular *after*-perfect, as you saw in Unit 3."},
+    {id:"e6u10-l4-x2", type:"sort", q:"Is each form a documented feature of a variety of English, or is it more likely a slip?", buckets:["Documented feature of a variety","Slip or inconsistency"], items:[
+      {t:"The tag *isn’t it?* used for many subjects (Indian English)", b:0, why:"This tag is documented for Indian English, for example in eWAVE, an atlas of the grammar of many Englishes."},
+      {t:"*I’m after eating* for “I have just eaten” (Irish English)", b:0, why:"Irish English has a regular *after*-perfect."},
       {t:"A writer types *the the* once in a long text", b:1, why:"The writer repeated a word only once in a long text, so it’s a slip."},
       {t:"A writer writes *recieve* once and *receive* five times", b:1, why:"The writer spells the word correctly five times, so the one odd form is a slip."},
-      {t:"Habitual *do be* (Irish English)", b:0, why:"Habitual *do be* is a documented feature of Irish English (Unit 3)."},
+      {t:"Habitual *do be* (Irish English)", b:0, why:"Habitual *do be* is a documented feature of Irish English."},
       {t:"A writer uses *colour* in one line and *color* in the next", b:1, why:"Both spellings are standard. The problem is that the writer mixes them in one text."}
     ]},
     {id:"e6u10-l4-x3", type:"order", q:"Put the teacher’s steps in order when a surprising form appears in a student’s work.", items:[
       {t:"Notice the form and see whether it is regular", why:"If the form is regular, the writer is following a rule."},
-      {t:"Check whether it is documented for a variety", why:"You can look the form up in eWAVE and in the units of this course."},
+      {t:"Check whether it is documented for a variety", why:"You can look the form up, for example in eWAVE, an online atlas of the grammar of many Englishes."},
       {t:"Ask whether it blocks understanding for the reader", why:"A text is written to be understood, so ask whether the reader can follow it."},
       {t:"Check what the task and the reader need", why:"The task decides which form the student needs."},
       {t:"Respond: accept, explain or teach the required form", why:"You can only respond well after you’ve done all four checks."}
@@ -569,7 +569,7 @@ ICA.addUnit({
       ["Unit 8","The Lingua Franca Core is a proposal about priorities","Unit 8 also showed that accommodation is work that speakers share."],
       ["Unit 10","A teacher chooses a model on purpose and marks fairly","Listening to many voices is part of the plan in this unit too."]
     ]},
-    {id:"e6u10-l5-x4", type:"order", q:"Put these steps of building a short plan in a sensible order.", items:[
+    {id:"e6u10-l5-x4", type:"order", q:"Put these steps for planning a few weeks of English lessons in a sensible order.", items:[
       {t:"Ask what the learners need English for", why:"Ask about goals first, because they shape every other decision."},
       {t:"Read what the curriculum, textbook and exam require", why:"You can’t change these requirements, so your plan has to fit them."},
       {t:"Choose a reference model and pronunciation priorities", why:"Now that you know the goals and the requirements, you can choose a target for speaking and writing."},
@@ -768,9 +768,9 @@ ICA.addUnit({
      ["Ignore the test and practice with many accents only.","Kenji also has to prepare for what the test asks for."],
      ["Use the test’s spelling for writing, and add wide listening.","The test’s spelling helps Kenji with the test, and listening to many speakers helps him with the talks."],
      ["Change the model every week.","Kenji needs a stable target when he practices."]]),
-   Q("e6u10-q08","e6u10-l1",3,"Ana is a nurse who works with colleagues from many countries. Her main goal is to be understood every day. Which model fits best?",0,[
+   Q("e6u10-q08","e6u10-l1",3,"Ana is a nurse who works with colleagues from many countries. Her main goal is to be understood every day. Which model for learning English fits her best?",0,[
      ["Lingua franca priorities for speaking, with wide listening","Ana’s colleagues speak many first languages, and lingua franca priorities are made for that kind of talk."],
-     ["A model that only uses idioms","Idioms can be hard to understand for people who speak English as an additional language (Unit 8)."],
+     ["A model that only uses idioms","Idioms can be hard to understand for people who speak English as an additional language."],
      ["A model chosen by the textbook publisher, whatever Ana needs","Choose the model that fits Ana’s goals. The publisher doesn’t know them."],
      ["No model at all","Every class has a model, even if nobody talks about it. The only question is whether you choose it on purpose."]]),
    Q("e6u10-q09","e6u10-l1",2,"A colleague says, “Teaching a standard is harmful.” Which reply is the most accurate?",3,[
@@ -783,7 +783,7 @@ ICA.addUnit({
      ["How loud a sound is","Functional load is about words. It has nothing to do with how loud a sound is."],
      ["How many people use a sound","Functional load is about what a contrast does in the language. It doesn’t count speakers."],
      ["The work a contrast does to keep words apart","If a contrast separates many pairs of words, it has a high functional load."],
-     ["How strongly a listener hears an accent in a sound","How strongly a listener hears an accent is called accentedness (Units 1 and 9)."]]),
+     ["How strongly a listener hears an accent in a sound","How strongly a listener hears an accent is called accentedness."]]),
    Q("e6u10-q11","e6u10-l2",1,"What does the intelligibility principle say about pronunciation teaching?",1,[
      ["Learners should sound like first-language speakers","This idea is called the nativeness principle."],
      ["The goal is to be understood, even with an accent","People can understand a speaker who has a noticeable accent. Levis (2005) gave this idea its name."],
@@ -809,13 +809,13 @@ ICA.addUnit({
      ["Nuclear stress in *Please call STELLA*","Nuclear stress is a priority for intelligibility."],
      ["Dark *l*","Dark *l* isn’t part of the Core, so a teacher may let it vary."],
      ["Long and short vowels","Vowel length is part of the Core."]]),
-   Q("e6u10-q16","e6u10-l2",3,"A learner says *no* when she means *snow*. Which feedback fits the lesson best?",1,[
+   Q("e6u10-q16","e6u10-l2",3,"A learner says *no* when she means *snow*. Which feedback is best?",1,[
      ["“Your accent is a problem for listeners. Please reduce it before the test.”","A teacher should avoid this kind of feedback, because it doesn’t tell the learner what to change."],
      ["“Everyone understood. Let’s make the *sn* in *snow* easier to hear.”","The feedback starts kindly, and then it names one priority feature to work on."],
      ["“That is the wrong word.”","The learner did choose the right word. She only left out a sound at the start."],
      ["No feedback, because accents do not matter.","The cluster is a priority for intelligibility, so feedback would help her."]]),
-   Q("e6u10-q17","e6u10-l2",2,"Why is it correct to call the Core and functional load “guides, not laws”?",0,[
-     ["The evidence is partial, and measures differ","The evidence isn’t complete, and researchers measure functional load in different ways. The lesson also says that an exam may ask for more."],
+   Q("e6u10-q17","e6u10-l2",2,"Why is it right to call the Lingua Franca Core and functional load “guides, not laws”?",0,[
+     ["The evidence is partial, and measures differ","The evidence isn’t complete, and researchers measure functional load in different ways. Also, an exam may ask for more."],
      ["Because they are always wrong","The Core and functional load are useful guides, but they aren’t complete."],
      ["Because nobody has studied them","Researchers have studied both of them, and they’re still working on them."],
      ["Because teachers must ignore them when they plan lessons","Teachers can use both guides when they decide how to spend lesson time."]]),
@@ -835,17 +835,17 @@ ICA.addUnit({
      ["Ask learners which speaker is best","This question asks learners to rank people."],
      ["Give every speaker the same task","When the task stays the same, any difference comes from the voices."],
      ["Play each speaker once, with no text","Learners can listen to the sounds more easily when they have a text and some support."]]),
-   Q("e6u10-q21","e6u10-l3",1,"In the listening cycle, which step comes right after listening for the gist?",0,[
+   Q("e6u10-q21","e6u10-l3",1,"A listening lesson starts with predicting and then listening for the gist. Which step comes next?",0,[
      ["Listen for details","It’s easier to catch the details when you already understand the gist."],
-     ["Say what helped","Saying what helped is the last step of the cycle."],
-     ["Predict from the topic","Predicting from the topic is the first step of the cycle."],
-     ["Give each speaker a score","The listening cycle has no step where you score speakers."]]),
+     ["Say what helped","Saying what helped is the last step of the lesson."],
+     ["Predict from the topic","Predicting from the topic is the first step of the lesson."],
+     ["Give each speaker a score","A good listening lesson has no step where you score speakers."]]),
    Q("e6u10-q22","e6u10-l3",1,"Under which license is the Speech Accent Archive available?",3,[
      ["CC0","CC0 is the license of Mozilla Common Voice."],
      ["All rights reserved","The archive uses an open license, so some uses are allowed."],
      ["No license","Every source has a license, and you need to check it before you use the material."],
      ["CC BY-NC-SA 4.0","You have to credit the archive, use it only for non-commercial purposes and share your work under the same license."]]),
-   Q("e6u10-q23","e6u10-l3",3,"A teacher asks learners to guess the country of each speaker from the voice. What is the best comment on this task?",1,[
+   Q("e6u10-q23","e6u10-l3",3,"A teacher plays clips from the Speech Accent Archive and asks learners to guess each speaker’s country from the voice. What is the best comment on this task?",1,[
      ["It is fine, because it is only a game.","Even as a game, the task asks learners to judge a real person."],
      ["It judges real speakers, so use the archive’s labels","When learners guess, they judge a real speaker by the voice. Ask them what helped them understand instead."],
      ["It is fine, if the learners are adults.","The task has the same problem with adults."],
@@ -855,12 +855,12 @@ ICA.addUnit({
      ["It replaces listening practice","The notebook supports her listening practice, but she still has to practice."],
      ["It turns a worry into facts about her own listening","Mariya can look back at her notes and see which strategies help her."],
      ["It proves that all accents are the same","A notebook about her listening can’t prove anything like this."]]),
-   Q("e6u10-q25","e6u10-l3",2,"What are the three parts of a careful claim about a clip?",3,[
+   Q("e6u10-q25","e6u10-l3",2,"What are the three parts of a careful claim about how someone speaks in a recording?",3,[
      ["The speaker’s age, job and country","The claim describes how the person speaks, so you don’t need to know about a job."],
      ["A score, a ranking and a guess","A careful claim avoids all three of these."],
      ["The speaker’s first language, the school and the exam","A careful claim about a clip has three other parts."],
-     ["What this speaker does, what is typical, and a limit","The limit reminds you that one speaker is only one person. You used this form in Units 3 to 8."]]),
-   Q("e6u10-q26","e6u10-l3",2,"What does a reading of the fixed “Please call Stella” paragraph show?",0,[
+     ["What this speaker does, what is typical, and a limit","The limit reminds you that one speaker is only one person."]]),
+   Q("e6u10-q26","e6u10-l3",2,"In the Speech Accent Archive, speakers read the same “Please call Stella” paragraph. What can one such reading show?",0,[
      ["Pronunciation only, from one person","The speaker is reading a fixed text, so you can’t learn anything about their grammar or code-switching."],
      ["The grammar of the speaker’s first language","The paragraph is in English, so it can’t show you the grammar of another language."],
      ["How all people from that place speak","You’re hearing only one person, not everybody from that place."],
@@ -876,12 +876,12 @@ ICA.addUnit({
      ["The names of all speakers","eWAVE records the features of Englishes, not the names of speakers."],
      ["Grammar features of many Englishes","eWAVE 3.0 maps 235 features across 77 Englishes. These include varieties of English and English-based pidgins and creoles."],
      ["The rules of every exam","eWAVE doesn’t tell you what an exam accepts."]]),
-   Q("e6u10-q29","e6u10-l4",2,"Which is the last of the four questions for a surprising form?",3,[
+   Q("e6u10-q29","e6u10-l4",2,"A teacher asks four questions about a surprising form in a student’s work, and then responds. Which of these questions is best asked last?",3,[
      ["Is it regular?","You ask this question first."],
      ["Is it documented?","You ask this question second."],
      ["Does it block understanding?","You ask this question third."],
      ["What does the task need?","When you know what the task needs, you can decide what to do about the form."]]),
-   Q("e6u10-q30","e6u10-l4",3,"A student writes “I’m after finishing the report.” The task asks for a form that most readers expect. Which feedback fits the lesson best?",2,[
+   Q("e6u10-q30","e6u10-l4",3,"A student writes “I’m after finishing the report.” The task asks for a form that most readers expect. Which feedback is best?",2,[
      ["“This is wrong English.”","The *after*-perfect is a regular feature of Irish English, so it isn’t wrong English."],
      ["“Never write this.”","This message is too strong, and it doesn’t mention the task."],
      ["“This is regular in Irish English. Here, write *I’ve just finished*.”","The student learns that the form is regular in Irish English and also what to write in this task."],
@@ -896,7 +896,7 @@ ICA.addUnit({
      ["The second says only what this task needs","The form may be fine in other places. “Not accepted in this task” makes this clear, so it’s more accurate."],
      ["The first is kinder","“Wrong” is the stronger message, and it’s often less accurate."],
      ["The second means that the form is a slip, and the first does not","A form can be a regular feature of a variety, even when a task doesn’t accept it."]]),
-   Q("e6u10-q33","e6u10-l4",2,"The same local feature appears five times in an essay. What does the lesson suggest?",2,[
+   Q("e6u10-q33","e6u10-l4",2,"A student writes in a local variety of English. The same local feature appears five times in one essay. How should the teacher comment?",2,[
      ["Take marks off five times","The student would lose marks many times for one pattern."],
      ["Ignore it","The learner may need to know what the task asks for."],
      ["Comment on the pattern once","You’d also take marks off only once. This is a practical suggestion, and you can adapt it."],
@@ -907,42 +907,42 @@ ICA.addUnit({
      ["Spelling it correctly","Spelling is a different skill, and receptive knowledge doesn’t depend on it."],
      ["Knowing its origin","You can understand a word without knowing where it comes from."]]),
    /* ---- Lesson 5: wrap-up of Units 1-9, then the plan ---- */
-   Q("e6u10-q35","e6u10-l5",1,"Unit 1. In Kachru’s model, which circle includes countries such as India, Nigeria and Singapore, where English is often used alongside other languages in daily life and has an official role?",1,[
+   Q("e6u10-q35","e6u10-l5",1,"In Kachru’s model, which circle includes countries such as India, Nigeria and Singapore, where English is often used alongside other languages in daily life and has an official role?",1,[
      ["The inner circle","In inner-circle countries, such as the UK and the US, English is the first language of most people."],
      ["The outer circle","English came to these countries through colonial history, and it still has a role there."],
      ["The expanding circle","In expanding-circle countries, English has no official role, but many people study it."],
      ["The creole circle","Kachru’s model has no creole circle."]]),
-   Q("e6u10-q36","e6u10-l5",1,"Unit 2. Which is the correct order of the five phases of Schneider’s Dynamic Model?",2,[
+   Q("e6u10-q36","e6u10-l5",1,"Which is the correct order of the five phases of Schneider’s Dynamic Model?",2,[
      ["Nativization, foundation, differentiation, exonormative stabilization, endonormative stabilization","The model starts with foundation and ends with differentiation."],
      ["Foundation, nativization, exonormative stabilization, differentiation, endonormative stabilization","Two pairs are swapped here. Exonormative stabilization comes before nativization, and endonormative stabilization comes before differentiation."],
-     ["Foundation, exonormative stabilization, nativization, endonormative stabilization, differentiation","Unit 2 gives the five phases in this order."],
+     ["Foundation, exonormative stabilization, nativization, endonormative stabilization, differentiation","In Schneider’s model, the phases come in this order, from foundation to differentiation."],
      ["Differentiation, foundation, nativization, exonormative stabilization, endonormative stabilization","Differentiation is the last of the five phases."]]),
-   Q("e6u10-q37","e6u10-l5",2,"Units 3 and 4. Which statement about accents is the most accurate?",0,[
+   Q("e6u10-q37","e6u10-l5",2,"Which statement about accents is the most accurate?",0,[
      ["A variety is a set of tendencies, and one speaker may differ","A speaker may follow some of the tendencies and not others. So describe the features you hear, and don’t rank or label a whole region because of one speaker."],
-     ["An accent can be ranked from best to worst by its distance from RP","Units 3 and 4 don’t rank accents. RP is one accent with its own social history."],
+     ["An accent can be ranked from best to worst by its distance from RP","Accents can’t be ranked from best to worst. RP is one accent with its own social history."],
      ["General American is the accent of every person in the US","General American is a reference label. It doesn’t describe how everybody in the US speaks."],
      ["One speaker shows how everyone in a city speaks","One person can’t show you how a whole city speaks."]]),
-   Q("e6u10-q38","e6u10-l5",2,"Unit 5. How does Unit 5 describe Singapore English?",3,[
+   Q("e6u10-q38","e6u10-l5",2,"How is Singapore English best described?",3,[
      ["As broken English","No variety of English is broken."],
-     ["As one single style that all speakers use in the same way, everywhere","Unit 5 describes a range of styles in Singapore English."],
+     ["As one single style that all speakers use in the same way, everywhere","Singapore English has a range of styles."],
      ["As the same as Indian English","Singapore English and Indian English are different varieties."],
      ["As a range from standard to colloquial, with its own grammar","Speakers move along this range from standard to colloquial. The colloquial end also has its own particles."]]),
-   Q("e6u10-q39","e6u10-l5",2,"Unit 6. Which is a fair summary of the Achebe–Ngũgĩ debate?",1,[
+   Q("e6u10-q39","e6u10-l5",2,"Which is a fair summary of the Achebe–Ngũgĩ debate?",1,[
      ["Achebe was right and Ngũgĩ was wrong","A fair summary doesn’t say who won."],
-     ["They answered differently, and a fair summary gives both","Achebe and Ngũgĩ both took language seriously, so a fair summary gives the reasons of each writer. This is the key idea of Unit 6."],
+     ["They answered differently, and a fair summary gives both","Achebe and Ngũgĩ both took language seriously, so a fair summary gives the reasons of each writer."],
      ["Both said that English should be removed from all of Africa","Achebe and Ngũgĩ gave different answers, and this sentence doesn’t describe either of them."],
      ["Neither one said anything about language","The whole debate was about language."]]),
-   Q("e6u10-q40","e6u10-l5",1,"Unit 7. What is a creole?",2,[
+   Q("e6u10-q40","e6u10-l5",1,"What is a creole?",2,[
      ["A pidgin with no native speakers","A contact language with no native speakers is a pidgin at its start."],
      ["Broken English","A creole isn’t broken, because it has its own grammar."],
      ["A contact language that children of a community learn as a first language","A creole can do everything that a full language does."],
      ["A dialect of French","Some creoles have a French lexifier, but a creole is a language of its own."]]),
-   Q("e6u10-q41","e6u10-l5",2,"Unit 8. How does Unit 8 describe the Lingua Franca Core?",3,[
+   Q("e6u10-q41","e6u10-l5",2,"How is the Lingua Franca Core best described?",3,[
      ["As a rule that every learner must follow in every lesson","The Core is only a proposal, so nobody has to follow it."],
      ["As a list of sounds that are wrong","The Core lists priorities. It doesn’t say that other sounds are wrong."],
-     ["As a test of how good a speaker is","Unit 8 says that you shouldn’t use the Core to judge how anyone speaks."],
+     ["As a test of how good a speaker is","The Core shouldn’t be used to judge how anyone speaks."],
      ["As a hypothesis about which features matter most","The Core is about pronunciation when additional-language speakers talk to each other. You can use it to think about your priorities."]]),
-   Q("e6u10-q42","e6u10-l5",2,"Unit 9. What does the matched-guise technique (Lambert and colleagues, 1960) study?",1,[
+   Q("e6u10-q42","e6u10-l5",2,"What does the matched-guise technique (Lambert and colleagues, 1960) study?",1,[
      ["How fast a speaker talks","The technique doesn’t measure how fast someone talks."],
      ["Listeners’ attitudes, with one speaker in two guises","In the Montreal study, the guises were French and English, and the listeners didn’t know that they were hearing the same person. If they rated the two guises differently, this points to their attitudes toward the guises."],
      ["How many words a learner knows","The technique doesn’t test anyone’s vocabulary."],
@@ -957,11 +957,11 @@ ICA.addUnit({
      ["Week 5","Repair phrases belong to week 5, which is called “Understanding each other”."],
      ["Week 7","Week 7 is about writing for a reader."],
      ["Week 8","Week 8 is for reflection."]]),
-   Q("e6u10-q45","e6u10-l5",3,"A parent says, “We want a first-language model.” Which reply fits the unit best?",2,[
-     ["“That is wrong. We will not teach one.”","The unit still uses a reference model, so the class can teach one."],
-     ["“Only first-language teachers can do that, so we cannot.”","The unit doesn’t say this about teachers."],
+   Q("e6u10-q45","e6u10-l5",3,"A parent tells an English teacher, “We want a first-language model.” Which reply is best?",2,[
+     ["“That is wrong. We will not teach one.”","A class still needs a reference model, so it can teach one."],
+     ["“Only first-language teachers can do that, so we cannot.”","This isn’t true. A teacher doesn’t have to be a first-language speaker to teach a reference model."],
      ["“We teach a reference model, and we add many voices.”","The parent’s goal stays in the plan, and learners also practice listening to the many voices they’ll meet. The reply is neutral, too."],
-     ["“All accents are the same.”","The unit describes how accents differ, so it doesn’t say that they’re all the same."]])
+     ["“All accents are the same.”","Accents do differ, so it isn’t true that they’re all the same."]])
   ]
 });
 })();

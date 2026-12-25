@@ -720,11 +720,11 @@ ICA.addUnit({
      "id": "e4u30-l2-x3",
      "after": 3,
      "type": "mcq",
-     "q": "Which question do the two Georgian texts (Article 78 and the decision of November 2024) raise?",
+     "q": "Georgia’s constitution tells state bodies to do all they can to join the EU and NATO. In November 2024, the government put off EU membership talks until the end of 2028. Which question do these two facts raise?",
      "options": [
       {
        "t": "Whether Georgia has a written constitution at all",
-       "why": "Georgia does have a written constitution, and Article 78 is part of it."
+       "why": "Georgia does have a written constitution, and the duty to join is part of it."
       },
       {
        "t": "Whether the European Union accepts new members",
@@ -737,7 +737,7 @@ ICA.addUnit({
       },
       {
        "t": "Whether Georgia has already become a member of NATO",
-       "why": "Georgia hasn’t joined NATO. The article only sets a goal."
+       "why": "Georgia hasn’t joined NATO. The constitution only sets a goal."
       }
      ]
     },
@@ -787,14 +787,14 @@ ICA.addUnit({
      "id": "e4u30-l2-x5",
      "after": 6,
      "type": "order",
-     "q": "Put these steps between Armenia and Azerbaijan in order, from the earliest to the latest.",
+     "q": "Put these events involving Armenia and Azerbaijan in order, from the earliest to the latest.",
      "items": [
       {
        "t": "Azerbaijan takes control of the rest of Karabakh",
        "why": "Azerbaijan took control in September 2023."
       },
       {
-       "t": "The treaty text is initialed in Washington",
+       "t": "The peace treaty text is initialed in Washington",
        "why": "The text was initialed in August 2025."
       },
       {
@@ -811,11 +811,11 @@ ICA.addUnit({
      "id": "e4u30-l2-x6",
      "after": 6,
      "type": "spot",
-     "q": "Read this short news note, dated December 2026. Tap the parts that are wrong.",
+     "q": "Read this short news note about Armenia and Azerbaijan, dated December 2026. Tap the parts that are wrong.",
      "ask": "is wrong",
      "parts": [
       {
-       "t": "The treaty text was initialed in Washington in August 2025.",
+       "t": "The text of their peace treaty was initialed in Washington in August 2025.",
        "flag": false,
        "why": "The date and the place are both right, and so is the word “initialed”."
       },
@@ -833,7 +833,7 @@ ICA.addUnit({
       },
       " ",
       {
-       "t": "TRIPP would link Azerbaijan with Nakhchivan across southern Armenia.",
+       "t": "The planned TRIPP route would link Azerbaijan with Nakhchivan across southern Armenia.",
        "flag": false,
        "why": "The note describes the planned route correctly."
       },
@@ -1914,7 +1914,7 @@ ICA.addUnit({
      "id": "e4u30-l5-x1",
      "after": 2,
      "type": "sort",
-     "q": "Who most needs each thing: the **upstream** state on the Naryn, or the **downstream** states on the Syr Darya?",
+     "q": "Who most needs each thing: the **upstream** state on the Naryn River, or the **downstream** states on the Syr Darya?",
      "buckets": [
       "Upstream",
       "Downstream"
@@ -1946,7 +1946,7 @@ ICA.addUnit({
      "id": "e4u30-l5-x2",
      "after": 2,
      "type": "mcq",
-     "q": "What did Siegfried and Bernauer mainly test in 2007?",
+     "q": "In 1998, Central Asian states made an agreement to exchange water and energy on the Syr Darya. What did Siegfried and Bernauer mainly test when they studied it in 2007?",
      "options": [
       {
        "t": "Whether the agreement of 1998 had been signed by the right ministers",
@@ -2376,7 +2376,7 @@ ICA.addUnit({
      "id": "e4u30-l6-x1",
      "after": 1,
      "type": "mcq",
-     "q": "Why do English news sites write “Javokhir” with *kh*?",
+     "q": "Why do English news sites write the Uzbek name “Javokhir” with *kh*?",
      "options": [
       {
        "t": "Because Uzbek spelling uses *kh* for this sound",
@@ -2444,7 +2444,7 @@ ICA.addUnit({
      "id": "e4u30-l6-x3",
      "after": 4,
      "type": "order",
-     "q": "Put these steps in order, from the earliest to the latest.",
+     "q": "Put these events in order, from the earliest to the latest.",
      "items": [
       {
        "t": "Mesrop Mashtots creates the Armenian alphabet",
@@ -2467,7 +2467,7 @@ ICA.addUnit({
        "why": "Azerbaijan made this choice in 1991, the year of its independence."
       },
       {
-       "t": "Uzbekistan’s president signs a law on four letters",
+       "t": "Uzbekistan’s president signs a law that changes four letters",
        "why": "The president signed the law in October 2026."
       }
      ]
@@ -2476,7 +2476,7 @@ ICA.addUnit({
      "id": "e4u30-l6-x4",
      "after": 4,
      "type": "mcq",
-     "q": "Which reason for the Latin alphabets of the 1920s would surprise most people today?",
+     "q": "In the 1920s, Soviet republics adopted Latin alphabets. Which reason for this would surprise most people today?",
      "options": [
       {
        "t": "Teachers wanted more people to read.",
@@ -2833,7 +2833,7 @@ ICA.addUnit({
      "id": "e4u30-l7-x1",
      "after": 2,
      "type": "match",
-     "q": "Match each note to its box in the brief.",
+     "q": "You are writing a short country brief with headings. Match each note to the heading that it belongs under.",
      "pairs": [
       [
        "Kyrgyz is the state language, and Russian is also official.",
@@ -2843,7 +2843,7 @@ ICA.addUnit({
       [
        "The observers’ final report came out in August 2026.",
        "Power",
-       "Everything about elections goes in the box about power."
+       "Everything about elections goes in the section about power."
       ],
       [
        "Many families receive money from relatives in Russia.",
@@ -4204,7 +4204,7 @@ ICA.addUnit({
    "id": "e4u30-q06",
    "lesson": "e4u30-l1",
    "level": 3,
-   "q": "What do Haugen, Hirsch and Edgar add to the story that “Stalin drew the borders to divide and rule”?",
+   "q": "What do the historians Haugen, Hirsch and Edgar add to the story that “Stalin drew the borders to divide and rule”?",
    "options": [
     {
      "t": "They prove that Moscow had no power over the final result.",
@@ -4804,7 +4804,7 @@ ICA.addUnit({
    "id": "e4u30-q30",
    "lesson": "e4u30-l5",
    "level": 1,
-   "q": "What was exchanged for summer water in Soviet times?",
+   "q": "In Soviet times, Kyrgyzstan stored river water and released it in summer for its neighbors’ fields. What did it get in return?",
    "options": [
     {
      "t": "Fuel sent upstream in winter",
@@ -4904,7 +4904,7 @@ ICA.addUnit({
    "id": "e4u30-q34",
    "lesson": "e4u30-l5",
    "level": 3,
-   "q": "An estimate says 27%, plus or minus 15 points. Which sentence reports it best?",
+   "q": "An estimate says that glaciers lost 27% of their mass, plus or minus 15 points. Which sentence reports it best?",
    "options": [
     {
      "t": "“Exactly 27% has melted.”",
@@ -5104,7 +5104,7 @@ ICA.addUnit({
    "id": "e4u30-q42",
    "lesson": "e4u30-l6",
    "level": 3,
-   "q": "What can the story of Q-pop show about language policy?",
+   "q": "Q-pop, dance pop sung in Kazakh, won many young fans. What can its story show about language policy?",
    "options": [
     {
      "t": "Laws are the only way to bring a language back.",
@@ -5116,7 +5116,7 @@ ICA.addUnit({
     },
     {
      "t": "Pop songs are more important than schools.",
-     "why": "The lesson doesn’t compare them, and schools matter a lot."
+     "why": "This story doesn’t compare songs and schools, and schools matter a lot."
     },
     {
      "t": "A language can also gain status through things people enjoy.",
@@ -5158,7 +5158,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "It is old and should be removed.",
-     "why": "In this lesson, *dated* means that it carries a date."
+     "why": "Here, *dated* means that it carries a date."
     },
     {
      "t": "It says when it was true.",
@@ -5204,7 +5204,7 @@ ICA.addUnit({
    "id": "e4u30-q46",
    "lesson": "e4u30-l7",
    "level": 2,
-   "q": "Which line fits best in Box 6, “A normal day”?",
+   "q": "A country brief has a section called “A normal day”. Which line fits it best?",
    "options": [
     {
      "t": "“On Sundays, families shop for bread and fruit at the bazaar.”",
@@ -5213,11 +5213,11 @@ ICA.addUnit({
     },
     {
      "t": "“The constitution was changed by referendum.”",
-     "why": "A change of the constitution belongs under Power."
+     "why": "A change of the constitution belongs in a section about power."
     },
     {
      "t": "“Exports of gold rose last year.”",
-     "why": "Exports belong under Work and money, and the sentence needs a year."
+     "why": "Exports belong in a section about work and money, and the sentence needs a year."
     },
     {
      "t": "“The people are mysterious.”",
@@ -5279,7 +5279,7 @@ ICA.addUnit({
    "id": "e4u30-q49",
    "lesson": "e4u30-l7",
    "level": 3,
-   "q": "Why does the brief on Kyrgyzstan end with something the writer couldn’t check?",
+   "q": "A short report about Kyrgyzstan ends with something the writer couldn’t check. Why is that a good idea?",
    "options": [
     {
      "t": "It fills the last line of the page.",

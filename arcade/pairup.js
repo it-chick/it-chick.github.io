@@ -33,12 +33,12 @@ var T = COL ? {name: "Collocation Match", pick: "Tap a first word, then its part
     scr: "a barn with nest boxes (the first part of a phrase) and eggs (the second part). The words are buttons on the screen.",
     how: "Tap the first part of a phrase on a nest box, then the egg that completes it (or the egg first). Each egg matches only one nest box on the board.",
     intro: "A collocation is a pair of words that people often use together. Six nest boxes each show the first part, and six eggs each show a second part. <b>Tap a first part, then its partner.</b> The egg flies into its nest and a chick hatches. After each board, a card shows the six phrases with example sentences, and the game waits until you tap <b>Next board</b>.",
-    s: "Not one wrong pair. You know what goes together!", best: "New best! Those phrases are sticking."} :
+    s: "Not one wrong pair. You know what goes together!", best: "New best! You’re remembering those phrases."} :
   EN ? {name: "Pair Up", pick: "Tap a word, then the egg that means the same.", what: "Word", k: "Word ", r: "Meaning ",
     scr: "a barn with nest boxes (words and phrasal verbs) and eggs (words that mean the same). The words are buttons on the screen.",
     how: "Tap a word on a nest box, then the egg that means the same (or the egg first). Each egg matches only one nest box on the board.",
     intro: "Six nest boxes each show a word or a phrasal verb, and six eggs each show a word or phrase that means the same, or nearly the same. <b>Tap a word, then its partner.</b> The egg flies into its nest and a chick hatches. After each board, a card shows the six pairs with example sentences, and the game waits until you tap <b>Next board</b>.",
-    s: "Not one wrong pair. Sharp memory!", best: "New best! Those words are sticking."} :
+    s: "Not one wrong pair. Sharp memory!", best: "New best! You’re remembering those words."} :
   {name: "Pair Up", pick: "Tap a kanji, then its reading.", k: "Kanji ", r: "Reading ",
     scr: "a barn with nest boxes (kanji) and eggs (readings). The kanji and readings are buttons on the screen.",
     s: "Not one wrong pair. Sharp memory!", best: "New best! Those readings are sticking."};

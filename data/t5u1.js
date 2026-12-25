@@ -386,7 +386,7 @@ ICA.addUnit({
     {id:"t5u1-l3-x1", after:1, type:"mcq", q:"What does the “jagged frontier” tell us?", options:[
       {t:"AI is good at easy tasks and bad at hard ones", why:"The edge between what AI can and can’t do doesn’t follow what feels easy or hard to people."},
       {t:"Success on one task doesn’t promise success on a similar one", ok:true, why:"The edge is uneven, so AI can do well on one task and fail on another that looks similar."},
-      {t:"Consultants shouldn’t be allowed to use AI in their work", why:"AI helped the consultants a lot with the tasks inside the edge."},
+      {t:"Consultants shouldn’t be allowed to use AI in their work", why:"In a study of consultants, AI helped a lot with the tasks inside the edge."},
       {t:"There is a fixed list of tasks that AI will never be able to do", why:"The edge moves as the tools change, so there’s no fixed list."}]},
     {id:"t5u1-l3-x2", after:5, type:"match", q:"Match each slip with its kind.", pairs:[
       ["An answer names a book that was never written","Invented fact","The title looks like a real one, but the book doesn’t exist."],
@@ -805,7 +805,7 @@ ICA.addUnit({
       {t:"The tool checked the bakery’s records and found that it opens later now", why:"The story doesn’t say that the tool checked any records."},
       {t:"Perfect pages always contain one hidden mistake", why:"Good pages don’t always contain a mistake. This one has a clear cause."},
       {t:"7:00 is a more typical opening time, and nobody gave the real one", ok:true, why:"The bakery’s real opening time is unusual, so the tool wrote a more likely one."}]},
-    {id:"t5u1-q06", lesson:"t5u1-l1", level:3, q:"GPT-4 decoded 51% of likely sentences and 13% of unlikely ones, with the same code. Which everyday warning follows from this?", options:[
+    {id:"t5u1-q06", lesson:"t5u1-l1", level:3, q:"In a test, GPT-4 had to decode secret messages. It solved 51% when the hidden sentence was a likely one and 13% when it was unlikely, with the same code. Which everyday warning follows from this?", options:[
       {t:"Check unusual names and unusual facts with extra care", ok:true, why:"When the true answer is an unlikely one, the tool may give you a more likely answer that’s wrong."},
       {t:"Never use AI for messages that contain likely sentences", why:"GPT-4 did better with likely sentences, so they aren’t the ones to avoid."},
       {t:"Trust a tool more when its answer surprises you", why:"A surprising answer isn’t more likely to be right."},
@@ -862,7 +862,7 @@ ICA.addUnit({
       {t:"Ask the assistant to repeat the time", why:"The assistant can repeat a mistake and sound just as confident."},
       {t:"Open the link and check the date and the time there", ok:true, why:"You need the time from the source itself, and you need to know that the page is current."},
       {t:"Ignore the answer, because searches are always out of date", why:"Many search results are current. You can look at the page to find out."}]},
-    {id:"t5u1-q17", lesson:"t5u1-l3", level:3, q:"Consultants with AI got the brand question wrong more often. What made it hard for them to notice?", options:[
+    {id:"t5u1-q17", lesson:"t5u1-l3", level:3, q:"In a study, consultants had to say which of a company’s brands could grow best, using a spreadsheet and interview notes. Those with AI were wrong more often. What made that hard to notice?", options:[
       {t:"The spreadsheet looked complete, and the reports read well", ok:true, why:"The missing clue was in the interviews. The reports were well written, so it was easy to miss that the answer was wrong."},
       {t:"They had no information except the AI tool’s answer", why:"The consultants also had the spreadsheet and the interview notes themselves."},
       {t:"The AI tool warned them, but the warning was too long", why:"The study doesn’t report a warning like this."},
@@ -919,12 +919,12 @@ ICA.addUnit({
       {t:"Put the numbers in a spreadsheet, then write the text around them", ok:true, why:"The spreadsheet gives exact numbers, and the librarian can easily check them and use them again."},
       {t:"Search the web for the average number of library visitors", why:"The report is about these 22 events, not about other libraries."},
       {t:"Ask a coworker to guess the total from memory", why:"People are good at judging things, but not at remembering 22 numbers."}]},
-    {id:"t5u1-q28", lesson:"t5u1-l5", level:2, q:"Which task belongs in “use it with care”?", options:[
+    {id:"t5u1-q28", lesson:"t5u1-l5", level:2, q:"For which of these tasks should you use AI, but with care?", options:[
       {t:"Think of names for a new houseplant", why:"A bad name does no harm here, so you don’t need special care."},
       {t:"Choose which employee must leave the company", why:"A person must make this decision and explain it, so don’t use AI here."},
       {t:"Check if your flight is late", why:"The airline’s live page will tell you this, so you don’t need AI here."},
       {t:"Draft a reply to an unhappy parent", ok:true, why:"AI can help with the words, but a person must check the facts, the promises and the tone."}]},
-    {id:"t5u1-q29", lesson:"t5u1-l5", level:3, q:"In the car study, the AI group was just as accurate on four questions and much worse on the fifth. What should a careful user learn from this?", options:[
+    {id:"t5u1-q29", lesson:"t5u1-l5", level:3, q:"In a study, people compared cars. An AI search group was just as accurate as an ordinary search group on four questions and much worse on the fifth. What should a careful user learn from this?", options:[
       {t:"Use AI search only for the first four questions of any project", why:"It doesn’t matter which question comes first or last. The fifth one had a trap in it."},
       {t:"AI search is right about 80% of the time, whatever you ask", why:"The researchers chose these five questions, so four out of five isn’t a general rate."},
       {t:"Good results so far don’t prove the next answer", ok:true, why:"The tool gave no sign that the fifth question was different."},

@@ -993,7 +993,7 @@ ICA.addUnit({
      "id": "b1u5-l2-x1",
      "after": 1,
      "type": "match",
-     "q": "Match each problem with the best first door.",
+     "q": "Match each problem with where to turn first.",
      "pairs": [
       [
        "The passport fell into the harbor.",
@@ -1016,7 +1016,7 @@ ICA.addUnit({
        "Get out and call. You can do everything else later."
       ],
       [
-       "It’s Sunday, and it’s too quiet.",
+       "Sundays are very quiet, and you feel alone.",
        "A club, choir or faith group",
        "If you feel lonely, you need people around you, not an office."
       ]
@@ -1068,7 +1068,7 @@ ICA.addUnit({
      "id": "b1u5-l2-x3",
      "after": 3,
      "type": "mcq",
-     "q": "Unions are very limited in the country where the nurse works. What’s the most useful next step?",
+     "q": "A nurse has a problem at work, in a country where unions are very limited. What’s the most useful next step?",
      "options": [
       {
        "t": "Give up, because nothing else exists",
@@ -1093,7 +1093,7 @@ ICA.addUnit({
      "id": "b1u5-l2-x4",
      "after": 6,
      "type": "mcq",
-     "q": "The online worker wants to ask about a permission that runs out soon, and feels nervous. Which first question on the phone is best?",
+     "q": "Your permission to stay runs out soon, and you nervously call an organization for advice. Which first question is best?",
      "options": [
       {
        "t": "“Here are my name, number and address. What now?”",
@@ -2016,7 +2016,7 @@ ICA.addUnit({
      "id": "b1u5-l4-x4",
      "after": 3,
      "type": "number",
-     "q": "A full 25 years in country B would give a pension of 1,500 units a month. The nurse has 15 years in A and 10 in B. B pays its share by years. How much comes from B?",
+     "q": "A full 25 years of work in country B would give a pension of 1,500 units a month. A nurse worked 15 years in A and 10 in B. B pays only for the years worked there. How much comes from B?",
      "answer": 600,
      "tol": 0,
      "unit": "units",
@@ -2083,7 +2083,7 @@ ICA.addUnit({
      "id": "b1u5-l4-x6",
      "after": 4,
      "type": "spot",
-     "q": "A company sends this ad to people who are leaving. Tap the parts that call for care.",
+     "q": "A company sends this ad to people who are about to leave the country. Tap the parts that call for care.",
      "ask": "calls for care",
      "parts": [
       {
@@ -2441,7 +2441,7 @@ ICA.addUnit({
      "id": "b1u5-l5-x2",
      "after": 3,
      "type": "sort",
-     "q": "Before you go, or afterward? Use the three examples in the lesson.",
+     "q": "Moving abroad: do you do this around or before the move, or only afterward?",
      "buckets": [
       "Around or before the move",
       "Afterward"
@@ -2879,7 +2879,7 @@ ICA.addUnit({
      "id": "b1u5-l6-x3",
      "after": 1,
      "type": "match",
-     "q": "Match each problem with its gate.",
+     "q": "Before you move abroad, check permission, work, money and a way out. Match each problem with the right check.",
      "pairs": [
       [
        "The visa allows tourism, not work.",
@@ -2907,7 +2907,7 @@ ICA.addUnit({
      "id": "b1u5-l6-x4",
      "after": 2,
      "type": "spot",
-     "q": "Read a draft plan for the online worker. Tap the weak points.",
+     "q": "Someone who works online has written a draft plan for moving abroad. Tap the weak points.",
      "ask": "is a weak point",
      "parts": [
       {
@@ -2945,7 +2945,7 @@ ICA.addUnit({
      "id": "b1u5-l6-x5",
      "after": 4,
      "type": "mcq",
-     "q": "A friend reads the plan and asks: “Who’d notice if you didn’t call?” What’s the question for?",
+     "q": "A friend reads someone’s plan to move abroad and asks: “Who’d notice if you didn’t call?” What’s the question for?",
      "options": [
       {
        "t": "To show the person that the whole plan is a bad idea",
@@ -2970,7 +2970,7 @@ ICA.addUnit({
      "id": "b1u5-l6-x6",
      "after": 3,
      "type": "sort",
-     "q": "The nurse is 900 units short. Which ways of closing the gap keep the nurse free to leave a bad job?",
+     "q": "A nurse needs 900 more units of money for a move abroad to a new job. Which ways of closing the gap keep the nurse free to leave a bad job?",
      "buckets": [
       "Keeps freedom",
       "Limits freedom"
@@ -3312,7 +3312,7 @@ ICA.addUnit({
    "id": "b1u5-q11",
    "lesson": "b1u5-l2",
    "level": 3,
-   "q": "“Your cousin’s friend” offers to keep your papers safe and asks for no receipt. What’s the fairest response?",
+   "q": "“Your cousin’s friend” offers to keep your papers safe, with no receipt. What’s the fairest response?",
    "options": [
     {
      "t": "Accept, because family friends don’t cheat",
@@ -3337,7 +3337,7 @@ ICA.addUnit({
    "id": "b1u5-q12",
    "lesson": "b1u5-l2",
    "level": 3,
-   "q": "Why is it better to fill in a help card before a problem starts?",
+   "q": "Why is it better to fill in a help card, a note of who to call, before a problem starts?",
    "options": [
     {
      "t": "Offices close to people who call late",
@@ -3562,7 +3562,7 @@ ICA.addUnit({
    "id": "b1u5-q21",
    "lesson": "b1u5-l4",
    "level": 2,
-   "q": "Tax paid in B: 90. Tax asked in A on the same income: 120. A gives a full credit. What’s still due in A?",
+   "q": "You paid 90 units of tax in country B. Country A asks 120 on the same income and gives a full credit. What’s still due in A?",
    "options": [
     {
      "t": "210 units",
@@ -3590,7 +3590,7 @@ ICA.addUnit({
    "q": "A country asks for 10 years for a pension. A worker has 4 years there and 9 in a country that has an agreement with it. What’s likely?",
    "options": [
     {
-     "t": "The 13 years together can open the door",
+     "t": "Added together, 13 years can be enough",
      "ok": true,
      "why": "Together, 13 years are enough. After that, each country usually pays its own share."
     },
@@ -3612,7 +3612,7 @@ ICA.addUnit({
    "id": "b1u5-q23",
    "lesson": "b1u5-l4",
    "level": 3,
-   "q": "The online worker has a tax certificate from B, and says: “So I’m allowed to work here.” What’s the mistake?",
+   "q": "Someone who works online has a tax certificate from country B, and says: “So I’m allowed to work here.” What’s the mistake?",
    "options": [
     {
      "t": "The certificate should have come from country A, not from B",
@@ -3737,7 +3737,7 @@ ICA.addUnit({
    "id": "b1u5-q28",
    "lesson": "b1u5-l5",
    "level": 2,
-   "q": "Which should usually be closed last?",
+   "q": "You’re moving abroad. Which of these should you usually close last?",
    "options": [
     {
      "t": "The bank account for the final pay",
@@ -3762,7 +3762,7 @@ ICA.addUnit({
    "id": "b1u5-q29",
    "lesson": "b1u5-l5",
    "level": 3,
-   "q": "An airline cancels the flight on the last day of a permission. What’s the wisest action?",
+   "q": "Someone’s permission to stay ends today, and the airline cancels their flight out. What’s the wisest action?",
    "options": [
     {
      "t": "Go home, sleep, and say nothing",
@@ -3787,7 +3787,7 @@ ICA.addUnit({
    "id": "b1u5-q30",
    "lesson": "b1u5-l5",
    "level": 3,
-   "q": "Why is a return often as hard as a first move?",
+   "q": "Why is moving back home often as hard as moving abroad the first time?",
    "options": [
     {
      "t": "People are always unfriendly to those who come back",
@@ -3812,20 +3812,20 @@ ICA.addUnit({
    "id": "b1u5-q31",
    "lesson": "b1u5-l6",
    "level": 1,
-   "q": "What are the four gates of the plan?",
+   "q": "Before you move abroad to work, which four things can stop the whole plan if one is missing?",
    "options": [
     {
      "t": "Passport, suitcase, ticket, hotel",
-     "why": "Some of these things can wait. A gate is something you check before you go."
+     "why": "Some of these can wait. Think about what you must check before you go."
     },
     {
      "t": "Permission, work, money, way out",
      "ok": true,
-     "why": "If one of the four gates is closed, find out what’s missing."
+     "why": "If one of these four is missing, find out what you still need."
     },
     {
      "t": "Language, food, weather and new friends",
-     "why": "These are important for daily life, but they aren’t the gates."
+     "why": "These are important for daily life, but the move doesn’t depend on them first."
     },
     {
      "t": "Family, school, doctor, phone",
@@ -3837,7 +3837,7 @@ ICA.addUnit({
    "id": "b1u5-q32",
    "lesson": "b1u5-l6",
    "level": 1,
-   "q": "What should stand next to every rule in the plan?",
+   "q": "You’re writing a plan for a move abroad. What should stand next to every rule that you note in it?",
    "options": [
     {
      "t": "The name of a friend who agrees",
@@ -3887,7 +3887,7 @@ ICA.addUnit({
    "id": "b1u5-q34",
    "lesson": "b1u5-l6",
    "level": 2,
-   "q": "When should someone give up their flat at home?",
+   "q": "Someone plans to work abroad. When should they give up their flat at home?",
    "options": [
     {
      "t": "As soon as they have the idea",
@@ -3912,7 +3912,7 @@ ICA.addUnit({
    "id": "b1u5-q35",
    "lesson": "b1u5-l6",
    "level": 3,
-   "q": "A plan has a checked job, a fitting permission and enough money. The only contact in B is the employer. What should be added?",
+   "q": "A plan to work in country B has a checked job, a fitting permission and enough money. The only contact in B is the employer. What should be added?",
    "options": [
     {
      "t": "A second job offer",
@@ -3937,7 +3937,7 @@ ICA.addUnit({
    "id": "b1u5-q36",
    "lesson": "b1u5-l6",
    "level": 3,
-   "q": "Two people make the same careful plan. One goes, and one stays. Which statement is fair?",
+   "q": "Two people make the same careful plan to move abroad. One goes, and one stays. Which statement is fair?",
    "options": [
     {
      "t": "Both used the plan well",

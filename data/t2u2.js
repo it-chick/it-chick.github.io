@@ -135,13 +135,13 @@ ICA.addUnit({
       {t:"It reads `alt=\"Our\"`, plus two extra attributes called `market` and `stall`", ok:true, why:"A value without quotes ends at the first space. The other words turn into meaningless attribute names, so a screen reader would announce just “Our”. Putting quotes around the value fixes it."},
       {t:"It reads the whole phrase “Our market stall”, because quotes are optional", why:"You can only leave out the quotes when the value has no spaces. Kenji’s value has spaces, so it gets cut short at the first one."},
       {t:"It refuses to show the image", why:"Browsers repair mistakes instead of refusing to show things. The image still appears, but its alt text is wrong."},
-      {t:"It shows an error message on the page", why:"Browsers never show HTML mistakes as error messages on the page, so they’re easy to miss. The Lab’s Check button or a validator would report this one."}
+      {t:"It shows an error message on the page", why:"Browsers never show HTML mistakes as error messages on the page, so they’re easy to miss. A validator would report this one."}
     ]},
     {id:"t2u2-l1-x3", type:"mcq", q:"Ana’s event page contains `<p>Entry is <strong>free.</p><p>Doors open at 7 pm.</p>`. How will it look?", after:4, options:[
       {t:"“free.” and the whole next paragraph are bold", ok:true, why:"Ana never closed the `<strong>`. The browser closes it at the end of the first paragraph and then opens it again in the next one, so the bold spreads. She can fix it by putting `</strong>` before `</p>`."},
       {t:"Only “free.” is bold; the browser knows where it should stop", why:"The browser doesn’t know what Ana meant, so it follows its repair rules. Those rules carry the open `<strong>` into the next paragraph."},
       {t:"Nothing is bold, because the element is broken", why:"Browsers repair a broken element instead of throwing it away. In this case, the repair makes more text bold, not less."},
-      {t:"The page shows the tags as text", why:"You only see tags as text when they’re written with references like `&lt;` (Lesson 2). Ana’s tags are real ones that are badly nested."}
+      {t:"The page shows the tags as text", why:"You only see tags as text when they’re written with references like `&lt;`. Ana’s tags are real ones that are badly nested."}
     ]},
       {id:"t2u2-l1-x9", type:"explain", q:"Explain what is wrong with `<p>This is <strong>very important</p></strong>`, and why the browser showing something doesn’t mean the HTML is fine.", after:4, hint:"Think of boxes inside boxes. What does a browser do with broken markup?", model:"Elements nest like boxes. An element must close inside the element that contains it, and two boxes can’t half-overlap. Here `<strong>` opens inside the `<p>`, so `</strong>` should come before `</p>`. Browsers never refuse to show a page. The HTML standard gives them repair rules, so they guess and carry on. But the guess may not be what you meant. There is no error message, only odd formatting or broken structure. This is why a checking tool is useful for finding mistakes like this.", points:["States the rule: an element must close inside the element that contains it", "Says `</strong>` should come before `</p>`", "Says browsers repair or guess without showing an error", "Says the guess may not be what was meant (odd formatting or broken structure)"]}
    ],
@@ -1222,7 +1222,7 @@ ICA.addUnit({
     {id:"t2u2-l5-x3", type:"sort", q:"Dmitri is deciding where to use an HTML table. Data table, or not a table?", after:0, buckets:["A data table","Not a table"], items:[
       {t:"Bus times: stops down the side, departure times across the top", b:0, why:"You understand each time by looking at its stop and its column, so the rows and columns mean something."},
       {t:"Comparing three phone plans by price, data and minutes", b:0, why:"You’re comparing the plans by the same three facts, and a table is a good way to show that."},
-      {t:"Putting a photo to the left of a paragraph", b:1, why:"Where the photo goes is a question of layout. Use CSS for that (Unit 3)."},
+      {t:"Putting a photo to the left of a paragraph", b:1, why:"Where the photo goes is a question of layout. Use CSS for that."},
       {t:"A two-column page with a sidebar", b:1, why:"Use CSS for the layout of a page. Layout tables confuse screen readers and don’t adapt to phones."},
       {t:"League results: team, played, won, points", b:0, why:"Every team has a row, and all the rows have the same columns of figures."},
       {t:"A list of volunteers’ names", b:1, why:"The names make only one column, so they’re a list (`<ul>`)."}
@@ -1969,7 +1969,7 @@ ICA.addUnit({
    {id:"t2u2-q49", lesson:"t2u2-l6", level:2, q:"Mei wants to hide a paragraph for a while, without deleting it. Which line does that?", options:[
      {t:"`<!-- <p>Closed in August.</p> -->`", ok:true, why:"A comment hides everything between `<!--` and `-->`, so Mei’s paragraph is “commented out”. She can delete the two markers to bring it back."},
      {t:"`<-- <p>Closed in August.</p> -->`", why:"The `!` is missing, so this isn’t a comment. The `<--` appears as text, and the paragraph still shows."},
-     {t:"`/* <p>Closed in August.</p> */`", why:"Comments look like this in CSS (Unit 3). In HTML, the paragraph still shows, with the symbols around it."},
+     {t:"`/* <p>Closed in August.</p> */`", why:"Comments look like this in CSS. In HTML, the paragraph still shows, with the symbols around it."},
      {t:"`# <p>Closed in August.</p>`", why:"`#` has no special meaning in HTML text, so visitors see it on the page along with the paragraph."}
    ]},
    /* ---- Lesson 3 · A whole page ---- */
@@ -2317,7 +2317,7 @@ ICA.addUnit({
      {t:"It means the same as an error", why:"The two labels mean different things. Only errors break the rules."},
      {t:"The validator couldn’t read the page, so it gave up checking", why:"If the validator couldn’t read the page, it couldn’t list anything. A warning is about one part of your code."}
    ]},
-   {id:"t2u2-q69", lesson:"t2u2-l11", level:1, q:"Why does the quick check in this lesson include pressing the Tab key again and again on a computer?", options:[
+   {id:"t2u2-q69", lesson:"t2u2-l11", level:1, q:"When you check a web page on a computer, why is it useful to press the Tab key again and again?", options:[
      {t:"To check that people who use a keyboard can reach every link and field", ok:true, why:"Many people can’t use a mouse or a touch screen. The Tab key moves from one link or field to the next, so you can check that people can reach them all."},
      {t:"To check the spelling of the page", why:"The Tab key moves between links and fields. It doesn’t check spelling."},
      {t:"To send the page to the validator", why:"The validator only works when you paste in the code or give it an address."},

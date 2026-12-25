@@ -323,7 +323,7 @@ ICA.addUnit({
      "id": "s1u3-l1-x4",
      "after": 5,
      "type": "order",
-     "q": "Put this reader’s steps in the order that the lesson suggests.",
+     "q": "You want to understand a text well. Put the reader’s steps in a sensible order.",
      "items": [
       {
        "t": "Read the title, the headings and the last lines",
@@ -351,7 +351,7 @@ ICA.addUnit({
      "id": "s1u3-l1-x5",
      "after": 5,
      "type": "spot",
-     "q": "Your question is, “Can I borrow a ladder for two weeks?” Tap every part of the leaflet that helps to answer it.",
+     "q": "A tool library lends things, and you have its leaflet. Your question is, “Can I borrow a ladder for two weeks?” Tap every part that helps to answer it.",
      "ask": "helps to answer the question",
      "parts": [
       {
@@ -440,7 +440,7 @@ ICA.addUnit({
       {
        "t": "Saying the rule without the page, and then checking",
        "ok": true,
-       "why": "This is layer 4. The worker sees any gap at once, while there’s still time to fix it."
+       "why": "Saying it without the page shows what the worker knows. Any gap shows up while there’s still time to fix it."
       },
       {
        "t": "Asking a coworker whether the rule is really needed",
@@ -695,7 +695,7 @@ ICA.addUnit({
      "id": "s1u3-l3-x1",
      "after": 0,
      "type": "order",
-     "q": "From an earlier lesson: put these steps for reading a page in order.",
+     "q": "Put these steps for reading a page in order.",
      "items": [
       {
        "t": "Turn a heading into a question",
@@ -748,7 +748,7 @@ ICA.addUnit({
      "id": "s1u3-l3-x3",
      "after": 1,
      "type": "match",
-     "q": "You’ve paused, and you’ve looked away. Match what happens with your next step.",
+     "q": "You’ve paused a video, and you’ve looked away. Match what happens with your next step.",
      "pairs": [
       [
        "You can say the idea in one sentence",
@@ -829,7 +829,7 @@ ICA.addUnit({
      "id": "s1u3-l3-x6",
      "after": 5,
      "type": "sort",
-     "q": "These lines are from the talk about moving boxes. Which would you write down, and which would you only listen to?",
+     "q": "These lines are from a talk about packing and moving boxes. Which would you write down, and which would you only listen to?",
      "buckets": [
       "Write a few words",
       "Listen and let it go"
@@ -1624,7 +1624,7 @@ ICA.addUnit({
      "id": "s1u3-l5-x1",
      "after": 0,
      "type": "match",
-     "q": "From an earlier lesson: which form of notes fits each piece of material?",
+     "q": "Which form of notes fits each piece of material?",
      "pairs": [
       [
        "Two phones, with price, size and battery",
@@ -1717,7 +1717,7 @@ ICA.addUnit({
      "id": "s1u3-l5-x4",
      "after": 4,
      "type": "mcq",
-     "q": "The note says, “Basil: indoors when it’s under 10 °C at night.” Which question is the best test?",
+     "q": "Your note says, “Basil: indoors when it’s under 10 °C at night.” Which question is the best test?",
      "options": [
       {
        "t": "Should basil come indoors when it’s cold?",
@@ -1767,7 +1767,7 @@ ICA.addUnit({
      "id": "s1u3-l5-x6",
      "after": 5,
      "type": "order",
-     "q": "Put these steps in order, from the talk to the second visit.",
+     "q": "You learn from a talk, test yourself later and mark each answer ✓ (right), ~ (half right) or ✗ (wrong). Put the steps in order.",
      "items": [
       {
        "t": "Take short notes during the talk",
@@ -2233,7 +2233,7 @@ ICA.addUnit({
        "why": "With the page open, the learner would copy the right words and never notice the mistakes."
       },
       {
-       "t": "“Finding them is what the last step is for. Fix them, and try again in a few days.”",
+       "t": "“Finding them is why you check. Fix them, and try again in a few days.”",
        "ok": true,
        "why": "Now the learner knows what to work on. Another try in a few days will show whether they still remember it."
       },
@@ -3160,7 +3160,7 @@ ICA.addUnit({
    "id": "s1u3-q18",
    "lesson": "s1u3-l3",
    "level": 3,
-   "q": "Someone plays a podcast at double speed. At the first pause, they can’t say what the idea was. What fits this lesson best?",
+   "q": "Someone plays a podcast at double speed. At the first pause, they can’t say what the idea was. What’s the best next step?",
    "options": [
     {
      "t": "Go back to that part, at a slower speed",
@@ -3335,7 +3335,7 @@ ICA.addUnit({
    "id": "s1u3-q25",
    "lesson": "s1u3-l5",
    "level": 1,
-   "q": "Which notes deserve a question?",
+   "q": "You want to test yourself on your notes. Which notes should you write a question for?",
    "options": [
     {
      "t": "All of them, from the first line to the last",
@@ -3460,7 +3460,7 @@ ICA.addUnit({
    "id": "s1u3-q30",
    "lesson": "s1u3-l5",
    "level": 3,
-   "q": "After one round, someone has 3 ✗, 2 ~ and 5 ✓. What’s a good plan for the next visit?",
+   "q": "Someone tests themselves: 3 answers are wrong (✗), 2 half right (~) and 5 right (✓). What’s a good plan for the next visit?",
    "options": [
     {
      "t": "Wait some days, and begin with the ✗ and ~",
@@ -3485,7 +3485,7 @@ ICA.addUnit({
    "id": "s1u3-q31",
    "lesson": "s1u3-l6",
    "level": 1,
-   "q": "In the five steps, when is the page closed?",
+   "q": "You study a page in five steps: look it over, take notes, write questions, write a short summary, and check it. When is the page closed?",
    "options": [
     {
      "t": "While you check the summary",
@@ -3510,7 +3510,7 @@ ICA.addUnit({
    "id": "s1u3-q32",
    "lesson": "s1u3-l6",
    "level": 1,
-   "q": "What’s the last step?",
+   "q": "You study a page in five steps. First you look it over, take notes and write questions. Then you sum it up from memory in five sentences. What’s the fifth and last step?",
    "options": [
     {
      "t": "Write the five sentences",
@@ -3560,7 +3560,7 @@ ICA.addUnit({
    "id": "s1u3-q34",
    "lesson": "s1u3-l6",
    "level": 2,
-   "q": "Your summary says “always”, but the page says “usually”. What do you do in step 5?",
+   "q": "You check your summary against the page. Your summary says “always”, but the page says “usually”. What do you do?",
    "options": [
     {
      "t": "Change the word",
@@ -3576,7 +3576,7 @@ ICA.addUnit({
      "why": "The idea in the sentence is right, and you only have to fix one word."
     },
     {
-     "t": "Start again from step 1 with a different page",
+     "t": "Start all over again with a different page",
      "why": "You can correct one word in a moment, so you don’t need to start again."
     }
    ]
@@ -3610,7 +3610,7 @@ ICA.addUnit({
    "id": "s1u3-q36",
    "lesson": "s1u3-l6",
    "level": 3,
-   "q": "You have ten pages to read for a new job, and little time. What’s the wisest use of the five steps?",
+   "q": "A study method has five steps: look over, take notes, write questions, summarize and check. You have ten pages to read for a new job, and little time. What’s wisest?",
    "options": [
     {
      "t": "All five for each page, however long it takes",

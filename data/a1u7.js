@@ -173,7 +173,7 @@ ICA.addUnit({
       {t:"A boss, a deadline, and an audience", why:"Each of these can raise the stakes, but they aren’t the three features in the book."},
       {t:"Strangers, a noisy room, and a new language", why:"These make it harder to talk, but the book is about stakes, opinions and emotions."},
       {t:"Long silences, raised voices, and tears", why:"These can show strong emotion, but they aren’t the definition."}]},
-    {id:"a1u7-l1-x2", after:4, type:"match", q:"Match each conversation to the question it is about.", pairs:[
+    {id:"a1u7-l1-x2", after:4, type:"match", q:"The book “Difficult Conversations” describes three conversations inside every hard talk. Match each one to its question.", pairs:[
       ["“What happened?”","Who did what, who meant what, who is to blame?","In this conversation, people talk about events, what they meant and who is to blame."],
       ["Feelings","What emotions are here, on both sides?","The emotions are there even when nobody names them."],
       ["Identity","What does this say about me?","This conversation happens mostly inside your own head."]]},
@@ -183,7 +183,7 @@ ICA.addUnit({
       {t:"“I feel embarrassed and confused.”", b:1, why:"Oluwaseun names two feelings here, embarrassment and confusion."},
       {t:"“Maybe I’m not as good at this job as I thought.”", b:2, why:"Oluwaseun is asking himself who he is and what he’s good at."},
       {t:"“I’m angry, and a bit hurt.”", b:1, why:"Anger and hurt are both feelings."}]},
-    {id:"a1u7-l1-x4", after:7, type:"mcq", q:"Ana dreads her weekly team meeting because of an unresolved argument, but thinks “Talking about it would be worse.” Which of Rose’s three questions fits her situation best?", options:[
+    {id:"a1u7-l1-x4", after:7, type:"mcq", q:"Ana dreads her weekly team meeting because of an old argument, but thinks “Talking about it would be worse.” Which of communication writer Jeremy Rose’s three questions about staying quiet fits best?", options:[
       {t:"Will it have consequences later?", why:"It might have consequences, but the clearest point here is that she already feels dread every week."},
       {t:"Is the emotional cost already too high?", ok:true, why:"Ana already pays for this argument every week. One uncomfortable conversation may cost her less."},
       {t:"Am I missing a chance to learn?", why:"You can say this about most conversations. For Ana, the dread every week matters more."},
@@ -316,8 +316,8 @@ ICA.addUnit({
       ["Avoiding","“Let’s not get into that.”","For now, the speaker meets neither person’s concerns."],
       ["Compromising","“Let’s split the difference.”","Each person gets a part of what they want."],
       ["Collaborating","“Let’s find something that works for both of us.”","The speaker cares a lot about both people’s concerns."]]},
-    {id:"a1u7-l2-x3", after:3, type:"mcq", q:"According to Rose, why is it more useful to treat the styles as choices than as personality types?", options:[
-      {t:"Because the questionnaire is always wrong about people’s real personalities", why:"The lesson doesn’t say this. The result of the questionnaire can show you what you usually do."},
+    {id:"a1u7-l2-x3", after:3, type:"mcq", q:"Why is it more useful to treat conflict styles as choices than as personality types?", options:[
+      {t:"Because the questionnaire is always wrong about people’s real personalities", why:"This isn’t the reason. The result of a questionnaire can show you what you usually do."},
       {t:"Because people switch styles often, depending on the situation", ok:true, why:"Research shows that people change their style from situation to situation, so you can choose yours too."},
       {t:"Because only managers have a style", why:"Everyone has some way of handling conflict, not only managers."},
       {t:"Because collaborating is the only good style", why:"Each of the styles fits some situations."}]},
@@ -332,7 +332,7 @@ ICA.addUnit({
       {t:"It can protect people’s dignity, or face, in some cultures", ok:true, why:"In some places, the group comes first. There, people can protect everyone’s face when they avoid open conflict."},
       {t:"It is only used by shy people", why:"Ting-Toomey’s research is about culture and face, not about shy people."},
       {t:"It always makes conflict worse, because problems are never raised", why:"Ting-Toomey argues that avoiding can have a real social purpose."}]},
-    {id:"a1u7-l2-x6", after:10, type:"order", q:"Put the four steps of collaborating out loud in order.", items:[
+    {id:"a1u7-l2-x6", after:10, type:"order", q:"You want to work out a conflict together, by talking it through. Put the four steps in order.", items:[
       {t:"Say your concern", why:"You start by telling the other person what matters to you."},
       {t:"Ask about their concern", why:"Next, you find out what matters to the other person."},
       {t:"Suggest options", why:"Now you know both concerns, so you can look for answers that meet both."},
@@ -341,7 +341,7 @@ ICA.addUnit({
       {t:"It sounds like her concern is trivial", ok:true, why:"When you say this about someone else’s concern, it can sound as if you think it doesn’t matter."},
       {t:"It is too long and complicated for an argument", why:"The sentence is short. The problem is what it suggests."},
       {t:"It uses the competing style", why:"The third roommate isn’t pushing a goal of their own. The problem is that they dismiss someone else’s."},
-      {t:"It is fine; third people should always end arguments", why:"Rose warns that this phrase can make a conflict worse."}]},
+      {t:"It is fine; third people should always end arguments", why:"No. This phrase can make a conflict worse, because it sounds as if her concern doesn’t matter."}]},
     {id:"a1u7-l2-x8", after:13, type:"sort", q:"Helpful or a mistake?", buckets:["Helpful","Mistake"], items:[
       {t:"Asking why the other person wants something before compromising", b:0, why:"If you understand what someone needs, you may find a better option."},
       {t:"Giving way every time, then complaining to friends", b:1, why:"If you keep giving way while you’re angry, you’ll start to feel resentment."},
@@ -460,7 +460,7 @@ ICA.addUnit({
       {t:"“When you canceled at seven, I felt hurt. Can you tell me what happened?”", ok:true, why:"Ji-woo says what the impact was and then asks about the intent."},
       {t:"“It’s fine, I know you didn’t mean anything by it, so let’s just forget it.”", why:"Even if the friend meant well, Ji-woo is still hurt."},
       {t:"“You always cancel at the last minute.”", why:"“Always” is a judgment, and the sentence doesn’t ask why the friend canceled."}]},
-    {id:"a1u7-l3-x3", after:2, type:"mcq", q:"What does “contribution, not blame” ask?", options:[
+    {id:"a1u7-l3-x3", after:2, type:"mcq", q:"Which question does the idea “contribution, not blame” ask?", options:[
       {t:"Who is most at fault?", why:"If you ask this, you’re looking for someone to blame."},
       {t:"What did each of us do that helped create this?", ok:true, why:"You look at what each person did, so both of you can change something."},
       {t:"How can I avoid all responsibility for what happened?", why:"When you look at contribution, you include your own part."},
@@ -475,7 +475,7 @@ ICA.addUnit({
       {t:"To win the argument with better facts", why:"The authors don’t suggest this, and the other person may stop listening if you only want to win."},
       {t:"To learn their story, share yours and solve the problem", ok:true, why:"With these three purposes, there’s room for both people."},
       {t:"To say everything you feel, whatever happens next", why:"You should share your view, but you also need to listen and solve the problem."}]},
-    {id:"a1u7-l3-x6", after:8, type:"mcq", q:"Nadia is upset with her brother about a family loan. Which plan follows Rose’s advice on time and channel?", options:[
+    {id:"a1u7-l3-x6", after:8, type:"mcq", q:"Nadia is upset with her brother about a family loan. Which plan is the best choice of time and channel?", options:[
       {t:"Send a long message tonight, so he can read it when he wakes up", why:"It’s hard to hear someone’s tone in a text, and a message like this can start a painful exchange."},
       {t:"Raise it at the family dinner, so everyone can give an opinion", why:"At the dinner, her brother may feel trapped and outnumbered."},
       {t:"Ask by text for a call on Sunday afternoon, then talk on the call", ok:true, why:"Nadia uses a short text only to agree on a time. Then they have a real conversation, with enough time for it."},
@@ -583,7 +583,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u7-l4-x1", after:2, type:"mcq", q:"Use Rose’s test: which sentence is a real “I” statement?", options:[
+    {id:"a1u7-l4-x1", after:2, type:"mcq", q:"Which sentence is a real “I” statement?", options:[
       {t:"“I feel you’re trying to embarrass me in front of everyone.”", why:"The other person could answer, “No, I’m not trying to embarrass you.” The sentence is about what’s in their mind."},
       {t:"“I feel like you don’t respect the team.”", why:"The speaker judges the other person’s attitude, and the other person can deny it."},
       {t:"“I was embarrassed when the mistake came up in the meeting.”", ok:true, why:"Nobody can honestly answer, “No, you weren’t embarrassed.”"},
@@ -605,7 +605,7 @@ ICA.addUnit({
       {t:"Contribution mapping, or looking at each person’s part", why:"For this, he would look at what each person did to create the problem."},
       {t:"A gentle start-up", why:"Gottman uses this name for a calm way to raise a concern."},
       {t:"An “I” statement", why:"His thought about her judges her character, so it isn’t an “I” statement."}]},
-    {id:"a1u7-l4-x5", after:6, type:"order", q:"Put the parts of the pattern in order.", items:[
+    {id:"a1u7-l4-x5", after:6, type:"order", q:"Put the parts of this message about the trash in order.", items:[
       {t:"When the trash isn’t taken out on Tuesday night…", why:"You start with the specific behavior."},
       {t:"…the kitchen smells all week…", why:"Next, you say what effect it has."},
       {t:"…and I have people over on Wednesdays.", why:"After that, you say what matters to you."},
@@ -731,7 +731,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u7-l5-x1", after:0, type:"order", q:"Put Rosenberg’s four parts in order.", items:[
+    {id:"a1u7-l5-x1", after:0, type:"order", q:"Put the four parts of Rosenberg’s Nonviolent Communication (NVC) in order.", items:[
       {t:"Observation", why:"First you say what happened."},
       {t:"Feeling", why:"Then you say how you feel."},
       {t:"Need", why:"Next, you explain your feeling: you name the need or the value behind it."},
@@ -878,12 +878,12 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u7-l6-x1", after:1, type:"match", q:"Match each reply to a friend’s request for a ride to the airport at 5 a.m.", pairs:[
+    {id:"a1u7-l6-x1", after:1, type:"match", q:"A friend asks you for a ride to the airport at 5 a.m. Match each reply to its style.", pairs:[
       ["“Five a.m.? Are you crazy?”","Aggressive","This reply attacks the request, and the friend too."],
       ["“Um… I mean… if you can’t find anyone else…”","Passive","The speaker says yes without wanting to and hides the real answer."],
       ["“Sure.” Then arriving 20 minutes late without apology","Passive-aggressive","The speaker says yes, but their actions say no."],
       ["“I can’t do five a.m. I could pay half a taxi, if that helps.”","Assertive","The speaker gives a clear no and also offers real help."]]},
-    {id:"a1u7-l6-x2", after:2, type:"order", q:"Put Ury’s Positive No in order.", items:[
+    {id:"a1u7-l6-x2", after:2, type:"order", q:"Friends invite you on a trip to the coast. Put the parts of your “Positive No” in order.", items:[
       {t:"“I’m saving for a course this year…”", why:"You begin with the Yes! to your own interest."},
       {t:"“…so I won’t join the trip to the coast.”", why:"Next, you say a clear, matter-of-fact No."},
       {t:"“Could we plan a day trip together in the spring instead?”", why:"At the end comes the Yes?, a proposal that the other person might accept."}]},
@@ -897,7 +897,7 @@ ICA.addUnit({
       {t:"“Thanks for asking! I won’t come this time. Have a great hike.”", ok:true, why:"This answer is clear, warm and honest."},
       {t:"“I’d love to, but my aunt might visit, and I have a cold coming, and…”", why:"Ayesha explains too much, and the reasons may not even be true."},
       {t:"Not answer the message", why:"Her friend has to keep waiting, and silence can hurt more than a no."}]},
-    {id:"a1u7-l6-x5", after:6, type:"mcq", q:"After two clear nos, a coworker says, “Please, just this once!” Which reply uses the broken record well?", options:[
+    {id:"a1u7-l6-x5", after:6, type:"mcq", q:"After two clear nos, a coworker says, “Please, just this once!” Which reply uses the “broken record” technique well?", options:[
       {t:"“Fine, okay, I’ll do it.”", why:"With this reply, you give in."},
       {t:"“Why do you always ask me? Ask someone else.”", why:"With this reply, you attack your coworker."},
       {t:"“I know it’s hard. My answer is still no.”", ok:true, why:"You show that you understand, and then you calmly repeat your answer without new excuses."},
@@ -908,7 +908,7 @@ ICA.addUnit({
       {t:"“I don’t check messages after 10 p.m.”", b:0, why:"The speaker describes something that they do themselves."},
       {t:"“You must stop texting me at night.”", b:1, why:"The speaker demands that the other person change."},
       {t:"“I won’t lend the car again until it comes back with a full tank.”", b:0, why:"The speaker is making a choice about their own car."}]},
-    {id:"a1u7-l6-x7", after:8, type:"mcq", q:"Wen tells a colleague from another team, “That might be difficult this month.” The colleague starts planning with Wen in mind. What would help most?", options:[
+    {id:"a1u7-l6-x7", after:8, type:"mcq", q:"Wen tells a colleague from another team, “That might be difficult this month.” The colleague starts planning as if Wen will help. What would help most?", options:[
       {t:"Add a clarity check: “To be clear, I can’t take it on this month.”", ok:true, why:"Wen stays polite, and the colleague can no longer misunderstand the answer."},
       {t:"Say nothing; the colleague should understand", why:"People who expect direct answers may think that Wen said maybe."},
       {t:"Complain to the colleague’s manager that the colleague didn’t listen", why:"Wen could clear this up with one simple sentence instead."},
@@ -1033,11 +1033,11 @@ ICA.addUnit({
       {t:"“I lost your book. I’m sorry. I’ve ordered a new copy.”", b:0, why:"The speaker is specific, takes responsibility and has already done something to repair it."},
       {t:"“I’m sorry, but you started it.”", b:1, why:"After “but,” the speaker blames the other person, and the apology no longer counts."},
       {t:"“I’m sorry you feel that way.”", b:1, why:"The speaker talks about the other person’s feelings and not about what they did."}]},
-    {id:"a1u7-l7-x4", after:3, type:"mcq", q:"What separates an explanation from an excuse?", options:[
+    {id:"a1u7-l7-x4", after:3, type:"mcq", q:"In an apology, what makes explaining what happened different from making an excuse?", options:[
       {t:"An explanation is longer and gives more detail than an excuse does", why:"You can’t tell them apart by their length."},
       {t:"An explanation helps them understand; an excuse shrinks your part", ok:true, why:"An explanation comes after you’ve taken responsibility, and it doesn’t make your part smaller."},
       {t:"An excuse is always a lie", why:"An excuse can be true. The problem is what you use it for."},
-      {t:"There is no difference", why:"The lesson says that there’s an important difference."}]},
+      {t:"There is no difference", why:"There’s an important difference: an excuse makes your own part look smaller."}]},
     {id:"a1u7-l7-x5", after:6, type:"mcq", q:"After apologizing, Tunde says: “I feel awful. I’m the worst friend in the world.” What is the risk?", options:[
       {t:"His friend may have to comfort him instead", ok:true, why:"Tunde is talking about his own guilt now, and no longer about the friend he hurt."},
       {t:"He sounds too formal", why:"It doesn’t matter here whether he sounds formal."},
@@ -1048,7 +1048,7 @@ ICA.addUnit({
       {t:"Integrity mistakes didn’t need an apology", why:"The study found the opposite: integrity mistakes were harder to repair."},
       {t:"Only competence mistakes were studied", why:"The study looked at both. Half the participants read about each type of mistake."},
       {t:"Integrity apologies needed only an expression of regret", why:"People valued the six parts in the same way for both kinds of mistake."}]},
-    {id:"a1u7-l7-x7", after:8, type:"mcq", q:"A customer waited ten minutes while you finished another call. It wasn’t your fault. Which opening fits the advice on small apologies?", options:[
+    {id:"a1u7-l7-x7", after:8, type:"mcq", q:"A customer waited ten minutes while you finished another call. It wasn’t your fault. What’s the best way to start?", options:[
       {t:"“Thanks for waiting. How can I help?”", ok:true, why:"With “thank you,” you show that the customer’s time matters, and you don’t need an apology."},
       {t:"“I’m so, so sorry, I’m terrible at this.”", why:"You’re apologizing too much, and now the conversation is about you."},
       {t:"“You should have called later.”", why:"With this reply, you blame the customer."},
@@ -1308,7 +1308,7 @@ ICA.addUnit({
       {t:"She is using an “I” statement", why:"She starts with “you,” and she’s talking about a different topic."},
       {t:"She is paraphrasing his feedback", why:"She doesn’t check what he said. She changes the topic."},
       {t:"She has accepted the feedback and is offering her own in return", why:"She hasn’t said anything about his topic."}]},
-    {id:"a1u7-l9-x3", after:2, type:"mcq", q:"What is the best next step for Gabriel?", options:[
+    {id:"a1u7-l9-x3", after:2, type:"mcq", q:"Gabriel says the kitchen is often messy. His roommate answers, “You never help with the shopping!” What is Gabriel’s best next step?", options:[
       {t:"Insist on talking only about the kitchen", why:"The problem she raised may be real too. If he ignores it, they keep talking about two different things."},
       {t:"Name both topics and agree on an order", ok:true, why:"Gabriel could say, “Two things: the kitchen and the shopping. Kitchen first, then shopping?”"},
       {t:"Drop the kitchen and talk about shopping", why:"If he does this, nobody talks about his topic anymore."},
@@ -1470,7 +1470,7 @@ ICA.addUnit({
       {t:"A break is longer, and stonewalling only lasts a few minutes", why:"The difference has nothing to do with how long they last."},
       {t:"A break has a time to come back, and you return", ok:true, why:"If you stonewall someone, you shut them out and don’t say that you’ll come back."},
       {t:"Stonewalling is only for couples", why:"People can stonewall each other in any relationship."},
-      {t:"There is no difference", why:"The lesson says that they’re very different."}]},
+      {t:"There is no difference", why:"They’re very different: with a break, you say when you’ll come back."}]},
     {id:"a1u7-l10-x7", after:8, type:"mcq", q:"An argument with a friend in messages has reached 30 angry texts. What does the lesson suggest?", options:[
       {t:"Send one long, careful message that answers every single point they made", why:"If you write even more, there are usually even more misunderstandings."},
       {t:"Stop replying without saying anything", why:"If you go silent without a plan, your friend may feel stonewalled."},
@@ -1571,12 +1571,12 @@ ICA.addUnit({
       {t:"Listen to their side", why:"You ask questions, repeat what you heard in your own words and acknowledge their feelings."},
       {t:"Solve together", why:"You talk about what both of you need and what you could do."},
       {t:"Agree on a next step", why:"At the end, you decide what happens next and when you’ll check."}]},
-    {id:"a1u7-l11-x2", after:2, type:"mcq", q:"Which part of a conversation map should usually be written out word for word?", options:[
+    {id:"a1u7-l11-x2", after:2, type:"mcq", q:"When you prepare for a hard conversation, which part should you usually write out word for word?", options:[
       {t:"The opening sentence", ok:true, why:"The start is the hardest moment, and a prepared sentence helps you through it."},
       {t:"Everything, so nothing is forgotten", why:"If you write a full script, you stop listening."},
       {t:"Nothing; notes make you sound stiff", why:"Short notes are helpful. Usually only a full script makes you sound stiff."},
       {t:"Only the other person’s likely replies", why:"You can make notes about their possible replies, but you can’t write someone else’s part."}]},
-    {id:"a1u7-l11-x3", after:5, type:"match", q:"Match each listening pass to what you check.", pairs:[
+    {id:"a1u7-l11-x3", after:5, type:"match", q:"You record yourself practicing a hard talk and listen three times. Match each listening pass to what you check.", pairs:[
       ["Content","Did I include each step, and was the request clear?","In the first pass, you check what you said."],
       ["Voice","How were my pace, volume and tone?","In the second pass, you check how you said it."],
       ["The other person’s ears","Which sentence would make me defensive?","In the third pass, you listen as if you were the other person."]]},
@@ -1585,7 +1585,7 @@ ICA.addUnit({
       {t:"Choose one change and record again", ok:true, why:"If you change only one thing in each take, you can hear whether it works."},
       {t:"Stop practicing; it will never be perfect", why:"You don’t practice to be perfect. You practice to get better."},
       {t:"Write a full script to avoid all five", why:"A script brings new problems, because you sound stiff and stop listening."}]},
-    {id:"a1u7-l11-x5", after:7, type:"mcq", q:"Jordan says: “But sales only send me the figures on Thursday afternoon.” Which reply uses the “And Stance”?", options:[
+    {id:"a1u7-l11-x5", after:7, type:"mcq", q:"You ask Jordan for a report. Jordan says, “But sales only send me the figures on Thursday afternoon.” Which reply uses the “And Stance”?", options:[
       {t:"“That’s not my problem; you need to sort out sales yourself.”", why:"The speaker doesn’t take Jordan’s point seriously."},
       {t:"“Okay, then forget it.”", why:"The speaker gives up their own concern."},
       {t:"“So sales is the delay. That makes sense, and the report still has to go out.”", ok:true, why:"The speaker accepts Jordan’s point and also keeps their own concern."},
@@ -1785,12 +1785,12 @@ ICA.addUnit({
      {t:"The Feelings conversation", why:"People may not talk about their feelings, but this conversation is about the emotions of both sides."},
      {t:"The Identity conversation", ok:true, why:"You ask yourself what the situation says about you, and this mostly happens in your own head."},
      {t:"The small-talk conversation before the real one starts", why:"Small talk isn’t one of the three conversations in the model."}]},
-   {id:"a1u7-q02", lesson:"a1u7-l1", level:2, q:"Before talking to his manager about a missed promotion, Arjun thinks: “Maybe I’m just not good enough for this company.” Which conversation is this?", options:[
+   {id:"a1u7-q02", lesson:"a1u7-l1", level:2, q:"Before talking to his manager about a missed promotion, Arjun thinks: “Maybe I’m just not good enough for this company.” Which of the three conversations in a hard talk is this?", options:[
      {t:"What happened?", why:"Arjun’s thought isn’t about what happened or who did what."},
      {t:"Feelings", why:"There may be feelings behind it, but Arjun’s thought is about who he is."},
      {t:"Identity", ok:true, why:"Arjun doubts his own skills and his worth."},
      {t:"None; it’s a fact", why:"Arjun is worried about this, but it isn’t a fact."}]},
-   {id:"a1u7-q03", lesson:"a1u7-l1", level:2, q:"Fatima tells two coworkers, over lunch every day, that a third coworker takes credit for her work. She never speaks to that coworker. What does Rose call this?", options:[
+   {id:"a1u7-q03", lesson:"a1u7-l1", level:2, q:"Fatima tells two coworkers, over lunch every day, that a third coworker takes credit for her work. She never speaks to that coworker. What is this an example of?", options:[
      {t:"A form of avoidance", ok:true, why:"Fatima talks to everyone except the person involved, so nothing changes."},
      {t:"Collaborating", why:"If Fatima were collaborating, she would talk to the person involved."},
      {t:"A preparation card", why:"You write a card like this to prepare for a conversation that you’re really going to have."},
@@ -1800,7 +1800,7 @@ ICA.addUnit({
      {t:"Ignore it; it will probably stop", why:"If someone doesn’t stop after a clear “stop,” Grace shouldn’t ignore it."},
      {t:"Keep a record and get support from HR or someone she trusts", ok:true, why:"This may be harassment, so Grace should get support first."},
      {t:"Ask a group of coworkers to come with her and confront him together", why:"If they surprise him, the situation can get worse, and Grace still isn’t protected."}]},
-   {id:"a1u7-q05", lesson:"a1u7-l1", level:1, q:"Which is one of Rose’s three questions before you decide to stay quiet?", options:[
+   {id:"a1u7-q05", lesson:"a1u7-l1", level:1, q:"Communication writer Jeremy Rose suggests three questions to ask before you decide to stay quiet. Which is one of them?", options:[
      {t:"Is the other person a good listener?", why:"Rose doesn’t ask this as one of the three questions."},
      {t:"Will it have consequences later?", ok:true, why:"If you ignore a problem now, it may grow or harm a result that matters to you."},
      {t:"Who is more senior?", why:"It can matter who has more power, but this isn’t one of Rose’s questions."},
@@ -1812,7 +1812,7 @@ ICA.addUnit({
      {t:"She is not skilled at conversation and should practice more first", why:"Skilled speakers feel nervous too."}]},
 
    /* ---- Lesson 2 ---- */
-   {id:"a1u7-q07", lesson:"a1u7-l2", level:1, q:"Which style is high on both assertiveness and cooperativeness?", options:[
+   {id:"a1u7-q07", lesson:"a1u7-l2", level:1, q:"Which conflict style is high on both assertiveness and cooperativeness?", options:[
      {t:"Compromising", why:"Compromising is in the middle on both of them."},
      {t:"Competing", why:"Competing is high on assertiveness but low on cooperativeness."},
      {t:"Collaborating", ok:true, why:"With this style, you try to meet both people’s concerns fully."},
@@ -1827,13 +1827,13 @@ ICA.addUnit({
      {t:"Compromising, or simply accommodating", ok:true, why:"The question is small, and there isn’t much time."},
      {t:"Competing, with a formal vote at the next monthly meeting", why:"The volunteers need the sign in 20 minutes, so a vote next month doesn’t help."},
      {t:"Avoiding, so the sign stays unpainted", why:"If they avoid the question, the sign won’t be ready for the opening."}]},
-   {id:"a1u7-q10", lesson:"a1u7-l2", level:3, q:"Jun works with a team in which problems are usually raised privately, through a trusted senior colleague. A new manager says this is “just avoiding”. Based on the lesson, what is a fair view?", options:[
+   {id:"a1u7-q10", lesson:"a1u7-l2", level:3, q:"Jun works with a team in which problems are usually raised privately, through a trusted senior colleague. A new manager says this is “just avoiding”. What is a fair view?", options:[
      {t:"The manager is right; any indirect approach is just avoidance in disguise", why:"Ting-Toomey argues that indirect ways can protect everyone’s dignity."},
      {t:"It may protect face, and the manager can learn how the team works", ok:true, why:"It can be respectful to raise a problem indirectly."},
      {t:"The team should start shouting at meetings", why:"You don’t have to shout to be direct."},
      {t:"Jun should stop raising problems at all", why:"The team does raise problems. The question is only how they do it."}]},
-   {id:"a1u7-q11", lesson:"a1u7-l2", level:1, q:"According to Rose, why do people who try to collaborate often switch to compromise?", options:[
-     {t:"Compromise is always better", why:"Rose points out that a compromise is often the lazy choice."},
+   {id:"a1u7-q11", lesson:"a1u7-l2", level:1, q:"Why do people who try to collaborate often switch to compromise?", options:[
+     {t:"Compromise is always better", why:"No. With a compromise, each person usually gets only part of what they want."},
      {t:"Collaborating takes time, and a full solution may not exist", ok:true, why:"It’s hard to find a solution that gives both sides everything, and sometimes there isn’t one."},
      {t:"Collaborating is not allowed at work", why:"People may collaborate at work, but it costs a lot."},
      {t:"People forget what collaborating means once a meeting gets long", why:"People don’t forget what it means. Think about how hard it is to do."}]},
@@ -1849,7 +1849,7 @@ ICA.addUnit({
      {t:"“He was 25 minutes late on Monday and Thursday.”", ok:true, why:"You could check these times."},
      {t:"“He does it on purpose to annoy me.”", why:"The speaker is guessing why he does it."},
      {t:"“He’s the worst person on the team, and everyone knows it.”", why:"The speaker is judging him as a person."}]},
-   {id:"a1u7-q14", lesson:"a1u7-l3", level:2, q:"Bao’s sister forgot his birthday. Bao feels hurt and thinks, “She doesn’t care about me.” What does the lesson suggest?", options:[
+   {id:"a1u7-q14", lesson:"a1u7-l3", level:2, q:"Bao’s sister forgot his birthday. Bao feels hurt and thinks, “She doesn’t care about me.” What is the best thing to do?", options:[
      {t:"Tell her she doesn’t care", why:"Bao is only guessing what she thinks, so he shouldn’t say it like a fact."},
      {t:"Say the impact (“I felt hurt”) and ask what happened", ok:true, why:"Bao knows how he feels, but he can only guess why she forgot."},
      {t:"Say nothing; feelings don’t matter", why:"Feelings are part of the conversation too, so Bao shouldn’t hide them."},
@@ -1859,7 +1859,7 @@ ICA.addUnit({
      {t:"“I need quiet to concentrate on long reports.”", ok:true, why:"This explains why Rania wants an office. A quiet room or headphones could help too."},
      {t:"“Others on my team already have their own offices.”", why:"Rania compares herself with others here but doesn’t say what she needs."},
      {t:"“I deserve it.”", why:"This is a claim. Rania doesn’t explain what she needs."}]},
-   {id:"a1u7-q16", lesson:"a1u7-l3", level:3, q:"Callum wants to talk to his business partner about money. Which plan follows the lesson best?", options:[
+   {id:"a1u7-q16", lesson:"a1u7-l3", level:3, q:"Callum wants to talk to his business partner about money. Which plan is best?", options:[
      {t:"Raise it in front of their two employees, so there are witnesses to what is said", why:"If other people are there without warning, the partner can feel trapped."},
      {t:"Send a detailed email with all his concerns at midnight", why:"It’s hard to hear someone’s tone in an email, and midnight is a bad time."},
      {t:"Ask for an hour on Thursday morning in the office, then talk face to face", ok:true, why:"Callum plans a time, makes sure it’s long enough and talks face to face."},
@@ -1883,7 +1883,7 @@ ICA.addUnit({
      {t:"“You have a bad attitude.”", why:"This is a judgment. You can’t see an “attitude” with a camera."}]},
    {id:"a1u7-q20", lesson:"a1u7-l4", level:2, q:"Mona says: “I feel that you’re being unfair.” Why is this not a real “I” statement?", options:[
      {t:"It doesn’t start with “I”, so it can’t be an “I” statement", why:"The sentence does start with “I,” so that isn’t the problem."},
-     {t:"It judges their fairness, which they can deny", ok:true, why:"Rose’s test is whether the other person can say, “No, I’m not.” Here they can, so it isn’t a real “I” statement."},
+     {t:"It judges the other person, who can deny it", ok:true, why:"A good test is whether the other person can say, “No, I’m not.” Here they can, so it isn’t a real “I” statement."},
      {t:"It is too short", why:"The length of the sentence isn’t the problem."},
      {t:"It contains a feeling, and feelings don’t belong at work", why:"The sentence doesn’t really name a feeling. Look at what comes after “I feel that.”"}]},
    {id:"a1u7-q21", lesson:"a1u7-l4", level:2, q:"Which version is a gentle start-up, in Gottman’s sense?", options:[
@@ -1950,7 +1950,7 @@ ICA.addUnit({
      {t:"“Okay…” then doing the task slowly and badly", ok:true, why:"The person says yes, but their actions say no."},
      {t:"“How dare you ask me that?”", why:"This is aggressive, because it attacks the person who asked."},
      {t:"“I guess I could, if I really have to, I suppose.”", why:"This is passive, because the person says yes without really wanting to."}]},
-   {id:"a1u7-q33", lesson:"a1u7-l6", level:2, q:"Davi’s friend keeps asking him to invest in her business. Davi has said no twice. She asks again: “Just think about it!” Which reply fits the lesson?", options:[
+   {id:"a1u7-q33", lesson:"a1u7-l6", level:2, q:"Davi’s friend keeps asking him to invest in her business. Davi has said no twice. She asks again: “Just think about it!” Which reply is best?", options:[
      {t:"“I’ve thought about it. I know it matters to you. My answer is still no.”", ok:true, why:"Davi shows that he understands, and then he calmly repeats his answer without new excuses."},
      {t:"“Fine, I’ll think about it.” (He won’t.)", why:"Davi’s friend would start to hope, but he has already decided."},
      {t:"“Your business idea is bad anyway.”", why:"With this reply, Davi attacks her."},
@@ -1992,7 +1992,7 @@ ICA.addUnit({
      {t:"“I understand. I’m here when you want to talk.”", ok:true, why:"His friend decides whether and when she forgives him."},
      {t:"“Well, you’ve told other people’s secrets too, you know.”", why:"Ahmed changes the topic and blames her."},
      {t:"“I’m the worst friend ever.”", why:"Now they’d be talking about how guilty Ahmed feels."}]},
-   {id:"a1u7-q41", lesson:"a1u7-l7", level:2, q:"In the study, how did apologies for integrity mistakes compare with apologies for competence mistakes?", options:[
+   {id:"a1u7-q41", lesson:"a1u7-l7", level:2, q:"In Lewicki’s 2016 study of apologies, how did apologies for integrity mistakes compare with those for competence mistakes?", options:[
      {t:"They were accepted less", ok:true, why:"When you’ve broken someone’s trust, it’s harder to repair it with words."},
      {t:"They were accepted more", why:"The study found the opposite."},
      {t:"They needed different parts", why:"People valued the six parts in the same way for both."},
@@ -2019,7 +2019,7 @@ ICA.addUnit({
      {t:"“In the team meeting, you checked messages while Rui presented, and he stopped twice to ask if he should go on.”", why:"The impact is there: he stopped twice to ask if he should go on."},
      {t:"“On Monday, you replied to every customer within an hour, and two wrote to thank us.”", why:"The situation, the behavior and the impact are all there."},
      {t:"“At the launch, you greeted every guest at the door, and many stayed longer.”", why:"This has all three parts of SBI."}]},
-   {id:"a1u7-q46", lesson:"a1u7-l8", level:3, q:"Oksana needs to give a coaching point to a colleague about mistakes in a client report. Which plan fits the lesson best?", options:[
+   {id:"a1u7-q46", lesson:"a1u7-l8", level:3, q:"Oksana needs to give a coaching point to a colleague about mistakes in a client report. Which plan is best?", options:[
      {t:"Mention it in the next team meeting, so everyone can learn from it", why:"If you coach someone on a problem, you should do it in private."},
      {t:"Save it for the yearly review", why:"Feedback is most useful soon after something happens."},
      {t:"Ask for ten minutes today, give one SBI point, then a question", ok:true, why:"Oksana talks to her colleague soon and in private. Her point is specific, and her question starts a conversation."},
@@ -2051,24 +2051,24 @@ ICA.addUnit({
      {t:"“Two things: the stove and the birthday. Stove first, then the birthday?”", ok:true, why:"Ravi names both topics and suggests an order."},
      {t:"“Fine, forget the stove, then. Let’s talk about your mother’s birthday instead.”", why:"The stove is a safety issue, and nobody would talk about it anymore."},
      {t:"“You always do this.”", why:"This is criticism, and it makes the conflict worse."}]},
-   {id:"a1u7-q52", lesson:"a1u7-l9", level:3, q:"After hearing that his report was “disappointing”, Mehmet feels like a failure and wants to reply at once. What does the lesson suggest?", options:[
+   {id:"a1u7-q52", lesson:"a1u7-l9", level:3, q:"After hearing that his report was “disappointing”, Mehmet feels like a failure and wants to reply at once. What is the best thing to do?", options:[
      {t:"Reply at once, so the issue is closed and he can stop thinking about it", why:"Mehmet feels like a failure at the moment. If he replies now, it often goes badly."},
      {t:"Thank the person, ask for time, and separate the report from himself", ok:true, why:"The feedback is about one report, not about his worth, and some time will help him see that."},
      {t:"Accept that he is bad at his job", why:"Mehmet would turn one piece of feedback into a judgment of himself."},
      {t:"Complain about the giver to colleagues", why:"If he only complains to others, he’s avoiding the conversation, and he doesn’t learn anything from it."}]},
-   {id:"a1u7-q53", lesson:"a1u7-l9", level:2, q:"Which reply disagrees with part of the feedback using an “and”?", options:[
+   {id:"a1u7-q53", lesson:"a1u7-l9", level:2, q:"Your manager says your emails to customers are too short. Which reply accepts this point and also adds your own?", options:[
      {t:"“Yes, but you don’t know our customers the way I do after five years here.”", why:"“But” takes back the “yes” at the beginning."},
      {t:"“You’re wrong.”", why:"This rejects all of the feedback."},
      {t:"“I see the emails are short, and customers like fast replies. Could I add a greeting?”", ok:true, why:"The speaker keeps both views and suggests something new."},
      {t:"“Okay, whatever you say.”", why:"This is passive, and you don’t find out what the speaker really thinks."}]},
-   {id:"a1u7-q54", lesson:"a1u7-l9", level:1, q:"Which question for feedback will probably get the most useful answer?", options:[
+   {id:"a1u7-q54", lesson:"a1u7-l9", level:1, q:"You want feedback from a colleague. Which question will probably get you the most useful answer?", options:[
      {t:"“Any thoughts?”", why:"This is too open, so people often answer, “No, all good.”"},
      {t:"“What’s one thing I could do differently in the next client call?”", ok:true, why:"The question is small and specific, so it’s easy to answer."},
      {t:"“I was great, right?”", why:"This question asks people to agree with you."},
      {t:"“Please tell me honestly everything that’s wrong with me. I can take it.”", why:"This is too broad, and it’s about you as a person."}]},
 
    /* ---- Lesson 10 ---- */
-   {id:"a1u7-q55", lesson:"a1u7-l10", level:1, q:"Which phrase usually lowers the heat?", options:[
+   {id:"a1u7-q55", lesson:"a1u7-l10", level:1, q:"Which phrase usually helps to calm a tense talk?", options:[
      {t:"“Calm down.”", why:"The speaker judges the other person’s feeling."},
      {t:"“You’re overreacting a little, don’t you think?”", why:"The speaker doesn’t take the feeling seriously."},
      {t:"“I can see this is really frustrating.”", ok:true, why:"The speaker shows that they understand the feeling."},
@@ -2078,7 +2078,7 @@ ICA.addUnit({
      {t:"Leave the room without a word", why:"If Tamar leaves without a word, she’s stonewalling."},
      {t:"Call a break, say when she will come back, and come back", ok:true, why:"During the break, her body can calm down, and her brother knows when they’ll talk again."},
      {t:"Send him a long text instead", why:"Conflicts tend to get worse in text messages."}]},
-   {id:"a1u7-q57", lesson:"a1u7-l10", level:2, q:"A passenger shouts at a gate agent about a canceled flight. Which reply acknowledges without agreeing that the airline was wrong?", options:[
+   {id:"a1u7-q57", lesson:"a1u7-l10", level:2, q:"A passenger shouts at a gate agent about a canceled flight. Which reply acknowledges the problem without agreeing that the airline was wrong?", options:[
      {t:"“It’s not my fault, I just work here.”", why:"The agent starts by defending themselves."},
      {t:"“You’re right, this airline is a joke.”", why:"The agent agrees and blames the airline."},
      {t:"“Your flight was canceled and you’ll miss your meeting. Let me find a seat.”", ok:true, why:"The agent says what happened and offers to help."},
@@ -2093,16 +2093,16 @@ ICA.addUnit({
      {t:"Move away, get help, and follow the store’s safety rules", ok:true, why:"Lin’s safety comes first, and stores have rules for situations like this."},
      {t:"Give the refund quietly and say nothing to anyone afterward", why:"Her manager needs to know about this, and Lin’s safety matters."},
      {t:"Call a 20-minute break", why:"A break helps in a heated argument, but this is a threat."}]},
-   {id:"a1u7-q60", lesson:"a1u7-l10", level:2, q:"A family chat about a vacation is filling up with angry messages. Which move fits the lesson?", options:[
+   {id:"a1u7-q60", lesson:"a1u7-l10", level:2, q:"A family chat about a vacation is filling up with angry messages. Which move is best?", options:[
      {t:"Reply to every message in detail", why:"More messages usually make people angrier."},
      {t:"Suggest a video call on Saturday and stop posting until then", ok:true, why:"People can hear each other’s tone on a call, and until then no more messages pile up."},
      {t:"Leave the group without a word", why:"The others may feel that they’re being stonewalled."},
      {t:"Post the messages on social media so others can judge who is right", why:"The conflict gets worse if other people read the messages."}]},
 
    /* ---- Lesson 11 ---- */
-   {id:"a1u7-q61", lesson:"a1u7-l11", level:1, q:"What is the last step of the conversation map?", options:[
+   {id:"a1u7-q61", lesson:"a1u7-l11", level:1, q:"When you plan a hard conversation from start to end, what is the last step?", options:[
      {t:"Open from the third story", why:"You do this in the first step."},
-     {t:"Listen to their side", why:"This step is in the middle of the map."},
+     {t:"Listen to their side", why:"This step is in the middle of the conversation."},
      {t:"Agree on a next step", ok:true, why:"You finish by saying what happens next and when you’ll check."},
      {t:"Say what happened", why:"You do this in the second step."}]},
    {id:"a1u7-q62", lesson:"a1u7-l11", level:2, q:"Yuki writes her whole conversation word for word and plans to read it. What is the main risk?", options:[
@@ -2120,7 +2120,7 @@ ICA.addUnit({
      {t:"One change, such as a third-story opening, then review again", ok:true, why:"If he changes one thing in each take, he can hear what works."},
      {t:"Nothing; the real conversation will be different anyway", why:"It still helps to practice, especially the opening."},
      {t:"Writing a full script", why:"A script brings new problems of its own."}]},
-   {id:"a1u7-q65", lesson:"a1u7-l11", level:2, q:"During the conversation, the other person says, “Well, it’s not my fault, the system is slow.” Which plan line from the map fits?", options:[
+   {id:"a1u7-q65", lesson:"a1u7-l11", level:2, q:"You’re preparing for a hard talk. The other person may say, “Well, it’s not my fault, the system is slow.” Which line should go in your plan?", options:[
      {t:"“If pushback: ‘The system is slow, and the report still has to go out. What could we try?’”", ok:true, why:"With “and,” both points stay, and the question leads to options."},
      {t:"“If pushback: repeat the facts louder.”", why:"If you say the facts more loudly, people only get angrier."},
      {t:"“If pushback: end the talk.”", why:"It’s normal for people to push back, so plan what you’ll say then."},

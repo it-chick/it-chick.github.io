@@ -148,7 +148,7 @@ ICA.addUnit({
       {t:"Keep the idea and add concrete examples, such as a nurse on site", ok:true, why:"An example like the nurse shows what “wellbeing” means at this school."},
       {t:"Make the sentence longer and more formal", why:"A longer or more formal sentence doesn’t tell readers anything new."}
     ]},
-    {id:"w1u3-l1-x6", after:6, type:"match", q:"Match each piled-up phrase to the single word that replaces it best.", pairs:[
+    {id:"w1u3-l1-x6", after:6, type:"match", q:"Match each long phrase to the single word that replaces it best.", pairs:[
       ["said in a quiet, secret voice","whispered","When people whisper, they speak very quietly, often so that others can’t hear."],
       ["very, very big","enormous","*Enormous* means extremely big, so you don’t need “very.”"],
       ["ate quickly and greedily","gulped","If you gulp food or drink, you swallow it fast and in large amounts."],
@@ -1254,7 +1254,7 @@ ICA.addUnit({
      {t:"Many disabled people find it vague or patronizing", ok:true, why:"Plain, respectful words are usually better than soft, vague ones."},
      {t:"It is a medical term that only doctors and nurses should use", why:"“Differently abled” isn’t a medical term."}
    ]},
-   {id:"w1u3-q35", lesson:"w1u3-l5", level:2, q:"You compare your first and final café reviews. Which note shows the most learning?", options:[
+   {id:"w1u3-q35", lesson:"w1u3-l5", level:2, q:"You wrote a review of a café and later rewrote it. Which note about the two versions shows the most learning?", options:[
      {t:"“My second one is better, because it is longer and uses more interesting words.”", why:"Longer texts and fancy words aren’t always better, and the note doesn’t name a real change."},
      {t:"“I replaced ‘the food was nice’ with the dish, its price and what made it good.”", ok:true, why:"The note names the change and shows what made it better."},
      {t:"“My second one is longer.”", why:"A longer review isn’t always a better one."},

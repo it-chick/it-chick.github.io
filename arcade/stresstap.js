@@ -27,7 +27,7 @@ var CORE = (function(){
   var STAGES = [null,
     {name: "TWO SYLLABLES", pats: ["nv", "two", "cmp", "odd"], text: "Most short nouns are strong on the 1st syllable, and most short verbs on the 2nd. Watch out: some words break the rule!"},
     {name: "ENDINGS", pats: ["tion", "ic", "ical", "cian", "end"], text: "Endings point to the stress: inforMAtion, fanTAStic. Some endings take the stress themselves: engiNEER. Words from stage 1 come back too."},
-    {name: "LONG WORDS", pats: ["ity", "ian", "ogy", "fam"], text: "-ity, -ogy, -graphy: the stress is on the 3rd syllable from the end: phoTOGraphy. In word families, the stress can jump. Earlier words come back too."}];
+    {name: "LONG WORDS", pats: ["ity", "ian", "ogy", "fam"], text: "-ity, -ogy, -graphy: the stress is on the 3rd syllable from the end: phoTOGraphy. In word families, the stress can move. Earlier words come back too."}];
   var PER_STAGE = 6;
   /* the rule: how many syllables from the end the stress falls for each ending */
   var FROM_END = {tion: 2, sion: 2, ic: 2, cian: 2, cial: 2, tial: 2, ical: 3, ity: 3, ian: 3, logy: 3, graphy: 3, grapher: 3, cracy: 3, meter: 3, ee: 1, eer: 1, ese: 1, ique: 1, oo: 1, oon: 1};
@@ -684,7 +684,7 @@ function panelTitle(){
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2] + stageHint()) + '</p>' +
     '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
-    '<p class="intro">Every English word with two or more syllables has <b>one main strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops from crate to crate. <b>Tap the strong one</b>: a ' + srB('re', 'cord', 0) + ' or to ' + srB('re', 'cord', 1) + '? Tap first, then hear the word. After each answer the game waits for you: <b>Hear again</b> plays the word again (or press R), and <b>Next</b> (or Space) goes on. Three stages teach the patterns, and each new stage brings back words from the earlier ones: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
+    '<p class="intro">Every English word with two or more syllables has <b>one main strong syllable</b>. A word comes up as a row of crates, one per syllable. You hear a few beats first, then the chick hops from crate to crate. <b>Tap the strong one</b>: a ' + srB('re', 'cord', 0) + ' or to ' + srB('re', 'cord', 1) + '? Tap first, then hear the word. After each answer the game waits for you: <b>Hear again</b> plays the word again (or press R), and <b>Next</b> (or Space) goes on. Three stages teach the patterns, and each new stage brings back words from the earlier ones: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
     '<div class="rg-opts">' + voiceOpt("optvoice") + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
 }

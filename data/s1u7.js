@@ -602,7 +602,7 @@ ICA.addUnit({
      "id": "s1u7-l1-x1",
      "after": 1,
      "type": "match",
-     "q": "Match each answer with the question that it belongs to.",
+     "q": "Someone is thinking about a wish to learn something. Match each answer with the question that it belongs to.",
      "pairs": [
       [
        "“The choir sings it in June.”",
@@ -694,7 +694,7 @@ ICA.addUnit({
      "id": "s1u7-l1-x4",
      "after": 2,
      "type": "order",
-     "q": "A person’s wish is “learn to cook for my daughter, who can’t eat wheat”. Put the pieces in a sensible order, starting with the first piece.",
+     "q": "A person wants to learn to cook for their daughter, who can’t eat wheat. Put these small steps in a sensible order.",
      "items": [
       {
        "t": "Read three food labels, and find out if there’s wheat in them",
@@ -737,7 +737,7 @@ ICA.addUnit({
       {
        "t": "Which kitchen to picture while reading the rules",
        "b": 0,
-       "why": "The learner can choose any kitchen as their own thread, and it costs nothing."
+       "why": "The learner can picture any kitchen they like, and it costs nothing."
       },
       {
        "t": "What the official exam covers",
@@ -1156,7 +1156,7 @@ ICA.addUnit({
      "id": "s1u7-l2-x2",
      "after": 2,
      "type": "match",
-     "q": "Match each test question with something that would answer it.",
+     "q": "You’re checking whether a book or course is good for you. Match each question with something that would answer it.",
      "pairs": [
       [
        "Who made it?",
@@ -1683,7 +1683,7 @@ ICA.addUnit({
      "id": "s1u7-l3-x2",
      "after": 1,
      "type": "order",
-     "q": "Put the planning work in the order that this lesson recommends.",
+     "q": "You’re planning your own course. Put the planning steps in a sensible order.",
      "items": [
       {
        "t": "Write what you’ll be able to do at the end",
@@ -1707,7 +1707,7 @@ ICA.addUnit({
      "id": "s1u7-l3-x3",
      "after": 2,
      "type": "spot",
-     "q": "Someone is learning to massage a parent’s stiff hands, and writes this. Tap the parts that make it a **checkable** finish line.",
+     "q": "Someone is learning to massage a parent’s stiff hands, and writes a goal. Tap the parts that make the goal **checkable**.",
      "ask": "make it checkable",
      "parts": [
       {
@@ -2237,7 +2237,7 @@ ICA.addUnit({
      "id": "s1u7-l4-x5",
      "after": 4,
      "type": "mcq",
-     "q": "Which answer is closest to what the studies from 2022 found about asking for help?",
+     "q": "Which answer is closest to what studies from 2022 found about asking for help?",
      "options": [
       {
        "t": "People enjoy helping with everything, however large or frequent",
@@ -2647,7 +2647,7 @@ ICA.addUnit({
      "id": "s1u7-l5-x2",
      "after": 1,
      "type": "mcq",
-     "q": "Which sentence reports the math study fairly?",
+     "q": "A study gave high school students AI help in math. With an ordinary chatbot, practice went better but later results were worse. A tutor version mostly avoided the harm. Which sentence reports this fairly?",
      "options": [
       {
        "t": "AI makes adults worse at everything that they study",
@@ -2672,7 +2672,7 @@ ICA.addUnit({
      "id": "s1u7-l5-x3",
      "after": 2,
      "type": "order",
-     "q": "You’re learning to write a complaint letter. Put the round in order.",
+     "q": "You’re learning to write a complaint letter with a little help. Put the steps in order.",
      "items": [
       {
        "t": "Write the letter yourself, on paper",
@@ -2733,7 +2733,7 @@ ICA.addUnit({
      "id": "s1u7-l5-x5",
      "after": 4,
      "type": "match",
-     "q": "Match each job with a way to do it without AI.",
+     "q": "Match each kind of help with a way to get it without AI.",
      "pairs": [
       [
        "Get a hint",
@@ -3141,7 +3141,7 @@ ICA.addUnit({
      "id": "s1u7-l6-x2",
      "after": 3,
      "type": "match",
-     "q": "Match each miss with the work that fits it.",
+     "q": "Match each mistake on a practice test with the work that fits it.",
      "pairs": [
       [
        "“I wrote about the causes, but they’d asked for the effects.”",
@@ -3229,7 +3229,7 @@ ICA.addUnit({
      "id": "s1u7-l6-x5",
      "after": 4,
      "type": "sort",
-     "q": "What does this lesson say about each statement?",
+     "q": "Is each sentence about exams fair to say, or does it say too much?",
      "buckets": [
       "Fair to say",
       "Says too much"
@@ -3617,27 +3617,27 @@ ICA.addUnit({
      "id": "s1u7-l7-x1",
      "after": 0,
      "type": "match",
-     "q": "From earlier lessons: match each tool with the question that it answers.",
+     "q": "Match each study tool with the question that it answers.",
      "pairs": [
       [
        "Parking list",
        "Where do the other wishes go?",
-       "The parking list keeps the other wishes for later (Lesson 1)."
+       "The parking list keeps the other wishes for later."
       ],
       [
        "Finish line",
        "What will I be able to do?",
-       "When you make your own course, you write the finish line first (Lesson 3)."
+       "When you make your own course, you write the finish line first."
       ],
       [
        "Alone, together, alone",
        "How do we use a meeting well?",
-       "A good meeting has these three parts (Lesson 4)."
+       "A good meeting has these three parts."
       ],
       [
        "First practice test",
        "What should I study next?",
-       "The questions that you miss show you what to study (Lesson 6)."
+       "The questions that you miss show you what to study."
       ]
      ]
     },
@@ -3645,7 +3645,7 @@ ICA.addUnit({
      "id": "s1u7-l7-x2",
      "after": 2,
      "type": "number",
-     "q": "The model month has nine sessions of 20 minutes and two of 5 minutes. How many **minutes** is that altogether?",
+     "q": "A month’s study plan has nine sessions of 20 minutes and two of 5 minutes. How many **minutes** is that altogether?",
      "answer": 190,
      "tol": 0.5,
      "unit": "minutes",
@@ -3744,7 +3744,7 @@ ICA.addUnit({
      "id": "s1u7-l7-x5",
      "after": 5,
      "type": "mcq",
-     "q": "A gardener was ill for the whole second week of a plan. What’s the first step in week 3?",
+     "q": "A gardener was ill for the whole second week of a study plan. What’s the first step in week 3?",
      "options": [
       {
        "t": "Do the sessions of week 2 and week 3 together",
@@ -3855,7 +3855,7 @@ ICA.addUnit({
    "id": "s1u7-q01",
    "lesson": "s1u7-l1",
    "level": 1,
-   "q": "What is a parking list for?",
+   "q": "When you choose what to learn, what is a “parking list” for?",
    "options": [
     {
      "t": "Planning each day of the month in detail",
@@ -3905,11 +3905,11 @@ ICA.addUnit({
    "id": "s1u7-q03",
    "lesson": "s1u7-l1",
    "level": 2,
-   "q": "Which first piece best fits the wish “learn first aid”?",
+   "q": "Which first step best fits the wish “learn first aid”?",
    "options": [
     {
      "t": "Read a long medical textbook from beginning to end",
-     "why": "This is a huge piece, and reading alone doesn’t show what your hands can do."
+     "why": "This is a huge step, and reading alone doesn’t show what your hands can do."
     },
     {
      "t": "Take one official beginners’ class and practice its steps",
@@ -3930,7 +3930,7 @@ ICA.addUnit({
    "id": "s1u7-q04",
    "lesson": "s1u7-l1",
    "level": 2,
-   "q": "A person parks “learn to drive”. Which note would help it come back at a good time?",
+   "q": "A person puts “learn to drive” on a list for later. Which note would help it come back at a good time?",
    "options": [
     {
      "t": "“One day, when I’m a different kind of person”",
@@ -3938,7 +3938,7 @@ ICA.addUnit({
     },
     {
      "t": "“As soon as possible, together with everything else on this list”",
-     "why": "With this note, the wish isn’t really parked."
+     "why": "With this note, the wish isn’t really waiting for later."
     },
     {
      "t": "“Not important”",
@@ -3980,7 +3980,7 @@ ICA.addUnit({
    "id": "s1u7-q06",
    "lesson": "s1u7-l1",
    "level": 3,
-   "q": "A father has a citizenship test in eight weeks, and he’d also like to learn chess with his son. Chess takes one relaxed game on Sundays. What would this lesson say?",
+   "q": "A father has a citizenship test in eight weeks, and he’d also like to learn chess with his son. Chess takes one relaxed game on Sundays. What’s the best advice?",
    "options": [
     {
      "t": "He must stop playing, since only one thing is ever allowed",
@@ -3996,7 +3996,7 @@ ICA.addUnit({
      "why": "If he takes both seriously, two hard things compete for his energy."
     },
     {
-     "t": "He should park the test, because time with his son matters more",
+     "t": "He should put off the test, because time with his son matters more",
      "why": "The test has a date. With one game on Sundays, he can keep both."
     }
    ]
@@ -4030,7 +4030,7 @@ ICA.addUnit({
    "id": "s1u7-q08",
    "lesson": "s1u7-l2",
    "level": 1,
-   "q": "Which two questions matter most for *learning* when you test a source?",
+   "q": "You’re choosing a book or course. Which two questions matter most for *learning*?",
    "options": [
     {
      "t": "Is it popular, and is it new?",
@@ -4055,7 +4055,7 @@ ICA.addUnit({
    "id": "s1u7-q09",
    "lesson": "s1u7-l2",
    "level": 2,
-   "q": "A baker wants to learn accounting for a small shop. Where does this lesson suggest looking first?",
+   "q": "A baker wants to learn accounting for a small shop. Where’s the best place to look first?",
    "options": [
     {
      "t": "At the most expensive course, to be safe",
@@ -4116,7 +4116,7 @@ ICA.addUnit({
      "why": "You still don’t know what you’d get for your money."
     },
     {
-     "t": "One sign isn’t proof: do the trial, and ask the six questions",
+     "t": "One sign isn’t proof: do the trial, and ask your questions",
      "ok": true,
      "why": "You use the information that the offer gives you, and you don’t let the sale make you hurry."
     },
@@ -4155,7 +4155,7 @@ ICA.addUnit({
    "id": "s1u7-q13",
    "lesson": "s1u7-l3",
    "level": 1,
-   "q": "What does a finish line say?",
+   "q": "In a learning plan, what does a “finish line” say?",
    "options": [
     {
      "t": "Which book to buy first",
@@ -4180,7 +4180,7 @@ ICA.addUnit({
    "id": "s1u7-q14",
    "lesson": "s1u7-l3",
    "level": 1,
-   "q": "In what order does this lesson plan a course?",
+   "q": "What’s a sensible order for planning your own course?",
    "options": [
     {
      "t": "Materials, steps, checks, finish line",
@@ -4305,11 +4305,11 @@ ICA.addUnit({
    "id": "s1u7-q19",
    "lesson": "s1u7-l4",
    "level": 1,
-   "q": "What’s the pattern for a good study meeting in this lesson?",
+   "q": "What’s the pattern for a good study meeting?",
    "options": [
     {
      "t": "Together, alone, together",
-     "why": "The meeting would start without the first silent part."
+     "why": "It’s better if everybody first tries to remember alone, in silence."
     },
     {
      "t": "Together from the beginning to the end",
@@ -4430,7 +4430,7 @@ ICA.addUnit({
    "id": "s1u7-q24",
    "lesson": "s1u7-l4",
    "level": 3,
-   "q": "In the memory studies, separate lists put together beat the group’s list. What does this **not** show?",
+   "q": "In memory studies, lists that people made alone, then put together, beat a group’s shared list. What does this **not** show?",
    "options": [
     {
      "t": "That group remembering can break your own train of thought",
@@ -4455,7 +4455,7 @@ ICA.addUnit({
    "id": "s1u7-q25",
    "lesson": "s1u7-l5",
    "level": 1,
-   "q": "What’s the order of the four-step round?",
+   "q": "You’re learning with help from a friend or a tool. Which order of steps is best?",
    "options": [
     {
      "t": "Ask, copy, check, forget",
@@ -4480,11 +4480,11 @@ ICA.addUnit({
    "id": "s1u7-q26",
    "lesson": "s1u7-l5",
    "level": 1,
-   "q": "In the math study, what happened with the version that was built to protect learning?",
+   "q": "In a study of high school math, practice with an ordinary chatbot led to worse results later. What happened with a second version that was built to protect learning?",
    "options": [
     {
      "t": "The students refused to use it",
-     "why": "The lesson doesn’t say that anyone refused to use it."
+     "why": "The students did use it when they practiced."
     },
     {
      "t": "It mostly avoided the harm",
@@ -4530,11 +4530,11 @@ ICA.addUnit({
    "id": "s1u7-q28",
    "lesson": "s1u7-l5",
    "level": 2,
-   "q": "Someone has no internet at home. How can they do step 2, “ask small”?",
+   "q": "Someone has no internet at home. How can they get a small hint while they study?",
    "options": [
     {
      "t": "They can’t, so they should skip learning until they have a connection",
-     "why": "All four steps also work on paper."
+     "why": "Small hints and checks also work on paper."
     },
     {
      "t": "They uncover one line of a solved example",
@@ -4630,7 +4630,7 @@ ICA.addUnit({
    "id": "s1u7-q32",
    "lesson": "s1u7-l6",
    "level": 1,
-   "q": "Which is one of the three jobs of a practice test?",
+   "q": "Which is one of the jobs of a practice test?",
    "options": [
     {
      "t": "It promises a good result",
@@ -4755,7 +4755,7 @@ ICA.addUnit({
    "id": "s1u7-q37",
    "lesson": "s1u7-l7",
    "level": 1,
-   "q": "What goes into the month first?",
+   "q": "You’re planning a month of study. What goes on the calendar first?",
    "options": [
     {
      "t": "The study sessions",
@@ -4780,7 +4780,7 @@ ICA.addUnit({
    "id": "s1u7-q38",
    "lesson": "s1u7-l7",
    "level": 1,
-   "q": "Why is there a check at the end of week 1?",
+   "q": "In a month’s study plan, why is there a check at the end of week 1?",
    "options": [
     {
      "t": "To decide whether you’re good enough to continue",
@@ -4805,7 +4805,7 @@ ICA.addUnit({
    "id": "s1u7-q39",
    "lesson": "s1u7-l7",
    "level": 2,
-   "q": "Which one is a good tiny version for “learn to play the ukulele”?",
+   "q": "On a hard day, you can do a tiny version of your practice. Which one is good for “learn to play the ukulele”?",
    "options": [
     {
      "t": "Practice the full song at double speed",
@@ -4830,7 +4830,7 @@ ICA.addUnit({
    "id": "s1u7-q40",
    "lesson": "s1u7-l7",
    "level": 2,
-   "q": "You already know that week 2 is full of night shifts. What do you put there?",
+   "q": "You’re planning a month of study, and week 2 is full of night shifts. What do you put in that week?",
    "options": [
     {
      "t": "The same sessions as in the other weeks, to stay fair to the plan",

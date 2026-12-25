@@ -120,7 +120,7 @@ ICA.addUnit({
       {id:"w1u15-l1-x2", after:8, type:"match", q:"Match each thing you notice with the rubric part it belongs to.", pairs:[
         ["The ask is in the last sentence of a long email","Reader and purpose","Readers should find the ask where they look first, and that’s not the end of a long email."],
         ["One paragraph covers the hours and the rules","Structure and flow","A paragraph should have one job, and this one has two."],
-        ["A 46-word sentence with three nouns made from verbs","Sentences","Long, heavy sentences belong to part 3 of the rubric."],
+        ["A 46-word sentence with three nouns made from verbs","Sentences","The sentence is too long, and the nouns hide the actions. So the problem is the sentence itself."],
         ["“Kindly be advised” and “at this point in time”","Words and tone","These are stock phrases, so the problem is the choice of words."],
         ["A how-to written as one long paragraph","Form for the genre","People follow instructions step by step, so a how-to needs numbered steps."],
         ["The date says Tuesday, May 14, but May 14 is a Thursday","Accuracy and finish","The date is a key fact, and it’s wrong, so this is an accuracy problem."]]},
@@ -135,14 +135,14 @@ ICA.addUnit({
         {t:"Accuracy and finish, 1: something must be wrong", why:"The recipe has all the facts, and nothing in it is wrong."},
         {t:"Words and tone, 2: some words are vague", why:"Fatou’s words are fine. The problem is how the recipe is laid out."},
         {t:"Reader and purpose, 3, because all the facts are there", why:"The facts are all there, but the recipe is still hard to use. The problem is its form."}]},
-      {id:"w1u15-l1-x5", after:11, type:"mcq", q:"Two pieces both score 14 out of 18. Piece A has one part at 1. Piece B has no part at 1. Which is closer to ready for a portfolio?", options:[
+      {id:"w1u15-l1-x5", after:11, type:"mcq", q:"Two pieces both score 14 out of 18 on a six-part rubric. Piece A has one part at 1. Piece B has no part at 1. Which is closer to ready for a portfolio?", options:[
         {t:"Piece A, because it probably has more parts at 3", why:"Even if Piece A has more 3s, a reader would still notice the part that’s at 1."},
         {t:"They are equal, because the totals are equal", why:"In this rubric, you look at the level of each part instead of the total."},
         {t:"Neither, because 14 out of 18 is too low", why:"The rubric has no pass mark. You use the levels to see what to fix."},
         {t:"Piece B, because no part is at 1", ok:true, why:"Readers would notice a part that’s at 1, so Piece A needs to fix that first."}]},
       {id:"w1u15-l1-x6", after:11, type:"mcq", q:"After revising, Bilal’s readability grade drops from 11 to 7. What can he say?", options:[
         {t:"The piece is now clearer in every way", why:"The formula can’t see the order, the tone, the facts or the genre, so Bilal can’t say “in every way.”"},
-        {t:"His sentences or words got shorter: evidence for part 3", ok:true, why:"The formula counts only the length of sentences and words, so it’s evidence for this one part."},
+        {t:"His sentences or words got shorter, but that’s all it shows", ok:true, why:"The formula counts only the length of sentences and words, so the lower grade can’t tell him anything else."},
         {t:"He should raise the grade again, so it sounds expert", why:"Writing doesn’t get better just because the grade is higher."},
         {t:"Nothing at all, because the number is useless", why:"The number does tell Bilal something about the length of his sentences and words."}]},
       {id:"w1u15-l1-x7", after:11, type:"spot", q:"Mi-rae wrote notes on her own story. Tap the parts that are **feelings, not evidence**.", ask:"is a feeling, not evidence", parts:[
@@ -265,7 +265,7 @@ ICA.addUnit({
         {t:"The Unit 9 summary of an article", b:0, why:"A summary has a practical use: people learn what the article says."},
         {t:"The Unit 12 essay about a small true moment", b:1, why:"A personal essay is creative nonfiction."}]},
       {id:"w1u15-l2-x3", after:3, type:"mcq", q:"Which set of three is the most balanced portfolio?", options:[
-        {t:"Three emails from Unit 7", why:"Three emails would show the same skill three times."},
+        {t:"Three emails to coworkers", why:"Three emails would show the same skill three times."},
         {t:"The three pieces with the highest rubric scores, whatever their kind", why:"Strong pieces help, but these may all be of the same kind, and there may be little left to improve."},
         {t:"A poem, a story and a personal essay", why:"All three pieces are creative, so this set needs a practical one too."},
         {t:"A guide, a story, and the review you most want to improve", ok:true, why:"The guide is practical, the story is creative, and the review is a free choice."}]},
@@ -399,9 +399,9 @@ ICA.addUnit({
         {t:"Both at the same time, in one reading", why:"It’s easier to check your work if you make one kind of change at a time."},
         {t:"Neither; she should start a new guide", why:"The guide already has the facts, so Kalani can revise it and doesn’t need a new one."},
         {t:"The order of the steps", ok:true, why:"Moving the steps is a big change, so it comes before the proofreading."}]},
-      {id:"w1u15-l3-x3", after:1, type:"mcq", q:"In Arash’s revision, which change did most for **reader and purpose**?", options:[
+      {id:"w1u15-l3-x3", after:1, type:"mcq", q:"Arash revises an email that asks his boss, Ms. Reyes, to buy a standing desk converter. Which change did most for **reader and purpose**?", options:[
         {t:"Putting the ask and the price in the first sentence", ok:true, why:"Ms. Reyes now knows at once what she’s asked to decide."},
-        {t:"Leaving out his doctor", why:"Arash left out his doctor to protect his privacy."},
+        {t:"Cutting what his doctor said", why:"Arash cut that to protect his privacy."},
         {t:"Writing the price as a number", why:"Writing the price as a number helps with accuracy."},
         {t:"Changing “I was wondering if it might be possible” to “Could the team”", why:"The new wording is more direct, and that helps with words and tone."}]},
       {id:"w1u15-l3-x9", after:3, type:"order", q:"Chiara’s plan for her club’s web page has three changes. Put them in the order she should make them.", items:[
@@ -504,11 +504,11 @@ ICA.addUnit({
         {t:"Turn the lesson into a question for the reader", why:"Even as a question, the paragraph would still point at the moral."},
         {t:"Try cutting the last paragraph; the scene already shows it", ok:true, why:"The girl gives away her last coin, so readers feel the kindness without being told about it."},
         {t:"Move the lesson to the first line, so readers know it early", why:"Readers would know the ending before the story starts."}]},
-      {id:"w1u15-l7-x2", after:2, type:"mcq", q:"In the revised cup poem, what does the line “the chip turned to the wall” do?", options:[
+      {id:"w1u15-l7-x2", after:2, type:"mcq", q:"A poem about a grandmother’s cup drops the words “sad and nostalgic.” It now says: “the chip turned to the wall / the way she always kept it.” What does this new detail do?", options:[
         {t:"It explains the speaker’s feelings in plain words", why:"The line doesn’t name any feeling."},
-        {t:"It adds a rhyme to the end of the poem", why:"“Wall” doesn’t rhyme with the other lines."},
+        {t:"It adds a rhyme to the end of the poem", why:"Nothing here is made to rhyme with “wall.” The detail is there for what it shows."},
         {t:"It shows the grandmother’s habit, so readers feel the loss", ok:true, why:"Before, the poem said “sad and nostalgic.” Now readers feel the loss because of one exact detail."},
-        {t:"It tells the reader how old the cup is", why:"The revised poem doesn’t give the cup’s age."}]},
+        {t:"It tells the reader how old the cup is", why:"A chip may suggest that the cup has been used a lot, but it doesn’t tell the reader the cup’s age."}]},
       {id:"w1u15-l3-x6", after:5, type:"mcq", q:"Grace has revised her poem six times. Today she changed “gray” to “silver” and then back to “gray.” What does this most likely mean?", options:[
         {t:"The poem needs a new subject", why:"Grace is only changing one word, so the subject doesn’t seem to be the problem."},
         {t:"The changes are now making it different, not better: time to stop", ok:true, why:"If you’re only swapping one good word for another, that’s a sign that the piece is ready."},
@@ -887,7 +887,7 @@ ICA.addUnit({
         {t:"The new piece is better, because it says more", why:"The extra words may be better details, or they may be padding."},
         {t:"The new piece is worse, because shorter is always better", why:"A shorter piece isn’t always better."},
         {t:"She broke the rules of the task", why:"Both pieces are inside the limit of 150 to 250 words."}]},
-      {id:"w1u15-l6-x4", after:3, type:"mcq", q:"Why show both pieces to someone **without** saying which is newer?", options:[
+      {id:"w1u15-l6-x4", after:3, type:"mcq", q:"Why show a reader your old and new versions of a piece **without** saying which is newer?", options:[
         {t:"So the reader can find the typos faster", why:"The reader is comparing the two pieces, not looking for typos."},
         {t:"So the reader has to read both twice", why:"The reader can choose after reading each piece once."},
         {t:"So their choice isn’t affected by knowing which is newer", ok:true, why:"If readers know which piece is newer, they may expect it to be better."},
@@ -975,7 +975,7 @@ ICA.addUnit({
     {id:"w1u15-q11", lesson:"w1u15-l2", level:3, q:"Which portfolio set is best for a reader who runs a volunteer newsletter?", options:[
       {t:"Three poems", why:"Poems may not show the skills that this reader needs for a newsletter."},
       {t:"A summary, a short essay and a page for a community event", ok:true, why:"The reader sees practical writing for a newsletter and also one creative piece."},
-      {t:"Every piece from Units 1 to 14, so the reader can see everything", why:"Curation means that you choose for the reader, so don’t send everything."},
+      {t:"Every piece you have ever written, so the reader can see everything", why:"Curation means that you choose for the reader, so don’t send everything."},
       {t:"Your three longest pieces", why:"Long pieces don’t show more skill than short ones."}]},
     {id:"w1u15-q12", lesson:"w1u15-l2", level:2, q:"Your reverse outline of a piece has four lines, and none of them mentions the ask. What does that suggest?", options:[
       {t:"The ask is missing or hidden", ok:true, why:"If no paragraph has the job of asking, the reader may not find the ask."},
@@ -1117,11 +1117,11 @@ ICA.addUnit({
       {t:"Structure was at 2 before, and it is at 3 now.", why:"The note gives the levels, but it doesn’t say what changed or why."},
       {t:"I spent a whole evening on the structure of this one.", why:"The note only says how long the work took. We don’t learn what changed or why."},
       {t:"I gave the opening hours their own line (structure), because visitors look for them first.", ok:true, why:"The note names the change and the rubric part, and the reason is about the readers."}]},
-    {id:"w1u15-q40", lesson:"w1u15-l7", level:2, q:"Why listen to the Before and Portfolio versions of a poem one after the other?", options:[
+    {id:"w1u15-q40", lesson:"w1u15-l7", level:2, q:"Why listen to the old version and the new version of your revised poem one after the other?", options:[
       {t:"To check that the new version still sounds like you", ok:true, why:"After revising, the poem should still have the writer’s own voice."},
       {t:"To count the syllables in each line and make sure every line has the same number", why:"You’re not counting syllables here, and in free verse the lines don’t need to be equally long."},
       {t:"To find the typos faster", why:"Proofreading is a separate step."},
-      {t:"Because the lab can’t show poems on the screen", why:"The lab can show any text, poems too."}]},
+      {t:"Because people can’t read poems on a screen", why:"People can read poems on a screen too. Listening is for checking the voice."}]},
     {id:"w1u15-q41", lesson:"w1u15-l7", level:1, q:"For a story, essay or poem, what does the **reader and purpose** part of the rubric ask?", options:[
       {t:"Whether the ask or the main request is in the first line, where readers look first", why:"An ask in the first line fits emails and requests, but not most creative pieces."},
       {t:"What the reader should see, feel or understand at the end", ok:true, why:"Creative pieces have a purpose too. It’s about what the reader sees, feels or understands."},

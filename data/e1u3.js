@@ -131,7 +131,7 @@ ICA.addUnit({
       {t:"One possible solution would be for the market association to keep a shared cash point open at the entrance.", why:"This is the solution. “Would” shows that it’s a proposal and hasn’t happened yet."},
       {t:"This would cost little to run, although stores would still need to keep some change for cash payments.", why:"This is the evaluation. It weighs a benefit (“cost little”) against a limitation (“although…”)."}
     ]},
-    {id:"e1u3-l1-x7", type:"mcq", q:"Which is the strongest thesis for an essay that asks: “Compare the use of public libraries in two cities you know” (Ana chose two towns she calls Riverton and Hillside)?", options:[
+    {id:"e1u3-l1-x7", type:"mcq", q:"An essay asks: “Compare the use of public libraries in two cities you know.” Ana chose two towns she calls Riverton and Hillside. Which is the strongest thesis?", options:[
       {t:"Libraries in both cities are well used, but Riverton’s longer evening hours draw more working adults than Hillside’s, which suggests that opening times matter as much as book collections.", ok:true, why:"This thesis names the comparison, gives a specific difference and says what the difference shows. “Suggests” is a fair hedge."},
       {t:"This essay will compare libraries in Riverton and Hillside.", why:"This sentence announces a topic but doesn’t claim anything. Readers still don’t know what the comparison will show."},
       {t:"Libraries are important places in every city in the world.", why:"This sentence is too general, and almost nobody would disagree with it. It also doesn’t compare the two cities."},
@@ -517,7 +517,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e1u3-l4-x1", type:"order", q:"Put these sentences into the order of the CARS model.", items:[
+    {id:"e1u3-l4-x1", type:"order", q:"Put these sentences from a research introduction in order, following the CARS model.", items:[
       {t:"Urban heat is a serious health risk in many fast-growing cities.", why:"This sentence belongs to Move 1. It says that the topic matters, and that establishes the territory."},
       {t:"Previous studies have measured temperatures in city centers and parks.", why:"This sentence is still part of Move 1, because it reviews what earlier research has done."},
       {t:"However, little is known about temperatures inside informal housing.", why:"This sentence is Move 2. “However, little is known” shows that there’s a gap."},
@@ -1191,7 +1191,7 @@ ICA.addUnit({
      {t:"Lecturers can’t read numbers", why:"Lecturers can read numbers. The problem is the order of the day and the month."}]},
    /* ---- Lesson 5 ---- */
    {id:"e1u3-q37", lesson:"e1u3-l5", level:1, q:"What is the main difference between editing and proofreading?", options:[
-     {t:"Editing improves the writing; proofreading is the final surface check", ok:true, why:"When you edit, you improve paragraphs and sentences. When you proofread, you do a last check for surface errors such as spelling. This lesson and Research Skills both use the words this way."},
+     {t:"Editing improves the writing; proofreading is the final surface check", ok:true, why:"When you edit, you improve paragraphs and sentences. When you proofread, you do a last check for surface errors such as spelling."},
      {t:"They are the same thing", why:"They’re two different tasks, and it’s best to do them in the right order."},
      {t:"Proofreading comes first, and editing is done after it at the very end", why:"Proofreading should be the last step, because editing can bring in new surface errors."},
      {t:"Editing is only for spelling", why:"You check the spelling when you proofread. Editing is about more than that."}]},

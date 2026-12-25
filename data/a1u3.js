@@ -116,7 +116,7 @@ ICA.addUnit({
       {t:"a long “ffff”", b:1, why:"“f” is voiceless. The air passes your lips without a buzz."},
       {t:"humming “mmmm”", b:0, why:"Humming is voiced. The sound comes out through your nose."},
       {t:"a long “shhhh”", b:1, why:"“sh” is voiceless, like “s.” Only air comes out, and you feel no buzz."}]},
-    {id:"a1u3-l1-x5", after:5, type:"mcq", q:"Tomás holds his nose and says “Good morning.” His voice sounds very different. Which part of the system did he change?", options:[
+    {id:"a1u3-l1-x5", after:5, type:"mcq", q:"Tomás holds his nose and says “Good morning.” His voice sounds very different. Which part of the voice system did he change?", options:[
       {t:"The power", why:"Tomás breathes as he did before. The change is in the spaces that the sound passes through."},
       {t:"The source", why:"His vocal folds vibrate as they did before. Holding the nose doesn’t change them."},
       {t:"The filter", ok:true, why:"When Tomás closes his nose, he changes the resonance spaces, and so the color of his voice changes."},
@@ -516,7 +516,7 @@ ICA.addUnit({
     {id:"a1u3-l4-x5", after:1, type:"mcq", q:"The Lombard effect describes what?", options:[
       {t:"We raise our voices in noise, without deciding to", ok:true, why:"People do this in noise without thinking about it. Researchers have also found that their pitch gets higher and their pronunciation clearer."},
       {t:"Listeners hear low voices better than high ones", why:"The Lombard effect is about how people speak, not about which voices listeners hear better."},
-      {t:"Microphones make the voice sound deeper up close", why:"When a microphone makes a close voice sound deeper, it’s called the proximity effect. You’ll meet it in lesson 10."},
+      {t:"Microphones make the voice sound deeper up close", why:"When a microphone makes a close voice sound deeper, it’s called the proximity effect."},
       {t:"Voices get quieter at the end of sentences", why:"When a voice gets quieter at the end of a sentence, it’s trailing off. That’s a habit, not the Lombard effect."}]},
     {id:"a1u3-l4-x6", after:8, type:"spot", q:"A store announcement faded at the ends of sentences. Tap the parts that carry the **key information** a listener most needs to hear clearly.", ask:"key information", parts:[
       {t:"Attention, shoppers.", flag:false, why:"The opening gets the shoppers’ attention, but they don’t learn anything new from it."},
@@ -633,7 +633,7 @@ ICA.addUnit({
       {t:"Habitual pitch is your usual level; range is how far you move up and down", ok:true, why:"One is the level you usually speak at. The other is how far you go above and below it."},
       {t:"Habitual pitch describes men’s voices, and range describes women’s voices, which move more", why:"Everyone has a usual level and a range."},
       {t:"They both mean how loud you are", why:"Loudness is called volume. Pitch is how high or low your voice sounds."},
-      {t:"Range is how fast you speak", why:"The speed of your speech is called pace. You’ll learn about it in lesson 6."}]},
+      {t:"Range is how fast you speak", why:"The speed of your speech is called pace, not range."}]},
     {id:"a1u3-l5-x2", after:0, type:"mcq", q:"Ana has a fairly low voice; Kenji has a fairly high one. Listeners find Kenji’s report boring. What is the most likely reason?", options:[
       {t:"High voices are harder to listen to", why:"High and low voices can both be easy to follow. It matters more how much the pitch moves."},
       {t:"His pitch hardly moves at all when he reads aloud", ok:true, why:"When the pitch hardly moves, listeners can’t tell what’s important, whether the voice is high or low."},
@@ -762,7 +762,7 @@ ICA.addUnit({
       {t:"A large study found conversations faster than a textbook’s rate for speeches", ok:true, why:"In the phone conversations, people spoke at about 190–215 wpm on average. Rose gives 125–150 wpm for speeches."},
       {t:"Talks should always be faster than conversation", why:"People usually speak more slowly in a talk, because listeners can’t interrupt to ask questions."},
       {t:"Second-language speakers were always faster than native speakers in every study of rate", why:"In the 2006 study, second-language speakers were generally slower on average."}]},
-    {id:"a1u3-l6-x3", after:4, type:"number", q:"Using Rose’s estimate (words ÷ 150), how many minutes will a 750-word speech take?", answer:5, tol:0.05, unit:"minutes", why:"750 ÷ 150 = 5 minutes. Check it with a timer, because pauses add time.", wrongs:[{v:0.2, tol:0.01, why:"You divided 150 by 750. Divide the words by 150 instead."}]},
+    {id:"a1u3-l6-x3", after:4, type:"number", q:"A simple estimate is words ÷ 150. Using it, how many minutes will a 750-word speech take?", answer:5, tol:0.05, unit:"minutes", why:"750 ÷ 150 = 5 minutes. Check it with a timer, because pauses add time.", wrongs:[{v:0.2, tol:0.01, why:"You divided 150 by 750. Divide the words by 150 instead."}]},
     {id:"a1u3-l6-x4", after:4, type:"number", q:"You have 2 minutes for a toast, and you speak at about 140 wpm. About how many words should your script have?", answer:280, tol:5, unit:"words", why:"Multiply the minutes by your pace: 2 × 140 = 280 words.", wrongs:[{v:70, tol:2, why:"You divided 140 by 2. Multiply the minutes by the words per minute instead."}]},
     {id:"a1u3-l6-x5", after:5, type:"sort", q:"In a talk, where should you slow down, and where can you move at a normal pace?", buckets:["Slow down","Normal pace is fine"], items:[
       {t:"“The deadline is Friday, June the 6th.”", b:0, why:"Listeners have to remember this date, so give them time."},
@@ -879,7 +879,7 @@ ICA.addUnit({
       ["A pause at a period","Shows one idea has ended","Listeners hear where one idea ends and the next begins, just as they’d see it with punctuation."],
       ["A pause just before “They forgot.”","Makes the key point stand out","The pause makes people pay attention just before the key point."],
       ["A silent pause while finding a word","Gives the speaker time to think","The speaker gets time to think, as they would with “um,” but there’s no sound."],
-      ["A pause after a breath mark","Lets the speaker take in air","You learned in lesson 2 that breaths and pauses go together."]]},
+      ["A pause after a breath mark","Lets the speaker take in air","Breaths and pauses go together: a pause is a good moment to take in air."]]},
     {id:"a1u3-l7-x3", after:4, type:"spot", q:"Tap each **filler** in this transcript.", ask:"filler", parts:[
       {t:"Um,", flag:true, why:"Many people say “um” like this before they start their answer."},
       " the ",
@@ -1130,7 +1130,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u3-l9-x1", after:0, type:"mcq", q:"What is vocal variety?", options:[
-      {t:"Changing pitch, pace, volume and pauses so the voice follows the meaning", ok:true, why:"You use the tools from lessons 4 to 8 together and match them to your message."},
+      {t:"Changing pitch, pace, volume and pauses so the voice follows the meaning", ok:true, why:"You use pitch, pace, volume and pauses together and match them to your message."},
       {t:"Using a different accent for each audience, to match how the listeners themselves speak", why:"Accent and variety are two separate things. You can have variety in any accent."},
       {t:"Changing the voice as often as possible", why:"If the voice changes all the time or for no reason, it distracts people from the message."},
       {t:"Speaking as loudly as possible", why:"If you always speak loudly, your volume never changes, and that’s the opposite of variety."}]},
@@ -1275,14 +1275,14 @@ ICA.addUnit({
       ["Stand or lectern","Set it at mouth height and don’t turn away from it","If you turn away, you change the distance, and your voice gets quieter or louder."],
       ["Clip-on (lavalier)","Clip it mid-chest, away from scarves and jewelry","The microphone moves with you, but if something rubs against it, people hear the noise."],
       ["Headset","Place it at the side of the mouth","If the microphone is right in front of your mouth, it picks up breath and pops."]]},
-    {id:"a1u3-l10-x3", after:2, type:"mcq", q:"Babajide’s voice booms and every “p” thumps. What should he do first?", options:[
+    {id:"a1u3-l10-x3", after:2, type:"mcq", q:"Babajide is speaking into a handheld microphone. His voice booms and every “p” thumps. What should he do first?", options:[
       {t:"Speak more loudly", why:"If Babajide speaks louder, the pops and booms get worse."},
       {t:"Hold it a little farther away, slightly below his mouth", ok:true, why:"From farther away, the proximity effect gets weaker. At an angle, the air from p and b misses the microphone."},
       {t:"Avoid all words with “p” and “b” in them, choosing other words instead", why:"Babajide can’t avoid these letters, and he doesn’t need to. He can move the microphone instead."},
       {t:"Cover the microphone with his hand", why:"If Babajide covers the microphone, the sound gets muffled, and there can be feedback."}]},
     {id:"a1u3-l10-x4", after:2, type:"mcq", q:"What is the proximity effect?", options:[
       {t:"Directional mics make low sounds stronger when the mouth is very close", ok:true, why:"Neumann describes it as an increase in low frequencies close to the source. Omnidirectional microphones don’t have it."},
-      {t:"People raise their voices in noise", why:"When people raise their voices in noise, it’s called the Lombard effect. You read about it in lesson 4."},
+      {t:"People raise their voices in noise", why:"When people raise their voices in noise, it’s called the Lombard effect."},
       {t:"A high screech that happens when a microphone picks up sound from a loudspeaker", why:"A high screech like this is called feedback."},
       {t:"A thump on “p” and “b”", why:"A thump on “p” or “b” is called a plosive pop."}]},
     {id:"a1u3-l10-x5", after:5, type:"sort", q:"For a video call, which choices help your voice and which cause problems?", buckets:["Helps","Causes problems"], items:[
@@ -1560,12 +1560,12 @@ ICA.addUnit({
       {t:"The words and your own accent", ok:true, why:"In this lesson, you keep your words and your own voice. Only the delivery changes."},
       {t:"The length of every pause", why:"In a hall, you need longer pauses than on a video call."},
       {t:"The distance to the microphone", why:"In a hall there’s no microphone. On a call and in a voice message, you’re at different distances from it."}]},
-    {id:"a1u3-l12-x6", after:8, type:"mcq", q:"Amara compares her starting and final recordings and hears only two small changes. What is the best way to see this?", options:[
-      {t:"The unit didn’t work for her", why:"Small, specific changes are real progress, and they tend to last."},
+    {id:"a1u3-l12-x6", after:8, type:"mcq", q:"After some weeks of voice practice, Amara compares her first and last recordings and hears only two small changes. What is the best way to see this?", options:[
+      {t:"The practice didn’t work for her", why:"Small, specific changes are real progress, and they tend to last."},
       {t:"Small, specific changes are real progress; next, choose one habit", ok:true, why:"Amara can hear where her practice worked, and now she can choose what to work on next."},
       {t:"She should delete the starting recording, since it no longer shows how she speaks", why:"Amara should keep both recordings. When she compares them later, she can hear how she has changed over a long time."},
       {t:"She should change her accent next", why:"Amara wants to be clear, and she doesn’t need a different accent for that."}]},
-    {id:"a1u3-l12-x7", after:9, type:"order", q:"Put the five-minute practice routine in order.", items:[
+    {id:"a1u3-l12-x7", after:9, type:"order", q:"Put the steps of a five-minute voice practice in order.", items:[
       {t:"One minute of warm-up", why:"Begin by relaxing your body and waking up your voice."},
       {t:"Read one short paragraph aloud", why:"After the warm-up, use your voice on a real text."},
       {t:"Record it and listen for one thing only", why:"Listen for one skill at a time, so you know what to work on."},
@@ -1860,7 +1860,7 @@ ICA.addUnit({
      {t:"Recordings are always slower than real speech", why:"A recording plays at the same speed as you spoke."}]},
    /* ---- Lesson 2 ---- */
    {id:"a1u3-q07", lesson:"a1u3-l2", level:1, q:"What is a breath group?", options:[
-     {t:"A group of people who practice breathing together", why:"In this lesson, a breath group is a stretch of speech, not a group of people."},
+     {t:"A group of people who practice breathing together", why:"A breath group is a stretch of speech, not a group of people."},
      {t:"A stretch of speech said on one breath", ok:true, why:"Breath groups usually end where there’s a natural break in the meaning."},
      {t:"A list of breathing exercises", why:"A breath group is a part of your speech, not an exercise."},
      {t:"The muscles used for breathing", why:"The muscles for breathing are the diaphragm and the muscles of your belly and ribs."}]},
@@ -1900,7 +1900,7 @@ ICA.addUnit({
      {t:"Raise the screen to eye level and sit near the front of the chair", ok:true, why:"Carlos’s head is balanced now, and he can breathe freely."},
      {t:"Do a two-minute power pose before each call to raise his confidence hormones", why:"A large study found that power poses had no effect on hormones. Posture helps because you breathe better and have less tension."},
      {t:"Lower his pitch", why:"If Carlos forces his pitch down, he can strain his voice."}]},
-   {id:"a1u3-q15", lesson:"a1u3-l3", level:1, q:"Before a job interview, Ali has two minutes alone in a hallway. Which use of that time fits this lesson best?", options:[
+   {id:"a1u3-q15", lesson:"a1u3-l3", level:1, q:"Before a job interview, Ali has two minutes alone in a hallway. What is the best use of that time?", options:[
      {t:"Stand in a wide “power pose” for two minutes to raise his hormones", why:"A larger study from 2015 found no effect on hormones. Posture helps the voice because you breathe better and have less tension."},
      {t:"Drop his shoulders, loosen his jaw and take slow, low breaths", ok:true, why:"With less tension near the voice box, Ali can breathe more easily."},
      {t:"Clench his fists and tighten his whole body to build energy", why:"Tension in Ali’s fists and body also reaches his voice."},
@@ -1915,8 +1915,8 @@ ICA.addUnit({
      {t:"Tension in the shoulders and hands spreads to the neck and voice", ok:true, why:"When there’s tension near the larynx, the voice can get tighter and higher."},
      {t:"The microphone is slowly changing his pitch as the room fills with people", why:"A microphone doesn’t slowly raise anyone’s pitch."},
      {t:"He is speaking too slowly", why:"A slow pace wouldn’t raise Mateo’s pitch or his shoulders."}]},
-   {id:"a1u3-q18", lesson:"a1u3-l3", level:1, q:"Why does this lesson say to keep release movements small and slow?", options:[
-     {t:"Because fast movements look rude to others", why:"Nobody has to worry about manners here. The lesson wants the movements to be safe and comfortable."},
+   {id:"a1u3-q18", lesson:"a1u3-l3", level:1, q:"Why should movements that release tension be small and slow?", options:[
+     {t:"Because fast movements look rude to others", why:"Nobody has to worry about manners here. The point is to keep the movements safe and comfortable."},
      {t:"So they stay safe for different bodies", ok:true, why:"Stop if something hurts, and skip movements that don’t suit your body."},
      {t:"Because small movements change hormone levels", why:"Posture doesn’t change your hormones in this way."},
      {t:"Because large movements are only for actors", why:"Anyone can do large movements, but they may not be safe for every body."}]},
@@ -1941,9 +1941,9 @@ ICA.addUnit({
      {t:"Trailing off", ok:true, why:"The voice loses energy at the end of the sentence, and that’s often where the key information is."},
      {t:"The Lombard effect", why:"The Lombard effect means that people raise their voices in noise."},
      {t:"Vocal fry", why:"Vocal fry is a creaky sound. Here the voice gets quieter."}]},
-   {id:"a1u3-q23", lesson:"a1u3-l4", level:3, q:"Tunde tells students “be louder”, and they start pushing from the throat. Following the acting teacher in *Exploring Public Speaking*, what could he say instead?", options:[
+   {id:"a1u3-q23", lesson:"a1u3-l4", level:3, q:"Tunde tells students “be louder”, and they start pushing from the throat. What could Tunde say instead?", options:[
      {t:"“Lower your pitch.”", why:"The problem isn’t the pitch. Tunde wants his students to use more breath and not squeeze their throats."},
-     {t:"“Make it more urgent: you really need the back row to know this.”", ok:true, why:"The acting teacher talks about urgency and importance. Then the breath and the volume follow naturally."},
+     {t:"“Make it more urgent: you really need the back row to know this.”", ok:true, why:"An acting teacher in *Exploring Public Speaking* asks for urgency or importance instead. Then the breath and the volume follow naturally."},
      {t:"“Speak faster.”", why:"A voice doesn’t carry better when it’s faster."},
      {t:"“Whisper, so that the whole room leans in and listens more carefully.”", why:"A whisper doesn’t carry, and it’s one of the extremes to avoid."}]},
    {id:"a1u3-q24", lesson:"a1u3-l4", level:1, q:"Leo talks with a friend for an hour in a loud café. Afterwards his throat feels tired, though he never meant to speak loudly. What is the most useful advice?", options:[
@@ -1967,12 +1967,12 @@ ICA.addUnit({
      {t:"The level you usually speak around", ok:true, why:"You usually speak around this level, and your range goes above and below it."},
      {t:"The pitch you use only when nervous", why:"Your pitch can go up when you’re nervous, but your habitual pitch is your usual level."},
      {t:"The speed of your speech", why:"The speed of your speech is called pace."}]},
-   {id:"a1u3-q28", lesson:"a1u3-l5", level:2, q:"Which use of a fall at the end is most likely to make a project update sound certain?", options:[
+   {id:"a1u3-q28", lesson:"a1u3-l5", level:2, q:"Which way of saying a project update is most likely to sound certain?", options:[
      {t:"“We’ll finish by June ↗?”", why:"When the voice rises, it can sound like a question or like doubt."},
      {t:"“We’ll finish by June ↘.”", ok:true, why:"When the voice falls clearly, people hear that the point is finished and certain."},
      {t:"“We’ll finish… by… June…” with no pitch movement", why:"When the voice stays flat, people don’t hear that you’re certain."},
      {t:"Whispering “June”", why:"If you whisper “June,” people find it harder to hear."}]},
-   {id:"a1u3-q29", lesson:"a1u3-l5", level:3, q:"A manager says a new hire’s vocal fry makes her “sound unprofessional”. Based on the 2014 PLOS ONE study and the lesson, which response is most accurate?", options:[
+   {id:"a1u3-q29", lesson:"a1u3-l5", level:3, q:"A manager says a new hire’s vocal fry makes her “sound unprofessional”. Based on a 2014 PLOS ONE study, which response is most accurate?", options:[
      {t:"Vocal fry damages the voice, so she must stop", why:"The study was about how listeners judged voices, not about the health of the voice."},
      {t:"Some listeners judge fry negatively, but that isn’t proof that she communicates badly", ok:true, why:"The study found that listeners rated fry negatively. Such judgments can be unfair, and the speaker can choose what to change."},
      {t:"The 2014 study proved that vocal fry makes speech harder for listeners to understand", why:"The study didn’t measure how well listeners understood the speech."},
@@ -1983,19 +1983,19 @@ ICA.addUnit({
      {t:"With no pitch movement", why:"The pitch still moves when you ask a question."},
      {t:"With a whisper", why:"English doesn’t use whispering to mark questions."}]},
    /* ---- Lesson 6 ---- */
-   {id:"a1u3-q31", lesson:"a1u3-l6", level:1, q:"How do you calculate words per minute from seconds?", options:[
+   {id:"a1u3-q31", lesson:"a1u3-l6", level:1, q:"You know how many words you read and how many seconds it took. How do you get words per minute?", options:[
      {t:"words × 60 ÷ seconds", ok:true, why:"Take 104 words in 45 seconds, for example: 104 × 60 ÷ 45 is about 139 wpm."},
      {t:"words ÷ seconds", why:"You’d get words per second. You still have to multiply by 60."},
      {t:"seconds ÷ words × 60", why:"The words and the seconds have changed places here."},
      {t:"words + seconds", why:"You can’t get a pace by adding words and seconds."}]},
    {id:"a1u3-q32", lesson:"a1u3-l6", level:2, q:"Bao reads a 90-word message in 30 seconds. What is his pace, and is it likely to feel rushed in a talk?", options:[
      {t:"90 wpm; on the slow side", why:"Bao needed only half a minute for 90 words. In a whole minute, that would be 180."},
-     {t:"180 wpm; likely rushed", ok:true, why:"90 × 60 ÷ 30 is 180, and that’s well above the 125–150 wpm that Rose gives for speeches."},
+     {t:"180 wpm; likely rushed", ok:true, why:"90 × 60 ÷ 30 is 180, and that’s well above the 125–150 wpm that Jeremy Rose’s textbook gives for speeches."},
      {t:"3 wpm; very slow", why:"Bao reads 3 words per second. Multiply by 60 to get words per minute."},
      {t:"150 wpm; ideal for any setting", why:"The calculation gives 180, and no single pace is right for every setting."}]},
    {id:"a1u3-q33", lesson:"a1u3-l6", level:1, q:"You will give a talk in a hall. Which pace is a sensible starting target?", options:[
      {t:"About 60–80 wpm, slow and even all the way through", why:"This is much slower than people usually speak, and the talk would drag."},
-     {t:"About 125–150 wpm, slower for key facts", ok:true, why:"Rose says that 125–150 wpm is typical for speeches. Take extra time for numbers, names and the main point."},
+     {t:"About 125–150 wpm, slower for key facts", ok:true, why:"Jeremy Rose’s textbook says that 125–150 wpm is typical for speeches. Take extra time for numbers, names and the main point."},
      {t:"About 200 wpm, like a quick phone chat", why:"People speak at this pace in conversation. An audience can’t interrupt and ask you to repeat something."},
      {t:"As fast as you can while the words stay clear", why:"Clear words aren’t enough. Listeners also need time to think about each idea."}]},
    {id:"a1u3-q34", lesson:"a1u3-l6", level:2, q:"Why are conversations usually faster than talks?", options:[
@@ -2096,12 +2096,12 @@ ICA.addUnit({
      {t:"A “sing-song” voice that rises and falls on every phrase", ok:true, why:"When the voice moves this much all the time, listeners stop noticing the message."},
      {t:"A pause before the punchline", why:"A pause like this is useful, because listeners wait for the punchline."},
      {t:"A warmer, softer voice for a thank-you at the end of a long talk", why:"The voice gets warmer because the speaker says thank you, so it follows the meaning."}]},
-   {id:"a1u3-q53", lesson:"a1u3-l9", level:3, q:"Chen’s colleague says his talk was “clear but flat”. His recording shows the same speed and volume throughout. Which first step best combines this unit’s tools?", options:[
+   {id:"a1u3-q53", lesson:"a1u3-l9", level:3, q:"Chen’s colleague says his talk was “clear but flat”. His recording shows the same speed and volume throughout. What is the best first step?", options:[
      {t:"Speak louder for the whole talk", why:"Chen would change the volume once for the whole talk, and that isn’t variety."},
      {t:"Mark key points with a few cues, then tell it to one person", ok:true, why:"With the cues, Chen’s voice follows the meaning. Talking to one person brings back the movement of a conversation."},
      {t:"Add a joke every minute", why:"Jokes change what Chen says, but his voice would still be flat."},
      {t:"Speak faster throughout, so the talk sounds more energetic and modern", why:"A faster voice isn’t more varied, and the talk may be harder to follow."}]},
-   {id:"a1u3-q54", lesson:"a1u3-l9", level:1, q:"You are adding delivery cues to your note cards for a talk. Which approach fits the lesson?", options:[
+   {id:"a1u3-q54", lesson:"a1u3-l9", level:1, q:"You are adding delivery cues to your note cards for a talk. Which approach is best?", options:[
      {t:"A cue on almost every line, so you never forget a change", why:"If there are too many marks, you can’t read them while you’re speaking."},
      {t:"Only a few cues, at the moments that matter most", ok:true, why:"You can easily follow a few clear cues while you’re speaking."},
      {t:"No cues at all; write the whole script in capitals instead", why:"Text in capitals is harder to read, and it doesn’t tell you how to say the words."},
@@ -2143,7 +2143,7 @@ ICA.addUnit({
      {t:"How much and how hard you use your own voice", ok:true, why:"If you talk for hours, speak loudly or talk in noise, your vocal load gets bigger."},
      {t:"The total number of words in one speech", why:"The number of words is part of it, but vocal load is about everything you do with your voice."},
      {t:"The weight of the microphone you hold", why:"Vocal load has nothing to do with equipment."}]},
-   {id:"a1u3-q62", lesson:"a1u3-l11", level:2, q:"Eun-ji’s voice has been hoarse for ten days after a cold, and it is slowly getting better. She has no other symptoms. According to the NIDCD guidance in this lesson, what applies?", options:[
+   {id:"a1u3-q62", lesson:"a1u3-l11", level:2, q:"Eun-ji’s voice has been hoarse for ten days after a cold, and it is slowly getting better. She has no other symptoms. What does the NIDCD (a US health institute) advise?", options:[
      {t:"See a doctor immediately, because any hoarseness after a cold is an emergency that needs tests", why:"The NIDCD gives a list of warning signs. If you’re hoarse for ten days after a cold and it’s slowly getting better, that isn’t one of them."},
      {t:"Rest, drink water, and see a doctor if it lasts over three weeks or warning signs appear", ok:true, why:"The NIDCD guidance says the same."},
      {t:"Whisper until it is better", why:"The NIDCD advises people to avoid extremes, and whispering is one of them."},
@@ -2158,33 +2158,33 @@ ICA.addUnit({
      {t:"A pharmacist", why:"Pharmacists give advice about medicines, not voice therapy."},
      {t:"A sound technician", why:"Sound technicians look after the equipment, not the health of your voice."},
      {t:"An audiologist (a hearing specialist)", why:"Audiologists work mainly with hearing."}]},
-   {id:"a1u3-q65", lesson:"a1u3-l11", level:3, q:"A call center worker has a rough voice most evenings. She clears her throat often, drinks only coffee at work, and uses laptop speakers in a noisy office. Which plan best fits the lesson?", options:[
+   {id:"a1u3-q65", lesson:"a1u3-l11", level:3, q:"A call center worker has a rough voice most evenings. She clears her throat often, drinks only coffee at work, and uses laptop speakers in a noisy office. Which plan is best?", options:[
      {t:"Whisper during every break, and drink hot tea with honey to coat the vocal folds", why:"Whispering is one of the extremes to avoid, and a drink doesn’t touch the vocal folds."},
      {t:"Use a headset, drink water, take vocal naps, and see a doctor if hoarseness lasts over three weeks", ok:true, why:"This plan is easier on her voice, and it follows the NIDCD tips. She also knows when to see a doctor."},
      {t:"Speak louder so customers hear her over the noise", why:"If she speaks over the noise, she strains her voice even more."},
      {t:"Clear her throat more often to keep it clean", why:"The NIDCD says that clearing your throat again and again may be a sign of a voice problem."}]},
-   {id:"a1u3-q66", lesson:"a1u3-l11", level:1, q:"Your home is very dry in winter, and your voice often feels scratchy. Which step fits the advice in this lesson?", options:[
+   {id:"a1u3-q66", lesson:"a1u3-l11", level:1, q:"Your home is very dry in winter, and your voice often feels scratchy. What can help?", options:[
      {t:"Whisper for the rest of the day", why:"The NIDCD advises people to avoid extremes, and whispering is one of them."},
      {t:"Drink plenty of water, and use a humidifier at home", ok:true, why:"The NIDCD suggests both. Water helps your whole body, and the air at home should have about 30% humidity."},
      {t:"Drink hot tea with honey so that it coats and soothes the vocal folds", why:"Your vocal folds close when you swallow, so a drink never touches them."},
      {t:"Speak louder to push through the scratchiness", why:"Your voice is already tired, and you’d strain it even more."}]},
    /* ---- Lesson 12 ---- */
-   {id:"a1u3-q67", lesson:"a1u3-l12", level:1, q:"When you adapt one passage to three settings, what changes?", options:[
+   {id:"a1u3-q67", lesson:"a1u3-l12", level:1, q:"You read the same text in a hall, on a video call and in a voice message. What should change?", options:[
      {t:"The words", why:"You keep the words. Only the delivery changes."},
      {t:"Volume, pace, variety and the microphone setup", ok:true, why:"You adapt your delivery to the room, the channel and the listeners."},
      {t:"Your accent", why:"You keep your own accent in every setting."},
      {t:"Nothing, because a good reading works in every setting", why:"You need a different delivery for a hall, a call and a voice message."}]},
-   {id:"a1u3-q68", lesson:"a1u3-l12", level:2, q:"For a voice message, why does the lesson suggest repeating the key facts at the end?", options:[
+   {id:"a1u3-q68", lesson:"a1u3-l12", level:2, q:"In a voice message, why should you repeat the key facts at the end?", options:[
      {t:"To make the message longer", why:"The message doesn’t need to be longer. Think about what the listener needs."},
      {t:"Because listeners may be only half-listening on a phone, with no face to help", ok:true, why:"If you repeat the facts briefly, people are more likely to catch the day, time and place."},
-     {t:"Because voice messages often cut off the first few seconds of what you say", why:"The lesson gives a different reason."},
+     {t:"Because voice messages often cut off the first few seconds of what you say", why:"The reason is the listener, who may miss a fact the first time."},
      {t:"To practice emphasis", why:"You repeat the facts to help the listener, not to practice."}]},
    {id:"a1u3-q69", lesson:"a1u3-l12", level:2, q:"Which mark would you add to a script to show a long pause?", options:[
-     {t:"/", why:"In this unit, / marks a place where you can take a quick extra breath, not a long pause."},
+     {t:"/", why:"A single / marks a place for a quick extra breath, not a long pause."},
      {t:"||", ok:true, why:"Two bars stand for a longer pause."},
      {t:"↗", why:"The arrow marks a rise in pitch."},
      {t:"SMILE", why:"SMILE reminds you to sound warm."}]},
-   {id:"a1u3-q70", lesson:"a1u3-l12", level:3, q:"Rania compares her two recordings. Her starting take was 36 seconds and her final take was 50 seconds. The numbers are now clear, but her volume still drops on the last words. What should she practice next?", options:[
+   {id:"a1u3-q70", lesson:"a1u3-l12", level:3, q:"Rania records the same notice twice. The first take is 36 seconds and the last is 50. The numbers in it are now clear, but her last words are still too quiet. What should she practice next?", options:[
      {t:"Speaking faster again", why:"Rania’s numbers got clear because she slowed down. If she speeds up again, she’ll lose that."},
      {t:"Keeping energy to the last word, with a breath before the end of long sentences", ok:true, why:"Rania’s voice still trails off. With more breath and energy at the end, people will hear her last words."},
      {t:"Changing her accent", why:"Rania’s accent isn’t the problem."},
@@ -2194,8 +2194,8 @@ ICA.addUnit({
      {t:"Compare the starting and final recordings point by point", ok:true, why:"When you compare them point by point, you hear what has really changed and what to work on next."},
      {t:"Count how many lessons you finished", why:"You can finish every lesson and still have the same habits."},
      {t:"Ask friends whether your accent sounds more like a native speaker’s now", why:"You want to be clear, and you don’t need a different accent for that."}]},
-   {id:"a1u3-q72", lesson:"a1u3-l12", level:2, q:"In the five-minute practice routine, why do you listen for only one thing on each recording?", options:[
-     {t:"Because the Speaking Lab can only check one thing at a time on each recording", why:"The routine helps you to focus. It has nothing to do with the Speaking Lab."},
+   {id:"a1u3-q72", lesson:"a1u3-l12", level:2, q:"You practice by recording yourself. Why should you listen for only one thing on each recording?", options:[
+     {t:"Because a recording app can only check one thing at a time", why:"It’s about your focus. It has nothing to do with the app."},
      {t:"One skill at a time makes the change clear and easier to practice", ok:true, why:"If you try to fix everything at once, you usually fix nothing."},
      {t:"Because only one thing matters", why:"All the skills matter, but you practice them one at a time."},
      {t:"To save time", why:"The reason is focus, not time."}]}

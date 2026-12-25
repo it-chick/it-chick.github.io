@@ -88,7 +88,7 @@ ICA.addUnit({
       {t:"Battle of Hastings (1066)", why:"After this battle, French words began to form a new layer in English."},
       {t:"Chaucer writes The Canterbury Tales (late 1300s)", why:"By this time, English was being used for major literature again."},
       {t:"Caxton sets up a printing press at Westminster (1476)", why:"Printing helped to spread a written standard based in London."},
-      {t:"Jamestown is founded (1607)", why:"Jamestown was the first lasting English settlement in North America. Lesson 2 starts here."}
+      {t:"Jamestown is founded (1607)", why:"Jamestown was the first lasting English settlement in North America."}
     ]},
     {id:"e6u2-l1-x4", type:"match", q:"Match each period or contact with its main effect on English.", pairs:[
       ["Old English","Case endings on nouns and freer word order","The grammar of Old English looked more like modern German than modern English."],
@@ -195,10 +195,10 @@ ICA.addUnit({
       {t:"trek", b:3, why:"*Trek* comes from Afrikaans, where it means a long journey."}
     ]},
     M("e6u2-l2-x3","Which sentence best describes what the **first diaspora** means?",2,[
-      ["English spreading through trade in Asia, with most people keeping their own languages","This sentence describes the second diaspora, which you learned about in Lesson 3."],
+      ["English spreading through trade in Asia, with most people keeping their own languages","This sentence describes the second diaspora, when English spread in Asia and Africa."],
       ["Indigenous people leaving their homelands","Many Indigenous peoples were forced from their lands, but the term *first diaspora* is about the movement of English speakers."],
       ["English speakers from Britain and Ireland moving to new lands to stay","These speakers moved to places such as North America and Australia, and many stayed permanently. The places where they settled are called settler colonies."],
-      ["The spread of English by the internet","The internet came much later. You can read about it in Lesson 5."]
+      ["The spread of English by the internet","The internet came much later than the first diaspora."]
     ]),
     {id:"e6u2-l2-x4", type:"order", q:"Put these events in order, from earliest to latest.", items:[
       {t:"Jamestown is founded (1607)", why:"Jamestown is the earliest of the six events."},
@@ -419,7 +419,7 @@ ICA.addUnit({
       {t:"Newsreaders are expected to sound like speakers in the old home country", b:0, why:"The model here is an accent from outside."},
       {t:"Educated local speakers decide what counts as good usage", b:1, why:"The norm comes from people inside the community."}
     ]},
-    M("e6u2-l4-x4","In which phase do settlers and local people start to share one new identity, and many local features appear?",2,[
+    M("e6u2-l4-x4","In Schneider’s model of new Englishes, in which phase do settlers and local people start to share one new identity, and many local features appear?",2,[
       ["Foundation","In the foundation phase, English has just arrived, and the groups are still separate."],
       ["Exonormative stabilization","In this phase, people still follow the norm from outside and see local forms as wrong."],
       ["Nativization","The groups start to share an identity in this phase, and their English gets many local features. Schneider sees it as the central phase of the model."],
@@ -429,7 +429,7 @@ ICA.addUnit({
       "“", {t:"The model has five phases, and they can overlap.", flag:false, why:"This statement is fine. Schneider calls the model dynamic, and the phases overlap."}, " ", {t:"Phase 5 means that a variety has become worse than the variety of Phase 4.", flag:true, why:"The model describes change, not quality. No phase is better than another."}, " ", {t:"Every country spends the same number of years in each phase.", flag:true, why:"Countries move at different speeds. Some move slowly or in different ways for different groups."}, " ", {t:"Identity construction is central in the model.", flag:false, why:"The student is right here. Schneider argues that how groups see themselves drives the change."}, " ", {t:"The model fully describes English in Japan.", flag:true, why:"The model is built for postcolonial settings. English in Japan has a different history."}, "”"
     ]},
     {id:"e6u2-l4-x6", type:"number", q:"Singapore became independent in 1965. The Speak Good English Movement began in 2000. How many years later was that?", answer:35, tol:0, unit:"years", why:"2000 − 1965 = 35 years.", wrongs:[{v:25, tol:0, why:"Your answer is 10 too low. Check it by adding: 1965 + 35 = 2000."},{v:45, tol:0, why:"Your answer is 10 too high. Work it out as 2000 − 1900 = 100, then 100 − 65 = 35."}], hint2:"Subtract the earlier year from the later one."},
-    M("e6u2-l4-x7","Which clue best shows a country has moved from Phase 2 to Phase 3?",1,[
+    M("e6u2-l4-x7","In Schneider’s model of new Englishes, which clue best shows that a country has moved from Phase 2 to Phase 3?",1,[
       ["Teachers still say that local forms are mistakes, and British English is the only model.","If British English is the only model, the country is still in Phase 2, exonormative stabilization."],
       ["Local forms spread among educated speakers, and some people complain that standards are falling.","The spread of local forms is a sign of nativization. The complaints belong to it too, and they’re known as the complaint tradition."],
       ["English has just arrived with the first traders.","When English has just arrived, a country is in Phase 1, foundation."],
@@ -926,12 +926,12 @@ ICA.addUnit({
      ["How the groups see themselves and each other (identity)","Schneider argues that when the groups see themselves in a new way, their language follows."],
      ["The size of the country","In Schneider’s model, the size of the country doesn’t decide this."],
      ["The date of independence","Independence matters, but Schneider puts something else at the center."]]),
-   Q("e6u2-q34","e6u2-l4",3,"Letters in a country’s newspapers complain that young people’s English is getting worse. Local pronunciations and grammar patterns are spreading. Which phase does this suggest?",2,[
+   Q("e6u2-q34","e6u2-l4",3,"Letters in a country’s newspapers complain that young people’s English is getting worse. Local pronunciations and grammar patterns are spreading. Which phase of Schneider’s model does this suggest?",2,[
      ["Foundation","In the foundation phase, English has only just arrived, so young people wouldn’t have local patterns yet."],
      ["Exonormative stabilization","In this phase, local forms are less widespread, and most people see them as errors."],
      ["Nativization","Local forms are spreading, and people complain about them. Letters like these are part of the complaint tradition."],
      ["Differentiation","In this phase, the national identity is secure, and smaller groups within the country mark their own."]]),
-   Q("e6u2-q35","e6u2-l4",3,"A student says: “A variety in Phase 5 is better English than a variety in Phase 2.” What is the best reply?",0,[
+   Q("e6u2-q35","e6u2-l4",3,"A student says about Schneider’s model: “A variety in Phase 5 is better English than a variety in Phase 2.” What is the best reply?",0,[
      ["“The model describes change over time. It does not rank varieties.”","The model describes how norms and identity change. A later phase doesn’t mean that the English is better."],
      ["“Yes. Later phases are always better.”","The model doesn’t put any phase above another."],
      ["“Phase 2 is better, because it follows British English.”","This reply ranks the varieties too, only the other way around."],

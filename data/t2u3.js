@@ -1152,7 +1152,7 @@ ICA.addUnit({
       {v:332, tol:0, why:"You added the padding, but you forgot the 2 px border on each side."},
       {v:368, tol:0, why:"You included the margin as well. It’s space outside the border, so it isn’t part of the card’s visible width."}
     ]},
-    {id:"t2u3-l4-x3", type:"number", q:"Now Priya adds `box-sizing: border-box` to the same card (`width: 300px; padding: 16px; border: 2px solid gray;`). How wide is the **content area** inside the padding?", answer:264, tol:0, unit:"px", after:3, why:"With `border-box`, the 300 px include the padding and the border. The content gets what’s left: 300 − 16 − 16 − 2 − 2 = **264 px**.", wrongs:[
+    {id:"t2u3-l4-x3", type:"number", q:"Priya’s card has `width: 300px; padding: 16px; border: 2px solid gray;` and `box-sizing: border-box`. How wide is the **content area** inside the padding?", answer:264, tol:0, unit:"px", after:3, why:"With `border-box`, the 300 px include the padding and the border. The content gets what’s left: 300 − 16 − 16 − 2 − 2 = **264 px**.", wrongs:[
       {v:300, tol:0, why:"With `border-box`, 300 px is the whole box, including padding and border. The content area is smaller."},
       {v:268, tol:0, why:"You subtracted the padding, but you forgot the 2 px border on each side."},
       {v:282, tol:0, why:"You subtracted the padding and the border on one side only. Take them off both sides: 300 − 32 − 4."}
@@ -1674,7 +1674,7 @@ ICA.addUnit({
       {t:"360 px (a phone held upright)", b:1, why:"360 is less than 640 (40 × 16), so the condition is false and the browser uses the base styles."},
       {t:"639 px", b:1, why:"639 px is one pixel short. The viewport has to be at least 640 px wide."},
       {t:"640 px", b:0, why:"`min-width` means “at least”, so 640 px counts too."},
-      {t:"800 px (a phone held sideways; or a small tablet)", b:0, why:"800 is more than 640, so the condition is true."},
+      {t:"800 px (a phone held sideways or a small tablet)", b:0, why:"800 is more than 640, so the condition is true."},
       {t:"1280 px (a laptop)", b:0, why:"1280 px is well above 640 px, and every width from 640 px up matches."},
       {t:"412 px", b:1, why:"412 is less than 640, so the rules don’t apply."}
     ]},
@@ -2186,7 +2186,7 @@ ICA.addUnit({
      {t:"Move the `<link>` to the end of the `<body>`", why:"The `<link>` can stay where it is. Its path points at a file that doesn’t exist."}
    ]},
    {id:"t2u3-q09", lesson:"t2u3-l6", level:2, q:"Why are classes usually preferred over ids for styling?", options:[
-     {t:"A class can be reused on many elements, and an element can have several", ok:true, why:"Classes are made for sharing styles. An id must be unique, and its high specificity makes it hard to override later (Lesson 4)."},
+     {t:"A class can be reused on many elements, and an element can have several", ok:true, why:"Classes are made for sharing styles. An id must be unique, and its high specificity makes it hard to override later."},
      {t:"Ids don’t work in CSS", why:"Ids work fine in CSS with `#name`. They’re just less flexible for styling."},
      {t:"Class selectors load faster than id selectors", why:"The difference in speed is too small to matter. People prefer classes because of reuse and specificity."},
      {t:"Ids can only be used in JavaScript", why:"You can use ids in CSS, in JavaScript and in links (`href=\"#top\"`)."}
@@ -2234,7 +2234,7 @@ ICA.addUnit({
      {t:"It’s been deleted from the file", why:"The tools show what the browser loaded, so you wouldn’t see deleted code."}
    ]},
    {id:"t2u3-q17", lesson:"t2u3-l2", level:3, q:"Tomás’s teammate wants to fix a style that won’t apply by adding `!important`. What’s the best reply?", options:[
-     {t:"Find out which rule is winning, and fix the cause", ok:true, why:"The developer tools (Lesson 5) help you find the rule that’s winning, and then you can fix its order or specificity. Only another `!important` can beat an `!important`, so it makes every later change harder."},
+     {t:"Find out which rule is winning, and fix the cause", ok:true, why:"The developer tools help you find the rule that’s winning, and then you can fix its order or specificity. Only another `!important` can beat an `!important`, so it makes every later change harder."},
      {t:"Fine, `!important` is the normal way to make styles work", why:"`!important` is a last resort. MDN advises never using it unless you absolutely have to."},
      {t:"Use an inline style instead; it’s stronger than `!important`", why:"An `!important` declaration in a stylesheet beats a normal inline style. Inline styles are also hard to maintain."},
      {t:"Give the element an id and style that", why:"An id is more specific, but if you keep adding ids, later changes get harder too. Find out what the conflict is first."}
@@ -2468,7 +2468,7 @@ ICA.addUnit({
      {t:"A mix of green and gray", why:"The cascade picks one value. It never blends colors."},
      {t:"The default color, because the two clash", why:"Clashes are normal. The browser always picks a winner."}
    ]},
-   {id:"t2u3-q56", lesson:"t2u3-l8", level:1, q:"In a computer’s developer tools, which part shows the final value the browser uses for each property of an element?", options:[
+   {id:"t2u3-q56", lesson:"t2u3-l8", level:1, q:"In the browser’s developer tools, which part shows the final value the browser uses for each property of an element?", options:[
      {t:"The Computed tab", ok:true, why:"The Computed tab shows the result of the whole cascade. You can expand a property to see which rule set it."},
      {t:"The list of crossed-out declarations", why:"The crossed-out declarations are the ones that lost."},
      {t:"The page’s HTML file", why:"The HTML shows the elements, not the final styles."},

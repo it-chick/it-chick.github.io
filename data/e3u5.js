@@ -2760,7 +2760,7 @@ ICA.addUnit({
           id:"e3u5-l5-x10",
           after:1,
           type:"type",
-          q:"Toby told the house: 「[今夜]{こんや}は[晩]{ばん}ご[飯]{はん}を[食]{た}べません。」 Later Mariya passes this on to Fumiko. Type the verb in hiragana: 「トビーさんは、[今夜]{こんや}は[晩]{ばん}ご[飯]{はん}を＿＿と[言]{い}っていました。」",
+          q:"Toby told his housemates: 「[今夜]{こんや}は[晩]{ばん}ご[飯]{はん}を[食]{た}べません。」 Later Mariya passes this on to Fumiko. Type the verb in hiragana: 「トビーさんは、[今夜]{こんや}は[晩]{ばん}ご[飯]{はん}を＿＿と[言]{い}っていました。」",
           answer:"たべない",
           wrongs:[
             {
@@ -5042,9 +5042,9 @@ ICA.addUnit({
       id:"e3u5-q07",
       lesson:"e3u5-l1",
       level:3,
-      q:"Yến gets a message from Mariya: 「[土曜日]{どようび}、[一緒]{いっしょ}に[映画]{えいが}[見]{み}に[行]{い}かない？」 What is the friend doing?",
+      q:"Yến gets a message from Mariya: 「[土曜日]{どようび}、[一緒]{いっしょ}に[映画]{えいが}[見]{み}に[行]{い}かない？」 What is Mariya doing?",
       options:[
-        {t:"Inviting Yến to go to a movie together on Saturday", ok:true, why:"With a rising voice, ～ない？ is the casual form of ～ませんか, so Mariya is inviting Yến. (In casual messages, を often drops out: [映画]{えいが}[見]{み}に = [映画]{えいが}を[見]{み}に. Lesson 5 covers this.)"},
+        {t:"Inviting Yến to go to a movie together on Saturday", ok:true, why:"With a rising voice, ～ない？ is the casual form of ～ませんか, so Mariya is inviting Yến. (In casual messages, を often drops out: [映画]{えいが}[見]{み}に = [映画]{えいが}を[見]{み}に.)"},
         {t:"Asking whether Yến didn’t go to a movie on Saturday", why:"To ask that, Mariya would need a past form, 行かなかった？ When ～ない？ is about the future, it’s an invitation."},
         {t:"Saying that she won’t go to a movie on Saturday", why:"The question mark stands for a rising voice, so Mariya is inviting Yến. She isn’t making a statement."},
         {t:"Telling Yến not to go to the movie", why:"“Don’t go” would be 行かないで. With ～ない？, Mariya is inviting Yến."}

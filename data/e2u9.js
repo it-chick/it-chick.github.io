@@ -212,9 +212,9 @@ ICA.addUnit({
       {t:"A memoir published in 1789 by a man who had been enslaved in the Caribbean", b:0, why:"The writer lived through that time and tells his own story, so his memoir is a primary source."},
       {t:"A university textbook chapter on the Atlantic economy", b:2, why:"Textbooks summarize many studies for students, so they’re tertiary."},
       {t:"A historian’s book on resistance by enslaved people on the island", b:1, why:"The historian wrote later and used primary sources to build an interpretation, so the book is secondary."}]},
-    {id:"e2u9-l2-x2", after:2, type:"mcq", q:"Why is Book 12 of the *Florentine Codex* called a primary source, even though it was gathered years after 1521?", options:[
+    {id:"e2u9-l2-x2", after:2, type:"mcq", q:"Book 12 of the *Florentine Codex* tells how the Spanish conquered the Mexica capital in 1521. It was gathered years later. Why is it still called a primary source?", options:[
       {t:"It records the memories of people who lived through the events.", ok:true, why:"A primary source is close to the people or time that you’re studying. It doesn’t have to be written on the same day."},
-      {t:"It was written by Cortés himself.", why:"Cortés wrote letters to the king. The Codex records Nahua accounts, gathered by Sahagún."},
+      {t:"It was written by Cortés himself.", why:"Cortés, the Spanish leader, wrote letters to his king. The Codex records Nahua accounts, gathered by the friar Sahagún."},
       {t:"Every source written in Nahuatl is primary.", why:"The language doesn’t decide what kind of source it is. A modern history written in Nahuatl would be secondary."},
       {t:"It is primary because it is kept in a famous library.", why:"It doesn’t matter where a source is kept. That doesn’t decide what kind it is."}]},
     {id:"e2u9-l2-x3", after:3, type:"mcq", q:"Kenji studies what children in his country were taught about a 1950s war. He finds a 1965 school history textbook. For **his** question, what kind of source is it?", options:[
@@ -449,7 +449,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u9-l4-x1", after:1, type:"match", q:"Match each checklist question with what it helps you notice.", pairs:[
+    {id:"e2u9-l4-x1", after:1, type:"match", q:"Match each question about a source with what it helps you notice.", pairs:[
       ["Who made it?","Whether the maker could see the events, and which side they were on","What people know and say depends on their role and position."],
       ["When was it made?","Whether memory or later events may have changed the account","If someone writes years later, the account can be different from one written at the time."],
       ["Why was it made?","Whether it aims to record, persuade, praise or defend","The maker’s purpose affects what they put in the source."],
@@ -471,12 +471,12 @@ ICA.addUnit({
       {t:"Because old records from before 1900 almost always give wrong prices", why:"Records can contain errors, but the main problem is that you don’t know the context."},
       {t:"Because money did not exist in 1820", why:"People certainly used money in 1820. The question is what the amount meant then."},
       {t:"Because prices should be ignored in history", why:"Prices are useful evidence once you have the context."}]},
-    {id:"e2u9-l4-x4", after:4, type:"mcq", q:"Which detail most limits Pliny the Younger’s letter as evidence of exactly how his uncle died?", options:[
+    {id:"e2u9-l4-x4", after:4, type:"mcq", q:"In a letter, Pliny the Younger tells how his uncle died during a volcanic eruption. Which detail most limits the letter as evidence of exactly how the uncle died?", options:[
       {t:"He wrote it in Latin.", why:"Latin was the normal language of the time, so it doesn’t limit the letter as evidence."},
       {t:"He did not see his uncle’s last hours and relies partly on others’ reports.", ok:true, why:"Pliny says that he reports what he saw or heard from others. For the death itself, he depends on witnesses."},
       {t:"He was a Roman, so he could not describe a Roman disaster fairly or accurately.", why:"Being Roman doesn’t make Pliny unreliable. It matters more what he could see and why he wrote."},
       {t:"Vesuvius never erupted.", why:"Excavations at Pompeii and Herculaneum confirm that Vesuvius erupted."}]},
-    {id:"e2u9-l4-x5", after:4, type:"sort", q:"Is Pliny’s letter strong or weak evidence for each claim?", buckets:["Fairly strong evidence","Weak evidence on its own"], items:[
+    {id:"e2u9-l4-x5", after:4, type:"sort", q:"Pliny the Younger watched Vesuvius erupt from across a bay. His uncle, Pliny the Elder, sailed toward it and died. Years later, Pliny described that day in a letter. Is the letter strong or weak evidence for each claim?", buckets:["Fairly strong evidence","Weak evidence on its own"], items:[
       {t:"A huge cloud rose over the mountain on the day of the eruption.", b:0, why:"Pliny saw the cloud himself, and later science and archaeology fit his description."},
       {t:"Pliny the Elder behaved with great calm and courage.", b:1, why:"Pliny wanted to honor his uncle, and he didn’t see his last hours."},
       {t:"Ash and stones fell for many hours.", b:0, why:"Pliny describes the ash and stones, and excavations confirm deep layers of ash and pumice."},
@@ -715,7 +715,7 @@ ICA.addUnit({
       {t:"A woven cotton cloth", b:0, why:"Cotton comes from a plant, and plants are living things."},
       {t:"A stone statue", b:1, why:"Stone was never alive, so it can’t be dated this way."}]},
     {id:"e2u9-l6-x5", after:5, type:"number", q:"Carbon-14 loses half its amount in about 5,730 years. Roughly how many years would pass before only **one quarter** of the original carbon-14 is left?", answer:11460, tol:60, unit:"years", why:"One quarter is half of a half, so it takes two half-lives: 5,730 + 5,730 = 11,460 years.", wrongs:[{v:5730, tol:60, why:"After one half-life, one half is left, not one quarter. You need two half-lives."},{v:22920, tol:100, why:"You counted four half-lives, and that leaves one sixteenth. You only need two for one quarter."},{v:17190, tol:100, why:"You counted three half-lives, and that leaves one eighth. You only need two for one quarter."}]},
-    {id:"e2u9-l6-x6", after:6, type:"mcq", q:"How did researchers fix the date 1021 CE for wood cut at L’Anse aux Meadows?", options:[
+    {id:"e2u9-l6-x6", after:6, type:"mcq", q:"Researchers showed that some wood at L’Anse aux Meadows, a Norse site in Canada, was cut in 1021 CE. How did they get that exact year?", options:[
       {t:"They read a date written in a Norse document that archaeologists found buried at the site.", why:"Archaeologists didn’t find a document like that. The date came from the wood itself."},
       {t:"They found a solar-storm carbon-14 spike in the rings, then counted rings to the bark.", ok:true, why:"The spike marked a year that scientists already knew, 993 CE. They counted the rings from there out to the bark and got 1021, the year when the wood was cut."},
       {t:"They used the law of superposition alone.", why:"Layers show the order in which things happened. They can’t give you a single calendar year."},
@@ -860,7 +860,7 @@ ICA.addUnit({
       {t:"Outcomes depended on things that could have gone differently.", ok:true, why:"Events depended on people’s choices, on chance and on timing, so they could have ended another way."},
       {t:"Only individuals, not conditions, cause events.", why:"Contingency is about how uncertain outcomes are. It doesn’t tell you which kind of cause matters."},
       {t:"Historians cannot explain anything.", why:"Historians can still explain events. Contingency just makes them more careful when they do."}]},
-    {id:"e2u9-l7-x6", after:5, type:"mcq", q:"Which is the **best** counterfactual question for weighing the causes of the failed invasion of 1281?", options:[
+    {id:"e2u9-l7-x6", after:5, type:"mcq", q:"In 1281, a fleet sent by the Yuan rulers of China failed to invade Japan. Which “what if” question is **best** for weighing the causes of this failure?", options:[
       {t:"What if the Yuan fleet had had modern aircraft?", why:"This question changes too much, and it takes you far away from the evidence."},
       {t:"What if the 1281 typhoon had arrived a few weeks later?", ok:true, why:"This question changes only one thing. It helps you weigh how much the storm mattered compared with the defenses."},
       {t:"What if Japan had been in a different ocean?", why:"If you change the geography this much, you don’t learn anything useful about the real causes."},
@@ -956,7 +956,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u9-l8-x1", after:2, type:"sort", q:"A town between 1850 and 1950. Sort each item.", buckets:["Change","Continuity"], items:[
+    {id:"e2u9-l8-x1", after:2, type:"sort", q:"A historian compares a town in 1850 and in 1950. Is each item a change or a continuity?", buckets:["Change","Continuity"], items:[
       {t:"A railway reached the town in 1880.", b:0, why:"The town had no railway before, so this is a change."},
       {t:"Most families still grew rice on the same fields.", b:1, why:"Most families kept farming in the same way, so this is continuity."},
       {t:"The local language was still spoken at home.", b:1, why:"People went on speaking the same language at home, so this is continuity."},
@@ -1083,8 +1083,8 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u9-l9-x1", after:1, type:"mcq", q:"Spanish and Nahua accounts of the 1520 attack at the festival of Toxcatl disagree. On what do they **agree**?", options:[
-      {t:"That Alvarado’s soldiers attacked the people gathered for the festival", ok:true, why:"Both sides say who attacked and what happened. They disagree about why."},
+    {id:"e2u9-l9-x1", after:1, type:"mcq", q:"Spanish and Nahua accounts disagree about a 1520 attack at Toxcatl, a Mexica religious festival. On what do they **agree**?", options:[
+      {t:"That Spanish soldiers under Alvarado attacked the people at the festival", ok:true, why:"Both sides say who attacked and what happened. They disagree about why."},
       {t:"That the Mexica were planning an uprising", why:"The Spanish claimed this. Nahua accounts describe an attack on unarmed people who were celebrating."},
       {t:"That nobody was killed", why:"Both sides describe many deaths."},
       {t:"That the attack happened in a different city, far from the Great Temple of Tenochtitlan", why:"Both place it at the Great Temple courtyard in Tenochtitlan."}]},
@@ -1215,11 +1215,11 @@ ICA.addUnit({
       ["New questions","Historians in the 1960s study the lives of factory workers","Social historians asked about people that earlier histories had ignored."],
       ["Different weights","Two historians agree on the causes of a war but rank them differently","The two historians agree on the facts, but they disagree about how important each cause was."],
       ["Different approach","A gender historian studies women’s work in a famous trading city","When historians look at a topic in a new way, they find new questions and sources."]]},
-    {id:"e2u9-l10-x3", after:3, type:"order", q:"Put the main stages of research on Great Zimbabwe in order.", items:[
+    {id:"e2u9-l10-x3", after:3, type:"order", q:"Put these stages in the story of Great Zimbabwe, an old stone city in southern Africa, in order.", items:[
       {t:"Shona ancestors build the city", why:"They built the city between about 1100 and 1450 CE."},
       {t:"Bent credits Phoenicians, without good evidence", why:"Bent dug at the site in 1891 and published his claim in 1892."},
       {t:"Randall-MacIver excavates and concludes the city is African and medieval", why:"Randall-MacIver excavated in 1905 and published his conclusion in 1906."},
-      {t:"Caton-Thompson’s excavation confirms his conclusion", why:"Caton-Thompson excavated in 1929 and published the results in 1931."},
+      {t:"Caton-Thompson’s excavation confirms Randall-MacIver’s conclusion", why:"Caton-Thompson excavated in 1929 and published the results in 1931."},
       {t:"Radiocarbon dates support a medieval date", why:"The radiocarbon dates came in the 1950s."}]},
     {id:"e2u9-l10-x4", after:3, type:"mcq", q:"Why did the claim that outsiders built Great Zimbabwe lose support among scholars?", options:[
       {t:"Because excavations and dating showed it was African and medieval", ok:true, why:"Scholars gave up the claim because the evidence was against it."},
@@ -1479,7 +1479,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u9-l12-x1", after:2, type:"mcq", q:"What was the real disagreement between Columbus and his critics?", options:[
+    {id:"e2u9-l12-x1", after:2, type:"mcq", q:"Before Columbus sailed west in 1492, what did he and his critics really disagree about?", options:[
       {t:"Whether the Earth was round or flat", why:"Educated people on both sides knew that the Earth was round. The flat-Earth story is a myth."},
       {t:"How big the Earth was", ok:true, why:"Columbus thought the Earth was much smaller than it is, and his critics were right."},
       {t:"Whether ships could sail at all", why:"Ships had already sailed long distances for centuries."},
@@ -1489,7 +1489,7 @@ ICA.addUnit({
       ["Medieval people thought the Earth was flat","Medieval scholars accepted a round Earth; the myth grew in the 1800s","Irving, Draper and White spread the story about the flat Earth."],
       ["Vikings wore horned helmets","No Viking-age helmet with horns has been found","The picture of horned helmets spread in the 1800s, and opera costumes helped."],
       ["Everyone in the Middle Ages died at 30","Low averages came from child deaths; many adults lived much longer","One average can hide very different groups, such as children who died young and adults who lived long."]]},
-    {id:"e2u9-l12-x4", after:3, type:"mcq", q:"How did Lorenzo Valla show in 1440 that the *Donation of Constantine* was a forgery?", options:[
+    {id:"e2u9-l12-x4", after:3, type:"mcq", q:"The *Donation of Constantine* was presented as a Roman emperor’s document from the 300s. How did Lorenzo Valla show in 1440 that it was a forgery?", options:[
       {t:"He found the original document and showed it was in a different, later handwriting.", why:"Valla’s main method was to study the language of the text, not the handwriting."},
       {t:"He showed that its Latin used words and forms from a later time.", ok:true, why:"The text contained anachronisms: Latin that didn’t exist yet in the 300s. So it couldn’t come from that time."},
       {t:"He used radiocarbon dating.", why:"Radiocarbon dating was only developed in the 1900s."},
@@ -1692,7 +1692,7 @@ ICA.addUnit({
     {id:"historical-forgery", term:"Forgery (historical)", def:"A fake document or object made to look like a genuine one from the past, such as the *Donation of Constantine*.", codex:"history-myths"}
   ],
   bank:[
-    {id:"e2u9-q01", lesson:"e2u9-l1", level:1, q:"In this primer, what is **history**?", options:[
+    {id:"e2u9-q01", lesson:"e2u9-l1", level:1, q:"For historians, the past and **history** aren’t the same thing. What is **history**?", options:[
       {t:"Every event that has ever happened, recorded or not, in every place", why:"This describes the past. History is the account of it that we build from evidence."},
       {t:"Our account of the past, built from evidence", ok:true, why:"History is what we can find out about the past and how we explain it."},
       {t:"A list of important dates in the right order", why:"A list like this is a chronology. History also explains how and why things happened."},
@@ -1717,7 +1717,7 @@ ICA.addUnit({
       {t:"Ask what evidence could support the date, and look for it", ok:true, why:"Old directories, maps, tax lists or newspapers could show when a bakery first appeared at that address."},
       {t:"Ask the oldest customer and treat the answer as final proof", why:"A memory is useful evidence, but it should be compared with other sources."},
       {t:"Decide it is false, because many signs like this exaggerate", why:"If Tomás rejects the date without evidence, that’s as weak as accepting it without evidence."}]},
-    {id:"e2u9-q06", lesson:"e2u9-l1", level:3, q:"Hana says, “Nobody wrote anything down in this valley before 1600, so we can know nothing about life there before then.” Which reply best fits the lesson?", options:[
+    {id:"e2u9-q06", lesson:"e2u9-l1", level:3, q:"Hana says, “Nobody wrote anything down in this valley before 1600, so we can know nothing about life there before then.” Which reply is best?", options:[
       {t:"She is right: without writing, history is impossible.", why:"There was no writing for most of human time, but historians and archaeologists still study it."},
       {t:"Objects, buildings, bones and spoken traditions are also evidence.", ok:true, why:"This kind of evidence isn’t written, but it can tell us a lot about how people lived."},
       {t:"We can know everything, because people never change their ways of living over the centuries.", why:"Ways of life do change, and claims about the past still need evidence."},
@@ -1737,7 +1737,7 @@ ICA.addUnit({
       {t:"a primary source, because it shows how a writer of the 1890s described the region", ok:true, why:"His question is about what people thought in the 1890s, and this book is direct evidence of that."},
       {t:"a tertiary source, because it summarizes others", why:"A travel book is one person’s account, not a summary of studies."},
       {t:"a secondary source, because it is about Africa", why:"The topic doesn’t decide what kind of source it is. His question does."}]},
-    {id:"e2u9-q10", lesson:"e2u9-l2", level:2, q:"Why might a historian use both Cortés’s letters and the Nahua accounts in the *Florentine Codex*?", options:[
+    {id:"e2u9-q10", lesson:"e2u9-l2", level:2, q:"To study the Spanish conquest of Mexico, why might a historian use both Cortés’s letters and the Nahua accounts in the *Florentine Codex*?", options:[
       {t:"Because they come from opposite sides and show different views of the same events", ok:true, why:"When historians compare the two sides, they see what each one stresses or leaves out."},
       {t:"Because two sources are always enough", why:"There’s no fixed number of sources. You compare these two so that you hear more than one side."},
       {t:"Because they agree on every detail", why:"The two sources often disagree, and that’s why a historian needs both."},
@@ -1892,7 +1892,7 @@ ICA.addUnit({
       {t:"“Mistakes were made in planning and building the new canal.”", why:"This sentence doesn’t tell you who made the mistakes."},
       {t:"“The governor’s troops burned the villages.”", ok:true, why:"The sentence says who acted. A historian should do this whenever the evidence shows it."},
       {t:"“The famine came and went.”", why:"This sounds as if no one’s decisions affected the famine."}]},
-    {id:"e2u9-q41", lesson:"e2u9-l7", level:3, q:"Lucía writes: “The 1281 invasion failed only because of the typhoon.” Which reply best uses this lesson?", options:[
+    {id:"e2u9-q41", lesson:"e2u9-l7", level:3, q:"Lucía writes: “The 1281 Mongol invasion of Japan failed only because of the typhoon.” Which reply is best?", options:[
       {t:"She is right: the storm was the only cause, as the word *kamikaze* proves", why:"People gave the storm this name later. It shows how they remembered the storm, not that it was the only cause."},
       {t:"The storm mattered, but so did the defenses built after 1274", ok:true, why:"Chance and human choices both shaped what happened, and historians weigh them."},
       {t:"The storm did not happen; it is a legend", why:"Sources from both sides describe the storms."},
@@ -1947,7 +1947,7 @@ ICA.addUnit({
       {t:"They contain no numbers", why:"The books contain many numbers. The problem is that you only see the enslavers’ perspective."},
       {t:"They were written after slavery ended", why:"Most of these books were written during slavery, not after it."},
       {t:"Enslaved people did not take part in the daily work and life of the plantation", why:"Enslaved people did the work. The records just don’t show their own voices."}]},
-    {id:"e2u9-q52", lesson:"e2u9-l9", level:2, q:"Which sentence best follows the rule of naming actors **precisely**?", options:[
+    {id:"e2u9-q52", lesson:"e2u9-l9", level:2, q:"Which sentence says most **precisely** who did what?", options:[
       {t:"“The Mongols destroyed everything wherever they went.”", why:"This blames a whole people, across a huge time and area, and it isn’t accurate."},
       {t:"“Things were destroyed in Baghdad.”", why:"This doesn’t tell you who destroyed things."},
       {t:"“In 1258, Mongol forces under Hülegü captured and sacked Baghdad.”", ok:true, why:"The sentence names the force, its leader, the place and the date."},
@@ -1957,7 +1957,7 @@ ICA.addUnit({
       {t:"The silence needs explaining, perhaps by censorship or fear", ok:true, why:"Ask why the newspaper was silent. Who controlled it, and what was it allowed to print?"},
       {t:"The police invented it", why:"It’s possible, but you’d need other evidence. The newspaper’s silence alone doesn’t show it."},
       {t:"Neither source can be used", why:"You can use both sources, and the difference between them tells you something too."}]},
-    {id:"e2u9-q54", lesson:"e2u9-l9", level:3, q:"Fatima reads: “By the standards of the time, the forced removal of the villagers was acceptable.” Which reply best uses this lesson?", options:[
+    {id:"e2u9-q54", lesson:"e2u9-l9", level:3, q:"Fatima reads: “By the standards of the time, the forced removal of the villagers was acceptable.” Which reply is best?", options:[
       {t:"That’s right: we can never judge the past", why:"Historians can describe harm clearly and judge with evidence. At the same time, they can explain what people believed back then."},
       {t:"Ask whose standards: the villagers and some others at the time may have protested", ok:true, why:"People at the time disagreed, and the people who were harmed are part of “the time” too."},
       {t:"Ignore the officials’ reasons completely, because they acted wrongly and their views do not matter", why:"The officials’ reasons are evidence. You can understand them without excusing them."},
@@ -1977,7 +1977,7 @@ ICA.addUnit({
       {t:"Rejecting overwhelming evidence and never changing, whatever is found", ok:true, why:"People who deny history start from a conclusion and don’t follow the evidence."},
       {t:"Disagreeing with another historian about which cause mattered most", why:"It’s normal for historians to disagree about how much each cause mattered."},
       {t:"Changing a conclusion after a new archaeological dig at the site", why:"A historian who follows new evidence is doing honest revision."}]},
-    {id:"e2u9-q58", lesson:"e2u9-l10", level:2, q:"What does the Great Zimbabwe story mainly teach about interpretation?", options:[
+    {id:"e2u9-q58", lesson:"e2u9-l10", level:2, q:"Colonial-era writers claimed that outsiders built Great Zimbabwe, a stone city in Africa. What does the story of this claim mainly teach about interpretation?", options:[
       {t:"Prejudice can distort an account, and evidence can correct it", ok:true, why:"Colonial writers’ claims lost their support when excavations and dating showed that Africans had built the city."},
       {t:"Interpretations change only because of fashion", why:"In this story, the interpretation changed because of evidence."},
       {t:"Governments always protect accurate history from people who want to change it", why:"In the 1960s and 1970s a government tried to suppress the accurate account."},
@@ -1993,7 +1993,7 @@ ICA.addUnit({
       {t:"The facts must be unknown, or they would agree on what to call the rebellion", why:"The two historians agree on the facts, so the problem isn’t missing evidence."},
       {t:"It doesn’t matter what an event is called", why:"A label shapes how readers understand an event, so historians argue about it."}]},
     {id:"e2u9-q61", lesson:"e2u9-l11", level:1, q:"What is **collective memory**?", options:[
-      {t:"The way a group remembers its past together, through stories, holidays and monuments", ok:true, why:"Halbwachs argued that groups shape how people remember."},
+      {t:"The way a group remembers its past together, through stories, holidays and monuments", ok:true, why:"Halbwachs, a French sociologist, argued that groups shape how people remember."},
       {t:"A computer database of historical documents", why:"This is an archive or a database, not collective memory."},
       {t:"The total of everything every person remembers", why:"A group shares its collective memory and shapes it. You can’t just add up what each person remembers."},
       {t:"A history book written by a large team of historians from many different countries", why:"A book doesn’t become collective memory because a team wrote it."}]},
@@ -2007,8 +2007,8 @@ ICA.addUnit({
       {t:"Because memorials always contain mistakes about dates", why:"The dates may be right. It matters more whose purposes the memorial shows."},
       {t:"Because no one who fought was still alive", why:"Some people who fought may still have been alive. It matters more why the memorial was built."},
       {t:"Because stone does not last long", why:"Stone lasts well, so this isn’t the reason."}]},
-    {id:"e2u9-q64", lesson:"e2u9-l11", level:2, q:"Which description of a debate about an old statue fits this primer’s approach?", options:[
-      {t:"“The city is wrong to keep it, and the people who want it kept are mistaken.”", why:"This takes a side in a current dispute, but the primer only describes it."},
+    {id:"e2u9-q64", lesson:"e2u9-l11", level:2, q:"People disagree about what a city should do with an old statue. Which sentence describes the debate without taking a side?", options:[
+      {t:"“The city is wrong to keep it, and the people who want it kept are mistaken.”", why:"This takes a side in a current dispute. It doesn’t just describe the choices and arguments."},
       {t:"“Some want it moved to a museum; others want it kept with a new plaque.”", ok:true, why:"The sentence describes the choices and arguments without judging them."},
       {t:"“Statues don’t matter.”", why:"This dismisses the debate and doesn’t describe it."},
       {t:"“The city is right to keep it.”", why:"This also takes a side in a current dispute."}]},
@@ -2039,7 +2039,7 @@ ICA.addUnit({
       {t:"Because there are no sources at all about the Vikings", why:"There are texts about the Vikings and many archaeological finds."}]},
     {id:"e2u9-q70", lesson:"e2u9-l12", level:2, q:"A website says a famous ruler said a well-known line, but gives no source. What is the **best** first step?", options:[
       {t:"Share it if it sounds like something the ruler would say", why:"A quote can sound right and still not be real."},
-      {t:"Read sideways and trace the quote to its first source", ok:true, why:"Many famous quotes first appear long after the person lived."},
+      {t:"Check other sources and trace the quote to where it first appeared", ok:true, why:"Many famous quotes first appear long after the person lived."},
       {t:"Believe it if more than ten websites repeat exactly the same words", why:"Websites copy each other, so ten of them don’t prove anything."},
       {t:"Reject it, because all quotes are fake", why:"Many quotes are real, so check this one before you decide."}]},
     {id:"e2u9-q71", lesson:"e2u9-l12", level:3, q:"A speaker says: “Our neighbors have attacked us for a thousand years, so we can never trust them.” What is the main problem?", options:[

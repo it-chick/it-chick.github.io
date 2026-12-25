@@ -527,8 +527,8 @@ function results(){
   var n = G.log.length, acc = n ? Math.round(100 * G.right / n) : 0, grade = AFX.grade(G.right, n, 10), base = "../", ja = jaOn();
   AFX.sfx(isBest ? "best" : G.right === n && n ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? "Every egg in the right basket. Beautifully done!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Those phrases are sticking." :
-    grade === "A" ? "So close! Look at the one or two you missed below." : grade === "B" ? "Nice work. The ones to practice are marked below." : "Good practice. Say each phrase below out loud: that helps it stick.";
+  var line = grade === "S" ? "Every egg in the right basket. Beautifully done!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! You’re remembering those phrases." :
+    grade === "A" ? "So close! Look at the one or two you missed below." : grade === "B" ? "Nice work. The ones to practice are marked below." : "Good practice. Say each phrase below out loud: that helps you remember it.";
   /* the phrases to practice first, then the ones sorted right */
   var rows = G.log.filter(function(x){ return !x.ok; }).concat(G.log.filter(function(x){ return x.ok; })).map(function(x){ var e = x.e;
     return '<li' + (x.ok ? '' : ' class="no"') + '><span class="k" lang="en">' + esc(phrase(e)) + '</span>' + (ja && e.ja ? '<span class="ja" lang="ja">' + esc(e.ja) + '</span>' : '') + '<span class="x" lang="en">' + esc(e.ex) + '</span>' +

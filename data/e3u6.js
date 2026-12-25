@@ -247,7 +247,7 @@ ICA.addUnit({
           q:"話す (speak) is a godan verb. What is its potential form?",
           options:[
             {t:"話せる", ok:true, why:"話す is godan, so す moves to the え row (せ) and you add る."},
-            {t:"話される", why:"話される is the passive (“is spoken”), which Unit 7 teaches. The potential of a godan verb is え row + る: 話せる."},
+            {t:"話される", why:"話される is the passive (“is spoken”). The potential of a godan verb is え row + る: 話せる."},
             {t:"話すられる", why:"られる is for ichidan verbs, where it replaces る. 話す is godan, so it becomes 話せる."},
             {t:"話しれる", why:"し is the い-row sound (as in 話します). For the potential, you need the え row: せ."}
           ]
@@ -262,7 +262,7 @@ ICA.addUnit({
           hint:"う moves to the え row, then add る.",
           hint2:"The え-row partner of う is え.",
           wrongs:[
-            {v:"あわれる", why:"あわれる is the passive (“is met”), which Unit 7 teaches. The potential of a godan verb is え row + る: あえる."},
+            {v:"あわれる", why:"あわれる is the passive (“is met”). The potential of a godan verb is え row + る: あえる."},
             {v:"あいれる", why:"い is the い-row sound (as in [会]{あ}います). For the potential, you need the え row: え."},
             {v:"あえれる", why:"You added an extra れ. う becomes え, and then you only need る."}
           ],
@@ -1698,7 +1698,7 @@ ICA.addUnit({
             {v:"きれば", why:"In the ば-form, [来]{く}る keeps the reading く: [来]{く}れば."},
             {v:"これば", why:"The kanji is read こ in [来]{こ}ない and [来]{こ}られる. In the ば-form, it’s く: [来]{く}れば."},
             {v:"くるば", why:"You can’t add ば to the dictionary form. る becomes れ first: [来]{く}れば."},
-            {v:"きたら", why:"きたら is the たら-form, which you’ll meet in Lesson 6. Here you need the ば-form: る → れば, and 来る keeps く: [来]{く}れば."}
+            {v:"きたら", why:"きたら is the たら-form. Here you need the ば-form: る → れば, and 来る keeps く: [来]{く}れば."}
           ],
           why:"[来]{く}る becomes [来]{く}れば, and it’s read くれば.",
           book:"Write the ば-form of 来る (くる, come) in hiragana: 「明日早く___、会えますよ。」"
@@ -1734,7 +1734,7 @@ ICA.addUnit({
             {
               t:"[駅]{えき}に[着]{つ}けば、[電話]{でんわ}してください。",
               b:1,
-              why:"Arriving is an action, and the same person then calls. Most speakers find a request after this ば unnatural. The next lesson gives the natural form, [着]{つ}いたら."
+              why:"Arriving is an action, and the same person then calls. Most speakers find a request after this ば unnatural. The natural form here is [着]{つ}いたら."
             }
           ]
         }
@@ -2544,7 +2544,7 @@ ICA.addUnit({
           id:"e3u6-l4-x10",
           after:3,
           type:"type",
-          q:"You tell a friend that Toby gave Sōta, the Satōs’ grandson, a manga. Type the missing verb in hiragana, polite past: 「トビーさんはそうたくんにマンガを___。」",
+          q:"You tell a friend that Toby gave a manga to a boy named Sōta. Neither of them is in your family. Type the missing verb in hiragana, polite past: 「トビーさんはそうたくんにマンガを___。」",
           answer:"あげました",
           wrongs:[
             {v:"くれました", why:"くれる is only for giving toward the speaker or the speaker’s side. Here one person gives to another, so あげました."},
@@ -3611,7 +3611,7 @@ ICA.addUnit({
           hint2:"Doing something now so that it is ready for later.",
           wrongs:[
             {v:"しまいます", why:"～てしまう stresses finishing or regret. For something you do to get ready, use ～ておく: [掃除]{そうじ}しておきます."},
-            {v:"あります", why:"～てある describes a result you can see (Unit 7). For something you do to get ready, use ～ておきます."},
+            {v:"あります", why:"～てある describes a result you can see. For something you do to get ready, use ～ておきます."},
             {v:"います", why:"～ています is for an action in progress. For something you do to get ready for later, use ～ておきます."}
           ],
           why:"With ～ておく, you do something now so that it’s ready later: [掃除]{そうじ}して + おきます.",
@@ -5317,7 +5317,7 @@ ICA.addUnit({
       id:"e3u6-q23",
       lesson:"e3u6-l10",
       level:3,
-      q:"Toby is out at the harbor recording an old fisherman. He tells his professor on the phone: “I’ll call the fisherman once I’m back at the university.” Which sentence fits?",
+      q:"Toby is out at the harbor. He tells his professor on the phone: “I’ll call the fisherman once I’m back at the university.” Which sentence fits?",
       options:[
         {t:"[大学]{だいがく}に[戻]{もど}ったら、[漁師]{りょうし}さんに[電話]{でんわ}します。", ok:true, why:"Toby will surely get back, so he uses たら for “once”. A plan can follow たら."},
         {t:"[大学]{だいがく}に[戻]{もど}ると、[漁師]{りょうし}さんに[電話]{でんわ}します。", why:"A one-time plan like 電話します can’t follow と."},
@@ -5417,7 +5417,7 @@ ICA.addUnit({
       id:"e3u6-q30",
       lesson:"e3u6-l4",
       level:1,
-      q:"Choose the particle this lesson teaches for an organization: [市]{し}___[手紙]{てがみ}をもらいました。 (I got a letter from the city office.)",
+      q:"Which particle is best here, for an organization? [市]{し}___[手紙]{てがみ}をもらいました。 (I got a letter from the city office.)",
       options:[
         {t:"から", ok:true, why:"When you receive something from an organization, から is the usual choice and the one textbooks teach."},
         {t:"に", why:"に is fine for a person who gives. For an organization such as a city office or a company, から is the usual choice."},
@@ -5694,7 +5694,7 @@ ICA.addUnit({
       level:3,
       q:"Aoi has a presentation tomorrow and has hardly slept for two nights. Mariya wants to give her friendly advice. Which is best?",
       options:[
-        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}たほうがいいよ。", ok:true, why:"The た-form + ほうがいい gives friendly advice. The casual style suits two roommates."},
+        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}たほうがいいよ。", ok:true, why:"The た-form + ほうがいい gives friendly advice. The casual style suits two friends."},
         {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}ないほうがいいよ。", why:"This gives the opposite advice: “you’d better not go to bed early”."},
         {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}てみたほうがいいよ。", why:"With ～てみる (try and see), going to bed sounds like an experiment, which is odd here. For plain advice, say [寝]{ね}たほうがいい."},
         {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}なければなりません。", why:"This says in a formal style that Aoi must go to bed. Between friends, it sounds stiff and bossy."}
@@ -5953,7 +5953,7 @@ ICA.addUnit({
       level:2,
       q:"What does 「[窓]{まど}を[開]{あ}けていただけませんか。」 do?",
       options:[
-        {t:"It asks someone, very politely, to open the window.", ok:true, why:"～ていただけませんか is the most polite request in this lesson."},
+        {t:"It asks someone, very politely, to open the window.", ok:true, why:"～ていただけませんか is a very polite way to ask someone for a favor."},
         {t:"It offers to open the window for someone.", why:"To make an offer, you’d say [開]{あ}けましょうか."},
         {t:"It says that someone opened the window for you.", why:"“Someone opened it for you” would be [開]{あ}けてくださいました. This sentence is a question that asks for a favor."},
         {t:"It says that you can’t open the window.", why:"“You can’t open it” would be [開]{あ}けられません. いただけませんか is a polite request."}

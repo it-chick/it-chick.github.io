@@ -130,7 +130,7 @@ ICA.addUnit({
       {t:"My point, in one sentence", why:"Once you know the outcome you want, write down the point that leads to it."},
       {t:"One fact or example", why:"A fact or an example comes after the point, because it supports it."},
       {t:"One question to ask", why:"End with a question about something you need to know, or one that helps the group decide."}]},
-    {id:"a1u13-l1-x4", after:7, type:"match", q:"Match each part of a contribution with an example.", pairs:[
+    {id:"a1u13-l1-x4", after:7, type:"match", q:"Match each part of what you say in a meeting with an example.", pairs:[
       ["Link","“On the budget question…”","Mentioning the budget question shows the group where your point fits."],
       ["Point","“I think we should print fewer flyers.”","The speaker gives their view in one sentence."],
       ["Reason","“Only 40 people used the flyer code last time.”","The number of people who used the code is a fact, and it supports the point about printing fewer flyers."],
@@ -296,7 +296,7 @@ ICA.addUnit({
       {t:"Holding side conversations at the table", b:1, why:"The microphone may not pick up a side conversation, so people online can’t follow it."},
       {t:"Repeating questions from the room", b:0, why:"People online may not hear a question from the room, so repeat it for them."},
       {t:"Pointing at a whiteboard nobody online can see", b:1, why:"If people online can’t see the whiteboard, they don’t know what you’re talking about."}]},
-    {id:"a1u13-l2-x8", after:11, type:"spot", q:"Tap the parts of Farhan’s close that give an owner and a date.", ask:"gives an owner and a date", parts:[
+    {id:"a1u13-l2-x8", after:11, type:"spot", q:"Farhan is ending a meeting. Tap the parts that say who will do something, and by when.", ask:"gives an owner and a date", parts:[
       {t:"“So we have all four Saturdays covered", flag:false, why:"Farhan says what the group has decided, but this part gives no owner and no date."},
       " ",{t:"except the 20th in the afternoon.", flag:false, why:"Farhan names the time that nobody covers yet. This part doesn’t say who will do something about it."},
       " ",{t:"Tomasz will ask the youth group by Wednesday.", flag:true, why:"You learn who will do it (Tomasz), what the task is and when it will be done."},
@@ -428,7 +428,7 @@ ICA.addUnit({
       {t:"“We have no lunch for 60 people on Friday.”", b:1, why:"Now the listener knows why the problem matters: 60 people won’t have lunch."},
       {t:"“I’ve called two other caterers this morning.”", b:2, why:"The speaker has already called two caterers, so this line is about what they’re doing."},
       {t:"“Can you approve a budget of up to $900?”", b:3, why:"The speaker asks for a decision about money, so this line says what they need."}]},
-    {id:"a1u13-l3-x7", after:7, type:"spot", q:"Tap every part of Ji-ho’s “after” update that says what happens next or what he needs from the owner.", ask:"next or need", parts:[
+    {id:"a1u13-l3-x7", after:7, type:"spot", q:"Ji-ho is reporting to a project’s owner. Tap every part that says what happens next or what he needs from the owner.", ask:"next or need", parts:[
       {t:"“The move is at risk: amber.", flag:false, why:"Ji-ho gives the headline and the status here, not the next step."},
       " ",{t:"Dates in about 300 older records are in the wrong format.", flag:false, why:"Here Ji-ho explains what the problem is."},
       " ",{t:"We’ll check again on Monday.", flag:true, why:"Ji-ho says what will happen next and on which day."},
@@ -553,18 +553,18 @@ ICA.addUnit({
       ["Task","Your responsibility or goal","The task tells the listener what you had to do."],
       ["Action","The steps you took yourself","The action covers the steps that you took, and it’s the main part of the answer."],
       ["Result","The outcome, and what you learned","The result says how the story ended. Be specific if you can."]]},
-    {id:"a1u13-l4-x4", after:2, type:"mcq", q:"According to the rough guide, which part of a STAR answer should be the longest?", options:[
+    {id:"a1u13-l4-x4", after:2, type:"mcq", q:"In a STAR answer to an interview question, which part should usually be the longest?", options:[
       {t:"Situation", why:"The listener only needs a little background, so keep the situation short."},
       {t:"Task", why:"One sentence is usually enough for the task."},
       {t:"Action", ok:true, why:"The action should take up about 60% of the answer, because it says what you did."},
       {t:"Result", why:"The result is important, but you should keep it short."}]},
-    {id:"a1u13-l4-x5", after:3, type:"spot", q:"Tap the sentences in Rahim’s answer that belong to the action.", ask:"action", parts:[
+    {id:"a1u13-l4-x5", after:3, type:"spot", q:"Rahim tells a story in a job interview. Tap the sentences that belong to the action: the steps Rahim took.", ask:"action", parts:[
       {t:"“One evening, a member arrived furious.”", flag:false, why:"Rahim tells you when it happened and who arrived, so this is the situation."},
       " ",{t:"“It was my job to calm things down.”", flag:false, why:"Rahim says what he was responsible for, so this is the task."},
       " ",{t:"“I let her finish and repeated back what had happened.”", flag:true, why:"Rahim uses “I” to say what he did, so this is an action."},
       " ",{t:"“I checked the schedule and booked her into a similar class.”", flag:true, why:"Rahim solved the problem in this step and tells it with “I,” so it’s an action."},
       " ",{t:"“She came to the morning class and left a good review.”", flag:false, why:"Rahim tells you how the story ended, so this is the result."}]},
-    {id:"a1u13-l4-x6", after:6, type:"mcq", q:"Kenji’s team project went well, and he keeps saying “we.” What should he change?", options:[
+    {id:"a1u13-l4-x6", after:6, type:"mcq", q:"In a job interview, Kenji describes a team project that went well, and he keeps saying “we.” What should he change?", options:[
       {t:"Nothing: “we” sounds modest, and modesty is always best", why:"If Kenji only says “we,” the interviewer can’t tell what he did himself."},
       {t:"Say what the team did in a few words, then use “I” for his own part", ok:true, why:"With “I,” the interviewer learns what Kenji did and what he’s good at."},
       {t:"Pretend he did everything alone", why:"It isn’t true that Kenji did everything, and follow-up questions may show that."},
@@ -840,13 +840,13 @@ ICA.addUnit({
       {t:"About 120 to 150", ok:true, why:"Most speakers say about this many words in a minute when they talk naturally."},
       {t:"About 250 to 300, if you speak quickly", why:"At that speed, you’d be much too fast for people to follow."},
       {t:"About 500", why:"At a natural pace, 500 words would take you several minutes."}]},
-    {id:"a1u13-l6-x5", after:3, type:"spot", q:"Tap the parts of Oluwaseun’s first try that a listener is likely to stop hearing.", ask:"buzzwords or empty phrases", parts:[
+    {id:"a1u13-l6-x5", after:3, type:"spot", q:"Oluwaseun is practicing a short introduction for a job event. Tap the buzzwords and empty phrases.", ask:"buzzwords or empty phrases", parts:[
       {t:"I was a nurse for eight years.", flag:false, why:"Eight years as a nurse is a clear fact, and listeners can remember it."},
       " ",{t:"I know Excel, SQL and a bit of Python.", flag:false, why:"It’s a list, but Excel, SQL and Python are specific skills."},
       " ",{t:"I’m passionate about data", flag:true, why:"“Passionate” is a buzzword, and it doesn’t show the listener anything."},
       " ",{t:"and I’m a team player.", flag:true, why:"“Team player” is a buzzword too, and Oluwaseun gives no example of it."},
       " ",{t:"So, yeah.", flag:true, why:"These words say nothing, and Oluwaseun ends without asking for anything."}]},
-    {id:"a1u13-l6-x6", after:6, type:"match", q:"Match each listener with the best ask.", pairs:[
+    {id:"a1u13-l6-x6", after:6, type:"match", q:"Match each listener with the best request.", pairs:[
       ["A recruiter at a career fair","“Could I send you my résumé?”","A recruiter collects résumés, so it’s easy for them to say yes to this."],
       ["A possible client","“Could we have a 15-minute call next week?”","A short call is a small next step, so a possible client can easily agree to it."],
       ["A new colleague","“Who should I talk to about the project?”","The answer tells you who to talk to, so it helps you start well."],
@@ -977,12 +977,12 @@ ICA.addUnit({
       " ",{t:"I’ll show you three things.", flag:false, why:"Hana tells the audience what the plan is. They only need to listen."},
       " ",{t:"Diego will collect your questions for the end.", flag:false, why:"Hana explains what will happen with questions, but nobody has to do anything now."},
       " ",{t:"In the chat, type the name of one museum you love.", flag:true, why:"Everyone types something in the chat, so this is the first real interaction."}]},
-    {id:"a1u13-l7-x5", after:6, type:"mcq", q:"In a chat waterfall, why do people wait to press Enter?", options:[
+    {id:"a1u13-l7-x5", after:6, type:"mcq", q:"In a “chat waterfall,” everyone types an answer but waits to press Enter. Why do they wait?", options:[
       {t:"So the chat doesn’t crash", why:"A chat can handle many messages at once, so that isn’t the reason."},
       {t:"So all answers appear together, and people don’t copy the first one", ok:true, why:"Nobody can copy the first answer, so you see what people really think."},
       {t:"So the presenter has time to drink water", why:"The presenter may enjoy the short break, but it isn’t the reason for waiting."},
       {t:"Because most meeting apps let only one person type in the chat at a time", why:"In meeting apps, many people can type in the chat at the same time."}]},
-    {id:"a1u13-l7-x6", after:6, type:"match", q:"Match each goal with an interaction.", pairs:[
+    {id:"a1u13-l7-x6", after:6, type:"match", q:"You’re presenting online. Match each goal with a way to involve people.", pairs:[
       ["Check that people can hear you","A reaction (thumbs-up)","A thumbs-up takes a second, and you see at once whether people can hear you."],
       ["Choose between three options","A poll","With a poll, people choose an option and the app counts the answers for you."],
       ["Get everyone’s honest first answer","A chat waterfall","In a chat waterfall, all the answers appear together, so nobody is influenced by the others."],
@@ -1099,10 +1099,10 @@ ICA.addUnit({
       {t:"The details, briefly", why:"After the first sentence, briefly give the information that the listener needs."},
       {t:"One request", why:"Once the listener knows the details, say what you’d like them to do."},
       {t:"How to reply, with key details repeated", why:"If you repeat the key details at the end, the listener can reply without playing the message again."}]},
-    {id:"a1u13-l8-x3", after:2, type:"mcq", q:"Why does the “after” version of Joon-ho’s message work better?", options:[
+    {id:"a1u13-l8-x3", after:2, type:"mcq", q:"Joon-ho’s first voice message rambles and ends “call me back.” His second try works much better. Why, most likely?", options:[
       {t:"It is longer and more detailed", why:"The new message is about the same length, but it’s clearer."},
       {t:"It says the topic, the problem and the request, with the number twice", ok:true, why:"The listener only has to hear the message once to know what to do."},
-      {t:"It uses more polite words", why:"Both messages are about equally polite. The “after” version is clearer."},
+      {t:"It uses more polite words", why:"Politeness isn’t the point. The second message is clearer."},
       {t:"It avoids giving any numbers, because numbers are hard to hear in a recorded message", why:"Joon-ho does give a number, and he says it clearly and twice."}]},
     {id:"a1u13-l8-x4", after:1, type:"mcq", q:"What is the best way to say a phone number in a voice message?", options:[
       {t:"Once, quickly, so the message stays short", why:"If you say it once and quickly, the listener often misses it."},
@@ -1529,11 +1529,11 @@ ICA.addUnit({
       {t:"Memorize it word for word, so you can repeat it back to them", why:"If you repeat the ad, you don’t show any evidence that you can do the job."},
       {t:"Skip it: your answers should be the same for every job", why:"An answer works best when it’s linked to the job you’re applying for."},
       {t:"Count how many words it has, and make each of your answers about the same length", why:"The employer isn’t looking for answers of a certain length, so counting words won’t help you."}]},
-    {id:"a1u13-l11-x2", after:3, type:"match", q:"Match each question with the best shape for the answer.", pairs:[
+    {id:"a1u13-l11-x2", after:3, type:"match", q:"Match each interview question with the best structure for the answer.", pairs:[
       ["“Tell me about yourself.”","Present, past, future, ending with the job","You tell a short story about yourself, and it leads to this job."],
       ["“Tell me about a time you disagreed with someone.”","STAR, with “I”","“Tell me about a time” is a behavioral question, so it needs a true story."],
-      ["“What is your greatest weakness?”","Real weakness, action, progress, bridge","You learned this shape in lesson 5."],
-      ["“Why should we choose you?”","Two or three reasons, each with evidence","Choose reasons that link to the job card, and give evidence for each one."]]},
+      ["“What is your greatest weakness?”","Real weakness, action, progress, bridge","Name a real weakness, what you’re doing about it and your progress, then link back to the job."],
+      ["“Why should we choose you?”","Two or three reasons, each with evidence","Choose reasons that match the job, and give evidence for each one."]]},
     {id:"a1u13-l11-x3", after:4, type:"mcq", q:"In a video interview, the interviewer asks a long question that you didn’t fully understand. What should you do?", options:[
       {t:"Answer what you think it might be about", why:"If you guess, you may answer the wrong question."},
       {t:"Ask: “Could you say that again?” or check what they mean", ok:true, why:"It’s normal to check a question quickly, and it shows that you care about your answer."},
@@ -1549,20 +1549,20 @@ ICA.addUnit({
       {t:"Listen once for delivery", why:"The second time, listen for your pace, your pauses and clear endings."},
       {t:"Write one strength and one fix for each answer", why:"When you’ve listened for both, write notes, so you know what to work on next."},
       {t:"Record the weakest answer again, if you have time", why:"If you record the weakest answer again, you can practice your fix right away."}]},
-    {id:"a1u13-l11-x6", after:8, type:"spot", q:"Tap the parts of model answer 2 that are actions with “I”.", ask:"an action with “I”", parts:[
+    {id:"a1u13-l11-x6", after:8, type:"spot", q:"Someone tells an interviewer about disagreeing with a coach who wanted to cancel a session. Tap the actions told with “I”.", ask:"an action with “I”", parts:[
       {t:"“One Saturday it rained heavily.", flag:false, why:"The rain is part of the background, so this is the situation."},
       " ",{t:"I asked him why he wanted to cancel.", flag:true, why:"The speaker says what they did, using “I,” so this is an action."},
       " ",{t:"His reason was good.", flag:false, why:"Here the speaker tells us what they learned, not something they did."},
       " ",{t:"I called the school and checked the hall.", flag:true, why:"The speaker did two things here and uses “I,” so this is an action."},
       " ",{t:"Thirty-five children came.”", flag:false, why:"The number of children tells you how it turned out, so this is the result."}]},
-    {id:"a1u13-l11-x7", after:11, type:"mcq", q:"When you compare your starting and final recordings, what is the most useful note?", options:[
+    {id:"a1u13-l11-x7", after:11, type:"mcq", q:"You record an interview answer before and after practice. When you compare them, which note is most useful?", options:[
       {t:"“I sound terrible in both.”", why:"This note is too general. It doesn’t give you anything to practice."},
       {t:"“Clearer order and a real result now. Next: shorter situation.”", ok:true, why:"The note says what got better and what to work on next."},
       {t:"“Delete both and never record again.”", why:"Keep your recordings, because you can compare them and hear what has changed."},
       {t:"“The second take is better than the first, because it is longer and uses more words.”", why:"A longer answer isn’t always better. Use the rubric to compare your recordings."}]},
-    {id:"a1u13-l11-x8", after:12, type:"mcq", q:"Which plan is most likely to keep your new skills growing?", options:[
-      {t:"Choose one habit from the unit and use it for two weeks", ok:true, why:"If you practice a little and often, the new skill becomes a habit."},
-      {t:"Reread the whole unit once a year", why:"You build few habits by reading alone. You need to practice speaking too."},
+    {id:"a1u13-l11-x8", after:12, type:"mcq", q:"Which plan is most likely to keep your new speaking skills growing?", options:[
+      {t:"Choose one new speaking habit and use it for two weeks", ok:true, why:"If you practice a little and often, the new skill becomes a habit."},
+      {t:"Reread all your notes once a year", why:"You build few habits by reading alone. You need to practice speaking too."},
       {t:"Practice only on the day before a real interview", why:"One day before the interview, it’s too late to build a habit."},
       {t:"Try to change everything about the way you speak at once, starting tomorrow", why:"It’s hard to keep going when you try to change too many things at once."}]}
    ],
@@ -1835,24 +1835,24 @@ ICA.addUnit({
   ],
   bank:[
    /* ---- Lesson 1 ---- */
-   {id:"a1u13-q01", lesson:"a1u13-l1", level:1, q:"Which of these is NOT one of the four jobs of a meeting named in the lesson?", options:[
-     {t:"To share information", why:"Sharing information is one of the four jobs, and the question asks for the one that isn’t."},
-     {t:"To make a decision", why:"Making a decision is one of the four jobs named in the lesson."},
-     {t:"To decide who was to blame for a mistake", ok:true, why:"When a group looks for someone to blame, that’s complaint talk. It isn’t one of the four jobs."},
-     {t:"To keep a team connected", why:"Keeping a team connected is one of the four jobs, so it isn’t the answer here."}]},
+   {id:"a1u13-q01", lesson:"a1u13-l1", level:1, q:"Which of these is NOT a good job for a meeting?", options:[
+     {t:"To share information", why:"Sharing information is a good reason to meet, so it isn’t the answer."},
+     {t:"To make a decision", why:"Making a decision is a good reason to meet, so it isn’t the answer."},
+     {t:"To decide who was to blame for a mistake", ok:true, why:"When a group looks for someone to blame, that’s complaint talk. It isn’t a good use of a meeting."},
+     {t:"To keep a team connected", why:"Keeping a team connected is a good job for a meeting, so it isn’t the answer."}]},
    {id:"a1u13-q02", lesson:"a1u13-l1", level:2, q:"Which contribution is solution talk?", options:[
      {t:"“This printer is useless, as usual.”", why:"The speaker complains about the printer and suggests no next step."},
      {t:"“We lost two orders because the form crashed. Could we use the paper form until it’s fixed?”", ok:true, why:"The speaker gives a fact about the problem and then proposes something to do."},
      {t:"“Why does nobody ever listen to the front desk team?”", why:"It looks like a question, but it’s really a complaint."},
      {t:"“I don’t know what to say. It’s just bad, and it has been bad for months and months, ever since the update.”", why:"The speaker is unhappy but gives no fact and no next step."}]},
-   {id:"a1u13-q03", lesson:"a1u13-l1", level:1, q:"What are the four lines of a meeting note?", options:[
+   {id:"a1u13-q03", lesson:"a1u13-l1", level:1, q:"Before a meeting, you plan what to say in a four-line note. Which four lines help most?", options:[
      {t:"Outcome, point, fact, question", ok:true, why:"You write down what you want, your point, a fact to support it and a question."},
      {t:"Date, time, place, attendees", why:"These details tell you when and where the meeting is and who comes. They don’t help you plan what to say."},
-     {t:"Greeting, joke, point, goodbye", why:"The lesson’s note doesn’t include a greeting, a joke or a goodbye."},
+     {t:"Greeting, joke, point, goodbye", why:"A greeting, a joke and a goodbye don’t help you plan what to say."},
      {t:"Problem, blame, complaint, summary", why:"Blame and complaints belong to complaint talk, not to a meeting note."}]},
    {id:"a1u13-q04", lesson:"a1u13-l1", level:3, q:"Kalinda wants the team to change the order of the monthly report. She has two minutes in a meeting. Which plan is best?", options:[
      {t:"List every problem she has had with the report over the past year, in the order they happened", why:"A whole year of problems is too long for two minutes, and it’s mostly complaint."},
-     {t:"Link to the report item, make one point with one fact, propose a change, and check", ok:true, why:"Kalinda uses all five parts and still keeps it short."},
+     {t:"Link to the report item, make one point with one fact, propose a change, and check", ok:true, why:"Kalinda shows where it fits, makes a point with a fact, proposes a change and invites others in, and it’s still short."},
      {t:"Wait until someone else raises it", why:"Maybe nobody else will ever raise it."},
      {t:"Send a long email after the meeting instead", why:"Kalinda has two minutes in the meeting, so she can raise it right now."}]},
    {id:"a1u13-q05", lesson:"a1u13-l1", level:2, q:"Near the end of a meeting, what question helps most to make sure something happens afterward?", options:[
@@ -1860,7 +1860,7 @@ ICA.addUnit({
      {t:"“Who will do this, and by when?”", ok:true, why:"The answer gives you the name of an owner and a date."},
      {t:"“Should we meet again sometime?”", why:"The question is vague. It names no owner, no task and no date."},
      {t:"“Does anyone have anything else at all that they would like to say before we finish?”", why:"It’s good to let people speak, but this question doesn’t make the next steps clear."}]},
-   {id:"a1u13-q06", lesson:"a1u13-l1", level:2, q:"Why does the lesson suggest that a nervous speaker might say the proposal first?", options:[
+   {id:"a1u13-q06", lesson:"a1u13-l1", level:2, q:"Why might a nervous speaker say the proposal first in a meeting?", options:[
      {t:"It is the only polite order", why:"You can be polite in any of these orders."},
      {t:"A proposal at the start is easy for listeners to follow", ok:true, why:"If the proposal comes first, listeners know at once what you want."},
      {t:"Reasons are never needed", why:"You still need a reason. It comes after the proposal."},
@@ -1882,7 +1882,7 @@ ICA.addUnit({
      {t:"A calendar invitation", why:"An invitation puts the meeting in your calendar, but it isn’t called a time-box."},
      {t:"The time a meeting ends, even if it ran long", why:"The end of the whole meeting isn’t called a time-box."}]},
    {id:"a1u13-q10", lesson:"a1u13-l2", level:2, q:"Why might a chair use brainwriting instead of brainstorming out loud?", options:[
-     {t:"It is faster to read than to listen", why:"The lesson gives a different main reason."},
+     {t:"It is faster to read than to listen", why:"Reading speed isn’t the main point of brainwriting."},
      {t:"Quieter people are heard, and Rogelberg reports nearly twice as many ideas", ok:true, why:"Everyone writes before anyone speaks, so the quieter people get their ideas in too."},
      {t:"It means the chair doesn’t need to listen to anyone during the meeting, only read", why:"The chair still has to read the ideas and discuss them with the group."},
      {t:"It removes the need for a decision", why:"After the writing, the group still has to make a decision."}]},
@@ -1891,20 +1891,20 @@ ICA.addUnit({
      {t:"Go to Hiro by name: “Hiro, you’ve been waiting. Go ahead.”", ok:true, why:"People online are often heard last, so it helps when the chair calls on Hiro by name."},
      {t:"Wait for a natural pause", why:"There’s a delay online, so it’s hard for Hiro to use a natural pause."},
      {t:"Mute everyone in the room", why:"You can’t easily mute a whole room, and you don’t need to."}]},
-   {id:"a1u13-q12", lesson:"a1u13-l2", level:2, q:"What three things should a good meeting close include?", options:[
+   {id:"a1u13-q12", lesson:"a1u13-l2", level:2, q:"What three things should the end of a good meeting include?", options:[
      {t:"What was decided, who does what by when, and what happens next", ok:true, why:"After you’ve said these three things, send a short recap."},
      {t:"A joke to end on a good note, a thank-you to everyone, and the date of the next meeting", why:"It’s a friendly way to end, but people also need to know what to do."},
      {t:"A full repeat of the discussion", why:"People need the outcome. They don’t need to hear the whole discussion again."},
-     {t:"A vote on whether the meeting was useful", why:"You could ask for this, but it isn’t one of the three things in the lesson."}]},
+     {t:"A vote on whether the meeting was useful", why:"You could ask for this, but people don’t need it to know what to do next."}]},
    /* ---- Lesson 3 ---- */
    {id:"a1u13-q13", lesson:"a1u13-l3", level:1, q:"What does BLUF stand for?", options:[
      {t:"Briefly List Useful Facts", why:"The B, L, U and F stand for four other words."},
      {t:"Bottom Line Up Front", ok:true, why:"The bottom line is your main point, and you put it first."},
      {t:"Brief, Logical, Useful, Focused", why:"These are good qualities, but the letters stand for something else."},
      {t:"Background, Lead, Update, Follow-up", why:"These words fit the letters, but BLUF doesn’t stand for them."}]},
-   {id:"a1u13-q14", lesson:"a1u13-l3", level:3, q:"Wen’s project will miss its deadline by a week. She hasn’t told anyone, hoping to catch up. What does the lesson suggest?", options:[
+   {id:"a1u13-q14", lesson:"a1u13-l3", level:3, q:"Wen’s project will miss its deadline by a week. She hasn’t told anyone, hoping to catch up. What is the best thing to do?", options:[
      {t:"Keep quiet and work weekends until she is completely sure that she can’t catch up", why:"If people hear about the problem later, they have fewer options."},
-     {t:"Report it now: the fact, the impact, what she is doing and what she needs", ok:true, why:"Wen gives the bad news early, and she uses the four steps from the lesson."},
+     {t:"Report it now: the fact, the impact, what she is doing and what she needs", ok:true, why:"Wen gives the bad news early and says what people need to know to decide what to do."},
      {t:"Tell only her closest colleague", why:"The people who need to act still won’t know about the problem."},
      {t:"Ask for a longer deadline without giving any reason", why:"It’s easier for people to decide when they know the reason and the impact."}]},
    {id:"a1u13-q15", lesson:"a1u13-l3", level:1, q:"In a traffic-light status, what does amber (or yellow) usually mean?", options:[
@@ -1944,11 +1944,11 @@ ICA.addUnit({
      {t:"Unfair (one that should not be asked)", why:"It’s a fair question, because it’s about a situation in the job."},
      {t:"Personal", why:"The question is about customers and refunds, not about your private life."}]},
    {id:"a1u13-q22", lesson:"a1u13-l4", level:2, q:"Why do many employers use structured interviews?", options:[
-     {t:"They are shorter and cheaper to run than any other way of choosing new staff", why:"The lesson doesn’t say that structured interviews are shorter or cheaper."},
+     {t:"They are shorter and cheaper to run than any other way of choosing new staff", why:"Speed and price aren’t the main point of a structured interview."},
      {t:"They are fairer and predict job performance better than unstructured ones", ok:true, why:"Every candidate gets the same questions, and the answers are scored against a guide."},
      {t:"They don’t need interviewers", why:"Somebody still has to ask the questions and score the answers."},
      {t:"They avoid all questions about the past", why:"Many of the questions in a structured interview are about the past."}]},
-   {id:"a1u13-q23", lesson:"a1u13-l4", level:3, q:"Mohammed has no paid work experience. What does the lesson suggest for his STAR stories?", options:[
+   {id:"a1u13-q23", lesson:"a1u13-l4", level:3, q:"Mohammed has no paid work experience. What can he use for his STAR stories in an interview?", options:[
      {t:"He can’t answer behavioral questions", why:"Mohammed can answer them. He just needs other kinds of experience."},
      {t:"Use true stories from study, volunteering, caring, sports or community work", ok:true, why:"Experience like this counts too, even if nobody paid Mohammed for it."},
      {t:"Invent work stories that sound realistic", why:"Never invent a story. The interviewer’s follow-up questions will expose it."},
@@ -1959,13 +1959,13 @@ ICA.addUnit({
      {t:"A collection of other people’s best answers, to copy and learn by heart", why:"Your stories should be about you, so don’t copy other people’s."},
      {t:"The questions you plan to ask the interviewer", why:"These are questions for the interviewer, and a story bank doesn’t contain questions."}]},
    /* ---- Lesson 5 ---- */
-   {id:"a1u13-q25", lesson:"a1u13-l5", level:2, q:"Which weakness answer fits the lesson best for a job as a receptionist?", options:[
+   {id:"a1u13-q25", lesson:"a1u13-l5", level:2, q:"In an interview for a job as a receptionist, which answer about a weakness is best?", options:[
      {t:"“I don’t really like talking to people.”", why:"A receptionist talks to people all day, so this weakness is at the center of the job."},
      {t:"“I used to rush long reports. Now I plan a day for checking, and my errors have dropped.”", ok:true, why:"The weakness is real, but it isn’t central to this job. The speaker also shows action and progress."},
      {t:"“I work too hard and care too much about everything I do, so I often stay late at the office.”", why:"The speaker is really praising themselves, so it’s a fake weakness."},
      {t:"“I can’t think of any.”", why:"The speaker avoids the question, and the interviewer learns nothing."}]},
-   {id:"a1u13-q26", lesson:"a1u13-l5", level:3, q:"Tomás was let go when his company closed a branch. An interviewer asks why he left. Which answer fits the lesson?", options:[
-     {t:"“They treated us terribly, the managers were useless, and to be fair I’m glad the whole branch is gone.”", why:"Tomás would be criticizing his past employer, and the lesson advises against that."},
+   {id:"a1u13-q26", lesson:"a1u13-l5", level:3, q:"Tomás was let go when his company closed a branch. An interviewer asks why he left. Which answer is best?", options:[
+     {t:"“They treated us terribly, the managers were useless, and to be fair I’m glad the whole branch is gone.”", why:"Tomás would be criticizing his past employer, and that rarely helps in an interview."},
      {t:"“My job was one of thirty cut when the branch closed. Since then I’ve done a logistics course.”", ok:true, why:"Tomás explains it briefly, doesn’t blame anyone and then looks ahead."},
      {t:"A five-minute story about the closure", why:"Five minutes is too long. One or two sentences are enough."},
      {t:"“I’d rather not talk about my last job at all.”", why:"Tomás is allowed to say this, but a short, true answer would help him more."}]},
@@ -1974,7 +1974,7 @@ ICA.addUnit({
      {t:"“The job has Saturday shifts. Can you work them?”", ok:true, why:"The employer needs someone on Saturdays, so the question is about the job."},
      {t:"“What religion are you?”", why:"A question about religion is often treated as unfair."},
      {t:"“How old are you?”", why:"A question about age is usually unfair, unless the law sets an age requirement."}]},
-   {id:"a1u13-q28", lesson:"a1u13-l5", level:2, q:"According to the lesson, what is a reasonable way to answer “What are your salary expectations?”", options:[
+   {id:"a1u13-q28", lesson:"a1u13-l5", level:2, q:"What is a reasonable way to answer “What are your salary expectations?”", options:[
      {t:"Name a number far above anything you have seen, just to see the reaction", why:"The number isn’t based on research, and the employer may end the talk."},
      {t:"Give a range based on research, or ask for the range for the role", ok:true, why:"You can start with your own researched range or ask for theirs. Both are reasonable."},
      {t:"Refuse to discuss pay at any stage", why:"Pay is a normal topic in an interview, so you don’t have to avoid it."},
@@ -1984,7 +1984,7 @@ ICA.addUnit({
      {t:"Because there are no laws about hiring anywhere", why:"Many countries have laws about hiring."},
      {t:"Because unfair questions are always legal", why:"In many countries, some unfair questions aren’t legal."},
      {t:"Because only lawyers are allowed to speak about job interviews in public", why:"Anyone can talk about job interviews in public."}]},
-   {id:"a1u13-q30", lesson:"a1u13-l5", level:3, q:"An interviewer asks Leilani something she doesn’t know. What reply fits the lesson?", options:[
+   {id:"a1u13-q30", lesson:"a1u13-l5", level:3, q:"An interviewer asks Leilani something she doesn’t know. What reply is best?", options:[
      {t:"A confident guess, so she doesn’t look unsure", why:"A wrong guess can do more harm than saying that you don’t know."},
      {t:"“I haven’t done that, but here’s how I’d find out…”", ok:true, why:"Leilani tells the truth and also shows that she has a plan."},
      {t:"Silence until the next question", why:"If Leilani says nothing, the interviewer can’t tell what’s going on."},
@@ -1997,20 +1997,20 @@ ICA.addUnit({
      {t:"Your name and job title", why:"Your name and job title belong to the first part, “who you are.”"}]},
    {id:"a1u13-q32", lesson:"a1u13-l6", level:3, q:"At a career fair, Svetlana says: “Hi, I’m Svetlana. I’m a hard-working, passionate team player.” What would most improve it?", options:[
      {t:"Add more adjectives like “creative” and “dynamic”, so the listener has a fuller picture", why:"“Creative” and “dynamic” are buzzwords too, and more of them say even less."},
-     {t:"Say what she does, for whom, with one specific example and an ask", ok:true, why:"With these changes, Svetlana’s pitch has all four parts."},
+     {t:"Say what she does, for whom, with one specific example and an ask", ok:true, why:"With these changes, the listener learns what Svetlana does, hears an example and knows what she’d like."},
      {t:"Start with where she went to school", why:"If Svetlana starts with her school, the listener has to wait for the point."},
      {t:"Speak faster", why:"The problem is what Svetlana says, so it doesn’t help to say it faster."}]},
    {id:"a1u13-q33", lesson:"a1u13-l6", level:2, q:"What is true about the claim that human attention lasts eight seconds?", options:[
      {t:"It comes from a well-known brain study that tested thousands of adults in several countries", why:"Nobody has found a study like this."},
      {t:"No published study supports it; it traces to a website with no confirmed source", ok:true, why:"The BBC and the WSJ looked for the source of the claim in 2017."},
      {t:"It was measured in a goldfish experiment", why:"The claim mentions goldfish, but nobody tested them either."},
-     {t:"It is true only for online videos", why:"The review didn’t find anything like this about online videos."}]},
-   {id:"a1u13-q34", lesson:"a1u13-l6", level:2, q:"Which ask fits a possible client best?", options:[
+     {t:"It is true only for online videos", why:"No published study supports the claim, for online videos or anything else."}]},
+   {id:"a1u13-q34", lesson:"a1u13-l6", level:2, q:"Which request at the end of a pitch suits a possible client best?", options:[
      {t:"“Could we have a 15-minute call next week?”", ok:true, why:"A short call is a small, specific next step, so it’s easy to say yes."},
      {t:"“Please give me a job.”", why:"A client buys your work. They can’t usually offer you a job."},
      {t:"“Remember me!”", why:"The client doesn’t know what they should do next."},
      {t:"“What do you think of my pitch, and could you give me some detailed feedback on it?”", why:"Feedback on your pitch may be nice to have, but it doesn’t lead to any business."}]},
-   {id:"a1u13-q35", lesson:"a1u13-l6", level:1, q:"How long is the shorter version of a pitch the lesson suggests preparing?", options:[
+   {id:"a1u13-q35", lesson:"a1u13-l6", level:1, q:"You have prepared a one-minute pitch. How long should your shorter version be?", options:[
      {t:"About 5 seconds", why:"In five seconds, you can’t say who you are, what you do and what you’d like."},
      {t:"About 30 seconds", ok:true, why:"You have enough time to say who you are, what you do and what you’d like."},
      {t:"About 3 minutes", why:"If you speak for three minutes, it’s a short talk, not a pitch."},
@@ -2034,7 +2034,7 @@ ICA.addUnit({
    {id:"a1u13-q39", lesson:"a1u13-l7", level:2, q:"Why should you pause a little longer online than in a room?", options:[
      {t:"There may be a delay, and people need time to unmute or type", ok:true, why:"A short pause gets lost online, because people don’t have time to react."},
      {t:"So the talk takes longer", why:"You don’t pause to make the talk longer. The pause is there to help the audience."},
-     {t:"Because online audiences are slower", why:"The lesson doesn’t say that online audiences are slower. There’s another reason for the pause."},
+     {t:"Because online audiences are slower", why:"The problem isn’t that online audiences are slow. There’s another reason for the pause."},
      {t:"So the recording is shorter", why:"If you pause more, the recording gets longer, not shorter."}]},
    {id:"a1u13-q40", lesson:"a1u13-l7", level:2, q:"Which instruction for an interaction is clearest?", options:[
      {t:"“Maybe think about it for a moment and, if you want to, share something with the group somehow.”", why:"The instruction is vague, so people don’t know what to do or where to do it."},
@@ -2067,17 +2067,17 @@ ICA.addUnit({
      {t:"A full script, read word for word", why:"When you read a script, your voice sounds flat and your eyes move."},
      {t:"No plan at all", why:"Without a plan, it’s easy to talk too long and lose the point."},
      {t:"Many topics in one long video, so viewers have everything in one place", why:"A video works better when it has only one topic."}]},
-   {id:"a1u13-q46", lesson:"a1u13-l8", level:2, q:"Which is part of the listen-back check?", options:[
+   {id:"a1u13-q46", lesson:"a1u13-l8", level:2, q:"You listen to your voice message before you send it. Which of these is worth checking?", options:[
      {t:"Whether you like your own voice", why:"You don’t have to like it. Few people enjoy hearing their own voice."},
-     {t:"Whether the main point comes early", ok:true, why:"One of the four checks is whether listeners hear the main point early."},
-     {t:"Whether the file is very small", why:"The size of the file isn’t one of the four checks."},
-     {t:"Whether you used background music", why:"Background music isn’t one of the four checks."}]},
+     {t:"Whether the main point comes early", ok:true, why:"Listeners need to hear the main point early, so it’s worth checking."},
+     {t:"Whether the file is very small", why:"The size of the file makes no difference to how clear you are."},
+     {t:"Whether you used background music", why:"Background music doesn’t make your message any clearer."}]},
    {id:"a1u13-q47", lesson:"a1u13-l8", level:3, q:"Agnieszka records a video update at home. In the background, a letter from her bank is visible on the wall. What should she do?", options:[
      {t:"Send it: nobody will notice", why:"People can pause a recording, keep it and forward it, so somebody may notice."},
      {t:"Move the letter, or re-record, before sending", ok:true, why:"Always check the background for private information before you send a video."},
      {t:"Blur her face instead", why:"Everyone could still read the letter, and that’s the problem here."},
      {t:"Send it only to people she trusts, and ask them not to look at the background", why:"Even people you trust can forward a video."}]},
-   {id:"a1u13-q48", lesson:"a1u13-l8", level:2, q:"Why does the lesson suggest saying a phone number twice?", options:[
+   {id:"a1u13-q48", lesson:"a1u13-l8", level:2, q:"Why is saying a phone number twice a good idea?", options:[
      {t:"So the listener can write it down without replaying", ok:true, why:"Listeners can’t ask a recording to repeat something."},
      {t:"It is a legal requirement", why:"No law says that you have to repeat a number. You do it to help the listener."},
      {t:"It makes the message longer", why:"You don’t repeat the number to fill time. A short message is better."},
@@ -2099,7 +2099,7 @@ ICA.addUnit({
      {t:"Your best alternative if there’s no deal", why:"Your best alternative without a deal is called your BATNA."},
      {t:"A fair standard", why:"A fair standard is also called an objective criterion."}]},
    {id:"a1u13-q52", lesson:"a1u13-l9", level:2, q:"What did Galinsky and Mussweiler (2001) find about first offers?", options:[
-     {t:"They act as anchors: final agreements tend to end up closer to them", ok:true, why:"The lesson adds two warnings: gather information first, and avoid extreme offers."},
+     {t:"They act as anchors: final agreements tend to end up closer to them", ok:true, why:"Two warnings go with this: gather information first, and avoid extreme offers."},
      {t:"They always lose", why:"The study didn’t find that people who make the first offer always lose."},
      {t:"They have no effect", why:"The study did find that first offers have an effect."},
      {t:"Only buyers should make them, because sellers who open first always get less", why:"The study didn’t say that only buyers should make first offers."}]},
@@ -2119,11 +2119,11 @@ ICA.addUnit({
      {t:"Four", why:"Four is too few. There are more scales on the map."},
      {t:"Eight", ok:true, why:"The eight scales run from communicating to scheduling."},
      {t:"Twelve", why:"Twelve is too many. The map has eight scales."}]},
-   {id:"a1u13-q56", lesson:"a1u13-l10", level:3, q:"Jae-won’s new colleagues want to have lunch together before discussing a project. He thinks it wastes time. Which idea from the lesson helps most?", options:[
+   {id:"a1u13-q56", lesson:"a1u13-l10", level:3, q:"Jae-won’s new colleagues want to have lunch together before discussing a project. He thinks it wastes time. Which idea helps most?", options:[
      {t:"Relationship-based trust: for some people, trust grows from time together", ok:true, why:"Lunch may be how this team builds trust, so it isn’t wasted time for them."},
      {t:"Linear time: plans are firm, and lunch is taking time away from the schedule", why:"The lunch is about trust, not about schedules."},
-     {t:"Top-down deciding", why:"Nobody is making a decision at this lunch, so the Deciding scale doesn’t help here."},
-     {t:"Direct negative feedback", why:"Nobody is criticizing anyone here, so the scale about feedback doesn’t help."}]},
+     {t:"Top-down deciding", why:"Nobody is making a decision at this lunch, so it doesn’t matter here who decides."},
+     {t:"Direct negative feedback", why:"Nobody is criticizing anyone here, so ideas about feedback don’t help."}]},
    {id:"a1u13-q57", lesson:"a1u13-l10", level:2, q:"What does “positions are relative” mean in Meyer’s map?", options:[
      {t:"What matters is how one culture compares with another", ok:true, why:"The same group can seem direct to one person and indirect to another."},
      {t:"Every person in a culture has the same position", why:"The profiles describe societies. Individual people can be different."},
@@ -2139,11 +2139,11 @@ ICA.addUnit({
      {t:"A longer meeting", why:"In a longer meeting, people can still have different ideas about what was decided."},
      {t:"Having fewer people in the meeting", why:"Kerstin and her colleagues expected different things, and that can happen in a small group too."},
      {t:"Sending the slides before the meeting so everyone could read them first", why:"Slides don’t tell people how the group will make its decision."}]},
-   {id:"a1u13-q60", lesson:"a1u13-l10", level:2, q:"What is the most reliable tool the lesson gives for working across cultures?", options:[
+   {id:"a1u13-q60", lesson:"a1u13-l10", level:2, q:"What is the most reliable tool for working across cultures?", options:[
      {t:"Learning a long list of facts about each country your colleagues come from", why:"A list of facts can lead to stereotypes, and people from one country differ too."},
      {t:"Asking and explaining how each person prefers to work", ok:true, why:"With a working agreement, you don’t have to guess what your colleagues prefer."},
      {t:"Avoiding all feedback", why:"People still need feedback to do their work well."},
-     {t:"Using only email", why:"The lesson doesn’t recommend using only email."}]},
+     {t:"Using only email", why:"Email alone doesn’t show you how your colleagues like to work."}]},
    /* ---- Lesson 11 ---- */
    {id:"a1u13-q61", lesson:"a1u13-l11", level:1, q:"What is a mock interview?", options:[
      {t:"An interview that is meant to trick the candidate with unfair or confusing questions", why:"A mock interview should help you, not trick you."},
@@ -2155,15 +2155,15 @@ ICA.addUnit({
      {t:"“Strength: clear STAR shape and results. Fix: pause instead of ‘um’.”", ok:true, why:"Matteo names one strength and one thing to fix."},
      {t:"“Perfect, nothing to change.”", why:"Matteo did well, but there’s still one useful thing to fix."},
      {t:"“Rewrite all my stories.”", why:"Matteo’s stories worked well, so he doesn’t need to rewrite them."}]},
-   {id:"a1u13-q63", lesson:"a1u13-l11", level:2, q:"In the mock interview, what is the review order the lesson suggests?", options:[
+   {id:"a1u13-q63", lesson:"a1u13-l11", level:2, q:"After a mock interview, in what order should you review your answers?", options:[
      {t:"Content first, then delivery", ok:true, why:"What you said matters most, so check that before you check how you said it."},
      {t:"Delivery only", why:"Delivery matters, but so does what you said."},
      {t:"Only how long each answer took", why:"Timing is only one point on the rubric."},
      {t:"Ask a friend to listen instead", why:"A friend can help, but review your recording yourself first."}]},
-   {id:"a1u13-q64", lesson:"a1u13-l11", level:2, q:"Why does the lesson suggest glancing at a note card rather than reading from it?", options:[
+   {id:"a1u13-q64", lesson:"a1u13-l11", level:2, q:"Why should you glance at a note card rather than read from it?", options:[
      {t:"Reading breaks eye contact and makes answers sound like a recording", ok:true, why:"If the card has only keywords, you look up again quickly and sound natural."},
      {t:"Note cards are not allowed in most interviews, and you may be asked to leave", why:"Every interview is different, but it’s usually fine to glance at a card."},
-     {t:"It saves paper", why:"The lesson isn’t worried about saving paper. There’s a different reason."},
+     {t:"It saves paper", why:"Saving paper isn’t the point. There’s a different reason."},
      {t:"Interviewers can’t see notes on video", why:"Interviewers can often see you looking down at your notes."}]},
    {id:"a1u13-q65", lesson:"a1u13-l11", level:3, q:"Zainab compares her two recordings. Her result is now specific, and her answer links to the job. But she still spends too long on the situation. What is the best note?", options:[
      {t:"“No progress.”", why:"Zainab’s result and her link to the job are clearly better now."},

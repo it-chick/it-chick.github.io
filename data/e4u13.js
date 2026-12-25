@@ -252,7 +252,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u13-l2-x1", type:"sort", q:"Where on the scale does each arrangement fall?", buckets:["Bilateral","Minilateral club","Plurilateral","Universal"], items:[
+    {id:"e4u13-l2-x1", type:"sort", q:"Sort each arrangement by who takes part, from two states to everyone.", buckets:["Bilateral","Minilateral club","Plurilateral","Universal"], items:[
       {t:"Japan and India sign a currency swap agreement.", b:0, why:"Only two states are involved, so the agreement is bilateral."},
       {t:"Four maritime democracies coordinate vaccine production.", b:1, why:"This is the Quad, a small group that chose its own members. That makes it a minilateral club."},
       {t:"A subset of WTO members joins an opt-in agreement on e-commerce rules.", b:2, why:"Only the WTO members that want to join take part, so the agreement is plurilateral."},
@@ -418,7 +418,7 @@ ICA.addUnit({
     ]},
     {id:"e4u13-l3-x3", type:"order", q:"Put the Pandemic Agreement’s steps in order.", items:[
       {t:"The World Health Assembly adopts the text", why:"The Assembly adopted the text on May 20, 2025."},
-      {t:"Governments negotiate the PABS annex", why:"These talks began in 2025 and were still under way in November 2026."},
+      {t:"Governments negotiate the pathogen-sharing (PABS) annex", why:"These talks began in 2025 and were still under way in November 2026."},
       {t:"The Assembly adopts the annex", why:"The Assembly has to adopt the annex before the Agreement can open for signature."},
       {t:"The Agreement opens for signature, and states ratify it", why:"Each state follows its own procedure to ratify the Agreement."},
       {t:"It enters into force after 60 ratifications", why:"The Agreement itself sets this threshold of 60 ratifications."}
@@ -448,7 +448,7 @@ ICA.addUnit({
       " ",
       {t:"Its annex on pathogen sharing is still being negotiated.", flag:false, why:"This was accurate as of November 2026."},
       " ",
-      {t:"It aims to share some pandemic products with the WHO for fair distribution.", flag:false, why:"This is a fair summary of the 20% target in the PABS proposal."}
+      {t:"It aims to share some pandemic products with the WHO for fair distribution.", flag:false, why:"This is a fair summary of the 20% target in the proposed system for sharing pathogens and benefits."}
     ]},
     {id:"e4u13-l3-x8", type:"explain", q:"The WHO is sometimes said to have “authority without power”. Explain what this means, using what the WHO can and cannot do in an outbreak and how it is funded.", size:"3–5 sentences", hint:"List what it can do, then what it cannot. Then think about where its money comes from.", model:"The WHO has real authority: it sets technical guidance, names diseases, hosts the tobacco convention and the International Health Regulations, and can declare a public health emergency of international concern. But it cannot enter a country, force governments to report or impose measures such as lockdowns or travel bans; the Pandemic Agreement says so explicitly. Its money also depends on members’ choices. Most has long come from voluntary contributions, often earmarked by donors, and the United States, long its largest donor, completed its withdrawal in January 2026. So the WHO advises and persuades, but governments decide.", points:["Gives examples of the WHO’s authority, such as guidance or declaring an emergency", "Says it cannot enforce reports or impose measures on countries", "Explains its dependence on voluntary, often earmarked, funding", "Concludes that it advises while governments decide"]}
    ],
@@ -567,7 +567,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u13-l4-x1", type:"sort", q:"At which layer does each body mainly work?", buckets:["Content and platforms","Standards and protocols","Names and numbers","Physical infrastructure"], items:[
+    {id:"e4u13-l4-x1", type:"sort", q:"At which layer of the internet does each body or measure mainly work?", buckets:["Content and platforms","Standards and protocols","Names and numbers","Physical infrastructure"], items:[
       {t:"The Internet Engineering Task Force", b:1, why:"The Task Force writes the protocols that the internet runs on."},
       {t:"ICANN", b:2, why:"ICANN coordinates domain names and the root zone."},
       {t:"APNIC, the Asia-Pacific address registry", b:2, why:"APNIC gives out IP addresses in the Asia-Pacific region."},
@@ -575,14 +575,14 @@ ICA.addUnit({
       {t:"A national law on removing illegal posts", b:0, why:"This law sets rules on what content may appear, and content is the top layer."},
       {t:"The World Wide Web Consortium (W3C)", b:1, why:"The W3C sets web standards such as HTML."}
     ]},
-    {id:"e4u13-l4-x2", type:"sort", q:"Which model does each argument support?", buckets:["Multistakeholder model","Sovereignty or state-led model"], items:[
+    {id:"e4u13-l4-x2", type:"sort", q:"Which model of internet governance does each argument support?", buckets:["Multistakeholder model","Sovereignty or state-led model"], items:[
       {t:"Engineers and companies understand the technology and should lead.", b:0, why:"Supporters of the multistakeholder model often argue from expertise like this."},
       {t:"Each state is responsible for security and order in its own cyberspace.", b:1, why:"This is the core claim of cyber sovereignty."},
       {t:"An intergovernmental body gives every state an equal vote.", b:1, why:"People use this argument to prefer the ITU or the UN over private bodies."},
       {t:"Open, bottom-up processes prevent any government from controlling the internet.", b:0, why:"This is how supporters of the multistakeholder model argue against state control."},
       {t:"Private bodies based in one country should not hold global power.", b:1, why:"Governments that want a bigger role for states have criticized ICANN’s origins in this way."}
     ]},
-    {id:"e4u13-l4-x3", type:"order", q:"Put the UN cyber process in order.", items:[
+    {id:"e4u13-l4-x3", type:"order", q:"Put these steps of the UN’s cyber talks in order. A GGE is a Group of Governmental Experts, and an OEWG is an open-ended working group.", items:[
       {t:"A GGE agrees that international law applies to cyberspace", why:"The group agreed on this in 2013."},
       {t:"A GGE agrees eleven voluntary norms", why:"The group agreed on the norms in 2015, and the General Assembly welcomed them."},
       {t:"The GGE fails to agree a report", why:"The group failed to agree on a report in 2017."},
@@ -727,7 +727,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u13-l5-x1", type:"match", q:"Match each work to its diagnosis.", pairs:[
+    {id:"e4u13-l5-x1", type:"match", q:"Match each work to what it says is happening to global governance.", pairs:[
       ["Hale, Held & Young, *Gridlock* (2013)","Cooperation stalls as power spreads, problems harden and institutions fragment","The authors describe four pathways that lead to gridlock."],
       ["Zürn, *A Theory of Global Governance* (2018)","Institutions’ authority creates legitimacy problems and contestation","Zürn’s book is about authority, legitimacy and contestation."],
       ["Stuenkel, *Post-Western World* (2016)","Emerging powers build parallel institutions that mostly complement existing ones","Stuenkel calls the result a parallel order."],
@@ -773,7 +773,7 @@ ICA.addUnit({
       {t:"Leaders’ own press conferences praising the summit", why:"The leaders are judging their own summit, so their praise isn’t independent evidence."},
       {t:"How many journalists attended", why:"A summit can get a lot of media attention without changing any policy."}
     ]},
-    {id:"e4u13-l5-x7", type:"mcq", q:"Which is the best use of the “fragmentation” scenario in a paper?", options:[
+    {id:"e4u13-l5-x7", type:"mcq", q:"Which is the best use of the “fragmentation” scenario (global rules splitting apart) in a paper?", options:[
       {t:"“On internet governance, evidence as of 2026 fits fragmentation better than renewal.”", ok:true, why:"The sentence is narrow, dated and tied to evidence (rival national models). A full version would also mention a counter-point, such as the IGF being made permanent in 2025."},
       {t:"“The world will split into two blocs by 2035, as the rise of rival national internet models shows.”", why:"This sentence predicts the future. An analytical use would compare the scenario with evidence."},
       {t:"“Fragmentation is bad, so we must stop it.”", why:"This is a normative claim, and it gives no evidence about any case."},
@@ -1406,7 +1406,7 @@ ICA.addUnit({
      {t:"The World Health Assembly rejected it", why:"The Assembly adopted the Agreement in May 2025."},
      {t:"It needs the Security Council’s approval first", why:"WHO treaties don’t need the Security Council’s approval."},
      {t:"It entered into force automatically, so no signatures are needed", why:"The Agreement needs signatures and 60 ratifications before it can enter into force."}]},
-   {id:"e4u13-q20", lesson:"e4u13-l3", level:2, q:"What would the PABS system exchange?", options:[
+   {id:"e4u13-q20", lesson:"e4u13-l3", level:2, q:"What would the PABS system of the WHO Pandemic Agreement exchange?", options:[
      {t:"Pathogen samples and data for a share of pandemic products", ok:true, why:"Countries would share pathogen samples and genetic data quickly. In return, they’d get guaranteed access to part of what manufacturers produce in a pandemic. Participating firms would give the WHO rapid access to 20% of their real-time production."},
      {t:"Vaccine patents for cash payments from companies to the WHO", why:"PABS is about sharing pathogens and benefits. It doesn’t involve selling patents."},
      {t:"Travel bans for trade concessions", why:"The Agreement doesn’t offer travel bans in exchange for anything."},
@@ -1525,7 +1525,7 @@ ICA.addUnit({
      {t:"“By 2040 the world will be divided into two blocs, as current evidence on AI governance shows.”", why:"This sentence is still a forecast, even though it mentions evidence."},
      {t:"“Multilateralism is dead.”", why:"This claim is too sweeping, and nobody could test it in this form."},
      {t:"“Renewal is the best scenario, so it will happen.”", why:"The writer mixes up what they’d like to happen with what will happen."}]},
-   {id:"e4u13-q43", lesson:"e4u13-l5", level:2, q:"What distinguishes effectiveness from legitimacy as yardsticks for global governance?", options:[
+   {id:"e4u13-q43", lesson:"e4u13-l5", level:2, q:"What is the difference between effectiveness and legitimacy as tests of global governance?", options:[
      {t:"Effectiveness: problems solved. Legitimacy: rule-makers accepted", ok:true, why:"A body is effective if it solves problems. It’s legitimate if the people affected accept its right to decide. A fast but exclusive club, for example, can have one without the other."},
      {t:"They are the same thing", why:"Scholars see them as two different things that are sometimes in tension."},
      {t:"Effectiveness concerns law, and legitimacy concerns money and funding", why:"Neither of these definitions is right."},

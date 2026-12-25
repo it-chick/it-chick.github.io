@@ -223,7 +223,7 @@ ICA.addUnit({
      "id": "c1u4-l1-x1",
      "after": 1,
      "type": "sort",
-     "q": "Which job does each design choice belong to?",
+     "q": "Is each design choice for practice or for a test?",
      "buckets": [
       "Practice",
       "Test"
@@ -345,7 +345,7 @@ ICA.addUnit({
      "id": "c1u4-l1-x5",
      "after": 5,
      "type": "spot",
-     "q": "This message invites people to a *practice* quiz. Tap the parts that belong to a test, and don’t fit.",
+     "q": "This message invites people to a *practice* quiz. Tap the parts that belong to a test and don’t fit.",
      "ask": "doesn’t fit practice",
      "parts": [
       {
@@ -826,7 +826,7 @@ ICA.addUnit({
      "id": "c1u4-l2-x6",
      "after": 3,
      "type": "order",
-     "q": "Put the steps in the order of this lesson.",
+     "q": "Put the steps for writing a multiple-choice question in order.",
      "items": [
       {
        "t": "Decide what the question should show",
@@ -1113,7 +1113,7 @@ ICA.addUnit({
      "id": "c1u4-l3-x1",
      "after": 0,
      "type": "match",
-     "q": "The question was: *What is half of 0.5?* The right answer is 0.25. Match each wrong answer with the likely thought behind it.",
+     "q": "A question asks: *What is half of 0.5?* The right answer is 0.25. Match each wrong answer with the likely thought behind it.",
      "pairs": [
       [
        "1",
@@ -1136,7 +1136,7 @@ ICA.addUnit({
      "id": "c1u4-l3-x2",
      "after": 3,
      "type": "order",
-     "q": "Someone converts 3 km into meters and writes 300. Put the sentences of this reply in the order of the three moves.",
+     "q": "Someone converts 3 km into meters and writes 300. Put the sentences of this reply in the order that works best.",
      "items": [
       {
        "t": "You multiplied, and that’s the right idea.",
@@ -1218,7 +1218,7 @@ ICA.addUnit({
      "id": "c1u4-l3-x5",
      "after": 7,
      "type": "spot",
-     "q": "A learner forgot to add salt in the instructions for a recipe. Tap the sentences in this reply that *don’t* help.",
+     "q": "A learner wrote instructions for a recipe and left out the salt. Tap the sentences in this reply that *don’t* help.",
      "ask": "doesn’t help",
      "parts": [
       {
@@ -1553,7 +1553,7 @@ ICA.addUnit({
      "id": "c1u4-l4-x1",
      "after": 2,
      "type": "sort",
-     "q": "Can two graders *point at it* in the work, or would they grade a feeling?",
+     "q": "Look at these points from a rubric. Can two graders *point at* each one in the work, or would they grade a feeling?",
      "buckets": [
       "You can point at it",
       "A feeling"
@@ -1648,7 +1648,7 @@ ICA.addUnit({
      "id": "c1u4-l4-x4",
      "after": 5,
      "type": "number",
-     "q": "You have 45 projects. You read one part of the rubric in each, which takes 2 minutes, and write one comment, which takes 1 minute. How many hours is that?",
+     "q": "You have 45 projects to grade. For one part of the rubric, each project takes 2 minutes to read and 1 minute for a comment. How many hours is that?",
      "answer": 2.25,
      "tol": 0.02,
      "unit": "hours",
@@ -2037,7 +2037,7 @@ ICA.addUnit({
      "id": "c1u4-l5-x2",
      "after": 0,
      "type": "mcq",
-     "q": "A detector says “82% AI” about an essay. What do you know?",
+     "q": "An AI detector says “82% AI” about an essay. What do you know?",
      "options": [
       {
        "t": "That 82% of the sentences were written by a tool",
@@ -2127,7 +2127,7 @@ ICA.addUnit({
      "id": "c1u4-l5-x5",
      "after": 5,
      "type": "order",
-     "q": "You suspect that a tool wrote someone’s homework, although the rule was *none*. Put the steps in a fair order.",
+     "q": "You suspect that an AI tool wrote someone’s homework, although your rule allowed no AI. Put the steps in a fair order.",
      "items": [
       {
        "t": "Read the work and your own rule again",
@@ -2441,7 +2441,7 @@ ICA.addUnit({
      "id": "c1u4-l6-x1",
      "after": 2,
      "type": "match",
-     "q": "From this unit: match each problem with its repair.",
+     "q": "Match each quiz problem with its repair.",
      "pairs": [
       [
        "*Which is NOT unsafe?*",
@@ -3836,11 +3836,11 @@ ICA.addUnit({
    "id": "c1u4-q13",
    "lesson": "c1u4-l3",
    "level": 1,
-   "q": "In the review of digital exercises, which kind of reply helped learning most on average?",
+   "q": "A 2015 review of studies compared kinds of replies in digital exercises. Which kind of reply helped learning most on average?",
    "options": [
     {
      "t": "The words *right* or *wrong*, given at once",
-     "why": "In the review, this kind of reply had almost no effect."
+     "why": "In that review, this kind of reply had almost no effect."
     },
     {
      "t": "An explanation",
@@ -3986,7 +3986,7 @@ ICA.addUnit({
    "id": "c1u4-q19",
    "lesson": "c1u4-l4",
    "level": 1,
-   "q": "What did the study from 1912 show?",
+   "q": "What did a well-known 1912 study of school grading show?",
    "options": [
     {
      "t": "Teachers in 1912 were careless with their grades",
@@ -4136,7 +4136,7 @@ ICA.addUnit({
    "id": "c1u4-q25",
    "lesson": "c1u4-l5",
    "level": 1,
-   "q": "What did the exam study at a UK university find?",
+   "q": "Researchers handed in AI-written answers to online exams at a UK university, under made-up names. What did they find?",
    "options": [
     {
      "t": "Most of the AI answers weren’t noticed",
@@ -4314,7 +4314,7 @@ ICA.addUnit({
    "q": "Which is the first step in repairing a quiz?",
    "options": [
     {
-     "t": "Write down its goal and its job",
+     "t": "Write down its goal and what it’s for",
      "ok": true,
      "why": "When you know the goal, you can see which questions belong in the quiz."
     },

@@ -249,8 +249,8 @@ ICA.addUnit({
             {t:"Decide if a change is good enough to keep", b:0, why:"You’re the one who keeps the code, so you’re responsible for it."},
             {t:"Write the same button again for another page", b:1, why:"The button already exists as a pattern, and a tool is good at repeating patterns."}
           ]},
-        {id:"t2u13-l1-x2", after:3, type:"mcq", q:"In Round 1 of the session, why did “Drill” and “Ladder” not show the problem?", options:[
-            {t:"The mistake only appears after the page is reloaded", why:"Reloading does empty this list, but it isn’t the cause of the mistake."},
+        {id:"t2u13-l1-x2", after:3, type:"mcq", q:"A page puts each typed name into its list with `innerHTML`, which is unsafe. You add “Drill” and “Ladder”, and both look fine. Why didn’t these names show the problem?", options:[
+            {t:"The mistake only appears after the page is reloaded", why:"Reloading the page has nothing to do with this mistake."},
             {t:"They were typed before the list was ready", why:"Both names appeared at once, so the list was ready."},
             {t:"They contain no characters that mean something in HTML", ok:true, why:"The signs `<` and `>` mark tags in HTML. A name without them looks the same either way."},
             {t:"They are too short for `innerHTML` to change them", why:"The length makes no difference. `<b>a</b>` is short, and it does show the problem."}
@@ -272,10 +272,10 @@ ICA.addUnit({
             {t:"Go through the whole feature list", why:"A change can also break an older feature, so check the whole list."},
             {t:"Save the version, or ask for a fix", why:"Decide at the end, when you’ve seen how all the checks went."}
           ]},
-        {id:"t2u13-l1-x5", after:5, type:"match", q:"Match each piece of the fixed code to what it does.", pairs:[
+        {id:"t2u13-l1-x5", after:5, type:"match", q:"Match each piece of JavaScript to what it does.", pairs:[
             ["`createElement(\"li\")`", "Makes a new list item", "`createElement` makes the item, but it isn’t on the page yet."],
             ["`textContent`", "Puts characters in exactly as typed", "If the text contains tags, people see them as characters, and they do nothing."],
-            ["`append`", "Puts elements inside another one", "In this code, `append` puts the name and the status into the card."],
+            ["`append`", "Puts elements inside another one", "For example, `append` can put a name and a status into a card."],
             ["`replaceChildren`", "Swaps the old contents for new ones", "`replaceChildren` empties the list and fills it again in one step."]
           ]},
         {id:"t2u13-l1-x6", after:5, type:"mcq", q:"Which request for a fix gives the tool the most to work with?", options:[
@@ -447,7 +447,7 @@ ICA.addUnit({
             ["“Never show the list to anyone else”", "What it must never do", "Here you promise the person that their list stays private."],
             ["“Wait for me before the next step”", "How we work", "Waiting between steps is about how you and the tool work together."]
           ]},
-        {id:"t2u13-l2-x2", after:3, type:"sort", q:"“Never”, or “not now”? Sort these lines for a habit tracker.", buckets:["Must never do", "Not now (maybe version 2)"], items:[
+        {id:"t2u13-l2-x2", after:3, type:"sort", q:"A brief for a habit tracker has two lists of things to leave out. Where does each line belong?", buckets:["Must never do", "Not now (maybe version 2)"], items:[
             {t:"Send the list of habits to an advertising company", b:0, why:"Habits can be private. Sending them to a company would break the person’s trust."},
             {t:"Show a chart of the last twelve months", b:1, why:"A yearly chart is a useful extra. It wouldn’t harm anybody, so it can wait."},
             {t:"Delete a month of data without asking", b:0, why:"Once the data is deleted, the person can’t get it back."},
@@ -475,7 +475,7 @@ ICA.addUnit({
             {t:"It should have good error messages", flag:true, why:"“Good” is too open here. Write down what an error message must contain."},
             "."
           ]},
-        {id:"t2u13-l2-x5", after:8, type:"mcq", q:"The brief had a rule, and the first answer still broke it. What does that tell you?", options:[
+        {id:"t2u13-l2-x5", after:8, type:"mcq", q:"Your brief had a rule, and the AI tool’s first answer still broke it. What does that tell you?", options:[
             {t:"The rule should be written in capital letters next time", why:"Capital letters may help a little or not at all, so you’d have to check in any case."},
             {t:"A rule in the brief is something to check in every answer", ok:true, why:"A brief guides the tool but can’t force it, so you compare every answer with the rules."},
             {t:"Rules in a brief are useless, because tools don’t follow them", why:"Tools do follow many of the rules. A written rule also gives you a clear reason to refuse an answer."},
@@ -625,16 +625,16 @@ ICA.addUnit({
         ]}
       ],
       try:[
-        {id:"t2u13-l3-x1", after:1, type:"number", q:"In Round 5, the version that was kept added 14 lines and removed 2. How many changed lines are there to read?", answer:16, tol:0, unit:"lines", why:"14 + 2 = 16. The removed lines count too, because they show what the app has lost.", wrongs:[
+        {id:"t2u13-l3-x1", after:1, type:"number", q:"A change from an AI tool added 14 lines and removed 2. How many changed lines are there to read?", answer:16, tol:0, unit:"lines", why:"14 + 2 = 16. The removed lines count too, because they show what the app has lost.", wrongs:[
             {v:14, tol:0, why:"You counted only the 14 new lines. You need to read the removed ones too."},
             {v:12, tol:0, why:"You subtracted 2 from 14. That tells you how much the app grew, not how much there is to read."},
-            {v:385, tol:0, why:"385 is about the size of the whole app after this step. You only need to read what changed."}
+            {v:385, tol:0, why:"385 would be about the size of a whole small app. You only need to read what changed."}
           ]},
         {id:"t2u13-l3-x2", after:2, type:"sort", q:"Is each request small enough to be one step?", buckets:["One good step", "Too big or too vague"], items:[
             {t:"“Show the number of finished habits above the list.”", b:0, why:"You can read this change, test it with a few habits and undo it if you need to."},
             {t:"“Make the app professional.”", b:1, why:"“Professional” has no clear end, so nobody can say when this step is finished."},
             {t:"“Ask before the list is emptied.”", b:0, why:"This adds only one question to the app, and you can check it with one test."},
-            {t:"“Add photos, accounts and reminders.”", b:1, why:"Photos, accounts and reminders are three large features, and accounts need an expert (Lesson 6)."},
+            {t:"“Add photos, accounts and reminders.”", b:1, why:"Photos, accounts and reminders are three large features, and accounts need an expert."},
             {t:"“Add tests for the date rules. Don’t change `rules.js`.”", b:0, why:"You know when this step is finished, and you know which file must stay the same."},
             {t:"“Fix everything that is slow or old.”", b:1, why:"With a request this open, the tool could change any file."}
           ]},
@@ -833,7 +833,7 @@ ICA.addUnit({
             ["The expected answer of an old test is the opposite now", "Refuse, unless the brief has changed", "The old test holds a rule from the brief, so it should stay as long as the rule does."],
             ["The feature is good, but a button has disappeared", "Keep the feature, and ask for the button back", "You don’t have to take or refuse everything. You can refuse just one part."]
           ]},
-        {id:"t2u13-l4-x5", after:7, type:"mcq", q:"The rule changes: from now on, tools are late **on** the due date. What is the right order of work?", options:[
+        {id:"t2u13-l4-x5", after:7, type:"mcq", q:"In your tool-lending app, a rule changes: from now on, a borrowed tool is late **on** its due date. What is the right order of work?", options:[
             {t:"Change the code, run the tests, delete those that fail", why:"Once a test is deleted, it no longer protects any rule."},
             {t:"Change the brief, then the test, then the code", ok:true, why:"You make the decision in the brief first. Then the test states the new rule, and the code follows it."},
             {t:"Change the test, then the code, and leave the brief alone", why:"In the next step, the tool would still read the old rule in the brief."},
@@ -995,7 +995,7 @@ ICA.addUnit({
         ]}
       ],
       try:[
-        {id:"t2u13-l5-x1", after:0, type:"match", q:"Which stranger finds each mistake?", pairs:[
+        {id:"t2u13-l5-x1", after:0, type:"match", q:"Match each mistake with the kind of user who would find it.", pairs:[
             ["The same order is saved twice", "In a hurry: taps twice", "The first tap sends the order, and the second tap sends it again."],
             ["Yesterday’s “due today” is still on the screen", "Late: opens it after midnight", "The app worked out the date only once, so it still shows yesterday’s."],
             ["The menu opens only when the mouse is over it", "Without a mouse: uses the keyboard", "Someone who uses Tab and Enter has no way to open this menu."],
@@ -1206,11 +1206,11 @@ ICA.addUnit({
             "\n",
             {t:"result.textContent = `Weather in ${city}`;", flag:false, why:"This line uses `textContent`, so it shows the city safely as text."}
           ]},
-        {id:"t2u13-l6-x2", after:2, type:"mcq", q:"What does `.catch(() => {})` do in `syncToCloud`?", options:[
+        {id:"t2u13-l6-x2", after:2, type:"mcq", q:"An app sends a copy of your list to a server with `fetch`, followed by `.catch(() => {})`. What does this `catch` do?", options:[
             {t:"It stops the list from being sent twice", why:"The function doesn’t count or compare anything, so it can’t stop the list from being sent twice."},
             {t:"It hides a failure, so nobody hears about it", ok:true, why:"The function between the braces is empty. If the sending fails, nothing happens and nobody finds out."},
             {t:"It protects the names with a password", why:"You won’t find a password in this code, and it doesn’t protect the names."},
-            {t:"It saves the list in the browser as well", why:"Another line saves the list in the browser, the one with `localStorage`."}
+            {t:"It saves the list in the browser as well", why:"This part only deals with a failed sending. Saving in the browser would need other code, such as `localStorage`."}
           ]},
         {id:"t2u13-l6-x3", after:5, type:"sort", q:"You ask a chat tool for help with your app. What can you paste?", buckets:["Fine to paste", "Keep it out"], items:[
             {t:"The function `isOverdue` from your own app", b:0, why:"The function contains a rule, but nobody’s data."},
@@ -1232,9 +1232,9 @@ ICA.addUnit({
             {t:"No, because the file should be called `secrets.js`", why:"A different name wouldn’t change who can open the file."},
             {t:"No, because the browser downloads that file as well", ok:true, why:"Visitors can read everything that the page loads, and `config.js` is part of that."}
           ]},
-        {id:"t2u13-l6-x6", after:0, type:"mcq", q:"Why did nobody notice the Moltbook problem by looking at the site?", options:[
+        {id:"t2u13-l6-x6", after:0, type:"mcq", q:"In 2026, researchers found that anyone could read and change the database of Moltbook, a social network, because access rules were missing. Why didn’t its pages show this?", options:[
             {t:"The missing access rules didn’t change anything on the screen", ok:true, why:"The pages worked normally. The problem was who could read the data, and you couldn’t see that on the screen."},
-            {t:"The site showed an error message, but only to its founder", why:"The story doesn’t mention any error message. That’s why the problem was so hard to notice."},
+            {t:"The site showed an error message, but only to its founder", why:"No error message appeared on the site. That’s why the problem was so hard to notice."},
             {t:"The site was used only by programs, so nobody could look at it", why:"People could visit the site too. The researchers looked at it as normal visitors."},
             {t:"The researchers kept what they had found a secret for a year", why:"The researchers told the owner, and the problem was fixed within hours."}
           ]},
@@ -1396,10 +1396,10 @@ ICA.addUnit({
             {t:"Fix 2 compares the name used for saving with the name used for loading", b:1, why:"If the two names were different, the list would be empty after a reload, so this is worth checking."},
             {t:"Fix 2 adds a wait before saving", b:0, why:"A wait only changes when the list is saved, and that was the old idea."}
           ]},
-        {id:"t2u13-l7-x2", after:5, type:"order", q:"Two fixes have failed. Put the next steps in order.", items:[
+        {id:"t2u13-l7-x2", after:5, type:"order", q:"An AI tool has tried twice to fix a mistake in your app, and both fixes have failed. Put the next steps in order.", items:[
             {t:"Stop asking for another try", why:"A third try would probably repeat the old idea, so stop here first."},
             {t:"Go back to the last good version", why:"On the last good version, you start without the two failed fixes."},
-            {t:"Look at real values to find the cause", why:"In the lesson, `document.activeElement` showed that nothing had the focus."},
+            {t:"Look at real values to find the cause", why:"For example, `document.activeElement` can show you that nothing on the page has the focus."},
             {t:"Ask for one exact change", why:"You know the cause now, so you can put it in your request."},
             {t:"Test it, go through the feature list, commit", why:"After the tests and the commit, you have a new good version."}
           ]},
@@ -1605,7 +1605,7 @@ ICA.addUnit({
             {t:"The AI group learned less on average, and how they used it mattered", ok:true, why:"This reading says what the study found, and it also stays within the limits of the study."},
             {t:"The result can be ignored, because a company did the research", why:"You can be more careful with a company’s own research, but that’s no reason to ignore it."}
           ]},
-        {id:"t2u13-l8-x2", after:5, type:"sort", q:"You compare the time for two versions. Does it count?", buckets:["Count it", "Don’t count it"], items:[
+        {id:"t2u13-l8-x2", after:5, type:"sort", q:"You compare the time it took to build an app by hand and with an AI tool. Does this count toward the AI version’s time?", buckets:["Count it", "Don’t count it"], items:[
             {t:"Writing the brief", b:0, why:"The AI version needs a brief, so the time for writing it counts."},
             {t:"Looking up what `clone()` does", b:0, why:"You had to look this up before you could keep the line, so it’s part of the work."},
             {t:"Two failed fixes, and going back", b:0, why:"Going in circles takes real time too, so include it."},
@@ -1613,7 +1613,7 @@ ICA.addUnit({
             {t:"Going through the feature list", b:0, why:"The version isn’t finished until you’ve gone through the list, so this time counts."},
             {t:"Lunch", b:1, why:"You don’t work on the app during lunch, so stop the clock."}
           ]},
-        {id:"t2u13-l8-x3", after:6, type:"match", q:"Match each sentence with the right sign.", pairs:[
+        {id:"t2u13-l8-x3", after:6, type:"match", q:"How well do you know your code? Match each sentence with the right mark.", pairs:[
             ["“I can write this loop on paper right now.”", "✓✓ I could write it again", "If you can write the loop again without help, you’ve reached the strongest level."],
             ["“I can tell you what it does, but I’d need help to write it.”", "✓ I can explain it", "Being able to explain the code is enough to keep it. Practice writing it once."],
             ["“It has something to do with caches, I think.”", "? I can’t explain it", "“I think” shows that you’re not sure. Look it up before others use the app."]
@@ -1635,7 +1635,7 @@ ICA.addUnit({
             {t:"Apps should be closed every evening to stay correct", why:"People won’t remember to close it every evening, so the app should expect to stay open."},
             {t:"Add the case to the brief, to the tests and to the feature list", ok:true, why:"If the case is in all three places, you’ll check every later version for it."}
           ]},
-        {id:"t2u13-l8-x6", after:5, type:"number", q:"Your log says: brief 40 minutes, tool writes 5, reading 35, testing and repairs 60. How many minutes did the AI version take?", answer:140, tol:0, unit:"minutes", why:"40 + 5 + 35 + 60 = 140. The tool was writing for only 5 of these minutes.", wrongs:[
+        {id:"t2u13-l8-x6", after:5, type:"number", q:"You built an app with an AI tool. Your log says: brief 40 minutes, tool writes 5, reading 35, testing and repairs 60. How many minutes did it take?", answer:140, tol:0, unit:"minutes", why:"40 + 5 + 35 + 60 = 140. The tool was writing for only 5 of these minutes.", wrongs:[
             {v:5, tol:0, why:"You counted only the time in which the tool was writing."},
             {v:100, tol:0, why:"You left out the 40 minutes for the brief. Without it, there would be no app."},
             {v:45, tol:0, why:"You counted only the brief and the writing. Add the reading, the testing and the repairs."}
@@ -1901,7 +1901,7 @@ ICA.addUnit({
         {t:"Planning the look and mood of an app before any code exists", why:"Planning the look is part of design. “Vibe coding” is about how the code gets written."},
         {t:"Using an AI tool to find mistakes in code that you wrote", why:"In this case, a tool reviews your code. In vibe coding, the tool writes the code."}
       ]},
-    {id:"t2u13-q02", lesson:"t2u13-l1", level:1, q:"In this unit, what stays your job when an AI tool writes the code?", options:[
+    {id:"t2u13-q02", lesson:"t2u13-l1", level:1, q:"What stays your job when an AI tool writes the code?", options:[
         {t:"Typing each line again by hand", why:"You can leave the typing to the tool."},
         {t:"Remembering the exact spelling of every function in the language", why:"You can look up the name of a function. It’s more important that you can judge the result."},
         {t:"Deciding what the app must do, and whether a change is good", ok:true, why:"The people who use the app need someone who answers for it. You can do that, and the tool can’t."},
@@ -1935,7 +1935,7 @@ ICA.addUnit({
         {t:"To list features that can wait until version 2", why:"Features that can wait go in a “not now” list. They’re good ideas for later."},
         {t:"To say what would harm people or break a promise", ok:true, why:"It’s never all right to harm people or break a promise, so these lines stay true for every step of the project."},
         {t:"To warn the tool about mistakes it made last time", why:"This part is about the app, not about the tool. Past mistakes may still give you ideas for it."},
-        {t:"To describe screens that nobody liked in Unit 12", why:"Screens that nobody liked are a matter of taste. This part of the brief sets limits."}
+        {t:"To describe screens that nobody liked in earlier versions", why:"Screens that nobody liked are a matter of taste. This part of the brief sets limits."}
       ]},
     {id:"t2u13-q08", lesson:"t2u13-l2", level:1, q:"Why is a small example with dates useful in the brief?", options:[
         {t:"It makes the brief look more complete to other people", why:"It doesn’t matter how complete the brief looks. The example is there for another reason."},
@@ -1949,9 +1949,9 @@ ICA.addUnit({
         {t:"“It should be as easy to use as the most popular apps.”", why:"The line doesn’t say which apps are meant, or which part of them, so you can’t test it."},
         {t:"“Every field has a label, and Tab reaches every button.”", ok:true, why:"You can open the page and check the labels and the Tab key yourself."}
       ]},
-    {id:"t2u13-q10", lesson:"t2u13-l2", level:2, q:"Which line belongs under “How we work”?", options:[
+    {id:"t2u13-q10", lesson:"t2u13-l2", level:2, q:"A brief for an AI tool has a part called “How we work”. Which line belongs there?", options:[
         {t:"“Change only what the step needs, and list every file you changed.”", ok:true, why:"This line tells the tool how to work with you, so it’s true for every step."},
-        {t:"“A tool is overdue from the day after its due date.”", why:"The line is a rule of the app, so it goes under “What it does”."},
+        {t:"“A borrowed tool is overdue from the day after its due date.”", why:"The line is a rule of the app, so it goes under “What it does”."},
         {t:"“The app is for one person who shares tools with eight neighbors.”", why:"This line describes the person who uses the app, so it goes under “Who it is for”."},
         {t:"“Never send the list to another address.”", why:"Here you set a limit for the app, so the line goes under “What it must never do”."}
       ]},
@@ -1975,7 +1975,7 @@ ICA.addUnit({
       ]},
     {id:"t2u13-q14", lesson:"t2u13-l3", level:1, q:"What makes a step small enough?", options:[
         {t:"You can read, test and undo it by itself", ok:true, why:"You need to be able to do all three. If one of them is hard, make the step smaller."},
-        {t:"It changes one file and no more than ten lines", why:"Some good steps in the session changed several files, so counting files or lines isn’t the way to decide."},
+        {t:"It changes one file and no more than ten lines", why:"Some good steps change several files, so counting files or lines isn’t the way to decide."},
         {t:"The tool can finish it in less than one minute", why:"It doesn’t matter how fast the tool writes. You need enough time to read the change."},
         {t:"It adds a feature that people can see on the screen", why:"You can’t see every good step on the screen. Adding tests is one example."}
       ]},
@@ -2045,7 +2045,7 @@ ICA.addUnit({
         {t:"To show new people what they can do with the app", why:"An introduction for new people belongs in the README. The feature list is for you."},
         {t:"To tell the AI tool what it did wrong last time", why:"The list shows what the app can do. It isn’t a report about a mistake."}
       ]},
-    {id:"t2u13-q26", lesson:"t2u13-l5", level:1, q:"In Round 4, why is it useful to change `<` to `>` for a moment?", options:[
+    {id:"t2u13-q26", lesson:"t2u13-l5", level:1, q:"Your tests all pass. Why would you change `<` to `>` in your date rule for a moment, on purpose?", options:[
         {t:"To see if the tests can fail", ok:true, why:"If a test can’t fail, it tells you nothing. Change the sign back when you’ve seen the result."},
         {t:"To repair a mistake in the date rule", why:"The date rule was right before. You make it wrong on purpose, only for a moment."},
         {t:"To make the tests run faster", why:"The tests run just as fast with either sign."},
@@ -2063,8 +2063,8 @@ ICA.addUnit({
         {t:"Your tests covered only careful use", ok:true, why:"You knew where to tap and how often, but a stranger doesn’t. Your tests need cases like this too."},
         {t:"Counting habits isn’t possible without a server", why:"An app can count habits without a server. It needs a rule: one mark per habit and day."}
       ]},
-    {id:"t2u13-q29", lesson:"t2u13-l5", level:3, q:"All tests pass, and the new feature works. You still open an old backup file, return a tool and reload the page. Why?", options:[
-        {t:"A change can break something that no test covers", ok:true, why:"This happened in Round 5: a button disappeared, and all the tests still passed."},
+    {id:"t2u13-q29", lesson:"t2u13-l5", level:3, q:"All tests pass, and the new feature works. You still open an old backup file, try an older feature and reload the page. Why?", options:[
+        {t:"A change can break something that no test covers", ok:true, why:"A change can remove a button, for example, while all the tests still pass."},
         {t:"Passing tests usually mean that the tests are wrong", why:"Tests that pass are usually right, but they only check what someone wrote down."},
         {t:"Tests lose their value after they have passed once", why:"You can use the same tests again after every later change."},
         {t:"Reloading the page makes the tests more exact", why:"Reloading the page has no effect on how exact the tests are."}
@@ -2081,11 +2081,11 @@ ICA.addUnit({
         {t:"AI tools always print secrets on the page", why:"The page may never show the secret, but people can still read it in the file."},
         {t:"Search engines refuse to show pages with secrets", why:"Search engines don’t check pages for secrets, and it wouldn’t protect you if they did."}
       ]},
-    {id:"t2u13-q32", lesson:"t2u13-l6", level:1, q:"Which app is outside what this track teaches?", options:[
+    {id:"t2u13-q32", lesson:"t2u13-l6", level:1, q:"Which of these apps should you not build without help from someone with more experience?", options:[
         {t:"A packing list that is saved in one browser", why:"You’ve learned enough to build and check a list like this."},
         {t:"A study timer that plays a sound", why:"A study timer doesn’t handle any private data, so you can build it."},
         {t:"A club page where members pay their yearly fee", ok:true, why:"This page needs accounts and payments, so you need someone who knows how to make them safe."},
-        {t:"A list of books that you own, with a backup file", why:"A book list is the same kind of app as the tool library."}
+        {t:"A list of books that you own, with a backup file", why:"A book list for yourself is a simple app. It needs no accounts and no payments."}
       ]},
     {id:"t2u13-q33", lesson:"t2u13-l6", level:2, q:"You want to know if an app contacts other addresses. Which search in the code is the best start?", options:[
         {t:"`innerHTML`", why:"With `innerHTML`, you find places with unsafe text, not contact with other addresses."},
@@ -2166,7 +2166,7 @@ ICA.addUnit({
         {t:"The app worked out “today” when it last drew the list", ok:true, why:"The app draws the list again only when someone changes or searches something, so it still uses yesterday’s date."}
       ]},
     {id:"t2u13-q46", lesson:"t2u13-l8", level:2, q:"You can use the code of an app, but you can’t say what four of its lines do. What is the best plan before you publish it?", options:[
-        {t:"Publish it now, and look at the four lines if people complain", why:"People may never notice what the four lines do, so they can’t complain. That was the danger in Lesson 6."},
+        {t:"Publish it now, and look at the four lines if people complain", why:"People may never notice what the four lines do, so they can’t complain. That’s the danger."},
         {t:"Hide the four lines in a separate file, away from the rest", why:"The four lines would still run, and now they’d be harder to find too."},
         {t:"Learn what they do, or replace them with code you know", ok:true, why:"After that, you can explain every line of your app and answer for it."},
         {t:"Write in the README that the tool made these four lines", why:"It’s good to be open about this, but you still don’t know what the lines do."}

@@ -12,27 +12,27 @@
 <link rel="stylesheet" href="retro.css?v=h77ac072d00">
 <link rel="stylesheet" href="../shared/adventure.css?v=hfc1b411977">
 <link rel="stylesheet" href="cards.css?v=h57d2c91e10">
-<script src="../shared/catalog.js?v=hd8c84111b0"></script>
-<script src="../shared/engine.js?v=h5897aec318"></script>
+<script src="../shared/catalog.js?v=h4c897be435"></script>
+<script src="../shared/engine.js?v=h13639e62cb"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../data/tracks.js?v=h1a91b98377"></script>
-<script src="../shared/arcadefx.js?v=h61b5709bc7"></script>
+<script src="../shared/arcadefx.js?v=h30c0dab661"></script>
 <script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
-<script src="../shared/prizes.js?v=he45f933942"></script>
+<script src="../shared/prizes.js?v=hd7aa2eaa2c"></script>
 <script src="../shared/mosaics.js?v=hce40c58cb0"></script>
 <script src="../shared/gamesystem.js?v=h7d89397754"></script>
 <script src="../shared/critters.js?v=h66c6faf01c"></script>
 <script src="lesson-scenes.js?v=h9d44dacf21"></script>
 <script src="../shared/advart.js?v=he7c4737057"></script>
 <script src="../shared/advmusic.js?v=hc4aa22be67"></script>
-<script src="retro.js?v=h6bd2517e2b"></script>
+<script src="retro.js?v=ha463f084bc"></script>
 <script src="../shared/arcadebank.js?v=h2d1fa90525"></script>
 <script src="scenes/practice.js?v=h94fc912ce3"></script>
 <script src="scenes/cards.js?v=h6b4835985a"></script>
 <script src="scenes/survival.js?v=h36597e7689"></script>
 <script src="mycards.js?v=h6cc97a565a"></script>
 <script src="study.js?v=hf12cbae3b7"></script>
-<script src="lessonstart.js?v=h12e9875e43"></script>
+<script src="lessonstart.js?v=h082cc4e6a0"></script>
 <style>
 html,body{background:var(--bg)}
 /* the start screen on the retro shell (lessonstart.js): one cabinet in the middle, nothing beside it, and every text centered */
@@ -74,7 +74,7 @@ function count(){ var w = what(), d = w === "les" ? [] : M.due(w === "all" ? nul
 function changed(){ last = null; bad = false; UI.refresh(); }
 function wait(n){ return n ? s(n, "card") + (n === 1 ? " is waiting" : " are waiting") : "No cards are waiting"; }
 function groups(){ var w = what(), D = M.decks(), L = [{label: "Cards", select: true, cur: w, opts: [["all", "All my cards"], ["les", "Cards from the lessons"]].concat(D.map(function(d){ return [d.id, d.n + " (" + s(M.cards(d.id).length, "card") + ")"]; })), set: function(v){ F.w = v; ICA.save(); changed(); }},
-    {label: "Cards in one go", quiet: true, cur: F.n, opts: [["10", "10"], ["20", "20"], ["all", "All"]], set: function(v){ F.n = v; ICA.save(); changed(); }}, {label: "New cards", quiet: true, cur: F.k, opts: [["0", "None"], ["5", "5"], ["10", "10"]], set: function(v){ F.k = v; ICA.save(); changed(); }}];
+    {label: "Cards at a time", quiet: true, cur: F.n, opts: [["10", "10"], ["20", "20"], ["all", "All"]], set: function(v){ F.n = v; ICA.save(); changed(); }}, {label: "New cards", quiet: true, cur: F.k, opts: [["0", "None"], ["5", "5"], ["10", "10"]], set: function(v){ F.k = v; ICA.save(); changed(); }}];
   if ((w === "all" || w === "les") && F.k !== "0") L = L.concat(T.groups(changed).map(function(g){ g.quiet = true; g.label = g.label === "Course" ? "New lesson cards from" : g.label; return g; })); return L; }
 function hint(){ if (bad === "none") return "There’s nothing to review here right now. Make your own cards below, or choose other lessons for new ones."; if (bad) return "The cards didn’t load. Check your connection, then try again."; return F.k === "0" ? "Only the cards that are waiting." : "The cards that are waiting come first, then up to " + F.k + " new ones."; }
 function go(){ if (busy) return; busy = true; last = null; var c = count(), max = F.n === "all" ? 1e6 : +F.n, st = ICA.load().cards, w = what(), seen = {}, old = c.mine.map(function(q){ return {id: q.id, q: q}; }).concat(c.les.map(function(k){ return {id: k}; })).sort(function(a, b){ return st[a.id].due - st[b.id].due; }).filter(function(x){ var k = x.q && x.q.own.id; if (!k) return true; if (seen[k]) return false; return seen[k] = 1; }).slice(0, max), room = Math.max(0, Math.min(+F.k, max - old.length));
@@ -102,7 +102,7 @@ function looks(o, say){ function g(t, k, L, f){ return "<div><h3>" + t + '</h3><
 function deckForm(d){ var o = d ? M.look(d) : Object.assign({}, M.DEF, {c: M.COLORS[M.decks().length % 6][0], m: M.PICS[M.decks().length % 13][0]}), name = d ? d.n : "", w = d ? d.w : 0, first = JSON.stringify([o, name, w]);
   var b = sheet(d ? "Change the deck" : "New deck", "", ["‹ Back", leave(d ? function(){ deckView(d.id); } : shut)], ["Save", save]);
   function nm(){ return b.querySelector("#dn") ? b.querySelector("#dn").value : name; }
-  function draw(f){ name = nm(); var y = b.parentNode.scrollTop; b.innerHTML = '<div class="prev" aria-hidden="true">' + M.face(o, '<div class="fc-w s1">' + (esc(name) || "My deck") + "</div>") + '</div><label class="f">Name of the deck<input type="text" id="dn" maxlength="40" autocomplete="off" placeholder="Work words"></label>' + looks(o) + '<div><h3>How to ask</h3><div class="sw" role="group" aria-label="How to ask"><button type="button" class="tx" data-w="0" aria-pressed="' + !w + '">Front first</button><button type="button" class="tx" data-w="1" aria-pressed="' + !!w + '">Both ways</button></div><p class="rg-hint">' + (w ? "Each card comes twice: once from the front, once from the back." : "You see the front and think of the back.") + '</p></div><div class="row"><button type="button" class="btn primary" data-save>' + (d ? "Save the deck" : "Make the deck") + "</button></div>" + (d ? '<div class="row"><button type="button" class="btn small" data-del>Delete this deck</button></div>' : "") + '<p class="msg" role="status"></p>'; b.querySelector("#dn").value = name; b.parentNode.scrollTop = y; if (f){ var x = b.querySelector(f); if (x) x.focus({preventScroll: true}); } }
+  function draw(f){ name = nm(); var y = b.parentNode.scrollTop; b.innerHTML = '<div class="prev" aria-hidden="true">' + M.face(o, '<div class="fc-w s1">' + (esc(name) || "My deck") + "</div>") + '</div><label class="f">Name of the deck<input type="text" id="dn" maxlength="40" autocomplete="off" placeholder="Work words"></label>' + looks(o) + '<div><h3>Which side to show</h3><div class="sw" role="group" aria-label="Which side to show"><button type="button" class="tx" data-w="0" aria-pressed="' + !w + '">Front first</button><button type="button" class="tx" data-w="1" aria-pressed="' + !!w + '">Both ways</button></div><p class="rg-hint">' + (w ? "Each card comes twice: once from the front, once from the back." : "You see the front and think of the back.") + '</p></div><div class="row"><button type="button" class="btn primary" data-save>' + (d ? "Save the deck" : "Make the deck") + "</button></div>" + (d ? '<div class="row"><button type="button" class="btn small" data-del>Delete this deck</button></div>' : "") + '<p class="msg" role="status"></p>'; b.querySelector("#dn").value = name; b.parentNode.scrollTop = y; if (f){ var x = b.querySelector(f); if (x) x.focus({preventScroll: true}); } }
   function save(){ name = nm().trim(); if (!name){ b.querySelector(".msg").textContent = "Give your deck a name first."; b.querySelector("#dn").focus(); return; } var k = M.saveDeck(Object.assign({id: d && d.id, n: name, w: w}, o)); if (!k){ b.querySelector(".msg").textContent = "You have " + M.MAXDECKS + " decks. Delete one to make a new one."; return; } R.sfx("tick"); deckView(k); }
   draw(); dirty = function(){ return JSON.stringify([o, nm(), w]) !== first; }; if (!d) b.querySelector("#dn").focus();
   b.onclick = function(e){ var x = e.target.closest("button"); if (!x) return; if (x.dataset.k){ o[x.dataset.k] = x.dataset.v; draw('[data-k="' + x.dataset.k + '"][data-v="' + x.dataset.v + '"]'); } else if (x.dataset.w){ w = +x.dataset.w; draw('[data-w="' + w + '"]'); } else if (x.hasAttribute("data-save")) save(); else if (x.hasAttribute("data-del")) ask("Delete “" + d.n + "” and its " + s(M.cards(d.id).length, "card") + "?", "Delete", function(){ M.delDeck(d.id); shut(); }); };

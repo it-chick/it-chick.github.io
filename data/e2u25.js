@@ -257,7 +257,7 @@ ICA.addUnit({
      "id": "e2u25-l1-x2",
      "after": 0,
      "type": "mcq",
-     "q": "Why was it useful to study speakers of Q’eqchi’?",
+     "q": "Why was it useful to ask speakers of Q’eqchi’ about the “tip of the tongue” feeling?",
      "options": [
       {
        "t": "Their language has no usual name for the feeling, so the feeling can’t come from the name.",
@@ -323,7 +323,7 @@ ICA.addUnit({
       {
        "t": "The two buttons are the same size and color.",
        "flag": false,
-       "why": "This sentence describes the situation. Fitts and Jones would have wanted to know about buttons that look the same."
+       "why": "This sentence describes the situation. Buttons that look the same are easy to confuse."
       },
       " ",
       {
@@ -677,7 +677,7 @@ ICA.addUnit({
      "id": "e2u25-l2-x3",
      "after": 1,
      "type": "mcq",
-     "q": "What’s the fairest thing to say about the year 1879?",
+     "q": "Textbooks often give 1879 as the year psychology began. What’s the fairest thing to say about that year?",
      "options": [
       {
        "t": "It’s a useful sign for the start of research in Wundt’s laboratory.",
@@ -724,7 +724,7 @@ ICA.addUnit({
        "why": "Studies support several kinds of treatment in which people talk with a trained person."
       },
       {
-       "t": "All children pass through his fixed stages of desire.",
+       "t": "All children pass through Freud’s fixed stages of desire.",
        "b": 1,
        "why": "Research on children hasn’t supported these stages."
       },
@@ -1168,7 +1168,7 @@ ICA.addUnit({
        "People tend to give the answer that makes them sound better."
       ],
       [
-       "Shoppers explain why they chose a jar, but the reason they give can’t be the right one.",
+       "Shoppers give a reason for choosing one jar, but tests show that this reason didn’t cause their choice.",
        "We don’t always know",
        "The shoppers can feel sure about their reason and still be mistaken."
       ],
@@ -1549,7 +1549,7 @@ ICA.addUnit({
      "id": "e2u25-l4-x5",
      "after": 5,
      "type": "spot",
-     "q": "Tap the parts of this advertisement that the evidence in this lesson doesn’t support.",
+     "q": "Tap the parts of this advertisement that the evidence doesn’t support.",
      "ask": "isn’t supported",
      "parts": [
       {
@@ -1573,7 +1573,7 @@ ICA.addUnit({
       {
        "t": "If you’re sad, your serotonin tank is empty.",
        "flag": true,
-       "why": "The review of 2022 found no consistent evidence for this simple picture, and its critics don’t defend an “empty tank” either."
+       "why": "A large research review in 2022 found no consistent evidence for this simple picture, and even the review’s critics don’t defend an “empty tank”."
       },
       " ",
       {
@@ -1897,7 +1897,7 @@ ICA.addUnit({
      "id": "e2u25-l5-x3",
      "after": 3,
      "type": "mcq",
-     "q": "Henry Molaison got better at tracing a star, but didn’t remember practicing. What’s the best conclusion?",
+     "q": "Henry Molaison had a brain operation. Afterward, he got better at tracing a star from day to day, but he didn’t remember practicing. What’s the best conclusion?",
      "options": [
       {
        "t": "Skills and memories of events depend on different parts of the brain.",
@@ -2415,7 +2415,7 @@ ICA.addUnit({
      "id": "e2u25-l6-x5",
      "after": 5,
      "type": "spot",
-     "q": "Tap the parts of this product page that go against the evidence in the lesson.",
+     "q": "Tap the parts of this product page that go against the evidence.",
      "ask": "goes against the evidence",
      "parts": [
       {
@@ -2762,7 +2762,7 @@ ICA.addUnit({
      "id": "e2u25-l7-x2",
      "after": 2,
      "type": "number",
-     "q": "In a study of worrying, the likeness of identical pairs is **0.45** and the likeness of fraternal pairs is **0.25**. Use the simple method from this lesson. What is the first estimate of heritability, in percent?",
+     "q": "In a study of worrying, the likeness of identical pairs is **0.45** and the likeness of fraternal pairs is **0.25**. Using the simple twin method, what is the first estimate of heritability, in percent?",
      "answer": 40,
      "tol": 0.5,
      "unit": "%",
@@ -2818,7 +2818,7 @@ ICA.addUnit({
       {
        "t": "Two countries differ in this trait because of their genes.",
        "b": 1,
-       "why": "Think of the two pots. Even if heritability is high inside each group, it says nothing about why the groups differ."
+       "why": "Heritability is about the differences inside one group. Even if it’s high inside each group, it says nothing about why two groups differ."
       }
      ]
     },
@@ -3284,7 +3284,7 @@ ICA.addUnit({
      "id": "e2u25-l8-x4",
      "after": 3,
      "type": "mcq",
-     "q": "What can the 2015 study of the Hadza, San and Tsimane support?",
+     "q": "A 2015 study measured sleep in three societies without electric light: the Hadza, the San and the Tsimane. What can it support?",
      "options": [
       {
        "t": "Six hours of sleep are enough for every healthy adult in the world.",
@@ -3309,7 +3309,7 @@ ICA.addUnit({
      "id": "e2u25-l8-x5",
      "after": 4,
      "type": "sort",
-     "q": "How sure can we be at the moment?",
+     "q": "Which of these claims about sleep are well supported, and which are still open?",
      "buckets": [
       "Well supported",
       "Still open"
@@ -3681,7 +3681,7 @@ ICA.addUnit({
      "id": "e2u25-l9-x2",
      "after": 2,
      "type": "sort",
-     "q": "Which cells do most of the work?",
+     "q": "Which cells in the eye do most of the work in each situation?",
      "buckets": [
       "Rods",
       "Cones"
@@ -4114,7 +4114,7 @@ ICA.addUnit({
      "id": "e2u25-l10-x3",
      "after": 2,
      "type": "sort",
-     "q": "Is it about nociception (the message) or about pain (the experience)?",
+     "q": "Is each one about nociception (the message) or about pain (the experience)?",
      "buckets": [
       "Nociception",
       "Pain"
@@ -4206,7 +4206,7 @@ ICA.addUnit({
      "id": "e2u25-l10-x6",
      "after": 5,
      "type": "mcq",
-     "q": "What does the study with Jahai speakers suggest?",
+     "q": "In a study, speakers of English and of Jahai, a language of the Malay Peninsula, were asked to name smells. What does this research suggest?",
      "options": [
       {
        "t": "Language and habit shape how well people can name smells.",
@@ -4618,7 +4618,7 @@ ICA.addUnit({
      "id": "e2u25-l11-x5",
      "after": 4,
      "type": "mcq",
-     "q": "What’s a fair summary of the research on culture and the illusion with the two lines?",
+     "q": "The Müller-Lyer illusion makes two equal lines look unequal. One old idea is that people learn it from buildings with straight walls and corners. What’s a fair summary of the research on culture and this illusion?",
      "options": [
       {
        "t": "It’s certain that people in round houses can’t see the illusion.",
@@ -4626,7 +4626,7 @@ ICA.addUnit({
       },
       {
        "t": "It’s certain that culture has no influence on anything that people see.",
-       "why": "The 2025 paper is about this one illusion and one explanation for it. It can’t settle everything."
+       "why": "The research is about this one illusion and one explanation for it. It can’t settle everything."
       },
       {
        "t": "The groups were never tested, so nothing can be said about them at all.",
@@ -4643,13 +4643,13 @@ ICA.addUnit({
      "id": "e2u25-l11-x6",
      "after": 5,
      "type": "spot",
-     "q": "A neighbor explains this lesson over the fence. Tap the parts that go **too far**.",
+     "q": "A neighbor talks about perception over the fence. Tap the parts that go **too far**.",
      "ask": "goes too far",
      "parts": [
       {
        "t": "Perception is the brain’s best estimate. ",
        "flag": false,
-       "why": "Your neighbor has understood the main idea of the lesson."
+       "why": "Your neighbor has understood a main idea about perception."
       },
       {
        "t": "So we can never know anything about the world. ",
@@ -7028,7 +7028,7 @@ ICA.addUnit({
    "id": "e2u25-q05",
    "lesson": "e2u25-l1",
    "level": 3,
-   "q": "In a clinic, many patients take their pills at the wrong time of day. The two bottles look alike. What would a psychologist who thinks like Fitts and Jones do first?",
+   "q": "In the 1940s, Fitts and Jones studied mistakes that pilots made with cockpit controls. In a clinic, many patients take pills at the wrong time, and the two bottles look alike. What would a psychologist who thinks like them do first?",
    "options": [
     {
      "t": "Give a talk about how important it is to be careful with medicine",
@@ -7203,7 +7203,7 @@ ICA.addUnit({
    "id": "e2u25-q12",
    "lesson": "e2u25-l2",
    "level": 3,
-   "q": "A team translates a US questionnaire about “self-esteem” and uses it in a village where people describe themselves mainly through family ties. What would Enriquez probably say?",
+   "q": "A team translates a US questionnaire about “self-esteem” and uses it in a village where people describe themselves mainly through family ties. What would the Filipino psychologist Virgilio Enriquez probably say?",
    "options": [
     {
      "t": "Start by asking how people there speak about a person, and build the questions from that.",
@@ -7303,7 +7303,7 @@ ICA.addUnit({
    "id": "e2u25-q16",
    "lesson": "e2u25-l3",
    "level": 2,
-   "q": "“The area was active, and it’s active in anger. So he was angry.” What’s wrong here?",
+   "q": "A report about a man’s brain scan says: “The area was active, and it’s active in anger. So he was angry.” What’s wrong here?",
    "options": [
     {
      "t": "The scanner was probably broken.",
@@ -7315,7 +7315,7 @@ ICA.addUnit({
     },
     {
      "t": "Brain areas can only be studied in fish.",
-     "why": "The salmon study was a warning about statistics. Researchers scan people all the time."
+     "why": "Brain scans of people are common in research."
     },
     {
      "t": "The same area takes part in other things too.",
@@ -7519,8 +7519,8 @@ ICA.addUnit({
      "why": "The theory can be too simple while the medicine still helps. She shouldn’t change a medicine because of a headline."
     },
     {
-     "t": "The review proved that serotonin has no role in the body, so she can safely ignore everything about it.",
-     "why": "Serotonin has many jobs in the body. The review was only about one explanation of depression."
+     "t": "A research review proved that serotonin has no role in the body, so she can safely ignore everything about it.",
+     "why": "Serotonin has many jobs in the body. The research was only about one explanation of depression."
     }
    ]
   },
@@ -7620,7 +7620,7 @@ ICA.addUnit({
     {
      "t": "Henry Molaison",
      "ok": true,
-     "why": "Henry Molaison got better at the mirror task, although he didn’t remember practicing it."
+     "why": "Henry Molaison got better at tracing a star in a mirror, although he didn’t remember practicing it."
     }
    ]
   },
@@ -7653,7 +7653,7 @@ ICA.addUnit({
    "id": "e2u25-q30",
    "lesson": "e2u25-l5",
    "level": 3,
-   "q": "What does the later life of Phineas Gage add to the famous story?",
+   "q": "Phineas Gage is famous for how his behavior changed after a brain injury. What does his later life add to that story?",
    "options": [
     {
      "t": "That the accident never happened",
@@ -7778,7 +7778,7 @@ ICA.addUnit({
    "id": "e2u25-q35",
    "lesson": "e2u25-l6",
    "level": 3,
-   "q": "In the Zurich study, what’s the best reason to ask people what they *believed* they had received?",
+   "q": "In a Zurich study, women got testosterone or a placebo and then made money offers to a partner. Why was it a good idea to ask what they *believed* they had received?",
    "options": [
     {
      "t": "To find out who had told a lie about the dose",
@@ -7803,7 +7803,7 @@ ICA.addUnit({
    "id": "e2u25-q36",
    "lesson": "e2u25-l6",
    "level": 3,
-   "q": "Ana has felt tired and low for months. A website says: “It’s all in your head.” What does this lesson add?",
+   "q": "Ana has felt tired and low for months. A website says: “It’s all in your head.” What’s a fairer answer?",
    "options": [
     {
      "t": "The website is right, because feelings have nothing to do with the body.",
@@ -7878,7 +7878,7 @@ ICA.addUnit({
    "id": "e2u25-q39",
    "lesson": "e2u25-l7",
    "level": 2,
-   "q": "Identical pairs have a likeness of 0.70 in some trait, and fraternal pairs have 0.40. What’s the first estimate of heritability with the simple method?",
+   "q": "Identical pairs have a likeness of 0.70 in some trait, and fraternal pairs have 0.40. What’s the first estimate of heritability with the simple twin method?",
    "options": [
     {
      "t": "30%",
@@ -7941,7 +7941,7 @@ ICA.addUnit({
     {
      "t": "Heritability within a group says nothing about why two groups differ.",
      "ok": true,
-     "why": "Think of the two pots again. The schools may have different “soil”, such as teachers, books, time and support."
+     "why": "A high figure inside each school can’t explain the gap between them. The schools may differ in teachers, books, time and support."
     },
     {
      "t": "The number should be doubled before two schools are compared.",
@@ -8053,7 +8053,7 @@ ICA.addUnit({
    "id": "e2u25-q46",
    "lesson": "e2u25-l8",
    "level": 2,
-   "q": "In 2021, dreamers answered questions with eye movements. Why did the researchers choose the eyes?",
+   "q": "In a 2021 study, researchers asked dreaming people questions, and they answered with eye movements. Why did the researchers choose the eyes?",
    "options": [
     {
      "t": "In REM sleep, most muscles are held still, but the eyes can move.",
@@ -8112,7 +8112,7 @@ ICA.addUnit({
     {
      "t": "The nap lowered her sleep pressure.",
      "ok": true,
-     "why": "Sleep turns the hourglass over. Four hours after her nap, the pressure is still low."
+     "why": "Sleep lowers sleep pressure. Four hours after her nap, the pressure is still low."
     },
     {
      "t": "The nap was REM sleep only, and REM sleep makes people more awake afterward.",
@@ -8340,12 +8340,12 @@ ICA.addUnit({
     },
     {
      "t": "The pain wasn’t real, because a real pain can’t be changed by touch.",
-     "why": "His pain was real. The lesson shows that real pain can be turned up or down."
+     "why": "His pain was real. Real pain can be turned up or down."
     },
     {
      "t": "Touch signals can weaken the pain message in the spinal cord.",
      "ok": true,
-     "why": "This idea is called the gate, and it was suggested in 1965."
+     "why": "This idea is called the gate theory, and it was suggested in 1965."
     }
    ]
   },

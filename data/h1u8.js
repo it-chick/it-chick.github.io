@@ -1273,7 +1273,7 @@ ICA.addUnit({
      "id": "h1u8-l2-x3",
      "after": 4,
      "type": "sort",
-     "q": "Payments have become too heavy. Does each step make things clearer, or riskier?",
+     "q": "Your debt payments have become too hard to manage. Does each step make things clearer, or riskier?",
      "buckets": [
       "Clearer",
       "Riskier"
@@ -1315,7 +1315,7 @@ ICA.addUnit({
      "id": "h1u8-l2-x4",
      "after": 4,
      "type": "order",
-     "q": "Put these steps in a useful order.",
+     "q": "You can’t pay all your debts. Put these steps in a useful order.",
      "items": [
       {
        "t": "List every debt with its rate and date",
@@ -2319,7 +2319,7 @@ ICA.addUnit({
      "id": "h1u8-l4-x1",
      "after": 1,
      "type": "number",
-     "q": "Use the practice country: 0% up to 6,000, 10% from 6,000 to 18,000, 25% above. How much tax is due on 20,000 a year?",
+     "q": "In an imaginary country, tax is 0% up to 6,000, 10% from 6,000 to 18,000, and 25% above that. How much tax is due on 20,000 a year?",
      "answer": 1700,
      "tol": 0,
      "unit": "units",
@@ -2342,7 +2342,7 @@ ICA.addUnit({
        "why": "You also taxed the first 6,000, but they’re free."
       }
      ],
-     "hint2": "Fill the boxes: 6,000, then 12,000, then the rest."
+     "hint2": "Split the income into parts: 6,000, then 12,000, then the rest."
     },
     {
      "id": "h1u8-l4-x2",
@@ -2439,7 +2439,7 @@ ICA.addUnit({
      "id": "h1u8-l4-x5",
      "after": 2,
      "type": "match",
-     "q": "Match each country with its design, as it stood in December 2026.",
+     "q": "Match each country with its tax on wages, as it was in December 2026.",
      "pairs": [
       [
        "Philippines",
@@ -2896,7 +2896,7 @@ ICA.addUnit({
      "id": "h1u8-l5-x2",
      "after": 4,
      "type": "sort",
-     "q": "Which right fits: “I changed my mind”, or “It’s not as promised”?",
+     "q": "A buyer is unhappy. Is it a case of “I changed my mind”, or of “It’s not as promised”?",
      "buckets": [
       "I changed my mind",
       "It’s not as promised"
@@ -3558,7 +3558,7 @@ ICA.addUnit({
      "id": "h1u8-l6-x6",
      "after": 3,
      "type": "spot",
-     "q": "Someone met a person online two months ago. Tap the sentences that call for a stop.",
+     "q": "Someone met a person online two months ago. Tap the messages from that person that are a reason to stop.",
      "ask": "calls for a stop",
      "parts": [
       {
@@ -3979,7 +3979,7 @@ ICA.addUnit({
      "id": "h1u8-l7-x1",
      "after": 2,
      "type": "number",
-     "q": "Loan C: you receive 780 units. You pay 10 payments of 88. What does it cost?",
+     "q": "You receive a loan of 780 units. You pay 10 payments of 88. What does the loan cost?",
      "answer": 100,
      "tol": 0,
      "unit": "units",
@@ -4029,7 +4029,7 @@ ICA.addUnit({
      "id": "h1u8-l7-x3",
      "after": 6,
      "type": "sort",
-     "q": "Ordinary line or possible trap? Sort these lines from practice contracts.",
+     "q": "Ordinary line or possible trap? Sort these lines from contracts.",
      "buckets": [
       "Ordinary line",
       "Possible trap"
@@ -4724,7 +4724,7 @@ ICA.addUnit({
    "id": "h1u8-q21",
    "lesson": "h1u8-l4",
    "level": 2,
-   "q": "In a practice country, the first 10,000 are free of tax, and the rest is taxed at 20%. How much tax is due on 13,000?",
+   "q": "In an imaginary country, the first 10,000 are free of tax, and the rest is taxed at 20%. How much tax is due on 13,000?",
    "options": [
     {
      "t": "600 units",
@@ -5124,7 +5124,7 @@ ICA.addUnit({
    "id": "h1u8-q37",
    "lesson": "h1u8-l7",
    "level": 1,
-   "q": "A loan is called “2,000”, but a fee of 80 is taken before the payout. What do you write as “received”?",
+   "q": "A loan is called “2,000”, but a fee of 80 is taken before you get the money. How much do you really receive?",
    "options": [
     {
      "t": "2,000",

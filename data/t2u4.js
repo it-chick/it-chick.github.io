@@ -315,11 +315,11 @@ ICA.addUnit({
     {id:"t2u4-l6-x2", type:"spot", q:"**Check my code** says `JavaScript · line 3` and `ReferenceError: prise is not defined`. Tap the part of the script that causes it.", ask:"causes the error", mono:true, after:3, parts:[
       {t:"console.log(\"Price list\");", flag:false, why:"Line 1 is fine. It runs and logs Price list."}, "\n", {t:"console.log(\"Tea: 2\");", flag:false, why:"Line 2 is fine, and it runs too."}, "\n", "console.log(", {t:"prise", flag:true, why:"JavaScript doesn’t know this name on line 3. There are no quotes, so it looks for something called `prise` and finds nothing. In quotes, `\"prise\"` would just be text."}, ");\n", {t:"console.log(\"Done\");", flag:false, why:"The script stopped on line 3, so line 4 never runs. It didn’t cause the error."}
     ]},
-    {id:"t2u4-l6-x3", type:"mcq", q:"Fatima’s script on the Blank page has three `console.log` lines. The Console shows none of them, only one message that starts with ⚠. What is the most likely cause?", after:3, options:[
-      {t:"A syntax error, such as a missing bracket or a curly quote, so nothing ran", ok:true, why:"When a script has a syntax error, none of it runs, so nothing is logged. The ⚠ message names the error, and **Check my code** tells her which line it’s on."},
+    {id:"t2u4-l6-x3", type:"mcq", q:"Fatima’s script has three `console.log` lines. The Console shows none of their messages, only one message that starts with ⚠. What is the most likely cause?", after:3, options:[
+      {t:"A syntax error, such as a missing bracket or a curly quote, so nothing ran", ok:true, why:"When a script has a syntax error, none of it runs, so nothing is logged. The ⚠ message names the error, which helps her find the mistake."},
       {t:"A runtime error on line 2", why:"With a runtime error on line 2, line 1 would still run, so she’d see one line of Console output."},
-      {t:"`console.log` doesn’t work on phones", why:"In the Web Lab, `console.log` works on any device, and the Blank page shows its output in the Console."},
-      {t:"The Lab needs more time; she should wait and look again", why:"The Lab runs the script while she types, so waiting won’t help. If the output is missing, the script couldn’t run."}
+      {t:"`console.log` doesn’t work on phones", why:"`console.log` works on any device, including phones."},
+      {t:"The Console needs more time; she should wait and look again", why:"The script has already run or failed, so waiting won’t help. If all the output is missing, the script probably couldn’t run."}
     ]},
     {id:"t2u4-l6-x4", type:"explain", q:"Explain the difference between a syntax error and a runtime error. Say which lines of a script run in each case.", after:2, hint:"When does the engine find each kind of mistake: before it runs anything, or while it runs?", model:"A syntax error means the code breaks the grammar of the language, for example a missing bracket or a quote that is never closed. The engine reads the whole script before running it, so it finds the problem first. No line of the script runs, not even the lines before the mistake. A runtime error happens while valid code is running, for example when a line uses a name that doesn’t exist (a ReferenceError). The lines before that line have already run, and the lines after it don’t run.", points:["Says a syntax error breaks the grammar (for example a missing bracket)", "Says nothing in the script runs with a syntax error", "Says a runtime error happens while the code runs", "Says lines before a runtime error run, and lines after it don’t"]}
    ],
@@ -1658,7 +1658,7 @@ ICA.addUnit({
       {t:"Inputs only give their value after the form is submitted", why:"You can read `value` at any time, and it’s always up to date. Tomás just read it at the wrong moment."}
     ]},
     {id:"t2u4-l5-x4", type:"number", after:3, q:"Two number boxes contain 12 and 8. The script does `result.textContent = a.value + b.value;`. What does the page show?", answer:128, tol:0, unit:"", why:"`value` is always a string, so this is \"12\" + \"8\", and `+` joins the text to **128**. To get 20, write `Number(a.value) + Number(b.value)`.", wrongs:[
-      {v:20, tol:0, why:"The author wanted 20, but `value` gives you strings, even from number inputs, and `+` joins strings. Convert them with `Number(…)` first."},
+      {v:20, tol:0, why:"If you got 20, you added them as numbers. But `value` gives you strings, even from number inputs, and `+` joins strings. Convert them with `Number(…)` first."},
       {v:96, tol:0, why:"This line doesn’t multiply. The values are strings, so `+` joins them: \"12\" + \"8\" is \"128\"."}
     ]},
     {id:"t2u4-l1-x3", type:"mcq", after:5, q:"Kenji puts `<script src=\"app.js\"><\/script>` (no `defer`) in his page’s `<head>`. The script’s first line is `document.querySelector(\"h1\").textContent = \"Welcome\";`. The Console says `Cannot set properties of null`. What’s the most likely cause?", options:[
@@ -2244,11 +2244,11 @@ ICA.addUnit({
      {t:"A method has the wrong capitals: `console.Log(\"Hello\");`", why:"The grammar is fine. `console` exists, but it has no `Log`, so you get a TypeError while the script runs."},
      {t:"A line starts with `//`", why:"A line that starts with `//` is a comment. JavaScript skips it, so there’s no error at all."}
    ]},
-   {id:"t2u4-q49", lesson:"t2u4-l6", level:3, q:"For Mei’s script, **Check my code** shows `JavaScript · line 6` and `ReferenceError: tota is not defined`. Console output shows three lines. What does this tell her?", options:[
+   {id:"t2u4-q49", lesson:"t2u4-l6", level:3, q:"Mei runs her script. A code checker shows `JavaScript · line 6` and `ReferenceError: tota is not defined`, and the Console shows three logged lines. What does this tell her?", options:[
      {t:"The script ran until line 6, where it used a name that doesn’t exist", ok:true, why:"A ReferenceError is a runtime error. The lines before it ran (and logged three lines), and then line 6 stopped the script. Mei probably meant `total` when she typed `tota`."},
      {t:"Nothing in her script ran", why:"With a SyntaxError, nothing would have run. Here three lines were logged, so the script ran until line 6."},
      {t:"Lines 1 to 3 have mistakes", why:"Those lines ran without any trouble. The message points to line 6."},
-     {t:"The Lab is broken, because errors should stop the whole script", why:"Only a syntax error stops the whole script. With a runtime error, the script stops at the line where it happens."}
+     {t:"The code checker is broken, because errors should stop the whole script", why:"Only a syntax error stops the whole script. With a runtime error, the script stops at the line where it happens."}
    ]},
    /* ---- Lesson 3 · Values and variables ---- */
    {id:"t2u4-q10", lesson:"t2u4-l2", level:1, q:"What does `typeof \"42\"` give?", options:[
@@ -2491,7 +2491,7 @@ ICA.addUnit({
      {t:"`NaN`", why:"`seats` holds a number, so JavaScript can subtract from it."},
      {t:"`undefined`", why:"The object does have a property called `seats`. You’d get `undefined` for a misspelled name such as `event.seat`."}
    ]},
-   {id:"t2u4-q35", lesson:"t2u4-l10", level:3, q:"A library loop counts loans with `if (loan.days > 14) { late++; }`. The loans have `days` of 7, 21, 15 and 14. What is `late` at the end (starting from 0)?", options:[
+   {id:"t2u4-q35", lesson:"t2u4-l10", level:3, q:"A town library’s script counts late loans with `if (loan.days > 14) { late++; }`. The loans have `days` of 7, 21, 15 and 14. What is `late` at the end (starting from 0)?", options:[
      {t:"2", ok:true, why:"Only 21 and 15 are greater than 14. The 7 is smaller, and 14 isn’t greater than itself."},
      {t:"3", why:"You counted the 14 too, but `>` leaves it out. `>=` would include it."},
      {t:"4", why:"You counted every loan, but 7 and 14 don’t pass the test."},
@@ -2571,8 +2571,8 @@ ICA.addUnit({
      {t:"Buttons load faster", why:"Speed isn’t the reason. Buttons are easier to use for people with keyboards and screen readers."},
      {t:"`<div>` elements are invalid HTML", why:"A `<div>` is valid HTML. It just isn’t made for clicking."}
    ]},
-   {id:"t2u4-q44", lesson:"t2u4-l11", level:3, q:"Hana removes the empty-bill check from the bill splitter and clicks with the bill box empty (2 people, 10% tip). What appears?", options:[
-     {t:"“Each person pays 0.00”, because `Number(\"\")` is 0", ok:true, why:"An empty box gives you `\"\"`, and `Number(\"\")` is 0, so the code calculates with 0. To prevent this, the original code checks for an empty box before it converts."},
+   {id:"t2u4-q44", lesson:"t2u4-l11", level:3, q:"Hana’s bill splitter turns the bill box’s text into a number with `Number(…)`. She removes the check for an empty box, then clicks with that box empty (2 people, 10% tip). What appears?", options:[
+     {t:"“Each person pays 0.00”, because `Number(\"\")` is 0", ok:true, why:"An empty box gives you `\"\"`, and `Number(\"\")` is 0, so the code calculates with 0. To prevent this, the code needs to check for an empty box before it converts the text."},
      {t:"“Each person pays NaN”", why:"You’d get NaN from text that isn’t a number, such as \"abc\". The empty string turns into 0."},
      {t:"A TypeError in the Console", why:"Every value is a number and none of them is `null`, so you don’t see an error. This makes the bug easy to miss."},
      {t:"Nothing at all", why:"The listener still runs, and it sets `textContent` to a message with 0.00."}

@@ -586,14 +586,14 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u7-l2-x1", after:1, type:"order", q:"Mei’s laptop says “No internet”. Put the questions of the decision tree in the order that rules things out most quickly.", items:[
+    {id:"t1u7-l2-x1", after:1, type:"order", q:"Mei’s laptop says “No internet”. Put these steps in the order that rules things out most quickly.", items:[
       {t:"Is it just one website or app?", why:"First, find out how big the problem is. If only one site fails, the problem is that site and not the network."},
       {t:"Do other devices on the same Wi-Fi work?", why:"Next, find out if it’s the laptop or the network. If other devices work, the problem is Mei’s laptop."},
       {t:"Does it work after restarting the router and modem?", why:"If no device works, restart the router and the modem. That fixes many problems in a home network."},
       {t:"Does the provider report an outage?", why:"If that doesn’t help, use mobile data to check if the provider has a problem."},
       {t:"Contact the provider with notes on what was tested", why:"If nothing helped, call the provider. Your notes save time, because you can say what you’ve already tested."}
     ]},
-    {id:"t1u7-l2-x2", after:1, type:"sort", q:"Where in the chain is each problem most likely to be?", buckets:["This device","Home network (Wi-Fi, router, modem)","Provider or the website"], items:[
+    {id:"t1u7-l2-x2", after:1, type:"sort", q:"Where is each internet problem most likely to be?", buckets:["This device","Home network (Wi-Fi, router, modem)","Provider or the website"], items:[
       {t:"Ana’s phone can’t load anything at home, but her partner’s phone on the same Wi-Fi works fine.", b:0, why:"Her partner’s phone works on the same Wi-Fi, so the network is fine. The problem is Ana’s phone or its Wi-Fi settings."},
       {t:"Every device at home shows “connected, no internet”, and restarting the router and modem fixes it.", b:1, why:"No device worked, and it helped to restart the router and the modem. So the problem was the home network."},
       {t:"One shopping site won’t load on any device, on Wi-Fi or mobile data. Other sites work.", b:2, why:"Only this one site fails, and it fails on every device. So the problem is probably the site itself."},
@@ -726,7 +726,7 @@ ICA.addUnit({
       {t:"Whether the phone has enough free storage for the download", ok:true, why:"An app needs free space to install. Too little storage is a very common cause, and Ana can check it quickly."},
       {t:"Whether the app’s maker has gone out of business", why:"The maker may have closed, but it’s unlikely. She should check the common causes that are easy to test first."},
       {t:"Whether a factory reset would help", why:"A factory reset is far too drastic when one app won’t install."},
-      {t:"Whether a different store from a website would let her install it", why:"Malware often spreads through apps from unofficial sources. Ana should stay with the official store."}
+      {t:"Whether an app store downloaded from a website would install it", why:"Malware often spreads through apps from unofficial sources. Ana should stay with the official store."}
     ]},
     {id:"t1u7-l3-x8", after:4, type:"explain", q:"A notes app keeps crashing and Chen is about to reinstall it. Explain why he should first ask “Is this app’s data stored only on this device?”", hint:"Which of the seven steps delete the app’s data? What comes back when you sign in again?", model:"Fixes for a misbehaving app go from gentle to drastic. The later steps (resetting, clearing storage, reinstalling) fix more problems, but they delete the app’s data and settings on the device. If Chen’s notes sync to an account, they come back when he signs in again after reinstalling. If they are stored only on this device, reinstalling could lose them for good. So he should check first, back up anything stored only on the device, and try the gentler steps, such as updating or Repair, before reinstalling.", points:["Says resetting or reinstalling can delete the app’s data on the device", "Says data synced to an account comes back after signing in", "Says data stored only on the device may be lost", "Suggests backing up first or trying gentler fixes before reinstalling"]}
    ],
@@ -965,7 +965,7 @@ ICA.addUnit({
       {t:"Remove the speaker from the laptop’s Bluetooth device list", why:"If a speaker is paired but doesn’t connect, the saved pairing is probably broken. Delete it first."},
       {t:"Put the speaker into pairing mode, following its manual", why:"The laptop can only find the speaker in pairing mode. This mode usually turns off after a short time, so start it just before you add the speaker."},
       {t:"Add it again on the laptop and connect", why:"A new pairing replaces the broken one on both devices."},
-      {t:"Play sound to verify, then note what fixed it", why:"At the end, check that the sound works, and write down what helped. These are the last two steps from Lesson 2."}
+      {t:"Play sound to verify, then note what fixed it", why:"At the end, check that the sound works, and write down what fixed it, so you can solve the problem faster next time."}
     ]},
     {id:"t1u7-l4-x1", after:2, type:"order", q:"In a browser-based call, nobody can hear Kenji. Put these checks in a sensible order, starting with the quickest and most common.", items:[
       {t:"Check he isn’t muted in the call or on his headset", why:"Kenji is probably just muted. This is the most common reason, and you can check it in a few seconds."},
@@ -1250,7 +1250,7 @@ ICA.addUnit({
     ]},
     {id:"t1u7-l5-x8", after:3, type:"mcq", q:"In which situation is letting someone have remote access to your computer reasonable?", options:[
       {t:"You opened a support request on your workplace’s IT website, a technician asks to connect, and you can watch and end the session", ok:true, why:"You made the first contact, through a channel you know is official, and you can end the session whenever you want. Safe remote support works this way."},
-      {t:"A caller says your computer is sending out viruses and offers to fix it remotely for free", why:"Tech-support scams usually start with an unexpected call about a problem on your computer (Lesson 11)."},
+      {t:"A caller says your computer is sending out viruses and offers to fix it remotely for free", why:"Tech-support scams usually start with an unexpected call about a problem on your computer."},
       {t:"A pop-up tells you to call a number, and the person who answers asks to connect", why:"Real security pop-ups never ask you to call a number, so the person who answered is part of the scam."},
       {t:"A “refund department” calls to return money you didn’t know you were owed and needs to connect to process it", why:"They contacted you, and they’re talking about money you didn’t expect. This is a known scam pattern."}
     ]}
@@ -1889,11 +1889,11 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    /* ---- New questions for the split lessons (Dec 2026) ---- */
-   {id:"t1u7-q46", lesson:"t1u7-l1", level:2, q:"Amara says: “My laptop is acting weird.” Which follow-up question gives the most useful step 1 information?", options:[
-     {t:"“What exactly happens, and in which apps?”", ok:true, why:"“Weird” could mean anything. This question asks for the exact symptom and its scope, and those are the first two things to find out in step 1."},
+   {id:"t1u7-q46", lesson:"t1u7-l1", level:2, q:"Amara says: “My laptop is acting weird.” Which follow-up question helps most to identify the problem?", options:[
+     {t:"“What exactly happens, and in which apps?”", ok:true, why:"“Weird” could mean anything. This question asks for the exact symptom and its scope, which are the first things to find out when you identify a problem."},
      {t:"“How much did the laptop cost?”", why:"The price doesn’t describe the problem or help to find a cause."},
      {t:"“Have you thought about buying a new one?”", why:"A new laptop is a drastic fix, and nobody knows yet what is wrong with the old one."},
-     {t:"“Which store did you buy it from?”", why:"The store’s name doesn’t describe the problem. In step 1, you ask what happens, where, when and what changed."}
+     {t:"“Which store did you buy it from?”", why:"The store’s name doesn’t describe the problem. To identify it, you ask what happens, where, when and what changed."}
    ]},
    {id:"t1u7-q47", lesson:"t1u7-l1", level:3, q:"Dmitri’s tablet shows an error when he opens a shared photo album. Which note captures the error best?", options:[
      {t:"The message copied word for word, with any code, or a screenshot of it", ok:true, why:"Official help pages and other people’s reports contain the same wording and code. If Dmitri has them, he can search and ask for help much faster."},
@@ -1901,7 +1901,7 @@ ICA.addUnit({
      {t:"Nothing: error messages are too technical to be useful", why:"Even technical messages are useful clues, especially if you search for the exact words."},
      {t:"A description of how he felt when it appeared", why:"His feelings are understandable, but they don’t help anyone find the cause."}
    ]},
-   {id:"t1u7-q48", lesson:"t1u7-l6", level:3, q:"Chen’s phone won’t connect to his car’s Bluetooth. Which first guess fits “likely and cheap to check” best?", options:[
+   {id:"t1u7-q48", lesson:"t1u7-l6", level:3, q:"Chen’s phone won’t connect to his car’s Bluetooth. Which first guess is both likely and cheap to check?", options:[
      {t:"Bluetooth is switched off on the phone, or the phone is connected to his earbuds", ok:true, why:"Both of these causes are common, and Chen can check them in seconds. Start with the obvious things."},
      {t:"The car’s computer needs replacing", why:"The car’s computer could be faulty, but that’s unlikely and expensive to fix. Chen should check many other things before this."},
      {t:"The phone needs a factory reset", why:"A factory reset is drastic, and it doesn’t test one specific guess. Chen should start with the cheap checks."},
@@ -1956,13 +1956,13 @@ ICA.addUnit({
      {t:"Buy a new phone", why:"Buying a new phone is far too drastic when she hasn’t done the simple checks yet."}
    ]},
    {id:"t1u7-q57", lesson:"t1u7-l8", level:3, q:"No device at Sione’s home can load anything. He restarted the router and modem in the right order, and nothing changed. What is his next step?", options:[
-     {t:"Check the provider’s status page or app using mobile data", ok:true, why:"The next question in the tree is whether there’s an outage. Sione can use mobile data to check while his home connection is down."},
+     {t:"Check the provider’s status page or app using mobile data", ok:true, why:"The next thing to find out is whether the provider has an outage. Sione can use mobile data to check while his home connection is down."},
      {t:"Reset the network settings on every device", why:"All his devices fail together, so they aren’t the problem. A reset would only wipe their saved passwords."},
      {t:"Restart the router and modem again, many times", why:"He has already tested that guess, and he learns nothing new if he repeats it."},
      {t:"Buy a new router", why:"The provider may have an outage. Outages are common, and it costs nothing to check before he buys anything."}
    ]},
    {id:"t1u7-q58", lesson:"t1u7-l3", level:2, q:"Tomás’s photo-editing app on Windows won’t open. Restarting and updating didn’t help. Which step comes next?", options:[
-     {t:"Repair in the app’s Advanced options, because it keeps data", ok:true, why:"Repair is step 4. It fixes the app’s files and keeps the data. Reset comes later, because it deletes the app’s data."},
+     {t:"Repair in the app’s Advanced options, because it keeps data", ok:true, why:"Repair fixes the app’s files and keeps its data, so it’s the gentle next step. Reset comes later, because it deletes the app’s data."},
      {t:"Reset the whole PC", why:"Resetting the whole PC is far too drastic when only one app has a problem."},
      {t:"Reset the app first, because it fixes more", why:"Reset deletes the app’s data and settings, so Tomás should try Repair before it."},
      {t:"Uninstall the app and reinstall it from a download site found in an ad", why:"Reinstalling comes later, and he should download the app only from an official source."}
@@ -2039,11 +2039,11 @@ ICA.addUnit({
      {t:"Because it’s faster than changing several things at once", why:"One change at a time can feel slower, but it’s more reliable, because you know the cause at the end."},
      {t:"Because the CompTIA method forbids restarting", why:"Restarting is allowed, and it’s a common and useful test. You just need to test one idea at a time."}
    ]},
-   {id:"t1u7-q05", lesson:"t1u7-l6", level:2, q:"In step 5 (“Verify, and prevent”), checking that everything works means:", options:[
+   {id:"t1u7-q05", lesson:"t1u7-l6", level:2, q:"You’ve fixed a problem, and now you check that everything works. What does that mean?", options:[
      {t:"Checking that the original task and related features work", ok:true, why:"A fix can solve one symptom and break something else, so it’s not enough that the error is gone. Do the real task again, and check the things related to it."},
      {t:"Restarting the device once", why:"A restart might be part of this step, but you also need to test that everything works."},
      {t:"Asking the device maker to approve the fix", why:"In this step, you check for yourself that the system works. The maker doesn’t have to approve anything."},
-     {t:"Deleting your notes, since the problem is now solved for good", why:"You need your notes for step 6, and they’ll help you next time too."}
+     {t:"Deleting your notes, since the problem is now solved for good", why:"You still need your notes to write down what you found and did, and they’ll help you next time too."}
    ]},
    {id:"t1u7-q06", lesson:"t1u7-l6", level:3, q:"Amara’s headphones crackle on her laptop. She tries them on her phone, and they crackle there too. What does this swap test suggest?", options:[
      {t:"The headphones themselves are the likely cause", ok:true, why:"The headphones crackle on a second device too, so the laptop is probably fine. Next, Amara can test their cable, battery or charge."},
@@ -2112,7 +2112,7 @@ ICA.addUnit({
      {t:"Both at exactly the same time", why:"The order matters here. The modem goes first, and the router follows when the modem’s lights have settled."},
      {t:"It doesn’t matter which goes first, and there’s no need to wait at all", why:"Microsoft says to leave both unplugged for at least 30 seconds, and then to plug in the modem first."}
    ]},
-   {id:"t1u7-q17", lesson:"t1u7-l2", level:3, q:"Since he installed several new apps last week, Tomás’s Windows PC freezes for a minute after every sign-in. In Safe Mode it doesn’t freeze. Which next step fits the method best?", options:[
+   {id:"t1u7-q17", lesson:"t1u7-l2", level:3, q:"Since he installed several new apps last week, Tomás’s Windows PC freezes for a minute after every sign-in. In Safe Mode it doesn’t freeze. What should he do next?", options:[
      {t:"Turn startup apps off one at a time, testing after each", ok:true, why:"The PC doesn’t freeze in Safe Mode, so the cause is probably something that loads at startup, and Tomás installed new apps last week. If he turns them off one at a time, he can find out which one it is."},
      {t:"Replace the hard drive", why:"A hardware fault would usually still show up in Safe Mode."},
      {t:"Stay in Safe Mode from now on", why:"Safe Mode is for finding the cause of a problem. Many features don’t work there."},
@@ -2210,7 +2210,7 @@ ICA.addUnit({
      {t:"Replace the laptop’s battery", why:"The laptop is running, so its power is fine."},
      {t:"Turn off Bluetooth", why:"HDMI uses a cable, so Bluetooth doesn’t affect it."}
    ]},
-   {id:"t1u7-q33", lesson:"t1u7-l4", level:3, q:"Sione forgot his AirPods on his iPad so he could pair them with his laptop. Now they’re also missing from his iPhone. Why?", options:[
+   {id:"t1u7-q33", lesson:"t1u7-l4", level:3, q:"Sione chose “Forget This Device” for his AirPods on his iPad, so he could pair them with his laptop. Now they’re also missing from his iPhone. Why?", options:[
      {t:"Forgetting them on one Apple device unpairs them on the others", ok:true, why:"Apple’s support pages say that if you forget AirPods on an iPhone or iPad, they’re removed from all devices signed in to the same Apple Account. Most other Bluetooth headphones are paired with each device separately. Sione can pair his AirPods with the iPhone again when he needs them there."},
      {t:"The AirPods are broken", why:"The AirPods disappeared from the list because his devices share an Apple Account. They aren’t broken."},
      {t:"The iPhone needs a factory reset", why:"A reset is far too much here. Sione only needs to pair the AirPods again."},
@@ -2222,10 +2222,10 @@ ICA.addUnit({
      {t:"A forum post with a download link from a stranger", why:"Malware often spreads through unknown downloads like this one."},
      {t:"Any site that appears first in a search ad", why:"An ad can lead you to a fake download site. Type the maker’s address yourself."}
    ]},
-   {id:"t1u7-q35", lesson:"t1u7-l10", level:3, q:"Since a driver update yesterday, Oluwaseun’s whole Windows screen flickers, including Task Manager. What does Microsoft’s test suggest?", options:[
+   {id:"t1u7-q35", lesson:"t1u7-l10", level:3, q:"Since a driver update yesterday, Oluwaseun’s whole Windows screen flickers, including Task Manager. What does this suggest?", options:[
      {t:"The display driver; rolling it back is a sensible step", ok:true, why:"If Task Manager flickers too, Microsoft says to suspect the display driver. The flickering also started after a driver update, so it makes sense to roll the driver back in Device Manager."},
      {t:"One app is the cause", why:"If one app were the cause, Task Manager wouldn’t flicker."},
-     {t:"The monitor is failing and must be replaced with a new one", why:"The flickering started after a driver update, and Microsoft’s test also suggests the driver. He should check the software before he buys a monitor."},
+     {t:"The monitor is failing and must be replaced with a new one", why:"The flickering started after a driver update and also affects Task Manager, so the driver is the likely cause. He should check the software before he buys a monitor."},
      {t:"The Wi-Fi is too slow", why:"A slow network doesn’t make the screen flicker."}
    ]},
    {id:"t1u7-q36", lesson:"t1u7-l10", level:2, q:"Hana’s Android phone charges from her computer, but no files appear on the computer. What’s a likely fix?", options:[

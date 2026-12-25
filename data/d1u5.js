@@ -157,7 +157,7 @@ ICA.addUnit({
     {id:"d1u5-l1-x4", after:3, type:"mcq", q:"Which statement about a type **family** is true?", options:[
       {t:"Its members share the same basic letter shapes but differ in weight, slope or width", ok:true, why:"The designs in a family are all built on the same basic skeleton."},
       {t:"Every family has nine weights and a matching italic for each", why:"Many families have only a few weights, and some have just one."},
-      {t:"A family is any group of typefaces that look good together when you use them on one page", why:"Typefaces that go well together are a pairing (lesson 6), not a family."},
+      {t:"A family is any group of typefaces that look good together when you use them on one page", why:"Typefaces that go well together are called a pairing, not a family."},
       {t:"Members of a family must come from different designers", why:"A family is usually designed as one project, often by one designer or team."}
     ]},
     {id:"d1u5-l1-x5", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><path class="d-ink" d="M34 30 C14 30 14 70 34 70 C50 70 52 50 52 44 M52 30 V70 M34 30 C44 30 52 34 52 44" stroke-width="7" stroke-linecap="round" transform="skewX(-12) translate(10 0)"/><path class="d-ink" d="M200 36 C208 28 224 28 226 40 V70 M226 46 C198 44 194 70 210 70 C222 70 226 60 226 56" stroke-width="7" stroke-linecap="round" fill="none" transform="skewX(-12) translate(10 0)"/><text x="50" y="102" text-anchor="middle" font-weight="bold">A</text><text x="214" y="102" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two slanted lowercase a letters. A has one round part and a stem. B has a small bowl at the bottom and a curved top, the same shape as an upright a, only slanted.", cap:"Two slanted letters a.", q:"Both letters are slanted. Which one is more likely a **true italic**, and why?", options:[
@@ -1628,7 +1628,7 @@ ICA.addUnit({
       {t:"A birthday card for your own mother", b:0, why:"You make the card for your mother and don’t earn money with it, so it’s personal use."},
       {t:"A logo for a client who pays you", b:1, why:"The client pays you, so this is commercial use."},
       {t:"T-shirts you will sell online", b:1, why:"You want to sell the T-shirts, so this is commercial use."},
-      {t:"A practice poster for this course that you keep", b:0, why:"You make the poster to learn and keep it, so it’s personal use."},
+      {t:"A practice poster that you make for a design class and keep", b:0, why:"You make the poster to learn and keep it, so it’s personal use."},
       {t:"A menu for a café", b:1, why:"A café is a business, so this is commercial use."}
     ]},
     {id:"d1u5-l9-x9", after:4, type:"mcq", q:"A download page says: “**Free!** Uploaded by a fan.” It names no designer and has no license file. What should you do?", options:[
@@ -2040,23 +2040,23 @@ ICA.addUnit({
       {t:"Script typefaces may never be used for titles on posters", why:"Scripts often suit titles. This one didn’t fit the mood."},
       {t:"EB Garamond is always the best choice for any kind of poster", why:"No typeface is always the best one, because it depends on the job."}
     ]},
-    {id:"d1u5-l12-x2", after:2, type:"mcq", q:"On the Poster Desk, your title at 64 pt wraps onto two lines and now covers line 2. What is a quick fix?", options:[
+    {id:"d1u5-l12-x2", after:2, type:"mcq", q:"You’re making a poster in a design app. The 64 pt title wraps onto two lines and now covers the line below. What is a quick fix?", options:[
       {t:"Keep the title selected and tap ↧ Make room below", ok:true, why:"The button moves the blocks under the title down, so there’s enough space again."},
-      {t:"Delete line 2", why:"Every fact from the brief has to stay on the poster."},
-      {t:"Make line 2 the same size as the title", why:"The hierarchy would be gone, and the lines would still overlap."},
+      {t:"Delete the line below", why:"Every fact has to stay on the poster."},
+      {t:"Make the line below the same size as the title", why:"The hierarchy would be gone, and the lines would still overlap."},
       {t:"Ignore it; overlaps don’t matter on a type-only poster", why:"Overlapping text is hard to read, on any kind of poster."}
     ]},
-    {id:"d1u5-l10-x6", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="8" y="8" width="156" height="130" rx="4" stroke-width="2"/><text transform="translate(18 34) skewX(-12)" font-weight="bold">Stories After Dark</text><text transform="translate(18 56) skewX(-12)">Folk tales, told aloud</text><text transform="translate(18 80) skewX(-12)">Friday, Nov 6 · 7–9 p.m.</text><text transform="translate(18 102) skewX(-12)">Eastside Library</text><text transform="translate(18 124) skewX(-12)" class="s">Ages 10 and up · Free</text><rect class="d-panel" x="176" y="8" width="156" height="130" rx="4" stroke-width="2"/><text transform="translate(186 34) skewX(-12) scale(1.45)" font-weight="bold">Stories After</text><text transform="translate(186 56) skewX(-12) scale(1.45)" font-weight="bold">Dark</text><text transform="translate(186 76) skewX(-12)">Folk tales, told aloud</text><text x="186" y="96" font-weight="bold">Fri, Nov 6 · 7–9 p.m.</text><text x="186" y="113">Eastside Library</text><text class="s" x="186" y="129">Ages 10 and up · Free</text><text x="86" y="160" text-anchor="middle" font-weight="bold">A</text><text x="254" y="160" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two small type-only posters. In A, every line is italic and about the same size. In B, the title is large bold italic on two lines, the tagline italic, and the facts in a plain upright style, with the date in bold.", cap:"Two type-only posters for the storytelling evening.", q:"Which poster follows “personality in one place” better?", options:[
+    {id:"d1u5-l10-x6", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="8" y="8" width="156" height="130" rx="4" stroke-width="2"/><text transform="translate(18 34) skewX(-12)" font-weight="bold">Stories After Dark</text><text transform="translate(18 56) skewX(-12)">Folk tales, told aloud</text><text transform="translate(18 80) skewX(-12)">Friday, Nov 6 · 7–9 p.m.</text><text transform="translate(18 102) skewX(-12)">Eastside Library</text><text transform="translate(18 124) skewX(-12)" class="s">Ages 10 and up · Free</text><rect class="d-panel" x="176" y="8" width="156" height="130" rx="4" stroke-width="2"/><text transform="translate(186 34) skewX(-12) scale(1.45)" font-weight="bold">Stories After</text><text transform="translate(186 56) skewX(-12) scale(1.45)" font-weight="bold">Dark</text><text transform="translate(186 76) skewX(-12)">Folk tales, told aloud</text><text x="186" y="96" font-weight="bold">Fri, Nov 6 · 7–9 p.m.</text><text x="186" y="113">Eastside Library</text><text class="s" x="186" y="129">Ages 10 and up · Free</text><text x="86" y="160" text-anchor="middle" font-weight="bold">A</text><text x="254" y="160" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two small type-only posters. In A, every line is italic and about the same size. In B, the title is large bold italic on two lines, the tagline italic, and the facts in a plain upright style, with the date in bold.", cap:"Two type-only posters for the storytelling evening.", q:"Which of these two posters uses typeface personality better?", options:[
       {t:"B: personality is in the title, and the facts are plain", ok:true, why:"The title shows the personality, and the facts are in calm text."},
       {t:"A: using italic everywhere makes the voice consistent from top to bottom", why:"With italic everywhere, people read the facts more slowly, and nothing stands out."},
       {t:"A: smaller titles look more modest", why:"People need to read the title first, so it shouldn’t be too small."},
       {t:"They are equally clear", why:"Every line in A looks the same, so readers don’t see a clear order."}
     ]},
-    {id:"d1u5-l12-x3", after:5, type:"mcq", q:"Which comparison note shows the most learning?", options:[
+    {id:"d1u5-l12-x3", after:5, type:"mcq", q:"You compare your first poster with your second one. Which note shows the most learning?", options:[
       {t:"“The new one looks much nicer, and I like it better than the first.”", why:"That may be true, but the note doesn’t say what changed or why."},
       {t:"“I used one clear pair: a serif for the title, a sans for the facts.”", ok:true, why:"The note says what changed and what each typeface is for."},
       {t:"“I spent about twice as long on the second one as on the first.”", why:"More time doesn’t always lead to a better choice."},
-      {t:"“I changed the background color from white to a very dark blue.”", why:"This unit is about type, and the note doesn’t say anything about it."}
+      {t:"“I changed the background color from white to a very dark blue.”", why:"The note says what changed, but it doesn’t say why, or how the color helps readers."}
     ]},
     {id:"d1u5-l10-x7", after:6, type:"sort", q:"Which unit covers each topic: **this unit** (choosing letters) or **Unit 6** (setting text)?", buckets:["This unit","Unit 6"], items:[
       {t:"Telling typeface from font", b:0, why:"You learned the difference in lesson 1 of this unit."},
@@ -2845,7 +2845,7 @@ ICA.addUnit({
    {id:"d1u5-q66", lesson:"d1u5-l10", level:3, q:"Ana tests five headline typefaces for a poetry evening. Two of three testers think her favorite looks like a sports event. What should she do?", options:[
      {t:"Keep it; testers aren’t designers", why:"Other people will probably have the same first impression of the poster."},
      {t:"Add the word “calm” to the headline, so readers know the mood at once", why:"If the word says “calm” but the type looks loud, people get a mixed message."},
-     {t:"Look again at the typeface testers chose, and audition calmer ones", ok:true, why:"The poster is for the audience, so their impression counts."},
+     {t:"Take their impression seriously, and audition calmer typefaces", ok:true, why:"The poster is for the audience, so their impression counts."},
      {t:"Find new testers until one agrees", why:"If Ana only looks for someone who agrees, she hides a real problem."}
    ]},
    {id:"d1u5-q67", lesson:"d1u5-l10", level:2, q:"Which is the best first step when choosing type for a new poster?", options:[
@@ -2866,11 +2866,11 @@ ICA.addUnit({
      {t:"Font licenses", why:"Lessons 9 and 10 of this unit cover font licenses."},
      {t:"Typeface groups", why:"Lesson 3 of this unit covers the typeface groups."}
    ]},
-   {id:"d1u5-q70", lesson:"d1u5-l12", level:2, q:"Your final poster uses EB Garamond for the title and Open Sans for the facts. Can you hand it to a paying client?", options:[
+   {id:"d1u5-q70", lesson:"d1u5-l12", level:2, q:"Your poster uses EB Garamond for the title and Open Sans for the facts. Can you hand it to a paying client?", options:[
      {t:"No, open fonts are for personal use only", why:"Open fonts allow commercial use too."},
      {t:"Only if you credit both fonts and their designers on the poster itself", why:"The OFL doesn’t ask you to credit the fonts."},
      {t:"Only after buying a commercial license", why:"You don’t need another license, because the OFL already allows it."},
-     {t:"Yes, both use the SIL Open Font License, which allows commercial use", ok:true, why:"All the fonts in the Design Lab have this license."}
+     {t:"Yes, both use the SIL Open Font License, which allows commercial use", ok:true, why:"Both fonts are open fonts under this license."}
    ]},
    /* ---- Lesson 11 (shown as lesson 10) ---- */
    {id:"d1u5-q71", lesson:"d1u5-l11", level:1, q:"Which source is the most trustworthy for an open font?", options:[

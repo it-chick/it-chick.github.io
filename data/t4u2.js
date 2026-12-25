@@ -588,7 +588,7 @@ ICA.addUnit({
     {id:"t4u2-l4-x5", type:"match", q:"Match each feature to what it does.", pairs:[
       ["Cited by (Google Scholar)","Lists newer papers that cite this one","Google Scholar’s help says you can click “Cited by” to see newer papers that referenced this one."],
       ["Related articles (Google Scholar)","Finds documents similar to this result","Google Scholar’s help suggests “Related articles” for exploring similar papers."],
-      ["All versions (Google Scholar)","Shows other copies of the same paper on different sites","“All versions” is useful when you’re looking for a copy you can read for free (Lesson 5)."],
+      ["All versions (Google Scholar)","Shows other copies of the same paper on different sites","“All versions” is useful when you’re looking for a copy you can read for free."],
       ["Similar articles (PubMed)","Compares words in titles, abstracts and MeSH headings to suggest papers","PubMed finds similar articles with an algorithm that compares and weighs their words."],
       ["Create Alert (Semantic Scholar)","Emails you about new papers or citations for an author, paper or topic","Semantic Scholar’s FAQ describes alerts that you can set on author, paper and topic pages."]
     ]},
@@ -607,7 +607,7 @@ ICA.addUnit({
       " ",
       {t:"Citation counts are the same in every tool.", flag:true, why:"Each tool counts citations only from the documents it covers, so the counts differ."},
       " ",
-      {t:"Once a paper is retracted, nobody cites it any more.", flag:true, why:"Retracted papers often keep being cited, sometimes by authors who don’t know about the retraction."},
+      {t:"Once a paper is retracted, nobody cites it anymore.", flag:true, why:"Retracted papers often keep being cited, sometimes by authors who don’t know about the retraction."},
       " ",
       {t:"Alerts can bring new matching papers to my inbox.", flag:false, why:"Dmitri got this one right. Google Scholar, PubMed and Semantic Scholar all offer alerts."}
     ]},
@@ -738,7 +738,7 @@ ICA.addUnit({
       {t:"Use the version of record’s page number if possible; if not, say she used the manuscript", ok:true, why:"The accepted manuscript has the peer-reviewed text but not the journal’s page numbers. If Hana says which version she used, her readers can trust the citation."},
       {t:"Use the manuscript’s page number and present it as if it were the journal’s page number", why:"The manuscript’s pages don’t match the published version, so readers couldn’t find the quote."},
       {t:"Don’t use the manuscript at all, because it isn’t peer reviewed", why:"An accepted manuscript has been through peer review. Hana may be thinking of a preprint, which hasn’t."},
-      {t:"Quote it without any page number or citation", why:"A quotation always needs a citation, and usually a page number or location too (Unit 4)."}
+      {t:"Quote it without any page number or citation", why:"A quotation always needs a citation, and usually a page number or location too."}
     ]},
     {id:"t4u2-l5-x6", type:"spot", q:"Tomás drafted this email to an author. Tap the parts that could cause problems.", ask:"could cause a problem", parts:[
       {t:"Dear Professor Nakamura,", flag:false, why:"Tomás starts with a polite, normal greeting."},
@@ -1381,13 +1381,13 @@ ICA.addUnit({
      {t:"Searching for the next issue of a journal", why:"You’d use a table-of-contents alert to hear about the next issue. It has nothing to do with citations."},
      {t:"Sorting results by date", why:"Sorting changes the order of your results, but it doesn’t follow any citations."}
    ]},
-   {id:"t4u2-q26", lesson:"t4u2-l4", level:2, q:"Hana has a 2016 seed paper and wants to see whether later studies confirmed its findings. Where should she look?", options:[
+   {id:"t4u2-q26", lesson:"t4u2-l4", level:2, q:"Hana has a 2016 seed paper (a paper she starts from) and wants to see whether later studies confirmed its findings. Where should she look?", options:[
      {t:"The seed paper’s “Cited by” list, filtered for her concepts", ok:true, why:"Later studies that test the findings would cite the seed paper, so they appear in this list."},
      {t:"The seed paper’s reference list", why:"The references are older than the paper, so they can’t include later studies."},
      {t:"The seed paper’s keywords only", why:"Keywords help you search, but they don’t lead Hana to the studies that tested this paper."},
      {t:"The journal’s homepage", why:"The journal’s homepage won’t show Hana later work from other journals."}
    ]},
-   {id:"t4u2-q27", lesson:"t4u2-l4", level:1, q:"Which part of a seed paper is the best place to start backward chasing?", options:[
+   {id:"t4u2-q27", lesson:"t4u2-l4", level:1, q:"A seed paper is a paper you start your search from. Which part of it is the best place to begin backward citation chasing?", options:[
      {t:"The introduction or literature review", ok:true, why:"In the introduction or literature review, authors explain which earlier work matters. You can see which references are central and which are only mentioned in passing."},
      {t:"The acknowledgments and funding statement", why:"In the acknowledgments, authors thank people and funders. They don’t discuss earlier research there."},
      {t:"The author biographies", why:"The biographies describe the authors. They don’t tell you which research the authors built on."},

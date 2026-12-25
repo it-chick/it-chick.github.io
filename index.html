@@ -28,8 +28,8 @@
 <link rel="stylesheet" href="shared/style.css?v=hcd70b14f03">
 <!-- coming back from the Arcade: dark until the game system flies to its place (shared/gamesystem.js: land) -->
 <style>.gs-dark body>*{visibility:hidden}.gs-dark,.gs-dark body{background:#0c0918!important}.gs-dark .gs,.gs-dark .gs *{visibility:visible}</style><script>try{if(sessionStorage.getItem("itchick-gs-off")){document.documentElement.classList.add("gs-dark");setTimeout(function(){document.documentElement.classList.remove("gs-dark")},4000)}}catch(e){}</script>
-<script src="shared/catalog.js?v=hd8c84111b0"></script>
-<script src="shared/engine.js?v=h5897aec318"></script>
+<script src="shared/catalog.js?v=h4c897be435"></script>
+<script src="shared/engine.js?v=h13639e62cb"></script>
 <script src="shared/icons.js?v=hf4cc389c02"></script>
 <script src="shared/studyroom.js?v=hdf62641cdf"></script>
 <script src="shared/theme.js?v=h86a89d2234"></script>
@@ -352,7 +352,7 @@ function groupOf(id){ return ICA.groupOf(id).label; }
 /* the goal step: each goal ticks its courses, in the suggested order (owner, 10 Dec 2026) */
 var GOALICON = {computers:"t1", world:"e2", japanese:"e3", confident:"a1", uni:"e1", teach:"c1", make:"d1", life:"h1"};
 var GOALS = [
-  {id:"computers", label:"Be at home with computers", tracks:["t1","t5","t6","t3","t2","t8"]},
+  {id:"computers", label:"Get comfortable with computers", tracks:["t1","t5","t6","t3","t2","t8"]},
   {id:"world", label:"Understand the world", tracks:["e2","e4","t7","e6","b1"]},
   {id:"japanese", label:"Learn Japanese", tracks:["e3"], note:"With the Kanji Lab for short daily review, and the JLPT Practice Room for practice tests."},
   {id:"confident", label:"Write and speak with confidence", tracks:["e5","w1","a1"]},
@@ -490,7 +490,7 @@ function setupWithIntro(){
   var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=hf6487546cf"; document.head.appendChild(css);
   var font = document.createElement("link"); font.rel = "stylesheet"; font.href = "https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"; document.head.appendChild(font);
   var n = 0, fail = false, ready = function(){ if (++n === 3 && !fail) go(); };
-  ["shared/arcadefx.js?v=h61b5709bc7", "shared/chickpix.js?v=h21f3bbd73d", "shared/intro.js?v=hf4c9a886c2"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
+  ["shared/arcadefx.js?v=h30c0dab661", "shared/chickpix.js?v=h21f3bbd73d", "shared/intro.js?v=h718508696b"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
 }
 /* ---------- Progress: tracks, lessons done, bars and stats (no settings) ---------- */
 function progressSheet(){
@@ -540,7 +540,7 @@ ICA.loadPart("./", ["audio-listen", "listen-credits"], function(){
 <!-- the game device's color and style from the Prize Counter; without prizes.js it stays the lilac handheld -->
 <script src="shared/mosaics.js?v=hce40c58cb0"></script>
 <script src="shared/gamesystem.js?v=h7d89397754"></script>
-<script src="shared/prizes.js?v=he45f933942"></script>
+<script src="shared/prizes.js?v=hd7aa2eaa2c"></script>
 <script>
 (function(){
   function paint(){ try { if (window.ICAPrizes){ ICAPrizes._reset(); ICAPrizes.paintDevice(document.getElementById("device")); } } catch(e){} }

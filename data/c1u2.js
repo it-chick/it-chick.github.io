@@ -594,7 +594,7 @@ ICA.addUnit({
      "id": "c1u2-l1-x3",
      "after": 2,
      "type": "spot",
-     "q": "The nurse has written a goal for new staff. Tap the parts that can be **checked by watching or listening**.",
+     "q": "A nurse has written a goal for new staff. Tap the parts that can be **checked by watching or listening**.",
      "ask": "can be checked by watching or listening",
      "parts": [
       "By Friday, new staff will ",
@@ -970,7 +970,7 @@ ICA.addUnit({
      "id": "c1u2-l2-x1",
      "after": 0,
      "type": "mcq",
-     "q": "Which conclusion can you draw from the first study at the hospital?",
+     "q": "Hospital staff took a one-day course on helping newborns breathe. Months later, they did much better on a practice doll, but care at real births didn’t clearly change. What does this show?",
      "options": [
       {
        "t": "The staff hadn’t paid attention during their training day",
@@ -983,7 +983,7 @@ ICA.addUnit({
       },
       {
        "t": "Practice dolls are useless and should be given up",
-       "why": "The later program used the same kind of doll, but the staff practiced often and on the ward."
+       "why": "The doll isn’t the problem. Practicing on it often, right on the ward, can help a lot."
       },
       {
        "t": "Every training course that lasts only one day is a waste of time",
@@ -995,7 +995,7 @@ ICA.addUnit({
      "id": "c1u2-l2-x2",
      "after": 1,
      "type": "order",
-     "q": "The language volunteer plans a new course backward. Put the steps in order.",
+     "q": "A volunteer language teacher plans a new course backward. Put the steps in order.",
      "items": [
       {
        "t": "Find out why people want the course",
@@ -1003,11 +1003,11 @@ ICA.addUnit({
       },
       {
        "t": "Write the goal: each person changes an appointment by phone",
-       "why": "The goal goes into box 1."
+       "why": "You start with the goal, because everything else follows from it."
       },
       {
        "t": "Decide on the proof: a call to a helper who plays a busy receptionist",
-       "why": "The proof goes into box 2, before you plan any lesson."
+       "why": "The proof comes second, before you plan any lesson."
       },
       {
        "t": "List what the call takes: days, times, polite requests, asking again",
@@ -1015,7 +1015,7 @@ ICA.addUnit({
       },
       {
        "t": "Plan the evenings, one piece at a time",
-       "why": "The lessons go into box 3."
+       "why": "Only now do you plan the lessons."
       },
       {
        "t": "Choose the recordings and handouts",
@@ -1416,7 +1416,7 @@ ICA.addUnit({
       {
        "t": "Ask the team, “What could we take out?” and collect ideas again",
        "ok": true,
-       "why": "In the study, more people saw this kind of answer when they were reminded that they could remove something."
+       "why": "In a study, more people saw this kind of answer when they were reminded that they could remove something."
       }
      ]
     },
@@ -1466,7 +1466,7 @@ ICA.addUnit({
      "id": "c1u2-l3-x3",
      "after": 2,
      "type": "mcq",
-     "q": "What can you fairly say about the US study of college science students?",
+     "q": "A US survey asked college science students how their high school classes had covered topics, and compared their grades. What can you fairly say?",
      "options": [
       {
        "t": "Time spent in depth went together with better grades later",
@@ -2769,7 +2769,7 @@ ICA.addUnit({
      "id": "c1u2-l6-x1",
      "after": 1,
      "type": "order",
-     "q": "You’re starting an outline from nothing. Put the steps in the order of this lesson.",
+     "q": "You’re starting a course outline from nothing. Put the steps in a sensible order.",
      "items": [
       {
        "t": "Describe your people, and what they can do already",
@@ -2777,7 +2777,7 @@ ICA.addUnit({
       },
       {
        "t": "Write the goal of the course, and how people will show it",
-       "why": "This goes into box 6."
+       "why": "This is where people should arrive, so you write it down early."
       },
       {
        "t": "Sort your notes: must, could, not now",
@@ -2789,7 +2789,7 @@ ICA.addUnit({
       },
       {
        "t": "Give each lesson its own goal and proof",
-       "why": "Now each box becomes a row in the outline."
+       "why": "Now each lesson becomes a row in the outline."
       },
       {
        "t": "Test the page, and read it to somebody",
@@ -2906,7 +2906,7 @@ ICA.addUnit({
      "id": "c1u2-l6-x5",
      "after": 6,
      "type": "match",
-     "q": "Match each finding with the best repair.",
+     "q": "You’ve tested a course outline. Match each finding with the best repair.",
      "pairs": [
       [
        "Lesson 3 needs percentages, and nobody has practiced them",
@@ -3105,7 +3105,7 @@ ICA.addUnit({
    "id": "c1u2-q04",
    "lesson": "c1u2-l1",
    "level": 2,
-   "q": "The baker’s goal lets people use the recipe card. A colleague says that this is cheating. What’s the best answer?",
+   "q": "A bread class goal says that people may use the recipe card. A colleague says that this is cheating. What’s the best answer?",
    "options": [
     {
      "t": "The colleague is right, because real skill never needs any notes",
@@ -3155,7 +3155,7 @@ ICA.addUnit({
    "id": "c1u2-q06",
    "lesson": "c1u2-l1",
    "level": 3,
-   "q": "An online course has 14 goals on its first page. People finish it and remember the first two. What does this lesson suggest?",
+   "q": "An online course has 14 goals on its first page. People finish it and remember the first two. What is the best thing to do?",
    "options": [
     {
      "t": "Add a longer explanation to each of the 14 goals",
@@ -3205,7 +3205,7 @@ ICA.addUnit({
    "id": "c1u2-q08",
    "lesson": "c1u2-l2",
    "level": 1,
-   "q": "What does *alignment* mean in this lesson?",
+   "q": "When you plan a course, what does **alignment** mean?",
    "options": [
     {
      "t": "All the teachers in a school use the same textbook, week by week",
@@ -3280,7 +3280,7 @@ ICA.addUnit({
    "id": "c1u2-q11",
    "lesson": "c1u2-l2",
    "level": 3,
-   "q": "In a first-aid class, everyone passes a written test. A month later, at a practice accident, most people stand still. Which change would the lesson suggest first?",
+   "q": "In a first-aid class, everyone passes a written test. A month later, at a practice accident, most people stand still. Which change would you try first?",
    "options": [
     {
      "t": "Make the written test harder",
@@ -3355,7 +3355,7 @@ ICA.addUnit({
    "id": "c1u2-q14",
    "lesson": "c1u2-l3",
    "level": 1,
-   "q": "What did many people in the study by Adams and colleagues tend to miss?",
+   "q": "In a study, people were asked to improve things, such as a structure of toy bricks. What did many of them tend to miss?",
    "options": [
     {
      "t": "That they could take a part away",
@@ -3555,7 +3555,7 @@ ICA.addUnit({
    "id": "c1u2-q22",
    "lesson": "c1u2-l4",
    "level": 2,
-   "q": "In a needed-first map, one box has five arrows going out. What does that tell you?",
+   "q": "You draw a map of which skill is needed before which. One box has five arrows going out. What does that tell you?",
    "options": [
     {
      "t": "It’s the most difficult part, so it should come last",
@@ -3580,7 +3580,7 @@ ICA.addUnit({
    "id": "c1u2-q23",
    "lesson": "c1u2-l4",
    "level": 3,
-   "q": "A trainer shows only the steps in the first round, as this lesson suggests for beginners. Someone says, “I can do it, but I don’t understand why it works.” What’s the best answer?",
+   "q": "A trainer shows beginners only the steps in the first round. Someone says, “I can do it, but I don’t understand why it works.” What’s the best answer?",
    "options": [
     {
      "t": "“Don’t worry about that. The steps are all that you’ll ever need.”",
@@ -3605,7 +3605,7 @@ ICA.addUnit({
    "id": "c1u2-q24",
    "lesson": "c1u2-l4",
    "level": 3,
-   "q": "A course teaches the parts of a job interview: week 1 handshake, week 2 eye contact, week 3 answers, week 4 questions. In week 5, people do a full interview and fall apart. Which plan fits this lesson best?",
+   "q": "A course teaches the parts of a job interview: week 1 handshake, week 2 eye contact, week 3 answers, week 4 questions. In week 5, people do a full interview and fall apart. Which plan is best?",
    "options": [
     {
      "t": "A two-minute interview in week 1, and a longer one each week",
@@ -3755,15 +3755,15 @@ ICA.addUnit({
    "id": "c1u2-q30",
    "lesson": "c1u2-l5",
    "level": 3,
-   "q": "A program wants to send guides to 2,000 village schools. Which suggestion fits the review of 19 programs?",
+   "q": "A program wants to send lesson guides to 2,000 village schools. Which suggestion fits the research on such guides?",
    "options": [
     {
      "t": "Write out every word, so that all lessons are the same",
-     "why": "In the review, the guides with the most fixed scripts seemed to do somewhat less well."
+     "why": "In a review of 19 programs, the guides with the most fixed scripts seemed to do somewhat less well."
     },
     {
      "t": "Send no guides, because good teachers make their own plans",
-     "why": "The programs with guides showed clear gains."
+     "why": "In research on lesson guides, programs that used them showed clear gains."
     },
     {
      "t": "Send guides only to teachers with little experience, and forbid any change",
@@ -3772,7 +3772,7 @@ ICA.addUnit({
     {
      "t": "Give clear, simple steps, and expect teachers to adapt them",
      "ok": true,
-     "why": "The results of the review fit this. It also helps to say which parts to keep, because teachers often cut group work."
+     "why": "Research on lesson guides fits this. It also helps to say which parts to keep, because teachers often cut group work."
     }
    ]
   },
@@ -3780,7 +3780,7 @@ ICA.addUnit({
    "id": "c1u2-q31",
    "lesson": "c1u2-l6",
    "level": 1,
-   "q": "Which box of a six-lesson outline do you fill in first?",
+   "q": "You’re outlining a course of six lessons. Which lesson do you plan first?",
    "options": [
     {
      "t": "The last, where people show what they can do",
@@ -3905,7 +3905,7 @@ ICA.addUnit({
    "id": "c1u2-q36",
    "lesson": "c1u2-l6",
    "level": 3,
-   "q": "Somebody outlines six lessons in their own language for visitors. The test reader says, “I’d only open number 4, *At the pharmacy*.” What’s the best use of this answer?",
+   "q": "Somebody plans six lessons that teach their own language to visitors. A test reader says, “I’d only open number 4, *At the pharmacy*.” What’s the best use of this answer?",
    "options": [
     {
      "t": "Make lesson 4 work alone, and ask whether its topic should come earlier",

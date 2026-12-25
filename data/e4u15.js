@@ -104,7 +104,7 @@ ICA.addUnit({
       ["Benjamin Cohen","A transatlantic divide between American and British schools of IPE","Cohen wrote about this divide in *International Political Economy: An Intellectual History* (2008)."]
     ]},
     {id:"e4u15-l1-x2", type:"sort", q:"Is each example mainly **relational** or **structural** power?", buckets:["Relational power","Structural power"], items:[
-      {t:"A government threatens a 25% tariff unless a neighbor changes its policy", b:0, why:"One government makes a specific demand and backs it with a threat. A is trying to get B to do something, so the power is relational."},
+      {t:"A government threatens a 25% tariff unless a neighbor changes its policy", b:0, why:"One government makes a specific demand and backs it with a threat. It is trying to get another to do something, so the power is relational."},
       {t:"Much of the trade between other countries is invoiced in one country’s currency", b:1, why:"When other countries do much of their trade in one country’s currency, that country shapes the framework the others work in. Its power lies in the finance structure."},
       {t:"A lender offers a loan if the borrower cuts its budget deficit", b:0, why:"Two actors are bargaining over one decision, the borrower’s budget, so the power is relational."},
       {t:"A handful of firms own the designs that most of the world’s advanced chips depend on", b:1, why:"These firms control part of the knowledge structure, and that limits everyone else’s options."},
@@ -121,7 +121,7 @@ ICA.addUnit({
       {t:"A small group of states can supply public goods together, and a hegemon may be coercive rather than benevolent", ok:true, why:"In “The Limits of Hegemonic Stability Theory”, Snidal questioned whether one leader is really needed and whether that leader is generous."},
       {t:"The United States never declined, so the theory’s puzzle is false", why:"Strange argued this in 1987, when she wrote about structural power."},
       {t:"Institutions persist after hegemony because they keep providing information", why:"Keohane argued this in *After Hegemony* (1984)."},
-      {t:"The 1930s Depression was caused by too much openness", why:"None of the critics cited here argued this. Kindleberger blamed the Depression on the lack of a stabilizer."}
+      {t:"The 1930s Depression was caused by too much openness", why:"This isn’t Snidal’s point. Kindleberger blamed the Depression on the lack of a stabilizer."}
     ]},
     {id:"e4u15-l1-x5", type:"sort", q:"Which approach does each research question fit best?", buckets:["Open Economy Politics","“British school”"], items:[
       {t:"Do import-competing industries lobby harder for tariffs in countries with single-member electoral districts?", b:0, why:"The question contains a hypothesis you can test, and it links interests and institutions to a policy. This is typical of Open Economy Politics."},
@@ -129,7 +129,7 @@ ICA.addUnit({
       {t:"Which sectors’ firms supported a free trade agreement, and why?", b:0, why:"The question uses firms’ economic interests to work out what they want, which is step 1 of the OEP chain."},
       {t:"Whose interests does the idea of “market discipline” serve?", b:1, why:"The question is critical and normative, in the spirit of Cox. It asks who benefits from an idea."}
     ]},
-    {id:"e4u15-l1-x6", type:"spot", q:"A student summary of the field. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
+    {id:"e4u15-l1-x6", type:"spot", q:"A student wrote a summary of international political economy (IPE). Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
       {t:"In 1970 Strange complained that international economics and international relations neglected each other.", flag:false, why:"Strange did make this complaint in 1970."},
       " ",
       {t:"Kindleberger argued that the 1930s slump was deepened because no country acted as a stabilizer.", flag:false, why:"Kindleberger argued that Britain could no longer act as a stabilizer and the United States would not."},
@@ -269,9 +269,9 @@ ICA.addUnit({
       {t:"WTO opens", why:"The WTO opened on January 1, 1995."},
       {t:"Doha Round launched", why:"The Doha Round was launched in November 2001."},
       {t:"Appellate Body can no longer hear appeals", why:"The Appellate Body has been unable to hear appeals since December 2019."},
-      {t:"MC14 in Yaoundé ends without a declaration", why:"MC14 met in Yaoundé in March 2026."}
+      {t:"The WTO’s MC14 conference in Yaoundé ends without a declaration", why:"MC14 met in Yaoundé in March 2026."}
     ]},
-    {id:"e4u15-l2-x4", type:"mcq", q:"A WTO panel rules against Country K, which is not part of the MPIA. K files an appeal. What happens?", options:[
+    {id:"e4u15-l2-x4", type:"mcq", q:"A WTO panel rules against Country K, which is not part of the MPIA, the stand-in system for WTO appeals. K files an appeal. What happens?", options:[
       {t:"It goes “into the void”, and the ruling never becomes binding", ok:true, why:"There is no working Appellate Body to hear the appeal, so the panel ruling never becomes binding. This has been the main effect of the Appellate Body’s paralysis since December 2019."},
       {t:"The MPIA hears the appeal automatically", why:"The MPIA only covers members that have joined it, and both sides in the dispute must be part of it."},
       {t:"The panel ruling becomes binding after 90 days anyway", why:"Under the WTO’s rules, a report that has been appealed can’t be adopted until the appeal is decided."},
@@ -304,7 +304,7 @@ ICA.addUnit({
       " ",
       {t:"The US and China extended their truce in November 2026.", flag:false, why:"The truce was extended to January 2027."}
     ]},
-    {id:"e4u15-l2-x8", type:"sort", q:"Is each argument about the 2025–2026 tariffs more typical of **supporters** or **critics**?", buckets:["Supporters","Critics"], items:[
+    {id:"e4u15-l2-x8", type:"sort", q:"Is each argument about the US tariffs of 2025–2026 more typical of **supporters** or **critics**?", buckets:["Supporters","Critics"], items:[
       {t:"Tariffs give leverage to win concessions and investment pledges", b:0, why:"Supporters point to the framework deals that the US has made with partners."},
       {t:"Most of the cost of past tariffs was passed on to domestic buyers", b:1, why:"Critics cite studies of the 2018–19 tariffs."},
       {t:"Domestic production of strategic goods is a matter of national security", b:0, why:"This argument uses national security as a reason to protect domestic industry."},
@@ -552,7 +552,7 @@ ICA.addUnit({
       {v:90, tol:0.5, why:"M adds 90 dollars of value, but the question asks for a percentage of the export’s value."},
       {v:22, tol:0.5, why:"You divided 90 by 410, which compares the value added with the imported parts. Compare it with the export’s value instead."}
     ]},
-    {id:"e4u15-l4-x2", type:"match", q:"Match each GVC governance type to an example.", pairs:[
+    {id:"e4u15-l4-x2", type:"match", q:"Match each type of global value chain (GVC) governance to an example.", pairs:[
       ["Market","A trader buys standard steel bars from whichever mill is cheapest","Steel bars are a simple, standard product, so the trader can choose by price alone."],
       ["Modular","A contract manufacturer builds phones to a brand’s detailed specification","In a modular chain, suppliers work from written standards and specifications."],
       ["Relational","A carmaker and a specialized supplier co-develop a new part over years","Developing a new part together takes trust and know-how that is hard to write down."],
@@ -692,7 +692,7 @@ ICA.addUnit({
       {v:10, tol:0.5, why:"The share fell by 10 percentage points, but the question asks for the new share."},
       {v:33.3, tol:0.5, why:"You worked out how much debt service was cut (500 ÷ 1,500). The question asks for its share of revenue."}
     ]},
-    {id:"e4u15-l5-x2", type:"order", q:"Put the main steps of a Common Framework case in order.", items:[
+    {id:"e4u15-l5-x2", type:"order", q:"Put the main steps of a debt relief case under the G20 Common Framework in order.", items:[
       {t:"The debtor requests treatment", why:"The process starts when the debtor asks for it."},
       {t:"The IMF and World Bank analyze debt sustainability", why:"This analysis shows how much relief the country needs."},
       {t:"An official creditor committee gives financing assurances", why:"The IMF needs these assurances before it can approve a program."},
@@ -717,7 +717,7 @@ ICA.addUnit({
       {t:"A forum where borrowing countries share expertise before negotiating with creditors", b:0, why:"The Sevilla borrowers’ forum helps countries that owe money, so it’s about debt."},
       {t:"Clauses that pause repayments after a disaster", b:0, why:"These clauses pause debt payments after a disaster, so they’re about debt."},
       {t:"UN negotiations on international tax cooperation", b:1, why:"These negotiations are about raising revenue and taxing across borders."},
-      {t:"A review of how much capital the banks hold against their loans", b:2, why:"The G20’s capital adequacy review looked at development banks."},
+      {t:"A review of how much capital multilateral lenders hold against their loans", b:2, why:"The G20’s capital adequacy review looked at development banks."},
       {t:"A replenishment of the World Bank’s fund for the poorest countries", b:2, why:"The fund is called IDA. It’s the part of the World Bank that lends on concessional terms."}
     ]},
     {id:"e4u15-l5-x6", type:"spot", q:"A blog post on Chinese lending. Tap each claim that **is not supported** by the evidence in the lesson.", ask:"is not supported", parts:[
@@ -1444,8 +1444,8 @@ ICA.addUnit({
      {t:"It replaced the WTO in 2020", why:"The MPIA is a stand-in within the WTO’s rules. It didn’t replace the organization."},
      {t:"It binds all WTO members", why:"The MPIA only covers the members that take part in it."},
      {t:"It restored the Appellate Body’s full set of seven members", why:"The Appellate Body still has no members."}]},
-   {id:"e4u15-q15", lesson:"e4u15-l2", level:3, q:"Suppose a blog post from November 2026 says: “The Supreme Court allowed the emergency tariffs, so the April 2025 tariffs are still in force unchanged.” What is the most accurate correction?", options:[
-     {t:"The Court ruled in 2026 that IEEPA does not authorize tariffs; other laws now carry many of them", ok:true, why:"The Court ruled 6–3 in February 2026. The administration then used Section 122 and, from July 2026, Section 301, while the Section 232 tariffs remained. The legal basis and the rates changed, but many tariffs continued under other laws."},
+   {id:"e4u15-q15", lesson:"e4u15-l2", level:3, q:"Suppose a blog post from November 2026 says: “The US Supreme Court allowed the emergency tariffs, so the April 2025 tariffs are still in force unchanged.” What is the most accurate correction?", options:[
+     {t:"The Court ruled in 2026 that the emergency law (IEEPA) does not authorize tariffs, but other laws now carry many of them", ok:true, why:"The Court ruled 6–3 in February 2026. The administration then used Section 122 and, from July 2026, Section 301, while the Section 232 tariffs remained. The legal basis and the rates changed, but many tariffs continued under other laws."},
      {t:"The Court abolished all US tariffs in 2026, including those on steel and aluminum under Section 232", why:"The Section 232 tariffs rest on another law, so the ruling didn’t affect them."},
      {t:"The Court has not yet ruled", why:"The Court ruled on February 20, 2026."},
      {t:"The WTO Appellate Body struck the tariffs down in 2026, so the United States removed them", why:"The Appellate Body can’t hear appeals. The ruling came from the US Supreme Court."}]},
@@ -1516,7 +1516,7 @@ ICA.addUnit({
      {t:"A carmaker that designs and coordinates production of its own vehicles", why:"A carmaker that runs its own production is an example of a producer-driven chain."},
      {t:"A government-owned oil company", why:"A government-owned oil company doesn’t fit Gereffi’s idea of a buyer-driven chain."},
      {t:"A central bank swap line", why:"A swap line is a financial arrangement between central banks. It isn’t a value chain."}]},
-   {id:"e4u15-q29", lesson:"e4u15-l4", level:2, q:"Amara’s small workshop sews shirts only for one global brand, which sets the designs, prices and deadlines. Which GVC governance type is this?", options:[
+   {id:"e4u15-q29", lesson:"e4u15-l4", level:2, q:"Amara’s small workshop sews shirts only for one global brand, which sets the designs, prices and deadlines. Which type of global value chain governance is this?", options:[
      {t:"Captive", ok:true, why:"Amara’s workshop is a small supplier that depends on one powerful buyer."},
      {t:"Market", why:"In market governance, buyers choose simple goods by price from many sellers. Amara has only one buyer, and it sets the terms."},
      {t:"Relational", why:"In a relational chain, both sides depend on each other and share complex know-how."},
@@ -1582,12 +1582,12 @@ ICA.addUnit({
      {t:"Almost all goes to low-income African countries", why:"The report found that lending has shifted toward richer countries."},
      {t:"China stopped lending abroad in 2013", why:"China lent about 140 billion dollars in 2023 alone."},
      {t:"All Chinese lending is in the form of grants", why:"Most of the money is loans, and China’s ODA commitments fell in 2023."}]},
-   {id:"e4u15-q42", lesson:"e4u15-l5", level:2, q:"What did the G20’s 2022 review of MDB capital adequacy frameworks argue?", options:[
+   {id:"e4u15-q42", lesson:"e4u15-l5", level:2, q:"What did the G20’s 2022 review of capital rules for multilateral development banks (MDBs) argue?", options:[
      {t:"The banks could lend more from their existing capital", ok:true, why:"The review argued that the banks could do this without putting their financial strength at risk. For example, it recommended giving more weight to callable capital."},
      {t:"The banks should stop lending to middle-income countries", why:"The review didn’t recommend this."},
      {t:"The banks should be merged into the IMF", why:"The review made no such proposal."},
      {t:"Capital rules should be tightened to lend less", why:"The review argued the opposite. It found the rules too cautious."}]},
-   {id:"e4u15-q43", lesson:"e4u15-l5", level:3, q:"In a seminar, Kenji says: “The Common Framework has completely failed.” Which response is best grounded in the evidence of the lesson?", options:[
+   {id:"e4u15-q43", lesson:"e4u15-l5", level:3, q:"In a seminar, Kenji says: “The G20’s Common Framework for debt has completely failed.” Which response is best grounded in the evidence?", options:[
      {t:"Slow, but Zambia and Ghana reached deals, so “learning but slow” fits better", ok:true, why:"The Framework has been slow, and only poorer countries can use it. But Zambia and Ghana reached agreements, and later cases moved faster. This answer weighs the criticisms against dated evidence of results."},
      {t:"It has solved the debt problem completely, since all of its cases closed in 2021", why:"Some cases were still under way in 2026."},
      {t:"It never had any cases", why:"Chad, Zambia, Ghana and Ethiopia all applied."},

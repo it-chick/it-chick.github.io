@@ -13,10 +13,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
-<script src="../shared/engine.js?v=h5897aec318"></script>
+<script src="../shared/engine.js?v=h13639e62cb"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/catalog.js"></script>
-<script src="../data/lab-speak.js?v=h304de1b279"></script>
+<script src="../data/lab-speak.js?v=h76719c8ace"></script>
 <style>
 .sk h2{font-size:1.15em;margin:0 0 8px}
 .sk .card{display:grid;gap:10px;min-width:0}
@@ -283,7 +283,7 @@ function drawTimer(){
   if (st !== T.stage){
     T.stage = st;
     q.className = "cue" + (st === 2 ? " over" : st === 1 ? " warn" : "");
-    q.textContent = st === 2 ? "Time. Finish your sentence." : st === 1 ? (warnAt() / 1000) + " seconds left: start wrapping up." : "";
+    q.textContent = st === 2 ? "Time. Finish your sentence." : st === 1 ? (warnAt() / 1000) + " seconds left: get ready to finish." : "";
     if (st && navigator.vibrate) try { navigator.vibrate(st === 2 ? [120, 80, 120] : 80); } catch(e){}
   }
   var sb = $("tstart"); if (sb) sb.textContent = T.run ? "❚❚ Pause" : (T.left < T.total ? "▶ Resume" : "▶ Start timer");
@@ -409,8 +409,8 @@ function finish(s){
   $("tdur").value = mmss(s.dur); recount(s.dur);
   var take = {task:s.task, ts:s.t0, dur:s.dur, topic:s.topic || "", heard:heard, transcript:heard ? txt : "", words:heard ? words(txt) : null, wpm:heard && s.dur > 5000 ? Math.round(words(txt) / (s.dur / 60000)) : null, fillers:heard ? fillers(txt)._total : null, mime:"", data:null};
   var blob = s.chunks.length ? new Blob(s.chunks, {type:(s.rec && s.rec.mimeType) || s.chunks[0].type || "audio/webm"}) : null;
-  if (!blob && !heard){ msg(s.recFail || s.srGaveUp || (s.mode === "pace" ? "I didn’t catch any words. Check the microphone, get a little closer and try again." : "Nothing was recorded. Try again.")); return; }
-  if (!s.srGaveUp && !s.recFail) msg(s.mode === "both" && !heard ? "Speech recognition didn’t catch any words this time, so there’s no pace for this take. Your recording was saved." : "");
+  if (!blob && !heard){ msg(s.recFail || s.srGaveUp || (s.mode === "pace" ? "I didn’t hear any words. Check the microphone, get a little closer and try again." : "Nothing was recorded. Try again.")); return; }
+  if (!s.srGaveUp && !s.recFail) msg(s.mode === "both" && !heard ? "Speech recognition didn’t hear any words this time, so there’s no pace for this take. Your recording was saved." : "");
   else if (s.srGaveUp && blob) msg(s.srGaveUp + " Your recording was saved.");
   var p = blob ? blobToBuf(blob).then(function(buf){ take.data = buf; take.mime = blob.type; }).catch(function(){}) : Promise.resolve();
   p.then(function(){ return dbPut(take); }).then(function(){ return prune(take.task); }).then(function(){
@@ -427,7 +427,7 @@ function showResult(t){
     (u ? '<audio controls preload="metadata" src="'+u+'" aria-label="Play this take"></audio>' : '<p class="small muted">Pace-only take: nothing was recorded.</p>')+
     '<div class="take" style="border:0;padding:0;background:none"><div class="meta"><span>Length <b>'+mmss(t.dur)+'</b></span>'+(t.wpm != null ? '<span>Pace <b>'+t.wpm+'</b> wpm'+(t.wpm < b[0] ? ' (slower than your target)' : t.wpm > b[1] ? ' (faster than your target)' : ' (in your target)')+'</span><span>Possible fillers <b>'+t.fillers+'</b></span>' : '')+'</div></div>'+
     '<div class="row">'+(u ? '<button class="btn" data-best="'+t.id+'">'+(t.best ? '★ Best take' : '☆ Keep as best take')+'</button>' : '')+'<button class="btn primary" id="again">'+(u ? "⏺ Record again" : "Start again")+'</button></div>'+
-    '<p class="small muted">Listen once for what you said and once for how you said it. Then check off the self-check below.'+(DB.ok ? '' : ' This browser won’t let the lab save takes (a private window, perhaps), so they’ll be gone when you close the page.')+'</p>';
+    '<p class="small muted">Listen once for what you said and once for how you said it. Then fill in the self-check below.'+(DB.ok ? '' : ' This browser won’t let the lab save takes (a private window, perhaps), so they’ll be gone when you close the page.')+'</p>';
   $("again").onclick = function(){ $("speakc").scrollIntoView({behavior:REDUCED ? "auto" : "smooth", block:"start"}); if (!S) startTake(); };
 }
 
@@ -443,7 +443,7 @@ function recount(msOverride){
   $("pacemsg").textContent = wpm == null ? (w && !ms ? "Add the speaking time (for example 1:30) to see your pace." : SR ? paceHint() : "Type or paste what you said in the transcript box below, with the speaking time, to see your pace.")
     : wpm < b[0] ? "Slower than your target. That’s fine for hard ideas; elsewhere, try shorter pauses between sentences."
     : wpm > b[1] ? "Faster than your target. Pause at the end of each idea, as you would at a period, and slow down for names and numbers."
-    : "In your target band. Nice and steady.";
+    : "In your target range. Nice and steady.";
   $("ftab").querySelector("tbody").innerHTML = FILLERS.map(function(x){ var n = f[x[0]]; return '<tr'+(n ? '' : ' class="zero"')+'><td>'+esc(x[0])+'</td><td class="n">'+n+'</td><td class="n">'+(mins > 0.08 ? (n / mins).toFixed(1) : "–")+'</td></tr>'; }).join("")+
     '<tr><td><b>All (a rough count)</b></td><td class="n"><b>'+f._total+'</b></td><td class="n"><b>'+(mins > 0.08 ? (f._total / mins).toFixed(1) : "–")+'</b></td></tr>';
   $("tcount").textContent = w ? w + " word" + (w === 1 ? "" : "s") : "";

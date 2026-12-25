@@ -2217,13 +2217,13 @@ ICA.addUnit({
       {t:"100 MB", why:"100 MB is ten times too small. Each decimal step is 1,000, so 1 GB is 1,000 MB."},
       {t:"8 MB", why:"There are 8 bits in a byte, but that number has nothing to do with the step from MB to GB."}
     ]},
-    {id:"t1u1-q23", lesson:"t1u1-l3", level:3, q:"Mei has 32 GB free. Her videos average 500 MB each. Using decimal units, how many more fit?", options:[
+    {id:"t1u1-q23", lesson:"t1u1-l3", level:3, q:"Mei has 32 GB free. Her videos average 500 MB each. Using decimal units, how many more videos fit?", options:[
       {t:"64", ok:true, why:"32 GB is 32,000 MB, and 32,000 ÷ 500 = 64."},
       {t:"0.064", why:"You divided 32 by 500 without converting GB to MB first. 32 GB is 32,000 MB, and 32,000 ÷ 500 = 64."},
       {t:"640", why:"Your answer is ten times too big. Check the zeros: 32,000 ÷ 500 = 64."},
       {t:"65", why:"You used 1 GB = 1,024 MB (32,768 ÷ 500 ≈ 65.5). The question asks for decimal units, so use 1,000."}
     ]},
-    {id:"t1u1-q27", lesson:"t1u1-l3", level:2, q:"Which number of patterns can 8 bits represent?", options:[
+    {id:"t1u1-q27", lesson:"t1u1-l3", level:2, q:"How many different patterns can 8 bits make?", options:[
       {t:"256", ok:true, why:"Each extra bit doubles the number of patterns: 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256."},
       {t:"8", why:"8 is the number of bits. They can make many more patterns than that."},
       {t:"16", why:"You only need 4 bits to make 16 patterns."},
@@ -2426,7 +2426,7 @@ ICA.addUnit({
       {t:"Download the repair tool the page offers", why:"The tools that scam pages offer are often malware."},
       {t:"Give them remote access so they can check", why:"Never let anyone control your device if you didn’t contact them yourself."}
     ]},
-    {id:"t1u1-q44", lesson:"t1u1-l10", level:2, q:"Which situation means you should stop first aid and get professional help?", options:[
+    {id:"t1u1-q44", lesson:"t1u1-l10", level:2, q:"Which situation means you should stop trying to fix a device yourself and get professional help?", options:[
       {t:"The battery is swollen and the case is bulging", ok:true, why:"A swollen battery is a safety risk. Stop using and charging the device, and get professional help."},
       {t:"An app froze once and then worked after a restart", why:"You can deal with a frozen app yourself. Close it and open it again, or restart the device."},
       {t:"An update is waiting to install", why:"Updates are routine maintenance, so you can install this one yourself."},

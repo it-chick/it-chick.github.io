@@ -299,7 +299,7 @@ R.session = {
   on: function(){ if (!playFrom) playFrom = Date.now(); },
   off: function(){ if (!playFrom) return; var now = Date.now(), s = sessGet(); if (s.last && playFrom - s.last > 5 * 60000) s.t = 0; s.t += now - playFrom; s.last = now; playFrom = 0; sessPut(s); },
   card: function(base){ var s = sessGet(); if (s.t < 10 * 60000 || Date.now() - s.last > 5 * 60000) return "";
-    return '<div class="brk" role="status"><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><p><b>Nice run!</b> That’s about ' + Math.round(s.t / 60000) + ' minutes of play. Time for a break? Stretch, grab some water, rest your eyes.</p><button type="button" class="btn small" data-brk>Keep playing</button></div>'; },
+    return '<div class="brk" role="status"><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><p><b>Nice playing!</b> That’s about ' + Math.round(s.t / 60000) + ' minutes of play. Time for a break? Stretch, grab some water, rest your eyes.</p><button type="button" class="btn small" data-brk>Keep playing</button></div>'; },
   reset: function(){ var s = sessGet(); s.t = 0; sessPut(s); }
 };
 

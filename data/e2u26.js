@@ -783,11 +783,11 @@ ICA.addUnit({
      "id": "e2u26-l2-x5",
      "after": 4,
      "type": "mcq",
-     "q": "Every evening, Priya drops onto the sofa and turns on the same quiz show, though it has bored her for months. Based on the popcorn study, which small change is most likely to loosen the habit?",
+     "q": "Every evening, Priya drops onto the sofa and turns on the same quiz show, though it has bored her for months. Which small change is most likely to loosen the habit?",
      "options": [
       {
        "t": "Reminding herself every night that the show is boring",
-       "why": "Knowing it’s boring may not help. In the study, people who disliked the popcorn still ate it when they were in the usual place."
+       "why": "Knowing it’s boring may not help. In one study, people who disliked their stale popcorn still ate it when they were in the usual place, a movie theater."
       },
       {
        "t": "Buying a bigger screen, so that the show looks better and she enjoys it more",
@@ -1082,10 +1082,10 @@ ICA.addUnit({
      "id": "e2u26-l3-x1",
      "after": 2,
      "type": "mcq",
-     "q": "In Bandura’s 1965 study, children who saw the adult being told off copied less. Then every child was offered juice and stickers for showing what the adult had done. What did that reveal?",
+     "q": "In Bandura’s 1965 study, children watched a film of an adult hitting a doll. Those who saw the adult told off copied less. Then every child was offered juice and stickers for showing what the adult had done. What did that reveal?",
      "options": [
       {
-       "t": "The first group had forgotten the film, since it ended in an unpleasant way.",
+       "t": "The children who saw the telling-off had forgotten the film, since it ended in an unpleasant way.",
        "why": "The children did remember the film. When they were offered a reward, they could show what the adult had done."
       },
       {
@@ -1135,7 +1135,7 @@ ICA.addUnit({
      "id": "e2u26-l3-x3",
      "after": 4,
      "type": "mcq",
-     "q": "Kenji has watched a video about cutting a mango fifteen times. According to Kardas and O’Brien’s experiments, what’s the most likely result?",
+     "q": "Kenji has watched a video about cutting a mango fifteen times. According to experiments on learning by watching videos, what’s the most likely result?",
      "options": [
       {
        "t": "He’s more confident, but not much better.",
@@ -1189,7 +1189,7 @@ ICA.addUnit({
       {
        "t": "A child pokes a stick into a clear box, though it touches only a wall.",
        "b": 0,
-       "why": "The children in the study did the same. Everyone can see through the clear box that the stick does nothing there."
+       "why": "Children in experiments did the same. Everyone can see through the clear box that the stick does nothing there."
       },
       {
        "t": "A tourist looks at which side people stand on the escalator, and does the same.",
@@ -1214,7 +1214,7 @@ ICA.addUnit({
       {
        "t": "Chimpanzees can learn by watching.",
        "flag": false,
-       "why": "In the study with the black box, chimpanzees watched and then copied the steps."
+       "why": "In one study, chimpanzees watched someone open a box that they couldn’t see into, and then copied the steps."
       },
       " ",
       {
@@ -1248,7 +1248,7 @@ ICA.addUnit({
       },
       {
        "t": "Because children can’t see which steps are useless",
-       "why": "With the clear box, children could see which steps were useless, and they still copied them."
+       "why": "In experiments with a see-through box, children could see which steps were useless, and they still copied them."
       },
       {
        "t": "Because much human knowledge works even when a beginner can’t see why",
@@ -1533,7 +1533,7 @@ ICA.addUnit({
      "id": "e2u26-l4-x2",
      "after": 1,
      "type": "mcq",
-     "q": "Why do so many people “remember” the word *winter* from the list?",
+     "q": "People read words such as *snow*, *ice*, *cold*, *gloves* and *frost*. Later, why do so many of them “remember” the word *winter*?",
      "options": [
       {
        "t": "They weren’t listening or reading carefully enough.",
@@ -2009,7 +2009,7 @@ ICA.addUnit({
      "id": "e2u26-l5-x4",
      "after": 4,
      "type": "sort",
-     "q": "Kahneman and Klein’s two questions: does this quick judgment deserve a good deal of trust?",
+     "q": "Does each quick judgment deserve a good deal of trust?",
      "buckets": [
       "Yes, quite a lot",
       "Better check first"
@@ -2051,10 +2051,10 @@ ICA.addUnit({
      "id": "e2u26-l5-x5",
      "after": 3,
      "type": "mcq",
-     "q": "What did Hertwig and Kahneman’s joint work on the Linda question show?",
+     "q": "People read about Linda, who cares deeply about justice. Many say she’s more likely to be “a bank teller and a feminist” than “a bank teller”. What did Hertwig and Kahneman’s joint work on this mistake show?",
      "options": [
       {
-       "t": "Counting in people often helps, but it doesn’t always remove the mistake.",
+       "t": "Asking “how many out of 100 people?” often helps, but it doesn’t always remove the mistake.",
        "ok": true,
        "why": "The result was mixed, and both sides signed it."
       },
@@ -2403,7 +2403,7 @@ ICA.addUnit({
      "id": "e2u26-l6-x3",
      "after": 2,
      "type": "mcq",
-     "q": "In Duncker’s experiment, why did it help to put the tacks beside the box instead of inside it?",
+     "q": "In Duncker’s experiment, people had to fix a candle to a wall and got a box of tacks. Why did it help to put the tacks beside the box instead of inside it?",
      "options": [
       {
        "t": "The box became lighter, so it was easier to fix to the wall.",
@@ -2746,7 +2746,7 @@ ICA.addUnit({
      "id": "e2u26-l7-x1",
      "after": 0,
      "type": "mcq",
-     "q": "Why did Berko use a word that didn’t exist?",
+     "q": "Jean Berko tested children’s language with a picture of a made-up creature, a “wug”. Why did Berko use a word that didn’t exist?",
      "options": [
       {
        "t": "So that the children would find the test funny and pay attention",
@@ -2879,7 +2879,7 @@ ICA.addUnit({
        "In the 2008 study, the trouble began when people had to remember the amount."
       ],
       [
-       "Children say *wugs*",
+       "Children call two new creatures *wugs*",
        "Children know rules, and don’t only repeat",
        "The children had never heard the word *wugs* before, so they couldn’t just be repeating it."
       ]
@@ -3188,7 +3188,7 @@ ICA.addUnit({
      "id": "e2u26-l8-x1",
      "after": 0,
      "type": "mcq",
-     "q": "Which use is closest to what Binet wanted?",
+     "q": "Alfred Binet made an early intelligence test. Which use of a test is closest to what Binet wanted?",
      "options": [
       {
        "t": "A city publishes a list of its most and least intelligent schools",
@@ -3277,7 +3277,7 @@ ICA.addUnit({
      "id": "e2u26-l8-x4",
      "after": 3,
      "type": "mcq",
-     "q": "In Norway, scores rose and later fell between brothers of the same family. Why does that matter?",
+     "q": "In Norway, IQ test scores rose over the years and later fell, even between brothers in the same family. Why does that matter?",
      "options": [
       {
        "t": "It shows that younger brothers always have better genes",
@@ -3705,7 +3705,7 @@ ICA.addUnit({
      "id": "e2u26-l9-x2",
      "after": 2,
      "type": "mcq",
-     "q": "What did the survey of 123 countries add to Maslow’s idea?",
+     "q": "What did a survey of 123 countries add to Maslow’s idea about human needs?",
      "options": [
       {
        "t": "The needs matter only in rich countries",
@@ -4550,7 +4550,7 @@ ICA.addUnit({
      "id": "e2u26-l11-x2",
      "after": 2,
      "type": "match",
-     "q": "Match each sentence with the idea it fits.",
+     "q": "Match each sentence with the person whose view of emotion it fits.",
      "pairs": [
       [
        "“I notice that I’m trembling, so I feel afraid.”",
@@ -4603,7 +4603,7 @@ ICA.addUnit({
      "id": "e2u26-l11-x4",
      "after": 3,
      "type": "mcq",
-     "q": "What’s the fairest summary of the 1962 experiment today?",
+     "q": "What’s the fairest summary today of the 1962 experiment, in which people got adrenaline and then sat with a cheerful or angry actor?",
      "options": [
       {
        "t": "The idea was important, but the results were weak and weren’t repeated",
@@ -4666,7 +4666,7 @@ ICA.addUnit({
      "id": "e2u26-l11-x6",
      "after": 5,
      "type": "mcq",
-     "q": "What can we learn from the word *fago*?",
+     "q": "People on the island of Ifaluk use one word, *fago*, for a mix of compassion, love and sadness. What can we learn from this word?",
      "options": [
       {
        "t": "People on Ifaluk can’t tell love from sadness",
@@ -7008,11 +7008,11 @@ ICA.addUnit({
     },
     {
      "t": "Learning by copying what somebody else does",
-     "why": "Learning by copying others is the topic of Lesson 3."
+     "why": "This is called observational learning, or learning by watching."
     },
     {
      "t": "Learning by getting a reward after an action",
-     "why": "Lesson 2 is about this kind of learning, from the consequences of an action."
+     "why": "This is called operant conditioning: learning from the consequences of an action."
     },
     {
      "t": "A reflex that babies have when they’re born",
@@ -7179,7 +7179,7 @@ ICA.addUnit({
     {
      "t": "Rewarding small steps toward a difficult action",
      "ok": true,
-     "why": "The pouched rats learn their work in this way, one small step at a time."
+     "why": "Giant pouched rats learn to find landmines by smell in this way, one small step at a time."
     },
     {
      "t": "Taking away a reward until the animal gives up",
@@ -7274,12 +7274,12 @@ ICA.addUnit({
    "id": "e2u26-q12",
    "lesson": "e2u26-l2",
    "level": 3,
-   "q": "A library wants children who already love reading to read even more. It plans a prize for each book. What does the research in this lesson suggest?",
+   "q": "A library wants children who already love reading to read even more. It plans a prize for each book. What does the research suggest?",
    "options": [
     {
      "t": "Be careful: an expected prize may weaken a joy that’s already there.",
      "ok": true,
-     "why": "Expected prizes weakened children’s interest in drawing in 1973, and many later experiments found the same pattern."
+     "why": "In a 1973 study, expected prizes weakened children’s interest in drawing, and many later experiments found the same pattern."
     },
     {
      "t": "Go ahead: prizes always make people love an activity more than before.",
@@ -7424,7 +7424,7 @@ ICA.addUnit({
    "id": "e2u26-q18",
    "lesson": "e2u26-l3",
    "level": 3,
-   "q": "Why was it useful to run the puzzle-box study in several places, such as Scotland, southern Africa, Australia and the Congo Basin?",
+   "q": "Why was it useful to test how children copy an adult opening a puzzle box in several places, such as Scotland, southern Africa, Australia and the Congo Basin?",
    "options": [
     {
      "t": "It showed that one group of children is cleverer than the others.",
@@ -7549,7 +7549,7 @@ ICA.addUnit({
    "id": "e2u26-q23",
    "lesson": "e2u26-l4",
    "level": 3,
-   "q": "In the 2023 repeat of the shopping-center study, about 35% of 123 people were counted as having a full or partial false memory. Which conclusion fits best?",
+   "q": "A 1995 study planted a false memory of being lost in a shopping center as a child. In a 2023 repeat, about 35% of 123 people were counted as having a full or partial false memory. Which conclusion fits best?",
    "options": [
     {
      "t": "More than a third of everyone’s childhood memories are false.",
@@ -7612,7 +7612,7 @@ ICA.addUnit({
     },
     {
      "t": "A step-by-step method that always gives the right answer",
-     "why": "A method that always gives the right answer is an algorithm. You’ll meet it in Lesson 6."
+     "why": "A method that always gives the right answer is called an algorithm."
     },
     {
      "t": "A part of the brain that makes fast decisions without asking the slow part",
@@ -7824,7 +7824,7 @@ ICA.addUnit({
    "id": "e2u26-q34",
    "lesson": "e2u26-l6",
    "level": 2,
-   "q": "When does a break from a problem seem to help most, according to the 2009 review?",
+   "q": "When does a break from a problem seem to help most, according to a 2009 review of many studies?",
    "options": [
     {
      "t": "Before you’ve started, so that your mind is fresh",
@@ -7874,7 +7874,7 @@ ICA.addUnit({
    "id": "e2u26-q36",
    "lesson": "e2u26-l6",
    "level": 3,
-   "q": "A town’s website is confusing. The first proposal is to add a help page, a chat window and a video. Based on Adams’s experiments, what should somebody ask?",
+   "q": "A town’s website is confusing. The first proposal is to add a help page, a chat window and a video. Based on Adams’s experiments on how people improve things, what should somebody ask?",
    "options": [
     {
      "t": "“Can we add a search box as well, to be on the safe side?”",
@@ -7903,7 +7903,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Using one word, such as “dog”, for all animals because no other word is known yet",
-     "why": "The child has made the meaning of a word too wide. Overgeneralization in this lesson is about rules of grammar."
+     "why": "This is usually called overextension: the meaning of a word is made too wide. Overgeneralization is about rules of grammar."
     },
     {
      "t": "Using a rule where an exception is needed",
@@ -7974,7 +7974,7 @@ ICA.addUnit({
    "id": "e2u26-q40",
    "lesson": "e2u26-l7",
    "level": 2,
-   "q": "A deaf baby has hearing parents who are learning to sign. What does this lesson suggest?",
+   "q": "A deaf baby has hearing parents who are learning to sign. What is the best thing to do?",
    "options": [
     {
      "t": "Wait until the child is old enough to choose a language",
@@ -7991,7 +7991,7 @@ ICA.addUnit({
     },
     {
      "t": "Avoid signs, because they stop a child from learning to speak",
-     "why": "The research in this lesson doesn’t support keeping signs away from a child."
+     "why": "Research doesn’t support keeping signs away from a child."
     }
    ]
   },
@@ -8554,7 +8554,7 @@ ICA.addUnit({
     {
      "t": "Excitement left over from the run makes the anger stronger",
      "ok": true,
-     "why": "Yuki’s body is still excited from the run. This smaller claim has held up better than the 1962 study."
+     "why": "Yuki’s body is still excited from the run. This idea about leftover excitement has held up better than the main results of a well-known 1962 experiment."
     },
     {
      "t": "Running makes people angry",

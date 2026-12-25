@@ -100,9 +100,9 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u9-l1-x1", after:1, type:"sort", q:"In the garden database, is each of these a whole table, one row, or one column?", buckets:["A table","A row","A column"], items:[
+    {id:"t3u9-l1-x1", after:1, type:"sort", q:"A community garden keeps a database about its members, plots and harvests. Is each of these a whole table, one row, or one column?", buckets:["A table","A row","A column"], items:[
       {t:"All the harvests", b:0, why:"All the harvests together make up the whole `harvests` table."},
-      {t:"Chen’s 8 kg of tomatoes in August", b:1, why:"Chen’s tomatoes are one harvest, so they get one row (harvest 5)."},
+      {t:"Chen’s 8 kg of tomatoes in August", b:1, why:"Chen’s tomatoes are one harvest, so they get one row."},
       {t:"kg: the weight of every harvest", b:2, why:"The weight is one property that every harvest has, so it’s a column."},
       {t:"The list of plots, with their beds and sizes", b:0, why:"The full list of plots is the whole `plots` table."},
       {t:"Member 5: Eitan, joined 2020, no plot", b:1, why:"Eitan is one member, so all the values about him sit in one row of `members`."},
@@ -129,7 +129,7 @@ ICA.addUnit({
     ]},
     {id:"t3u9-l1-x5", after:5, type:"mcq", q:"Why can SQLite run inside a phone app, while PostgreSQL usually runs on a separate server?", options:[
       {t:"SQLite is a library that keeps everything in one file", ok:true, why:"SQLite runs inside the app and doesn’t need a server program, so it can ship inside phones, browsers and desktop apps."},
-      {t:"SQLite doesn’t use SQL, so it’s simpler", why:"SQLite does use SQL, as its name tells you. You’ll write SQL for SQLite throughout this unit."},
+      {t:"SQLite doesn’t use SQL, so it’s simpler", why:"SQLite does use SQL, as its name tells you. SQL is how you work with an SQLite database."},
       {t:"SQLite can only store text", why:"SQLite can also store whole numbers, decimals, binary data and NULL."},
       {t:"PostgreSQL is too expensive to put on millions of phones", why:"PostgreSQL is free, open-source software. It’s designed differently, though: it runs as a server that many clients connect to."}
     ]},
@@ -459,8 +459,8 @@ ICA.addUnit({
       {t:"Bilal", why:"Bilal joined in 2024, one year after Dana."},
       {t:"Fatou", why:"Fatou’s 2025 is the largest year, so she’s last in ascending order."}
     ]},
-    {id:"t3u9-l2-x7", after:1, type:"mcq", q:"In SQLite, `SELECT name, plot_id FROM members ORDER BY plot_id;` puts Eitan (whose plot_id is NULL) where?", options:[
-      {t:"First", ok:true, why:"SQLite treats NULL as smaller than every value, so NULLs come first in ascending order. Some other systems put them last (Lesson 11)."},
+    {id:"t3u9-l2-x7", after:1, type:"mcq", q:"In SQLite, where does `SELECT name, plot_id FROM members ORDER BY plot_id;` put Eitan, whose plot_id is NULL?", options:[
+      {t:"First", ok:true, why:"SQLite treats NULL as smaller than every value, so NULLs come first in ascending order. Some other systems put them last."},
       {t:"Last", why:"Some other systems put NULLs last. SQLite sorts NULL as the smallest value, so it comes first in ascending order."},
       {t:"He’s left out of the result", why:"ORDER BY only sorts the rows and never removes any. All six members appear."},
       {t:"The query fails because of the NULL", why:"You can sort a column that has NULLs in it. SQLite just has a rule for where to put them."}
@@ -469,7 +469,7 @@ ICA.addUnit({
       {v:5, tol:0, why:"You counted every plot. DISTINCT removes the repeated North and South rows."},
       {v:2, tol:0, why:"Count again: North, South and East are three different beds."}
     ]},
-    {id:"t3u9-l7-x2", after:4, type:"mcq", q:"What does `SELECT crop, kg * 1000 AS grams FROM harvests WHERE crop = 'kale';` show?", options:[
+    {id:"t3u9-l7-x2", after:4, type:"mcq", q:"The `harvests` table has two kale rows, weighing 3.5 and 1.5 kg. What does `SELECT crop, kg * 1000 AS grams FROM harvests WHERE crop = 'kale';` show?", options:[
       {t:"Two columns, crop and grams, with kale 3500 and kale 1500", ok:true, why:"SQL works out `kg * 1000` for each kale row, and `AS grams` names the new column."},
       {t:"Two columns, crop and kg, with the weights changed in the table", why:"SELECT never changes the stored data. The calculation appears only in the result, under the heading grams."},
       {t:"One column called grams", why:"The query lists two things after SELECT, crop and the calculation, so there are two columns."},
@@ -784,7 +784,7 @@ ICA.addUnit({
       {t:"No ON is needed; SQLite matches the tables automatically", why:"Without ON (or a matching WHERE), every member is paired with every harvest: 60 rows."}
     ]},
     {id:"t3u9-l4-x10", after:2, type:"mcq", q:"`SELECT m.name, p.bed FROM members AS m JOIN plots AS p ON m.plot_id = p.id;` returns 5 rows, but there are 6 members. Who is missing?", options:[
-      {t:"Eitan, whose plot_id is NULL", ok:true, why:"NULL matches no plot id, and an inner join keeps only matched pairs. Lesson 8 shows how to keep him."},
+      {t:"Eitan, whose plot_id is NULL", ok:true, why:"NULL matches no plot id, and an inner join keeps only matched pairs. A LEFT JOIN would keep him."},
       {t:"Fatou, because the East bed has only one plot", why:"Fatou’s plot_id is 5, which matches plot 5 in the East bed, so she’s in the result."},
       {t:"Nobody: the members table has only 5 rows", why:"The members table has 6 rows: Ama, Bilal, Chen, Dana, Eitan and Fatou."},
       {t:"Bilal, because two members share the North bed", why:"Two members can share a bed. Bilal’s plot_id 2 matches plot 2, so he’s kept."}
@@ -1131,7 +1131,7 @@ ICA.addUnit({
       {t:"`CREATE TABLE enrollments (student_id INTEGER, course_id INTEGER);`", why:"This table stores the pairs but has no key, so it would accept the same pair twice."},
       {t:"A `courses` column in the students table, with values like “Math, Art”", why:"“Math, Art” breaks the one-value-per-cell rule, and a course could still be listed twice."}
     ]},
-    {id:"t3u9-l10-x2", after:4, type:"number", q:"After `PRAGMA foreign_keys = ON;`, the members2 table (plot_id REFERENCES plots(id); plots has ids 1 to 5) is sent four separate INSERTs, with plot_id 99, NULL, 3 and 7. How many of them succeed?", answer:2, tol:0, unit:"", why:"plot_id 3 exists in plots, and NULL means “no plot”, which foreign keys allow. 99 and 7 point at plots that don’t exist, so they’re refused. That leaves 2.", wrongs:[
+    {id:"t3u9-l10-x2", after:4, type:"number", q:"A table has `plot_id REFERENCES plots(id)`, and `plots` has ids 1 to 5. After `PRAGMA foreign_keys = ON;`, four separate INSERTs arrive with plot_id 99, NULL, 3 and 7. How many of them succeed?", answer:2, tol:0, unit:"", why:"plot_id 3 exists in plots, and NULL means “no plot”, which foreign keys allow. 99 and 7 point at plots that don’t exist, so they’re refused. That leaves 2.", wrongs:[
       {v:1, tol:0, why:"NULL is accepted too, because a foreign key checks only real values. Add NOT NULL if a value must be there."},
       {v:4, tol:0, why:"All 4 would succeed with checking off. With the PRAGMA on, 99 and 7 are refused."},
       {v:3, tol:0, why:"7 isn’t a plot id (the ids are 1 to 5), so that row is refused as well as 99."}
@@ -1216,7 +1216,7 @@ ICA.addUnit({
       ["… FETCH FIRST 3 ROWS ONLY","The SQL standard (accepted by PostgreSQL)","The SQL standard spells it this way, but SQLite doesn’t accept it."],
       ["WHERE crop ILIKE 'beans'","PostgreSQL","In PostgreSQL, ILIKE is a LIKE that ignores upper and lower case. SQLite’s LIKE already does this for English letters."]
     ]},
-    {id:"t3u9-l5-x7", after:1, type:"mcq", q:"Hana copies a query from a forum: `SELECT crop, SUM(kg) AS total FROM harvests GROUP BY crop HAVING total > 10;`. It works in the Data Lab but fails on her workplace’s PostgreSQL server. What’s the likely fix?", options:[
+    {id:"t3u9-l5-x7", after:1, type:"mcq", q:"Hana copies a query from a forum: `SELECT crop, SUM(kg) AS total FROM harvests GROUP BY crop HAVING total > 10;`. It works in SQLite but fails on her workplace’s PostgreSQL server. What’s the likely fix?", options:[
       {t:"Repeat the expression: `HAVING SUM(kg) > 10`", ok:true, why:"PostgreSQL doesn’t let HAVING use a name made in SELECT (“column \"total\" does not exist”). If you repeat the aggregate, the query works in every system."},
       {t:"Put the condition in WHERE instead", why:"WHERE runs before grouping, so it can’t test a total in any system."},
       {t:"Write the keywords in lower case", why:"You can write keywords in upper or lower case in all of these systems."},
@@ -1544,9 +1544,9 @@ ICA.addUnit({
      {t:"Give the order the same id as the customer", why:"Each customer could then have only one order, because a second one would need the same id."}]},
    {id:"t3u9-q05", lesson:"t3u9-l1", level:2, q:"What is the main design difference between SQLite and PostgreSQL?", options:[
      {t:"SQLite runs inside the app; PostgreSQL runs as a server", ok:true, why:"SQLite runs inside the app and keeps the database in one file, so it fits in phones and browsers. PostgreSQL runs as a server that clients connect to, so busy systems with many users usually pick a server database like it."},
-     {t:"SQLite doesn’t understand SQL", why:"SQLite does understand SQL. You use SQL with it throughout this unit."},
+     {t:"SQLite doesn’t understand SQL", why:"SQLite does understand SQL. SQL is how you work with it."},
      {t:"PostgreSQL is a spreadsheet program, not a real database", why:"PostgreSQL is a real database system, and a relational one."},
-     {t:"SQLite can only hold one table", why:"An SQLite file can hold many tables, as the garden database does."}]},
+     {t:"SQLite can only hold one table", why:"An SQLite file can hold many tables, for example members, plots and harvests."}]},
    {id:"t3u9-q06", lesson:"t3u9-l1", level:3, q:"A library’s table lists its physical copies of books; it owns three copies of some titles. Which makes the best primary key?", options:[
      {t:"A copy id number given to each physical copy", ok:true, why:"Every copy has its own number, which never changes. The title, author and ISBN repeat when the library has several copies."},
      {t:"The ISBN", why:"Copies of the same edition share an ISBN, so it isn’t unique in a table of copies. (It would fit a table of titles.)"},
@@ -1579,7 +1579,7 @@ ICA.addUnit({
      {t:"Text must be in double quotes", why:"The single quotes are correct for text in SQL."},
      {t:"WHERE only works with numbers", why:"WHERE works with text too. For example, crop = 'beans' finds three rows."},
      {t:"The table name harvests should be written in capitals", why:"SQLite ignores the case of table names, so harvests is fine. Look at the value in the condition."}]},
-   {id:"t3u9-q12", lesson:"t3u9-l7", level:2, q:"What does `SELECT name FROM members WHERE joined >= 2023 ORDER BY joined;` return on the garden database?", options:[
+   {id:"t3u9-q12", lesson:"t3u9-l7", level:2, q:"Ama joined in 2021, Bilal 2024, Chen 2019, Dana 2023, Eitan 2020 and Fatou 2025. What does `SELECT name FROM members WHERE joined >= 2023 ORDER BY joined;` return?", options:[
      {t:"Dana, Bilal, Fatou", ok:true, why:"Dana (2023), Bilal (2024) and Fatou (2025) joined in 2023 or later. Ascending order puts the earliest first."},
      {t:"Fatou, Bilal, Dana", why:"You’ve put them in descending order (DESC). Without DESC, ORDER BY sorts the smallest first."},
      {t:"Bilal, Fatou", why:"`>=` includes 2023 itself, so Dana belongs in the result too."},
@@ -1604,7 +1604,7 @@ ICA.addUnit({
      {t:"More than 3 and less than 5", why:"BETWEEN also keeps the two end values, 3 and 5."},
      {t:"Only exactly 3 and exactly 5", why:"You’d write kg IN (3, 5) to keep only those two weights."},
      {t:"Anything except 3 to 5", why:"You’d write NOT BETWEEN to keep everything outside that range."}]},
-   {id:"t3u9-q17", lesson:"t3u9-l7", level:2, q:"How many rows does `SELECT DISTINCT crop FROM harvests;` return on the garden database?", options:[
+   {id:"t3u9-q17", lesson:"t3u9-l7", level:2, q:"The `crop` column of `harvests` holds: beans, tomatoes, beans, kale, tomatoes, beans, squash, kale, tomatoes, squash. How many rows does `SELECT DISTINCT crop FROM harvests;` return?", options:[
      {t:"4", ok:true, why:"DISTINCT shows each different value once: beans, kale, squash and tomatoes."},
      {t:"10", why:"You’d get 10 rows without DISTINCT, one for each harvest."},
      {t:"1", why:"DISTINCT keeps one row for each different value, not one row in total."},
@@ -1668,7 +1668,7 @@ ICA.addUnit({
      {t:"Every row of both tables", why:"A full outer join keeps every row of both tables (with NULLs filled in)."},
      {t:"Every row of the first table, with NULLs where nothing matches", why:"A LEFT JOIN keeps every row of the first table."},
      {t:"Every possible pairing", why:"You get every possible pairing when there’s no ON at all."}]},
-   {id:"t3u9-q29", lesson:"t3u9-l9", level:2, q:"How many rows does `SELECT m.name, p.bed FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id;` return on the garden database?", options:[
+   {id:"t3u9-q29", lesson:"t3u9-l9", level:2, q:"There are 6 members and 5 plots, and one member, Eitan, has no plot. How many rows does `SELECT m.name, p.bed FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id;` return?", options:[
      {t:"6", ok:true, why:"A LEFT JOIN keeps every member. Eitan is there too, with NULL as his bed."},
      {t:"5", why:"You’d get 5 rows from an inner join, because it drops Eitan."},
      {t:"30", why:"You’d get 30 rows without ON, because all 6 members would be paired with all 5 plots."},
@@ -1750,7 +1750,7 @@ ICA.addUnit({
      {t:"A web browser made by the SQLite developers", why:"It has “Browser” in its name, but it isn’t a web browser."},
      {t:"A paid database server", why:"DB Browser is free, and SQLite has no server."},
      {t:"A phone app for browsing and editing databases on the go", why:"DB Browser is a desktop program. On a phone, you can use the Data Lab."}]},
-   {id:"t3u9-q45", lesson:"t3u9-l10", level:3, q:"Ana’s teammate wants one wide table (member, bed, crop, kg) for a chart, and suggests storing it instead of the three tables. What’s the better approach?", options:[
+   {id:"t3u9-q45", lesson:"t3u9-l10", level:3, q:"Ana’s database has three tables: members, plots and harvests. A teammate wants one wide table (member, bed, crop, kg) for a chart, and suggests storing it instead. What’s the better approach?", options:[
      {t:"Keep the three tables and make the wide one with a query or VIEW", ok:true, why:"A view always shows the current data. A stored copy goes out of date and can contradict the three tables."},
      {t:"Replace the three tables with the single wide one for simplicity", why:"A single wide table brings back the repetition and update problems that normalization solved."},
      {t:"Keep both and edit them separately", why:"If people edit two copies, the copies will disagree sooner or later."},
@@ -1831,10 +1831,10 @@ ICA.addUnit({
      {t:"`… FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id WHERE p.bed = 'North';`", why:"WHERE runs after the join and removes every row whose bed isn’t North, so only Ama and Bilal remain."},
      {t:"`… FROM members AS m JOIN plots AS p ON m.plot_id = p.id WHERE p.bed = 'North';`", why:"An inner join with this WHERE keeps only Ama and Bilal, but Kofi wants every member."},
      {t:"`… FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id WHERE p.bed IS NULL;`", why:"This query keeps only the members with no matching plot, so you’d see just Eitan."}]},
-   {id:"t3u9-q61", lesson:"t3u9-l9", level:2, q:"Hana LEFT JOINs members to harvests and groups by member. A member with no harvests appears with NULLs in the harvest columns. Which count shows 0 for her?", options:[
+   {id:"t3u9-q61", lesson:"t3u9-l9", level:2, q:"Hana LEFT JOINs members to harvests and groups by member. A member with no harvests appears with NULLs in the harvest columns. Which count shows 0 for that member?", options:[
      {t:"`COUNT(h.id)`", ok:true, why:"COUNT(column) skips NULLs. The only row for this member has NULL in h.id, so the count is 0."},
      {t:"`COUNT(*)`", why:"COUNT(*) counts rows. The left join gives this member one row filled with NULLs, so it shows 1."},
-     {t:"`COUNT(m.id)`", why:"m.id is her member id, which isn’t NULL, so this also counts 1."},
+     {t:"`COUNT(m.id)`", why:"m.id is the member’s id, which isn’t NULL, so this also counts 1."},
      {t:"`SUM(h.kg)`", why:"SUM adds up weights and doesn’t count anything. With no values to add, it gives NULL, not 0."}]},
    {id:"t3u9-q62", lesson:"t3u9-l5", level:1, q:"What does `INSERT INTO plots VALUES (6, 'East', 7);` do?", options:[
      {t:"Adds one row to plots: plot 6, East bed, 7 m²", ok:true, why:"INSERT INTO … VALUES adds a row. The values go into the columns in order (id, bed, size_m2)."},

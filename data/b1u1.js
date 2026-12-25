@@ -596,7 +596,7 @@ ICA.addUnit({
      "id": "b1u1-l1-x1",
      "after": 1,
      "type": "match",
-     "q": "Match each big reason with a version that you can check.",
+     "q": "People give big reasons for moving abroad. Match each one with a version that you can check.",
      "pairs": [
       [
        "“More money”",
@@ -624,7 +624,7 @@ ICA.addUnit({
      "id": "b1u1-l1-x2",
      "after": 3,
      "type": "sort",
-     "q": "Whose reason is it?",
+     "q": "Someone may move abroad. Is each line the person’s own reason, or somebody else’s?",
      "buckets": [
       "The person’s own",
       "Somebody else’s"
@@ -666,7 +666,7 @@ ICA.addUnit({
      "id": "b1u1-l1-x3",
      "after": 5,
      "type": "order",
-     "q": "Put the steps of the path in order.",
+     "q": "You’re deciding whether to move abroad. Put these steps in order.",
      "items": [
       {
        "t": "Write down the big reason",
@@ -677,7 +677,7 @@ ICA.addUnit({
        "why": "When the reason is about a normal day, you can check it."
       },
       {
-       "t": "Ask: is it there, is it nearer, what’s the price?",
+       "t": "Ask: is it there, could you find it nearer home, and what’s the price?",
        "why": "You ask these three questions about the small version of your reason."
       },
       {
@@ -694,11 +694,11 @@ ICA.addUnit({
      "id": "b1u1-l1-x4",
      "after": 4,
      "type": "mcq",
-     "q": "The nurse’s reason is “I want more night shifts, because they pay more.” Which question belongs to “Is it nearer?”",
+     "q": "A nurse wants to move abroad for more night shifts, because they pay more. To check “Is the same thing nearer?”, what should the nurse ask?",
      "options": [
       {
        "t": "Does the hospital abroad have night shifts for new nurses?",
-       "why": "With this question, you find out if it’s there, not if it’s nearer."
+       "why": "With this question, you find out if the place abroad has it, not if there’s a nearer way."
       },
       {
        "t": "Could I get night shifts in a hospital here?",
@@ -719,7 +719,7 @@ ICA.addUnit({
      "id": "b1u1-l1-x5",
      "after": 5,
      "type": "spot",
-     "q": "Practice text. Someone writes a plan. Tap the parts that are clear enough to act on.",
+     "q": "Someone writes a plan about moving abroad. Tap the parts that are clear enough to act on.",
      "ask": "is clear enough to act on",
      "parts": [
       {
@@ -749,7 +749,7 @@ ICA.addUnit({
       {
        "t": "If they ask for money for the job, I won’t go.",
        "flag": true,
-       "why": "It’s a stop line. You’ll know at once if somebody crosses it."
+       "why": "It’s a stop line, a limit that you set in advance. You’ll know at once if somebody crosses it."
       }
      ]
     },
@@ -1187,7 +1187,7 @@ ICA.addUnit({
      "id": "b1u1-l2-x2",
      "after": 0,
      "type": "match",
-     "q": "Match each postcard sentence with a question that looks behind it.",
+     "q": "Match each cheerful sentence about a country with a question that looks behind it.",
      "pairs": [
       [
        "“It’s sunny all year!”",
@@ -1206,7 +1206,7 @@ ICA.addUnit({
       ],
       [
        "“Trains are great!”",
-       "Does one run near this job at 5 a.m.?",
+       "Is there public transport near this job at 5 a.m.?",
        "You need to check early and late shifts separately, because trains may not run then."
       ]
      ]
@@ -1282,7 +1282,7 @@ ICA.addUnit({
      "id": "b1u1-l2-x5",
      "after": 5,
      "type": "spot",
-     "q": "Practice text. Somebody describes country B. Tap the sentences that help you to imagine a normal week.",
+     "q": "Somebody who moved abroad describes life there. Tap the sentences that help you to imagine a normal week.",
      "ask": "shows an ordinary week",
      "parts": [
       {
@@ -1320,7 +1320,7 @@ ICA.addUnit({
      "id": "b1u1-l2-x6",
      "after": 5,
      "type": "mcq",
-     "q": "The nurse wants to know how long the first weeks of paperwork take in real life. Who is the best person to ask first?",
+     "q": "A nurse who plans to work abroad wants to know how long the first weeks of paperwork take in real life. Who is the best person to ask first?",
      "options": [
       {
        "t": "The recruiter, who has a lovely brochure",
@@ -2188,7 +2188,7 @@ ICA.addUnit({
      "id": "b1u1-l4-x1",
      "after": 0,
      "type": "match",
-     "q": "Match each way of moving with a family that it fits well.",
+     "q": "A family can move in different ways. Match each way to a case that it fits well.",
      "pairs": [
       [
        "Alone",
@@ -2317,7 +2317,7 @@ ICA.addUnit({
      "id": "b1u1-l4-x5",
      "after": 5,
      "type": "sort",
-     "q": "Which lines would work in a distance plan, and which are too vague?",
+     "q": "Someone is moving far from family. Which lines would work in a plan for living apart, and which are too vague?",
      "buckets": [
       "Works in a plan",
       "Too vague"
@@ -2359,7 +2359,7 @@ ICA.addUnit({
      "id": "b1u1-l4-x6",
      "after": 1,
      "type": "number",
-     "q": "In Singapore, as of December 2026, you need a fixed salary of at least 6,000 Singapore dollars a month to apply for a Dependant’s Pass. The cook earns 4,800, and the partner earned 2,000 at home. How much is missing for this rule?",
+     "q": "In Singapore, as of December 2026, a fixed salary of at least 6,000 Singapore dollars a month is needed to get your partner a Dependant’s Pass. A cook would earn 4,800 there, and the partner earned 2,000 at home. How much is missing?",
      "answer": 1200,
      "tol": 0,
      "unit": "Singapore dollars",
@@ -2752,9 +2752,9 @@ ICA.addUnit({
      "id": "b1u1-l5-x1",
      "after": 1,
      "type": "sort",
-     "q": "The cook has a partner and a seven-year-old. The cook says, “Without this, we won’t go.” Sort the lines.",
+     "q": "A cook with a partner and a seven-year-old is choosing a country. Which wishes are must-haves (“without this, we won’t go”), and which are just nice?",
      "buckets": [
-      "Must-have here",
+      "Must-have",
       "Nice to have"
      ],
      "items": [
@@ -2794,7 +2794,7 @@ ICA.addUnit({
      "id": "b1u1-l5-x2",
      "after": 1,
      "type": "mcq",
-     "q": "You found “newcomers can start work at once” in a forum post from 2022. What do you write next to the must-have “May I start work right away?”",
+     "q": "To move, you must be able to start work right away. A forum post from 2022 says newcomers can. What do you write next to “May I start work at once?”",
      "options": [
       {
        "t": "Yes, because somebody has already done it",
@@ -2805,7 +2805,7 @@ ICA.addUnit({
        "why": "The forum post may be right. You don’t know yet."
       },
       {
-       "t": "Open, with the official page to check and a day",
+       "t": "“Open”, plus the official page to check and a day",
        "ok": true,
        "why": "You don’t know the answer today, but you know where to look and when."
       },
@@ -2844,7 +2844,7 @@ ICA.addUnit({
      "id": "b1u1-l5-x4",
      "after": 3,
      "type": "spot",
-     "q": "Practice text: a decision. Tap the parts that make it useful to a friend who reads it.",
+     "q": "A family writes down its decision about moving abroad. Tap the parts that make it useful to a friend who reads it.",
      "ask": "makes the decision clear",
      "parts": [
       {
@@ -2880,7 +2880,7 @@ ICA.addUnit({
       {
        "t": "We’ll look at it again on March 1.",
        "flag": true,
-       "why": "The page has a review date, so the friend knows when they’ll decide again."
+       "why": "There’s a review date, so the friend knows when they’ll decide again."
       }
      ]
     },
@@ -2916,7 +2916,7 @@ ICA.addUnit({
      "id": "b1u1-l5-x6",
      "after": 3,
      "type": "match",
-     "q": "Match each open question with the best place to ask.",
+     "q": "You’re planning a move abroad. Match each question with the best place to ask.",
      "pairs": [
       [
        "“Will my nursing certificate count?”",
@@ -3000,7 +3000,7 @@ ICA.addUnit({
    "id": "b1u1-q01",
    "lesson": "b1u1-l1",
    "level": 1,
-   "q": "What is a **review date** in this lesson?",
+   "q": "When you make a decision about a big move, what is a **review date**?",
    "options": [
     {
      "t": "The day on which a visa runs out",
@@ -3025,10 +3025,10 @@ ICA.addUnit({
    "id": "b1u1-q02",
    "lesson": "b1u1-l1",
    "level": 1,
-   "q": "Which question belongs to the reason test?",
+   "q": "You’re testing your reason for moving abroad. Which question helps?",
    "options": [
     {
-     "t": "Is it nearer?",
+     "t": "Could I find it nearer home?",
      "ok": true,
      "why": "Maybe you can find the same thing without a big move."
     },
@@ -3091,8 +3091,8 @@ ICA.addUnit({
      "why": "The person says in advance what would end the plan."
     },
     {
-     "t": "A Tuesday version of a reason",
-     "why": "A Tuesday version would describe a normal day."
+     "t": "A big reason made small enough to check",
+     "why": "That would describe something you’d notice on a normal day."
     }
    ]
   },
@@ -3100,7 +3100,7 @@ ICA.addUnit({
    "id": "b1u1-q05",
    "lesson": "b1u1-l1",
    "level": 3,
-   "q": "In the study of people from Tonga, movers earned more and had better mental health, but were less happy. What can one person learn from this?",
+   "q": "A study compared Tongans who moved to New Zealand with others who had also applied. Movers earned more and had better mental health, but were less happy. What can one person learn from this?",
    "options": [
     {
      "t": "Write down likely gains and losses before deciding",
@@ -3125,7 +3125,7 @@ ICA.addUnit({
    "id": "b1u1-q06",
    "lesson": "b1u1-l1",
    "level": 3,
-   "q": "The cook wants to go because of a noisy street, a rude boss and a wish to learn a new cuisine. What is the most useful next question?",
+   "q": "A cook wants to move abroad because of a noisy street, a rude boss and a wish to learn a new cuisine. What is the most useful next question?",
    "options": [
     {
      "t": "Which country has the fewest cars?",
@@ -3150,11 +3150,11 @@ ICA.addUnit({
    "id": "b1u1-q07",
    "lesson": "b1u1-l2",
    "level": 1,
-   "q": "What does **money left** mean in this lesson?",
+   "q": "When you compare places to live, what does **money left** mean?",
    "options": [
     {
      "t": "The cash that you find in an old coat",
-     "why": "That would be a nice surprise, but the lesson means something else."
+     "why": "That would be a nice surprise, but here it means something else."
     },
     {
      "t": "Pay after tax minus the normal costs of the same place",
@@ -3275,7 +3275,7 @@ ICA.addUnit({
    "id": "b1u1-q12",
    "lesson": "b1u1-l2",
    "level": 3,
-   "q": "Two offers leave the same money each month. In place 1, you may change employers. In place 2, your permission ends with the job. Why does this matter?",
+   "q": "Two job offers abroad leave the same money each month. In place 1, you may change employers. In place 2, your permit to stay ends with the job. Why does this matter?",
    "options": [
     {
      "t": "It doesn’t, because the money is the same",
@@ -3475,7 +3475,7 @@ ICA.addUnit({
    "id": "b1u1-q20",
    "lesson": "b1u1-l4",
    "level": 1,
-   "q": "Which line belongs in a distance plan?",
+   "q": "Which line belongs in a family’s plan for living far apart?",
    "options": [
     {
      "t": "The list of things to see in the new city",
@@ -3525,7 +3525,7 @@ ICA.addUnit({
    "id": "b1u1-q22",
    "lesson": "b1u1-l4",
    "level": 2,
-   "q": "“One first” has been going on for eight months. Nobody knows when the family can follow. What was probably missing?",
+   "q": "One parent moved abroad first, and the rest of the family was to follow. Eight months later, nobody knows when they can. What was probably missing?",
    "options": [
     {
      "t": "More video calls on each day of the week",
@@ -3582,7 +3582,7 @@ ICA.addUnit({
      "why": "It’s a nice question, but another one comes first."
     },
     {
-     "t": "May a partner work with this permission?",
+     "t": "May a worker’s partner work there?",
      "ok": true,
      "why": "If the partner may not work, the family needs another income or a different plan."
     },
@@ -3600,15 +3600,15 @@ ICA.addUnit({
    "id": "b1u1-q25",
    "lesson": "b1u1-l5",
    "level": 1,
-   "q": "What makes something a **must-have**?",
+   "q": "When you choose where to live, what makes something a **must-have**?",
    "options": [
     {
      "t": "Most people on the internet want it",
      "why": "Your list is about one person, not about most people."
     },
     {
-     "t": "It’s written at the top of the page",
-     "why": "It doesn’t matter where on the page it’s written."
+     "t": "It’s written at the top of your list",
+     "why": "It doesn’t matter where on the list it’s written."
     },
     {
      "t": "Without it, the person would say no to the place",
@@ -3625,11 +3625,11 @@ ICA.addUnit({
    "id": "b1u1-q26",
    "lesson": "b1u1-l5",
    "level": 1,
-   "q": "What belongs next to every “yes” on the page?",
+   "q": "You list what you need from a new country and check each point. What belongs next to every “yes”?",
    "options": [
     {
      "t": "A number of points from 1 to 10",
-     "why": "This page uses words, not points."
+     "why": "The list records whether each need is met, not a score."
     },
     {
      "t": "A source and a date",
@@ -3675,7 +3675,7 @@ ICA.addUnit({
    "id": "b1u1-q28",
    "lesson": "b1u1-l5",
    "level": 2,
-   "q": "Which sentence is a good **open question** for the page?",
+   "q": "Which sentence is a good **open question** to write down while you plan a move?",
    "options": [
     {
      "t": "“Ask the school by May 5 if it has a place for a seven-year-old.”",
@@ -3700,7 +3700,7 @@ ICA.addUnit({
    "id": "b1u1-q29",
    "lesson": "b1u1-l5",
    "level": 3,
-   "q": "A page has a “yes” in every box, no open questions, and no line about what the person gives up. What should a careful friend think?",
+   "q": "Someone’s table for a move has a “yes” in every box, no open questions, and no line about what the person gives up. What should a careful friend think?",
    "options": [
     {
      "t": "It’s finished, because there’s nothing left to ask",
@@ -3708,7 +3708,7 @@ ICA.addUnit({
     },
     {
      "t": "It’s a sign that this place is the right one",
-     "why": "If a page looks perfect, the person may just be hoping."
+     "why": "If a table looks perfect, the person may just be hoping."
     },
     {
      "t": "Some answers may be hopes, so check the sources",
@@ -3725,7 +3725,7 @@ ICA.addUnit({
    "id": "b1u1-q30",
    "lesson": "b1u1-l5",
    "level": 3,
-   "q": "A video says, “Enter as a tourist and work online. Everybody does it!” The official page says that visitors may not work. What should the page say?",
+   "q": "A video says, “Enter as a tourist and work online. Everybody does it!” The official page says visitors may not work. What do you write next to “May I work as a visitor?”",
    "options": [
     {
      "t": "Yes, because everybody does it",

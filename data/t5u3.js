@@ -1063,7 +1063,7 @@ ICA.addUnit({
           id:"t5u3-l3-x3",
           after:4,
           type:"mcq",
-          q:"You find that a book in your AI list doesn’t exist. The author is real and has written other books. What is the best next step?",
+          q:"You ask an AI tool for a list of books, and one of them doesn’t exist. The author is real and has written other books. What is the best next step?",
           options:[
             {t:"Look at the author’s real books, and choose one only if it fits", ok:true, why:"The author’s real books exist, and you can judge for yourself whether one fits."},
             {t:"Keep the title on the list, because the author probably plans to write it", why:"Nothing suggests that the author plans this book. The tool just put likely words together."},
@@ -1646,7 +1646,7 @@ ICA.addUnit({
           id:"t5u3-l5-x1",
           after:1,
           type:"sort",
-          q:"Automation bias shows up in two ways. Which one is it?",
+          q:"Automation bias shows up in two ways. Which one is each example?",
           buckets:["Accepted something wrong", "Missed something important"],
           items:[
             {t:"A driver follows the map into a street that is closed for repairs.", b:0, why:"The screen gave a wrong route, and the driver accepted it."},
@@ -1990,7 +1990,7 @@ ICA.addUnit({
           id:"t5u3-l6-x3",
           after:2,
           type:"mcq",
-          q:"In the *Nature Medicine* study, the software alone did very well, and people using it didn’t. What is the best explanation?",
+          q:"In a 2026 study, AI chatbots that got a whole medical story usually named a fitting condition. People using the same chatbots did much worse. What best explains this?",
           options:[
             {t:"The people were too old to use a chatbot on a computer", why:"The people in the study were adults of many ages, chosen to be similar to the UK population."},
             {t:"The tools gave worse answers on purpose to normal users", why:"Software doesn’t want to harm anyone. It received different information when people used it."},
@@ -1999,7 +1999,7 @@ ICA.addUnit({
               ok:true,
               why:"The software alone was given the complete story, but people in real conversations left things out."
             },
-            {t:"The people didn’t read the answers that the chatbots gave", why:"The lesson doesn’t say that people ignored the answers. The answers themselves mixed right and wrong ideas."}
+            {t:"The people didn’t read the answers that the chatbots gave", why:"Nothing shows that people ignored the answers. The answers themselves mixed right and wrong ideas."}
           ]
         },
         {
@@ -2098,7 +2098,7 @@ ICA.addUnit({
       id:"t5u3-q01",
       lesson:"t5u3-l1",
       level:1,
-      q:"What does **accountability** mean in this lesson?",
+      q:"When you use AI at work, what does **accountability** mean?",
       options:[
         {t:"A tool keeps a record of everything that it has written", why:"A record like this is called a log. It may help, but a log can’t answer to anyone for a mistake."},
         {t:"A named person or organization answers for the result", ok:true, why:"Someone has to answer for the result, whichever tool helped to make it."},
@@ -2158,7 +2158,7 @@ ICA.addUnit({
       options:[
         {
           t:"“Our chatbot is only a guide. The correct price is on the hotel’s breakfast page.”",
-          why:"The airline used a similar argument. The guest was right to trust the hotel’s own site."
+          why:"An airline tried a similar argument and lost. A guest is right to trust the company’s own site."
         },
         {
           t:"“The company that makes the chatbot has been told, and it will contact you soon.”",
@@ -2179,7 +2179,7 @@ ICA.addUnit({
       q:"A team adds this line to every email: “Written with AI. Please check all details yourself.” What is the main problem?",
       options:[
         {t:"It asks the reader to do a check that is the sender’s job", ok:true, why:"Readers often can’t check the details, because they don’t have the sender’s records."},
-        {t:"It tells readers about AI, which a team should always keep private", why:"It can be right to say that AI helped. Unit 4 looks at when to do it."},
+        {t:"It tells readers about AI, which a team should always keep private", why:"It can be right to say that AI helped. The problem here is asking the reader to do the check."},
         {t:"It is too short to protect the team against every complaint", why:"A longer line wouldn’t help, because the facts would still be unchecked."},
         {t:"It makes the emails sound less friendly than they did before", why:"The tone matters less than the fact that nobody checked the details."}
       ]
@@ -2254,7 +2254,7 @@ ICA.addUnit({
       level:3,
       q:"You ask an AI tool with web search how many people in your country own a bicycle. It gives a figure and a link. The linked page is a bicycle shop’s blog that names no source. Which conclusion is fair?",
       options:[
-        {t:"The figure is reliable, because the tool gave a real and working link", why:"A link that works isn’t enough. The Gouda number was on real websites too."},
+        {t:"The figure is reliable, because the tool gave a real and working link", why:"A link that works isn’t enough. False figures appear on real websites too."},
         {t:"The figure is invented, because blogs can’t be trusted", why:"The blog may have copied the figure from a good survey, so you can’t say yet that it’s invented."},
         {t:"The figure is fine for work, but not for a school report", why:"A false number causes trouble at work and at school."},
         {
@@ -2268,7 +2268,7 @@ ICA.addUnit({
       id:"t5u3-q13",
       lesson:"t5u3-l3",
       level:1,
-      q:"In the 2025 summer reading list, what made the invented books hard to notice?",
+      q:"In 2025, two US newspapers printed a summer reading list, made with AI, that had invented books in it. What made those books hard to notice?",
       options:[
         {t:"They were hidden on the last page", why:"The newspapers printed the list openly in a special section."},
         {t:"They had no descriptions or titles", why:"The books did have titles, and the titles sounded believable."},
@@ -2296,7 +2296,7 @@ ICA.addUnit({
       options:[
         {t:"Whether the page has a modern and clear design", why:"A page can look modern and still not support the claim."},
         {t:"Whether the AI tool gives the same link again", why:"If you get the same link twice, you still haven’t read the page."},
-        {t:"Whether the page says what the answer claims", ok:true, why:"You know that the page exists, but not yet whether it supports the claim. That’s question 3."},
+        {t:"Whether the page says what the answer claims", ok:true, why:"You know that the page exists, but not yet whether it supports the claim."},
         {t:"Whether other people have shared the same page", why:"People can share a page a lot, and you still don’t know what it says."}
       ]
     },
@@ -2328,7 +2328,7 @@ ICA.addUnit({
       id:"t5u3-q18",
       lesson:"t5u3-l3",
       level:3,
-      q:"A volunteer gives a charity’s manager a list of eight studies for a funding request. “I checked them,” he says. Two of them turn out to be invented. Based on this lesson, which statement is fairest?",
+      q:"A volunteer gives a charity’s manager a list of eight studies for a funding request. “I checked them,” he says. Two of them turn out to be invented. Which statement is fairest?",
       options:[
         {
           t:"The volunteer alone is responsible, because he said that he had checked them",
@@ -2423,7 +2423,7 @@ ICA.addUnit({
       id:"t5u3-q24",
       lesson:"t5u3-l4",
       level:3,
-      q:"In the 2025 study by Peters and Chin-Yee, asking tools to be accurate was linked with **more** claims that were too broad. What is a fair conclusion for daily work?",
+      q:"In a 2025 study of AI summaries of research, asking the tools to be accurate was linked with **more** claims that were too broad. What is a fair conclusion for daily work?",
       options:[
         {
           t:"Never ask an AI tool for accuracy, because it always makes things worse",
@@ -2453,7 +2453,7 @@ ICA.addUnit({
       id:"t5u3-q26",
       lesson:"t5u3-l5",
       level:1,
-      q:"In the three-minute check, what comes **before** you read the draft?",
+      q:"You have three minutes to check an AI draft. What should you do **before** you read it?",
       options:[
         {t:"Correcting the spelling and the punctuation", why:"You can’t correct a draft that you haven’t read, and spelling isn’t the main risk."},
         {t:"Writing one line about what you expect", ok:true, why:"When you’ve written down what you expect, you can compare it with the draft."},
@@ -2492,20 +2492,20 @@ ICA.addUnit({
       id:"t5u3-q29",
       lesson:"t5u3-l5",
       level:3,
-      q:"An experienced accountant says, “After 20 years, I see a wrong number at once. I don’t need a routine.” Which answer uses the evidence best?",
+      q:"An experienced accountant says, “After 20 years, I see a wrong number at once. I don’t need a routine.” Which reply uses research on trusting computer suggestions best?",
       options:[
         {
           t:"“Research proves that experienced people make more mistakes than new people do.”",
-          why:"In that study, experienced people made fewer mistakes than beginners, so this turns the result around."
+          why:"In research on this, experienced doctors made fewer mistakes than beginners, so this turns the result around."
         },
         {
           t:"“In one study, very experienced doctors also followed wrong suggestions. Let’s keep the routine short.”",
           ok:true,
           why:"The reply describes the finding fairly and suggests something that’s easy to do."
         },
-        {t:"“Then you can skip it. The routine is only for people who are new to the work.”", why:"In the study, experience helped, but it didn’t prevent the problem."},
+        {t:"“Then you can skip it. The routine is only for people who are new to the work.”", why:"In research on this, experience helped, but it didn’t prevent the problem."},
         {
-          t:"“That study was about doctors, so it can’t tell us anything about other jobs.”",
+          t:"“The study with doctors can’t tell us anything about other jobs.”",
           why:"It’s only one study, but researchers have studied this problem in other kinds of work too."
         }
       ]
@@ -2525,7 +2525,7 @@ ICA.addUnit({
         {
           t:"“That is when people stop checking carefully. Let’s keep checking the claims that cost most.”",
           ok:true,
-          why:"The radiologists also began to trust the system after its first right answers. Keep checking what matters most."
+          why:"In a study of radiologists, a system was right at first, and later many followed its wrong suggestions. Keep checking what matters most."
         }
       ]
     },
@@ -2606,7 +2606,7 @@ ICA.addUnit({
         {
           t:"How well does it do when real customers ask in their own words?",
           ok:true,
-          why:"In the 2026 study, the good test results disappeared when real people asked in their own words."
+          why:"In a 2026 study, the good test results disappeared when real people asked in their own words."
         }
       ]
     },

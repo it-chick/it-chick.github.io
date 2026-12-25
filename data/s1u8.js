@@ -610,7 +610,7 @@ ICA.addUnit({
      "id": "s1u8-l1-x1",
      "after": 0,
      "type": "mcq",
-     "q": "What are Days 11, 12 and 13 for?",
+     "q": "A two-week learning project ends with a check on Day 14. What are the quiet days just before it (Days 11, 12 and 13) for?",
      "options": [
       {
        "t": "They’re extra practice days, in case you’re behind",
@@ -635,7 +635,7 @@ ICA.addUnit({
      "id": "s1u8-l1-x2",
      "after": 2,
      "type": "sort",
-     "q": "Which of these are small enough for this project, and which are still big wishes?",
+     "q": "Someone wants to learn one small thing in two weeks. Which goals are small enough, and which are still big wishes?",
      "buckets": [
       "Small enough",
       "Still a big wish"
@@ -677,7 +677,7 @@ ICA.addUnit({
      "id": "s1u8-l1-x3",
      "after": 3,
      "type": "spot",
-     "q": "Here’s a goal: tap the parts that make it possible to **check** it.",
+     "q": "Someone writes a goal for a two-week learning project. Tap the parts that make it possible to **check** it.",
      "ask": "helps you check it",
      "parts": [
       {
@@ -715,7 +715,7 @@ ICA.addUnit({
      "id": "s1u8-l1-x4",
      "after": 4,
      "type": "order",
-     "q": "Put the steps of a starting record in order.",
+     "q": "Before you learn something, you record where you start. Put the steps in order.",
      "items": [
       {
        "t": "Write how many you think you’ll get right",
@@ -731,7 +731,7 @@ ICA.addUnit({
       },
       {
        "t": "Write the number, the date and one line about what happened",
-       "why": "You’ll open this note again on Day 14."
+       "why": "You’ll open this note again at the end, when you compare the results."
       }
      ]
     },
@@ -739,19 +739,19 @@ ICA.addUnit({
      "id": "s1u8-l1-x5",
      "after": 4,
      "type": "mcq",
-     "q": "Someone wants to learn 7 phrases in Vietnamese. The starting record says 0 of 7. What’s the best reading of that?",
+     "q": "Someone wants to learn 7 phrases in Vietnamese. Before studying, they test themselves and get 0 of 7. What’s the best reading of that?",
      "options": [
       {
        "t": "The goal is too hard and should be changed",
-       "why": "When something is new, it’s normal to get zero on Day 1. It doesn’t tell you anything about Day 14."
+       "why": "When something is new, it’s normal to start with zero. It doesn’t tell you anything about the result at the end."
       },
       {
        "t": "The test wasn’t fair, because they hadn’t studied",
-       "why": "The record is there to show what they knew before studying, so the test is fair."
+       "why": "The first test is there to show what they knew before studying, so it’s fair."
       },
       {
-       "t": "They should read the phrases a few times and record again today",
-       "why": "Then the record would already include some study, and nobody would know where they really started."
+       "t": "They should read the phrases a few times and take the test again today",
+       "why": "Then the result would already include some study, and nobody would know where they really started."
       },
       {
        "t": "It’s a clear start, and any later point will be new",
@@ -764,7 +764,7 @@ ICA.addUnit({
      "id": "s1u8-l1-x6",
      "after": 1,
      "type": "match",
-     "q": "Match each situation with the version of the project that fits it best.",
+     "q": "A two-week project is to learn 12 capital cities. Match each situation with the version that fits it best.",
      "pairs": [
       [
        "Most evenings are free, and there’s plenty of energy",
@@ -774,16 +774,16 @@ ICA.addUnit({
       [
        "A normal busy week, with some short breaks",
        "7 capitals",
-       "The medium size leaves room for the rest of a busy life."
+       "Seven is a medium number, and it leaves room for the rest of a busy life."
       ],
       [
        "A new baby, and very little sleep",
        "4 capitals, a few minutes at a time",
-       "Even the tiny size uses the same calendar."
+       "Even this tiny version is a real project, and it fits into the same two weeks."
       ],
       [
        "A week in which nothing fits at all",
-       "The starting record now, and Day 2 when life is calmer",
+       "A first test now, and the learning when life is calmer",
        "The project can wait for you, and you don’t lose anything."
       ]
      ]
@@ -1105,7 +1105,7 @@ ICA.addUnit({
      "id": "s1u8-l2-x2",
      "after": 1,
      "type": "match",
-     "q": "Match each sentence with its line in the plan.",
+     "q": "A learning plan has five lines. Match each sentence with its line.",
      "pairs": [
       [
        "“After I park the bus, I’ll open my notebook.”",
@@ -1138,7 +1138,7 @@ ICA.addUnit({
      "id": "s1u8-l2-x3",
      "after": 2,
      "type": "mcq",
-     "q": "Someone wants to **say** 12 sentences in Portuguese on Day 14. Which session fits best?",
+     "q": "Someone wants to **say** 12 sentences in Portuguese on a test in two weeks. Which practice session fits best?",
      "options": [
       {
        "t": "Read all 12 sentences silently, three times",
@@ -1151,7 +1151,7 @@ ICA.addUnit({
       {
        "t": "See the meaning, say the sentence, then hear it",
        "ok": true,
-       "why": "You do the same thing as on Day 14, and you get feedback right away."
+       "why": "You do the same thing as in the test, and you get feedback right away."
       },
       {
        "t": "Copy the 12 sentences neatly into a new notebook, in two colors",
@@ -1253,7 +1253,7 @@ ICA.addUnit({
      "id": "s1u8-l2-x7",
      "after": 5,
      "type": "mcq",
-     "q": "Which of these is the best hard-day version for a project about 8 dance steps?",
+     "q": "A project is to learn 8 dance steps. Which is the best small version for a hard day?",
      "options": [
       {
        "t": "Do one hard step, without the video",
@@ -1666,7 +1666,7 @@ ICA.addUnit({
       [
        "“I learned 12 new ones and kept 2.”",
        "Take 3 or 4 new ones each time",
-       "If you kept only 2, then 12 new ones were too many at once. Smaller pieces fit better on the small desk."
+       "If you kept only 2, then 12 new ones were too many at once. Smaller pieces fit better in working memory."
       ]
      ]
     },
@@ -1712,10 +1712,10 @@ ICA.addUnit({
      "id": "s1u8-l3-x5",
      "after": 4,
      "type": "sort",
-     "q": "A session was missed. Which ideas fit the course, and which don’t?",
+     "q": "A session was missed in a two-week learning project. Which ideas are good, and which aren’t?",
      "buckets": [
-      "Fits the course",
-      "Doesn’t fit"
+      "Good idea",
+      "Not a good idea"
      ],
      "items": [
       {
@@ -1729,9 +1729,9 @@ ICA.addUnit({
        "why": "This makes the evening too heavy, and there’s no gap between the sessions."
       },
       {
-       "t": "Begin the next session with a cold try, as always",
+       "t": "Begin the next session by trying without notes, as always",
        "b": 0,
-       "why": "The cold try shows what you still know after the longer break."
+       "why": "A try without notes shows what you still know after the longer break."
       },
       {
        "t": "Start again at Day 1 with a new project",
@@ -2054,11 +2054,11 @@ ICA.addUnit({
      "id": "s1u8-l4-x1",
      "after": 3,
      "type": "number",
-     "q": "From an earlier lesson: compare the check with the starting record. On Day 1, someone knew 3 of 15 words. On Day 14, they know 11 of 15. How many **more** words is that?",
+     "q": "On Day 1, before studying, someone knew 3 of 15 words. On Day 14, they know 11 of 15. How many **more** words is that?",
      "answer": 8,
      "tol": 0,
      "unit": "words",
-     "why": "11 − 3 = 8 words. You can work this out only because you have the starting record.",
+     "why": "11 − 3 = 8 words. You can work this out only because you know the result from Day 1.",
      "wrongs": [
       {
        "v": 11,
@@ -2148,7 +2148,7 @@ ICA.addUnit({
      "id": "s1u8-l4-x4",
      "after": 4,
      "type": "mcq",
-     "q": "Someone’s goal was 6 of 7 dance steps. Day 1: 1 of 7. Day 14: 4 of 7. Which reading is fairest?",
+     "q": "Someone’s goal was 6 of 7 dance steps. On Day 1, they did 1 of 7 right. On Day 14, they did 4 of 7. Which reading is fairest?",
      "options": [
       {
        "t": "The project failed, because 4 is less than 6",
@@ -2173,7 +2173,7 @@ ICA.addUnit({
      "id": "s1u8-l4-x5",
      "after": 4,
      "type": "spot",
-     "q": "Someone writes about Day 14. Tap the sentences that claim **more than the result can show**.",
+     "q": "Someone learned words for two weeks and writes about the final test. Tap the sentences that claim **more than the result can show**.",
      "ask": "claims too much",
      "parts": [
       {
@@ -2191,13 +2191,13 @@ ICA.addUnit({
       {
        "t": "On Day 1, I had 2 of 12.",
        "flag": false,
-       "why": "This is a fact from the starting record."
+       "why": "This is a fact from the test on Day 1."
       },
       " ",
       {
        "t": "I’ll never forget these words now.",
        "flag": true,
-       "why": "Day 14 came only four days after the last session, so nobody can promise this. You need to go back to words now and then."
+       "why": "The test came only a short time after the practice, so nobody can promise this. You need to go back to words now and then."
       },
       " ",
       {
@@ -2211,14 +2211,14 @@ ICA.addUnit({
      "id": "s1u8-l4-x6",
      "after": 1,
      "type": "mcq",
-     "q": "It’s Day 12. A song that you’re learning plays in a shop, and you sing two lines of it. What now?",
+     "q": "You’ve practiced a song. Now you’re leaving it alone for a few days before your test on Day 14. The song plays in a shop, and you sing two lines. What now?",
      "options": [
       {
        "t": "Start the two weeks again from the beginning",
        "why": "The song in the shop didn’t spoil anything. You’d lose a lot of work because of two lines."
       },
       {
-       "t": "Practice the rest at home, since the gap is gone anyway",
+       "t": "Practice the rest at home, since the quiet days are spoiled anyway",
        "why": "You haven’t sung the other lines, so they still have their quiet days."
       },
       {
@@ -2590,10 +2590,10 @@ ICA.addUnit({
      "id": "s1u8-l5-x2",
      "after": 3,
      "type": "sort",
-     "q": "Which of these are labels, and which are guide lines that you could use tomorrow?",
+     "q": "You’re writing a guide to your own learning. Which lines are only labels, and which say something that you could do tomorrow?",
      "buckets": [
       "A label",
-      "A guide line"
+      "Something to do"
      ],
      "items": [
       {
@@ -2632,7 +2632,7 @@ ICA.addUnit({
      "id": "s1u8-l5-x3",
      "after": 2,
      "type": "match",
-     "q": "Match each log note with the guide line that grows out of it.",
+     "q": "Match each note from a practice log with the rule that the learner can take from it.",
      "pairs": [
       [
        "“Day 5: phone rang three times, lost my place each time.”",
@@ -2685,7 +2685,7 @@ ICA.addUnit({
      "id": "s1u8-l5-x5",
      "after": 4,
      "type": "spot",
-     "q": "Read this guide. Tap the lines that you could **act on tomorrow**.",
+     "q": "Someone has written a guide for their own learning. Tap the lines that you could **act on tomorrow**.",
      "ask": "you could act on it",
      "parts": [
       {
@@ -2723,11 +2723,11 @@ ICA.addUnit({
      "id": "s1u8-l5-x6",
      "after": 8,
      "type": "mcq",
-     "q": "Your small thing went well. What gives it the best chance of staying for a year?",
+     "q": "You’ve learned one small thing, and your test went well. What gives it the best chance of staying for a year?",
      "options": [
       {
        "t": "Practice it once more tonight for two hours",
-       "why": "Tonight is too close to the check, so there’s no gap."
+       "why": "Tonight is too close to the test, so there’s no gap."
       },
       {
        "t": "Nothing, because it’s learned and can’t fade",
@@ -2738,7 +2738,7 @@ ICA.addUnit({
        "why": "The log only tells you how you practiced. You’d be reading about it, not doing it."
       },
       {
-       "t": "Use it when you can, and try it cold in a month",
+       "t": "Use it when you can, and try it without help in a month",
        "ok": true,
        "why": "When you use it and try it again later, you bring it back to mind."
       }
@@ -2854,7 +2854,7 @@ ICA.addUnit({
    "id": "s1u8-q02",
    "lesson": "s1u8-l1",
    "level": 1,
-   "q": "From Unit 1: what does it mean that working memory is “a very small desk”?",
+   "q": "What does it mean that working memory is “a very small desk”?",
    "options": [
     {
      "t": "You can hold only a few new things in mind at the same time",
@@ -2879,7 +2879,7 @@ ICA.addUnit({
    "id": "s1u8-q03",
    "lesson": "s1u8-l1",
    "level": 2,
-   "q": "Which goal can be checked on Day 14?",
+   "q": "Which goal can you check with a test in two weeks?",
    "options": [
     {
      "t": "Feel at home with the metro map of my new city",
@@ -2895,7 +2895,7 @@ ICA.addUnit({
      "why": "This goal has an action and a number, so you can check it."
     },
     {
-     "t": "Spend an hour with the metro map every second day until Day 14",
+     "t": "Spend an hour with the metro map every second day for two weeks",
      "why": "This goal counts how long you study, not what you can do."
     }
    ]
@@ -2954,7 +2954,7 @@ ICA.addUnit({
    "id": "s1u8-q06",
    "lesson": "s1u8-l1",
    "level": 3,
-   "q": "From Unit 7: you have five things that you’d like to learn, and little time. What does the course suggest?",
+   "q": "You have five things that you’d like to learn, and little time. What’s the best plan?",
    "options": [
     {
      "t": "Start all five, so that none of them feels forgotten",
@@ -2979,7 +2979,7 @@ ICA.addUnit({
    "id": "s1u8-q07",
    "lesson": "s1u8-l2",
    "level": 1,
-   "q": "Which line of the plan says how you’ll know what’s right?",
+   "q": "Which line of a learning plan says how you’ll know what’s right?",
    "options": [
     {
      "t": "Sessions",
@@ -3004,7 +3004,7 @@ ICA.addUnit({
    "id": "s1u8-q08",
    "lesson": "s1u8-l2",
    "level": 1,
-   "q": "From Unit 2: what is mixing?",
+   "q": "In studying, what is **mixing**?",
    "options": [
     {
      "t": "Studying while you listen to music or cook",
@@ -3029,7 +3029,7 @@ ICA.addUnit({
    "id": "s1u8-q09",
    "lesson": "s1u8-l2",
    "level": 2,
-   "q": "“When I sit down on the train home, I’ll name four of my plants.” Why is this a strong line?",
+   "q": "A learning plan says, “When I sit down on the train home, I’ll name four of my plants.” Why is this a strong line?",
    "options": [
     {
      "t": "It ties a small action to a moment that comes anyway",
@@ -3054,7 +3054,7 @@ ICA.addUnit({
    "id": "s1u8-q10",
    "lesson": "s1u8-l2",
    "level": 2,
-   "q": "From Unit 6: you’d like to learn how to work out percentages. What’s a good first step?",
+   "q": "You’d like to learn how to work out percentages. What’s a good first step?",
    "options": [
     {
      "t": "Do 30 problems at once, and look at the answers at the end",
@@ -3104,7 +3104,7 @@ ICA.addUnit({
    "id": "s1u8-q12",
    "lesson": "s1u8-l2",
    "level": 3,
-   "q": "From Unit 4: on Day 5, a night-shift nurse is too tired for the full session. What fits the course best?",
+   "q": "On Day 5 of a learning project, a night-shift nurse is too tired for the full session. What’s best?",
    "options": [
     {
      "t": "Do the full session anyway, to keep the plan perfect",
@@ -3154,7 +3154,7 @@ ICA.addUnit({
    "id": "s1u8-q14",
    "lesson": "s1u8-l3",
    "level": 1,
-   "q": "From Unit 5: what is an error log for?",
+   "q": "What is an error log for?",
    "options": [
     {
      "t": "Showing a teacher how hard you’ve worked",
@@ -3179,7 +3179,7 @@ ICA.addUnit({
    "id": "s1u8-q15",
    "lesson": "s1u8-l3",
    "level": 2,
-   "q": "From Unit 2: a flashcard says “Everything about bread”. What makes it a better card?",
+   "q": "A flashcard says “Everything about bread”. What makes it a better card?",
    "options": [
     {
      "t": "Writing smaller, so that more facts fit on it",
@@ -3204,7 +3204,7 @@ ICA.addUnit({
    "id": "s1u8-q16",
    "lesson": "s1u8-l3",
    "level": 2,
-   "q": "From Unit 4: you’ve been away from your course for a month. What’s a good way back?",
+   "q": "You’ve been away from your course for a month. What’s a good way back?",
    "options": [
     {
      "t": "Read it again from the first page to the last",
@@ -3254,7 +3254,7 @@ ICA.addUnit({
    "id": "s1u8-q18",
    "lesson": "s1u8-l3",
    "level": 3,
-   "q": "From Unit 5: a man has watched many hours of videos about cutting hair, and can explain each step. His first real haircut goes badly. What explains this best?",
+   "q": "A man has watched many hours of videos about cutting hair, and can explain each step. His first real haircut goes badly. What explains this best?",
    "options": [
     {
      "t": "Knowing about it and doing it are different",
@@ -3279,7 +3279,7 @@ ICA.addUnit({
    "id": "s1u8-q19",
    "lesson": "s1u8-l4",
    "level": 1,
-   "q": "Why does the project wait a few days before the check?",
+   "q": "Why wait a few days after your last practice before you test yourself?",
    "options": [
     {
      "t": "To see what stays when nothing is fresh",
@@ -3291,12 +3291,12 @@ ICA.addUnit({
      "why": "The test should show what’s true. It doesn’t have to be hard."
     },
     {
-     "t": "Because the brain is full after five sessions",
-     "why": "Memory doesn’t work like this, and nobody in this course said so."
+     "t": "Because the brain is full after a few sessions",
+     "why": "Memory doesn’t work like this."
     },
     {
      "t": "Because everybody needs a holiday from learning",
-     "why": "It’s nice to have a rest, but the project waits for another reason."
+     "why": "It’s nice to have a rest, but there’s another reason to wait."
     }
    ]
   },
@@ -3304,7 +3304,7 @@ ICA.addUnit({
    "id": "s1u8-q20",
    "lesson": "s1u8-l4",
    "level": 1,
-   "q": "From Unit 1: what is “fluency” in studying?",
+   "q": "When we talk about studying, what is “fluency”?",
    "options": [
     {
      "t": "Speaking a foreign language very well",
@@ -3354,7 +3354,7 @@ ICA.addUnit({
    "id": "s1u8-q22",
    "lesson": "s1u8-l4",
    "level": 2,
-   "q": "From Unit 7: you have an exam in three weeks, with old exam papers to practice. What’s a good use of them?",
+   "q": "You have an exam in three weeks, with old exam papers to practice. What’s a good use of them?",
    "options": [
     {
      "t": "Read the papers and the answers side by side, twice",
@@ -3404,7 +3404,7 @@ ICA.addUnit({
    "id": "s1u8-q24",
    "lesson": "s1u8-l4",
    "level": 3,
-   "q": "From Unit 2: a mechanic has to know 20 warning lights for a test in five weeks. She has two hours in all. What’s the wisest way to use them?",
+   "q": "A mechanic has to know 20 warning lights for a test in five weeks. She has two hours in all. What’s the wisest way to use them?",
    "options": [
     {
      "t": "Two hours in the first week, and then rest",
@@ -3454,7 +3454,7 @@ ICA.addUnit({
    "id": "s1u8-q26",
    "lesson": "s1u8-l5",
    "level": 1,
-   "q": "From Unit 1: what does research say about learning styles?",
+   "q": "What does research say about learning styles?",
    "options": [
     {
      "t": "People have no preferences when they learn",
@@ -3504,7 +3504,7 @@ ICA.addUnit({
    "id": "s1u8-q28",
    "lesson": "s1u8-l5",
    "level": 2,
-   "q": "From Unit 7: you’re learning to write letters in English, and use an AI chatbot. Which way makes sure that you’re the one who learns?",
+   "q": "You’re learning to write letters in English, and you use an AI chatbot. Which way makes sure that you’re the one who learns?",
    "options": [
     {
      "t": "Write a letter yourself, then ask what two things to improve",
@@ -3554,7 +3554,7 @@ ICA.addUnit({
    "id": "s1u8-q30",
    "lesson": "s1u8-l5",
    "level": 3,
-   "q": "From Unit 3: you’ve read a hard chapter about how vaccines work. Which notes will be most useful in a month?",
+   "q": "You’ve read a hard chapter about how vaccines work. Which notes will be most useful in a month?",
    "options": [
     {
      "t": "The whole chapter, copied out neatly and in full",

@@ -30,8 +30,8 @@ function apaAuthors(t, ex, second){ return {label:"Authors", t:t, why:"APA: surn
 function apaYear(y){ return {label:"Year", t:"(" + y + ").", why:"The year goes in parentheses after the authors, then a period.", bad:[{re:"^\\d{4}\\.?$", msg:"Put the year in parentheses: (" + y + ")."},{re:"^\\(\\d{4}\\)$", msg:"Add a period after the parenthesis: (" + y + ")."}]}; }
 function apaArtTitle(t){ return {label:"Article title", t:t, why:"Article titles use sentence case, aren’t in italics or quotation marks, and end with a period.", capMsg:"APA writes article titles in sentence case: a capital only for the first word, the first word after a colon, and names.", notItMsg:"Article titles aren’t in italics in APA (the journal name is).", bad:[{re:"^\"", msg:"APA doesn’t put article titles in quotation marks."}]}; }
 function apaJournal(j){ return {label:"Journal", t:"*" + j + "*,", why:"The journal name keeps its capitals, goes in italics, and is followed by a comma.", itMsg:"The journal name goes in italics.", capMsg:"Journal names keep the capitals the journal uses.", bad:[{re:"^[\"']+$", msg:"APA doesn’t put article titles in quotation marks."}]}; }
-function apaVol(v){ return {label:"Volume", t:"*" + v + "*", why:"The volume number is in italics, straight after the journal name.", itMsg:"In APA the volume number is in italics too (the issue number isn’t).", bad:[{re:"vol", f:"i", msg:"APA doesn’t write “vol.”: just the number, in italics."}]}; }
-function apaIss(n){ return {label:"Issue", t:"(" + n + "),", join:"", why:"The issue number goes in parentheses straight after the volume (no space), not in italics, then a comma.", notItMsg:"The issue number isn’t in italics, only the volume.", bad:[{re:"no\\.|issue", f:"i", msg:"APA doesn’t write “no.” or “issue”: just (" + n + ") right after the volume."}]}; }
+function apaVol(v){ return {label:"Volume", t:"*" + v + "*", why:"The volume number is in italics, right after the journal name.", itMsg:"In APA the volume number is in italics too (the issue number isn’t).", bad:[{re:"vol", f:"i", msg:"APA doesn’t write “vol.”: just the number, in italics."}]}; }
+function apaIss(n){ return {label:"Issue", t:"(" + n + "),", join:"", why:"The issue number goes in parentheses right after the volume (no space), not in italics, then a comma.", notItMsg:"The issue number isn’t in italics, only the volume.", bad:[{re:"no\\.|issue", f:"i", msg:"APA doesn’t write “no.” or “issue”: just (" + n + ") right after the volume."}]}; }
 function apaPages(p){ return {label:"Pages", t:p + ".", why:"The page range with an en dash, no “pp.”, then a period.", bad:[{re:"pp?\\.", msg:"APA journal references don’t put “p.” or “pp.” before the page range."}]}; }
 // the DOI itself can be in any case (DOIs ignore case), but https://doi.org/ is written in small letters
 function doiLink(d, end){ var esc = function(x){ return x.replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&").replace(/[a-z]/gi, function(c){ return "[" + c.toLowerCase() + c.toUpperCase() + "]"; }); };
@@ -50,7 +50,7 @@ var GARDEN_APA = apaArticle({auth:"Okafor, N., & Herrera, T.", ex:"Okafor, N.", 
 var SHADE_APA = apaArticle({auth:"Herrera, T., & Okafor, N.", ex:"Herrera, T.", second:"Okafor", year:2022, title:"Shade trees and walking: A survey of older residents.", journal:"Urban Green Space Review", vol:11, iss:1, pages:"5–19", doi:"10.5555/ugsr.2022.0102"});
 
 /* ----- MLA parts ----- */
-function mlaTitleQ(t, why, chicago){ return {label:"Title", t:"\"" + t + "\"", why:why || "Titles of articles and web pages go in quotation marks, in title case, with the period inside the closing quotation mark.", capMsg:(chicago ? "Chicago uses headline-style capitals" : "MLA uses title case") + ": capitalize the main words, but not short words like a, and, at, from, of, the and to (unless they come first or straight after a colon).", notItMsg:"Titles of articles and pages go in quotation marks, not italics.", bad:[{re:"\"\\.?$", msg:"Put the period inside the quotation marks: …Cities.” "}, {re:"^'", msg:"Use double quotation marks (“…”) around the title."}, {re:"^[^\"]", msg:"Put the title in quotation marks."}]}; }
+function mlaTitleQ(t, why, chicago){ return {label:"Title", t:"\"" + t + "\"", why:why || "Titles of articles and web pages go in quotation marks, in title case, with the period inside the closing quotation mark.", capMsg:(chicago ? "Chicago uses headline-style capitals" : "MLA uses title case") + ": capitalize the main words, but not short words like a, and, at, from, of, the and to (unless they come first or right after a colon).", notItMsg:"Titles of articles and pages go in quotation marks, not italics.", bad:[{re:"\"\\.?$", msg:"Put the period inside the quotation marks: …Cities.” "}, {re:"^'", msg:"Use double quotation marks (“…”) around the title."}, {re:"^[^\"]", msg:"Put the title in quotation marks."}]}; }
 var GARDEN_MLA = [
   {label:"Authors", t:"Okafor, Ngozi, and Tomás Herrera.", why:"MLA: the first author surname first (Okafor, Ngozi), then “, and” and the second author in normal order.", bad:[{re:"&", msg:"MLA writes “and”, not “&”."},{re:"Herrera, Tom", msg:"Only the first author is reversed; the second is written first name first: Tomás Herrera."},{re:"N\\.", msg:"MLA uses full first names as they appear in the source, not initials."}]},
   mlaTitleQ("Community Gardens and Neighborhood Trust: Evidence from Three Cities."),
@@ -136,7 +136,7 @@ window.CLAB = [
  explain:"Group authors are spelled out in full. APA leaves out the site name when it would just repeat the author, and only adds a retrieval date for pages meant to change (like a live dashboard)."},
 
 {id:"cl-apa-report", group:"apa", title:"Report with a number", lesson:"t4u4-l2", style:"APA 7",
- task:"Cite this report in APA. The report number goes in parentheses straight after the title.",
+ task:"Cite this report in APA. The report number goes in parentheses right after the title.",
  source:HEAT,
  fields:[{label:"Reference list entry", tail:APA_END, bad:APA_BAD, segs:[
    {label:"Author", t:"Regional Health Observatory.", why:"The organization is the author."},
@@ -161,7 +161,7 @@ window.CLAB = [
    {label:"Page", t:"p. 52)", alt:["p. 52)."], why:"A direct quotation needs the page: “p. 52”.", bad:[{re:"pg|page", f:"i", msg:"APA writes “p.” for one page: p. 52."},{re:"^52\\)", msg:"Put “p.” before the page number."}]}]},
   {label:"2. Narrative citation (authors named in your sentence)", segs:[
    {label:"Authors", t:"Okafor and Herrera", why:"In the running text, write “and”, not “&”.", bad:[{re:"&", msg:"In a narrative citation the names are part of your sentence, so write “and”."},{re:"^\\(", msg:"In a narrative citation the names aren’t in parentheses; only the year is."}]},
-   {label:"Year", t:"(2023)", why:"The year in parentheses straight after the names.", bad:[{re:"p\\.", msg:"No page number is needed when you paraphrase (APA encourages it but doesn’t require it)."}]}]}],
+   {label:"Year", t:"(2023)", why:"The year in parentheses right after the names.", bad:[{re:"p\\.", msg:"No page number is needed when you paraphrase (APA encourages it but doesn’t require it)."}]}]}],
  also:[["(Okafor & Herrera, 2023, p. 52)", "Okafor and Herrera (2023)"]],
  traps:[{a:["(Okafor and Herrera, 2023, p. 52)", "Okafor and Herrera (2023)"], expect:"“&”"},
         {a:["(Okafor & Herrera, 2023)", "Okafor and Herrera (2023)"], expect:"page"},
@@ -254,7 +254,7 @@ window.CLAB = [
         {a:["Raman, Priya. *Salt and stone: A short history of coastal trade*. 2nd ed., Harbour Light Press, 2021."], expect:"title case"},
         {a:["Raman, Priya. *Salt and Stone: A Short History of Coastal Trade*. Harbour Light Press, 2021."], expect:"Edition"}],
  hints:["Pattern: Surname, First name. *Title in Title Case*. 2nd ed., Publisher, Year."],
- explain:"In MLA the year comes near the end. In literature and the humanities, who wrote what usually matters more than how recent it is, so the author and title lead."},
+ explain:"In MLA the year comes near the end. In literature and the humanities, who wrote what usually matters more than how recent it is, so the author and title come first."},
 
 {id:"cl-mla-web", group:"mla", title:"Web page by an organization", lesson:"t4u4-l3", style:"MLA 9",
  task:"Write the MLA works-cited entry for this page. When an organization is both the author and the publisher, MLA starts with the title instead of repeating the name. Here the website’s name is the organization, so it appears once, as the container.",
@@ -328,7 +328,7 @@ window.CLAB = [
         {a:["Raman, Priya. *Salt and stone: A short history of coastal trade*. 2nd ed. Harbour Light Press, 2021."], expect:"headline-style"},
         {a:["Raman, Priya. Salt and Stone: A Short History of Coastal Trade. 2nd ed. Harbour Light Press, 2021."], expect:"italics"}],
  hints:["Pattern: Surname, First name. *Title*. 2nd ed. Publisher, Year."],
- explain:"Chicago’s bibliography looks a lot like MLA’s, but the small punctuation differs (here: “2nd ed.” ends with a period). Chicago’s 18th edition (2024) made the place of publication optional, so modern entries usually leave it out."},
+ explain:"Chicago’s bibliography looks a lot like MLA’s, but some punctuation marks differ (here: “2nd ed.” ends with a period). Chicago’s 18th edition (2024) made the place of publication optional, so modern entries usually leave it out."},
 
 {id:"cl-chi-note", group:"chicago", title:"Footnote: journal article", lesson:"t4u4-l3", style:"Chicago 18 (notes and bibliography)",
  task:"Write the first full footnote for a quotation from **page 52** of this article (type just the note, without the note number). Notes use commas between parts and names in normal order.",
@@ -355,10 +355,10 @@ window.CLAB = [
  source:GARDEN,
  fields:[{label:"Reference list entry", segs:[
    {label:"Authors", t:"Okafor, Ngozi, and Tomás Herrera.", why:"First author reversed, “, and”, second author in normal order, period.", bad:[{re:"&", msg:"Chicago writes “and”."},{re:"N\\.", msg:"Use the first names as the article gives them."}]},
-   {label:"Year", t:"2023.", why:"In author-date, the year comes straight after the authors, without parentheses, then a period.", bad:[{re:"\\(", msg:"No parentheses around the year in a Chicago author-date reference list."}]},
+   {label:"Year", t:"2023.", why:"In author-date, the year comes right after the authors, without parentheses, then a period.", bad:[{re:"\\(", msg:"No parentheses around the year in a Chicago author-date reference list."}]},
    mlaTitleQ("Community Gardens and Neighborhood Trust: Evidence from Three Cities.", "The title in quotation marks and headline-style capitals, period inside the closing mark.", true),
    {label:"Journal", t:"*Urban Green Space Review*", why:"The journal in italics, no comma.", itMsg:"The journal name goes in italics."},
-   {label:"Volume", t:"12", why:"The volume number, straight after the journal (no comma).", bad:[{re:"^,$", msg:"No comma between the journal and the volume number in Chicago."},{re:"vol", f:"i", msg:"Chicago doesn’t write “vol.” here: just the number after the journal."}]},
+   {label:"Volume", t:"12", why:"The volume number, right after the journal (no comma).", bad:[{re:"^,$", msg:"No comma between the journal and the volume number in Chicago."},{re:"vol", f:"i", msg:"Chicago doesn’t write “vol.” here: just the number after the journal."}]},
    {label:"Issue", t:"(3):", why:"The issue in parentheses after a space, then a colon.", bad:[{re:"no\\.", msg:"When there’s no month or season, a Chicago author-date reference puts the issue in parentheses after the volume: 12 (3): 45–67."}]},
    {label:"Pages", t:"45–67.", why:"The page range, then a period."},
    doiLink("10.5555/ugsr.2023.0345", ".")]}],
@@ -395,7 +395,7 @@ window.CLAB = [
 /* ================= General ================= */
 {id:"cl-doi", group:"general", title:"DOIs as links", lesson:"t4u4-l1", style:"Any style",
  task:"A **DOI** (digital object identifier) is a permanent ID for an article. APA 7, MLA 9 and Chicago 18 all prefer writing it as a link starting **https://doi.org/**. Rewrite each one in that form.",
- source:{kind:"DOIs found in the wild", rows:[["On an old PDF","doi:10.5555/ugsr.2023.0345"],["In an old reference list","http://dx.doi.org/10.5555/rhj.2019.112"]]},
+ source:{kind:"DOIs as you may find them", rows:[["On an old PDF","doi:10.5555/ugsr.2023.0345"],["In an old reference list","http://dx.doi.org/10.5555/rhj.2019.112"]]},
  fields:[
   {label:"1. doi:10.5555/ugsr.2023.0345", tail:DOI_END, segs:[doiLink("10.5555/ugsr.2023.0345")]},
   {label:"2. http://dx.doi.org/10.5555/rhj.2019.112", tail:DOI_END, segs:[doiLink("10.5555/rhj.2019.112")]}],
@@ -415,7 +415,7 @@ window.CLAB = [
         {a:["Okafor, N., & Herrera, T. (2023). Community gardens and neighborhood trust: Evidence from three cities. *Urban Green Space Review*, *12*, 45–67. https://doi.org/10.5555/ugsr.2023.0345"], expect:"Issue"},
         {a:["Okafor, N., & Herrera, T. (2023). Community gardens and neighborhood trust: Evidence from three cities. *Urban Green Space Review*, *12*(3), 45–67."], expect:"DOI"}],
  hints:["Check each part against the card: names, capitals, italics, the missing issue number and the missing DOI.", "Generators often copy the web page’s capitals and drop details they couldn’t find."],
- explain:"Citation generators and reference managers save hours, but they copy whatever the web page’s data says: capitals, missing issues and missing DOIs included. Always compare the output with the source."},
+ explain:"Citation generators and reference managers save hours, but they copy whatever the web page’s data says, including wrong capitals, missing issue numbers and missing DOIs. Always compare the output with the source."},
 
 {id:"cl-data", group:"general", title:"Cite a dataset", lesson:"t3u10-l8", style:"DataCite and APA 7",
  task:"You analyzed **version 2.1** of this dataset. Cite it twice: (1) in DataCite’s suggested format, Creator (Year): Title. Version. Publisher. (dataset). DOI link, and (2) as an APA reference-list entry. Put italics between *asterisks* (or select the words and tap **I**).",
@@ -432,7 +432,7 @@ window.CLAB = [
   {label:"2. APA reference list entry", tail:APA_END, bad:APA_BAD, segs:[
    apaAuthors("Haddad, L., & Mensah, K.", "Haddad, L.", "Mensah"),
    (function(y){ y.bad = [{re:"2026", msg:"Use the year of the version you analyzed (2.1, published 2025), not the year of the latest version."}].concat(y.bad); return y; })(apaYear(2025)),
-   {label:"Title", t:"*Daily river levels at four town bridges*", why:"A dataset’s title is in italics and sentence case, like a book’s.", itMsg:"The dataset’s title goes in italics in APA.", capMsg:"APA writes the title in sentence case: “Daily river levels at four town bridges”.", bad:[{re:"\\.$", msg:"No period after the title: the version comes straight after it, (Version 2.1)."}]},
+   {label:"Title", t:"*Daily river levels at four town bridges*", why:"A dataset’s title is in italics and sentence case, like a book’s.", itMsg:"The dataset’s title goes in italics in APA.", capMsg:"APA writes the title in sentence case: “Daily river levels at four town bridges”.", bad:[{re:"\\.$", msg:"No period after the title: the version comes right after it, (Version 2.1)."}]},
    {label:"Version", t:"(Version 2.1)", why:"The version in parentheses right after the title, not in italics.", notItMsg:"The version isn’t in italics.", bad:[{re:"^\\.$", msg:"No period between the title and the version: …bridges* (Version 2.1)."},{re:"3\\.0", msg:"Cite the version you analyzed, 2.1, not the latest one."},{re:"V\\.|Ver\\.", msg:"APA spells it out: (Version 2.1)."},{re:"^Version", msg:"APA puts the version in parentheses: (Version 2.1)."}]},
    {label:"Description", t:"[Data set].", why:"APA’s description for data, in square brackets, then a period: [Data set].", notItMsg:"The description isn’t in italics.", bad:[{re:"^\\.$", msg:"No period between the version and the description: (Version 2.1) [Data set]."},{re:"\\(data", f:"i", msg:"APA writes the description in square brackets: [Data set]. (dataset) is DataCite’s form."},{re:"Dataset", f:"i", msg:"APA writes it as two words: [Data set]."}]},
    {label:"Publisher", t:"Zenodo.", why:"Then the publisher (the repository) and a period."},

@@ -1381,8 +1381,8 @@ ICA.addUnit({
      {t:"“After / the workshop, most participants felt more / confident.”", why:"“More confident” belongs together, so don’t pause between “more” and “confident”."},
      {t:"“After the workshop most participants felt / more / confident.”", why:"The pauses come in the wrong places and break the final phrase apart."}
    ]},
-   {id:"e1u4-q35", lesson:"e1u4-l4", level:3, q:"Kenji says “thin” with a sound close to “t”, as many speakers of established varieties do. His tutor says he must fix this before presenting. What does the research in this lesson suggest?", options:[
-     {t:"“Th” is non-core for Jenkins; other features are a better priority", ok:true, why:"Jenkins found that people who replace “th” are usually understood, and communication rarely broke down because of it. Many varieties use t/d or f/v."},
+   {id:"e1u4-q35", lesson:"e1u4-l4", level:3, q:"Kenji says “thin” with a sound close to “t”, as many speakers of established varieties do. His tutor says he must fix this before presenting. What does research suggest?", options:[
+     {t:"“Th” isn’t a core sound for being understood. Other features matter more", ok:true, why:"The linguist Jennifer Jenkins found that people who replace “th” are usually understood, and communication rarely broke down because of it. Many varieties use t/d or f/v."},
      {t:"He cannot be understood until he masters “th”", why:"Listeners generally understand the common substitutes for “th”."},
      {t:"He should stop presenting in English", why:"Kenji’s accent is no reason to stop presenting in English."},
      {t:"Only American speakers pronounce “th” correctly, so he should copy them", why:"Many varieties pronounce “th” differently, and no single variety is the correct one."}

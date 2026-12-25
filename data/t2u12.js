@@ -284,7 +284,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       ["Ten cooks change one shopping list together", "The same data on many devices needs a server", "The cooks can use a shared document, which already works on many devices."]
      ]},
     {id:"t2u12-l1-x5", type:"mcq", after:5, 
-     q:"You ask, “What happened the last time a tool came back late?” Suppose the answer is: “I rang the bell, and I got it back.” What does the app need?", 
+     q:"You ask a friend who lends tools, “What happened the last time one came back late?” They say, “I rang the borrower’s doorbell, and I got it back.” What does an app for them need?", 
      options:[
       {t:"A message that is sent to the borrower every morning until it’s answered", why:"The borrower brought the tool back after one ring at the door. Nobody asked for messages."},
       {t:"A list of rules and a fine for people who are late", why:"The person didn’t say anything about rules or fines."},
@@ -447,7 +447,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {id:"t2u12-l2-x1", type:"mcq", after:1, q:"Which is the best version 1 of a recipe box, if you need to find one recipe quickly?", 
      options:[
       {t:"Add a recipe, see the titles of all recipes, and open one of them", ok:true, why:"This version looks plain, but you can already do the whole job with it from start to finish."},
-      {t:"A beautiful start page with photos, and recipes that come next month", why:"The page looks finished, but you can’t find a recipe with it. It’s like the bicycle with one wheel."},
+      {t:"A beautiful start page with photos, and recipes that come next month", why:"The page looks finished, but you can’t find a recipe with it. It’s like a bicycle with only one wheel, which you can’t ride yet."},
       {t:"Recipes, a shopping list, a meal plan and nutrition facts for the family", why:"You’d be building four apps at once, and you’d wait a long time before you could use the first one."},
       {t:"A survey that asks your friends which recipes they would like to see", why:"You may learn something from a survey, but it doesn’t help you find the soup recipe."}
      ]},
@@ -461,14 +461,14 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {t:"A list of your friends’ habits", b:1, why:"You’d need accounts and other people’s data for this, and it doesn’t tell you if you did your stretches."},
       {t:"Ten color themes", b:1, why:"One design that’s easy to read is enough for this job."}
      ]},
-    {id:"t2u12-l2-x3", type:"mcq", after:3, q:"Why does our example app not store phone numbers?", 
+    {id:"t2u12-l2-x3", type:"mcq", after:3, q:"An app keeps a list of who has borrowed your tools. Why is it better not to store their phone numbers?", 
      options:[
       {t:"Text like a phone number can’t be saved by an app in a browser", why:"An app can save a phone number like any other text, so there must be another reason."},
       {t:"Phone numbers would make the app too slow on most older phones", why:"Phone numbers are tiny, so they wouldn’t slow the app down."},
       {t:"You don’t need them, and other people could see them", ok:true, why:"The app does its job without phone numbers. If you don’t collect them, nobody can steal or see them."},
       {t:"It is against the law in every country to write down a phone number", why:"You’re allowed to write down a phone number. But many countries have rules about personal data, so collect only what you need."}
      ]},
-    {id:"t2u12-l2-x4", type:"match", after:5, q:"Match each weak “done” sentence with a version that someone could check.", 
+    {id:"t2u12-l2-x4", type:"match", after:5, q:"A “done” sentence says when an app is finished. Match each weak one with a version that someone could check.", 
      pairs:[
       ["It’s easy to use", "A first-time user adds a run without asking for help", "You can watch someone try this and then say yes or no."],
       ["It’s fast", "The list is on the screen before you can count to two", "Counting to two gives you a clear limit that you can test."],
@@ -691,7 +691,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {t:"Write the real words in the fields, such as “Bird” and “Place”", ok:true, why:"When you write the real words, you see at once if something is missing or unclear."},
       {t:"Draw the whole sketch again on a computer, so that it looks more serious", why:"A neater sketch has the same problem. Nobody can tell what the fields are for."}
      ]},
-    {id:"t2u12-l3-x2", type:"order", after:2, q:"Put the path for returning a tool in order.", 
+    {id:"t2u12-l3-x2", type:"order", after:2, q:"How does returning a late tool work with a tool library app? Put the steps in order.", 
      items:[
       {t:"Someone brings the ladder back", why:"The path starts with something that happens in real life."},
       {t:"You open the app", why:"Now that the ladder is back, you need the app to write it down."},
@@ -706,7 +706,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       ["A problem", "Please type the minutes as a number, such as 25", "The message tells the person what to type and gives an example."],
       ["Success", "Saved: Spanish, 25 minutes", "The person can see that the tap worked and what was saved."]
      ]},
-    {id:"t2u12-l3-x4", type:"mcq", after:3, q:"Late tools are red **and** have the word “Overdue”. Why both?", 
+    {id:"t2u12-l3-x4", type:"mcq", after:3, q:"In a tool library app, late tools are red **and** have the word “Overdue”. Why both?", 
      options:[
       {t:"Some people can’t see the difference between red and green or other colors", ok:true, why:"Everyone can read the word, and people who use a screen reader can hear it."},
       {t:"The browser can only show red when a word stands next to it", why:"CSS can color anything, with or without a word next to it. Think about the people who use the app."},
@@ -1115,7 +1115,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {h:"Key terms", body:[{terms:["event", "app-submit-event", "dom", "app-redraw"]}]}
    ], 
    try:[
-    {id:"t2u12-l5-x1", type:"order", after:1, q:"Someone taps “Add tool”. Put the steps in order.", 
+    {id:"t2u12-l5-x1", type:"order", after:1, q:"In a tool list app, someone taps “Add tool”. Put what the code does in order.", 
      items:[
       {t:"`addTool` reads the text in the field", why:"The code first needs to know what the person typed."},
       {t:"A new object goes into `tools`", why:"The code changes the data first and the page later."},
@@ -1145,7 +1145,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {t:"update();", flag:false, why:"This line draws the whole list again."},
       "\n}"
      ]},
-    {id:"t2u12-l5-x4", type:"mcq", after:5, q:"You type “Saw” and press Enter. The page blinks, and the list is empty again. What is missing?", 
+    {id:"t2u12-l5-x4", type:"mcq", after:5, q:"In your tool app, you type “Saw” in the form and press Enter. The page blinks, and the list is empty again. What is missing?", 
      options:[
       {t:"`addForm.reset()`, because the form still has the old text in it", why:"If only this line were missing, “Saw” would stay in the field, and the list would be fine."},
       {t:"`event.preventDefault()`, because the browser has loaded the page again", ok:true, why:"Without this line, the browser sends the form and loads the page again, so the list starts empty."},
@@ -1347,40 +1347,40 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      pairs:[
       ["`JSON.stringify([1, 2])`", "The text `[1,2]`", "`JSON.stringify` turns the list into text."],
       ["`JSON.parse(\"[1,2]\")`", "A list with two numbers", "`JSON.parse` turns the text back into a list."],
-      ["`localStorage.getItem(\"nothing-here\")`", "`null`", "There’s no box with this name, so you get `null`."],
+      ["`localStorage.getItem(\"nothing-here\")`", "`null`", "Nothing is saved under this key, so you get `null`."],
       ["`null || \"[]\"`", "The text `[]`", "`null` counts as false, so JavaScript gives you the part after `||`."]
      ]},
     {id:"t2u12-l6-x2", type:"mcq", after:1, 
-     q:"You have two apps at `your-username.github.io/recipes/` and `your-username.github.io/runs/`. Both use the key `\"list\"`. What happens?", 
+     q:"You have two apps at `your-username.github.io/recipes/` and `your-username.github.io/runs/`. Both use the key `\"list\"` in `localStorage`. What happens?", 
      options:[
-      {t:"Nothing bad, because the two apps are in two different folders", why:"The drawer belongs to the whole address `your-username.github.io`, so different folders don’t help."},
+      {t:"Nothing bad, because the two apps are in two different folders", why:"The browser’s storage belongs to the whole address `your-username.github.io`, so different folders don’t help."},
       {t:"The browser asks which of the two lists should be shown", why:"The browser doesn’t ask. It writes the new text over the old one."},
-      {t:"Each app writes its own list over the list of the other app", ok:true, why:"The two apps share one drawer, and with the same key they also share one box. Use the keys `\"recipes\"` and `\"runs\"`."},
+      {t:"Each app writes its own list over the list of the other app", ok:true, why:"The two apps share one storage, and with the same key they also share one entry. Use the keys `\"recipes\"` and `\"runs\"`."},
       {t:"GitHub refuses to publish the second app with the same key", why:"GitHub doesn’t check your keys. The lists are saved in the visitor’s browser."}
      ]},
-    {id:"t2u12-l6-x3", type:"order", after:4, q:"The page of the tool library opens on Tuesday. Put the steps in order.", 
+    {id:"t2u12-l6-x3", type:"order", after:4, q:"A tool list app that saved its list last week is opened again. Put the steps in order.", 
      items:[
-      {t:"`getItem` reads the text in the drawer", why:"The app can’t do anything until it has the saved text."},
+      {t:"`getItem` reads the saved text in `localStorage`", why:"The app can’t do anything until it has the saved text."},
       {t:"`JSON.parse` turns the text into a list", why:"After this step, the app has an array of objects again."},
-      {t:"The list goes into `tools`", why:"The line `tools = load();` does this, so the rest of the code can use the list."},
+      {t:"The list goes into `tools`", why:"The list is now in the variable `tools`, so the rest of the code can use it."},
       {t:"`showList` and `showChoices` draw the page", why:"Both functions draw what is in `tools`, so they have to come last."}
      ]},
-    {id:"t2u12-l6-x4", type:"mcq", after:5, q:"The drawer is full. What does the person see after “Add tool”, with our code?", 
+    {id:"t2u12-l6-x4", type:"mcq", after:5, q:"A tool app adds a tool to its list and then saves it inside `try` and `catch`. Storage is full. The app checks if saving worked. What does the person see after “Add tool”?", 
      options:[
-      {t:"The tool in the list, and a message that it couldn’t be saved", ok:true, why:"`setItem` stops with an error, and `catch` returns `false`. Then `update` tells the person and suggests a backup."},
-      {t:"A blank page, because an error always stops the whole app", why:"Our code handles this error with `catch`, so the app goes on."},
-      {t:"“Added Saw.” and nothing else, because the error is hidden from everyone", why:"The person would believe that the tool was saved, and that would be the worst case. Our `update` looks at the answer of `save`."},
+      {t:"The tool in the list, and a message that it couldn’t be saved", ok:true, why:"`setItem` stops with an error, and `catch` returns `false`. Then the app tells the person that the tool isn’t saved."},
+      {t:"A blank page, because an error always stops the whole app", why:"The code handles this error with `catch`, so the app goes on."},
+      {t:"“Added Saw.” and nothing else, because the error is hidden from everyone", why:"The person would believe that the tool was saved, and that would be the worst case. The app checks whether saving worked, so it can warn them."},
       {t:"The list without the new tool, because adding is undone after an error", why:"The tool is already in `tools`, and it stays there. Only the saving failed."}
      ]},
-    {id:"t2u12-l6-x5", type:"sort", after:8, q:"Is the list still there?", 
+    {id:"t2u12-l6-x5", type:"sort", after:8, q:"An app saves a list in `localStorage` in your browser. After each of these, is the list still there?", 
      buckets:["Still there", "Gone or not there"], 
      items:[
       {t:"You restart the phone", b:0, why:"The phone stores the text on the device, so a restart doesn’t delete it."},
-      {t:"You open the app in another browser on the same laptop", b:1, why:"Each browser has its own cabinet, so the other one doesn’t know your list."},
-      {t:"You publish a new version of `style.css`", b:0, why:"A new version changes the files of the app, but not the data in the drawer."},
-      {t:"You delete all browser data", b:1, why:"When you delete all browser data, you empty the drawers too."},
-      {t:"You close the tab and come back in an hour", b:0, why:"The drawer keeps your list when you close a normal tab."},
-      {t:"You made the list in a private tab and closed it", b:1, why:"The browser throws away the drawer of a private tab when you close it."}
+      {t:"You open the app in another browser on the same laptop", b:1, why:"Each browser keeps its own storage, so the other one doesn’t know your list."},
+      {t:"You publish a new version of `style.css`", b:0, why:"A new version changes the files of the app, but not the saved data."},
+      {t:"You delete all browser data", b:1, why:"When you delete all browser data, you delete the saved list too."},
+      {t:"You close the tab and come back in an hour", b:0, why:"`localStorage` keeps your list when you close a normal tab."},
+      {t:"You made the list in a private tab and closed it", b:1, why:"The browser throws away a private tab’s storage when you close it."}
      ]},
     {id:"t2u12-l6-x6", type:"spot", after:4, q:"Someone wrote this function to save a list of runs. Tap the part that is wrong.", ask:"is wrong", mono:true, 
      parts:[
@@ -1588,12 +1588,12 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       ["NaN", "Please type the minutes as a number, such as 25.", "The example shows the person how to type the minutes."],
       ["File error", "This isn’t a recipe backup. Your recipes haven’t changed.", "The new message also says that no recipes were lost."]
      ]},
-    {id:"t2u12-l7-x3", type:"mcq", after:3, q:"What does `checkName(\"SAW\", tools)` return if “Saw” is in the list?", 
+    {id:"t2u12-l7-x3", type:"mcq", after:3, q:"`checkName` compares names in small letters. It returns a message about a problem, or `\"\"` if the name is fine. What does `checkName(\"SAW\", tools)` return if “Saw” is in the list?", 
      options:[
       {t:"`true`, because the name was found in the list", why:"`checkName` doesn’t give `true` or `false`. It returns a message or empty text."},
       {t:"`\"\"`, because capital letters make it a different name", why:"The function changes both names to small letters first, so they’re the same."},
       {t:"A message which says that “Saw” is already in the list", ok:true, why:"In small letters, both names are “saw”. The function finds the name in the list and returns the message."},
-      {t:"`null`, because there is a problem with this name", why:"`readList` can give `null`, but `checkName` never does."}
+      {t:"`null`, because there is a problem with this name", why:"`null` isn’t used here. `checkName` returns either a message or empty text."}
      ]},
     {id:"t2u12-l7-x4", type:"sort", after:5, q:"Someone opens these files as a tool library backup. What does `readList` give?", 
      buckets:["A list", "`null`"], 
@@ -1604,7 +1604,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {t:"`[{\"song\":\"Blue\"}]`", b:1, why:"This is a list, but the item in it isn’t a tool, so `every` gives `false`."},
       {t:"`{\"name\":\"Saw\"}`", b:1, why:"The file has one object in it, but no list around it."}
      ]},
-    {id:"t2u12-l7-x5", type:"order", after:6, q:"You open a backup file. Put the steps in order.", 
+    {id:"t2u12-l7-x5", type:"order", after:6, q:"In an app, you open a backup file to get your list back. Put the steps in order.", 
      items:[
       {t:"You choose a file", why:"When you choose a file, the `change` event of the field starts the code."},
       {t:"The app reads the text in the file", why:"The code waits at `await file.text()` until the whole file has been read."},
@@ -1809,43 +1809,43 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {t:"The files of the app couldn’t be loaded without a connection", ok:true, why:"The list was on the phone, but without `index.html` and `app.js`, nothing could read the drawer and show it."},
       {t:"The browser hides all saved data while it is offline", why:"A browser can read saved data offline, as long as the page itself opens."}
      ]},
-    {id:"t2u12-l8-x2", type:"match", after:3, q:"Match the line in the manifest with what a person sees.", 
+    {id:"t2u12-l8-x2", type:"match", after:3, q:"Match each line in a tool app’s manifest with what a person sees.", 
      pairs:[
       ["`\"short_name\": \"Tools\"`", "The word under the icon", "Choose a short word, or the phone will cut it off."],
       ["`\"display\": \"standalone\"`", "No address bar at the top", "Without the address bar, the app looks like the other apps on the phone."],
       ["`\"purpose\": \"maskable\"`", "An icon that fits in a circle", "The phone may cut the edges of this icon to make it round."],
       ["`\"start_url\": \"./\"`", "The tool list, right after the tap", "The app starts in its own folder, where the page with the list is."]
      ]},
-    {id:"t2u12-l8-x3", type:"order", after:5, q:"The app is opened offline, a day after the first visit. Put the steps in order.", 
+    {id:"t2u12-l8-x3", type:"order", after:5, q:"A web app has a network-first service worker. Someone opens the app offline, a day after the first visit. Put the steps in order.", 
      items:[
       {t:"The browser asks for the page of the app", why:"Someone tapped the icon, so the browser needs the page."},
-      {t:"The service worker tries the network", why:"Our service worker always tries the network before it looks for a copy."},
+      {t:"The service worker tries the network", why:"A network-first service worker always tries the network before it looks for a copy."},
       {t:"`fetch` stops with an error", why:"The phone has no connection, so `fetch` can’t get the page."},
-      {t:"`catch` takes the copy from the box", why:"The copy was saved during an earlier visit."},
-      {t:"The page opens and reads the list from the drawer", why:"Now `app.js` can run, and `localStorage` works offline too."}
+      {t:"`catch` takes the saved copy from the cache", why:"The copy was saved during an earlier visit."},
+      {t:"The page opens and reads the list from `localStorage`", why:"Now `app.js` can run, and `localStorage` works offline too."}
      ]},
-    {id:"t2u12-l8-x4", type:"mcq", after:4, q:"`FILES` contains `\"styles.css\"`, but the file is called `style.css`. What happens at the first visit?", 
+    {id:"t2u12-l8-x4", type:"mcq", after:4, q:"A service worker saves the files in its list `FILES` with `addAll`. `FILES` contains `\"styles.css\"`, but the file is called `style.css`. What happens at the first visit?", 
      options:[
       {t:"All files are saved except the stylesheet, so the app looks plain offline", why:"That would be nice, but `addAll` only works if every file is found."},
       {t:"The browser notices the small typo and saves `style.css` in its place", why:"A browser doesn’t guess file names, so it won’t see what you meant."},
       {t:"The app stops working, also when there is a connection", why:"With a connection, the page loads its files as usual. Only the offline part is missing."},
       {t:"No file at all is saved, and the app doesn’t open without a connection", ok:true, why:"If one file is missing, `addAll` doesn’t save any of them. Correct the name and visit the page again."}
      ]},
-    {id:"t2u12-l8-x5", type:"sort", after:5, q:"Where is it stored: in the drawer (`localStorage`) or in the box for files (the cache)?", 
-     buckets:["The drawer", "The box for files"], 
+    {id:"t2u12-l8-x5", type:"sort", after:5, q:"Where is it stored: in `localStorage` or in the cache for the app’s files?", 
+     buckets:["`localStorage`", "The cache"], 
      items:[
       {t:"The name of the person who has the ladder", b:0, why:"Somebody typed this name into the app, so it’s data."},
       {t:"`rules.js`", b:1, why:"`rules.js` is one of the files that the app is made of."},
-      {t:"The picture `icon-192.png`", b:1, why:"The app needs this picture, so it’s in the list `FILES`."},
+      {t:"The picture `icon-192.png`", b:1, why:"The app needs this picture, so it’s one of the files saved in the cache."},
       {t:"The date when the saw is due back", b:0, why:"Somebody typed this date into the app, so it’s data."},
       {t:"`style.css`", b:1, why:"This file is a part of the app, and it’s the same for everyone."}
      ]},
     {id:"t2u12-l8-x6", type:"mcq", after:8, 
-     q:"You change a color in `style.css` and publish it. Then someone opens the app with a good connection. What does this person see, with our service worker?", 
+     q:"An app has a network-first service worker. You change a color in `style.css` and publish it. Then someone opens the app with a good connection. What does this person see?", 
      options:[
-      {t:"The new color, because the helper always asks the network first", ok:true, why:"The service worker asks the network first, so this person gets the new file. It also puts the new file into the box."},
-      {t:"The old color until the app is deleted and installed again", why:"This can happen if a service worker looks in the box first. Ours asks the network first."},
-      {t:"The old color until you change the name of the box in `sw.js`", why:"Some other service workers need this step, but ours doesn’t."},
+      {t:"The new color, right away", ok:true, why:"The service worker asks the network first, so this person gets the new file. It also puts the new file into the cache."},
+      {t:"The old color until the app is deleted and installed again", why:"This can happen if a service worker looks in the cache first. A network-first one asks the network first."},
+      {t:"The old color until you change the name of the cache in `sw.js`", why:"Some other service workers need this step, but a network-first one doesn’t."},
       {t:"No colors at all, because the copy doesn’t match the new file", why:"The app never compares the two files. It uses the new one."}
      ]},
     {id:"t2u12-l8-x7", type:"explain", after:5, q:"Explain to someone who doesn’t write code how the app can open without a connection.", size:"2–3 sentences", 
@@ -2325,7 +2325,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"The minutes that you practice the guitar every evening", why:"You practice every evening, and you want to see the totals."}
    ]},
   {id:"t2u12-q05", lesson:"t2u12-l1", level:3, 
-   q:"Suppose someone asks you for an app where twenty teachers write notes about pupils who are ill. You have finished Units 1 to 11. What do you do?", 
+   q:"Suppose someone asks you, a beginner, for an app where twenty teachers write notes about pupils who are ill. What do you do?", 
    options:[
     {t:"Build it, but keep the address secret so that nobody finds it", why:"A secret address doesn’t lock anything, so the pupils’ data would still be in danger."},
     {t:"Build it with first names only, because then no rule applies", why:"Even with only a first name, an illness can still show who the child is."},
@@ -2347,7 +2347,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"The version with all the features, but with some mistakes left", why:"It would take very long to build all the features, and the mistakes would be hard to find."},
     {t:"A free version that is replaced by a paid one after a month", why:"Version 1 can be free or cost money. The price doesn’t matter here."}
    ]},
-  {id:"t2u12-q08", lesson:"t2u12-l2", level:1, q:"What is a “doesn’t” list for?", 
+  {id:"t2u12-q08", lesson:"t2u12-l2", level:1, q:"A plan for an app has two lists, “does” and “doesn’t”. What is the “doesn’t” list for?", 
    options:[
     {t:"To show the mistakes that the app still has", why:"You repair mistakes when you find them. This list is about your own choices."},
     {t:"To remember what users are not allowed to do", why:"The list is for you. It doesn’t give any rules to your users."},
@@ -2361,7 +2361,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"A photo of the filter from three different sides", why:"You can look at the filter itself, and a photo doesn’t tell you when you changed it."},
     {t:"A choice of five languages for the buttons", why:"Only one person uses this app, so one language is enough."}
    ]},
-  {id:"t2u12-q10", lesson:"t2u12-l2", level:2, q:"Which is the best done sentence?", 
+  {id:"t2u12-q10", lesson:"t2u12-l2", level:2, q:"A “done” sentence says when an app is finished. Which one is the best?", 
    options:[
     {t:"The app is modern, fast and easy for everybody to use", why:"Nobody can check “modern” or “easy” with a clear yes or no."},
     {t:"A user can add a book in the shop, and it’s in the list at home", ok:true, why:"You can try this and see if the book appears in the list at home."},
@@ -2428,7 +2428,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"An animation between the pages, so that waiting feels shorter", why:"An animation takes time too, so you’d wait even longer."},
     {t:"One page with the form on top and the list and total below", ok:true, why:"You save one tap every day, and you see at once that your run was added."}
    ]},
-  {id:"t2u12-q19", lesson:"t2u12-l4", level:1, q:"Which value should the tool library work out, and not save?", 
+  {id:"t2u12-q19", lesson:"t2u12-l4", level:1, q:"In an app that tracks borrowed tools, which value should you work out, and not save?", 
    options:[
     {t:"The name of the tool", why:"The app can’t work out a name, so somebody has to type it."},
     {t:"The day the tool is due back", why:"A person chose this day, so the app can’t work it out."},
@@ -2477,7 +2477,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"It stops people from pressing the button twice in a row", why:"If someone taps the button twice, the function still runs twice."},
     {t:"It stops the browser from loading a new page", ok:true, why:"The page stays open, so your own code can handle the form."}
    ]},
-  {id:"t2u12-q26", lesson:"t2u12-l5", level:1, q:"What is the main pattern of the app?", 
+  {id:"t2u12-q26", lesson:"t2u12-l5", level:1, q:"An app keeps its list in JavaScript and shows it on the page. What is the safest way to keep the two the same?", 
    options:[
     {t:"Change the page first, and then copy the page into the data", why:"The page only shows a picture of the data, and it’s difficult to read the data back from it."},
     {t:"Change the data first, and then draw everything again from it", ok:true, why:"When you draw everything from the data, the page always shows what is in it."},
@@ -2528,19 +2528,19 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    ]},
   {id:"t2u12-q33", lesson:"t2u12-l6", level:2, q:"On the first visit, `localStorage.getItem(\"runs\")` gives `null`. What does `getItem(\"runs\") || \"[]\"` give?", 
    options:[
-    {t:"`null`, because a box with this name doesn’t exist yet", why:"`null` counts as false. In that case, `||` gives you the second value."},
+    {t:"`null`, because nothing is saved under this name yet", why:"`null` counts as false. In that case, `||` gives you the second value."},
     {t:"The text `[]`, because the left side counts as false", ok:true, why:"`null` counts as false, so you get the text `[]`. `JSON.parse` can turn it into an empty list."},
     {t:"An error that `catch` has to handle", why:"The code runs without an error, because `null` is a normal answer from `getItem`."},
     {t:"`true`, because one of the two sides isn’t empty", why:"`||` gives you one of the two values here, not `true`."}
    ]},
-  {id:"t2u12-q34", lesson:"t2u12-l6", level:2, q:"Your app says “Saved!” even when the browser blocks storage. What should you change?", 
+  {id:"t2u12-q34", lesson:"t2u12-l6", level:2, q:"Your app’s `save` function returns `true` or `false`. But the app says “Saved!” even when the browser blocks storage. What should you change?", 
    options:[
     {t:"Show the message only if `save` returns `true`, and a warning if not", ok:true, why:"`save` tells you with `true` or `false` if it worked, so your message can always be right."},
     {t:"Remove the message, so that the app doesn’t say anything wrong", why:"Without any message, people don’t know if their data is safe."},
     {t:"Show the message twice, before and after saving", why:"If the browser blocks storage, both messages would be wrong."},
     {t:"Write “Saved!” in red, so that people read it carefully", why:"The message would still be wrong, even in red."}
    ]},
-  {id:"t2u12-q35", lesson:"t2u12-l6", level:3, q:"You use a habit app on your laptop. On your phone, the same address shows an empty list. What is the reason?", 
+  {id:"t2u12-q35", lesson:"t2u12-l6", level:3, q:"You use a habit app on your laptop that saves in `localStorage`. On your phone, the same address shows an empty list. What is the reason?", 
    options:[
     {t:"The phone is too old to show a list that is saved as text", why:"If the phone were too old, you’d see an error and not a clean, empty list."},
     {t:"You must reload the page a few times until the list arrives", why:"The laptop doesn’t send the list, so it will never arrive on the phone."},
@@ -2552,7 +2552,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    options:[
     {t:"The browser makes more space and then saves the list as usual", why:"The browser doesn’t make more space. `setItem` stops with an error."},
     {t:"The function stops with an error, and later lines don’t run", ok:true, why:"If you had a message after `save()`, it would never appear."},
-    {t:"The oldest items are deleted, so that the new one fits", why:"The browser doesn’t delete anything here. The old text stays in the drawer."},
+    {t:"The oldest items are deleted, so that the new one fits", why:"The browser doesn’t delete anything here. The old text stays in storage."},
     {t:"The app asks the person if it may use more space", why:"The browser doesn’t ask the person. Your code has to handle the problem."}
    ]},
   {id:"t2u12-q37", lesson:"t2u12-l7", level:1, q:"What should an error message do?", 
@@ -2562,10 +2562,10 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"Remind people to be more careful the next time they type", why:"The problem isn’t their fault, and a reminder doesn’t help them fix it."},
     {t:"Disappear after one second, so that it doesn’t disturb the person for long", why:"One second is too short. Many people couldn’t read the message in time."}
    ]},
-  {id:"t2u12-q38", lesson:"t2u12-l7", level:1, q:"In our code, what does a check function return if everything is fine?", 
+  {id:"t2u12-q38", lesson:"t2u12-l7", level:1, q:"A check function in an app always returns text, and the app shows that text to the user. What should it return if everything is fine?", 
    options:[
-    {t:"`true`", why:"Many programs do it this way, but our checks return a message or empty text."},
-    {t:"`null`", why:"`readList` uses `null` when something isn’t a list. The check functions don’t."},
+    {t:"`true`", why:"Many programs do it this way, but `true` isn’t text, and this function always returns text."},
+    {t:"`null`", why:"`null` isn’t text, and this function always returns text."},
     {t:"The word “OK”", why:"The app shows the text that it gets from a check, so “OK” would look like a problem."},
     {t:"`\"\"`", ok:true, why:"Empty text means that the check didn’t find a problem."}
    ]},
@@ -2576,22 +2576,22 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"`[\"a\", \"b\"]`, the two items that are text", why:"You’d get this list from `filter`."},
     {t:"`2`, the number of items that are text", why:"`every` doesn’t count. It can only give `true` or `false`."}
    ]},
-  {id:"t2u12-q40", lesson:"t2u12-l7", level:2, q:"Why does our app keep the text in the field when a check finds a problem?", 
+  {id:"t2u12-q40", lesson:"t2u12-l7", level:2, q:"Why should an app keep the text in a field when a check finds a problem with it?", 
    options:[
     {t:"The browser doesn’t allow a form to be emptied after an error", why:"You can empty a form at any time with `reset()`."},
     {t:"The text is needed later to count how often people make mistakes", why:"The app doesn’t count what people do wrong."},
     {t:"So people can repair the one mistake and don’t have to type it all again", ok:true, why:"This is kinder to people, above all in a long form."},
-    {t:"Because the text has already been saved in the list by then", why:"The text hasn’t been saved yet, because the function stops before `push`."}
+    {t:"Because the text has already been saved in the list by then", why:"The text hasn’t been saved yet, because the check found a problem first."}
    ]},
   {id:"t2u12-q41", lesson:"t2u12-l7", level:3, 
-   q:"Tests pass at 5 p.m. You change one line in `rules.js`. Now “February 29 is real in a leap year” fails. What do you know?", 
+   q:"Tests pass at 5 p.m. You change one line in `rules.js`. Now the test “February 29 is real in a leap year” fails. What do you know?", 
    options:[
     {t:"The test is old, and its result should now be changed to the new one", why:"The calendar is still the same. Only your rule has changed."},
     {t:"The change in `rules.js` broke the rule that looks for real dates", ok:true, why:"The test points you to `isRealDate` or to a function that it uses."},
     {t:"The whole app is broken and must be written again", why:"Only one rule is wrong, and the test tells you which one."},
     {t:"The test only works in years that have a February 29", why:"The test always uses the date 2028-02-29, so it gives the same result every year."}
    ]},
-  {id:"t2u12-q42", lesson:"t2u12-l7", level:3, q:"An app opens a file and uses `JSON.parse` without any other check. A user opens a file with `[1, 2, 3]`. What happens?", 
+  {id:"t2u12-q42", lesson:"t2u12-l7", level:3, q:"An app keeps a list of tools. It reads a backup file with `JSON.parse` and no other check. A user opens a file with `[1, 2, 3]`. What can happen?", 
    options:[
     {t:"`JSON.parse` stops with an error, because these aren’t tools", why:"`[1, 2, 3]` is correct JSON, so `JSON.parse` doesn’t stop here."},
     {t:"The browser refuses the file, because its name isn’t right", why:"The browser doesn’t know what your app needs, so it lets the person open any file."},
@@ -2612,18 +2612,18 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"Inside the page, as a part of `app.js`", why:"A service worker has a file of its own, and it can’t touch the page."},
     {t:"In the Web Lab, as soon as the code is pasted there", why:"The Web Lab can’t start service workers."}
    ]},
-  {id:"t2u12-q45", lesson:"t2u12-l8", level:2, q:"The app works online, but it doesn’t open in airplane mode. What do you check first?", 
+  {id:"t2u12-q45", lesson:"t2u12-l8", level:2, q:"A web app with a service worker works online, but it doesn’t open in airplane mode. What do you check first?", 
    options:[
-    {t:"Whether the list in the drawer has too many tools in it", why:"The app opens with a short list or a long one. The files are the problem here."},
+    {t:"Whether the saved list has too many items in it", why:"The app opens with a short list or a long one. The files are the problem here."},
     {t:"Whether the phone has the newest version of its browser and its system", why:"An old browser could be the reason, but a typo is much more likely."},
     {t:"Whether the colors in the manifest are written correctly", why:"The offline copy also works if a color is wrong."},
-    {t:"Whether each name in `FILES` is exactly the name of a real file", ok:true, why:"If only one file in the list can’t be found, the browser doesn’t save any of them."}
+    {t:"Whether each name in the list `FILES` is exactly the name of a real file", ok:true, why:"If only one file in the list can’t be found, the browser doesn’t save any of them."}
    ]},
-  {id:"t2u12-q46", lesson:"t2u12-l8", level:2, q:"Why does each project of yours need its own name for `CACHE`?", 
+  {id:"t2u12-q46", lesson:"t2u12-l8", level:2, q:"Why does each of your apps on GitHub Pages need its own name for its service worker’s cache?", 
    options:[
-    {t:"They share one address, so they would share the box", ok:true, why:"All your project sites are at `your-username.github.io`, so with the same name they’d use the same box."},
+    {t:"They share one address, so they would share one cache", ok:true, why:"All your project sites are at `your-username.github.io`, so with the same name they’d use the same cache."},
     {t:"GitHub deletes a project if the name is used two times", why:"GitHub doesn’t look at this name, so it won’t delete anything."},
-    {t:"A box can hold only one file of each kind, such as one script", why:"One box can hold many files, even several of the same kind."},
+    {t:"A cache can hold only one file of each kind, such as one script", why:"One cache can hold many files, even several of the same kind."},
     {t:"The name appears under the icon on the home screen", why:"The name under the icon is `short_name` in the manifest."}
    ]},
   {id:"t2u12-q47", lesson:"t2u12-l8", level:3, 
@@ -2631,16 +2631,16 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    options:[
     {t:"Delete the app and add it to the home screen a second time", why:"The list would be empty again, for the same reason as before."},
     {t:"Switch on airplane mode, so that the phone uses its own copy", why:"The phone’s copy holds the files of the app, but not your list."},
-    {t:"Download a backup in Safari, and open this file in the app on the home screen", ok:true, why:"The app on the home screen can have its own drawer. With the backup file, you can carry the list from one to the other."},
+    {t:"Download a backup in Safari, and open this file in the app on the home screen", ok:true, why:"The app on the home screen can have its own storage. With the backup file, you can carry the list from one to the other."},
     {t:"Wait one day, because the phone copies the list during the night", why:"The phone doesn’t copy the list by itself, even if you wait."}
    ]},
   {id:"t2u12-q48", lesson:"t2u12-l8", level:3, 
-   q:"Suppose a service worker gives the copy from the box first and doesn’t ask the network. What will the users notice after an update?", 
+   q:"Suppose a service worker gives the copy from the cache first and doesn’t ask the network. What will users notice after you update the app?", 
    options:[
-    {t:"They lose their data, because the box is emptied at each update", why:"The box holds only files. The users’ data is in the drawer, so they don’t lose it."},
-    {t:"The app stops opening until they have a good connection again", why:"The app can always open from the box, even without a connection."},
-    {t:"Nothing, because all browsers replace all of their files every day by themselves", why:"A browser doesn’t replace the files in this box by itself."},
-    {t:"They may still see the old version of the app, perhaps for several days", ok:true, why:"This service worker always finds the old copy first. Ours asks the network first, so it doesn’t have this problem."}
+    {t:"They lose their data, because the cache is emptied at each update", why:"The cache holds only files. The users’ data is in `localStorage`, so they don’t lose it."},
+    {t:"The app stops opening until they have a good connection again", why:"The app can always open from the cache, even without a connection."},
+    {t:"Nothing, because all browsers replace all of their files every day by themselves", why:"A browser doesn’t replace the files in this cache by itself."},
+    {t:"They may still see the old version of the app, perhaps for several days", ok:true, why:"This service worker always finds the old copy first. A network-first one asks the network first, so it doesn’t have this problem."}
    ]},
   {id:"t2u12-q49", lesson:"t2u12-l9", level:1, q:"What do you do while a tester is working on a task?", 
    options:[
@@ -2649,36 +2649,36 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"Explain the plan of the app, so that they understand it better", why:"Users at home don’t get this explanation, so the app must be clear without it."},
     {t:"Correct the code on your own laptop as soon as you see that something is wrong", why:"Watch the whole test first, and decide after that what to change."}
    ]},
-  {id:"t2u12-q50", lesson:"t2u12-l9", level:1, q:"Why did Apple’s team change the button “Do It” to “OK”?", 
+  {id:"t2u12-q50", lesson:"t2u12-l9", level:1, q:"Apple’s team tested the Lisa computer with users and then changed a button from “Do It” to “OK”. Why?", 
    options:[
     {t:"“OK” was shorter, and there was no space left on the screen", why:"The size of the button wasn’t the reason. The team changed it because of what people did in the tests."},
     {t:"The code of the button had an error that nobody could repair", why:"The code was fine, but there was a problem with the words."},
     {t:"Some of the testers read it as “dolt”, a word for a stupid person", ok:true, why:"The team only found this out because they watched people use the computer."},
-    {t:"A law said that every button must have an international word", why:"The story doesn’t mention any law. The reason was something else."}
+    {t:"A law said that every button must have an international word", why:"This had nothing to do with a law. The team changed the button because of what people did in the tests."}
    ]},
-  {id:"t2u12-q51", lesson:"t2u12-l9", level:2, q:"Which task doesn’t give the answer away for a screen with the button “Mark as packed”?", 
+  {id:"t2u12-q51", lesson:"t2u12-l9", level:2, q:"You’re testing a screen with the button “Mark as packed”. Which task for a tester doesn’t give the answer away?", 
    options:[
     {t:"Mark the socks as packed", why:"The task uses the same words as the button, so the person only has to look for them."},
     {t:"Find the button for all the things that are packed now", why:"You’re telling the person that there’s a button, and also what it’s called."},
     {t:"Tap the button on the right, next to the socks", why:"You’re telling the person where to tap."},
     {t:"You’ve just put your socks in the bag. What now?", ok:true, why:"The person can imagine this moment and has to find the way alone."}
    ]},
-  {id:"t2u12-q52", lesson:"t2u12-l9", level:2, q:"What is `tabindex=\"-1\"` on the title of the list good for?", 
+  {id:"t2u12-q52", lesson:"t2u12-l9", level:2, q:"What is `tabindex=\"-1\"` on the title of a list good for?", 
    options:[
-    {t:"Code can move the focus to the title, but Tab doesn’t stop there", ok:true, why:"After someone taps Return, the code can move the focus here, so people who use the keyboard have a clear place again."},
+    {t:"Code can move the focus to the title, but Tab doesn’t stop there", ok:true, why:"For example, after a button disappears, the code can move the focus here, so people who use the keyboard have a clear place again."},
     {t:"The title is removed from the page for people who use a screen reader", why:"The title stays on the page, and a screen reader can read it."},
     {t:"The title becomes the first stop when someone presses the Tab key", why:"With the number -1, the Tab key doesn’t stop at the title."},
     {t:"The title gets smaller, so that more tools fit on the screen", why:"`tabindex` doesn’t change how the title looks."}
    ]},
   {id:"t2u12-q53", lesson:"t2u12-l9", level:3, 
-   q:"In a test, two people try to tap a tool’s name. Nothing happens, and they go on without a problem. One person can’t find the search. What do you repair first?", 
+   q:"In a test of a tool list app, two people tap a tool’s name, nothing happens, and they go on without a problem. One person can’t find the search and never finds the tool. What do you repair first?", 
    options:[
     {t:"The names, because more people had this experience", why:"These two people could go on without a problem. Write it down as “could fix”."},
     {t:"The search, because one person couldn’t do the main job", ok:true, why:"This person couldn’t do the main job without help, so the search is more urgent."},
     {t:"Both of them together, and also the colors of the page", why:"If you change everything at once, you don’t know which change helped."},
     {t:"Nothing yet, because three people aren’t enough for a decision", why:"If even one person is stuck, you have a good reason to repair something."}
    ]},
-  {id:"t2u12-q54", lesson:"t2u12-l9", level:3, q:"The app was open all night. In the morning, a tool from yesterday isn’t marked as overdue. Why?", 
+  {id:"t2u12-q54", lesson:"t2u12-l9", level:3, q:"An app for lent tools was left open all night. In the morning, a tool that was due yesterday isn’t marked as overdue. Why?", 
    options:[
     {t:"The due date was saved in the wrong form, so it can’t be compared", why:"If the form were wrong, you’d see mistakes at other times as well."},
     {t:"The phone’s clock stops while the screen is off at night", why:"The phone’s clock goes on while the screen is off."},
@@ -2692,7 +2692,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"For anyone who opens the project and wants to know what it does", ok:true, why:"A README tells people what the project does and how to use it."},
     {t:"For GitHub, which checks the project with it", why:"GitHub shows the README on the project’s page, but doesn’t check it."}
    ]},
-  {id:"t2u12-q56", lesson:"t2u12-l10", level:1, q:"What was in Linus Torvalds’s message in 1991?", 
+  {id:"t2u12-q56", lesson:"t2u12-l10", level:1, q:"In 1991, Linus Torvalds posted a short message about the system that became Linux. What was in it?", 
    options:[
     {t:"That it was a hobby, and a question about people’s wishes", ok:true, why:"Torvalds wrote openly about the limits of the system and asked people for ideas."},
     {t:"A price list for companies that wanted to buy the system", why:"Torvalds didn’t want to sell the system. It was free."},
@@ -2713,7 +2713,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"Do you agree that the app is easier than your notebook?", why:"Your question already contains the answer that you want."},
     {t:"Which ten features should I add in the next few weeks?", why:"You’ll get a long list of features, but you still won’t know what goes wrong."}
    ]},
-  {id:"t2u12-q59", lesson:"t2u12-l10", level:3, q:"After version 2, the button **Remove** works. But one test fails now: “overdue tools come first”. What should you do?", 
+  {id:"t2u12-q59", lesson:"t2u12-l10", level:3, q:"In version 2 of your app, the new **Remove** button works. But one test fails now: “overdue tools come first”. What should you do?", 
    options:[
     {t:"Publish it, because the new button is what people asked for", why:"People would lose a feature that they already use."},
     {t:"Find the change that broke the old rule before you publish", ok:true, why:"A new feature shouldn’t break an old one, and here the test noticed it in time."},
@@ -2721,7 +2721,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"Rename the test to “overdue tools come last”", why:"With this name, the test would describe an app that works the wrong way."}
    ]},
   {id:"t2u12-q60", lesson:"t2u12-l10", level:3, 
-   q:"Suppose a small hotel asks you for an app: guests log in, see their bill, and pay. You have just finished this unit. What is the best answer?", 
+   q:"Suppose a small hotel asks you for an app: guests log in, see their bill, and pay. You have only made your first small app. What is the best answer?", 
    options:[
     {t:"Yes, and I’ll save the card numbers in `localStorage`", why:"Never save card numbers there. Anyone who uses that browser could read them."},
     {t:"Yes, if the guests accept that there may be mistakes", why:"Payments don’t become safe because you warn people about mistakes."},

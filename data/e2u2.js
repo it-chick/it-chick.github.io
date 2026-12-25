@@ -625,7 +625,7 @@ ICA.addUnit({
       {v:80, tol:0, why:"80 is 16% of 500. That’s the number of laggards (or innovators plus early adopters together)."},
       {v:340, tol:0, why:"340 is the early and late majority together (68%). The question asks about the early majority only."},
       {v:34, tol:0, why:"34 is the percentage. Multiply 0.34 by 500 to get the number of farmers."}
-    ], hint2:"Find the early majority’s share in the table, turn it into a decimal and multiply by 500."},
+    ], hint2:"Recall the early majority’s share of adopters, turn it into a decimal and multiply by 500."},
     {id:"e2u2-l2-x3", after:3, type:"order", q:"Put this example of cultural lag in a typical order of events.", items:[
       {t:"A company invents a ride-hailing app that connects drivers with passengers.", why:"The innovation itself comes first. The app is a new piece of material culture."},
       {t:"The app spreads quickly to cities in many countries.", why:"Diffusion follows. The technology spreads faster than anyone can write rules for it."},
@@ -1221,7 +1221,7 @@ ICA.addUnit({
       {t:"The family", why:"The students learn this at school, not at home."},
       {t:"A peer group", why:"The students learn this norm from the teacher, not from friends."}
     ]},
-    {id:"e2u2-l11-x2", after:2, type:"number", q:"Suppose a survey asks **250** new employees which agent taught them most about their job. **95** say “colleagues”. What percentage is that?", answer:38, tol:0.5, unit:"%", why:"95 ÷ 250 = 0.38, and 0.38 × 100 = **38%**. More than a third learned most from colleagues, which shows the workplace acting as an agent of socialization.", wrongs:[
+    {id:"e2u2-l11-x2", after:2, type:"number", q:"Suppose a survey asks **250** new employees who or what taught them most about their job. **95** say “colleagues”. What percentage is that?", answer:38, tol:0.5, unit:"%", why:"95 ÷ 250 = 0.38, and 0.38 × 100 = **38%**. More than a third learned most from colleagues, which shows the workplace acting as an agent of socialization.", wrongs:[
       {v:0.38, tol:0.005, why:"0.38 is the proportion. Multiply it by 100 to turn it into a percentage."},
       {v:263, tol:1, why:"You divided 250 by 95, then multiplied by 100. Put the part (95) on top and the whole (250) on the bottom."},
       {v:62, tol:0.5, why:"62% is the share who did **not** say colleagues (155 of 250)."},
@@ -2654,7 +2654,7 @@ ICA.addUnit({
      {t:"Being an elected mayor", why:"A mayor has to win an election, so this status is achieved."},
      {t:"Being a university graduate", why:"You become a graduate by studying, so this status is achieved."}
    ]},
-   {id:"e2u2-q23", lesson:"e2u2-l10", level:3, q:"Lucía is a principal. She must support her staff’s wellbeing while also enforcing strict new performance targets on them. Separately, her mother is in hospital on the day of a school inspection. Which is which?", options:[
+   {id:"e2u2-q23", lesson:"e2u2-l10", level:3, q:"Lucía is a principal. She must support her staff but also enforce strict new targets on them. Also, her mother is in the hospital on the day of a school inspection. Which is role strain, and which is role conflict?", options:[
      {t:"The staff dilemma is role strain; the hospital clash is role conflict.", ok:true, why:"As a principal, Lucía must both support her staff and put pressure on them. Both demands come from one status, so it’s role strain. She’s also a daughter, and on inspection day her two statuses clash, so that’s role conflict."},
      {t:"Both are role conflict.", why:"Only the second problem involves two different statuses. The first is tension inside one status."},
      {t:"Both are role strain.", why:"The hospital clash involves two statuses (daughter and principal), so it’s role conflict."},

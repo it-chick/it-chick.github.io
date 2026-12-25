@@ -176,7 +176,7 @@ ICA.addUnit({
       {t:"“Can you tell me about the last class that was half empty?”", ok:true, why:"When customers talk about a real event, you get facts: how many people canceled, who was waiting, and what the customer tried."},
       {t:"“How important is this, from 1 to 10?”", why:"The customer would probably say 10, and a number doesn’t describe the problem."},
       {t:"“Which color should the button be?”", why:"Nobody has chosen a button yet, so it’s too early to ask about its color."}]},
-    {id:"t6u6-l1-x5", after:5, type:"number", q:"Fourteen people booked a class. Five canceled. The organizer filled one of the free places by phone. How many of the 14 chairs were empty?", answer:4, tol:0, unit:"chairs", why:"14 − 5 = 9 people, and with the one who was phoned, 9 + 1 = 10 people. So 14 − 10 = **4 empty chairs**, while 11 people on the list were still waiting.", wrongs:[{v:5, tol:0, why:"Five people canceled, but the organizer filled one of those places again."},{v:9, tol:0, why:"Nine people kept their booking, but the question asks about empty chairs."},{v:10, tol:0, why:"Ten people came. Take that number from the 14 chairs."}], hint2:"First find how many people came in the end."},
+    {id:"t6u6-l1-x5", after:5, type:"number", q:"Fourteen people booked a class. Five canceled. The organizer filled one of the free places by phone. How many of the 14 chairs were empty?", answer:4, tol:0, unit:"chairs", why:"14 − 5 = 9 people, and with the one who was phoned, 9 + 1 = 10 people. So 14 − 10 = **4 empty chairs**.", wrongs:[{v:5, tol:0, why:"Five people canceled, but the organizer filled one of those places again."},{v:9, tol:0, why:"Nine people kept their booking, but the question asks about empty chairs."},{v:10, tol:0, why:"Ten people came. Take that number from the 14 chairs."}], hint2:"First find how many people came in the end."},
     {id:"t6u6-l1-x6", after:6, type:"mcq", q:"A team notices in the last week that its hospital app must also work offline. Why is this so expensive now?", options:[
       {t:"Programmers charge more money in the last week of a project", why:"One hour of work may cost the same as before, but the team needs more hours."},
       {t:"Working offline changes earlier decisions, so finished work must be done again", ok:true, why:"The design, the tests and the way data is stored all depended on a connection, so the team has to change every layer."},
@@ -285,7 +285,7 @@ ICA.addUnit({
       {t:"You should never have spoken to a developer", why:"It’s fine to talk to developers. You only needed to ask one more question."},
       {t:"Your colleague didn’t ask for text messages", why:"Text messages may be useful or not. The misunderstanding happened before you told your colleague about them."},
       {t:"“It’s possible” was heard as “we will build it”", ok:true, why:"The product owner decides whether to build it. A good next question is “Is it planned?”"}]},
-    {id:"t6u6-l2-x4", after:2, type:"mcq", q:"The developers say the waiting list needs four weeks. A big customer wants it in two. What can the product owner sensibly do?", options:[
+    {id:"t6u6-l2-x4", after:2, type:"mcq", q:"The developers say a new waiting list will take four weeks. A big customer wants it in two. What can the product owner sensibly do?", options:[
       {t:"Ask which smaller part could be ready in two weeks", ok:true, why:"The product owner decides what is built. If the team builds a smaller part, the customer can really have it sooner."},
       {t:"Tell the team that the estimate is now two weeks", why:"The team still has the same amount of work. Only the number on paper has changed."},
       {t:"Ask the tester to skip the tests this time", why:"The team would finish on time, but the customer would find the mistakes instead of the tester."},
@@ -521,22 +521,22 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["it-user-story","it-acceptance-criteria"]}]}
    ],
    try:[
-    {id:"t6u6-l4-x1", after:1, type:"match", q:"Match each unfinished or weak story with its problem.", pairs:[
+    {id:"t6u6-l4-x1", after:1, type:"match", q:"Match each unfinished or weak user story with its problem.", pairs:[
       ["As a user, I want to print my ticket, so that I can show it at the door.","The person is too general","A “user” could be anybody. A visitor without a smartphone, for example, has a special need for paper."],
       ["As a nurse, I want a blue button, so that I can call for help.","It names a design instead of an action","The nurse’s goal is to call for help. The blue color is only one solution."],
       ["As a driver, I want to see my route.","The reason is missing","We don’t know if the driver wants to plan, to be safe or to show the route to a customer. The design depends on the answer."],
       ["As a cook, I want to order, pay, plan menus and hire staff in one app, so that I save time.","It is much too big","The cook asks for at least four different pieces of work."]]},
-    {id:"t6u6-l4-x2", after:2, type:"sort", q:"Can each criterion be checked with yes or no?", buckets:["Can be checked","Can’t be checked yet"], items:[
+    {id:"t6u6-l4-x2", after:2, type:"sort", q:"A team writes acceptance criteria. Can each one be checked with yes or no?", buckets:["Can be checked","Can’t be checked yet"], items:[
       {t:"The email arrives within one minute", b:0, why:"Anyone with a clock can check how long the email takes."},
       {t:"The page looks professional", b:1, why:"People disagree about what looks professional. The criterion should say what they can do or see on the page."},
       {t:"A person without an account sees a “Join” button", b:0, why:"You open the page without an account and look for the button."},
       {t:"The system handles mistakes well", b:1, why:"The criterion doesn’t say which mistakes it means or what happens then."},
       {t:"If the date is in the past, the form shows a message and saves nothing", b:0, why:"You can type an old date and see what happens."},
       {t:"Older people like it", b:1, why:"You can’t check this yet. A better criterion is “Four of five testers over 70 can book a class without help.”"}]},
-    {id:"t6u6-l4-x3", after:2, type:"mcq", q:"Why did the team write “the person who has waited longest” instead of “the first person”?", options:[
+    {id:"t6u6-l4-x3", after:2, type:"mcq", q:"A rule for a class waiting list says a free place goes to “the person who has waited longest”. Why is this better than “the first person”?", options:[
       {t:"The longer words sound more polite to the waiting people", why:"The people on the list never see this line, because it’s written for the team."},
       {t:"Only one meaning is possible, so everyone builds the same thing", ok:true, why:"“First” could also mean the first person who clicks. The longer words have only one meaning."},
-      {t:"Computers can’t work with the word “first” in a program", why:"The word caused a problem between two people, not in the computer."},
+      {t:"Computers can’t work with the word “first” in a program", why:"The trouble with “first” was that people could read it in two ways. It isn’t a problem for computers."},
       {t:"Acceptance criteria must always be full sentences of ten words or more", why:"There’s no rule about the length of criteria, but they must be clear, and people must be able to check them."}]},
     {id:"t6u6-l4-x4", after:3, type:"mcq", q:"A library wants people to reserve books online. Which piece is a useful first slice?", options:[
       {t:"The complete database for books, readers, fines and events", why:"The database is a layer. Nobody can reserve a book with it."},
@@ -682,7 +682,7 @@ ICA.addUnit({
       {t:"A game shows last year’s date at the bottom of the help page", b:1, why:"The old date looks untidy, but nobody loses anything."},
       {t:"Nobody can open the emergency contact page of a school", b:0, why:"People need this page in an emergency, when they have no time to wait."},
       {t:"A report needs 15 seconds to print, and it used to need 10", b:1, why:"The team should look at this at some point, but people can still do their work."}]},
-    {id:"t6u6-l5-x4", after:9, type:"mcq", q:"What did the Court of Appeal find about the Post Office’s behavior in 2021?", options:[
+    {id:"t6u6-l5-x4", after:9, type:"mcq", q:"Branch staff were blamed for money that the Post Office’s Horizon computer system showed as missing. What did the Court of Appeal find about the Post Office in 2021?", options:[
       {t:"It had no way to know that Horizon could be wrong", why:"The court found that the Post Office knew there were serious issues about Horizon’s reliability."},
       {t:"It made honest mistakes, because the technology was so new", why:"The court said much more than that. Its findings are about what the Post Office knew and didn’t investigate or tell."},
       {t:"It was right to trust the data until somebody proved a bug", why:"The court criticized this very point. It said that the Post Office had, in effect, tried to reverse the burden of proof."},
@@ -692,7 +692,7 @@ ICA.addUnit({
       {t:"People enjoy hearing that others have worse problems than they do", why:"Comfort isn’t the point here. People need this information to defend themselves."},
       {t:"Then the organization no longer has to look for the cause", why:"The organization has even more to do, because a pattern is a strong reason to look for the cause."},
       {t:"It proves that every report is caused by the software", why:"Some reports may have other causes. When there’s a pattern, the organization should investigate, but it doesn’t know the result yet."}]},
-    {id:"t6u6-l5-x6", after:3, type:"number", q:"In the practice case, the tester saw the double offer in 3 of 20 tries. Imagine that this exact moment happens 40 times a month among all customers. About how many double offers would you expect each month?", answer:6, tol:0, unit:"a month", why:"3 ÷ 20 = 0.15, and 0.15 × 40 = **6**. A “rare” case in a test can still give somebody a bad evening every week. With only 20 tries, this is a rough estimate.", wrongs:[{v:3, tol:0, why:"The tester saw 3 double offers in 20 tries. In a month, there are twice as many of these moments."},{v:120, tol:0, why:"You multiplied 3 × 40. Now you also have to divide by the 20 tries."},{v:15, tol:0, why:"15 is the percentage. Now find 15% of 40."}], hint2:"What part of the tries failed? Take the same part of 40."},
+    {id:"t6u6-l5-x6", after:3, type:"number", q:"A tester repeats one moment in a booking system 20 times. In 3 tries, two people get the same place. This moment happens 40 times a month. How many double offers would you expect each month?", answer:6, tol:0, unit:"a month", why:"3 ÷ 20 = 0.15, and 0.15 × 40 = **6**. A “rare” case in a test can still give somebody a bad evening every week. With only 20 tries, this is a rough estimate.", wrongs:[{v:3, tol:0, why:"The tester saw 3 double offers in 20 tries. In a month, there are twice as many of these moments."},{v:120, tol:0, why:"You multiplied 3 × 40. Now you also have to divide by the 20 tries."},{v:15, tol:0, why:"15 is the percentage. Now find 15% of 40."}], hint2:"What part of the tries failed? Take the same part of 40."},
     {id:"t6u6-l5-x7", after:10, type:"explain", q:"A customer says, “I returned the book, but your system says I didn’t.” Your new colleague answers, “The system is always right.” What would you tell your colleague, and what would you do?", size:"4–5 sentences", model:"The system shows what was recorded, and the record can be wrong. Somebody may have forgotten to scan the book, or there may be a bug. I would ask the customer when and where they returned it, and I would look on the shelf. I would also check if other people have reported the same thing this week. Until we know, the customer shouldn’t have to pay.", points:["Says that a record can be wrong","Asks for details, politely","Checks something real, or looks for similar reports","Doesn’t make the customer prove or pay first"]}
    ],
    apply:{intro:"Write one good bug report. You can use something that really happened, or the ready-made case.",
@@ -792,7 +792,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["it-version-number","it-staged-release","it-rollback","it-incident-review","deploy"]}]}
    ],
    try:[
-    {id:"t6u6-l6-x1", after:0, type:"mcq", q:"What made the Knight Capital problem worse during the morning?", options:[
+    {id:"t6u6-l6-x1", after:0, type:"mcq", q:"In 2012, Knight Capital’s software made huge unwanted trades after new code reached only seven of its eight servers. What made the problem worse that morning?", options:[
       {t:"The team turned off all eight servers too early", why:"The servers kept trading, and that caused the losses."},
       {t:"They took the new code off the seven good servers", ok:true, why:"After that, the old function could also run on those seven servers. The team went back without knowing what was in the old version."},
       {t:"They copied the new code to the eighth server", why:"A copy on the eighth server would probably have helped. The problem began because it was missing."},
@@ -929,7 +929,7 @@ ICA.addUnit({
       {t:"Your changes appear in the original as soon as you save them", b:1, why:"You only change your own copy. A maintainer decides what goes into the original."},
       {t:"The maintainer must repair any bug that you report", b:1, why:"Nobody has promised you a repair. The maintainer gives you the software as a gift, without a service contract."},
       {t:"You may pass on a changed copy, under the license’s conditions", b:0, why:"An open source license gives you this freedom. It’s one of the most important ones."}]},
-    {id:"t6u6-l7-x2", after:2, type:"mcq", q:"A flaw is found in a small tool at the bottom of the pile. Why are so many different products affected on one day?", options:[
+    {id:"t6u6-l7-x2", after:2, type:"mcq", q:"A flaw is found in one small open source tool. Why are so many different products suddenly affected on the same day?", options:[
       {t:"Attackers choose their victims from one long list", why:"Attackers come later. The products are affected because of what’s inside them."},
       {t:"All these products were written by the same programmers", why:"Different people wrote these products, but they all used the same ready-made part."},
       {t:"They all contain or use the same small tool", ok:true, why:"Thousands of products can depend on one small tool, and their owners often don’t know it."},
@@ -1071,12 +1071,12 @@ ICA.addUnit({
       {t:"Staff copy its results into a second list, because it can’t show them", b:1, why:"The system no longer fits the work, and people make mistakes when they copy."},
       {t:"There is a note for each unusual rule", b:0, why:"The next person will know why each rule is there."},
       {t:"The password is known only to someone who left last year", b:1, why:"If the system stops tonight, nobody can get in."}]},
-    {id:"t6u6-l8-x3", after:3, type:"mcq", q:"The developer in the practice case can’t find any reason for Rule 9. What is the best next step?", options:[
-      {t:"Delete it, because a rule without a note can’t be important", why:"Rule 7 had no note either, and it was a promise to a customer."},
+    {id:"t6u6-l8-x3", after:3, type:"mcq", q:"A developer is replacing an old billing program and can’t find any reason for one of its rules, Rule 9. What is the best next step?", options:[
+      {t:"Delete it, because a rule without a note can’t be important", why:"A rule without a note can still matter. It may be a promise to a customer."},
       {t:"Copy it into the new system and never look at it again", why:"This is safe today, but later it will be even harder to find the reason. The developer should at least write down that nobody knows why the rule is there."},
       {t:"Check which bills it has changed, and ask the people behind them", ok:true, why:"The data shows when the rule was used and for whom. These people may know the reason."},
       {t:"Stop the project, because the old code is too strange", why:"There’s only one open question. The developer should look for the answer, not stop the project."}]},
-    {id:"t6u6-l8-x4", after:4, type:"match", q:"Match each story with the way that was chosen.", pairs:[
+    {id:"t6u6-l8-x4", after:4, type:"match", q:"Match each example with the way of dealing with an old system.", pairs:[
       ["A bakery’s order program moves to a new computer and looks the same","Move it as it is","The bakery changed the computer, but not the program."],
       ["Drivers get a phone app, which sends its data to the old system","Put a new front on it","The old system stays on the inside, and the drivers see something new."],
       ["A university changes its grades system one faculty at a time","Replace piece by piece","If something goes wrong, only one faculty has the problem."],
@@ -1117,9 +1117,9 @@ ICA.addUnit({
       {t:"The moment when a new version is given to users", ok:true, why:"After the release, real people use the new version."},
       {t:"A document that lists everything a customer wants", why:"A document like this is a list of requirements."},
       {t:"A meeting where a customer signs the contract", why:"A project may start with a contract, but users don’t get any software from it."}]},
-    {id:"t6u6-q02", lesson:"t6u6-l1", level:1, q:"Why does the picture of the life cycle have an arrow from “Look after it” back to “Understand”?", options:[
+    {id:"t6u6-q02", lesson:"t6u6-l1", level:1, q:"In the software life cycle, why does the path lead from “Look after it” back to “Understand”?", options:[
       {t:"Every project fails the first time and must be repeated", why:"Many releases work well, and the team still learns something new."},
-      {t:"Teams must ask for permission again after a release", why:"The arrow is about learning. It has nothing to do with permission."},
+      {t:"Teams must ask for permission again after a release", why:"That step back is about learning. It has nothing to do with permission."},
       {t:"Real use shows the team new things about the problem", ok:true, why:"People use software in ways that nobody planned. The team learns from this, and then the path starts again."},
       {t:"The code has to be written again after each release", why:"Most of the code stays, and teams change parts of it."}]},
     {id:"t6u6-q03", lesson:"t6u6-l1", level:2, q:"A museum guide writes, “Visitors get lost on floor 2 and miss the last tour. Please add a chatbot.” What is the need?", options:[
@@ -1265,10 +1265,10 @@ ICA.addUnit({
       {t:"Three reports are too few to begin to think about the display", why:"A pump is a medical device, so even one report is a reason to look."},
       {t:"The maker hides a pattern that only the maker can see", ok:true, why:"Each nurse knows about only one case. The maker knows about all three, and gives the nurses false information."},
       {t:"The nurses should have repaired the display themselves", why:"Repairing the display would be dangerous, and it isn’t the nurses’ job."}]},
-    {id:"t6u6-q30", lesson:"t6u6-l5", level:3, q:"In the Horizon cases, accused people were in effect asked to prove that the system was wrong. Why was this unfair?", options:[
+    {id:"t6u6-q30", lesson:"t6u6-l5", level:3, q:"In the UK Post Office’s Horizon cases, accused people were in effect asked to prove that the computer system was wrong. Why was this unfair?", options:[
       {t:"They couldn’t look inside the system, and those who could didn’t share what they knew", ok:true, why:"The Post Office and Fujitsu had the information, so they had the duty to look into the problem and to tell people."},
       {t:"They had signed a contract, so a court wasn’t allowed to hear them", why:"Courts did hear these cases, but important information was missing."},
-      {t:"The system was so new that nobody at all could understand it", why:"The inquiry found that some employees knew about the system’s faults."},
+      {t:"The system was so new that nobody at all could understand it", why:"A public inquiry found that some employees knew about the system’s faults."},
       {t:"Computers can’t be used as evidence in any court", why:"Computers can be used as evidence. But somebody must check the evidence and share known problems."}]}
     ,
     /* L6 */
@@ -1277,7 +1277,7 @@ ICA.addUnit({
       {t:"A list of all the changes in a new version", why:"A list like this is called a changelog, or release notes."},
       {t:"A copy of the data that is made every night", why:"A copy like this is a backup, and it protects the data. A rollback changes the program."},
       {t:"A return to the last version that worked", ok:true, why:"A rollback is quick if the team kept the old version and practiced the way back."}]},
-    {id:"t6u6-q32", lesson:"t6u6-l6", level:1, q:"A program changes from version 6.2.3 to 6.2.4. In the system from this lesson, what does this usually mean?", options:[
+    {id:"t6u6-q32", lesson:"t6u6-l6", level:1, q:"A program changes from version 6.2.3 to 6.2.4. In semantic versioning, what does this usually mean?", options:[
       {t:"Small repairs, with no new features", ok:true, why:"Only the third number changed, so these are small repairs."},
       {t:"New features that you can start to use", why:"For new features, the second number would change, for example to 6.3.0."},
       {t:"A big change that may stop old files from working", why:"For a big change, the first number would change, to 7.0.0."},

@@ -1439,7 +1439,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u9-l9-x1", after:1, type:"sort", q:"Informative, functional or decorative?", buckets:["Informative","Functional","Decorative"], items:[
+    {id:"d1u9-l9-x1", after:1, type:"sort", q:"Is each image informative, functional or decorative?", buckets:["Informative","Functional","Decorative"], items:[
       {t:"A map of a park’s paths on a website", b:0, why:"People need the information on the map to find their way in the park."},
       {t:"A trash-can icon that deletes a message", b:1, why:"The icon is a button, so its text should name the action."},
       {t:"A pattern of leaves behind a heading", b:2, why:"The leaves add a mood to the page, but they don’t give you any information."},
@@ -1581,7 +1581,7 @@ ICA.addUnit({
       {t:"A", ok:true, why:"Each picture is right next to its words. In lesson 4, you learned to call this spatial contiguity."},
       {t:"B", why:"The reader has to work out which symbol belongs to which line of text."}
     ]},
-    {id:"d1u9-l10-x4", after:4, type:"mcq", q:"Your tester remembers the title but not the rules. What is the best first change?", options:[
+    {id:"d1u9-l10-x4", after:4, type:"mcq", q:"You test your poster of house rules with symbols. Your tester remembers the title but not the rules. What is the best first change?", options:[
       {t:"Make the rules the clear second level", ok:true, why:"The rules are your message, so they should stand out most after the title."},
       {t:"Make the title even bigger so that people notice the page", why:"Your tester already remembers the title. The rules are what they forgot."},
       {t:"Add more colors", why:"More colors alone won’t show readers which part is most important."},
@@ -2292,7 +2292,7 @@ ICA.addUnit({
      {t:"The file format", why:"You choose the file format at the end."},
      {t:"The price of printing", why:"You’ll need the price later, but it isn’t the first thing to decide."}
    ]},
-   {id:"d1u9-q56", lesson:"d1u9-l10", level:2, q:"A tester remembers only one of four rules after ten seconds. Which change is most likely to help?", options:[
+   {id:"d1u9-q56", lesson:"d1u9-l10", level:2, q:"A tester looks at your page of four kitchen rules for ten seconds and remembers only one. Which change is most likely to help?", options:[
      {t:"A picture next to each numbered rule", ok:true, why:"Pictures and words in a clear order are easier to remember. They also help readers who know only a little English."},
      {t:"More decoration around the edges of the page, so that the page catches the eye", why:"Decoration may catch the eye, but it doesn’t help people remember the rules."},
      {t:"Smaller text", why:"If you make the text smaller, it’s harder to read."},
@@ -2310,16 +2310,16 @@ ICA.addUnit({
      {t:"A spreadsheet", why:"You use a spreadsheet to make charts, not icons."},
      {t:"A word processor", why:"A word processor isn’t made for drawing icons."}
    ]},
-   {id:"d1u9-q59", lesson:"d1u9-l10", level:3, q:"In your final explainer, the Warning symbol stands for “No raw meat, fish or eggs”. A tester says it only means “be careful”. What is the best response?", options:[
+   {id:"d1u9-q59", lesson:"d1u9-l10", level:3, q:"On your page of kitchen rules, a warning triangle stands next to the words “No raw meat, fish or eggs”. A tester says the triangle only means “be careful”. What is the best response?", options:[
      {t:"Keep the words; later draw a clearer icon", ok:true, why:"The words already explain the rule, so you can draw a better icon later."},
      {t:"Remove the words, so that the symbol has to work on its own and people learn it", why:"If you remove the words, the rule is harder to understand."},
      {t:"Make the triangle red", why:"A red triangle still doesn’t tell people “no meat.”"},
      {t:"Add a second Warning symbol to make it stronger", why:"If you show two warnings, people still read “be careful,” not “no meat.”"}
    ]},
-   {id:"d1u9-q60", lesson:"d1u9-l10", level:2, q:"Why compare the starting and final versions of the explainer?", options:[
+   {id:"d1u9-q60", lesson:"d1u9-l10", level:2, q:"Why compare your first version of a design with your final one?", options:[
      {t:"To see and name what you learned", ok:true, why:"When you can say what you changed, it’s easier to do it again next time."},
      {t:"To prove that the first version was a complete failure and should be deleted", why:"Your first version shows where you started, so it’s worth keeping."},
-     {t:"Because the lab requires it", why:"You compare the versions to learn from them, not because the lab makes you do it."},
+     {t:"Because a teacher might ask for it", why:"You compare the versions to learn from them, not because someone makes you do it."},
      {t:"To choose the better colors", why:"You compare much more than the colors."}
    ]}
   ]

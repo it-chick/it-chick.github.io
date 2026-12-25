@@ -238,7 +238,7 @@ ICA.addUnit({
      ]}
    ],
    try:[
-    {id:"e2u22-l1-x5", after:0, type:"order", q:"Put these events of the 1962 crisis in the order they happened.", items:[
+    {id:"e2u22-l1-x5", after:0, type:"order", q:"Put these events of the 1962 Cuban missile crisis in the order they happened.", items:[
       {t:"A US spy plane photographs missile sites in Cuba.", why:"The plane took the photographs on October 14, and they started the crisis for the US government."},
       {t:"President Kennedy announces a naval “quarantine” of Cuba.", why:"Kennedy spoke on October 22, after almost a week of secret meetings with his advisers."},
       {t:"The quarantine begins, and the UN’s acting Secretary-General, U Thant, appeals to both sides.", why:"The quarantine began on October 24, as Soviet ships approached the line."},
@@ -259,7 +259,7 @@ ICA.addUnit({
       {t:"It shows that environmental problems are always solved quickly.", why:"Thirteen years passed between the first warning and the treaty, and the ozone layer will take decades to recover. Many other environmental problems have been much harder to solve."},
       {t:"It has no political side, so no theory applies to it.", why:"Governments, firms and poorer countries bargained hard over the treaty. Every lens in this unit has something to say about it."}
     ]},
-    {id:"e2u22-l1-x4", after:3, type:"spot", q:"A student wrote this summary of the great debates. Tap the claims that are wrong or overstated.", ask:"wrong or overstated", parts:[
+    {id:"e2u22-l1-x4", after:3, type:"spot", q:"A student wrote this summary of the “great debates” in International Relations (IR). Tap the claims that are wrong or overstated.", ask:"wrong or overstated", parts:[
       "The field’s history is often told as a series of debates. ",
       {t:"In the first, realists such as E. H. Carr criticized hopes that law and the League could end war.", flag:false, why:"Carr’s *The Twenty Years’ Crisis* (1939) is the classic realist attack on those hopes."},
       " ",
@@ -272,7 +272,7 @@ ICA.addUnit({
       {t:"Realism won the last debate, so the other theories have been disproved.", flag:true, why:"No theory has been disproved in that way. Scholars still use all of these families of theories and argue about them today."}
     ]},
     {id:"e2u22-l1-x6", after:4, type:"mcq", q:"Kenji reads that one democracy once went to war with another and says: “So the theory that democracies don’t fight each other is dead.” What is the best response?", options:[
-      {t:"One case is a puzzle; the test is the pattern across many cases.", ok:true, why:"IR theories describe strong tendencies, so one unusual case is worth studying but doesn’t settle things. Scholars ask whether it was really a war and whether both states were really democracies, and then weigh the case against the whole record. Lesson 6 looks at the evidence in this way."},
+      {t:"One case is a puzzle; the test is the pattern across many cases.", ok:true, why:"IR theories describe strong tendencies, so one unusual case is worth studying but doesn’t settle things. Scholars ask whether it was really a war and whether both states were really democracies, and then weigh the case against the whole record."},
       {t:"He is right: any single exception proves a theory wrong completely and forever.", why:"Almost every theory in the social sciences would fail that standard, because they describe tendencies, not iron laws."},
       {t:"Exceptions don’t matter at all; a theory can never be wrong.", why:"If no evidence could ever count against an idea, it wouldn’t be a theory. Many exceptions would be a serious problem for this one."},
       {t:"He should pick another theory he likes better instead.", why:"Liking a theory doesn’t test it. Kenji needs to ask what the evidence shows."}
@@ -397,7 +397,7 @@ ICA.addUnit({
       {t:"It doesn’t matter, because the structure of the system decides everything.", why:"That sounds more like a crude version of neorealism. Morgenthau was a classical realist, and he thought leaders’ choices and prudence mattered a great deal."},
       {t:"She should first ask the United Nations to become a world government.", why:"Morgenthau didn’t expect a world government. He gave advice on how to act prudently under anarchy."}
     ]},
-    {id:"e2u22-l2-x11", after:3, type:"sort", q:"Two of these systems are for practice, and two are from history. Is each one closer to bipolar or multipolar?", buckets:["Bipolar","Multipolar"], items:[
+    {id:"e2u22-l2-x11", after:3, type:"sort", q:"Two of these systems are made-up examples, and two are from history. Is each one closer to bipolar or multipolar?", buckets:["Bipolar","Multipolar"], items:[
       {t:"Two great powers each spend about 40% of the great-power total; three smaller ones share the rest.", b:0, why:"When two powers are far ahead of all the others, the system is bipolar."},
       {t:"Five great powers each spend between 17% and 23% of the total.", b:1, why:"When several great powers are about the same size, the system is multipolar."},
       {t:"Europe before 1914, with Britain, France, Germany, Russia and Austria-Hungary as great powers.", b:1, why:"These five great powers had broadly similar weight, and this period is the classic example of a multipolar system."},
@@ -891,7 +891,7 @@ ICA.addUnit({
    try:[
     {id:"e2u22-l4-x1", after:1, type:"mcq", q:"What did Wendt mean by “anarchy is what states make of it”?", options:[
       {t:"Anarchy’s effects depend on ideas that states share and can change.", ok:true, why:"Wendt argued that the lack of a world government has no fixed effect. States can treat each other as enemies, rivals or friends, depending on the shared understandings they create. In his view, self-help isn’t built into anarchy but grows out of how states interact and see each other."},
-      {t:"States can simply vote to create a world government whenever they like.", why:"Wendt wasn’t talking about a world government. All three of his cultures are forms of anarchy."},
+      {t:"States can simply vote to create a world government whenever they like.", why:"Wendt wasn’t talking about a world government. All three of his “cultures” (of enemies, rivals and friends) are forms of anarchy."},
       {t:"Anarchy means chaos, and states make it worse by fighting.", why:"In IR, anarchy means that there’s no government above states. It doesn’t mean chaos, and Wendt’s point was that anarchy can be friendly or hostile."},
       {t:"Power and weapons don’t exist; only ideas are real.", why:"Constructivists accept that weapons and wealth are real. They argue that what these things mean depends on shared ideas."}
     ]},
@@ -1145,11 +1145,11 @@ ICA.addUnit({
     {id:"e2u22-l5-x8", after:0, type:"explain", q:"A government report asks how to make a country’s garment factories more efficient. Using Robert Cox’s distinction, explain how a critical theorist would read the same situation differently.", size:"3–5 sentences", model:"Cox argued that ‘theory is always for someone and for some purpose’. The report is problem-solving theory. It takes the world as given, with its factories, wages and trade rules, and asks how to make it run more smoothly. A critical theorist asks how that order came about, whose interests it serves and how it could change. They might ask who works the lines, how much they are paid and who owns the profits. They might also ask why the country is placed where it is in the world economy. A world-systems lens might call that place the periphery. Both are useful, but they serve different people.", points:["Explains the meaning of ‘theory is always for someone and for some purpose’", "Describes problem-solving theory as taking the world as given", "Describes critical theory as asking how the order arose, whose interests it serves and how it could change", "Applies the critical questions to the garment factories"]},
     {id:"e2u22-l5-x3", after:1, type:"mcq", q:"Oluwaseun reads that a country exports mostly unprocessed cocoa and imports most of its chocolate and machinery. Which lens explains this pattern most directly?", options:[
       {t:"World-systems theory: the periphery sells raw materials and buys high-value goods.", ok:true, why:"The country sells cheap raw materials and buys expensive finished goods. Wallerstein and the dependency theorists described this pattern of trade between core and periphery."},
-      {t:"The security dilemma: the country is arming against its neighbors.", why:"The article is about trade and doesn’t mention weapons or fear. The security dilemma is a realist idea about arms build-ups."},
+      {t:"The security dilemma: the country is arming against its neighbors.", why:"The pattern is about trade, and nothing here mentions weapons or fear. The security dilemma is a realist idea about arms build-ups."},
       {t:"Wendt’s Kantian culture: the country sees its trading partners as friends, so it trusts them.", why:"Friendship might affect trade, but it doesn’t explain why the country sells raw materials and buys finished goods."},
       {t:"Pluralism in the English School: states agree only on sovereignty.", why:"Pluralism is about how many rules international society shares. It doesn’t explain trade patterns."}
     ]},
-    {id:"e2u22-l5-x9", after:2, type:"mcq", q:"Why did China and India join the ozone treaty only after 1990, according to a Marxist reading?", options:[
+    {id:"e2u22-l5-x9", after:2, type:"mcq", q:"The Montreal Protocol (1987) protects the ozone layer by phasing out chemicals called CFCs. Why did China and India join this treaty only after 1990, according to a Marxist reading?", options:[
       {t:"A fund was created to pay for their switch to safer chemicals.", ok:true, why:"China and India argued that rich countries had caused most of the problem, because they had made and used most CFCs. So a Marxist looks at who pays: poorer countries wanted help before they took on the costs."},
       {t:"They were not allowed to join the treaty before 1990, because of a rule on membership.", why:"Every state was allowed to join the treaty. China and India asked whether joining was affordable and fair."},
       {t:"They had never used any CFCs.", why:"Both countries used CFCs, and their use was growing, so the cost of switching mattered to them."},
@@ -1166,7 +1166,7 @@ ICA.addUnit({
       {t:"Diplomacy depended on the unpaid work of diplomats’ spouses, who were mostly women.", b:1, why:"Enloe’s feminist work makes women’s hidden work visible, and this sentence does the same for diplomats’ spouses."},
       {t:"Leaders feared looking “soft”, and that narrowed the options they would consider.", b:1, why:"The word “soft” points to ideas about masculinity. A feminist lens asks how such ideas shape policy."},
       {t:"Capitalist rivalry for markets and colonies drove imperial expansion.", b:0, why:"Lenin made this Marxist argument about imperialism."},
-      {t:"A ceasefire was negotiated without the women’s groups that had arranged local truces.", b:1, why:"Feminist scholars ask whose experience is left out of peace talks. Resolution 1325 raises the same question."},
+      {t:"A ceasefire was negotiated without the women’s groups that had arranged local truces.", b:1, why:"Feminist scholars ask whose experience is left out of peace talks. UN Resolution 1325 on women, peace and security raises the same question."},
       {t:"A leading power’s economic ideas came to look like common sense everywhere.", b:0, why:"Cox and Gramsci call this hegemony, and their ideas belong to the Marxist family."}
     ]}
    ],
@@ -2082,7 +2082,7 @@ ICA.addUnit({
      {t:"The first debate was really about statistics and measurement, not about power at all", why:"Statistics and measurement belong to the second debate, between traditionalists and behavioralists."},
      {t:"There have never been any disagreements in IR", why:"IR is full of disagreements. Wilson questioned one particular story about them."}
    ]},
-   {id:"e2u22-q07", lesson:"e2u22-l6", level:1, q:"In the 1962 crisis, what did the Soviet Union agree to on October 28?", options:[
+   {id:"e2u22-q07", lesson:"e2u22-l6", level:1, q:"In the 1962 Cuban missile crisis, what did the Soviet Union agree to on October 28?", options:[
      {t:"To remove its missiles from Cuba", ok:true, why:"Khrushchev announced that the missiles would be removed. In return, the US promised not to invade Cuba and made a private promise about the missiles in Turkey."},
      {t:"To place more missiles in Cuba", why:"The crisis didn’t end with more missiles in Cuba. The Soviet Union agreed to withdraw them."},
      {t:"To join a military alliance with the United States", why:"The two countries didn’t form an alliance. They remained Cold War rivals."},
@@ -2094,13 +2094,13 @@ ICA.addUnit({
      {t:"A single case that doesn’t fit proves a theory completely wrong", why:"IR theories describe tendencies. One odd case is a puzzle, but many odd cases would be a problem."},
      {t:"Theories are just political ideologies with academic names", why:"Theories aim to explain or understand, while ideologies are programs for action. A liberal theorist may vote any way."}
    ]},
-   {id:"e2u22-q47", lesson:"e2u22-l6", level:1, q:"What did the fund agreed by the ozone treaty’s parties in 1990 do?", options:[
+   {id:"e2u22-q47", lesson:"e2u22-l6", level:1, q:"The Montreal Protocol (1987) protects the ozone layer by phasing out chemicals called CFCs. In 1990, the treaty’s parties agreed on a fund. What does this fund do?", options:[
      {t:"It helps pay for developing countries to switch to safer chemicals", ok:true, why:"The fund helped bring poorer countries into the treaty. They also got ten extra years to meet each deadline."},
      {t:"It pays scientists to study the ozone layer over Antarctica", why:"Research mattered too, but this fund pays for developing countries to switch away from chemicals that destroy ozone."},
      {t:"It pays rich countries to keep making CFCs", why:"The treaty set out to end CFCs, so its fund doesn’t pay anyone to keep making them."},
      {t:"It buys military equipment for the UN", why:"The fund has nothing to do with military equipment."}
    ]},
-   {id:"e2u22-q48", lesson:"e2u22-l6", level:1, q:"In the usual “great debates” story, what was the second debate (1950s–1960s) about?", options:[
+   {id:"e2u22-q48", lesson:"e2u22-l6", level:1, q:"In the usual story of the “great debates” in International Relations, what was the second debate (1950s–1960s) about?", options:[
      {t:"History, law and philosophy against measurement and statistics", ok:true, why:"“Traditional” scholars argued against “behavioralists”, who wanted to use measurement and statistics."},
      {t:"“Idealists” against realists", why:"In the usual story, idealists and realists argued in the first debate (1930s–1940s)."},
      {t:"Realists, liberals and Marxists over the best picture of the world", why:"Realists, liberals and Marxists argued in the inter-paradigm debate of the 1970s–1980s."},
@@ -2175,7 +2175,7 @@ ICA.addUnit({
      {t:"The two countries no longer have armies", why:"Both countries still have armed forces. Their relationship has changed, but they haven’t disarmed."}
    ]},
    {id:"e2u22-q18", lesson:"e2u22-l7", level:2, q:"An analyst warns: “If our leaders treat every neighbor as a threat, they may create the very threats they fear.” Which critique of realism is this?", options:[
-     {t:"Realism can be self-fulfilling", ok:true, why:"If a state acts as if everyone is an enemy, it can push others to become enemies. The lesson lists this as one of the critiques of realism."},
+     {t:"Realism can be self-fulfilling", ok:true, why:"If a state acts as if everyone is an enemy, it can push others to become enemies. This is a well-known critique of realism."},
      {t:"Realism did not foresee the peaceful end of the Cold War", why:"That critique is about failing to predict big changes (Gaddis, 1992). The analyst is talking about something else."},
      {t:"Realism leaves out what happens inside states", why:"That critique is about elections, ideology and government offices. The analyst is worried about creating threats."},
      {t:"Realism reflects one masculine ideal", why:"Feminist scholars such as Tickner make that critique. The analyst is talking about a prophecy that fulfills itself."}
@@ -2328,11 +2328,11 @@ ICA.addUnit({
      {t:"International law", why:"International law is one of Bull’s five institutions."},
      {t:"The balance of power", why:"States share an interest in stopping any one state from dominating, so Bull counted the balance of power as an institution too."}
    ]},
-   {id:"e2u22-q58", lesson:"e2u22-l9", level:3, q:"Which reading of the ozone treaty fits the English School best?", options:[
+   {id:"e2u22-q58", lesson:"e2u22-l9", level:3, q:"The Montreal Protocol (1987) protects the ozone layer by phasing out chemicals called CFCs. Which reading of this treaty fits the English School best?", options:[
      {t:"International law at work: a treaty every state joined set binding rules", ok:true, why:"Governments kept the rules of the treaty and tightened them. For the English School, international law is one of the core institutions of international society."},
      {t:"Rich countries caused most of the damage, so poorer ones demanded money to help them switch", why:"A Marxist would read the treaty this way and ask who pays."},
      {t:"Scientists changed what CFCs meant", why:"A constructivist would read the treaty this way and ask how meanings changed."},
-     {t:"The strongest state backed it because its firms had substitutes", why:"A realist would read the treaty this way and look at the interests of the most powerful."}
+     {t:"The strongest state backed it because its firms had substitutes for CFCs", why:"A realist would read the treaty this way and look at the interests of the most powerful."}
    ]},
    /* ---- e2u22-l5 ---- */
    {id:"e2u22-q03", lesson:"e2u22-l5", level:2, q:"What did Robert Cox mean by “theory is always for someone and for some purpose”?", options:[
@@ -2378,9 +2378,9 @@ ICA.addUnit({
      {t:"They were written mainly by colonized peoples about themselves", why:"Said studied how Western writers, artists and scholars pictured others."},
      {t:"They made trade between East and West fairer", why:"Said didn’t argue that. He focused on how knowledge served empire."}
    ]},
-   {id:"e2u22-q45", lesson:"e2u22-l10", level:2, q:"Which reading of the ozone treaty is most clearly postcolonial?", options:[
+   {id:"e2u22-q45", lesson:"e2u22-l10", level:2, q:"The Montreal Protocol (1987) protects the ozone layer by phasing out chemicals called CFCs. Which reading of this treaty is most clearly postcolonial?", options:[
      {t:"Rich countries set the first rules; poorer ones won time and money only by pressing", ok:true, why:"The rich countries had made most CFCs. A postcolonial reading asks who wrote the rules and how formerly colonized countries had to push for fair terms."},
-     {t:"The most powerful state backed it because its firms had substitutes", why:"This is a realist reading, because it looks at the interests of the strongest player."},
+     {t:"The most powerful state backed it because its firms had substitutes for CFCs", why:"This is a realist reading, because it looks at the interests of the strongest player."},
      {t:"Yearly reports and meetings made promises easy to check", why:"This is the liberal reading, because it looks at what institutions do."},
      {t:"Scientists changed what CFCs meant, from wonder chemicals to dangerous pollutants of the sky", why:"This is the constructivist reading, because it looks at how meanings change."}
    ]},
@@ -2428,20 +2428,20 @@ ICA.addUnit({
      {t:"Treating regions as unimportant", why:"Global IR puts regions and regionalism at the center."}
    ]},
    {id:"e2u22-q44", lesson:"e2u22-l11", level:3, q:"A columnist writes: “Chinese thought teaches that world order should be harmonious, so China’s foreign policy is always peaceful.” What would a careful Global IR scholar say?", options:[
-     {t:"Traditions are diverse, and ideas don’t automatically decide policy", ok:true, why:"Global IR rejects essentialism and exceptionalism. Critics also warn that “harmony” readings can serve state agendas, and scholars such as Callahan have criticized uses of tianxia that present hierarchy as harmony."},
+     {t:"Traditions are diverse, and ideas don’t automatically decide policy", ok:true, why:"Global IR rejects essentialism and exceptionalism. Critics also warn that “harmony” readings can serve state agendas. Callahan, for one, has criticized uses of tianxia (“all under heaven”) that present hierarchy as harmony."},
      {t:"The columnist is right, because Global IR says each civilization has one view", why:"Global IR says the opposite. There are many different views within each tradition."},
      {t:"Chinese thought has nothing to say about world order", why:"Chinese scholars have developed several theories of world order (tianxia, relational theory, moral realism). The columnist’s claim is a problem because it’s so sweeping."},
      {t:"Only Western theories can describe Chinese policy", why:"Global IR argues that theories from many traditions can contribute, and Chinese traditions are one example."}
    ]},
-   {id:"e2u22-q65", lesson:"e2u22-l11", level:2, q:"Which detail would a Global IR reading of the ozone treaty bring forward?", options:[
+   {id:"e2u22-q65", lesson:"e2u22-l11", level:2, q:"The Montreal Protocol (1987) protects the ozone layer by phasing out chemicals called CFCs. Which detail would a Global IR reading of this treaty bring forward?", options:[
      {t:"An Egyptian scientist led the UN agency in charge, and developing countries won a fund", ok:true, why:"Mostafa Tolba led the UN Environment Programme, and developing countries won extra time as well as a fund. Global IR asks who else shaped the outcome, beyond the most powerful states."},
-     {t:"The most powerful state’s firms had substitutes", why:"A realist would point to the interests of the most powerful state."},
+     {t:"The most powerful state’s firms had substitutes for CFCs", why:"A realist would point to the interests of the most powerful state."},
      {t:"Yearly reports made cheating easy to spot", why:"A liberal would point to how institutions build trust."},
      {t:"The words “ozone hole” made the danger easy for ordinary people everywhere to picture and fear", why:"A poststructural scholar would point to this detail, because it’s about language."}
    ]},
-   {id:"e2u22-q66", lesson:"e2u22-l11", level:3, q:"Mei wants to explain why two rival states keep building warships. Which plan fits the unit’s advice best?", options:[
+   {id:"e2u22-q66", lesson:"e2u22-l11", level:3, q:"Mei wants to explain why two rival states keep building warships. Which plan is best?", options:[
      {t:"Start with realism, then ask what other lenses notice and whose voice is missing", ok:true, why:"Realism is strongest on arms races, so it’s a good place to start. Good analysts then test it and add other lenses where they help."},
-     {t:"Use only Global IR, because it has now replaced all the other theories in the unit", why:"Global IR adds to the other theories and doesn’t replace them."},
+     {t:"Use only Global IR, because it has now replaced all the other theories", why:"Global IR adds to the other theories and doesn’t replace them."},
      {t:"Pick the lens she likes best and ignore the rest", why:"Mei may like a lens that doesn’t fit her question. She should match the lens to the question and then check what it misses."},
      {t:"Avoid theory, because the facts speak for themselves", why:"Everyone uses a lens, often without noticing. It’s better to choose one on purpose."}
    ]}

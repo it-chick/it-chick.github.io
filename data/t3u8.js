@@ -708,7 +708,7 @@ ICA.addUnit({
             [
               "Put ages into three bands",
               "`cut(survey$age, breaks = c(-Inf, 30, 45, Inf), …)`",
-              "You give `cut()` the fence posts, and it puts the numbers into bands."
+              "You give `cut()` the break points, and it puts the numbers into bands."
             ],
             [
               "A new table with an extra column, leaving `survey` as it is",
@@ -744,10 +744,10 @@ ICA.addUnit({
           answer:6,
           tol:0,
           unit:"people",
-          why:"With `right = FALSE`, a band includes its lower post and stops before its upper one, so this one goes from 30 up to but not including 45. That’s 31, 38, 33, 41, 36 and 30: **6** people. 45 goes into “45 and over”.",
+          why:"With `right = FALSE`, a band includes its lower break and stops before its upper one, so this one goes from 30 up to but not including 45. That’s 31, 38, 33, 41, 36 and 30: **6** people. 45 goes into “45 and over”.",
           wrongs:[
-            {v:5, tol:0, why:"You left out the 30-year-old. With `right = FALSE`, a value on a post goes into the band on its right, so 30 is in “30 to 44”."},
-            {v:7, tol:0, why:"You included the 45-year-old. 45 is a post, and with `right = FALSE` it goes into the band on its right, “45 and over”."},
+            {v:5, tol:0, why:"You left out the 30-year-old. With `right = FALSE`, a value equal to a break goes into the band above it, so 30 is in “30 to 44”."},
+            {v:7, tol:0, why:"You included the 45-year-old. 45 is a break, and with `right = FALSE` it goes into the band above it, “45 and over”."},
             {v:4, tol:0, why:"4 is the number of people under 30 (24, 29, 27 and 22)."}
           ],
           after:3
@@ -1632,7 +1632,7 @@ ICA.addUnit({
           q:"Does each call make the table **longer** (more rows) or **wider** (more columns)?",
           buckets:["Longer", "Wider"],
           items:[
-            {t:"`pivot_longer(walks, week1:week3, names_to = \"week\", values_to = \"km\")`", b:0, why:"This call stacks 3 columns into rows, so 3 rows become 9."},
+            {t:"`pivot_longer(walks, week1:week3, names_to = \"week\", values_to = \"km\")`", b:0, why:"This call stacks 3 columns into rows, so each row becomes 3 rows."},
             {t:"`pivot_wider(long, names_from = week, values_from = km)`", b:1, why:"Each week gets its own column, so 9 rows become 3."},
             {t:"`count(survey, group, answer) |> pivot_wider(names_from = answer, values_from = n)`", b:1, why:"Each answer becomes a column, and you get a cross-table."},
             {t:"`reshape(walks, direction = \"long\", …)`", b:0, why:"In base R, reshape() with direction = \"long\" stacks columns into rows."}
@@ -2965,16 +2965,16 @@ ICA.addUnit({
         {
           id:"t3u8-l6-x2",
           type:"number",
-          q:"Amara’s known case: group A has one Yes and one No; group B has two Yes. What share of group B answered Yes? (Give a proportion between 0 and 1.)",
+          q:"Amara makes a tiny test case: group A has one Yes and one No, and group B has two Yes. What share of group B answered Yes? (Give a proportion between 0 and 1.)",
           answer:1,
           tol:0,
           unit:"",
-          why:"Both people in group B said Yes: 2 ÷ 2 = 1 (100%). `prop.table(tab, margin = 1)` gives this answer too, and the AI’s code had to match it.",
+          why:"Both people in group B said Yes: 2 ÷ 2 = 1 (100%). `prop.table(tab, margin = 1)` gives this answer too, so correct code must match it.",
           wrongs:[
             {
               v:0.5,
               tol:0,
-              why:"0.5 is what the AI’s `prop.table(tab)` printed: 2 Yes divided by all 4 people in the table. For a group’s share, divide by the size of that group, 2."
+              why:"0.5 is what `prop.table(tab)` prints without a margin: 2 Yes divided by all 4 people in the table. For a group’s share, divide by the size of that group, 2."
             },
             {v:0.75, tol:0, why:"0.75 is the share of all four people who said Yes (3 of 4). The question asks only about group B."},
             {v:2, tol:0, why:"2 is the number of Yes answers. To get the share, divide it by the size of the group: 2 ÷ 2."}
@@ -3113,12 +3113,12 @@ ICA.addUnit({
             {
               t:"A bar chart of two means with the y-axis from 60 to 72",
               b:0,
-              why:"People judge bars by their length, so the axis must start at 0. Here, a difference of 6% looks like nearly 80%."
+              why:"People judge bars by their length, so the axis must start at 0. Otherwise a small difference between the means can look huge."
             },
             {
               t:"A line chart of daily temperatures with the y-axis from 10 to 25 °C",
               b:1,
-              why:"A line chart shows change by position, not by length, so the axis can fit the data (Unit 4)."
+              why:"A line chart shows change by position, not by length, so the axis can fit the data."
             },
             {t:"`scale_color_viridis_d()` to tell two groups apart", b:1, why:"viridis was designed so that people with common color vision deficiencies can read it, and it also works in grayscale."},
             {t:"Only red and green to tell two groups apart", b:0, why:"Many people can’t tell red from green. Use a color-blind-safe palette, or add shapes or labels."},
@@ -4235,7 +4235,7 @@ ICA.addUnit({
         },
         {t:"Removes rows that don’t match a condition", why:"You’d use filter() to remove rows."},
         {t:"Changes the order of rows", why:"You’d use arrange() to change the order of rows."},
-        {t:"Combines two tables into one", why:"To combine two tables, you need a join, such as `merge()` (Lesson 6). `mutate()` works on one table."}
+        {t:"Combines two tables into one", why:"To combine two tables, you need a join, such as `merge()`. `mutate()` works on one table."}
       ]
     },
     {
@@ -4609,7 +4609,7 @@ ICA.addUnit({
           ok:true,
           why:"If you map color to name, ggplot2 also groups the points, so each walker gets their own line."
         },
-        {t:"`ggplot(long, aes(x = week, y = km)) + geom_line()`", why:"There’s no grouping here, so ggplot2 joins all nine points into one zigzag line."},
+        {t:"`ggplot(long, aes(x = week, y = km)) + geom_line()`", why:"There’s no grouping here, so ggplot2 joins all the points into one zigzag line."},
         {t:"`ggplot(long, aes(x = name, y = km)) + geom_line()`", why:"The names would be on the x-axis, but a line should follow time (week)."},
         {t:"`ggplot(walks, aes(x = week1, y = week2)) + geom_line()`", why:"This plots week 1 against week 2 from the wide table. It doesn’t show change over time."}
       ]
@@ -4918,7 +4918,7 @@ ICA.addUnit({
         {
           t:"`geom_col()` stacked every row’s score into a total",
           ok:true,
-          why:"geom_col() draws the values as they are and stacks rows with the same x position, so each bar is six scores added up. Calculate the means first."
+          why:"geom_col() draws the values as they are and stacks rows with the same x position, so each bar is a group’s scores added up. Calculate the means first."
         },
         {
           t:"The axis was truncated, which makes the gap look far bigger",
@@ -4953,8 +4953,8 @@ ICA.addUnit({
       level:2,
       q:"`cut(c(10, 20, 30), breaks = c(-Inf, 20, Inf), labels = c(\"low\", \"high\"), right = FALSE)`. Which label does the value 20 get?",
       options:[
-        {t:"high", ok:true, why:"20 is right on the post. With `right = FALSE`, a value on a post goes into the band on its right, “high”."},
-        {t:"low", why:"You’d get “low” without `right = FALSE`. By default, a value on a post goes into the band on its left."},
+        {t:"high", ok:true, why:"20 is exactly on a break. With `right = FALSE`, a value on a break goes into the band above it, “high”."},
+        {t:"low", why:"You’d get “low” without `right = FALSE`. By default, a value on a break goes into the band below it."},
         {t:"NA, because 20 is on the boundary", why:"Every value between −Inf and Inf gets a band. You only have to work out which one."},
         {t:"Both labels", why:"Each value goes into only one band."}
       ]

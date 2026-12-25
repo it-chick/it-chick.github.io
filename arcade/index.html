@@ -21,26 +21,26 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
-<script src="../shared/catalog.js?v=hd8c84111b0"></script>
-<script src="../shared/engine.js?v=h5897aec318"></script>
+<script src="../shared/catalog.js?v=h4c897be435"></script>
+<script src="../shared/engine.js?v=h13639e62cb"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
-<script src="../shared/score.js?v=hf9848f8c26"></script>
+<script src="../shared/score.js?v=hf36b87ed02"></script>
 <script src="../shared/kanjilab.js?v=hdce0828619"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=h86a89d2234"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
-<script src="../shared/arcadefx.js?v=h61b5709bc7"></script>
+<script src="../shared/arcadefx.js?v=h30c0dab661"></script>
 <script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="prizes.css?v=h735b8ca063">
 <script src="../shared/mosaics.js?v=hce40c58cb0"></script>
 <script src="../shared/gamesystem.js?v=h7d89397754"></script>
-<script src="../shared/prizes.js?v=he45f933942"></script>
+<script src="../shared/prizes.js?v=hd7aa2eaa2c"></script>
 <script src="../shared/critters.js?v=h66c6faf01c"></script>
-<script src="../shared/friends.js?v=h1a3afc477c"></script>
+<script src="../shared/friends.js?v=hfca9cf11e4"></script>
 <script src="../shared/arcadebank.js?v=h2d1fa90525"></script>
-<script src="../data/arcade-bank.js?v=h94045731cb"></script>
+<script src="../data/arcade-bank.js?v=h9900ae71d2"></script>
 <script src="daily.js"></script>
 <script src="lesson-scenes.js?v=h9d44dacf21"></script>
 <style>
@@ -1221,9 +1221,9 @@ function shelf(){ var bg = ICA.load().arcade.badges || {}, ids = Object.keys(bg)
    shows the count. Without prizes.js nothing costs a token and the line is left out. */
 function tokHub(){ var PZ = window.ICAPrizes; if (!PZ || !PZ.tokens) return ''; PZ.css(); var t = PZ.tokens();
   return '<p class="tk-hub" id="tk-hub">'+PZ.TOKEN_SVG+'<span class="tk-n" aria-live="polite"><b data-tk-n>'+t.total+'</b> <span data-tk-w>'+(t.total === 1 ? 'token' : 'tokens')+'</span></span>'+
-    '<span class="tk-x">1 token a run. '+PZ.TOK.free+' free every day, +1 for each lesson you finish. Learning games are free.</span></p>'; }
+    '<span class="tk-x">1 token a game. '+PZ.TOK.free+' free every day, +1 for each lesson you finish. Learning games are free.</span></p>'; }
 /* Today's Challenge: the first run each day is free, then 1 token a run. The out-of-tokens screen sends learners to the free games. */
-function todayCost(){ var PZ = window.ICAPrizes; if (!PZ || !PZ.challengeFree) return ''; return PZ.challengeFree() ? 'Free today' : '1 token a run'; }
+function todayCost(){ var PZ = window.ICAPrizes; if (!PZ || !PZ.challengeFree) return ''; return PZ.challengeFree() ? 'Free today' : '1 token a game'; }
 /* Languages (English mode, step 1, owner-approved Dec 2026): a Japanese | English switch under the heading picks the
    target language; the choice is kept in the settings store (settings.lang, "ja" or "en"; Japanese if never set).
    Japanese shows the eleven Japanese games; English shows Syllable Stomp and the English versions of the Japanese games. The Hide/Show button folds the whole grid and counts the chosen language's games. */
@@ -1384,7 +1384,7 @@ function playOn(){ if (!playFrom) playFrom = Date.now(); }
 function playOff(){ if (!playFrom) return; var now = Date.now(), s = sessGet(); if (s.last && playFrom - s.last > 5*60000) s.t = 0;   // a 5-minute gap starts a new session
   s.t += now - playFrom; s.last = now; playFrom = 0; sessPut(s); }
 function brkCard(){ var s = sessGet(); if (s.t < 10*60000 || Date.now() - s.last > 5*60000) return '';
-  return '<div class="brk" role="status"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><p><b>Nice run!</b> That’s about '+Math.round(s.t/60000)+' minutes of play. Time for a break? Stretch, grab some water, rest your eyes.</p><button type="button" class="btn small" data-brk>Keep playing</button></div>'; }
+  return '<div class="brk" role="status"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><p><b>Nice playing!</b> That’s about '+Math.round(s.t/60000)+' minutes of play. Time for a break? Stretch, grab some water, rest your eyes.</p><button type="button" class="btn small" data-brk>Keep playing</button></div>'; }
 
 /* ---------- entering a game ---------- */
 /* the sound switches sit in the top bar on the Arcade home only; every other screen has them in its game bar */

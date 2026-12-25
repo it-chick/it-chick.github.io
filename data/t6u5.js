@@ -404,7 +404,7 @@ ICA.addUnit({
      id:"t6u5-l1-x6",
      after:6,
      type:"sort",
-     q:"An IT manager has one hour. Which jobs belong in this first hour, and which can wait?",
+     q:"An IT manager has one hour to make an organization safer. Which jobs belong in this hour, and which can wait?",
      buckets:["First hour", "Can wait"],
      items:[
       {t:"Close the accounts of three people who left last year", b:0, why:"The manager can do this quickly, and an old open account is an easy way in."},
@@ -630,7 +630,7 @@ ICA.addUnit({
      id:"t6u5-l2-x1",
      after:0,
      type:"number",
-     q:"Maersk installed its systems again on about 4,000 servers and 45,000 PCs in ten days. About how many machines is that per day?",
+     q:"After a cyberattack, the company Maersk installed its systems again on about 4,000 servers and 45,000 PCs in ten days. About how many machines is that per day?",
      answer:4900,
      tol:50,
      unit:"machines a day",
@@ -664,7 +664,7 @@ ICA.addUnit({
      q:"Why are integrity problems often found late?",
      options:[
       {t:"They happen only in very old systems that nobody uses", why:"Any system can hold wrong data, and new ones can too."},
-      {t:"Attackers prefer to steal data, so nobody needs to look for changes", why:"The false bank account in Lesson 1 was a change, and it cost $120 million."},
+      {t:"Attackers prefer to steal data, so nobody needs to look for changes", why:"A false bank account on an invoice is a change like this too, and in one case it cost $120 million."},
       {t:"Everything still opens and looks normal", ok:true, why:"Wrong data doesn’t send a warning. Someone has to compare it with another source."},
       {t:"The law says that companies must keep them secret at first", why:"No general law says this. The problem stays secret because people just don’t see it."}
      ]
@@ -948,7 +948,7 @@ ICA.addUnit({
      id:"t6u5-l3-x2",
      after:1,
      type:"match",
-     q:"A museum asks six questions. Match each one with its job.",
+     q:"A museum asks six questions about security. Match each one with its job in NIST’s framework.",
      pairs:[
       ["Who may decide to close the ticket system?", "Govern", "The museum is asking who may decide. Decisions like this belong to Govern."],
       ["Which computers and apps do we have?", "Identify", "You can’t look after things that you don’t know about."],
@@ -964,7 +964,7 @@ ICA.addUnit({
      type:"mcq",
      q:"A shop’s warning system has sent no messages for three months. What should the owner do first?",
      options:[
-      {t:"Celebrate, because three months without a warning proves that nothing happened", why:"The warning system could also be broken, as it was at Equifax."},
+      {t:"Celebrate, because three months without a warning proves that nothing happened", why:"The warning system could also be broken. This happened at the company Equifax."},
       {t:"Buy a second warning system from another company, and compare the two", why:"A second system costs money, and nobody has checked the first one yet."},
       {t:"Make a harmless test, to see if a warning arrives", ok:true, why:"For example, the owner can sign in from a new device. If no message comes, something is wrong with the tool or the mailbox."},
       {t:"Turn it off, because it uses power and doesn’t find anything", why:"Without the system, the shop would have no way to notice a problem."}
@@ -1248,7 +1248,7 @@ ICA.addUnit({
      id:"t6u5-l4-x1",
      after:0,
      type:"mcq",
-     q:"Three real passwords were stolen. Why couldn’t the attackers sign in?",
+     q:"Attackers sent workers a link to a copy of their company’s sign-in page. Three typed their real passwords. Why couldn’t the attackers sign in?",
      options:[
       {t:"The three employees changed their passwords in the same second", why:"Nobody can change a password that fast. The security team reset the passwords afterward."},
       {t:"Sign-in also needed a key that works only on the real site", ok:true, why:"The key checks the address of the website, and the copy had a different address."},
@@ -1273,7 +1273,7 @@ ICA.addUnit({
      id:"t6u5-l4-x3",
      after:3,
      type:"mcq",
-     q:"Which sentence describes the Zurich study fairly?",
+     q:"Researchers from Zurich tested security training in one large company. Which sentence describes the study fairly?",
      options:[
       {t:"It proves that all security training in the world is useless", why:"The study tested one kind of training in one company. That can’t prove anything about all training."},
       {t:"It shows that employees shouldn’t be asked about false messages", why:"The employees’ reports found new attacks quickly, so it’s useful to ask them."},
@@ -1285,7 +1285,7 @@ ICA.addUnit({
      id:"t6u5-l4-x4",
      after:4,
      type:"sort",
-     q:"Which details help the IT team, and which can be left out of the first report?",
+     q:"You may have fallen for a false email. Which details help the IT team, and which can be left out of your first report?",
      buckets:["Helps right away", "Can be left out"],
      items:[
       {t:"“It was at about 2:15.”", b:0, why:"The time helps them find the message and any sign-ins after it."},
@@ -1563,7 +1563,7 @@ ICA.addUnit({
      id:"t6u5-l5-x2",
      after:1,
      type:"number",
-     q:"The Equifax web page needed 3 databases, and the attackers reached 48 more. How many databases could they reach in total?",
+     q:"At the company Equifax, a web page needed 3 databases, but attackers who broke in reached 48 more. How many databases could they reach in total?",
      answer:51,
      tol:0,
      unit:"databases",
@@ -1840,7 +1840,7 @@ ICA.addUnit({
      id:"t6u5-l6-x1",
      after:1,
      type:"number",
-     q:"The file was opened on March 18, 2021, and the files were locked on May 14. How many days are between the two dates?",
+     q:"In an attack on Ireland’s health service, a harmful file was opened on March 18, 2021. Files were locked on May 14. How many days are between these dates?",
      answer:57,
      tol:0,
      unit:"days",
@@ -1856,7 +1856,7 @@ ICA.addUnit({
      id:"t6u5-l6-x2",
      after:1,
      type:"order",
-     q:"Put the events in Ireland in order.",
+     q:"Put these events of the 2021 cyberattack on Ireland’s health service (the HSE) in order.",
      items:[
       {t:"A harmful spreadsheet is opened on one computer", why:"This happened on March 18."},
       {t:"The first HSE servers are reached", why:"The attackers reached them on May 7, about seven weeks later."},
@@ -1882,7 +1882,7 @@ ICA.addUnit({
      id:"t6u5-l6-x4",
      after:4,
      type:"mcq",
-     q:"Why did the HSE switch off all its systems, although many still worked?",
+     q:"In 2021, Ireland’s health service (the HSE) was attacked. Why did it switch off all its systems, although many still worked?",
      options:[
       {t:"To save electricity until the experts arrived in the morning", why:"They did it for safety and not to save electricity. The decision cost hospitals a great deal."},
       {t:"To stop the attack from reaching more machines", ok:true, why:"This is called containment. You accept some damage now to prevent greater damage."},
@@ -1894,7 +1894,7 @@ ICA.addUnit({
      id:"t6u5-l6-x5",
      after:8,
      type:"match",
-     q:"Match each protection with the stage it works on best.",
+     q:"Match each protection with the stage of an attack where it works best.",
      pairs:[
       ["A sign-in that refuses false websites", "Getting in", "With a sign-in like this, attackers can’t get in with only a stolen password."],
       ["Walls between groups of machines", "Moving to other machines", "Because of the walls, one infected computer can’t reach all the others."],
@@ -1915,7 +1915,7 @@ ICA.addUnit({
       " ",
       {t:"We’d talk to the police before any decision.", flag:false, why:"The authorities ask companies to do this."},
       " ",
-      {t:"If we paid, we would get everything back the same day.", flag:true, why:"A key may not work, and repair takes much longer. Ireland needed four months with a key."},
+      {t:"If we paid, we would get everything back the same day.", flag:true, why:"A key may not work, and repair takes much longer. Ireland’s health service had a key and still needed four months."},
       " ",
       {t:"And we’d see an attack at once, because the files would be locked.”", flag:true, why:"Attackers lock the files at the end. They may have been inside for weeks before that."}
      ]
@@ -2131,7 +2131,7 @@ ICA.addUnit({
      id:"t6u5-l7-x2",
      after:0,
      type:"order",
-     q:"Put the Log4j events in order.",
+     q:"In 2021, a serious weakness was found in Log4j, a free tool inside many programs. Put these events in order.",
      items:[
       {t:"An engineer reports the weakness to the volunteers in private", why:"The engineer reported it on November 24, 2021."},
       {t:"The volunteers prepare a fix", why:"The volunteers worked on the fix in late November and early December."},
@@ -2144,7 +2144,7 @@ ICA.addUnit({
      id:"t6u5-l7-x3",
      after:4,
      type:"mcq",
-     q:"A new weakness is in the **page printer, versions 2.5 to 3.0**. Which product from the sports center needs action?",
+     q:"A sports center’s parts lists: door system (chart maker 4.1), café cash register (log writer 2.2), class bookings (page printer 3.0). News: page printer 2.5 to 3.0 is weak. What needs action?",
      options:[
       {t:"The door system, because it contains chart maker 4.1", why:"The door system contains the chart maker, and that’s a different part."},
       {t:"The café’s cash register, because its parts are the oldest on the list", why:"The cash register has no page printer. You should ask about its old parts, but this news isn’t about them."},
@@ -2156,7 +2156,7 @@ ICA.addUnit({
      id:"t6u5-l7-x4",
      after:5,
      type:"mcq",
-     q:"After reading about NotPetya, a shop owner wants to turn off all updates. What is the best advice?",
+     q:"A shop owner reads that an attack once arrived in a software update, and wants to turn off all updates. What is the best advice?",
      options:[
       {t:"Good idea, because an update has carried an attack before", why:"An update did carry an attack once, but this is rare. Programs without fixes are attacked all the time."},
       {t:"Turn them off, but only for the programs that you use every day", why:"Attackers are most likely to try the programs that you use every day."},
@@ -2168,7 +2168,7 @@ ICA.addUnit({
      id:"t6u5-l7-x5",
      after:6,
      type:"sort",
-     q:"Is each supplier’s answer useful or empty?",
+     q:"You ask suppliers about their security. Is each answer useful or empty?",
      buckets:["Useful", "Empty"],
      items:[
       {t:"“We’ll call you within a day, and this is the person you’ll talk to.”", b:0, why:"This answer gives a time and says who will help."},
@@ -2445,7 +2445,7 @@ ICA.addUnit({
      id:"t6u5-l8-x2",
      after:2,
      type:"match",
-     q:"Match each line of a plan with its part.",
+     q:"Match each line of a shop’s plan for a cyberattack with its part.",
      pairs:[
       ["“A strange note on a screen, or files with odd names”", "When do we use this?", "These are the signs that tell you to use the plan."],
       ["“Unplug the blue cable behind the desk”", "First 15 minutes", "If you unplug the cable, you limit the damage right away."],
@@ -2485,7 +2485,7 @@ ICA.addUnit({
      id:"t6u5-l8-x5",
      after:7,
      type:"spot",
-     q:"Tap the parts of this first message that should change.",
+     q:"A travel agency writes its first message after an attack. Tap the parts that should change.",
      ask:"should change",
      parts:[
       {t:"“Last night, our booking system was attacked.", flag:false, why:"This sentence is short, clear and true."},
@@ -2843,12 +2843,12 @@ ICA.addUnit({
      id:"t6u5-l9-x2",
      after:3,
      type:"mcq",
-     q:"A new card: it’s 8:50, and the red cables are out. The front desk says, “We need the internet for the visitors’ list. Can you plug in only our computer?” It looks normal. What do you answer?",
+     q:"After an attack, your office’s network cables are unplugged. The front desk asks, “Can you plug in only our computer? We need the visitors’ list.” It looks normal. What do you answer?",
      options:[
       {t:"“Yes, because it looks normal and it’s only one computer.”", why:"A computer can look normal and still carry the problem. The attack can start again from just one."},
       {t:"“Yes, but only for ten minutes, and please be careful with it.”", why:"The front desk can’t stop a harmful program by being careful, and ten minutes is a long time."},
       {t:"“Not yet. Use the paper folder, or a phone with its own connection.”", ok:true, why:"The phone isn’t on the staff network. The front desk can open the visitors’ list, and the cables stay out."},
-      {t:"“No. And please don’t ask again, I’m really busy here.”", why:"The decision is right, but the person still has no way to work and may solve it alone, like the finance officer on card 2."}
+      {t:"“No. And please don’t ask again, I’m really busy here.”", why:"The decision is right, but the person still has no way to work and may try to solve it alone."}
      ]
     },
     {
@@ -2884,7 +2884,7 @@ ICA.addUnit({
      id:"t6u5-l9-x5",
      after:9,
      type:"sort",
-     q:"It’s 10 a.m. Sort these sentences for the director’s message.",
+     q:"It’s 10 a.m. on the Open Day of your community center, and it was attacked online this morning. Its director is writing a message to everyone. Sort these sentences.",
      buckets:["We know it: say it", "We don’t know: say that we don’t", "Rumor or blame: leave it out"],
      items:[
       {t:"The old file server in the main building is locked", b:0, why:"You have seen the locked server yourself."},
@@ -2899,7 +2899,7 @@ ICA.addUnit({
      id:"t6u5-l9-x6",
      after:7,
      type:"spot",
-     q:"Your log must help someone who wasn’t there. Tap the lines that don’t help.",
+     q:"You keep a log during a cyberattack. It must help someone who wasn’t there. Tap the lines that don’t help.",
      ask:"doesn’t help the reader",
      parts:[
       {t:"8:41 Volunteer leader reports: 3 front desk PCs show a note.", flag:false, why:"This line gives a time, a person and a fact."},
@@ -3005,7 +3005,7 @@ ICA.addUnit({
     {t:"“True. Attackers choose large companies, because only they have enough money.”", why:"Most attempts go to thousands of places of every size."},
     {t:"“They don’t need to choose us. They try thousands of places and see where it works.”", ok:true, why:"Attackers care more about an easy way in than about size."},
     {t:"“True, as long as we don’t have a website with our address on it.”", why:"Email accounts, payments and customer lists can be attacked without a website."},
-    {t:"“No, small schools are attacked more often than banks are.”", why:"This lesson gives no such number. A small company isn’t safe just because it’s small."}
+    {t:"“No, small schools are attacked more often than banks are.”", why:"Nothing here shows that. A small company isn’t safe just because it’s small."}
    ]
   },
   {
@@ -3180,11 +3180,11 @@ ICA.addUnit({
    id:"t6u5-q18",
    lesson:"t6u5-l3",
    level:3,
-   q:"In the Equifax story, several small jobs weren’t done. Which change would most directly prevent this kind of failure?",
+   q:"At the company Equifax, small jobs weren’t done, such as renewing a certificate. Which change would most directly prevent this kind of failure?",
    options:[
     {t:"Buying a second device that inspects traffic, from a different company", why:"The second device could fail in the same way if nobody looks after it."},
     {t:"Asking all employees to be more careful with warnings", why:"If you ask everyone, nobody feels responsible. People could miss the next warning too."},
-    {t:"Giving each small job an owner, who checks on a fixed date that it was done", ok:true, why:"Nobody checked the mailing list or the certificate, and so both failed."},
+    {t:"Giving each small job an owner, who checks on a fixed date that it was done", ok:true, why:"At Equifax, a warning went to an old mailing list, and a certificate ran out. Nobody had the job of checking such things."},
     {t:"Publishing every weakness on the company’s own website first", why:"Attackers would read about the weakness before the fix is installed."}
    ]
   },
@@ -3339,9 +3339,9 @@ ICA.addUnit({
    q:"What is dwell time?",
    options:[
     {t:"The time that a computer needs to start in the morning", why:"The time to start a computer has nothing to do with attacks."},
-    {t:"The time between a break-in and its discovery", ok:true, why:"In Ireland, attackers were inside for about eight weeks before the files were locked."},
+    {t:"The time between a break-in and its discovery", ok:true, why:"In a 2021 attack on Ireland’s health service, attackers were inside for about eight weeks before the files were locked."},
     {t:"The time that a victim gets to pay the money", why:"The note may name a time limit, but people don’t call it dwell time."},
-    {t:"The time that experts need to repair all the systems", why:"This is called the recovery time. In Ireland, it took about four months."}
+    {t:"The time that experts need to repair all the systems", why:"This is called the recovery time. After a 2021 attack on Ireland’s health service, it took about four months."}
    ]
   },
   {
@@ -3372,7 +3372,7 @@ ICA.addUnit({
    id:"t6u5-q34",
    lesson:"t6u5-l6",
    level:2,
-   q:"Which protection works best against the stage “They move to other machines”?",
+   q:"Which protection works best when attackers try to move to other machines?",
    options:[
     {t:"Walls inside the network, with a guard between the groups", ok:true, why:"One infected machine then can’t reach all the others."},
     {t:"A longer note about passwords on the office wall", why:"A note on the wall doesn’t limit what an infected machine can reach."},
@@ -3396,12 +3396,12 @@ ICA.addUnit({
    id:"t6u5-q36",
    lesson:"t6u5-l6",
    level:3,
-   q:"Two hospitals get the same strange signs. A calls everyone it works with. B decides to watch for a few days. What does the case in this lesson suggest?",
+   q:"Two hospitals see the same strange signs of an attack. A calls everyone it works with. B decides to watch for a few days. Which statement is fair?",
    options:[
     {t:"B is right, because one sign is never enough to act on", why:"You can do something small after one sign: ask others, collect facts, and tell someone who can decide."},
-    {t:"A may help others see the pattern in time", ok:true, why:"In Ireland, the signs were in different places, and nobody put them together."},
-    {t:"Both are right, since the result was decided on the first day", why:"Two organizations blocked the attack on the last day, so it helped to act even then."},
-    {t:"Neither can do anything without the help of the government", why:"The two that blocked the attack acted on their own networks."}
+    {t:"A may help others see the pattern in time", ok:true, why:"In a 2021 attack on Ireland’s health service, the signs were in different places, and nobody put them together."},
+    {t:"Both are right, since the result was decided on the first day", why:"In a 2021 attack in Ireland, two organizations blocked it on the last day, so it helped to act even then."},
+    {t:"Neither can do anything without the help of the government", why:"Organizations can act on their own networks, without waiting for the government."}
    ]
   },
   {
@@ -3456,7 +3456,7 @@ ICA.addUnit({
    id:"t6u5-q41",
    lesson:"t6u5-l7",
    level:3,
-   q:"A shop turned off updates after reading about NotPetya. Six months later, it is attacked through an old, known weakness. Which statement is fair?",
+   q:"A shop turned off updates because an attack once arrived in one. Six months later, it is attacked through an old, known weakness. Which statement is fair?",
    options:[
     {t:"The shop was unlucky, because no one could have known about the weakness", why:"The weakness was already known, and there was a fix for it."},
     {t:"Updates are dangerous, so the shop had no good choice at all", why:"Attacks through updates are rare. Attacks on old weaknesses are common."},
@@ -3540,11 +3540,11 @@ ICA.addUnit({
    id:"t6u5-q48",
    lesson:"t6u5-l8",
    level:3,
-   q:"Hydro’s factory in Belgium kept working with a printed binder. What is the best general lesson?",
+   q:"During a cyberattack on the company Hydro, its factory in Belgium kept working with a printed binder. What is the best general lesson?",
    options:[
     {t:"Every company should go back to paper for all its work", why:"Computers are useful. You need paper only for a short time and for the most important work."},
     {t:"Know which information you need for a week of work, and keep it reachable without a computer", ok:true, why:"The binder held one week of orders, and the factory could go on with them."},
-    {t:"Sales managers are better at security than IT managers are", why:"One sales manager had a good habit, but that doesn’t prove this. Everyone can prepare something."},
+    {t:"Sales managers are better at security than IT managers are", why:"In Belgium, a sales manager had printed the orders every week. One good habit doesn’t prove this, and everyone can prepare something."},
     {t:"Factories in Belgium are never attacked, so orders are safe there", why:"The company’s network was attacked. The orders were safe because they were on paper."}
    ]
   },

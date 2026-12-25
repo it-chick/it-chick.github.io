@@ -314,7 +314,7 @@ ICA.addUnit({
       {t:"Nobody knows yet that the swirl means her studio", ok:true, why:"A symbol works alone only after people have learned it, and that usually takes years of seeing it with the name."},
       {t:"Abstract marks are not allowed for small businesses", why:"Any business may use an abstract mark. Think about what new customers will see in the swirl."},
       {t:"A swirl is too hard to print", why:"A simple swirl is easy to print. The risk is about what it means to people."},
-      {t:"She must register it before she can use it", why:"She can choose whether to register it (lesson 10), but people still wouldn’t know what the swirl means."}
+      {t:"She must register it before she can use it", why:"She can choose whether to register it, but people still wouldn’t know what the swirl means."}
     ]},
     {id:"d1u10-l2-x5", after:2, type:"mcq", q:"When is a lettermark most useful?", options:[
       {t:"When the full name is long", ok:true, why:"Initials such as ISC fit into small spaces better than “International Sewing Collective”."},
@@ -472,7 +472,7 @@ ICA.addUnit({
     {id:"d1u10-l3-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 90"><g class="d-gold" stroke-width="1.5"><rect x="8" y="10" width="74" height="70" rx="6"/><rect x="90" y="10" width="74" height="70" rx="6"/><rect x="172" y="10" width="74" height="70" rx="6"/><rect x="254" y="10" width="74" height="70" rx="6"/></g><g class="d-ink" stroke-width="2.5" stroke-linecap="round"><path d="M45 70 V24 M45 34 L37 28 M45 34 L53 28 M45 46 L37 40 M45 46 L53 40 M45 58 L37 52 M45 58 L53 52"/><path d="M127 70 V24 M127 34 L119 28 M127 34 L135 28 M127 46 L119 40 M127 46 L135 40 M127 58 L119 52 M127 58 L135 52"/><path d="M209 70 V24 M209 34 L201 28 M209 34 L217 28 M209 46 L201 40 M209 46 L217 40 M209 58 L201 52 M209 58 L217 52"/><path d="M291 70 V24 M291 34 L283 28 M291 34 L299 28 M291 46 L283 40 M291 46 L299 40 M291 58 L283 52 M291 58 L299 52"/></g></svg>', alt:"Four rival bakery logos side by side. All four are a brown-gold box with the same stalk of wheat.", q:"Every rival bakery on Hoshi Bakery’s street uses brown and a stalk of wheat. Which direction gives Hoshi the best chance to be recognized?", options:[
       {t:"Show clearly that it is a bakery, but with another color and symbol", ok:true, why:"The name and the words still say that it’s a bakery, and the different color and symbol make Hoshi easy to tell apart."},
       {t:"Use brown and wheat too, but bigger and in more detail than the others", why:"If Hoshi uses the same idea, it still blends in with its rivals, even in a bigger size."},
-      {t:"Copy the most successful rival’s logo closely", why:"A close copy confuses customers, and it can break trademark law (lesson 10)."},
+      {t:"Copy the most successful rival’s logo closely", why:"A close copy confuses customers, and it can break trademark law."},
       {t:"Use no logo at all, so it stands out", why:"Without a logo, Hoshi is harder to recognize, not easier."}
     ]},
     {id:"d1u10-l3-x4", after:3, type:"mcq", q:"Which of these is a logo concept?", options:[
@@ -614,7 +614,7 @@ ICA.addUnit({
       {t:"Very detailed, so that people can find something new in them each time", why:"A logo with too much detail is hard to recognize and remember."},
       {t:"Always red, because that color is noticed first", why:"The study looked at things like naturalness and harmony. It didn’t find one magic color."}
     ]},
-    {id:"d1u10-l4-x3", after:1, type:"mcq", q:"In the 2015 memory study, only 1 of 85 students drew a famous logo correctly. What does this mean for designers?", options:[
+    {id:"d1u10-l4-x3", after:1, type:"mcq", q:"In a 2015 memory study, only 1 of 85 students drew a famous logo correctly from memory. What does this mean for designers?", options:[
       {t:"Make the general shape strong", ok:true, why:"People remember the silhouette and maybe one feature, but not the details."},
       {t:"Logos don’t matter, because nobody remembers them", why:"The students knew which logo they were drawing, but they had forgotten its details. So its general shape has to be strong."},
       {t:"Logos should have more details to be remembered", why:"The study suggests that people forget the details, so more of them wouldn’t help."},
@@ -953,7 +953,7 @@ ICA.addUnit({
       {t:"A new symbol of a rolling pin", why:"A graphic device should come from the logo that the bakery already has."},
       {t:"The full logo, very large, on every surface", why:"The full logo isn’t a graphic device. If it’s on every surface, people stop noticing it, like wallpaper."}
     ]},
-    {id:"d1u10-l6-x5", after:4, type:"mcq", q:"Anar’s voice is “fresh, fast, kind”. Which message fits it?", options:[
+    {id:"d1u10-l6-x5", after:4, type:"mcq", q:"The brand voice of Anar Juice Bar is “fresh, fast, kind”. Which message fits it?", options:[
       {t:"“Sorry, we’re out of mango today. Try the peach?”", ok:true, why:"The message is short and friendly, and it offers help."},
       {t:"“Mango is currently unavailable due to supply issues.”", why:"The message is correct, but it sounds formal and cold."},
       {t:"“NO MANGO!!!”", why:"The message is fast but not kind, and the capitals sound like shouting."},
@@ -965,7 +965,7 @@ ICA.addUnit({
       {t:"The colors are chosen at random by volunteers", why:"If the colors are chosen at random, there’s no system anymore."},
       {t:"Nothing stays the same from year to year", why:"If everything changes, people can’t recognize the festival."}
     ]},
-    {id:"d1u10-l6-x7", after:3, type:"spot", q:"Here are Baraka Plants’ notes for new photos. Tap the notes that break its picture rules: real plants and people, daylight, warm and natural.", ask:"break the picture rules", parts:[
+    {id:"d1u10-l6-x7", after:3, type:"spot", q:"Baraka Plants, a plant store, wants new photos with real plants and people, in daylight, warm and natural. Tap the notes that break these rules.", ask:"break the picture rules", parts:[
       {t:"Plants on the store’s wooden table, in daylight", flag:false, why:"The photo shows real products in daylight and in a natural setting."},
       " · ",
       {t:"Amina’s hands repotting a plant", flag:false, why:"Amina is a real person at work, so the photo fits the rules."},
@@ -1250,7 +1250,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l11-x1", after:0, type:"mcq", q:"Which line in a color section will prevent the most mistakes?", options:[
+    {id:"d1u10-l11-x1", after:0, type:"mcq", q:"Which line in the color section of a brand guide will prevent the most mistakes?", options:[
       {t:"“Marigold #F2C14E: small shapes only, never text on white”", ok:true, why:"The line gives a code, says what the color is for, and names the mistake that people are likely to make."},
       {t:"“Marigold #F2C14E”", why:"The code tells people which color to use, but not how to use it."},
       {t:"“Our colors are warm and natural”", why:"“Warm and natural” is a feeling. Nobody can check whether you followed it."},
@@ -1261,7 +1261,7 @@ ICA.addUnit({
       {t:"B", why:"A contrast of 1.30 : 1 is far too low for any text."},
       {t:"C", ok:true, why:"Small text needs 4.5 : 1, and 5.57 : 1 is above that."}
     ]},
-    {id:"d1u10-l11-x3", after:1, type:"sort", q:"Sort these lines from a type section.", buckets:["Clear enough to follow","Too vague"], items:[
+    {id:"d1u10-l11-x3", after:1, type:"sort", q:"Sort these lines from the type section of a brand guide.", buckets:["Clear enough to follow","Too vague"], items:[
       {t:"Headings: Zilla Slab 700", b:0, why:"The line names a font and a weight, so nobody has to guess."},
       {t:"Text: Open Sans 400, at least 9 pt in print", b:0, why:"The line gives the name, the weight and a minimum size."},
       {t:"If the fonts are missing, use Georgia and Arial", b:0, why:"The line names a fallback, so people know what to do without the brand fonts."},
@@ -1279,13 +1279,13 @@ ICA.addUnit({
       {t:"B", why:"The logo in B is turned, so it’s a don’t."},
       {t:"C", why:"The logo in C is stretched and recolored. A good don’t shows only one mistake at a time."}
     ]},
-    {id:"d1u10-l11-x6", after:2, type:"mcq", q:"How should don’ts be shown, so nobody copies a wrong version by mistake?", options:[
+    {id:"d1u10-l11-x6", after:2, type:"mcq", q:"How should a brand guide show logo don’ts, so nobody copies a wrong version by mistake?", options:[
       {t:"Small, each with ✗ and a label, after the correct version", ok:true, why:"People see the correct version first, and every don’t is clearly marked."},
       {t:"Large and in the middle of the page, so people notice them", why:"If the don’ts are big, people may take them for the real logo."},
       {t:"Without labels, so readers work out the mistake", why:"People should be able to read a guide quickly. They shouldn’t have to solve a puzzle."},
       {t:"On a separate page that is sent only to printers", why:"Everyone who uses the logo needs to see the don’ts, not only printers."}
     ]},
-    {id:"d1u10-l11-x7", after:9, type:"mcq", q:"A tester can’t find the minimum size on your guide. What does that tell you?", options:[
+    {id:"d1u10-l11-x7", after:9, type:"mcq", q:"A tester can’t find the minimum logo size in your brand guide. What does that tell you?", options:[
       {t:"The rule needs to be easier to find or clearer", ok:true, why:"If a tester can’t find the rule, a printer won’t find it either."},
       {t:"The tester didn’t try hard enough", why:"People who aren’t designers must be able to use a guide too, so don’t blame the tester."},
       {t:"Minimum sizes don’t belong in a guide", why:"A guide needs a minimum size, because it stops people from using the logo too small."},
@@ -1729,7 +1729,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u10-l10-x1", after:0, type:"match", q:"Match each problem with the lesson idea that fixes it.", pairs:[["The logo turns into a blur at 1 cm","The reduction test: simplify","Lesson 4 suggests thicker lines and fewer parts."],["The yellow text is hard to read","Check contrast: 4.5 : 1 for text","Lesson 5 says to use the accent color for shapes, not for text."],["The wide logo is cut off in the profile circle","Use the submark","In lesson 6, you planned a version for each kind of space."],["The logo looks like a rival’s logo","Change the design as a whole","Lesson 10 explains the risk when marks are similar and the goods are related."]]},
-    {id:"d1u10-l10-x2", after:2, type:"mcq", q:"Why is a combination mark a good choice for Spoke & Chain?", options:[
+    {id:"d1u10-l10-x2", after:2, type:"mcq", q:"Spoke & Chain is a new bike repair shop that needs a sign, stickers and a profile picture. Why is a combination mark a good choice?", options:[
       {t:"People must read the name, and the symbol must work alone", ok:true, why:"New customers need to read the name, and on the sticker and the profile picture the symbol stands alone."},
       {t:"Combination marks are always the most beautiful kind", why:"No kind of logo is always the best. You choose it for the name and the touchpoints."},
       {t:"It is the only kind that can be registered as a trademark", why:"Every kind of logo can be a trademark."},
@@ -1861,7 +1861,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l12-x1", after:0, type:"mcq", q:"Why does Rosa need a second touchpoint before she calls her identity finished?", options:[
+    {id:"d1u10-l12-x1", after:0, type:"mcq", q:"Rosa has designed only a business card so far. Why try the look on a social post, too, before calling the identity finished?", options:[
       {t:"To check that the look still works in a different shape", ok:true, why:"A card is wide and small, and a post is square and seen on a screen. The system must work in both."},
       {t:"Because one card can’t have a logo", why:"The card does have a logo. She needs to know whether the look works somewhere else too."},
       {t:"So she can use different colors on the post", why:"The post should have the same colors as the card."},
@@ -1871,7 +1871,7 @@ ICA.addUnit({
       {t:"A", ok:true, why:"Post A has the same band color, the same submark and one left edge with margins."},
       {t:"B", why:"Post B has a new color, a new symbol and text near the edge, so it looks like another business."}
     ]},
-    {id:"d1u10-l12-x3", after:1, type:"mcq", q:"Rosa’s heading wraps onto a second line in a place she doesn’t like. What is the simplest fix in the Design Lab?", options:[
+    {id:"d1u10-l12-x3", after:1, type:"mcq", q:"A heading on Rosa’s social post wraps onto a second line in a bad place. What is the simplest fix?", options:[
       {t:"Press Enter where the line should break", ok:true, why:"If you choose the line break yourself, you can keep words together that belong together."},
       {t:"Make the heading tiny so it fits on one line", why:"The heading should be the first thing people read, and a tiny one won’t be."},
       {t:"Stretch the text box past the edge of the post", why:"Some of the words would then be in the unsafe area or off the post."},
@@ -1890,7 +1890,7 @@ ICA.addUnit({
       {t:"Zoom in on the design on a big screen", why:"On a screen close to your eyes, you can’t tell how the sign reads from the street."},
       {t:"Ask the sign maker whether it looks good", why:"The sign maker can only give an opinion. Test the sign at the real distance."}
     ]},
-    {id:"d1u10-l12-x6", after:6, type:"mcq", q:"Rosa’s reverse image search finds a chain-link logo for a jewelry store in another country. What does this most likely mean?", options:[
+    {id:"d1u10-l12-x6", after:6, type:"mcq", q:"Rosa’s bike repair shop has a chain-link logo. A reverse image search finds a similar one at a jewelry store in another country. What does this most likely mean?", options:[
       {t:"Lower risk: different goods, different place, but note it", ok:true, why:"Similar marks matter most when the goods are related and the businesses are in the same place."},
       {t:"High risk: she must change the logo at once", why:"Jewelry and bike repair are unrelated, and the store is in another country."},
       {t:"No risk at all, ever, so she can stop checking", why:"She still needs to check her own country and her own kind of business."},
@@ -2614,8 +2614,8 @@ ICA.addUnit({
      {t:"Ordering the sign", why:"You order the sign at the very end."},
      {t:"Writing the misuse rules", why:"You can only write rules for a design that already exists."}
    ]},
-   {id:"d1u10-q56", lesson:"d1u10-l10", level:3, q:"A learner compares the starting and final Spoke & Chain cards. The final one passes more checks, but a tester says the chain-link symbol looks like a paper clip. What is the best response?", options:[
-     {t:"Test with more people and adjust the drawing", ok:true, why:"The test found a problem. If the learner adjusts the drawing, the concept can stay."},
+   {id:"d1u10-q56", lesson:"d1u10-l10", level:3, q:"A designer compares a bike shop’s first and final business cards. The final one passes more checks, but a tester says its chain-link symbol looks like a paper clip. What is the best response?", options:[
+     {t:"Test with more people and adjust the drawing", ok:true, why:"The test found a problem. If the designer adjusts the drawing, the concept can stay."},
      {t:"Ignore it, because the designer knows best", why:"Testers show you what people really see."},
      {t:"Go back to the starting card", why:"The final card is better on most checks, so it’s enough to fix this one problem."},
      {t:"Add the word “chain” in small letters inside the symbol", why:"When the symbol is small, nobody can read the words inside it."}
@@ -2694,7 +2694,7 @@ ICA.addUnit({
      {t:"Changing the colors one last time", why:"If she changes the colors now, she undoes the plan and still hasn’t tested anything."},
      {t:"Making the logo more detailed", why:"With more detail, the sign is harder to read from far away."}
    ]},
-   {id:"d1u10-q69", lesson:"d1u10-l12", level:2, q:"Which of Rosa’s rules could a volunteer follow without asking?", options:[
+   {id:"d1u10-q69", lesson:"d1u10-l12", level:2, q:"Which of these brand rules could a volunteer follow without asking?", options:[
      {t:"“Yellow #F4B942 for shapes only, never text on white”", ok:true, why:"The rule names the color, says what it’s for, and names the misuse to avoid."},
      {t:"“Use yellow sometimes”", why:"“Sometimes” doesn’t say when, so everyone will guess."},
      {t:"“Make the posts look nice”", why:"Nobody can check whether a poster “looks nice”."},
@@ -2706,13 +2706,13 @@ ICA.addUnit({
      {t:"Shrink the heading until the whole heading fits on one line, however small it gets", why:"People should read the heading first, so it can’t be too small."},
      {t:"Leave it; line breaks don’t matter", why:"A single word on its own line looks like a mistake, and it slows people down."}
    ]},
-   {id:"d1u10-q71", lesson:"d1u10-l12", level:2, q:"A reverse image search finds a chain-link logo used by a bike shop in Rosa’s own city. What should she do?", options:[
+   {id:"d1u10-q71", lesson:"d1u10-l12", level:2, q:"Rosa’s bike shop has a chain-link logo. A reverse image search finds a similar logo at another bike shop in the same city. What should Rosa do?", options:[
      {t:"Change the mark clearly, or get advice, before ordering anything", ok:true, why:"The marks are similar, and the businesses are of the same kind and in the same city, so the risk is high."},
      {t:"Change only the color of the chain link", why:"Marks are compared as a whole, so it isn’t enough to change the color."},
      {t:"Keep it, because she drew hers herself without copying anyone’s logo", why:"Customers can mix up two logos even if they look alike only by accident."},
      {t:"Add ™, which solves the problem", why:"With ™ you only claim a mark. Customers can still mix up the two shops."}
    ]},
-   {id:"d1u10-q72", lesson:"d1u10-l12", level:1, q:"In which order should Rosa finish her identity?", options:[
+   {id:"d1u10-q72", lesson:"d1u10-l12", level:1, q:"Rosa is finishing a visual identity and will order a sign. Which order of work is best?", options:[
      {t:"Post and rules, then real-size and look-alike checks, then the order", ok:true, why:"She decides on the system, tests it cheaply, and only then pays for production."},
      {t:"Order everything, then test", why:"If she finds a problem after everything is made, it’s expensive to fix."},
      {t:"Look-alike check after the sign is up", why:"Once the sign is up, it costs a lot to change the logo."},

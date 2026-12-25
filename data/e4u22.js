@@ -91,10 +91,10 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u22-l1-x9", after:1, type:"mcq", q:"Joon has held citizenship for ten years, but he says: “I still never feel I belong here.” What does Yuval-Davis’s distinction help explain?", options:[
+    {id:"e4u22-l1-x9", after:1, type:"mcq", q:"Joon has held citizenship for ten years, but he says: “I still never feel I belong here.” What does his case help to show?", options:[
       {t:"The feeling of belonging and formal membership can differ.", ok:true, why:"Citizenship is one part of the politics of belonging. Feeling at home and accepted is something else, and a person can miss that feeling even with a passport."},
       {t:"Joon can’t really be a citizen if he doesn’t feel at home.", why:"Joon is legally a citizen, whatever he feels. But legal status alone doesn’t create the feeling of belonging."},
-      {t:"Belonging is only a legal question, so his feelings don’t matter.", why:"Yuval-Davis separated the feeling of belonging from the politics of belonging. Both matter, and the lesson treats feelings as real evidence."},
+      {t:"Belonging is only a legal question, so his feelings don’t matter.", why:"Yuval-Davis separated the feeling of belonging from the politics of belonging. Both matter, and feelings are real evidence."},
       {t:"Joon must have arrived only recently.", why:"Joon has been a citizen for ten years. Time and a passport don’t always bring the feeling of belonging."}
     ]},
     {id:"e4u22-l1-x2", after:3, type:"mcq", q:"An official report says: “Integration is a two-way process.” What does “two-way” mean here?", options:[
@@ -211,15 +211,15 @@ ICA.addUnit({
    try:[
     {id:"e4u22-l6-x1", after:1, type:"mcq", q:"After riots in several English towns in 2001, Ted Cantle’s review described communities living “parallel lives”. What did he mean?", options:[
       {t:"Groups living side by side with little contact between them", ok:true, why:"Cantle was describing separate communities whose members rarely met. Critics of multiculturalism used the phrase to argue that recognizing groups can encourage separation."},
-      {t:"People living in two countries at the same time", why:"Living in two countries at once is a different topic, which a later lesson covers. Cantle was describing separation inside English towns."},
+      {t:"People living in two countries at the same time", why:"Living in two countries at once is a different idea, called transnational life. Cantle was describing separation inside English towns."},
       {t:"Newcomers copying the majority’s way of life", why:"Copying the majority’s way of life is closer to assimilation. Lives that are “parallel” don’t meet."},
       {t:"Equal rights for all residents", why:"Several models aim for equal rights. Cantle’s phrase described a problem, which was that the groups had little contact with each other."}
     ]},
-    {id:"e4u22-l1-x4", after:3, type:"mcq", q:"Leaders in some European countries said multiculturalism had failed. Banting and Kymlicka counted the actual laws and programs. What did they find for 1980 to 2010?", options:[
+    {id:"e4u22-l1-x4", after:3, type:"mcq", q:"Leaders in some European countries said multiculturalism had failed. Banting and Kymlicka counted the actual multicultural laws and programs. What did they find for 1980 to 2010?", options:[
       {t:"Policies mostly held steady or grew, with some exceptions.", ok:true, why:"This was true in most Western democracies, with exceptions such as the Netherlands. The index tracked laws and programs, and it showed that the “retreat” was clearer in speeches than in policy."},
       {t:"Every country studied abolished all its multicultural policies.", why:"The index found the opposite in most countries, where the policies largely stayed or expanded."},
       {t:"Multicultural policies existed only in Canada.", why:"Canada was the first, in 1971, but Australia and many other democracies also adopted multicultural policies."},
-      {t:"It showed that multiculturalism causes higher crime.", why:"The index measures policies, so it can’t tell us what causes crime. The lesson didn’t make that claim either."}
+      {t:"It showed that multiculturalism causes higher crime.", why:"The index measures policies, so it can’t tell us what causes crime."}
     ]},
     {id:"e4u22-l6-x2", after:5, type:"mcq", q:"In France, official data mostly do not record ethnic origin. Why do critics say this makes unfair treatment harder to fight?", options:[
       {t:"Without data on ethnic origin, unequal treatment of a group is hard to show.", ok:true, why:"To prove unequal treatment, you usually need to compare groups, and that takes data. Supporters reply that not recording ethnicity treats everyone as equal citizens."},
@@ -849,7 +849,7 @@ ICA.addUnit({
       {v:88, tol:0, why:"88% is the share of people who did **not** vote. The question asks for the ones who did."},
       {v:0.12, tol:0, why:"0.12 is the share as a decimal. Multiply it by 100 to get a percentage."}
     ], hint2:"Divide 36 by 300, then multiply by 100."},
-    {id:"e4u22-l3-x7", after:5, type:"spot", q:"Tap each claim in this summary that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
+    {id:"e4u22-l3-x7", after:5, type:"spot", q:"Tap each claim in this summary about migrants’ ties across borders that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
       {t:"Transnational social fields can include people who have never migrated.", flag:false, why:"This claim is accurate. Relatives at home who exchange money, calls and ideas with migrants are part of the field."},
       " ",
       {t:"Research shows that almost every migrant takes part regularly in politics back home.", flag:true, why:"This is inaccurate. Surveys found that only a small share of migrants regularly take part in politics back home. Occasional ties are more common."},
@@ -1470,7 +1470,7 @@ ICA.addUnit({
       {v:0.08, tol:0, why:"0.08 is the rate as a decimal. Multiply it by 100 to get a percentage."},
       {v:12.5, tol:0, why:"You divided 400 by 32. Put the callbacks on top: 32 ÷ 400 × 100."}
     ], hint2:"Divide the callbacks by the applications, then multiply by 100."},
-    {id:"e4u22-l12-x2", after:4, type:"mcq", q:"Card (1990) and Borjas (2017) studied the same Mariel boatlift but reached very different results. What mainly explains the difference?", options:[
+    {id:"e4u22-l12-x2", after:4, type:"mcq", q:"Card (1990) and Borjas (2017) studied how the 1980 Mariel boatlift from Cuba affected wages in Miami. Their results were very different. What mainly explains this?", options:[
       {t:"They used different samples and comparison choices.", ok:true, why:"Borjas focused on a narrower group of low-skilled men. Critics such as Peri and Yasenov argued that his small samples produced the large drop, so the choice of method affected the result."},
       {t:"One of them studied a different city.", why:"Both of them studied Miami after 1980."},
       {t:"One used made-up data.", why:"Both used real survey data. They disagree about which workers to compare and how to do it."},
@@ -1488,11 +1488,11 @@ ICA.addUnit({
       {t:"The second article is right everywhere.", why:"The research found that the impact is usually small and varies by country and group, so “a huge boost” goes too far."},
       {t:"Fiscal impacts are always exactly zero in every country.", why:"The impact is usually small, but it isn’t exactly zero. It can be slightly positive or slightly negative."}
     ]},
-    {id:"e4u22-l5-x7", after:6, type:"mcq", q:"A student says: “The 2018 meta-analysis proves immigration reduces crime everywhere.” What is the best correction?", options:[
+    {id:"e4u22-l5-x7", after:6, type:"mcq", q:"A student says: “A big 2018 review of studies proves immigration reduces crime everywhere.” What is the best correction?", options:[
       {t:"It found a very weak negative link, mostly in US studies.", ok:true, why:"The link between immigration and crime rates was negative but very weak, and results varied with study design and place. The finding is real, but it’s small and limited to the studies reviewed, so it doesn’t prove an effect everywhere."},
-      {t:"It found immigration doubles crime.", why:"Ousey and Kubrin reported the opposite of this."},
-      {t:"It found no studies on the topic.", why:"The meta-analysis combined many studies published between 1994 and 2014."},
-      {t:"It proves that crime statistics are always fully accurate.", why:"The meta-analysis doesn’t prove this. Crime statistics depend on reporting and policing as well as on the crimes themselves."}
+      {t:"It found immigration doubles crime.", why:"The review’s authors, Ousey and Kubrin, reported the opposite of this."},
+      {t:"It found no studies on the topic.", why:"The review combined many studies published between 1994 and 2014."},
+      {t:"It proves that crime statistics are always fully accurate.", why:"The review doesn’t prove this. Crime statistics depend on reporting and policing as well as on the crimes themselves."}
     ]}
    ],
    apply:{
@@ -2084,7 +2084,7 @@ ICA.addUnit({
      {t:"Multiculturalism", why:"A multicultural society helps people keep their own culture while they take part. This country asks people to give it up."},
      {t:"Segregation", why:"Segregation forces groups to live apart, but this country pushes people to blend in."},
      {t:"Exclusion", why:"Exclusion pushes people to the margins. This country does offer to accept people, but only if they give up their heritage."}]},
-   {id:"e4u22-q12", lesson:"e4u22-l2", level:2, q:"In Berry’s model, what does the wider society’s strategy called “exclusion” match?", options:[
+   {id:"e4u22-q12", lesson:"e4u22-l2", level:2, q:"In Berry’s model, what does the wider society do in the strategy called “exclusion”?", options:[
      {t:"Pushing people to the margins, corresponding to marginalization", ok:true, why:"In Berry’s model, the society’s strategy of exclusion goes with marginalization for the individual."},
      {t:"Supporting both heritage and participation", why:"A society that supports both heritage and participation is following multiculturalism."},
      {t:"Expecting everyone to blend in", why:"Berry calls it the melting pot when a society expects everyone to blend in."},
@@ -2094,7 +2094,7 @@ ICA.addUnit({
      {t:"Those with one migrant parent, and those with two", why:"The number of migrant parents is a different question. Rumbaut split the 1.5 generation by age on arrival."},
      {t:"Those who stay one year, and those who stay five", why:"The 1.5 generation is defined by age at arrival. The length of the stay doesn’t matter."},
      {t:"Grandchildren and great-grandchildren of migrants", why:"Grandchildren and great-grandchildren of migrants are the third and later generations."}]},
-   {id:"e4u22-q14", lesson:"e4u22-l8", level:3, q:"A report says children of Turkish-origin parents reach university far more often in one European country than another. Which explanation does TIES research make most plausible?", options:[
+   {id:"e4u22-q14", lesson:"e4u22-l8", level:3, q:"A report says children of Turkish-origin parents reach university far more often in one European country than another. Which explanation does the TIES study of immigrants’ children make most plausible?", options:[
      {t:"Different national institutions, such as schools", ok:true, why:"For example, some school systems separate children into tracks earlier than others. TIES linked the differences between countries to institutions like these, for children with the same origin."},
      {t:"Turkish culture is different in each country.", why:"The families have a similar origin in each country, so culture doesn’t explain the difference. The study points to institutions."},
      {t:"The parents in one country care more about education.", why:"The findings don’t support this generalization about parents."},
@@ -2109,11 +2109,11 @@ ICA.addUnit({
      {t:"Both groups’ children will follow the same path, because the parents’ education is the same.", why:"The parents’ resources do matter. But the theory says that laws, the welcome people get and the community also shape the paths."},
      {t:"The second group’s children will do better, because hardship builds character.", why:"The theory explains paths by conditions, and the second group’s conditions are worse."},
      {t:"The theory can’t say anything without knowing the families’ culture.", why:"The theory looks at the conditions that families meet. It doesn’t need to know their culture."}]},
-   {id:"e4u22-q17", lesson:"e4u22-l8", level:3, q:"Leila, born to immigrant parents, writes: “I hate being called a second-generation migrant.” Which response best reflects the lesson?", options:[
+   {id:"e4u22-q17", lesson:"e4u22-l8", level:3, q:"Leila, born to immigrant parents, writes: “I hate being called a second-generation migrant.” Which response is best?", options:[
      {t:"She has a point: she never migrated herself.", ok:true, why:"The label describes her parents’ history, and many people prefer other descriptions. Researchers find it useful for analysis, but it can give a wrong idea of people who never moved."},
      {t:"She is wrong; anyone with migrant parents is a migrant.", why:"A migrant is someone who has moved, and Leila hasn’t."},
      {t:"The label is a legal status she must accept.", why:"“Second generation” is a category that researchers use. It isn’t a legal status, so she doesn’t have to accept it."},
-     {t:"Only first-generation people dislike labels.", why:"The lesson gives no evidence for this, and the reply dismisses Leila’s view."}]},
+     {t:"Only first-generation people dislike labels.", why:"There’s no evidence for this, and the reply dismisses Leila’s view."}]},
    {id:"e4u22-q18", lesson:"e4u22-l2", level:1, q:"Which critique of Berry’s model is accurate?", options:[
      {t:"People mix cultures differently across areas of life.", ok:true, why:"Critics say that strategies depend on the area of life and that people can’t always choose them freely, because discrimination limits their options. Both are standard critiques."},
      {t:"The model ignores culture entirely.", why:"The model is all about culture, so it can’t be said to ignore it."},
@@ -2272,8 +2272,8 @@ ICA.addUnit({
      {t:"Official statistics that never record ethnicity", why:"These statistics fit the French republican model, which avoids recognizing groups."}]},
    {id:"e4u22-q49", lesson:"e4u22-l6", level:2, q:"Supporters and critics of civic integration tests disagree. Which pair states their views fairly?", options:[
      {t:"Supporters: tests teach useful skills. Critics: tests filter who may stay and burden migrants.", ok:true, why:"Supporters also say that tests give people a clear path. This pair gives each side its strongest arguments and doesn’t take a side."},
-     {t:"Supporters: tests are perfect. Critics: tests are always racist.", why:"Both views are exaggerated here. The lesson describes real arguments on each side, and these aren’t the ones."},
-     {t:"Supporters: tests recognize and celebrate each group’s culture. Critics: tests cause riots in cities.", why:"Recognizing groups is part of multiculturalism, and the lesson doesn’t link tests to riots."},
+     {t:"Supporters: tests are perfect. Critics: tests are always racist.", why:"Both views are exaggerated here. There are real arguments on each side, and these aren’t the ones."},
+     {t:"Supporters: tests recognize and celebrate each group’s culture. Critics: tests cause riots in cities.", why:"Recognizing groups is part of multiculturalism, and these tests have no known link to riots."},
      {t:"Both sides agree that tests have no effect.", why:"The two sides disagree about what effects the tests have, and the debate is about this."}]},
    {id:"e4u22-q50", lesson:"e4u22-l6", level:3, q:"In 2008 a public commission in Quebec, led by Bouchard and Taylor, proposed a model built on contact between groups. It made French the shared public language. What does that choice show?", options:[
      {t:"A shared civic core around which groups meet and mix", ok:true, why:"Interculturalism stresses contact between groups within a common core. In Quebec, French as the shared public language is part of that core."},
@@ -2355,10 +2355,10 @@ ICA.addUnit({
      {t:"Can citizens abroad read?", why:"Nobody in the debate seriously argues about this."},
      {t:"Should destination countries count those votes?", why:"These votes are for elections in the origin country, so the destination country doesn’t count them."},
      {t:"Should only diaspora bond holders vote?", why:"The debate isn’t about a rule like this."}]},
-   {id:"e4u22-q66", lesson:"e4u22-l10", level:3, q:"Which critique of diaspora engagement do critics stress most?", options:[
+   {id:"e4u22-q66", lesson:"e4u22-l10", level:3, q:"Many governments work to keep ties with their citizens abroad. This is called diaspora engagement. What do its critics stress most?", options:[
      {t:"Some governments see diasporas mainly as sources of money and votes.", ok:true, why:"Supporters reply that engagement also protects emigrants’ rights and supports development at home."},
      {t:"Engagement always involves violence.", why:"Most engagement is about offices, votes and culture programs. Scaring critics abroad is a separate and much darker practice."},
-     {t:"Engagement always prevents emigrants from integrating in the country where they live.", why:"The lesson doesn’t report a general finding like this."},
+     {t:"Engagement always prevents emigrants from integrating in the country where they live.", why:"There’s no general finding like this. Ties to home and integration can go together."},
      {t:"Engagement is illegal under international law.", why:"States are free to offer services and rights to their citizens abroad."}]},
    {id:"e4u22-q67", lesson:"e4u22-l11", level:1, q:"What is reintegration?", options:[
      {t:"The process of settling back in after return: work, housing, social ties", ok:true, why:"Settling back in can be hard after many years away or after a forced return."},
@@ -2383,7 +2383,7 @@ ICA.addUnit({
    {id:"e4u22-q71", lesson:"e4u22-l12", level:1, q:"In a hiring field experiment, what do researchers send to employers?", options:[
      {t:"Matched applications that differ only in the applicant’s name", ok:true, why:"The applications are the same except for the name. If applications with one name get more callbacks, the name is the only explanation left."},
      {t:"A survey asking employers whether they ever discriminate against applicants", why:"People may not answer such a question honestly. A field experiment measures what employers actually do."},
-     {t:"Real migrants to apply in person", why:"Some studies do send people in person, but the design in the lesson uses matched written applications."},
+     {t:"Real migrants to apply in person", why:"Some studies do send people in person, but the classic design uses matched written applications."},
      {t:"Tax forms", why:"This design doesn’t use tax forms."}]},
    {id:"e4u22-q72", lesson:"e4u22-l12", level:2, q:"Which design follows the same people over many years?", options:[
      {t:"A panel study", ok:true, why:"Researchers survey the same people again and again, so they can follow how things change for them."},

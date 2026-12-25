@@ -333,7 +333,7 @@ var KINDS = [
 ];
 var KNAME = {}; KINDS.forEach(function(k){ KNAME[k[0]] = k[1]; });
 var WHY = {
-  long:"Readers hold a sentence in mind until the period. Past about 25 words, many people lose the thread, especially on a phone or in a second language. A long sentence isn’t wrong, but it should earn its length. Plain-language guides suggest an average of 15 to 20 words, with a mix of short and longer ones.",
+  long:"Readers hold a sentence in mind until the period. Past about 25 words, many people lose track of it, especially on a phone or in a second language. A long sentence isn’t wrong, but it should have a good reason to be long. Plain-language guides suggest an average of 15 to 20 words, with a mix of short and longer ones.",
   passive:"In a passive verb, the one who acts moves to the end or disappears: “The form was sent” (sent by whom?). Active is usually shorter and clearer: “Lee sent the form.” Passive is the right choice when the doer is unknown or doesn’t matter, or when the action is the point (“The bridge was built in 1932”). This check only looks for <i>be</i> or <i>get</i> + a past participle, so it sometimes marks an adjective too: “I am tired” is not passive.",
   noun:"A verb turned into a noun (decide → decision, use → utilization) hides the action and needs extra words around it: “make a decision about” instead of “decide”. Turning it back into a verb usually makes the sentence shorter and easier to follow. Keep the noun when it is the real topic: “The decision is final.”",
   filler:"Some words take up space without adding meaning: “in order to” means “to”, and “due to the fact that” means “because”. Hedges like “maybe” and “I think” make a request sound unsure. Cut them, or keep one where you really mean it.",
@@ -818,7 +818,7 @@ PANEL.check = {
       b.onkeydown = function(e){ var j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? bars.length - 1 : -1; if (j < 0 || j >= bars.length) return; e.preventDefault(); b.tabIndex = -1; bars[j].tabIndex = 0; bars[j].focus(); };
     });
     var v = $("wl-var"), avg = Math.round(A.avg), longN = A.count.long;
-    var note = S.length < MIX_MIN ? "Average: " + avg + " words." : A.sd < 3.5 ? "Most sentences are about the same length (" + A.min + "–" + A.max + " words). A short sentence now and then gives the reader a rest and makes a point land." : "Your sentences run from " + A.min + " to " + A.max + " words (average " + avg + ")." + (avg <= 20 ? " That mix keeps the reading lively." : "");
+    var note = S.length < MIX_MIN ? "Average: " + avg + " words." : A.sd < 3.5 ? "Most sentences are about the same length (" + A.min + "–" + A.max + " words). A short sentence now and then gives the reader a rest and makes a point stand out." : "Your sentences run from " + A.min + " to " + A.max + " words (average " + avg + ")." + (avg <= 20 ? " That mix keeps the reading lively." : "");
     if (avg > 20) note += " The average is above 20 words: try splitting the longest ones.";
     v.textContent = note + (longN ? " " + plural(longN, "sentence is", "sentences are") + " " + L + " words or more." : "");
   },
@@ -941,8 +941,8 @@ PANEL.free = {
   mount:function(p){
     var L = lst(), mins = [1, 3, 5, 10], cur = (TASK && TASK.sec) || L.fwSec || 300;
     var opts = mins.map(function(m){ return m * 60; }); if (opts.indexOf(cur) < 0) opts.push(cur); opts.sort(function(a, b){ return a - b; });
-    p.innerHTML = '<h2 class="wl-ph">Freewrite</h2><p class="small muted wl-pd">Set a timer and write without stopping. Don’t fix spelling, don’t go back, don’t judge. You can use Backspace, but try not to: rough is the point.</p>' +
-      (TASK && TASK.prompt ? '' : '<div class="wl-fwp"><p class="small">Your prompt is at the top of the page. Start anywhere: it is only a way in.</p><button type="button" class="btn small" id="wl-fwnext">Another prompt</button></div>') +
+    p.innerHTML = '<h2 class="wl-ph">Freewrite</h2><p class="small muted wl-pd">Set a timer and write without stopping. Don’t fix spelling, don’t go back, don’t judge. You can use Backspace, but try not to: it’s meant to be rough.</p>' +
+      (TASK && TASK.prompt ? '' : '<div class="wl-fwp"><p class="small">Your prompt is at the top of the page. Start anywhere: it’s only something to get you started.</p><button type="button" class="btn small" id="wl-fwnext">Another prompt</button></div>') +
       '<div class="wl-seg" role="group" aria-label="How long" id="wl-fwlen">' + opts.map(function(s){ return '<button type="button" data-sec="' + s + '" aria-pressed="' + (s === cur ? "true" : "false") + '">' + (s % 60 ? Math.round(s / 6) / 10 : s / 60) + ' min</button>'; }).join("") + '</div>' +
       '<div class="wl-acts"><button type="button" class="btn primary" id="wl-fwgo">' + (FW.on ? "Stop" : "Start writing") + '</button></div><div id="wl-fwres" aria-live="polite"></div>';
     var nx = $("wl-fwnext"); if (nx) nx.onclick = function(){ var P = window.WLAB_PROMPTS || [], L2 = lst(); L2.pi = ((L2.pi || 0) + 1 + Math.floor(Math.random() * (P.length - 1))) % P.length; ICA.save(true); cue(); };
@@ -992,7 +992,7 @@ function voices(){ try { var v = speechSynthesis.getVoices() || []; return v.fil
 PANEL.aloud = {
   mount:function(p){
     var L = lst();
-    p.innerHTML = '<h2 class="wl-ph">Read aloud</h2><p class="small muted wl-pd">Your ear catches what your eye skips: missing words, clumsy rhythm, sentences that run out of breath. Listen and follow the highlight.</p>' +
+    p.innerHTML = '<h2 class="wl-ph">Read aloud</h2><p class="small muted wl-pd">Your ear catches what your eye skips: missing words, clumsy rhythm, sentences too long to say in one breath. Listen and follow the highlight.</p>' +
       '<div class="wl-acts"><button type="button" class="btn primary" id="wl-rplay">▶ Play</button><button type="button" class="btn small" id="wl-rstop" disabled>■ Stop</button></div>' +
       '<label class="wl-fld"><span>Speed <b id="wl-rrv">' + (L.rate || 1).toFixed(1) + '×</b></span><input type="range" id="wl-rrate" min="0.6" max="1.4" step="0.1" value="' + (L.rate || 1) + '"></label>' +
       '<label class="wl-fld"><span>Voice</span><select id="wl-rvoice"><option value="">Your device’s default voice</option></select></label>' +

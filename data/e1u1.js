@@ -93,7 +93,7 @@ ICA.addUnit({
     {id:"e1u1-l1-x3", type:"mcq", q:"Which statement about the BALEAP Can Do Framework is accurate?", options:[
       {t:"It lists what postgraduate students in UK universities need to be able to do in English.", ok:true, why:"The framework describes abilities for postgraduate study, organized by reading, writing, listening and speaking. Teachers use it to plan EAP courses."},
       {t:"It is an English test that gives every student a score that universities use for entry.", why:"The framework has no scores and isn’t a test. Teachers use it to plan teaching and assessment."},
-      {t:"It is a list of the 570 most important academic words.", why:"The 570 words are the Academic Word List from Lesson 3. The Can Do Framework lists abilities, not words."},
+      {t:"It is a list of the 570 most important academic words.", why:"The 570 words are in the Academic Word List. The Can Do Framework lists abilities, not words."},
       {t:"It replaces the six CEFR levels from A1 to C2 with its own levels for academic study.", why:"The framework doesn’t replace the CEFR. It describes academic abilities at one level of study, while the CEFR describes general language levels."}
     ]},
     {id:"e1u1-l1-x4", type:"sort", q:"Sort these spellings: which is the usual American spelling and which the usual British spelling?", buckets:["Usual American spelling","Usual British spelling"], items:[

@@ -145,7 +145,7 @@ ICA.addUnit({
       ["Latinobarómetro","An annual series since 1995 across 18 countries","Latinobarómetro is one of the longest-running series on attitudes to democracy."],
       ["Arab Barometer","Surveys since 2006, in nine waves","Anyone can use the Arab Barometer’s data, because they’re publicly available."]
     ]},
-    {id:"e4u27-l1-x7", type:"spot", q:"A draft introduction to a seminar paper. Tap each sentence that falls into a **framing trap**.", ask:"falls into a framing trap", parts:[
+    {id:"e4u27-l1-x7", type:"spot", q:"A draft introduction to a seminar paper. Tap each sentence that **frames** its subject in a misleading way.", ask:"frames its subject in a misleading way", parts:[
       {t:"This paper compares how Senegal and Kenya regulate mobile money.", flag:false, why:"This sentence makes a clear and specific comparison, so there’s no trap in it."},
       " ",
       {t:"Like the rest of Africa, both countries are defined by poverty and conflict.", flag:true, why:"This sentence tells a single story. It erases variety and treats a continent of 54 states as if it were one place."},
@@ -246,7 +246,7 @@ ICA.addUnit({
       {t:"The OAU redrew all colonial borders in 1964", why:"The OAU did the opposite in 1964. It resolved to keep the borders that existed at independence."},
       {t:"Colonial powers left behind strong bureaucracies everywhere, which then collapsed", why:"Herbst argues that colonial states were mostly thin outside the capitals."}
     ]},
-    {id:"e4u27-l2-x3", type:"sort", q:"Is each body one of APSA’s four pillars, another part of the architecture, or outside APSA?", buckets:["One of the four pillars","Other part of APSA","Outside APSA"], items:[
+    {id:"e4u27-l2-x3", type:"sort", q:"The African Peace and Security Architecture (APSA) has four main pillars. Is each body one of the four, another part of APSA, or outside APSA?", buckets:["One of the four pillars","Other part of APSA","Outside APSA"], items:[
       {t:"Panel of the Wise", b:0, why:"The Panel of the Wise is one of the four pillars. Its members are eminent persons who support preventive diplomacy."},
       {t:"Continental Early Warning System", b:0, why:"The early warning system is one of the four pillars. It monitors and analyzes emerging crises."},
       {t:"African Standby Force", b:0, why:"The Standby Force is one of the four pillars. It consists of multinational units that stand ready for peace support operations."},
@@ -261,7 +261,7 @@ ICA.addUnit({
       {t:"To give the AU a permanent seat on the Security Council", why:"The UN Charter decides who sits on the Council. Resolution 2719 is about financing."},
       {t:"To end all UN peacekeeping in Africa", why:"The resolution doesn’t end any UN peacekeeping. It’s about operations led by the AU."}
     ]},
-    {id:"e4u27-l2-x5", type:"number", q:"At the 2024 FOCAC summit China pledged RMB 360 billion: RMB 210 billion in credit lines, RMB 80 billion in assistance and at least RMB 70 billion in investment by Chinese companies. What percentage of the total was credit lines? (Round to the nearest whole number.)", answer:58, tol:1, unit:"%", why:"210 ÷ 360 = 0.583, so about 58 percent. Credit lines are loans, so the debate about debt matters when you read this pledge.", wrongs:[
+    {id:"e4u27-l2-x5", type:"number", q:"At the 2024 China–Africa summit (FOCAC) China pledged RMB 360 billion: RMB 210 billion in credit lines, RMB 80 billion in assistance and at least RMB 70 billion in company investment. What percentage was credit lines? (Round to a whole number.)", answer:58, tol:1, unit:"%", why:"210 ÷ 360 = 0.583, so about 58 percent. Credit lines are loans, so the debate about debt matters when you read this pledge.", wrongs:[
       {v:42, tol:1, why:"You found the share that is not credit lines (150 ÷ 360)."},
       {v:22, tol:1, why:"You found the share for assistance (80 ÷ 360)."},
       {v:171, tol:2, why:"You calculated 360 ÷ 210 × 100, so your fraction is upside down."}
@@ -518,7 +518,7 @@ ICA.addUnit({
       {t:"“The Nakba is a myth.”", why:"This sentence denies a documented history. The UN records the mass displacement of 1948."},
       {t:"“Israel’s independence was simply a colonial plot.”", why:"This sentence presents a one-sided claim as a fact. It ignores the other narrative and the history."}
     ]},
-    {id:"e4u27-l4-x6", type:"number", q:"UN News reported that before the 2026 war about 150 vessels a day passed through the Strait of Hormuz, falling to about five a day. By what percentage did daily traffic fall? (Round to the nearest whole number.)", answer:97, tol:1, unit:"%", why:"(150 − 5) ÷ 150 = 145 ÷ 150 ≈ 0.967, so traffic fell by about 97 percent.", wrongs:[
+    {id:"e4u27-l4-x6", type:"number", q:"UN News reported that before the 2026 war involving Iran about 150 vessels a day passed through the Strait of Hormuz, falling to about five a day. By what percentage did daily traffic fall? (Round to the nearest whole number.)", answer:97, tol:1, unit:"%", why:"(150 − 5) ÷ 150 = 145 ÷ 150 ≈ 0.967, so traffic fell by about 97 percent.", wrongs:[
       {v:3, tol:1, why:"You found the share of traffic that was left (5 ÷ 150). The question asks how much it fell."},
       {v:145, tol:1, why:"You found how many fewer ships pass each day. Now turn this number into a percentage."},
       {v:2900, tol:50, why:"You divided by the new figure (145 ÷ 5). To find a fall in percent, divide by the starting value."}
@@ -656,7 +656,7 @@ ICA.addUnit({
       {t:"Security, conflict and peacebuilding", b:2, why:"Unit 12 covers security, conflict and peacebuilding."},
       {t:"International political economy", b:3, why:"International political economy is the topic of Unit 15."}
     ]},
-    {id:"e4u27-l5-x2", type:"match", q:"Match each seminar question to the cross-cutting debate it belongs to.", pairs:[
+    {id:"e4u27-l5-x2", type:"match", q:"Match each seminar question to the larger debate it belongs to.", pairs:[
       ["Is the liberal international order ending?","Order and change","The question asks how the order built after 1945 is changing."],
       ["Did oil revenue or national identity shape Gulf foreign policy more?","Material and ideational","Oil revenue stands for interests and resources, and national identity stands for ideas."],
       ["Do African governments shape their deals with Asian partners?","Structure and agency","This debate asks whether structures or actors drive what happens."],
@@ -1319,7 +1319,7 @@ ICA.addUnit({
      {t:"Jean-François Bayart, who invented the term", why:"Bayart wrote about the “politics of the belly”. He didn’t make this critique."},
      {t:"Samuel Huntington", why:"Huntington wrote about waves of democratization, not about this debate."},
      {t:"Hossein Mahdavy", why:"Mahdavy wrote about rentier states."}]},
-   {id:"e4u27-q13", lesson:"e4u27-l2", level:1, q:"Which is **not** one of APSA’s four pillars?", options:[
+   {id:"e4u27-q13", lesson:"e4u27-l2", level:1, q:"Which is **not** one of the four pillars of the African Peace and Security Architecture (APSA)?", options:[
      {t:"The Alliance of Sahel States", ok:true, why:"Mali, Burkina Faso and Niger formed this confederation, and they left ECOWAS in January 2025. It’s outside the AU’s architecture. The four pillars are the Panel of the Wise, the early warning system, the Standby Force and the Peace Fund."},
      {t:"The Panel of the Wise", why:"The Panel of the Wise is one of the four pillars."},
      {t:"The African Standby Force", why:"The Standby Force is one of the four pillars."},
@@ -1450,7 +1450,7 @@ ICA.addUnit({
      {t:"Computer science", why:"Computer science isn’t part of this track."},
      {t:"Military history only", why:"History is part of the foundations, not a cluster on its own."},
      {t:"Accounting", why:"Accounting isn’t part of this track."}]},
-   {id:"e4u27-q38", lesson:"e4u27-l5", level:2, q:"A reading asks whether oil wealth or national identity better explains a Gulf state’s foreign policy. Which cross-cutting debate is it in?", options:[
+   {id:"e4u27-q38", lesson:"e4u27-l5", level:2, q:"A reading asks whether oil wealth or national identity better explains a Gulf state’s foreign policy. Which larger debate is this an example of?", options:[
      {t:"Material and ideational", ok:true, why:"Oil wealth stands for resources and interests, and national identity stands for ideas."},
      {t:"State and beyond", why:"The debate on the state and beyond asks whether non-state actors govern."},
      {t:"Order and change", why:"The debate on order and change asks how the international order is being transformed."},
@@ -1465,11 +1465,11 @@ ICA.addUnit({
      {t:"Every peer-reviewed IR journal", why:"Many of these journals are behind paywalls."},
      {t:"Any journal that invites you to publish for a fee by email", why:"If a journal you don’t know sends you an invitation, it may be a predatory journal."},
      {t:"None: all IR journals charge readers", why:"Several are free, including *Africa Spectrum*."}]},
-   {id:"e4u27-q41", lesson:"e4u27-l5", level:3, q:"Mei wants a research puzzle that crosses two clusters. Which is the strongest?", options:[
+   {id:"e4u27-q41", lesson:"e4u27-l5", level:3, q:"Mei wants a strong research question that connects two areas of study. Which is the best one?", options:[
      {t:"Why did Chile and Bolivia govern lithium differently, with what effect on consultation?", ok:true, why:"Mei’s question compares two real places and links political economy with rights. It asks about different mixes of state and private control, and what they meant for Indigenous communities’ right to be consulted."},
-     {t:"Lithium in general", why:"Lithium is only a topic. A puzzle needs a question that asks for an explanation."},
+     {t:"Lithium in general", why:"Lithium is only a topic. A research question needs to ask for an explanation."},
      {t:"Is the world getting better?", why:"This question is too broad to research."},
-     {t:"List every regional body in Latin America, from Mercosur to the Pacific Alliance, and describe each one", why:"This task only asks for a description. A puzzle asks for an explanation."}]},
+     {t:"List every regional body in Latin America, from Mercosur to the Pacific Alliance, and describe each one", why:"This task only asks for a description. A good research question asks for an explanation."}]},
    {id:"e4u27-q42", lesson:"e4u27-l5", level:2, q:"Which theory was **developed largely from research in Latin America**?", options:[
      {t:"Dependency theory", ok:true, why:"Dependency theory and structuralist economics both grew from work in Latin America. The main names are Prebisch, ECLA/CEPAL, and Cardoso and Faletto."},
      {t:"Rentier state theory", why:"Rentier state theory came mainly from research on Iran and the Arab Gulf."},

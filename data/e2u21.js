@@ -919,7 +919,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l9-x1", after:2, type:"mcq", q:"A group calls itself an NGO, but most of its money comes from one government, which also appoints its board. Which of the four questions best reveals the problem?", options:[
+    {id:"e2u21-l9-x1", after:2, type:"mcq", q:"A group calls itself an NGO, but most of its money comes from one government, which also appoints its board. Which question best reveals the problem?", options:[
       {t:"To whom does it answer?", ok:true, why:"If a government pays for the group and picks its leaders, the group answers to that government. So it may not be independent. Critics call such groups GONGOs."},
       {t:"Where does it act?", why:"It matters where the group acts, but the place doesn’t show whether it’s independent of governments."},
       {t:"How large is its budget?", why:"The size of the budget says nothing about independence. You need to know who controls the group."},
@@ -1090,7 +1090,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l4-x1", after:2, type:"sort", q:"At which level of analysis is each explanation of a war pitched?", buckets:["Individual","State","System"], items:[
+    {id:"e2u21-l4-x1", after:2, type:"sort", q:"Which level of analysis does each explanation of a war use?", buckets:["Individual","State","System"], items:[
       {t:"The leader was too confident after early victories and ignored warnings from advisers.", b:0, why:"The explanation points to one person’s judgment and personality, so it’s at the individual level."},
       {t:"An election was coming, and the governing party wanted to look tough.", b:1, why:"The election and the governing party are part of politics inside the country, so this is the state level."},
       {t:"Two rival alliance blocs had formed, so a local quarrel pulled in every great power.", b:2, why:"Alliances form a pattern between states, and that pattern is a feature of the system."},
@@ -1099,7 +1099,7 @@ ICA.addUnit({
       {t:"The army’s generals had a single rigid mobilization plan and pressed the government to use it.", b:1, why:"The army is an organization inside the state, and it’s shaping the state’s choices. So this is the state level, though some textbooks would call it a group level."},
       {t:"A rising power was quickly catching up with the leading power.", b:2, why:"Power is shifting from one state to another, so this explanation is at the system level."}
     ]},
-    {id:"e2u21-l4-x5", after:4, type:"mcq", q:"Which explanation of the Montreal Protocol’s success is pitched at the **system** level?", options:[
+    {id:"e2u21-l4-x5", after:4, type:"mcq", q:"The 1987 Montreal Protocol protects the ozone layer. Which explanation of its success is at the **system** level?", options:[
       {t:"The leading power pushed others, and a few rich producer states agreed among themselves.", ok:true, why:"This explanation looks at how power and production are spread among states, and at the bargain between them. So it’s at the system level."},
       {t:"Mostafa Tolba, head of the UN Environment Programme, pushed the negotiators hard at every meeting.", why:"The explanation is about one person’s drive, and that’s the individual level."},
       {t:"US chemical companies came to accept limits once they had substitute chemicals.", why:"These companies’ interests are inside one country, so this is a state-level explanation."},
@@ -1485,7 +1485,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u21-l11-x1", after:0, type:"mcq", q:"A historian writes that the Cold War grew mainly from mutual fear: each side read the other’s defensive moves as threats. Which school is this closest to?", options:[
+    {id:"e2u21-l11-x1", after:0, type:"mcq", q:"A historian writes that the Cold War grew mainly from mutual fear: each side read the other’s defensive moves as threats. Which school of Cold War historians is this closest to?", options:[
       {t:"Post-revisionist", ok:true, why:"Post-revisionist accounts, and later ones based on archives, stress that each side misread the other. This is much like a security dilemma."},
       {t:"Traditional", why:"Traditional accounts put the main blame on Soviet expansion, but this historian blames fear on both sides."},
       {t:"Revisionist", why:"Revisionist accounts put the main blame on US economic and strategic ambitions, but this historian blames fear on both sides."},
@@ -1974,7 +1974,7 @@ ICA.addUnit({
      {t:"The founding of the United Nations in San Francisco in 1945", why:"The UN was founded after 1919, so it can’t show that this thinking is older."},
      {t:"The Cold War", why:"The Cold War began after 1945, so it can’t show that this thinking is older than 1919."},
      {t:"The invention of the internet", why:"The internet came much later than 1919, and it isn’t an example of thinking about world politics."}]},
-   {id:"e2u21-q06", lesson:"e2u21-l6", level:3, q:"A student says: “The 1919 founding story is false, so it doesn’t matter.” Which response best reflects the scholarly critique?", options:[
+   {id:"e2u21-q06", lesson:"e2u21-l6", level:3, q:"A student says: “The story that IR began in 1919 is false, so it doesn’t matter.” Which response best reflects what scholarly critics say?", options:[
      {t:"Its facts are right, but it leaves out older, non-Western thought.", ok:true, why:"The story is accurate about the first university department. But it hides older and non-Western thought, and the early field’s concern with empire and race. Critics such as Carvalho, Leira and Hobson, and Vitalis, call it a myth because of what it leaves out. They don’t deny that something happened in 1919."},
      {t:"The student is right: nothing important happened in Wales in 1919.", why:"The department and the chair were real, and after 1919 the field did take shape as a university subject."},
      {t:"The critique says IR was actually founded in 1945.", why:"The critics don’t offer a different date. They say that the origins are older and wider than the story suggests."},
@@ -2010,7 +2010,7 @@ ICA.addUnit({
      {t:"A state needs at least one million people.", why:"The convention has no such rule."},
      {t:"Small places can only be regions of larger states.", why:"Many small places are independent states with seats in the UN."},
      {t:"It is a state only if a great power recognizes it.", why:"Montevideo’s Article 3 says that a state’s existence doesn’t depend on recognition."}]},
-   {id:"e2u21-q50", lesson:"e2u21-l2", level:1, q:"What did the League of Nations ask its members to do about Manchukuo in 1933?", options:[
+   {id:"e2u21-q50", lesson:"e2u21-l2", level:1, q:"In 1933, what did the League of Nations ask its members to do about Manchukuo, the state that Japan had set up in Manchuria?", options:[
      {t:"Not to recognize it", ok:true, why:"A League report found that Manchukuo didn’t come from a genuine independence movement, so the League called on its members not to recognize it."},
      {t:"Recognize it as a new state", why:"The League asked for the opposite."},
      {t:"Send troops to defend it", why:"The League didn’t ask anyone for military support for Manchukuo."},
@@ -2046,7 +2046,7 @@ ICA.addUnit({
      {t:"As the end of the members’ statehood", why:"The members are still states, with their own populations, territory, governments and independence."},
      {t:"As organized hypocrisy", why:"Krasner’s phrase is about claiming a rule while breaking it. These states openly agreed to the court."},
      {t:"As a breach of Article 2(7) of the UN Charter, which protects domestic jurisdiction", why:"Article 2(7) limits what the UN can do. It doesn’t stop states from agreeing to shared courts."}]},
-   {id:"e2u21-q54", lesson:"e2u21-l7", level:3, q:"Why does the Peace of Augsburg (1555) matter to the “Westphalian myth” debate?", options:[
+   {id:"e2u21-q54", lesson:"e2u21-l7", level:3, q:"Why does the Peace of Augsburg (1555) matter to historians who doubt that the Peace of Westphalia (1648) created sovereign states?", options:[
      {t:"The rule that a ruler chose his territory’s religion dates from 1555, not 1648.", ok:true, why:"Osiander and others use Augsburg as one piece of evidence that 1648 didn’t invent the ideas it’s credited with."},
      {t:"It abolished the Holy Roman Empire.", why:"The Holy Roman Empire lasted until 1806."},
      {t:"It founded the United Nations.", why:"The UN was founded in 1945."},
@@ -2134,7 +2134,7 @@ ICA.addUnit({
      {t:"A treaty between states", why:"These mayors aren’t making a treaty on behalf of their states."},
      {t:"The work of an IGO of states", why:"The members of this network are cities, but an IGO’s members are states."},
      {t:"It isn’t international at all, because cities are local.", why:"These cities are on different continents and work together across borders, so this is an international activity."}]},
-   {id:"e2u21-q59", lesson:"e2u21-l9", level:2, q:"A city network, a company and an IGO all join the same climate campaign. Which of the four questions best tells the IGO apart from the other two?", options:[
+   {id:"e2u21-q59", lesson:"e2u21-l9", level:2, q:"A city network, a company and an IGO all join the same climate campaign. Which question best tells the IGO apart from the other two?", options:[
      {t:"Who are its members or owners?", ok:true, why:"An IGO’s members are states. The network’s members are cities, and shareholders own the company."},
      {t:"Where does it act?", why:"All three act in the same campaign, so this question doesn’t separate them."},
      {t:"Does it care about the climate?", why:"All three joined the campaign. Caring about the climate doesn’t make an actor an IGO."},
@@ -2155,7 +2155,7 @@ ICA.addUnit({
      {t:"Human nature", why:"Human nature belongs to Waltz’s first image."},
      {t:"International anarchy", why:"International anarchy is Waltz’s third image."},
      {t:"The weather and geography", why:"Waltz’s images don’t include weather or geography."}]},
-   {id:"e2u21-q30", lesson:"e2u21-l4", level:2, q:"“During the crisis the president was ill and exhausted, and he made a rushed choice.” At which level is this explanation?", options:[
+   {id:"e2u21-q30", lesson:"e2u21-l4", level:2, q:"“During the crisis the president was ill and exhausted, and he made a rushed choice.” At which level of analysis is this explanation?", options:[
      {t:"Individual", ok:true, why:"The president’s health and state of mind belong to one person, so they’re individual-level causes."},
      {t:"State", why:"The explanation doesn’t mention the country’s institutions or domestic politics."},
      {t:"System", why:"The explanation is about one person, not about relations between states."},
@@ -2170,7 +2170,7 @@ ICA.addUnit({
      {t:"Elections can never affect foreign policy.", why:"Elections often do affect foreign policy. The problem is that the essay jumps to a claim about all states."},
      {t:"It uses too many levels of analysis at once, which IR scholars never allow.", why:"You can use several levels if you name each one. The problem is that this essay switches without noticing."},
      {t:"There is no problem: one case proves a general law.", why:"One case can’t prove a pattern across all states."}]},
-   {id:"e2u21-q33", lesson:"e2u21-l4", level:2, q:"Which explanation of the end of the Cold War is pitched at the **system** level?", options:[
+   {id:"e2u21-q33", lesson:"e2u21-l4", level:2, q:"Which explanation of the end of the Cold War is at the **system** level?", options:[
      {t:"The arms race with the United States made it too costly for the Soviet Union to keep up.", ok:true, why:"The two superpowers were competing with each other. That’s about relations between states, so it’s the system level."},
      {t:"Gorbachev came to believe that Western Europe was not a real military threat to the Soviet Union.", why:"Gorbachev’s beliefs are one leader’s beliefs, so they point to the individual level."},
      {t:"The Soviet economy had grown slowly for years.", why:"The economy of one country is a state-level cause."},
@@ -2185,7 +2185,7 @@ ICA.addUnit({
      {t:"Human nature is a system-level explanation.", why:"Human nature is a first-image explanation, at the individual level."},
      {t:"Scholars already agree completely on the causes of war, so no new essay is needed.", why:"Scholars still debate the causes of war."},
      {t:"Human nature has nothing to do with IR.", why:"Human nature is one of the things that IR considers. The problem is that Priya relies on it alone."}]},
-   {id:"e2u21-q36", lesson:"e2u21-l4", level:2, q:"Which statement about levels and theories is accurate?", options:[
+   {id:"e2u21-q36", lesson:"e2u21-l4", level:2, q:"Which statement about levels of analysis and theories is accurate?", options:[
      {t:"Levels are places to look for causes; theories say which level matters most.", ok:true, why:"Neorealism, for example, is a theory that stresses the system level."},
      {t:"Levels and theories are the same thing.", why:"A level tells you at which scale to look. A theory makes an argument about causes."},
      {t:"Each theory must use all three levels equally, or it doesn’t count as a theory.", why:"Theories usually emphasize one level."},

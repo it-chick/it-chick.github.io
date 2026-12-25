@@ -245,7 +245,7 @@ ICA.intro = function(done){
            {t:"Then you’ve already passed your first test! Welcome to IT CHICK Academy!", who:"mugi", mood:"yay", pose:"wings"},
            {t:"I have something for you. Every new student gets one!", who:"mugi", mood:"tip"}]
            .concat(gift())
-           .concat([{t:"It’s perfect for study breaks. ...Ask me how I know.", who:"mugi", mood:"tip", pose:"happy"},
+           .concat([{t:"It’s perfect for study breaks. ...Trust me, I’ve tried it.", who:"mugi", mood:"tip", pose:"happy"},
            {t:"Now, come in, come in!", who:"mugi", mood:"yay", pose:"wings"}]), function(){ cleared = true; close(); });
     });
   }

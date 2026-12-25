@@ -529,7 +529,7 @@ ICA.addUnit({
      "id": "t8u4-l1-x1",
      "after": 1,
      "type": "match",
-     "q": "The library wants four things. Match each one with the data that it needs most.",
+     "q": "A library is planning four language tools. Match each one with the data that it needs most.",
      "pairs": [
       [
        "A phone line that writes down what callers say",
@@ -557,7 +557,7 @@ ICA.addUnit({
      "id": "t8u4-l1-x2",
      "after": 2,
      "type": "number",
-     "q": "In the study, 2,191 of 2,485 languages were in Group 0. How many languages were in **all the other groups together**?",
+     "q": "A 2020 study grouped 2,485 languages by how much data they have. 2,191 were in Group 0, with almost none. How many languages were in **all the other groups together**?",
      "answer": 294,
      "tol": 0.5,
      "unit": "languages",
@@ -618,7 +618,7 @@ ICA.addUnit({
       {
        "t": "It is an old language",
        "b": 1,
-       "why": "Old languages can have a lot of data. Hebrew is old, and it’s in Group 3."
+       "why": "Old languages can have a lot of data. Hebrew is old, and it has far more data than most languages."
       }
      ]
     },
@@ -635,11 +635,11 @@ ICA.addUnit({
       {
        "t": "Kind, but nobody in this plan can tell if the text is wrong",
        "ok": true,
-       "why": "The real case had the same trouble. The volunteer means well, but somebody who can read the language has to check the text."
+       "why": "This has really happened. The volunteer means well, but somebody who can read the language has to check the text."
       },
       {
        "t": "It’s fine, as long as each article is short",
-       "why": "The sentence about Canada was short too, and it was wrong."
+       "why": "Even a very short sentence can be completely wrong."
       },
       {
        "t": "Articles in small languages should always be written by professors",
@@ -951,7 +951,7 @@ ICA.addUnit({
      "id": "t8u4-l2-x1",
      "after": 1,
      "type": "number",
-     "q": "In the older system, the greeting took 27 tokens in English and 90 in Hindi. How many times as many tokens did Hindi need? Round to one decimal place.",
+     "q": "An older AI system needed 27 tokens for a greeting in English and 90 in Hindi. How many times as many tokens did Hindi need? Round to one decimal place.",
      "answer": 3.3,
      "tol": 0.06,
      "unit": "times",
@@ -970,7 +970,7 @@ ICA.addUnit({
       {
        "v": 1.3,
        "tol": 0.05,
-       "why": "You used the new system: 31 ÷ 24. The question is about the older one."
+       "why": "You used the numbers of a newer system, 31 ÷ 24. The question is about the older one."
       }
      ]
     },
@@ -978,7 +978,7 @@ ICA.addUnit({
      "id": "t8u4-l2-x2",
      "after": 2,
      "type": "number",
-     "q": "A service costs $4 per million tokens. The library expects 5,000 chats a month in Vietnamese, with 800 tokens each. What will they cost in a month?",
+     "q": "A service costs $4 per million tokens. A library expects 5,000 chats a month in Vietnamese, with 800 tokens each. What will they cost in a month?",
      "answer": 16,
      "tol": 0.05,
      "unit": "dollars",
@@ -1005,7 +1005,7 @@ ICA.addUnit({
      "id": "t8u4-l2-x3",
      "after": 3,
      "type": "mcq",
-     "q": "A shop sells ribbon by the piece. For red ribbon, the machine cuts long pieces, and for blue, it cuts short ones. Each piece costs 10 cents. What does this picture explain best?",
+     "q": "AI reads text in pieces called tokens. Picture a shop that cuts red ribbon into long pieces and blue into short ones, at 10 cents a piece. What does this explain best?",
      "options": [
       {
        "t": "Why some languages have more speakers than others",
@@ -1030,7 +1030,7 @@ ICA.addUnit({
      "id": "t8u4-l2-x4",
      "after": 4,
      "type": "sort",
-     "q": "Which statements do the studies in this lesson support, and which go too far?",
+     "q": "Studies compared how AI tools work in different languages. Which statements do they support, and which go too far?",
      "buckets": [
       "Supported",
       "Goes too far"
@@ -1049,7 +1049,7 @@ ICA.addUnit({
       {
        "t": "Languages that were cut into more pieces tended to have more wrong answers",
        "b": 0,
-       "why": "The 2026 study of African languages found this."
+       "why": "A 2026 study of African languages found this."
       },
       {
        "t": "Many tokens are the only cause of wrong answers",
@@ -1059,12 +1059,12 @@ ICA.addUnit({
       {
        "t": "A newer list of pieces can make the gap smaller",
        "b": 0,
-       "why": "The 2024 table shows this for 20 languages."
+       "why": "A 2024 comparison showed this for 20 languages."
       },
       {
        "t": "All languages now cost the same",
        "b": 1,
-       "why": "Telugu still took almost twice as many tokens as English, and many languages weren’t in the table."
+       "why": "Telugu still took almost twice as many tokens as English, and many languages weren’t compared."
       }
      ]
     },
@@ -1072,7 +1072,7 @@ ICA.addUnit({
      "id": "t8u4-l2-x5",
      "after": 3,
      "type": "order",
-     "q": "How does a price difference come about? Put the steps in order.",
+     "q": "Why can an AI question cost more in Telugu than in English? Put the steps in order.",
      "items": [
       {
        "t": "A company collects text, much of it in English",
@@ -1100,7 +1100,7 @@ ICA.addUnit({
      "id": "t8u4-l2-x6",
      "after": 5,
      "type": "mcq",
-     "q": "The library tests a helper with one question in English and one in Hindi. Hindi costs a little more, and the answer is good. Can it now promise good service in its eight other languages?",
+     "q": "A library tests an AI helper with one question in English and one in Hindi. Hindi costs a little more, and the answer is good. Can it now promise good service in its eight other languages?",
      "options": [
       {
        "t": "Yes, because Hindi is harder than most other languages",
@@ -1363,7 +1363,7 @@ ICA.addUnit({
      "id": "t8u4-l3-x1",
      "after": 0,
      "type": "order",
-     "q": "Put the path of a Myaamia word in order, from the archive to the learner.",
+     "q": "A community brings back words of its language, Myaamia, from old documents. Put the path of a word in order, from the archive to the learner.",
      "items": [
       {
        "t": "Find a document in an archive",
@@ -1395,7 +1395,7 @@ ICA.addUnit({
      "id": "t8u4-l3-x2",
      "after": 1,
      "type": "mcq",
-     "q": "Which sentence describes the study of 6,511 languages correctly?",
+     "q": "A study of 6,511 languages looked at what puts them in danger. Which sentence describes it correctly?",
      "options": [
       {
        "t": "Languages are in danger mainly because they meet other languages",
@@ -1829,7 +1829,7 @@ ICA.addUnit({
      "id": "t8u4-l4-x1",
      "after": 1,
      "type": "match",
-     "q": "Which layer does each question belong to?",
+     "q": "Each question is about something different. Match each one with what it is about.",
      "pairs": [
       [
        "“May I teach my children to speak it?”",
@@ -1894,7 +1894,7 @@ ICA.addUnit({
      "id": "t8u4-l4-x3",
      "after": 3,
      "type": "mcq",
-     "q": "Why did Te Hiku Media not simply put everything online with an open license?",
+     "q": "Te Hiku Media, a Māori organization, collected recordings to build speech technology. Why didn’t it simply put everything online with an open license?",
      "options": [
       {
        "t": "Because open licenses are against the law in New Zealand",
@@ -2337,7 +2337,7 @@ ICA.addUnit({
      "id": "t8u4-l5-x1",
      "after": 0,
      "type": "number",
-     "q": "A tab in the app says “My loans” (8 characters). By the rule of thumb in this lesson, plan for up to **three times** the length. How many characters should fit?",
+     "q": "A tab says “My loans” (8 characters). A rule of thumb says that a short translation can be up to **three times** as long. How many characters should fit?",
      "answer": 24,
      "tol": 0.4,
      "unit": "characters",
@@ -2431,7 +2431,7 @@ ICA.addUnit({
      "id": "t8u4-l5-x4",
      "after": 3,
      "type": "match",
-     "q": "The same day in five notices. Match each short date with the place whose habit it follows.",
+     "q": "Four notices give the same day. Match each short date with the place whose habit it follows.",
      "pairs": [
       [
        "2/5/27",
@@ -2855,7 +2855,7 @@ ICA.addUnit({
      "id": "t8u4-l6-x3",
      "after": 5,
      "type": "order",
-     "q": "Put the project in order.",
+     "q": "You’re preparing a notice in a second language. Put the steps in order.",
      "items": [
       {
        "t": "Remove idioms, and write out the date",
@@ -2887,7 +2887,7 @@ ICA.addUnit({
      "id": "t8u4-l6-x4",
      "after": 4,
      "type": "mcq",
-     "q": "A reader says, “It’s very nice, thank you.” What’s your best next question?",
+     "q": "You ask someone to read your translated notice about an event on February 5. They say, “It’s very nice, thank you.” What’s your best next question?",
      "options": [
       {
        "t": "“So may I write that you approved it?”",
@@ -2954,20 +2954,20 @@ ICA.addUnit({
      "id": "t8u4-l6-x6",
      "after": 5,
      "type": "mcq",
-     "q": "Two weeks later, the repair evening moves to February 12. Who should change the Spanish page?",
+     "q": "A library’s repair evening is on a page in English and Spanish. It moves from Friday, February 5, to Friday, February 12. Who should change the Spanish page?",
      "options": [
       {
        "t": "Nobody. Spanish readers can look at the English page",
        "why": "These readers came to the Spanish page because they prefer it."
       },
       {
-       "t": "The visitor who noticed that the lamp would be left at the desk",
+       "t": "The reader who once found a mistake on the page",
        "why": "That person helped once. It isn’t their job to look after the page."
       },
       {
        "t": "The person who’s responsible for both pages, on the same day",
        "ok": true,
-       "why": "The date has its own line, so the change is easy: 5 becomes 12, and the weekday stays Friday."
+       "why": "This person knows both pages and can keep them the same. The change is easy: 5 becomes 12, and the weekday stays Friday."
       },
       {
        "t": "The translator, who should have expected the change",
@@ -3580,7 +3580,7 @@ ICA.addUnit({
    "id": "t8u4-q02",
    "lesson": "t8u4-l1",
    "level": 1,
-   "q": "In the 2020 study of 2,485 languages, how many had almost no data of either kind?",
+   "q": "A 2020 study looked at 2,485 languages. How many of them had almost no data for computers to learn from?",
    "options": [
     {
      "t": "Only a few of them",
@@ -3597,7 +3597,7 @@ ICA.addUnit({
     {
      "t": "Almost nine in ten",
      "ok": true,
-     "why": "Group 0 held 2,191 languages, about 88%."
+     "why": "The study counted 2,191 languages like this, about 88%."
     }
    ]
   },
@@ -3730,7 +3730,7 @@ ICA.addUnit({
    "id": "t8u4-q08",
    "lesson": "t8u4-l2",
    "level": 1,
-   "q": "Why did frequent English words often become whole tokens?",
+   "q": "Why did frequent English words often become whole tokens in AI systems?",
    "options": [
     {
      "t": "English words are always shorter than other words",
@@ -3905,7 +3905,7 @@ ICA.addUnit({
    "id": "t8u4-q15",
    "lesson": "t8u4-l3",
    "level": 2,
-   "q": "In the Myaamia project, why do community members take part in deciding how an old word is used today?",
+   "q": "To bring back the Myaamia language, people study old records. Why do community members help to decide how an old word is used today?",
    "options": [
     {
      "t": "Because the archives ask for a signature on each page",
@@ -3935,7 +3935,7 @@ ICA.addUnit({
     {
      "t": "Estimates of today’s rate are slower, about one in one to three months",
      "ok": true,
-     "why": "The authors of the 2022 study report this rate, and it’s serious enough."
+     "why": "A 2022 study reports this rate, and it’s serious enough."
     },
     {
      "t": "It’s wrong, because languages don’t disappear any more",
@@ -4130,16 +4130,16 @@ ICA.addUnit({
    "id": "t8u4-q24",
    "lesson": "t8u4-l4",
    "level": 3,
-   "q": "“If communities control their data, their languages will be left out of AI.” What’s the fairest answer?",
+   "q": "Someone says, “If communities control their data, their languages will be left out of AI.” What’s the fairest answer?",
    "options": [
     {
      "t": "It’s true in every case, so communities should give up control",
-     "why": "Te Hiku built speech technology and still kept control of its data."
+     "why": "Te Hiku Media, a Māori organization, built speech technology and still kept control of its data."
     },
     {
      "t": "It’s a real worry, but control can also mean building the tools themselves",
      "ok": true,
-     "why": "The Māori case shows one way to do it. It takes money and trained people, so it isn’t easy."
+     "why": "Te Hiku Media, a Māori organization, built its own speech technology. It takes money and trained people, so it isn’t easy."
     },
     {
      "t": "It’s false, because AI companies never use data without permission",
@@ -4355,7 +4355,7 @@ ICA.addUnit({
    "id": "t8u4-q33",
    "lesson": "t8u4-l6",
    "level": 2,
-   "q": "In the example, a reader wanted to leave the lamp at the desk. What was the right reaction?",
+   "q": "A notice for a repair evening is in English and Spanish. A Spanish reader says, “I’d leave my lamp at the desk.” But visitors repair things together with a volunteer. What’s the right reaction?",
    "options": [
     {
      "t": "Explain it to this reader, and leave the page as it is",
@@ -4372,7 +4372,7 @@ ICA.addUnit({
     },
     {
      "t": "Replace the translator, since the Spanish word was wrong",
-     "why": "The Spanish word is correct, but it has more than one meaning."
+     "why": "The Spanish word for “workshop” is correct, but it can also mean a repair shop."
     }
    ]
   },
@@ -4430,7 +4430,7 @@ ICA.addUnit({
    "id": "t8u4-q36",
    "lesson": "t8u4-l6",
    "level": 3,
-   "q": "A clinic likes your method. It wants to use it for a page about the doses of a medicine, with a tool and one friendly neighbor as the reader. What do you say?",
+   "q": "A clinic wants to translate a page about medicine doses with a tool, and ask one friendly neighbor to read it. What do you say?",
    "options": [
     {
      "t": "It’s fine, as long as the neighbor reads the page twice",

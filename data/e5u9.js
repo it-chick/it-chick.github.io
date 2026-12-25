@@ -862,7 +862,7 @@ ICA.addUnit({
      ["Whether the speaker knows the thing, and whether it can be counted in the world.","The article depends on what the listener knows, not the speaker. Countability is a fact about grammar, not about the world."]]),
    Q("e5u9-q38","e5u9-l5",1,"Which three questions help a learner choose an article?",2,[
      ["Past or present tense? Singular or plural verb? Formal or informal style?","These questions are about verbs and style, so they won’t help you choose an article."],
-     ["Noun or verb? Open or closed? Count or mass?","These questions mix in topics from other lessons, such as open and closed word classes."],
+     ["Noun or verb? Open or closed? Count or mass?","These questions mix in other grammar topics, such as open and closed word classes."],
      ["Count or noncount? Particular or general? Can the listener identify it?","If you ask yourself these three questions, you can choose the article for most noun phrases."],
      ["Which letter? How many syllables? What stress?","These questions are about spelling and sound, so they won’t help you choose an article."]]),
    Q("e5u9-q39","e5u9-l5",1,"Which sentence is most likely an over-use of *the* by a learner?",3,[
@@ -895,7 +895,7 @@ ICA.addUnit({
      ["“Because you made a mistake, so be more careful.”","The student wants to understand the plural, and this answer doesn’t help."],
      ["“Because your first language is different, so English is hard for you.”","The first language may play a part, but the answer isn’t complete. It doesn’t say what the plural means."],
      ["“Your meaning is right. English uses the plural for dogs as a kind.”","This answer first tells the student that the idea is good, and then it gives the reason for the plural."]]),
-   Q("e5u9-q45","e5u9-l5",3,"A learner proofreads with the three questions. For “The life is hard” the learner decides the idea is general. What is the correct result?",2,[
+   Q("e5u9-q45","e5u9-l5",3,"A learner is checking the articles in a text. For “The life is hard”, the learner decides that the idea is general. What is the correct sentence?",2,[
      ["“A life is hard.”","*A life is hard* sounds odd as a general statement."],
      ["“The lives is hard.”","*The lives* is the wrong noun phrase here, and *is* doesn’t agree with it."],
      ["“Life is hard.”","*Life* is a noncount noun here, and the idea is general, so it takes no article."],

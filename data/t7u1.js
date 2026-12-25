@@ -433,7 +433,7 @@ ICA.addUnit({
               "Jensen found this in Kerala in 2007."
             ],
             [
-              "Crews in debt had to sell to the agent who lent them money",
+              "Fishing crews in debt had to sell to the agent who lent them money",
               "Local conditions limit what a tool can change",
               "Srinivasan and Burrell reported this after their visit in 2013."
             ],
@@ -747,7 +747,7 @@ ICA.addUnit({
           id:"t7u1-l2-x1",
           after:1,
           type:"sort",
-          q:"You are checking the bridge story. Is each fact mainly about **intention** or mainly about **effect**?",
+          q:"Story: a planner built a road’s bridges low so that buses couldn’t reach a beach. You’re checking it. Is each fact mainly about **intention** or about **effect**?",
           buckets:["Intention", "Effect"],
           items:[
             {t:"A letter in which the builder explains why he wants low bridges", b:0, why:"The letter would show what the builder had in mind."},
@@ -1428,7 +1428,7 @@ ICA.addUnit({
           id:"t7u1-l4-x3",
           after:4,
           type:"sort",
-          q:"On which step are the users?",
+          q:"How much say do the users have in each case?",
           buckets:["Told", "Asked", "Decide together or lead"],
           items:[
             {t:"A school emails parents: “Our new app starts on Monday.”", b:0, why:"The school has already decided, and parents only get the news."},
@@ -1728,7 +1728,7 @@ ICA.addUnit({
           id:"t7u1-l5-x2",
           after:2,
           type:"mcq",
-          q:"What did the 2008 study of Mexico City’s driving program find?",
+          q:"A Mexico City rule kept each car off the road one day a week. What did a 2008 study of this program find?",
           options:[
             {
               t:"No evidence of cleaner air, partly because people found ways around the rule",
@@ -2085,7 +2085,7 @@ ICA.addUnit({
           id:"t7u1-l6-x5",
           after:5,
           type:"spot",
-          q:"Practice text: a report about a phone app for library cards. Tap the parts that make its conclusion **weaker**.",
+          q:"A report recommends a phone app for library cards. Tap the parts that make its conclusion **weaker**.",
           ask:"makes the conclusion weaker",
           parts:[
             {
@@ -2575,7 +2575,7 @@ ICA.addUnit({
       options:[
         {t:"The speaker forced parents to change how they care for babies", why:"Nobody forced the parents. They found a use that they wanted."},
         {t:"The company had planned the baby use from the first day", why:"The question tells you that the company added the mode later, after parents had started."},
-        {t:"Users found a new use, and the makers then changed the tool", ok:true, why:"In the M-Pesa diagram, there’s an arrow that goes back to the makers. The same thing happens here."},
+        {t:"Users found a new use, and the makers then changed the tool", ok:true, why:"M-Pesa’s story is similar: what users did with it led the makers to change the product."},
         {t:"Neither side had any influence on what the speaker became", why:"Both sides had an influence. Parents found the new use, and the company built it in."}
       ]
     },
@@ -2643,7 +2643,7 @@ ICA.addUnit({
       id:"t7u1-q07",
       lesson:"t7u1-l2",
       level:1,
-      q:"What does “tools are neutral” mean in this debate?",
+      q:"In debates about technology, what does “tools are neutral” mean?",
       options:[
         {t:"Good and bad come from the people who use a tool, not from the tool", ok:true, why:"Joseph Pitt defends this position."},
         {
@@ -2658,7 +2658,7 @@ ICA.addUnit({
       id:"t7u1-q08",
       lesson:"t7u1-l2",
       level:1,
-      q:"Why do scholars still disagree about the Long Island bridges?",
+      q:"Langdon Winner wrote that bridges on Long Island were built low to keep buses away from a beach. Why do scholars still disagree about this?",
       options:[
         {t:"Nobody knows where the bridges are", why:"The bridges are well known. People argue about the reason for their height."},
         {t:"The bridges were all taken down before anyone could measure them", why:"Researchers have compared how high the bridges are."},
@@ -2755,7 +2755,7 @@ ICA.addUnit({
         {
           t:"A technology useful in almost every kind of work, once other things change too",
           ok:true,
-          why:"The example in this lesson is electricity."
+          why:"Electricity is the classic example."
         },
         {t:"A product that a government gives to all its citizens", why:"This sentence tells you who pays, not what the technology can do."}
       ]
@@ -2773,14 +2773,14 @@ ICA.addUnit({
         },
         {t:"They refused to serve anybody in the countryside", why:"Rural people did get telephones, and many farmers built their own lines."},
         {t:"They designed the phone mainly for women", why:"Many women used the phone for friendly talk, but the companies had other customers in mind."},
-        {t:"They sold phones only to people who already had electricity", why:"The lesson doesn’t say this, and Fischer didn’t study it."}
+        {t:"They sold phones only to people who already had electricity", why:"That isn’t what Fischer found."}
       ]
     },
     {
       id:"t7u1-q15",
       lesson:"t7u1-l3",
       level:2,
-      q:"A clinic moves its paper forms to tablets. Nurses fill in the same twelve pages, in the same order, on a screen. Which story from the lesson does this look like?",
+      q:"A clinic moves its paper forms to tablets. Nurses fill in the same twelve pages, in the same order, on a screen. Which story from the history of technology does this look like?",
       options:[
         {t:"The *Jikji*, printed with metal type", why:"The story of the *Jikji* is about who printed first, not about people who keep an old process."},
         {
@@ -2795,7 +2795,7 @@ ICA.addUnit({
       id:"t7u1-q16",
       lesson:"t7u1-l3",
       level:2,
-      q:"Why did Dittmar use each city’s distance from Mainz?",
+      q:"Dittmar studied whether cities with early printing presses grew faster. Why did he use each city’s distance from Mainz, where Gutenberg worked?",
       options:[
         {
           t:"To show that Mainz was the richest city in Europe",
@@ -2836,7 +2836,7 @@ ICA.addUnit({
       id:"t7u1-q18",
       lesson:"t7u1-l3",
       level:3,
-      q:"A reporter reads the Kenya study and writes, “Electricity does nothing for the poor.” Which correction is the fairest?",
+      q:"A reporter reads a study of new home electricity connections in rural Kenya and writes, “Electricity does nothing for the poor.” Which correction is the fairest?",
       options:[
         {
           t:"“Electricity always raises incomes, and the study is wrong.”",
@@ -2849,7 +2849,7 @@ ICA.addUnit({
         },
         {
           t:"“Researchers disagree, so nobody can say anything about electricity.”",
-          why:"Both studies say something useful about their own conditions."
+          why:"Studies can still say something useful about the conditions that they looked at."
         },
         {
           t:"“The study shows that people in Kenya prefer other kinds of power.”",
@@ -2910,7 +2910,7 @@ ICA.addUnit({
       level:2,
       q:"A mayor says, “Residents helped design the new square.” Which fact would support this the best?",
       options:[
-        {t:"The plan was on a poster in the town hall for a month", why:"A poster only informs the residents, so they’re on the step “told.”"},
+        {t:"The plan was on a poster in the town hall for a month", why:"A poster only informs the residents. They are told, but not asked."},
         {t:"Many residents came to the opening party", why:"When the party takes place, all the decisions have already been made."},
         {
           t:"The mayor has lived in the town since childhood and knows the square well",
@@ -2923,7 +2923,7 @@ ICA.addUnit({
       id:"t7u1-q23",
       lesson:"t7u1-l4",
       level:3,
-      q:"“For women with seat belts, the odds of a serious injury in a frontal crash are 73% higher.” A colleague wants to put this in a report as proof that dummies are the only cause. What is the best advice?",
+      q:"A study found, “For women with seat belts, the odds of a serious injury in a frontal crash are 73% higher than for men.” A colleague cites it as proof that crash dummies are the only cause. What is your advice?",
       options:[
         {
           t:"Remove the number, because a later study by a different group has made it completely worthless",
@@ -3035,7 +3035,7 @@ ICA.addUnit({
         {
           t:"Waiting has effects too, and nothing is ever proved completely safe",
           ok:true,
-          why:"While people wait, the old problem goes on, as it did with the pond water."
+          why:"While people wait, the old problem goes on, as when families keep drinking dirty water."
         }
       ]
     },

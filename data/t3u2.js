@@ -100,7 +100,7 @@ ICA.addUnit({
       {t:"Visit date", b:0, why:"Each row needs only one fact in this column, the date of that repair visit."},
       {t:"“Flat tire, fixed in 20 min”", b:1, why:"This cell holds two facts, the problem (flat tire) and the time it took (20). Use a `problem` column and a `minutes` column."},
       {t:"“45 kg”", b:1, why:"This is a number and a unit together. Put `45` in the cell and the unit in the column name (`weight_kg`)."},
-      {t:"Bike type, chosen from city, mountain, cargo or child", b:0, why:"Every row has one category here. With a dropdown list (Lesson 10), the spelling stays the same too."},
+      {t:"Bike type, chosen from city, mountain, cargo or child", b:0, why:"Every row has one category here. With a dropdown list, the spelling stays the same too."},
       {t:"“Ana Souza, 0412 555 019”", b:1, why:"A name and a phone number are two facts, so they need two columns. Store the phone number as text."},
       {t:"Number of volunteers on shift", b:0, why:"There’s one count for each visit, and you could work out an average from it."}
     ]},
@@ -531,7 +531,7 @@ ICA.addUnit({
       {t:"Work on a copy of the sheet, not the original", why:"Priya protects the original first, so she can undo any mistake."},
       {t:"Read the column’s filter list, then sort the column, to find the variants", why:"The filter list shows each different entry once. When the column is sorted, odd entries end up next to each other."},
       {t:"Fix the variants to one spelling and note what you changed", why:"She fixes the variants and writes down what she changed, so other people know what happened."},
-      {t:"Add a dropdown list so new entries stay consistent", why:"At the end, she makes sure the problem doesn’t come back (Lesson 10)."}
+      {t:"Add a dropdown list so new entries stay consistent", why:"At the end, she makes sure the problem doesn’t come back."}
     ]}
    ],
    apply:{intro:"Find hidden variants in a column, then practice pasting values. Menus are easier to find on a computer.", tasks:[
@@ -632,7 +632,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u2-l3-x1", after:0, type:"sort", q:"Oluwaseun records bird counts at a garden feeder each morning. For each situation, what should go in the count cell?", buckets:["Type 0","Use the missing-value code"], items:[
+    {id:"t3u2-l3-x1", after:0, type:"sort", q:"Oluwaseun counts the birds at a garden feeder for 15 minutes each morning. For each situation, what should go in the count cell?", buckets:["Type 0","Use the missing-value code"], items:[
       {t:"She watched for the full 15 minutes and no robins came", b:0, why:"She watched the whole time and counted zero robins, so the zero is real data."},
       {t:"She was away and nobody watched that morning", b:1, why:"Nobody watched, so the count is unknown. A zero would say that no birds came."},
       {t:"She watched for only 2 minutes before rain stopped her, seeing no sparrows", b:1, why:"You can’t compare 2 minutes with the usual 15, so the 15-minute count is unknown. Write the reason in a separate column."},
@@ -651,10 +651,10 @@ ICA.addUnit({
       ["The number `-999`","Included in all three, distorting the average","For a function, a number code looks like any other number."]
     ]},
     {id:"t3u2-l3-x6", after:2, type:"mcq", q:"Kenji and Lucía are setting up a shared survey sheet. Kenji wants missing answers left blank; Lucía wants `NA` typed in every missing cell. Which statement is most accurate?", options:[
-      {t:"Either can work, if they choose one and write it down", ok:true, why:"They should choose one code, never a number like −999, and write their choice in the data dictionary. Data Carpentry prefers blanks. Broman and Woo prefer NA, because it shows that the value is missing on purpose."},
-      {t:"Blank is always wrong because programs can’t read empty cells", why:"Most programs read empty cells as missing, and Data Carpentry calls blanks the best option. The only risk is that you can’t see whether somebody left the cell blank on purpose."},
-      {t:"NA is always wrong because spreadsheets treat it as text", why:"NA is text in a spreadsheet, but then arithmetic gives an error that you can see, and R reads it as missing. Broman and Woo recommend it."},
-      {t:"They should use −999 so the column stays numeric", why:"Both guides say to avoid number codes, because they get included in calculations. You saw this in the example at the start of the lesson."}
+      {t:"Either can work, if they choose one and write it down", ok:true, why:"They should choose one code, never a number like −999, and write their choice in the data dictionary. Well-known guides differ: Data Carpentry prefers blanks. Broman and Woo prefer NA, because it shows that the value is missing on purpose."},
+      {t:"Blank is always wrong because programs can’t read empty cells", why:"Most programs read empty cells as missing, and the Data Carpentry guide calls blanks the best option. The only risk is that you can’t see whether somebody left the cell blank on purpose."},
+      {t:"NA is always wrong because spreadsheets treat it as text", why:"NA is text in a spreadsheet, but then arithmetic gives an error that you can see, and R reads it as missing. A well-known guide by Broman and Woo recommends it."},
+      {t:"They should use −999 so the column stays numeric", why:"Data guides say to avoid number codes, because they get included in calculations."}
     ]},
     {id:"t3u2-l3-x4", after:2, type:"mcq", q:"Dmitri shares a CSV of countries with a column `iso2` (two-letter country codes), and uses `NA` for missing values elsewhere. A colleague opens it in Python with pandas and finds Namibia’s code missing. Why?", options:[
       {t:"Namibia’s code is `NA`, which pandas reads as a missing value by default", ok:true, why:"pandas (and R) read the text NA as missing unless you tell them not to. The colleague can switch that off for the iso2 column. Or Dmitri can choose a different missing code and write it in the dictionary."},
@@ -870,7 +870,7 @@ ICA.addUnit({
       {v:4, tol:0, why:"You gave the difference in years. The question asks for days: 46115 − 44653 = 1,462."},
       {v:-1462, tol:0, why:"The dates move 1,462 days, and they do move earlier. But the question only asks how many days, so leave out the minus sign."}
     ], hint2:"Subtract the smaller day count from the larger one."},
-    {id:"t3u2-l4-x5", after:3, type:"mcq", q:"Priya’s lab sends gene lists to people who use Excel, Google Sheets and LibreOffice Calc. According to the 2021 study by Abeysooriya and colleagues, which statement is accurate?", options:[
+    {id:"t3u2-l4-x5", after:3, type:"mcq", q:"Priya’s lab sends lists of gene names to people who use Excel, Google Sheets and LibreOffice Calc. A 2021 study by Abeysooriya and colleagues tested these apps. Which statement matches what it found?", options:[
       {t:"Excel and Google Sheets converted gene names; text format first prevented it", ok:true, why:"Both apps turned gene names into dates, whether people opened, pasted or typed the data. LibreOffice 6.4 and Gnumeric didn’t. Setting the text format first prevented the problem in Excel and Google Sheets."},
       {t:"Only Excel converts gene names; Google Sheets never does", why:"In the study, Google Sheets converted them too, with all three ways of entering data."},
       {t:"The problem was solved in 2020 when the genes were renamed, so it no longer matters", why:"Many human genes got new names (SEPT1 became SEPTIN1), and that helped. But genes of other species and other codes can still look like dates."},
@@ -1175,7 +1175,7 @@ ICA.addUnit({
       {t:"Confirm the raw file is untouched and backed up", why:"First of all, Ana makes sure that the original is safe."},
       {t:"In the working copy, set date columns to yyyy-mm-dd and show full decimals", why:"The formats decide what gets written to the CSV, so she sets them before she exports."},
       {t:"Export the data sheet as CSV UTF-8", why:"She exports the file once the sheet shows the values as she wants them."},
-      {t:"Open the CSV in a text editor and run through the checklist", why:"In a text editor, she sees what was really written: the separator, decimals, dates, codes and accents."},
+      {t:"Open the CSV in a text editor and check what was written", why:"In a text editor, she sees what was really written: the separator, decimals, dates, codes and accents."},
       {t:"Send it with the data dictionary and README", why:"With these files, the reader knows the codes, units, separator and encoding."}
     ]}
    ],
@@ -1605,7 +1605,7 @@ ICA.addUnit({
      {t:"Color each variant so people can see them", why:"Color doesn’t change the values, and R can’t see it."},
      {t:"Give each volunteer their own tab", why:"The different spellings would still be there, and someone would also have to combine the tabs."}
    ]},
-   {id:"t3u2-q11", lesson:"t3u2-l2", level:1, q:"Which column name follows this lesson’s advice best?", options:[
+   {id:"t3u2-q11", lesson:"t3u2-l2", level:1, q:"Which column name is best for a dataset?", options:[
      {t:"`max_temp_c`", ok:true, why:"This name is short and clear, it has no spaces or symbols, and the unit is in it."},
      {t:"`Maximum Temp (°C)`", why:"The spaces, the parentheses and the symbol make this name awkward in R, Python and databases."},
      {t:"`1st_temp`", why:"Many programs have problems with names that start with a digit."},
@@ -1685,11 +1685,11 @@ ICA.addUnit({
      {t:"30", why:"30 is the total of the four scores. AVERAGE divides it by the number of values, 4."},
      {t:"#VALUE!", why:"AVERAGE skips blank cells, so there’s no error."}
    ]},
-   {id:"t3u2-q21", lesson:"t3u2-l3", level:2, q:"Lucía’s team is choosing a missing-value code for an age column. Which choice breaks a rule that both guides in this lesson agree on?", options:[
-     {t:"−999", ok:true, why:"Both guides say never to use a number. Programs don’t read −999 as missing, so it gets included in averages."},
-     {t:"A blank cell", why:"Data Carpentry calls blanks the best option. Broman and Woo prefer NA, but they don’t forbid blanks."},
-     {t:"NA", why:"Data Carpentry calls NA a good option, and Broman and Woo prefer it."},
-     {t:"Blank, written down in the data dictionary", why:"This follows all three shared rules: it’s one code, it isn’t a number, and it’s written down."}
+   {id:"t3u2-q21", lesson:"t3u2-l3", level:2, q:"Lucía’s team is choosing a missing-value code for an age column. Which choice is the most dangerous?", options:[
+     {t:"−999", ok:true, why:"A missing-value code should never be a number. Programs don’t read −999 as missing, so it gets included in averages."},
+     {t:"A blank cell", why:"The Data Carpentry guide calls blanks the best option. Another guide, by Broman and Woo, prefers NA but doesn’t forbid blanks."},
+     {t:"NA", why:"The Data Carpentry guide calls NA a good option, and another guide, by Broman and Woo, prefers it."},
+     {t:"Blank, written down in the data dictionary", why:"This is a safe choice: it’s one code, it isn’t a number, and it’s written down."}
    ]},
    {id:"t3u2-q22", lesson:"t3u2-l3", level:1, q:"In a spreadsheet, what does `=A2+A3` give if A2 is 10 and A3 contains the text NA?", options:[
      {t:"#VALUE!", ok:true, why:"If you add text to a number, you see an error. This is one advantage of using text as the missing code."},
@@ -1875,7 +1875,7 @@ ICA.addUnit({
      {t:"It makes the values case-sensitive", why:"It doesn’t matter where the list is. The values are compared in the same way."},
      {t:"It stops pasted values getting in", why:"No rule stops pasted values. A separate sheet just makes the list easier to edit."}
    ]},
-   {id:"t3u2-q68", lesson:"t3u2-l10", level:2, q:"In Google Sheets, a rule “is between 1 and 30” on a members column accepts 2.5. How can Hana allow only whole numbers?", options:[
+   {id:"t3u2-q68", lesson:"t3u2-l10", level:2, q:"In Google Sheets, a rule “is between 1 and 30” on the members column (column C) accepts 2.5. How can Hana allow only whole numbers?", options:[
      {t:"Use a custom formula: `=AND(C2>=1, C2<=30, C2=INT(C2))`", ok:true, why:"INT removes the decimal part, so `C2=INT(C2)` is TRUE only for whole numbers. With AND, all three tests must be TRUE."},
      {t:"Format the column to show no decimals", why:"The format hides the decimal, but the value 2.5 is still stored."},
      {t:"Change “between” to “greater than 1”", why:"This rule would still allow 2.5, and there’d be no upper limit anymore."},
@@ -1900,7 +1900,7 @@ ICA.addUnit({
      {t:"Whichever option is first in the list", why:"The first option in the list is often an older encoding, so look for UTF-8 and choose it yourself."},
      {t:"Encoding doesn’t matter for CSV", why:"A CSV is text, so the encoding decides whether the names stay readable."}
    ]},
-   {id:"t3u2-q45", lesson:"t3u2-l11", level:3, q:"Priya will share a cleaned dataset with a partner organization. Which package best follows this unit’s advice?", options:[
+   {id:"t3u2-q45", lesson:"t3u2-l11", level:3, q:"Priya will share a cleaned dataset with a partner organization. Which package is best?", options:[
      {t:"A checked UTF-8 CSV with a dictionary and README; the raw file stays with her", ok:true, why:"Any program can read this file, the codes and formats are explained, and the original stays untouched."},
      {t:"Her working .xlsx file with color-coded rows and a notes tab", why:"The partner’s program may not read the .xlsx in the same way, and color isn’t data. A CSV with documentation is clearer."},
      {t:"A CSV only, since tidy data explains itself", why:"Without a dictionary and a README, the partner can’t know the units, codes, separator or date format."},

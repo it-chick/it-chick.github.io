@@ -101,7 +101,7 @@ ICA.addUnit({
       ["白書","A government report on a policy area, with statistics","Ministries and agencies publish 白書 as official reports. One example is the 厚生労働白書."],
       ["紀要","A bulletin of papers published by a university or institute","A 紀要 collects papers by an institution’s own researchers. Review practices vary from one to another."],
       ["学会誌","A journal published by an academic society","Academic societies usually have papers peer-reviewed (査読) before they publish them in their journals."],
-      ["レポート","A student’s written assignment","Students write レポート as coursework. You’ll learn to write them in Unit 7."]
+      ["レポート","A student’s written assignment","Students write レポート as coursework, often to show what they’ve read and what they think about it."]
     ]},
     {id:"e1u6-l1-x2", type:"mcq", q:"Aoi, a master’s student in regional disaster and community studies, is writing a report on Japan’s policies for older workers. She needs official national statistics and the government’s own account of its policy. Which kind of text should she look for first?", options:[
       {t:"A 白書 from the relevant ministry", ok:true, why:"白書 are government reports on a policy area, with official data. Aoi will find both the statistics and the government’s view there, and she should present that view as the government’s."},

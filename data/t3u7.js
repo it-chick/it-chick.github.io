@@ -998,7 +998,7 @@ ICA.addUnit({
             },
             {
               t:"`mean(rain[rain != NA])`",
-              why:"When you compare something with NA, you get NA and never TRUE, so this doesn’t pick out the recorded days. Use `na.rm = TRUE` (or `is.na()`, shown above)."
+              why:"When you compare something with NA, you get NA and never TRUE, so this doesn’t pick out the recorded days. Use `na.rm = TRUE` (or `is.na()`)."
             },
             {t:"`mean(rain) - NA`", why:"Any calculation with NA gives NA again."}
           ],
@@ -1489,7 +1489,7 @@ ICA.addUnit({
               why:"A data frame is a set of vectors of equal length, side by side. If you mix types in one column, R turns the whole column into text, so `12` becomes `\"12\"`."
             },
             {t:"Data frames can only hold numbers", why:"Data frames can hold text, numbers and TRUE/FALSE, but only one type in each column."},
-            {t:"R doesn’t allow text in data frames made by hand", why:"You can put text in a data frame that you make yourself. The `bakery` example has a text column (`item`)."},
+            {t:"R doesn’t allow text in data frames made by hand", why:"You can put text in a data frame that you make yourself, for example in an `item` column."},
             {t:"It can; each cell has its own type", why:"In a spreadsheet, each cell can have its own type. In R, the type belongs to the whole column."}
           ],
           after:0
@@ -1534,7 +1534,7 @@ ICA.addUnit({
         {
           id:"t3u7-l3-x5",
           type:"mcq",
-          q:"Fatima types `mean(bakery$Price)` and gets `NA` with a warning. What went wrong?",
+          q:"Fatima’s data frame `bakery` has the columns `item`, `price`, `sold` and `vegan`. She types `mean(bakery$Price)` and gets `NA` with a warning. What went wrong?",
           options:[
             {
               t:"The column is called `price`, so `bakery$Price` is `NULL`",
@@ -1545,7 +1545,7 @@ ICA.addUnit({
               t:"The price column contains a missing value",
               why:"This column has no missing prices, and missing values would give NA *without* that warning. The problem is the column name."
             },
-            {t:"mean() can’t be used on data frame columns", why:"You can use mean() on a column: `mean(bakery$price)` gives 1.98."},
+            {t:"mean() can’t be used on data frame columns", why:"You can use mean() on a column. With the right name, `mean(bakery$price)`, it works."},
             {t:"She needs `na.rm = TRUE`", why:"`na.rm = TRUE` only helps when the column exists and has NAs in it. Here R didn’t find a column at all."}
           ],
           after:3
@@ -2113,7 +2113,7 @@ ICA.addUnit({
         {
           id:"t3u7-l4-x3",
           type:"match",
-          q:"Match each condition to what it keeps from `walks`.",
+          q:"The data frame `walks` has a `route` (Park, Hill or River), `km` and `weather` for each walk. Match each condition to what it keeps.",
           pairs:[
             ["`route == \"Park\"`", "Only Park walks", "`==` keeps a walk only if its route is spelled the same way as `\"Park\"`."],
             ["`km > 3 & km < 5`", "Walks between 3 and 5 km", "`&` keeps a walk only if both conditions are TRUE."],
@@ -2140,7 +2140,7 @@ ICA.addUnit({
           why:"With `&`, a walk must be on the River route **and** longer than 4 km. Of the five River walks, 4.2, 5.1, 6.0 and 4.5 are over 4 km, but 3.8 isn’t. So R keeps **4** rows.",
           wrongs:[
             {v:5, tol:0, why:"You counted every River walk. The 3.8 km walk fails the second condition, and `&` needs both."},
-            {v:3, tol:0, why:"Walk 13 (4.5 km) counts too. Its time is missing, but this condition looks only at route and km, so the answer for it is TRUE."}
+            {v:3, tol:0, why:"The 4.5 km walk counts too. This condition looks only at route and km, so the answer for it is TRUE, even if other details are missing."}
           ],
           after:2
         },
@@ -2169,9 +2169,9 @@ ICA.addUnit({
           q:"`walks[walks$minutes > 70, ]` shows walks 5 and 10, plus a row full of `NA`. Why the extra row?",
           options:[
             {
-              t:"Walk 13’s minutes is missing, so the test gives NA",
+              t:"One walk has no recorded minutes, so the test gives NA",
               ok:true,
-              why:"R doesn’t know the time of walk 13, so it can’t say whether it’s over 70. The answer is NA, and [ ] turns that into a row of NAs. `subset(walks, minutes > 70)` and `walks[which(walks$minutes > 70), ]` keep only the rows that are definitely TRUE."
+              why:"R doesn’t know the time of that walk, so it can’t say whether it’s over 70. The answer is NA, and [ ] turns that into a row of NAs. `subset(walks, minutes > 70)` and `walks[which(walks$minutes > 70), ]` keep only the rows that are definitely TRUE."
             },
             {t:"There’s a blank line at the end of the file", why:"A blank line at the end doesn’t give you an NA row in read.csv(). The NA comes from the comparison."},
             {t:"R adds a totals row", why:"R never adds a totals row when you pick rows."},
@@ -2654,7 +2654,7 @@ ICA.addUnit({
             {
               t:"Customers per day: A 30, B 40",
               ok:true,
-              why:"The data cover 30 days for Café A and only 15 for Café B, so the totals are misleading. Per day, B was busier. As with pace for walks, a rate makes the comparison fair."
+              why:"The data cover 30 days for Café A and only 15 for Café B, so the totals are misleading. Per day, B was busier. A rate, such as customers per day, makes the comparison fair."
             },
             {t:"Total customers: A is busier", why:"The data for Café A cover twice as many days, and that’s the main reason why its total is higher."},
             {t:"The median of the totals", why:"There are only two totals. Even if you summarize them, the two time periods are still different."},

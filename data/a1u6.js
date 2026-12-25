@@ -535,7 +535,7 @@ ICA.addUnit({
       {t:"No reply, since it’s not a real question", why:"It works like a greeting, so your colleague still expects a reply."},
       {t:"“Good, thanks. You?”", ok:true, why:"You give a short, positive answer and ask the question back."},
       {t:"“Why do you ask?”", why:"Your colleague only wanted to greet you, and this sounds as if they’d asked something strange."}]},
-    {id:"a1u6-l3-x4", after:2, type:"order", q:"Put the parts of this answer in the answer, add, ask order.", items:[
+    {id:"a1u6-l3-x4", after:2, type:"order", q:"Someone asks, “Did you have a good trip?” Put your reply in order: answer, add a detail, then ask a question.", items:[
       {t:"“Yes, it was great.”", why:"First, you answer the question."},
       {t:"“We went to the night market, and I tried durian for the first time.”", why:"After the answer, you add one detail."},
       {t:"“Have you ever tried it?”", why:"At the end, you ask something that’s linked to your detail."}]},
@@ -551,7 +551,7 @@ ICA.addUnit({
       {t:"Their religious beliefs", b:1, why:"Religion is personal, so let them bring it up if they want to."},
       {t:"How their commute was", b:0, why:"Most people travel to work, so this is an easy everyday topic."},
       {t:"Their weight", b:1, why:"Comments on someone’s body can hurt, even if you mean them kindly."}]},
-    {id:"a1u6-l3-x7", after:4, type:"spot", q:"Tap the lines where this small talk dies.", ask:"small talk dies here", parts:[
+    {id:"a1u6-l3-x7", after:4, type:"spot", q:"Tap the lines that stop this small talk.", ask:"stops the small talk", parts:[
       {t:"Ana: “Nice day, isn’t it?”",flag:false, why:"Ana starts with a normal situational opener."}," ",
       {t:"Eli: “Yes.”",flag:true, why:"Eli gives only one word, so Ana has nothing to work with."}," ",
       {t:"Ana: “Are you going to the festival on Saturday?”",flag:false, why:"Ana tries again with a good new question."}," ",
@@ -714,7 +714,7 @@ ICA.addUnit({
       {t:"Pairs who took turns sharing back and forth", ok:true, why:"When both people shared about themselves (reciprocal self-disclosure), they liked each other more."},
       {t:"Pairs who shared nothing personal", why:"The pairs in the study did share personal things. What differed was whether they took turns."},
       {t:"There was no difference", why:"There was a difference: the pairs who went back and forth liked each other more."}]},
-    {id:"a1u6-l4-x7", after:3, type:"mcq", q:"A new acquaintance says, “I really love this neighborhood. The bakery on the corner is amazing.” What share matches her level?", options:[
+    {id:"a1u6-l4-x7", after:3, type:"mcq", q:"A new acquaintance says, “I really love this neighborhood. The bakery on the corner is amazing.” Which reply shares about as much as she did?", options:[
       {t:"Nothing; just ask her another question", why:"You could do that. But if you only ask and never share, it can start to feel like an interview."},
       {t:"“My marriage is falling apart, so I need comfort food.”", why:"Her comment was light, and this is much more personal. It can make her uncomfortable."},
       {t:"“I go there every Saturday. Their bread is the best.”", ok:true, why:"Your share is small and friendly, just like her comment."},
@@ -1198,7 +1198,7 @@ ICA.addUnit({
       {t:"To ask the other person to repeat the last thing they said, more clearly this time", why:"If you ask someone to repeat something, it’s a repair."},
       {t:"To show you are angry", why:"The word is neutral. It doesn’t show anger."},
       {t:"To signal you are ready to finish, and let the other person add anything", ok:true, why:"Schegloff and Sacks described pre-closings in this way."}]},
-    {id:"a1u6-l7-x7", after:5, type:"spot", q:"Tap the parts of Haruto’s ending that make it kind and complete.", ask:"makes the ending kind", parts:[
+    {id:"a1u6-l7-x7", after:5, type:"spot", q:"Haruto ends a chat at a movie theater. Tap the parts that make the ending kind and complete.", ask:"makes the ending kind", parts:[
       {t:"“Well,",flag:true, why:"“Well” is a pre-closing word, so it prepares the ending."}," ",
       {t:"I should find my seat before the movie starts.",flag:true, why:"Haruto gives a short, true reason."}," ",
       {t:"Thanks for the recommendation!",flag:true, why:"Haruto shows appreciation here."}," ",
@@ -1334,7 +1334,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u6-l8-x1", after:0, type:"mcq", q:"Nine friends sit around a long table at a restaurant. Based on the Dunbar study, what is most likely?", options:[
+    {id:"a1u6-l8-x1", after:0, type:"mcq", q:"Nine friends sit around a long table at a restaurant. Based on Dunbar’s research on conversations, what is most likely?", options:[
       {t:"One conversation that everyone joins", why:"One conversation rarely holds more than about four people."},
       {t:"Only the oldest person talks", why:"The study didn’t find anything like that."},
       {t:"Nobody talks", why:"People do talk in large groups, but not all in the same conversation."},
@@ -1527,7 +1527,7 @@ ICA.addUnit({
       {t:"Calls are always about business, and business calls must always end with a formal summary", why:"Many calls are personal, so this isn’t the reason."},
       {t:"Summaries are required by law", why:"No law says that you have to sum up a call."},
       {t:"It makes the call longer, which sounds more polite and professional to the other person", why:"A call doesn’t get better because it’s longer. Both sides need to agree on the details."}]},
-    {id:"a1u6-l9-x9", after:5, type:"spot", q:"Tap the parts of Dario’s call ending that help both sides agree.", ask:"helps both sides agree", parts:[
+    {id:"a1u6-l9-x9", after:5, type:"spot", q:"Dario is ending a phone call. Tap the parts that help both sides agree.", ask:"helps both sides agree", parts:[
       {t:"“Okay, so,",flag:false, why:"This pre-closing signal starts the ending, but it doesn’t check any details."}," ",
       {t:"just to confirm: Friday the 9th, 2 p.m., at your office.",flag:true, why:"Dario sums up the plan, so both sides can check it."}," ",
       {t:"I’ll bring the signed contract.",flag:true, why:"Dario says out loud what happens next."}," ",
@@ -1689,7 +1689,7 @@ ICA.addUnit({
       {t:"“The report is due Friday, so please send your parts by Thursday.”", why:"The line is about work, not about the conversation."},
       {t:"“If I go quiet, I’m thinking, not disagreeing.”", ok:true, why:"The speaker explains their own habit in conversation."},
       {t:"“Mm-hm.”", why:"“Mm-hm” is a listener signal."}]},
-    {id:"a1u6-l10-x9", after:8, type:"mcq", q:"Ama talks with a colleague who always waits for a clear pause. What is a good small adjustment?", options:[
+    {id:"a1u6-l10-x9", after:8, type:"mcq", q:"Ama likes to talk along with people. One colleague always waits for a clear pause. What is a good small adjustment for Ama?", options:[
       {t:"Copy his style completely and stop talking along", why:"Ama needs only a small change. If she copied him completely, it could feel forced."},
       {t:"Ask him to change his style", why:"Both of them can adjust. If Ama asks only him, he has to do everything."},
       {t:"Talk faster so he has to keep up", why:"If Ama talks faster, it’s even harder for him to get in."},
@@ -1795,7 +1795,7 @@ ICA.addUnit({
       ["“Okay, bye.” and walking away","Use a pre-closing, a reason, thanks, a plan and a goodbye","With these parts, the ending is kind and complete."],
       ["“What?” every time you miss a word","A specific repair","Ask only for the part that you missed."],
       ["“Thoughts?” on a video call with six people","Hand over by name","If you name one person, the others won’t all start at once."]]},
-    {id:"a1u6-l11-x2", after:2, type:"mcq", q:"In the role-play, Nia says the talk starts in “[noise] minutes”. Why is “Sorry, in how many minutes?” a good reply?", options:[
+    {id:"a1u6-l11-x2", after:2, type:"mcq", q:"Nia says, “I think the talk starts in [noise] minutes.” Why is “Sorry, in how many minutes?” a good reply?", options:[
       {t:"It asks for only the missing part", ok:true, why:"Nia only has to say the number."},
       {t:"It is the most polite word in English", why:"“Sorry” makes the reply polite, but it’s good because it’s so specific."},
       {t:"It changes the topic", why:"The reply stays on the topic."},
@@ -1810,15 +1810,15 @@ ICA.addUnit({
       {t:"Stop recording; it isn’t helping", why:"The recording does help, because Bruno can now see what to work on."},
       {t:"Choose one change for the next take", ok:true, why:"It’s easier to hear one change in each take, and to keep it."},
       {t:"Re-record until there are no problems", why:"Bruno needs to make progress. He doesn’t need a perfect take."}]},
-    {id:"a1u6-l11-x5", after:4, type:"sort", q:"Which checklist items can you count or check on a recording?", buckets:["Countable or checkable","Too general to check"], items:[
+    {id:"a1u6-l11-x5", after:4, type:"sort", q:"You record a practice conversation. Which items on your checklist can you count or check on the recording?", buckets:["Countable or checkable","Too general to check"], items:[
       {t:"Number of one-word answers", b:0, why:"You can count the one-word answers."},
       {t:"“I sounded better.”", b:1, why:"“Better” doesn’t tell you what has changed."},
       {t:"Whether my ending had a reason and thanks", b:0, why:"You can hear on the recording whether you gave a reason and said thanks."},
       {t:"“It felt more natural.”", b:1, why:"This is a feeling. You can’t check it on a recording."},
       {t:"Number of questions I asked", b:0, why:"You can count the questions."},
       {t:"Whether I asked for only the missing part", b:0, why:"You can hear on the recording what you asked for."}]},
-    {id:"a1u6-l11-x6", after:6, type:"mcq", q:"Your two takes sound similar. What is the most useful conclusion?", options:[
-      {t:"The unit didn’t work for you, so there is no need to keep practicing", why:"Habits change slowly, and often you notice it more in real conversations than in recordings."},
+    {id:"a1u6-l11-x6", after:6, type:"mcq", q:"You record the same practice conversation twice, and the two takes sound similar. What is the most useful conclusion?", options:[
+      {t:"The practice didn’t work for you, so there is no need to keep trying", why:"Habits change slowly, and often you notice it more in real conversations than in recordings."},
       {t:"Choose one habit and use it on purpose in real conversations this week", ok:true, why:"Habits change when you practice one specific thing in real life."},
       {t:"Record the same take twenty more times today until it sounds different", why:"Real conversations help more than many takes in a row."},
       {t:"Stop practicing conversation", why:"Two similar takes don’t tell you much about your progress over weeks."}]},
@@ -2051,7 +2051,7 @@ ICA.addUnit({
      {t:"Your name and job title", why:"When you say your name and job, you’re introducing yourself."}]},
    {id:"a1u6-q08", lesson:"a1u6-l2", level:1, q:"What did Boothby and colleagues call the tendency to underestimate how much a new partner likes you?", options:[
      {t:"The turn gap", why:"The turn gap is the silence between two turns."},
-     {t:"The speech–thought gap", why:"The speech–thought gap is about listening speed, and you know it from Unit 2."},
+     {t:"The speech–thought gap", why:"The speech–thought gap is about how much faster you can think than a person talks."},
      {t:"The liking gap", ok:true, why:"People thought that their partner liked them less than the partner really did."},
      {t:"Phatic communion", why:"Phatic communion is talk that builds connection."}]},
    {id:"a1u6-q09", lesson:"a1u6-l2", level:2, q:"At a training day, which introduction gives a colleague the most to respond to?", options:[
@@ -2059,7 +2059,7 @@ ICA.addUnit({
      {t:"“Hi, I’m Ola. I work in the warehouse, so this is my first time upstairs!”", ok:true, why:"With this detail, the other person can easily ask Ola something."},
      {t:"“Hi, I’m Ola. What’s your salary? I’m trying to compare offers at the moment.”", why:"Salaries are private, so this is a poor way to open a conversation."},
      {t:"“Hi. I don’t want to be here at all, but my manager said I had to come today.”", why:"It’s hard to go on with a conversation that starts with a complaint."}]},
-   {id:"a1u6-q10", lesson:"a1u6-l2", level:2, q:"A stranger at a bus stop has headphones on and is looking at her phone. What does this lesson suggest?", options:[
+   {id:"a1u6-q10", lesson:"a1u6-l2", level:2, q:"A stranger at a bus stop has headphones on and is looking at her phone. What is the best thing to do?", options:[
      {t:"Tap her shoulder and start a conversation", why:"Headphones usually signal “not now”."},
      {t:"Wait until she takes off her headphones, then ask why she wore them", why:"It would be strange and personal to ask her that."},
      {t:"Talk loudly so she can hear you", why:"Her headphones are a signal, and you’d be ignoring it."},
@@ -2080,7 +2080,7 @@ ICA.addUnit({
      {t:"To share new information", why:"Both people can usually see for themselves that it’s a nice day."},
      {t:"To start an argument", why:"A comment like this is meant to be friendly."},
      {t:"To test the listener’s knowledge", why:"Nobody is testing the listener here."}]},
-   {id:"a1u6-q14", lesson:"a1u6-l3", level:2, q:"“Have you been busy today?” Which answer follows answer, add, ask?", options:[
+   {id:"a1u6-q14", lesson:"a1u6-l3", level:2, q:"“Have you been busy today?” Which reply follows the pattern “answer, add, ask”?", options:[
      {t:"“Yes.”", why:"The person only answers. They don’t add a detail or ask a question back."},
      {t:"“Yes, very. I had four deliveries before ten! How about you?”", ok:true, why:"The person answers, adds a detail and asks a question back."},
      {t:"“Why do you want to know? Are you checking how hard I work?”", why:"The person doesn’t answer, and the question sounds suspicious."},
@@ -2095,7 +2095,7 @@ ICA.addUnit({
      {t:"“What was the best part?”", ok:true, why:"When you ask for the best part, people often tell you a story."},
      {t:"“Did you fly?”", why:"This is one more question about facts, so it doesn’t go deeper."},
      {t:"“How much did it cost?”", why:"The question is about money, and many people keep that private."}]},
-   {id:"a1u6-q17", lesson:"a1u6-l3", level:3, q:"In a first conversation, a new colleague asks your age. In her previous workplace this was a normal friendly question. What does the lesson suggest?", options:[
+   {id:"a1u6-q17", lesson:"a1u6-l3", level:3, q:"In a first conversation, a new colleague asks your age. In her previous workplace this was a normal friendly question. What is the best thing to do?", options:[
      {t:"Answer if you are comfortable, or move on with a smile", ok:true, why:"She may raise the topic, and you may choose the answer that you’re comfortable with."},
      {t:"You must answer exactly, since she asked directly", why:"You don’t have to. You can answer, or you can politely move on."},
      {t:"Report her to a manager after the meeting", why:"She has a different habit, but she hasn’t done anything wrong."},
@@ -2107,7 +2107,7 @@ ICA.addUnit({
      {t:"…long silences", why:"The study didn’t focus on silences."}]},
    /* ---- Lesson 4 ---- */
    {id:"a1u6-q19", lesson:"a1u6-l4", level:1, q:"What is a shift response?", options:[
-     {t:"A change of work shift, for example from mornings to nights", why:"In this unit, the term has nothing to do with working hours."},
+     {t:"A change of work shift, for example from mornings to nights", why:"In conversation research, the term has nothing to do with working hours."},
      {t:"A reply that moves the attention to the responder", ok:true, why:"Derber used this term for replies like “That happened to me too…”."},
      {t:"A question that asks the speaker for more detail about their story", why:"A question like this is a support response."},
      {t:"A listener’s nod", why:"A nod is a continuer."}]},
@@ -2126,7 +2126,7 @@ ICA.addUnit({
      {t:"Nothing; this is the ideal balance", why:"Usually it works better when both people share."},
      {t:"She will stop asking him anything", why:"You can’t know that. The problem is that only one person is sharing."},
      {t:"She may feel interviewed, and learn nothing about him", ok:true, why:"People tend to like each other more when both of them share something."}]},
-   {id:"a1u6-q23", lesson:"a1u6-l4", level:2, q:"A neighbor says, “I’ve been feeling a bit lonely since my kids moved away.” Which share best matches her level?", options:[
+   {id:"a1u6-q23", lesson:"a1u6-l4", level:2, q:"A neighbor says, “I’ve been feeling a bit lonely since my kids moved away.” Which reply shares about as much as the neighbor did?", options:[
      {t:"“I know what you mean. When my brother moved abroad, the house felt very quiet for a while.”", ok:true, why:"You share something short and personal, at about the same level."},
      {t:"“Anyway, did you see the game?”", why:"Your neighbor talked about a feeling, and you change the subject."},
      {t:"“I’ve been lonely all my life, and let me tell you about my childhood, my divorce and my job…”", why:"This story is much bigger than your neighbor’s, and it takes over the conversation."},
@@ -2328,10 +2328,10 @@ ICA.addUnit({
      {t:"Because feelings about a recording don’t matter at all", why:"Feelings do matter, but it’s hard to know what to do about them."},
      {t:"Because they are easier to check and act on", ok:true, why:"You can count one-word answers or questions, so you know what to work on."},
      {t:"Because longer recordings are better", why:"A recording isn’t better because it’s longer."}]},
-   {id:"a1u6-q62", lesson:"a1u6-l11", level:2, q:"Your checklist shows three one-word answers, no questions and an ending of just “Bye.” What should you do next?", options:[
+   {id:"a1u6-q62", lesson:"a1u6-l11", level:2, q:"You record a practice conversation. Your checklist shows three one-word answers, no questions and an ending of just “Bye.” What should you do next?", options:[
      {t:"Choose one habit, such as answer, add, ask, and focus on it", ok:true, why:"It’s easier to make one change in each take."},
      {t:"Fix all three in the next take", why:"You could try, but it’s easier to keep one change at a time."},
-     {t:"Delete the recording and start again from lesson 1", why:"The recording shows you what to work on, so don’t delete it."},
+     {t:"Delete the recording and start learning again from the very beginning", why:"The recording shows you what to work on, so don’t delete it."},
      {t:"Stop practicing until the habits improve by themselves", why:"You don’t have to wait. The checklist already gives you a clear next step."}]},
    {id:"a1u6-q63", lesson:"a1u6-l11", level:2, q:"In a role-play, the partner says, “The talk starts in [noise] minutes.” Which reply uses the habit from lesson 1?", options:[
      {t:"“What?”", why:"“What?” is an open request. It works, but less well."},
@@ -2343,12 +2343,12 @@ ICA.addUnit({
      {t:"The recordings are broken", why:"The question doesn’t say that anything is wrong with the recordings."},
      {t:"Conversation habits can’t change", why:"Conversation habits do change with practice, but often slowly."},
      {t:"You should copy a native speaker’s recording", why:"You want to be easy to talk to. You don’t have to sound like someone else."}]},
-   {id:"a1u6-q65", lesson:"a1u6-l11", level:1, q:"In the role-play with Nia, what should you do before sharing your own experience after she mentions the drop in volunteers?", options:[
+   {id:"a1u6-q65", lesson:"a1u6-l11", level:1, q:"Nia says her community garden had forty volunteers last year and only twelve this year. What should you do before you share your own experience?", options:[
      {t:"End the conversation", why:"Nia has only just told you her news, so it’s too early to stop."},
      {t:"Change the topic", why:"Nia told you some news, so respond to it first."},
      {t:"React and ask a follow-up about her news", ok:true, why:"You support Nia first and share your own experience after that."},
      {t:"Tell her about your own volunteering at once", why:"This would be a shift response, and it comes too early."}]},
-   {id:"a1u6-q66", lesson:"a1u6-l11", level:2, q:"Which habit from this unit is most useful at the end of a phone call to book a repair?", options:[
+   {id:"a1u6-q66", lesson:"a1u6-l11", level:2, q:"Which habit is most useful at the end of a phone call to book a repair?", options:[
      {t:"A situational opener about the weather or the time of day", why:"A situational opener belongs at the start of a conversation."},
      {t:"A summary of what was agreed, then thanks and goodbye", ok:true, why:"You check the details once more before you hang up."},
      {t:"A news marker, like “Really?”, to show interest in the repair", why:"“Really?” shows that you’re listening. It doesn’t help you end the call."},

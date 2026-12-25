@@ -377,7 +377,7 @@ ICA.addUnit({
      id:"t7u3-l1-x4",
      after:3,
      type:"mcq",
-     q:"A new site connects piano teachers with students in a large country. After two months it has 40 teachers in 35 cities and almost no students. Which plan answers the empty room problem best?",
+     q:"A new site connects piano teachers with students in a large country. After two months it has 40 teachers in 35 cities and almost no students. Which plan best solves this “empty room” problem?",
      options:[
       {t:"Add more kinds of teachers, such as drums and singing, in all 35 cities", why:"The site already has too few people in each city, and this would spread them even more thinly."},
       {t:"Begin again with one city, and invite its teachers personally", ok:true, why:"In one city, a student can find a teacher nearby. Then the platform no longer feels like an empty room."},
@@ -409,7 +409,7 @@ ICA.addUnit({
      id:"t7u3-l1-x6",
      after:0,
      type:"order",
-     q:"Put the steps of a sale with held money in order.",
+     q:"In some online sales, the platform holds the money for a while. Put the steps of such a sale in order.",
      items:[
       {t:"The buyer sends money to the platform", why:"The buyer pays first, so that the seller can see that the money exists."},
       {t:"The platform tells the seller that the money is there", why:"The seller now knows that the money is there and can send the goods without fear."},
@@ -707,7 +707,7 @@ ICA.addUnit({
      id:"t7u3-l2-x4",
      after:5,
      type:"mcq",
-     q:"In the 2019 study, the middle answer was about 48 dollars to stop using Facebook for a month. What does this show?",
+     q:"In a 2019 study, the middle answer was that people wanted about 48 dollars to stop using Facebook for a month. What does this show?",
      options:[
       {t:"Facebook earned 48 dollars a month from each of its users", why:"The study measured how much money people wanted, not what the company earned."},
       {t:"A service can be worth something to people even when its price is zero", ok:true, why:"The researchers asked people to give Facebook up, because that shows how much a free service is worth to them."},
@@ -719,7 +719,7 @@ ICA.addUnit({
      id:"t7u3-l2-x5",
      after:6,
      type:"sort",
-     q:"Sort these sentences from the “pay or consent” dispute. Which can be checked with evidence, and which are about values?",
+     q:"In the “pay or consent” dispute, a company says: pay, or agree to be tracked for ads. Which of these sentences can be checked with evidence, and which are about values?",
      buckets:["Can be checked", "About values"],
      items:[
       {t:"Ads that use less personal data bring in less money", b:0, why:"You can compare the income from both kinds of ads."},
@@ -1001,11 +1001,11 @@ ICA.addUnit({
      id:"t7u3-l3-x1",
      after:0,
      type:"mcq",
-     q:"Why could an angry reaction bring a post to more people under the points of 2017?",
+     q:"In 2017, Facebook ranked posts by points for each reaction. Why could an angry reaction bring a post to more people?",
      options:[
       {t:"Angry posts were shown first by a special team", why:"Nobody picked these posts one by one. The points moved them up automatically."},
       {t:"Any emoji reaction counted five times as much as a like", ok:true, why:"An angry reaction got the same points as a loving one, and it’s easy to make people angry."},
-      {t:"Angry users had many more followers than the other users had", why:"The documents didn’t say this, and the points didn’t depend on the number of followers."},
+      {t:"Angry users had many more followers than the other users had", why:"The points counted reactions. They didn’t depend on the number of followers."},
       {t:"People could press the angry emoji more than once", why:"Nobody had to press it twice. One reaction from each person was enough."}
      ]
     },
@@ -1026,11 +1026,11 @@ ICA.addUnit({
      id:"t7u3-l3-x3",
      after:3,
      type:"number",
-     q:"Use Rule 3 from the town’s group: a like is 1 point, a comment is 5 and a share is 3. A post about a lost cat has 30 likes, 6 comments and 20 shares. How many points is that?",
+     q:"A town’s online group ranks posts by points: a like is 1, a comment is 5 and a share is 3. A post about a lost cat has 30 likes, 6 comments and 20 shares. How many points is that?",
      answer:120,
      tol:0,
      unit:"points",
-     why:"30 × 1 = 30, 6 × 5 = 30 and 20 × 3 = 60. Together that’s **120 points**. The post would come second, between B (222) and C (118).",
+     why:"30 × 1 = 30, 6 × 5 = 30 and 20 × 3 = 60. Together that’s **120 points**.",
      wrongs:[
       {v:56, tol:0, why:"You added up the actions without their weights. Multiply first, then add."},
       {v:148, tol:0, why:"You mixed up the weights. A comment counts 5, and a share counts 3."},
@@ -1342,7 +1342,7 @@ ICA.addUnit({
      options:[
       {t:"A bakery’s bread gets cheaper when it bakes more of it", why:"The bakery’s costs go down because it bakes more. Your bread doesn’t get more useful when other people buy some."},
       {t:"A film is so good that you watch it twice", why:"You watch the film again because of its quality. It doesn’t matter how many other people watch it."},
-      {t:"A dictionary by its users improves as more join", ok:true, why:"Each new user adds something that helps the others."},
+      {t:"A dictionary written by its users gets better as more people join", ok:true, why:"Each new user adds something that helps the others."},
       {t:"A phone shop opens a second store in your town", why:"The company is growing, but your phone doesn’t become more useful."}
      ]
     },
@@ -1389,7 +1389,7 @@ ICA.addUnit({
      id:"t7u3-l4-x6",
      after:6,
      type:"mcq",
-     q:"What does the Kenyan example show best?",
+     q:"In 2018, Kenya connected its mobile money services, so users could pay people on other networks. The largest service stayed far ahead. What does this show best?",
      options:[
       {t:"Connecting the networks had no effect at all", why:"There was an effect, because the smaller service grew to a record share."},
       {t:"Connecting the networks quickly makes all of the services equal", why:"After more than eight years, the leader was still far ahead."},
@@ -2011,7 +2011,7 @@ ICA.addUnit({
      id:"t7u3-l6-x1",
      after:0,
      type:"mcq",
-     q:"Why did Meta’s block fit the words of the Canadian law?",
+     q:"Canada made large platforms pay news publishers. Meta then blocked news there. Why did this mean that it didn’t have to pay?",
      options:[
       {t:"The law asked all of the large platforms to remove news from their pages", why:"The law wanted the platforms to pay for news. It didn’t ask them to remove it."},
       {t:"The law was about platforms that carry news, so it carried none", ok:true, why:"The law applied to platforms that carry news. Once Meta’s services had no news, there was nothing to pay for."},
@@ -2049,7 +2049,7 @@ ICA.addUnit({
      id:"t7u3-l6-x4",
      after:3,
      type:"mcq",
-     q:"The 2026 report says that 27% get news from news-focused creators, and 3% get news only from creators. What follows?",
+     q:"A 2026 report says that 27% of people get news from news-focused creators, and 3% get news only from creators. What follows?",
      options:[
       {t:"Nearly everyone who watches creators has stopped reading other news", why:"Only 3% get their news from creators alone, so most viewers use other sources too."},
       {t:"Most people who follow creators also use other sources", ok:true, why:"27% follow creators for news, and only 3% use nothing else."},
@@ -2339,7 +2339,7 @@ ICA.addUnit({
      id:"t7u3-l7-x1",
      after:0,
      type:"mcq",
-     q:"What does Australia’s law ask of companies?",
+     q:"What does Australia’s 2025 social media age law ask of companies?",
      options:[
       {t:"To stop everyone under 16 from using the internet at home or at school", why:"The law doesn’t cover the whole internet. It’s about accounts on certain services."},
       {t:"To ask each parent for permission", why:"Even if parents give permission, the age limit stays the same."},
@@ -2368,9 +2368,9 @@ ICA.addUnit({
      type:"match",
      q:"Suppose that a survey finds that teenagers who game at night feel more stressed. Match each explanation with its type.",
      pairs:[
-      ["Late games cost sleep, and tired people feel stressed", "The use leads to the feeling", "This is story 1: the late games come first, and the stress follows."],
-      ["Stressed teenagers play at night to forget their worries", "The feeling leads to the use", "This is story 2, or reverse causality: the stress comes first, and the games follow."],
-      ["A noisy home keeps some teenagers awake and stressed", "Something else leads to both", "This is story 3: the noisy home explains both the games and the stress."]
+      ["Late games cost sleep, and tired people feel stressed", "The use leads to the feeling", "The late games come first, and the stress follows."],
+      ["Stressed teenagers play at night to forget their worries", "The feeling leads to the use", "This is reverse causality: the stress comes first, and the games follow."],
+      ["A noisy home keeps some teenagers awake and stressed", "Something else leads to both", "The noisy home explains both the games and the stress."]
      ]
     },
     {
@@ -2544,7 +2544,7 @@ ICA.addUnit({
    id:"t7u3-q04",
    lesson:"t7u3-l1",
    level:2,
-   q:"A new app helps neighbors share car rides. Which first step fits the empty room problem?",
+   q:"A new app for sharing car rides is useless while few people are on it (the “empty room” problem). Which first step is best?",
    options:[
     {t:"Open in every city in the country on the same day", why:"Each city would have only a few users, and they’d never find each other."},
     {t:"Ask the first users to pay a high yearly fee", why:"Even fewer people would join, and the room would be emptier than before."},
@@ -2647,7 +2647,7 @@ ICA.addUnit({
    id:"t7u3-q12",
    lesson:"t7u3-l2",
    level:3,
-   q:"In Nigeria and India, offices for consumers or competition dealt with WhatsApp’s data terms. Which idea connects data with their work?",
+   q:"In Nigeria and India, authorities for consumers or competition acted against WhatsApp’s data terms. Which idea explains why data is their concern?",
    options:[
     {t:"Personal data is a kind of money that banks must keep", why:"Data has value, but it isn’t money that you keep in a bank."},
     {t:"Only these offices may read the privacy policy of a large company", why:"Anyone can read a company’s privacy policy."},
@@ -2907,7 +2907,7 @@ ICA.addUnit({
    id:"t7u3-q33",
    lesson:"t7u3-l6",
    level:2,
-   q:"Suppose that a law says, “A service must pay if it shows recipes from cookbooks.” One service removes all recipes. Which country’s news story is this like?",
+   q:"Suppose that a law says, “A service must pay if it shows recipes from cookbooks.” One service removes all recipes. Which country’s story about paying for news is this like?",
    options:[
     {t:"Australia after the law of 2026", why:"In Australia, companies have to pay the charge with or without news."},
     {t:"South Africa in 2025", why:"In South Africa, a package was negotiated after a study."},
@@ -2943,7 +2943,7 @@ ICA.addUnit({
    id:"t7u3-q36",
    lesson:"t7u3-l6",
    level:3,
-   q:"Both sides use Canada as proof. Which sentence is fair to both?",
+   q:"Canada made large platforms pay for the news they carry. Supporters and critics of the law both use Canada as proof. Which sentence is fair to both?",
    options:[
     {t:"The law failed completely, because one company chose to remove all news", why:"The sentence leaves out the money that Google pays."},
     {t:"The law worked, because a company agreed to pay", why:"The sentence leaves out the readers that were lost."},

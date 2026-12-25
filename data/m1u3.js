@@ -6891,7 +6891,7 @@ ICA.addUnit({
    "id": "m1u3-q22",
    "lesson": "m1u3-l4",
    "level": 2,
-   "q": "What do you see here?",
+   "q": "How do these four notes move?",
    "score": "M:4/4\nL:1/4\nK:C\nC E G F |]",
    "scoreAlt": "Four notes in the treble clef: on the short line below the staff, on the bottom line, on the second line, and in the first space.",
    "options": [
@@ -7247,7 +7247,7 @@ ICA.addUnit({
    "id": "m1u3-q36",
    "lesson": "m1u3-l6",
    "level": 3,
-   "q": "A tune goes **A, then the black key just below it, then G**. Which name fits best as the tune goes down?",
+   "q": "A tune goes down: **A, then the black key just below it, then G**. Which name fits that black key best?",
    "options": [
     {
      "t": "G♯",

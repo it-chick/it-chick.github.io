@@ -625,7 +625,7 @@ ICA.addUnit({
      "id": "h1u3-l1-x3",
      "after": 4,
      "type": "mcq",
-     "q": "A friend says: “I’m tired of paying rent. If I buy, my home will cost me nothing once the loan is paid.” What is missing?",
+     "q": "A friend says: “I’m tired of paying rent. If I buy, my home will cost me nothing once the loan is paid.” What is your friend forgetting?",
      "options": [
       {
        "t": "Nothing. After the loan, a home is free.",
@@ -650,7 +650,7 @@ ICA.addUnit({
      "id": "h1u3-l1-x4",
      "after": 6,
      "type": "sort",
-     "q": "Imagine a person who uses a wheelchair, works at night, and loves plants. Sort this person’s list into “Must” and “Nice” for the search.",
+     "q": "A person who uses a wheelchair, works at night and loves plants is looking for a home. Sort their wishes into “Must” and “Nice”.",
      "buckets": [
       "Must",
       "Nice"
@@ -1086,7 +1086,7 @@ ICA.addUnit({
      "id": "h1u3-l2-x2",
      "after": 2,
      "type": "spot",
-     "q": "Practice text. Tap the parts to ask about before signing.",
+     "q": "Here is part of a rental agreement. Tap the parts to ask about before you sign.",
      "ask": "needs a question before you sign",
      "parts": [
       {
@@ -1199,7 +1199,7 @@ ICA.addUnit({
        "why": "When the landlord confirms the last day, both sides have the same date."
       },
       {
-       "t": "Check the home together, and return the keys",
+       "t": "Check the home with the landlord, and return the keys",
        "why": "Check the home at the very end, when your things are out."
       }
      ]
@@ -1556,7 +1556,7 @@ ICA.addUnit({
      "id": "h1u3-l3-x1",
      "after": 1,
      "type": "sort",
-     "q": "Can this money come back to you when you leave?",
+     "q": "You pay these when you rent a home. Which money can come back to you when you leave?",
      "buckets": [
       "Can come back",
       "Doesn’t come back"
@@ -1593,7 +1593,7 @@ ICA.addUnit({
      "id": "h1u3-l3-x2",
      "after": 1,
      "type": "number",
-     "q": "The rent is 700 units. You pay the first month, a deposit of two months, and an agency fee of half a month. Connections cost 50. How much do you need?",
+     "q": "The rent is 700 units. To move in, you pay the first month, a deposit of two months and an agency fee of half a month. Connections cost 50. How much do you need?",
      "answer": 2500,
      "tol": 0,
      "unit": "units",
@@ -1671,7 +1671,7 @@ ICA.addUnit({
      "id": "h1u3-l3-x5",
      "after": 6,
      "type": "order",
-     "q": "It’s moving day. Put the deposit steps in order.",
+     "q": "You want to get your deposit back one day. Put the steps from moving day to your last day in order.",
      "items": [
       {
        "t": "Walk through the empty rooms with the landlord",
@@ -1682,7 +1682,7 @@ ICA.addUnit({
        "why": "The photos and the meter numbers record what you both saw."
       },
       {
-       "t": "Write one page, and both sign and date it",
+       "t": "Write down what you saw, and both sign and date it",
        "why": "Now you both have the same record, with a date and two signatures."
       },
       {
@@ -1690,8 +1690,8 @@ ICA.addUnit({
        "why": "Once you start to move in, any new marks are yours."
       },
       {
-       "t": "Compare the home with the page on your last day",
-       "why": "On your last day, the page from day one shows what has changed."
+       "t": "Compare the home with your signed notes on your last day",
+       "why": "On your last day, the notes from day one show what has changed."
       }
      ]
     },
@@ -2048,7 +2048,7 @@ ICA.addUnit({
        "If you split by income, people who earn more also pay more."
       ],
       [
-       "Adjusting until nobody wants to swap",
+       "Changing room prices until nobody wants to swap rooms",
        "Your own choice shows what a room is worth to you",
        "The price of each room depends on what the people prefer."
       ]
@@ -2058,7 +2058,7 @@ ICA.addUnit({
      "id": "h1u3-l4-x3",
      "after": 2,
      "type": "number",
-     "q": "A flat of 70 m² costs 1,400 units. Two people share it. The shared space is 40 m², and Kitchen-side Room has 18 m². What does the person in Kitchen-side Room pay, by room size?",
+     "q": "Two people share a 70 m² flat that costs 1,400 units. The shared space is 40 m², and your room has 18 m². The shared space is split equally, and each person pays for their own room by size. What do you pay?",
      "answer": 760,
      "tol": 0,
      "unit": "units",
@@ -2083,7 +2083,7 @@ ICA.addUnit({
      "id": "h1u3-l4-x4",
      "after": 3,
      "type": "number",
-     "q": "In one month, four people paid 60, 40, 20 and 0 units for shared things. How much does the person who paid 0 owe?",
+     "q": "Four people share a home and split shared costs equally. This month, they paid 60, 40, 20 and 0 units. How much does the one who paid 0 owe?",
      "answer": 30,
      "tol": 0,
      "unit": "units",
@@ -2108,7 +2108,7 @@ ICA.addUnit({
      "id": "h1u3-l4-x5",
      "after": 4,
      "type": "sort",
-     "q": "Which lines are clear enough to keep, and which need more detail?",
+     "q": "These lines are from a house agreement. Which are clear enough to keep, and which need more detail?",
      "buckets": [
       "Clear enough",
       "Needs detail"
@@ -2157,7 +2157,7 @@ ICA.addUnit({
        "why": "If you choose the time together, nobody comes home to a surprise meeting."
       },
       {
-       "t": "Write down all of the jobs, including the quiet ones",
+       "t": "Write down all of the jobs, including those that nobody notices",
        "why": "Start with a full list, so that everyone can see all of the work."
       },
       {
@@ -2648,7 +2648,7 @@ ICA.addUnit({
       },
       {
        "v": 18,
-       "why": "You used 2 liters a day, but the plan is 3 liters."
+       "why": "You used 2 liters a day, but the question says 3 liters."
       },
       {
        "v": 6,
@@ -2661,7 +2661,7 @@ ICA.addUnit({
      "id": "h1u3-l5-x6",
      "after": 3,
      "type": "spot",
-     "q": "A friend describes a room. Tap the parts that should change.",
+     "q": "A friend describes a room. Tap the parts that should change to make it safer.",
      "ask": "should change",
      "parts": [
       {
@@ -2683,7 +2683,7 @@ ICA.addUnit({
       },
       " ",
       {
-       "t": "The key hangs on a hook that everyone can reach.",
+       "t": "The door key hangs on a hook that everyone can reach.",
        "flag": false,
        "why": "Everyone can find the key quickly, even in the dark."
       },
@@ -3573,7 +3573,7 @@ ICA.addUnit({
      "id": "h1u3-l7-x2",
      "after": 3,
      "type": "number",
-     "q": "Another home: rent 850, bills 170, transport 100. Fees and connections are 500, and the deposit is 850. What does the first year cost, without the deposit?",
+     "q": "A home costs 850 in rent, 170 in bills and 100 in transport each month. Fees and connections are 500 once, and the deposit is 850. What does the first year cost, without the deposit?",
      "answer": 13940,
      "tol": 0,
      "unit": "units",
@@ -3667,7 +3667,7 @@ ICA.addUnit({
      "id": "h1u3-l7-x5",
      "after": 6,
      "type": "number",
-     "q": "The rent is 950 units. The three people agree that the student pays 270, and that the other two pay equal parts. How much does each of the others pay?",
+     "q": "Three people share a home with a rent of 950 units. They agree that one of them, a student, pays 270, and the other two pay equal parts. How much does each of those two pay?",
      "answer": 340,
      "tol": 0,
      "unit": "units",
@@ -3692,7 +3692,7 @@ ICA.addUnit({
      "id": "h1u3-l7-x6",
      "after": 2,
      "type": "sort",
-     "q": "Which facts decide if the father can use a home, and which ones only make it nicer?",
+     "q": "A father who walks with a cane and loves to cook needs a home. Which facts decide if he can use a home, and which only make it nicer?",
      "buckets": [
       "Decides",
       "Makes it nicer"
@@ -4290,7 +4290,7 @@ ICA.addUnit({
    "id": "h1u3-q21",
    "lesson": "h1u3-l4",
    "level": 2,
-   "q": "Three people paid 75, 45 and 0 units for shared costs. Who gets money back, and how much?",
+   "q": "Three people split shared costs equally. They paid 75, 45 and 0 units. Who gets money back, and how much?",
    "options": [
     {
      "t": "The first person gets 75 back",
@@ -4365,7 +4365,7 @@ ICA.addUnit({
    "id": "h1u3-q24",
    "lesson": "h1u3-l4",
    "level": 3,
-   "q": "Three friends can’t agree on the price of the room with a balcony. What does the “nobody wants to swap” idea suggest?",
+   "q": "Three friends can’t agree on the price of the room with a balcony. How can they set room prices so that nobody wants to swap?",
    "options": [
     {
      "t": "Raise the price of that room and lower the others, until everyone is happy with one room",
@@ -4465,7 +4465,7 @@ ICA.addUnit({
    "id": "h1u3-q28",
    "lesson": "h1u3-l5",
    "level": 2,
-   "q": "Your hall has the only door. Where should an e-bike battery be charged?",
+   "q": "The only door out of your home is in the hall. Where should you charge an e-bike battery?",
    "options": [
     {
      "t": "Anywhere, if a towel covers it",

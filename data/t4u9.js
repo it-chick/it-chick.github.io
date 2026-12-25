@@ -526,7 +526,7 @@ ICA.addUnit({
       ["Wrote the code for the analysis pipeline","Software","Programming and developing code both belong to this role."],
       ["Wrote the first full draft of the paper","Writing – original draft","This role covers preparing the initial draft."]
     ]},
-    {id:"t4u9-l4-x5", type:"mcq", q:"Under the ICMJE criteria, which person should be an **author** rather than acknowledged?", options:[
+    {id:"t4u9-l4-x5", type:"mcq", q:"The ICMJE, a group of medical journal editors, has criteria for authorship. Under them, which person should be an **author** rather than acknowledged?", options:[
       {t:"Dmitri, who designed the analysis, revised the draft critically, approved the final version and agreed to answer for the work", ok:true, why:"Dmitri meets all four criteria. He made a substantial contribution, revised the draft critically, gave final approval and is accountable for the work."},
       {t:"The head of department, who secured the lab space but didn’t see the paper", why:"General support or leadership isn’t enough to meet the criteria. If you added the head of department, it would be gift authorship."},
       {t:"A translator who translated the questionnaire into Swahili", why:"The translator’s help is valuable and belongs in the acknowledgments, unless they also meet all four criteria."},
@@ -1328,7 +1328,7 @@ ICA.addUnit({
      {t:"False positives, false negatives, p-values", why:"These are terms from statistics, not kinds of misconduct."},
      {t:"Findable, fair, published", why:"FFP stands for three other words."}
    ]},
-   {id:"t4u9-q26", lesson:"t4u9-l4", level:2, q:"Which situation is NOT research misconduct under the US ORI definition?", options:[
+   {id:"t4u9-q26", lesson:"t4u9-l4", level:2, q:"Which situation is NOT research misconduct under the definition of the US Office of Research Integrity (ORI)?", options:[
      {t:"A researcher finds a coding error after publication and publishes a correction.", ok:true, why:"An honest error isn’t misconduct, and it’s responsible to correct it."},
      {t:"A researcher invents data for missing participants.", why:"Inventing data is fabrication, so it’s misconduct."},
      {t:"A researcher edits an image to hide an inconvenient result.", why:"Editing an image to hide a result is falsification, so it’s misconduct."},
@@ -1352,7 +1352,7 @@ ICA.addUnit({
      {t:"Only significant results can be published.", why:"The results can be anything. If the authors followed the plan, the journal publishes them."},
      {t:"Peer review is skipped.", why:"Peer review happens twice, at Stage 1 and again at Stage 2."}
    ]},
-   {id:"t4u9-q30", lesson:"t4u9-l4", level:3, q:"A department head asks to be added as an author to every paper from her department, though she didn’t work on them. Under ICMJE-style criteria, this is…", options:[
+   {id:"t4u9-q30", lesson:"t4u9-l4", level:3, q:"A department head asks to be added as an author to every paper from her department, though she didn’t work on them. Under the authorship rules of medical journal editors (ICMJE), this is…", options:[
      {t:"Gift (guest) authorship, which misrepresents who did and is accountable for the work", ok:true, why:"An author has to contribute, write or revise, approve the final version and be accountable. She did none of this."},
      {t:"Normal: leaders are always authors.", why:"Leading a department or getting resources for it isn’t enough to meet the criteria."},
      {t:"Ghost authorship.", why:"Ghost authorship is the reverse. It means leaving out someone who did contribute."},
@@ -1371,7 +1371,7 @@ ICA.addUnit({
      {t:"Mention it only if a reviewer asks.", why:"Journals expect authors to disclose this without being asked."}
    ]},
    /* ---- Lesson 5 ---- */
-   {id:"t4u9-q33", lesson:"t4u9-l5", level:1, q:"According to COPE (2023), can an AI tool be listed as an author?", options:[
+   {id:"t4u9-q33", lesson:"t4u9-l5", level:1, q:"According to COPE, the Committee on Publication Ethics (2023), can an AI tool be listed as an author?", options:[
      {t:"No, because it can’t take responsibility for the work.", ok:true, why:"COPE also says that AI can’t declare conflicts of interest or manage copyright."},
      {t:"Yes, if it wrote more than half the text.", why:"It doesn’t matter how much text the AI wrote. What matters is who’s responsible for it."},
      {t:"Yes, if the journal agrees.", why:"COPE says that AI tools can’t meet the requirements for authorship, and many journals follow this."},
@@ -1402,7 +1402,7 @@ ICA.addUnit({
      {t:"He should list the AI as a co-reviewer.", why:"The problem is confidentiality. NIH prohibits this use of AI, so giving the AI credit doesn’t help."}
    ]},
    {id:"t4u9-q38", lesson:"t4u9-l5", level:1, q:"What is a hallucinated citation?", options:[
-     {t:"A reference produced by AI that doesn’t exist, has wrong details or doesn’t support the claim", ok:true, why:"This is how the unit defines a hallucinated citation."},
+     {t:"A reference produced by AI that doesn’t exist, has wrong details or doesn’t support the claim", ok:true, why:"A hallucinated reference may be completely invented, mix up real details, or point to a real work that doesn’t say what is claimed."},
      {t:"Any citation of an AI tool", why:"If you cite an AI tool correctly, it isn’t a hallucination."},
      {t:"A citation to a retracted paper", why:"A retracted paper does exist. Citing one is a different problem."},
      {t:"A citation with a typo in the page numbers", why:"A typo is a small error. A hallucinated reference is invented or doesn’t support the claim."}

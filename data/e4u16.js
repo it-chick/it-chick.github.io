@@ -391,7 +391,7 @@ ICA.addUnit({
       {t:"They followed the Washington Consensus more closely than their neighbors", why:"The Washington Consensus came much later (1989), and these states intervened a lot in their economies."},
       {t:"They had larger natural resource exports", why:"South Korea and Taiwan had few natural resources, and this was one of the pressures on their leaders."}
     ]},
-    {id:"e4u16-l3-x5", type:"sort", q:"Was each policy on Williamson’s original 1989–90 list?", buckets:["On the list","Not on the list"], items:[
+    {id:"e4u16-l3-x5", type:"sort", q:"Was each policy on Williamson’s original Washington Consensus list (1989–90)?", buckets:["On the list","Not on the list"], items:[
       {t:"Fiscal discipline", b:0, why:"Fiscal discipline is item 1 on Williamson’s list."},
       {t:"Competitive exchange rates", b:0, why:"Competitive exchange rates are item 5 on the list."},
       {t:"Full, rapid opening to short-term capital flows", b:1, why:"Williamson listed only openness to foreign direct investment. He later stressed that capital account liberalization was not part of his list."},
@@ -535,7 +535,7 @@ ICA.addUnit({
       ["Banerjee and Duflo","Test specific interventions, one at a time, with field experiments","Banerjee and Duflo explained their approach in *Poor Economics* (2011)."],
       ["Deaton and Cartwright","Randomized trials are not automatically the gold standard; results may not apply elsewhere","Deaton and Cartwright made this argument in a 2018 article."]
     ]},
-    {id:"e4u16-l4-x3", type:"mcq", q:"A donor funds a national health plan, sends one joint mission with other donors a year, and channels money through the recipient’s own budget. Which Paris principles does this mostly illustrate?", options:[
+    {id:"e4u16-l4-x3", type:"mcq", q:"A donor funds a national health plan, sends one joint mission with other donors a year, and channels money through the recipient’s own budget. Which principles of the Paris Declaration on aid does this mostly illustrate?", options:[
       {t:"Ownership, alignment and harmonization", ok:true, why:"The plan belongs to the recipient (ownership). The donor uses the recipient’s systems (alignment) and coordinates with other donors (harmonization)."},
       {t:"Tied aid, spent through the donor’s firms", why:"With tied aid, the recipient has to buy from the donor’s firms. This donor uses the country’s own systems instead."},
       {t:"A big push through large-scale funding", why:"Sachs’s big push is about how much aid to give. The question is about how the aid is delivered."},
@@ -546,7 +546,7 @@ ICA.addUnit({
       {v:82, tol:0.1, why:"82% is the attendance in the treatment group. To find the effect, compare it with the control group."},
       {v:158, tol:0.1, why:"You added the two groups. The effect is the difference between them."}
     ], hint2:"Subtract the control group’s rate from the treatment group’s rate."},
-    {id:"e4u16-l4-x5", type:"mcq", q:"Suppose a tutoring program run by an NGO raised test scores in a randomized trial in one region. A ministry wants to roll it out nationally with its own staff. Which concern from the RCT critics matters most?", options:[
+    {id:"e4u16-l4-x5", type:"mcq", q:"Suppose a tutoring program run by an NGO raised test scores in a randomized trial in one region. A ministry wants to roll it out nationally with its own staff. Which concern from critics of randomized trials matters most?", options:[
       {t:"External validity: the result may not hold when a different organization runs it at scale in other places", ok:true, why:"A result from one setting may not carry over to another. In one Kenyan study, contract teachers raised scores under an NGO but not under the government."},
       {t:"Internal validity: random assignment means the trial’s own result can’t be trusted", why:"Random assignment is what makes the trial’s own comparison credible. The critics worry about using the result somewhere else."},
       {t:"The program can’t have worked because aid never works", why:"The trial did show an effect. The open question is whether the program would also work elsewhere."},
@@ -666,7 +666,7 @@ ICA.addUnit({
       {t:"Institutions today", why:"The authors argue that the early institutions persisted until today."},
       {t:"Income per person today", why:"Income today is the outcome that the authors want to explain."}
     ]},
-    {id:"e4u16-l5-x3", type:"mcq", q:"Glaeser and co-authors (2004) accept that former settler colonies are richer today. What alternative explanation do they offer?", options:[
+    {id:"e4u16-l5-x3", type:"mcq", q:"Glaeser and co-authors (2004) agree that former settler colonies are richer today, but they doubt that institutions are the reason. What alternative explanation do they offer?", options:[
       {t:"Settlers brought skills, and good institutions followed growth", ok:true, why:"Glaeser and his co-authors point to human capital (skills and schooling), and say that better institutions often follow growth. If settlers brought skills and not institutions, the settler-mortality evidence can’t separate the two."},
       {t:"Settler colonies had better climates and soils for growing crops", why:"Climate and soils belong to the geography argument, which is closer to Sachs."},
       {t:"Settler mortality figures were invented", why:"Albouy questioned how the figures were put together. Glaeser and his co-authors made a different point."},
@@ -1354,7 +1354,7 @@ ICA.addUnit({
      {t:"Doner, Ritchie and Slater’s systemic vulnerability", ok:true, why:"These elites didn’t face mass pressure, security threats and scarce resources together, so they had less reason to build capable institutions. The authors’ 2005 article explains this contrast between Northeast and Southeast Asia."},
      {t:"Rostow’s stages: they had not reached take-off", why:"Rostow’s stages don’t explain why some countries have better institutions."},
      {t:"Dependency: ties to the core blocked them", why:"Taiwan was at least as closely tied to the core, so this can’t explain the difference."},
-     {t:"Cultural differences in work ethic between the regions", why:"The lesson warns against cultural claims that nobody has tested. Look for an explanation based on political conditions."}]},
+     {t:"Cultural differences in work ethic between the regions", why:"Cultural claims that nobody has tested are weak. Look for an explanation based on political conditions."}]},
    {id:"e4u16-q24", lesson:"e4u16-l3", level:1, q:"In Williamson’s original Washington Consensus, which reform was NOT on the list?", options:[
      {t:"Freeing short-term capital flows", ok:true, why:"Full liberalization of short-term capital flows wasn’t on the list. Williamson included only openness to foreign direct investment."},
      {t:"Fiscal discipline", why:"Fiscal discipline is item 1 on the list."},
@@ -1418,7 +1418,7 @@ ICA.addUnit({
      {t:"Their aid would be counted as ODA from 2012", why:"Busan didn’t change the rules for what counts as ODA."}]},
    {id:"e4u16-q36", lesson:"e4u16-l4", level:3, q:"Ana must present the debate on China’s development finance neutrally in a seminar. Which framing does that best?", options:[
      {t:"Recipients value its speed; critics cite poor transparency; researchers compare it with DAC donors", ok:true, why:"Recipients often value its speed, infrastructure and fewer policy conditions. Critics point to limited transparency and loans tied to Chinese firms. Researchers stress comparing it with DAC donors on the same measures. Ana says who holds each position and adds a point about method, so she doesn’t take a side."},
-     {t:"China’s finance is a debt trap designed to seize assets, as critics and many Western governments have shown", why:"The debt trap is one contested claim, and Unit 15 shows that the evidence is disputed. If Ana presents it as fact, she isn’t neutral."},
+     {t:"China’s finance is a debt trap designed to seize assets, as critics and many Western governments have shown", why:"The debt trap is one contested claim, and the evidence for it is disputed. If Ana presents it as fact, she isn’t neutral."},
      {t:"China’s finance is purely generous and serves no strategic goals of any kind", why:"This framing is one-sided too, because all providers pursue interests."},
      {t:"There is no information about China’s finance at all", why:"There is some information. Researchers such as AidData estimate China’s finance from project records."}]},
    /* ---- Lesson 5 ---- */
@@ -1447,7 +1447,7 @@ ICA.addUnit({
      {t:"The rate of inflation and government spending", why:"Piketty’s r and g don’t stand for either of these."},
      {t:"Remittances and grants", why:"Remittances and grants aren’t part of Piketty’s formula. The r stands for the return on capital."},
      {t:"The poverty rate and the Gini coefficient", why:"The poverty rate and the Gini coefficient measure poverty and inequality, but they aren’t Piketty’s r and g."}]},
-   {id:"e4u16-q42", lesson:"e4u16-l5", level:3, q:"Dmitri writes: “Confucian culture explains East Asia’s growth.” Which reply best reflects the lesson?", options:[
+   {id:"e4u16-q42", lesson:"e4u16-l5", level:3, q:"Dmitri writes: “Confucian culture explains East Asia’s growth.” Which reply is best?", options:[
      {t:"Test it: name a measured trait and a mechanism, and compare other explanations", ok:true, why:"Weber once used Confucianism to explain stagnation. If the same culture explains opposite outcomes, it may explain neither. A cultural claim needs a measured, changeable trait and a mechanism, and it should be tested against institutional and policy explanations."},
      {t:"Culture can never matter for development, so the claim should be dropped from the paper", why:"Some cultural traits, such as trust, have been measured and linked to outcomes. The question is how to study them well."},
      {t:"He is right because the region grew fast", why:"The region did grow fast, but this correlation doesn’t show that culture was the cause."},
@@ -1458,10 +1458,10 @@ ICA.addUnit({
      {t:"About 14 years", why:"You divided 100 by 7, which ignores compounding."},
      {t:"About 49 years", why:"You multiplied 7 by 7. The rule of 70 divides 70 by the growth rate."}]},
    {id:"e4u16-q44", lesson:"e4u16-l5", level:3, q:"Priya argues in a seminar that Botswana proves institutions matter more than geography. What would make her argument strongest?", options:[
-     {t:"A mechanism, a comparison with a similar neighbor, and replies to counter-arguments", ok:true, why:"The argument then explains how Botswana’s institutions shaped decisions about diamond revenue. It also makes a comparison and answers the counter-arguments about resources and inequality. These are the steps from the lesson."},
+     {t:"A mechanism, a comparison with a similar neighbor, and replies to counter-arguments", ok:true, why:"The argument then explains how Botswana’s institutions shaped decisions about diamond revenue. It also makes a comparison and answers the counter-arguments about resources and inequality. Together, these make a strong case."},
      {t:"Noting that Botswana is landlocked and stopping there", why:"This fact only rules out one simple story about geography."},
      {t:"Citing the 2024 Nobel prize as proof", why:"A prize recognizes research, but it doesn’t settle a specific case."},
-     {t:"Arguing that Botswana’s people are naturally more honest than people in neighboring states", why:"This is a claim about national character that nobody can test. The lesson warns against claims like this."}]},
+     {t:"Arguing that Botswana’s people are naturally more honest than people in neighboring states", why:"This is a claim about national character that nobody can test, so it weakens an argument."}]},
    {id:"e4u16-q45", lesson:"e4u16-l5", level:1, q:"Which statement about global inequality is most accurate?", options:[
      {t:"Gaps between countries mostly widened until about 2000, then began to narrow", ok:true, why:"The gap widened for most of the last two centuries, which Pritchett called “divergence, big time”. Since about 2000, many poorer countries have grown faster than rich ones."},
      {t:"Inequality between countries has fallen steadily since 1800", why:"The gaps between countries grew for most of that period."},

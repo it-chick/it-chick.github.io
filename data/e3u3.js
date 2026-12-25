@@ -252,7 +252,7 @@ ICA.addUnit({
           q:"[飲]{の}む (drink) is a godan verb. What is its て-form?",
           options:[
             {t:"[飲]{の}んで", ok:true, why:"[飲]{の}む ends in む. Godan verbs that end in む, ぶ or ぬ always change to んで."},
-            {t:"[飲]{の}みて", why:"You added て to the ます stem ([飲]{の}み). Godan verbs don’t do that any more, because the sound has changed to んで."},
+            {t:"[飲]{の}みて", why:"You added て to the ます stem ([飲]{の}み). Godan verbs don’t do that anymore, because the sound has changed to んで."},
             {t:"[飲]{の}って", why:"Verbs that end in う, つ or る take って. [飲]{の}む ends in む, so it takes んで."},
             {t:"[飲]{の}んて", why:"After ん you need a voiced で, not て. Verbs in む, ぶ and ぬ all take んで."}
           ]
@@ -269,7 +269,7 @@ ICA.addUnit({
           ],
           why:"[泳]{およ}ぐ ends in ぐ, and verbs like that change to いで: およいで.",
           accept:["泳いで"],
-          hint2:"Look at the last kana: ぐ. Which row of the table has it?",
+          hint2:"Look at the last kana: ぐ. Which て-form ending goes with it?",
           book:"Write the て-form of 泳ぐ (およぐ, swim) in hiragana."
         },
         {
@@ -355,8 +355,8 @@ ICA.addUnit({
             {t:"Find the ます-form: [帰]{かえ}ります.", why:"Start with the ます-form, because it tells you the group."},
             {t:"る has turned into り, so [帰]{かえ}る is a godan verb, not an ichidan verb.", why:"Once you have the ます-form, you can use it to decide the group."},
             {
-              t:"Because it is godan, use the godan table and find the row for its last kana, る.",
-              why:"The table of rows is only for godan verbs, so you need to know the group from the step before."
+              t:"Because it is godan, apply the godan rule for its last kana, る.",
+              why:"These ending rules are only for godan verbs, so you need to know the group from the step before."
             },
             {t:"The う・つ・る row gives って: [帰]{かえ}って.", why:"When you’ve found the right row, you can apply its rule. That’s the last step."}
           ]
@@ -1250,7 +1250,7 @@ ICA.addUnit({
           id:"e3u3-l7-x1",
           after:3,
           type:"type",
-          q:"Fill the gap to say “I’m reading a book now.”: 「[今]{いま}、[本]{ほん}を＿＿います。」 Type the て-form of [読]{よ}む.",
+          q:"Fill the gap to say “I’m reading a book now.” Type the て-form of [読]{よ}む: 「[今]{いま}、[本]{ほん}を＿＿います。」",
           answer:"よんで",
           accept:["読んで"],
           hint2:"[読]{よ}む ends in む: the む・ぶ・ぬ row.",
@@ -1675,7 +1675,7 @@ ICA.addUnit({
           id:"e3u3-l3-x14",
           after:9,
           type:"type",
-          q:"Make it plain: [静]{しず}かでした (it was quiet) → ?",
+          q:"Type the plain form of [静]{しず}かでした (it was quiet).",
           answer:"しずかだった",
           accept:["静かだった"],
           hint2:"[静]{しず}か is a な-adjective. Its plain past uses だった, like a noun.",
@@ -2038,7 +2038,7 @@ ICA.addUnit({
             {t:"[家]{いえ}で[映画]{えいが}を[見]{み}たいです。", flag:false, why:"This part is fine: Rodrigo added たいです to the ます stem [見]{み}."},
             "\n",
             {t:"[明日]{あした}は[暇]{ひま}ですから、", flag:false, why:"Rodrigo got this right, because you can use a polite form before から."},
-            {t:"[一緒]{いっしょ}に[買]{か}い[物]{もの}に[行]{い}きませんか。", flag:false, why:"This part is correct. ～ませんか makes a polite invitation (Unit 2)."}
+            {t:"[一緒]{いっしょ}に[買]{か}い[物]{もの}に[行]{い}きませんか。", flag:false, why:"This part is correct. ～ませんか makes a polite invitation."}
           ]
         }
       ],
@@ -3480,7 +3480,7 @@ ICA.addUnit({
           id:"e3u3-l11-x4",
           after:7,
           type:"mcq",
-          q:"Look again at the library notice. On which day can you **not** go to the library?",
+          q:"A library notice says: [開館]{かいかん}[時間]{じかん}：[午前]{ごぜん}[九時]{くじ}～[午後]{ごご}[八時]{はちじ}、[休館日]{きゅうかんび}：[毎週]{まいしゅう}[月曜日]{げつようび}. On which day can you **not** go there?",
           options:[
             {t:"Any Monday", ok:true, why:"The notice says [休館日]{きゅうかんび}：[毎週]{まいしゅう}[月曜日]{げつようび}, so the library is closed every Monday."},
             {t:"Any Sunday", why:"The notice gives only Monday as the weekly closed day ([休館日]{きゅうかんび})."},
@@ -4169,7 +4169,7 @@ ICA.addUnit({
       q:"What is the て-form of [待]{ま}つ (wait)?",
       options:[
         {t:"[待]{ま}って", ok:true, why:"[待]{ま}つ ends in つ, and verbs in う, つ and る take って."},
-        {t:"[待]{ま}ちて", why:"You can’t add て to the ます stem of a godan verb any more. The つ changes to って."},
+        {t:"[待]{ま}ちて", why:"You can’t add て to the ます stem of a godan verb anymore. The つ changes to って."},
         {t:"[待]{ま}んで", why:"Only verbs that end in む, ぶ and ぬ take んで."},
         {t:"[待]{ま}いて", why:"いて is the ending for verbs in く, and [待]{ま}つ ends in つ."}
       ]
@@ -4243,7 +4243,7 @@ ICA.addUnit({
         {t:"He watches TV after doing his homework.", ok:true, why:"～てから means “after doing”, so Kaito does his homework first."},
         {
           t:"He does his homework while watching TV.",
-          why:"“While” needs a different pattern (～ながら, which this track teaches at N4). ～てから puts one action after the other."
+          why:"“While” needs a different pattern (～ながら, which is N4 grammar). ～てから puts one action after the other."
         },
         {t:"He watched TV before doing his homework.", why:"The order is the other way around. Also, ～ます at the end is non-past, so Kaito isn’t talking about the past."},
         {t:"He does his homework because he watches TV.", why:"～てから tells you the order in time, not a reason. For a reason, you put から after a full sentence."}

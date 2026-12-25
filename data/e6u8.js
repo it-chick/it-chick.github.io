@@ -201,7 +201,7 @@ ICA.addUnit({
       ["Weak forms of *to* and *for*","Jenkins describes weak forms as non-core."],
       ["The exact quality of every vowel","Jenkins describes exact vowel quality as less central."]
     ]),
-    {id:"e6u8-l2-x2", type:"sort", q:"Sort each feature by how Jenkins’ (2000) proposal treats it.", buckets:["In the Core","Non-core"], items:[
+    {id:"e6u8-l2-x2", type:"sort", q:"Sort each feature by how Jenkins’ (2000) Lingua Franca Core treats it.", buckets:["In the Core","Non-core"], items:[
       {t:"A cluster at the start of a word, as in *plastic*", b:0, why:"*Plastic* starts with the cluster *pl*, and clusters at the start of a word are in the Core."},
       {t:"The *th* in *thick*", b:1, why:"*Th* sounds aren’t in the Core."},
       {t:"A small puff of air after *p* in *please*", b:0, why:"The Core includes this puff of air after *p*, *t* and *k*."},
@@ -210,7 +210,7 @@ ICA.addUnit({
       {t:"A dark *l*", b:1, why:"The dark *l* isn’t in the Core."},
       {t:"The length difference between *big* and *peas*", b:0, why:"The Core asks speakers to keep long and short vowels different."}
     ]},
-    {id:"e6u8-l2-x3", type:"order", q:"Put the steps of Jenkins’ method in a sensible order.", items:[
+    {id:"e6u8-l2-x3", type:"order", q:"Jenkins made a list of pronunciation features that matter for understanding. Put the steps of that method in a sensible order.", items:[
       {t:"Record additional-language speakers doing tasks together", why:"The researcher needs data first."},
       {t:"Note the moments when understanding broke down", why:"With the recordings ready, the researcher can look for the problems."},
       {t:"Look at which feature caused each breakdown", why:"Now each problem can be linked to a feature."},
@@ -870,17 +870,17 @@ ICA.addUnit({
      ["Seidlhofer, 2011","Seidlhofer wrote *Understanding English as a Lingua Franca*."],
      ["Jenkins, 2000","Jenkins made this proposal in her book *The Phonology of English as an International Language*."],
      ["Firth, 1996","Firth described habits such as *let it pass*."]]),
-   Q("e6u8-q11","e6u8-l2",1,"Which of these is in the Core, in Jenkins’ (2000) proposal?",1,[
+   Q("e6u8-q11","e6u8-l2",1,"Which of these is in Jenkins’ (2000) Lingua Franca Core?",1,[
      ["The *th* sounds","Jenkins describes the *th* sounds as non-core."],
      ["Nuclear stress, the main stress of a phrase","Nuclear stress shows the listener which word in the phrase is important."],
      ["Weak forms","Jenkins describes weak forms as non-core."],
      ["Dark *l*","Jenkins describes dark *l* as non-core."]]),
-   Q("e6u8-q12","e6u8-l2",2,"Why did Jenkins treat the *th* sounds as non-core?",0,[
+   Q("e6u8-q12","e6u8-l2",2,"Why did Jenkins leave the *th* sounds out of the Lingua Franca Core?",0,[
      ["A changed *th* seldom stopped understanding in her data","Listeners can often work out the word from the context, even with a different sound."],
      ["Nobody uses *th*","Many speakers do use *th*."],
      ["*Th* is wrong in every variety","Many varieties of English have *th*, so it isn’t wrong."],
      ["A first-language speaker must always correct it in a meeting","Jenkins’ proposal doesn’t ask anyone to correct other people."]]),
-   Q("e6u8-q13","e6u8-l2",2,"Which words of the paragraph begin with a consonant cluster?",3,[
+   Q("e6u8-q13","e6u8-l2",2,"In which set do all the words begin with a consonant cluster?",3,[
      ["*store*, *her* and *brother*","*Her* has no cluster at the start, so this set is wrong. You’d mainly use these words to listen for the *r* after a vowel."],
      ["*big* and *peas*","You’d use these words to listen for vowel length."],
      ["*thick* and *three*","*Three* begins with a cluster, but *thick* doesn’t, so this set is wrong."],
@@ -890,7 +890,7 @@ ICA.addUnit({
      ["It marks *Stella* as new information","*Stella* is the new information in the phrase, so the speaker puts the strongest stress on it."],
      ["It changes *Stella* into another name","The name is still *Stella*, with or without the stress."],
      ["It shows the speaker’s country","The main stress of a phrase doesn’t tell you where the speaker is from."]]),
-   Q("e6u8-q15","e6u8-l2",3,"Oluwaseun says *think* with an *s* at the start in a meeting. A colleague asks whether this is a mistake. What is the best reply in terms of Jenkins’ proposal?",0,[
+   Q("e6u8-q15","e6u8-l2",3,"Oluwaseun says *think* with an *s* at the start in a meeting. A colleague asks whether this is a mistake. Based on Jenkins’ research for the Lingua Franca Core, what is the best reply?",0,[
      ["It is a variation that seldom stopped understanding in her data.","The context usually helps the listener. Oluwaseun can still choose to practice *th*."],
      ["Yes. It is always a serious mistake.","Jenkins’ proposal doesn’t say this."],
      ["No. Nobody should ever practice *th*.","Jenkins’ proposal doesn’t tell people to stop practicing *th*."],
@@ -900,16 +900,16 @@ ICA.addUnit({
      ["It is a proof that accents do not matter","The Core is a proposal about what helps understanding most. It doesn’t prove anything about accents in general."],
      ["It is a proposal about priorities, and parts are questioned","Other researchers have tested the proposal with new data."],
      ["It lists every feature of English pronunciation that learners need","The Core is a short list of priorities, so it leaves out many features."]]),
-   Q("e6u8-q17","e6u8-l2",2,"Which features of Jenkins’ proposal does Lesson 2 describe as debated?",3,[
-     ["Clusters at the start of a word","Lesson 2 doesn’t describe these clusters as debated."],
+   Q("e6u8-q17","e6u8-l2",2,"Which features are debated when researchers discuss Jenkins’ Lingua Franca Core?",3,[
+     ["Clusters at the start of a word","These clusters are part of the Core, and they aren’t one of the debated points."],
      ["The puff of air after *p*, *t* and *k* at the start of a word","The puff of air is part of the Core."],
      ["Long and short vowels","Vowel length is part of the Core."],
      ["Word stress and the pronounced *r* after a vowel","Researchers still discuss if these two features should be priorities."]]),
-   Q("e6u8-q18","e6u8-l2",3,"Ana listens to a recording and writes, “This speaker does not follow the Core, so the speaker is hard to understand.” What is wrong?",1,[
+   Q("e6u8-q18","e6u8-l2",3,"Ana listens to a recording and writes, “This speaker does not follow the Lingua Franca Core, so the speaker is hard to understand.” What is wrong?",1,[
      ["Nothing is wrong","The Core is a proposal about features of pronunciation. You can’t use it to grade people."],
-     ["One reading cannot show this, and understanding depends on the listener.","A careful claim would describe what Ana hears and add a limit."],
+     ["One recording cannot show this, and understanding depends on the listener.","A careful claim would describe what Ana hears and add a limit."],
      ["The Core has no features","The Core does have features. It’s a short list."],
-     ["Only first-language speakers can judge whether a speaker is easy to understand","Any listener can find a speaker easy or hard to understand, and this course doesn’t judge speakers."]]),
+     ["Only first-language speakers can judge whether a speaker is easy to understand","Any listener can find a speaker easy or hard to understand, not only a first-language speaker."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u8-q19","e6u8-l3",1,"Who began the research on accommodation, and when?",2,[
      ["Jenkins, in 2000","Jenkins proposed the Lingua Franca Core."],
@@ -941,14 +941,14 @@ ICA.addUnit({
      ["Over-accommodation","Over-accommodation means that you adjust too much."],
      ["Maintenance with no problem","You can keep the same style if the listener follows you, but this visitor missed most of it."],
      ["Under-accommodation","The visitor couldn’t follow this style, and the speaker didn’t adjust."]]),
-   Q("e6u8-q25","e6u8-l3",2,"What do Smith and Rafiqzad (1979) and Bent and Bradlow (2003) suggest?",0,[
+   Q("e6u8-q25","e6u8-l3",2,"What do the studies by Smith and Rafiqzad (1979) and Bent and Bradlow (2003) suggest about who is easy to understand?",0,[
      ["First-language speakers are not always the easiest to understand","A person isn’t easier to understand just because English is their first language. Care and experience also matter, and so does the listener."],
      ["First-language speakers are always the hardest to understand","The two studies don’t say this."],
      ["First-language speakers are always the easiest to understand","The two studies don’t say this."],
      ["Listeners do not need to hear a speaker before they understand every word","It helps when a listener already has some experience with a speaker."]]),
    Q("e6u8-q26","e6u8-l3",3,"Priya and Dmitri both work in a country where neither of them has the local language as a first language. They talk in the local language. Which statement is right?",1,[
      ["Accommodation strategies work only in English","The same strategies help in any language that people share."],
-     ["Short sentences, a gesture and a check can help them too","You can use the ideas from this lesson in any shared language, not just in English."],
+     ["Short sentences, a gesture and a check can help them too","You can use strategies like these in any shared language, not just in English."],
      ["They need a first-language speaker to join every talk at work","Priya and Dmitri can understand each other without a first-language speaker."],
      ["They must not ask questions","Asking questions is normal, and it helps people understand each other."]]),
    Q("e6u8-q27","e6u8-l3",3,"Why is “Do you understand?” a weak check?",2,[
@@ -1038,14 +1038,14 @@ ICA.addUnit({
      ["The expanding circle","English is a foreign language in Japan, and it didn’t come there through colonial history."],
      ["The outer circle","The outer circle includes countries with a colonial history of English."],
      ["No circle","Japan does have a place in Kachru’s model. It’s in the expanding circle."]]),
-   Q("e6u8-q44","e6u8-l5",3,"A classmate listens to the lab and says, “I heard that the speakers from Japan all sound the same.” What is the best reply?",3,[
+   Q("e6u8-q44","e6u8-l5",3,"A classmate listens to some recordings and says, “I heard that the speakers from Japan all sound the same.” What is the best reply?",3,[
      ["“Yes. A first language fixes every sound, so they must sound the same.”","A person’s first language isn’t the only thing that matters. Experience and practice also change how they sound."],
      ["“No. Japan has no speakers of English.”","Many people in Japan use English."],
-     ["“You should rank them.”","This course doesn’t rank speakers."],
+     ["“You should rank them.”","Putting speakers in order doesn’t answer the claim that they all sound the same."],
      ["“One speaker is one person, so compare each recording.”","For each recording, you can say what you heard and what you can’t know. This gives you a careful claim with a limit."]]),
-   Q("e6u8-q45","e6u8-l5",3,"Hana writes, “The Tokyo speaker with two months in the US must be better than the Osaka speaker who never lived abroad.” What is wrong?",0,[
-     ["One reading cannot show who is better, and we do not rank.","The goal is that people understand each other. Hana can describe what she hears and add a limit."],
-     ["Nothing is wrong.","Hana ranks the speakers, and one reading is weak evidence for that."],
+   Q("e6u8-q45","e6u8-l5",3,"Hana hears two recordings and writes, “The Tokyo speaker with two months in the US must be better than the Osaka speaker who never lived abroad.” What is wrong?",0,[
+     ["One recording cannot show who is better.","The goal is that people understand each other. Hana can describe what she hears and add a limit."],
+     ["Nothing is wrong.","Hana ranks the speakers, and one recording is weak evidence for that."],
      ["Two months in the US is too short to count, so the Osaka speaker is better.","It doesn’t matter how long the speaker was abroad. This answer still ranks the two speakers."],
      ["Nobody can live abroad.","Many people live abroad, so this isn’t true. It also isn’t the problem with Hana’s claim."]])
   ]

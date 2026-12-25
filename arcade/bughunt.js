@@ -126,7 +126,7 @@ var CORE = (function(){
     {id:"cats", s:2, l:"py", goal:"Print how many cats.", code:['cats = 3', 'dogs = 5', 'print(dogs)'], bug:2, fix:'print(cats)', lock:[0, 1],
       want:["3"], got:["5"], clue:"There are 3 cats and 5 dogs.", why:"It prints dogs. The cat count is in cats.", tip:"Where does the 5 come from?", k:"names"},
     {id:"pets", s:2, l:"py", goal:"Count the pets.", code:['pets = ["cat", "dog"]', 'print(len(pets) + 1)'], bug:1, fix:'print(len(pets))',
-      want:["2"], got:["3"], clue:"len() counts the items in a list.", why:"len(pets) is already 2. The + 1 counts one too many.", tip:"There are 2 pets. Who adds one?", k:"lists"},
+      want:["2"], got:["3"], clue:"len() counts the items in a list.", why:"len(pets) is already 2. The + 1 counts one too many.", tip:"There are 2 pets. Which part adds one?", k:"lists"},
     {id:"names", s:2, l:"py", goal:"Print the name: Mia Ito", code:['first = "Mia"', 'last = "Ito"', 'print(last, first)'], bug:2, fix:'print(first, last)', lock:[0, 1],
       want:["Mia Ito"], got:["Ito Mia"], why:"The names are swapped. Print first, then last.", tip:"Which word comes first in GOT?", k:"names"},
     {id:"less", s:2, l:"py", goal:"8 is over 5: say big.", code:['n = 8', 'if n < 5:', '    print("big")'], bug:1, fix:'if n > 5:', lock:[0],
@@ -172,7 +172,7 @@ var CORE = (function(){
     {id:"ib", s:2, l:"html", goal:"Make only Wow slanted.", code:['<i>Wow</b>', '<p>Calm text</p>'], bug:0, fix:'<i>Wow</i>',
       ws:"only Wow is slanted", gs:"all is slanted", hw:"only Wow", hg:"all", clue:"<i> makes text slanted. It closes with </i>.", why:"</b> can't close <i>, so the slant never stops.", tip:"Does the closing tag match?", k:"html"},
     {id:"h2p", s:2, l:"html", goal:"A small heading: Fruit", code:['<h2>Fruit</p>', '<p>Apples</p>'], bug:0, fix:'<h2>Fruit</h2>',
-      ws:"Fruit is a heading", gs:"Apples is a heading too", hw:"Fruit", hg:"Apples", clue:"A heading that never closes swallows the next lines.", why:"<h2> must close with </h2>. </p> can't end it.", tip:"Which tag opened first?", k:"html"},
+      ws:"Fruit is a heading", gs:"Apples is a heading too", hw:"Fruit", hg:"Apples", clue:"If a heading never closes, the next lines join it.", why:"<h2> must close with </h2>. </p> can't end it.", tip:"Which tag opened first?", k:"html"},
     {id:"bgtext", s:2, l:"css", goal:"Make the page yellow.", code:['body {', '  color: yellow;', '}'], bug:1, fix:'  background: yellow;',
       ws:"a yellow page", gs:"yellow text", hw:"page", hg:"text", clue:"color is for text. background is behind it.", why:"color paints the letters. The page needs background.", tip:"Text or page?", k:"css"},
     {id:"nounit", s:2, l:"css", goal:"A box 200px wide.", code:['.box {', '  width: 200;', '}'], bug:1, fix:'  width: 200px;',
@@ -860,7 +860,7 @@ function startDemo(then){
   afterDemo = then; state = "demo"; paused = false; R.play(true); R.unlock();
   var m = "normal"; G = null; newGame(m, [CORE.DEMO]); G.sub = "live"; G.hint = false; G.speed = 0;
   G.cx = 22; G.vis.x = G.vis.lx = 22; demo = {t: 0, fired: false}; setFire(true); screen.fit(); cv.focus({preventScroll: true});
-  say("How to play. 1: read the goal. WANT is what the program should show; GOT is what it shows. 2: find the line that makes GOT wrong. 3: tap that line, or press its number, and the chick pecks its bug. Peck the bug before it eats its way to the end of the bed! Press Space to skip.");
+  say("How to play. 1: read the goal. WANT is what the program should show; GOT is what it shows. 2: find the line that makes GOT wrong. 3: tap that line, or press its number, and the chick pecks its bug. Peck the bug before it eats its way to the end of the row! Press Space to skip.");
 }
 function demoStep(dt){
   var d = demo; d.t += dt; G.t += dt; particles(dt); looks(dt);
@@ -880,7 +880,7 @@ function demoCaption(){
   return t < 5.5 ? ["1. READ THE CARD", "WANT: what it should show. GOT: what it shows. The ▪ mark shows a new line."] :
     t < 9.6 ? ["2. FIND THE LINE", "Mgui in GOT comes from line 2. Tap that line."] :
     t < 12.6 ? ["3. PECK!", "The chick hops there and pecks the beetle. Bug fixed!"] :
-    ["YOUR TURN!", "Peck the bug before it eats its way to the end of the bed!"];
+    ["YOUR TURN!", "Peck the bug before it eats its way to the end of the row!"];
 }
 
 /* ---------- drawing ---------- */
@@ -1156,7 +1156,7 @@ function howHTML(){
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
-    '<p class="rg-keys">Read the card: <b>GOAL</b> says what the program is for, <b>WANT</b> is what it should show, <b>GOT</b> is what it shows. Peck the bug on the one line that makes GOT wrong, before it eats its way to the end of the bed.</p>' +
+    '<p class="rg-keys">Read the card: <b>GOAL</b> says what the program is for, <b>WANT</b> is what it should show, <b>GOT</b> is what it shows. Peck the bug on the one line that makes GOT wrong, before it eats its way to the end of the row.</p>' +
     '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 /* taps: the title screen starts; in a game a tap or click on a line (its sign, bed or beetle) sends the chick under it and
@@ -1199,7 +1199,7 @@ function panelTitle(){
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
-    '<p class="intro">Each wave is a tiny program with <b>one broken line</b>. The card says the <b>GOAL</b>, what the program should show (<b>WANT</b>) and what it really shows (<b>GOT</b>). Find the line that makes GOT wrong, <b>hop there and peck its bug</b>. The bugs crawl along their beds, eating the crops: peck the bug before it eats its way to the end of the bed! No coding needed: just compare carefully!</p>' +
+    '<p class="intro">Each wave is a tiny program with <b>one broken line</b>. The card says the <b>GOAL</b>, what the program should show (<b>WANT</b>) and what it really shows (<b>GOT</b>). Find the line that makes GOT wrong, <b>hop there and peck its bug</b>. The bugs crawl along the rows, eating the crops: peck the bug before it eats its way to the end of the row! No coding needed: just compare carefully!</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
 }

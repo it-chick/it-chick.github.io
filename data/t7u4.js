@@ -185,7 +185,7 @@ ICA.addUnit({
           id:"t7u4-l1-x2",
           after:2,
           type:"match",
-          q:"Match each fact with the question it helps to answer.",
+          q:"Whether AI changes a job depends on several things. Match each fact with the one it’s about.",
           pairs:[
             ["The tool makes serious errors with handwritten forms", "Quality", "If the tool makes serious errors, it may not be good enough for this work."],
             ["The license and the checking are more expensive than the old method", "Cost", "The time that people spend on checking is part of the price of the tool."],
@@ -197,7 +197,7 @@ ICA.addUnit({
           id:"t7u4-l1-x3",
           after:3,
           type:"number",
-          q:"Suppose a country has 2,000,000 workers, and the ILO’s worldwide shares fit it exactly. About 25% have some exposure, and 3.3% are in the highest group. How many workers are in the **highest** group?",
+          q:"A country has 2,000,000 workers. About 25% have some exposure to generative AI, and 3.3% are in the highest exposure group. How many workers are in the **highest** group?",
           answer:66000,
           tol:100,
           unit:"workers",
@@ -243,7 +243,7 @@ ICA.addUnit({
           id:"t7u4-l1-x6",
           after:6,
           type:"sort",
-          q:"Which side of the debate would use each argument?",
+          q:"People disagree about how useful AI exposure figures are. Which side would use each argument?",
           buckets:["Exposure figures are an early warning", "Exposure figures tell us too little"],
           items:[
             {t:"Training programs need years to prepare, so we must look ahead", b:0, why:"Someone who says this wants to use the figures to plan early."},
@@ -458,7 +458,7 @@ ICA.addUnit({
           id:"t7u4-l2-x1",
           after:0,
           type:"mcq",
-          q:"In Denmark, fewer young people worked in some exposed jobs. Why does the study give a reason to doubt that AI was the cause?",
+          q:"In Denmark, fewer young people worked in some jobs exposed to AI. Why did a study there find a reason to doubt that AI was the cause?",
           options:[
             {t:"Danish companies weren’t allowed to use chatbots at work", why:"Many Danish workers used chatbots, and many employers encouraged it."},
             {t:"The drop was the same with and without employers’ support for AI", ok:true, why:"If AI were the main cause, you’d expect a larger drop where employers encouraged people to use it."},
@@ -721,7 +721,7 @@ ICA.addUnit({
           id:"t7u4-l3-x1",
           after:0,
           type:"mcq",
-          q:"Which statement fits the Philippine figures?",
+          q:"The Philippines has a large call center and office services industry, and AI is changing it. Which statement about its outlook in 2026 is true?",
           options:[
             {t:"The industry had collapsed by the end of 2026", why:"The industry expected 1.96 million jobs in 2026, which was more than in 2025."},
             {t:"The industry still expected to grow, but less than it once planned", ok:true, why:"The goals for 2028 are lower than the old ones, but the industry still expected to grow in 2026."},
@@ -733,7 +733,7 @@ ICA.addUnit({
           id:"t7u4-l3-x2",
           after:1,
           type:"match",
-          q:"Match each change with the group that gets the saving.",
+          q:"New software saves a company money. Match each change with the group that gets the saving.",
           pairs:[
             ["The online shop lowers its prices", "Customers", "Customers pay less for the same goods."],
             ["The staff move to a four-day week with the same pay", "Workers", "The workers get the saving as free time, because their pay stays the same."],
@@ -991,7 +991,7 @@ ICA.addUnit({
           id:"t7u4-l4-x1",
           after:1,
           type:"match",
-          q:"Match each piece of work with its stage.",
+          q:"Match each piece of work with the stage of building AI.",
           pairs:[
             ["Reading 200 sentences aloud in Swahili for a recording", "Collect", "Each recorded sentence gives the system a new example to learn from."],
             ["Drawing a box around every bicycle in a street photo", "Label", "The box tells the system where the bicycle is in the picture."],
@@ -1019,10 +1019,10 @@ ICA.addUnit({
           id:"t7u4-l4-x3",
           after:2,
           type:"mcq",
-          q:"What did Kenya’s Court of Appeal decide in September 2024?",
+          q:"In a case brought by content moderators against Meta, what did Kenya’s Court of Appeal decide in September 2024?",
           options:[
             {t:"Meta must pay the moderators for harm to their health", why:"The court didn’t decide the main claims, and it didn’t order Meta to pay for harm."},
-            {t:"Sama, and not Meta, was the moderators’ only employer", why:"Meta argues something close to this, but the court didn’t accept it as a reason to stop the case."},
+            {t:"Sama, a contractor, was the moderators’ only employer, not Meta", why:"Meta argues something close to this, but the court didn’t accept it as a reason to stop the case."},
             {t:"Kenyan courts can hear the case against Meta", ok:true, why:"The ruling was only about where the case can be heard, and the court said that Kenyan judges can hear it."},
             {t:"Content moderation is illegal in Kenya", why:"No court said that content moderation is illegal. The case is about working conditions and dismissals."}
           ]
@@ -1045,7 +1045,7 @@ ICA.addUnit({
           id:"t7u4-l4-x5",
           after:5,
           type:"mcq",
-          q:"Which sentence gives the strongest form of the view that data work opens doors?",
+          q:"Some say data work, such as labeling images for AI, opens doors. Which sentence gives the strongest form of that view?",
           options:[
             {t:"Workers in poor countries should be grateful for any job", why:"A serious defender of this view wouldn’t say this. It insults the workers and gives no reason."},
             {t:"It often pays better than local alternatives and gives a first office job", ok:true, why:"The sentence names two benefits, better pay and a first office job, and you could check both with evidence."},
@@ -1302,7 +1302,7 @@ ICA.addUnit({
           id:"t7u4-l5-x4",
           after:3,
           type:"match",
-          q:"Match each place with its route.",
+          q:"Match each one with where its rules on platform workers stood at the end of 2026.",
           pairs:[
             ["Singapore", "Parliament created a separate legal group", "Singapore’s law gives platform workers some rights without calling them employees."],
             ["European Union", "Countries must presume employment where facts show control", "If the facts show control, the platform has to prove that the person is independent."],
@@ -1314,7 +1314,7 @@ ICA.addUnit({
           id:"t7u4-l5-x5",
           after:5,
           type:"mcq",
-          q:"Someone supports independent contracts for drivers. Which answer from the other side deals with the argument itself?",
+          q:"Someone says drivers should stay independent contractors. Which reply from the other side deals with the argument itself?",
           options:[
             {t:"“You must be paid by the platforms”", why:"The reply attacks the person and doesn’t answer the argument."},
             {t:"“Flexible hours and basic rights can exist together”", ok:true, why:"Supporters of independent contracts often say that rights would end flexibility, and this reply answers that point."},
@@ -1605,7 +1605,7 @@ ICA.addUnit({
           id:"t7u4-l6-x5",
           after:3,
           type:"mcq",
-          q:"What is a careful conclusion from the study of schedules at Gap stores?",
+          q:"A study tested more stable work schedules at Gap stores. What is a careful conclusion from it?",
           options:[
             {t:"Every company earns more when it changes nothing", why:"The stores did change something. They made the schedules more stable."},
             {t:"Stable schedules can help workers and sales at the same time", ok:true, why:"The word “can” is careful enough for one study in the stores of one company."},
@@ -1863,7 +1863,7 @@ ICA.addUnit({
           id:"t7u4-l7-x1",
           after:0,
           type:"mcq",
-          q:"Which sentence reports the US cash study accurately?",
+          q:"In a US study, people got 1,000 dollars a month for three years. Which sentence reports accurately what happened to their work?",
           options:[
             {t:"The cash made most people give up their jobs", why:"Employment was about 2 percentage points lower, so most people who worked kept working."},
             {t:"On average, people worked a little over an hour less a week", ok:true, why:"They worked about 1.3 hours less a week than the group that got 50 dollars."},
@@ -1890,7 +1890,7 @@ ICA.addUnit({
           id:"t7u4-l7-x3",
           after:3,
           type:"mcq",
-          q:"A city checks its training program after six months. Few people have found jobs, so the mayor wants to close it. What does the 2018 review suggest?",
+          q:"A city checks its training program after six months. Few people have found jobs, so the mayor wants to close it. What does a large 2018 review of such programs suggest?",
           options:[
             {t:"Six months may be too early to judge a training program", ok:true, why:"On average, the effects were near zero in the first year and better after two or three years."},
             {t:"The mayor is right, because programs that work show results at once", why:"The review found the opposite. Results often come later."},
@@ -1918,7 +1918,7 @@ ICA.addUnit({
           id:"t7u4-l7-x5",
           after:5,
           type:"match",
-          q:"Match each sentence with the position it belongs to.",
+          q:"People disagree about what to do when AI changes jobs. Match each sentence with its position.",
           pairs:[
             ["“Give people the skills for the next job, and they will find it”", "Help people adapt", "The speaker wants to help people move into new work."],
             ["“We can’t guess the future, so make sure nobody falls too far”", "Protect incomes", "The speaker wants people to be secure, whatever happens to jobs."],
@@ -2440,7 +2440,7 @@ ICA.addUnit({
       id:"t7u4-q06",
       lesson:"t7u4-l1",
       level:3,
-      q:"Why is the radiology story weak evidence that AI will **never** replace workers?",
+      q:"In 2016, an AI scientist said people should stop training radiologists. Ten years later, US demand for them had grown. Why is this weak evidence that AI will **never** replace workers?",
       options:[
         {t:"Because radiologists don’t use AI", why:"Many radiologists do use AI. Think about what one job can tell us about all jobs."},
         {t:"Because the prediction was made by a scientist", why:"It doesn’t matter for this question who made the prediction."},
@@ -2476,7 +2476,7 @@ ICA.addUnit({
       id:"t7u4-q09",
       lesson:"t7u4-l2",
       level:2,
-      q:"In the Danish study, jobs for young people fell in some exposed occupations. The fall was the same whether or not employers encouraged AI. What does this suggest?",
+      q:"In a Danish study, jobs for young people fell in some exposed occupations. The fall was the same whether or not employers encouraged AI. What does this suggest?",
       options:[
         {t:"AI may not be the main cause of the fall", ok:true, why:"If AI were the main cause, you’d expect a bigger fall where people used it more."},
         {t:"Employers who encourage AI treat young people badly", why:"Jobs fell just as much with employers who didn’t encourage AI."},
@@ -2502,9 +2502,9 @@ ICA.addUnit({
       level:3,
       q:"Telephone operators lost work to automatic dialing. Later groups of young women found other jobs. Which question does this history teach you to ask today?",
       options:[
-        {t:"Can we stop every new machine before it is used?", why:"The study didn’t test this, and the question isn’t about what happened to the workers."},
+        {t:"Can we stop every new machine before it is used?", why:"This history doesn’t test that, and the question isn’t about what happened to the workers."},
         {t:"Do the new jobs go to the same people who lost the old ones?", ok:true, why:"The next generation did well, but many women who were already operators didn’t."},
-        {t:"Are young workers better at their jobs than older ones?", why:"The study compares what happened to people. It doesn’t compare how good they were at their jobs."},
+        {t:"Are young workers better at their jobs than older ones?", why:"This history is about what happened to people. It doesn’t compare how good they were at their jobs."},
         {t:"Did phone calls become cheaper for the customers after the change?", why:"It’s fair to ask about the customers, but this story is about the workers."}
       ]
     },
@@ -2728,12 +2728,12 @@ ICA.addUnit({
       id:"t7u4-q30",
       lesson:"t7u4-l5",
       level:3,
-      q:"What is the main difference between Singapore’s approach and the EU’s directive?",
+      q:"On platform workers’ rights, what is the main difference between Singapore’s approach and the EU’s directive?",
       options:[
         {t:"Singapore bans platform work, and the EU allows it", why:"Singapore allows platform work and gives platform workers some rights."},
         {t:"The EU’s rules cover only taxi drivers", why:"The EU’s directive covers platform work in general, not only taxis."},
         {t:"Singapore left the question to its courts, and the EU left it to each platform", why:"Singapore and the EU both dealt with the question by making law."},
-        {t:"Singapore made a new category, and the EU presumes the old one", ok:true, why:"The EU treats workers as employees if the platform controls them. Singapore didn’t call them employees."}
+        {t:"Singapore made a new category, and the EU presumes employment", ok:true, why:"The EU treats workers as employees if the platform controls them. Singapore didn’t call them employees."}
       ]
     },
     {
@@ -2764,7 +2764,7 @@ ICA.addUnit({
       id:"t7u4-q33",
       lesson:"t7u4-l6",
       level:2,
-      q:"A store keeps second-by-second records of each worker for a year, “in case they are useful.” Which of the five questions does this fail most clearly?",
+      q:"A store keeps second-by-second records of each worker for a year, “in case they are useful.” What is the clearest problem with this?",
       options:[
         {t:"Errors: the records must be wrong", why:"The records may be correct. The problem is how many there are and how long the store keeps them."},
         {t:"Voice: workers may never speak", why:"The example doesn’t say whether workers may speak."},
@@ -2788,10 +2788,10 @@ ICA.addUnit({
       id:"t7u4-q35",
       lesson:"t7u4-l6",
       level:3,
-      q:"What do the Amazon warehouse case and the Uber case have in common?",
+      q:"What do the European data cases about Amazon’s warehouse workers and Uber’s drivers have in common?",
       options:[
         {t:"Each was about limits on data or on automated decisions", ok:true, why:"The Amazon case was about keeping too much data. The Uber case was about blocking accounts without a person deciding."},
-        {t:"In each, all monitoring of workers was declared illegal", why:"The French court accepted that some measures can be lawful."},
+        {t:"In each, all monitoring of workers was declared illegal", why:"In the Amazon case, the French court accepted that some measures can be lawful."},
         {t:"In each, the company agreed with the fine at once", why:"Both companies appealed."},
         {t:"In each, the workers were accused of stealing data", why:"The cases were about how the companies used data about their workers."}
       ]

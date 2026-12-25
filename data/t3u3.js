@@ -131,7 +131,7 @@ ICA.addUnit({
       {t:"4", why:"“Paid ” with a space at the end looks the same as “Paid” on screen, but in an exact comparison it’s a different value."}]},
     {id:"t3u3-l1-x2", after:2, type:"match", q:"Match each symptom in Kenji’s club spreadsheet to its most likely cause.", pairs:[
       ["SUM of the Hours column is lower than it should be","Some hours are stored as text, like `4 hrs`","SUM skips text. A person reads `4 hrs` as a number, but for the spreadsheet it’s text."],
-      ["A name appears as `JosÃ©`","The file was opened with the wrong setting for letters","When you see Ã plus another character, the file was read with the wrong rule for turning stored data into letters. If Kenji opens it again with the right setting, every name is fixed at once (Lesson 5 shows how)."],
+      ["A name appears as `JosÃ©`","The file was opened with the wrong setting for letters","When you see Ã plus another character, the file was read with the wrong rule for turning stored data into letters. If Kenji opens it again with the right setting, every name is fixed at once."],
       ["A lookup for `Kerrow` shows #N/A, though `Kerrow` is clearly in the list","A hidden space at the end of one of the values","You can’t see the space, but it makes the two values different. TRIM removes it."],
       ["The club appears to have 212 members, but the treasurer knows it has about 190","Some people are listed more than once","If some people are listed more than once, the count is too high. Look for the same person on several rows."]]},
     {id:"t3u3-l1-x5", after:2, type:"spot", q:"Mei received this sign-up list. Tap the entries that need cleaning before she can count volunteers by town or total their hours.", ask:"needs cleaning", mono:true, parts:[
@@ -144,7 +144,7 @@ ICA.addUnit({
       {t:"A blank, `n/a` and `-` all meaning “no phone number”", b:0, why:"First Lucía makes sure that they all mean “not given”. Then she can follow a clear rule and record them one way (for example, as an empty cell)."},
       {t:"Two rows for “Ana Silva” with different email addresses", b:1, why:"This could be one person with two emails, or two different people. Lucía should check more fields before she merges the rows."}]},
     {id:"t3u3-l1-x4", after:4, type:"mcq", q:"A farm survey has a village column with the value `49` in one row. What is the best next step?", options:[
-      {t:"Look for evidence in other columns before changing it", ok:true, why:"Columns such as GPS position or interview date can show which village it was. The Data Carpentry lesson does this too: the row is among interviews from one village, so the correction is justified and can be recorded."},
+      {t:"Look for evidence in other columns before changing it", ok:true, why:"Columns such as GPS position or interview date can show which village it was. The Data Carpentry lesson has a case like this: a row among interviews from one village can be corrected, and the change recorded."},
       {t:"Change it to the most common village name in the column", why:"This is only a guess. The most common name doesn’t tell you anything about this row."},
       {t:"Delete the row", why:"The rest of the row may be perfectly good. If you delete it, you lose information and can bias the results."},
       {t:"Leave it and say nothing", why:"If nobody explains it, anyone who counts by village gets a fake village called 49. If you can’t fix it, at least flag it and note it in the log."}]},
@@ -1493,7 +1493,7 @@ ICA.addUnit({
      {t:"Copy the text facet", why:"A facet only shows you the data. It doesn’t record your changes."},
      {t:"Take a screenshot of the grid", why:"OpenRefine can’t repeat steps from a picture."}]},
    {id:"t3u3-q42", lesson:"t3u3-l10", level:2, q:"Which kind of change can’t be extracted from OpenRefine’s history and replayed?", options:[
-     {t:"An edit to a single cell", ok:true, why:"The manual says that edits to a single cell can’t be repeated this way. If you want to use a change again, make it with a transform or a facet edit."},
+     {t:"An edit to a single cell", ok:true, why:"OpenRefine’s manual says that edits to a single cell can’t be repeated this way. If you want to use a change again, make it with a transform or a facet edit."},
      {t:"A Trim leading and trailing whitespace transform", why:"OpenRefine records a transform together with its expression, so you can extract it."},
      {t:"A cluster merge", why:"OpenRefine records a merge as a mass edit, so you can extract it (though it covers only the values it saw)."},
      {t:"Removing duplicate rows", why:"OpenRefine records this operation, so you can extract it."}]},
@@ -1572,7 +1572,7 @@ ICA.addUnit({
      {t:"Every distinct town with its count", why:"A text facet would show this. A filter only reduces the rows you see."},
      {t:"Only the rows whose town does not contain the text `ellis`", why:"A filter shows the rows that match, not the others."},
      {t:"Nothing changes until she exports", why:"A filter changes the rows you see right away. It also affects what you export."}]},
-   {id:"t3u3-q58", lesson:"t3u3-l4", level:1, q:"The manual recommends working from the strictest clustering method to the loosest. Which method should you try first?", options:[
+   {id:"t3u3-q58", lesson:"t3u3-l4", level:1, q:"OpenRefine’s manual recommends working from the strictest clustering method to the loosest. Which method should you try first?", options:[
      {t:"Key collision with fingerprint", ok:true, why:"Fingerprint is the strictest method. It groups values only if they differ in capitals, spaces, punctuation, accents or word order."},
      {t:"Nearest neighbor with a large radius", why:"A large radius is a loose setting. It finds many groups, and some of them are wrong, so use it late, if at all."},
      {t:"PPM", why:"The manual says that PPM is a last resort."},

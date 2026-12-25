@@ -132,13 +132,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"w1u4-l1-x1", after:2, type:"mcq", q:"An email paragraph says: “The training day is on March 3 in Room 12. Please bring your laptop, your charger and a pen. Lunch is provided. Parking passes for next year are at the front desk. The day ends at 4 p.m.” Which sentence drifts?", options:[
+    {id:"w1u4-l1-x1", after:2, type:"mcq", q:"An email paragraph says: “The training day is on March 3 in Room 12. Please bring your laptop, your charger and a pen. Lunch is provided. Parking passes for next year are at the front desk. The day ends at 4 p.m.” Which sentence drifts off the topic?", options:[
       {t:"“Please bring your laptop, your charger and a pen.”", why:"People need to know what to bring to the training day, so this sentence belongs."},
       {t:"“Lunch is provided.”", why:"Lunch is part of the training day, so this sentence belongs in the same paragraph."},
       {t:"“Parking passes for next year are at the front desk.”", ok:true, why:"Parking passes for next year have nothing to do with the training day. They need their own paragraph or message."},
       {t:"“The day ends at 4 p.m.”", why:"The end time is a detail of the training day, so it belongs."}
     ]},
-    {id:"w1u4-l1-x2", after:3, type:"mcq", q:"A paragraph goes on to say that the new bus route stops outside the clinic, runs every 15 minutes and costs the same as before. Which topic sentence fits it best?", options:[
+    {id:"w1u4-l1-x2", after:3, type:"mcq", q:"After its first sentence, a paragraph says that the new bus route stops outside the clinic, runs every 15 minutes and costs the same as before. Which topic sentence fits it best?", options:[
       {t:"“Buses are an important part of life in our town.”", why:"This sentence is too wide. It doesn’t tell the reader what the paragraph will show."},
       {t:"“This paragraph is about Route 7.”", why:"This sentence announces a subject, but it doesn’t make a point."},
       {t:"“Route 7 costs the same as before.”", why:"The cost is only one detail. This sentence can’t cover the stop and the schedule as well."},
@@ -156,7 +156,7 @@ ICA.addUnit({
       ["“Twelve people did the course in May.”","Only one detail","This fact could support a point, but it isn’t the point itself."],
       ["“Staff who did the course made half as many billing errors.”","A clear point","This sentence says something specific, and the rest of the paragraph can support it."]
     ]},
-    {id:"w1u4-l1-x5", after:2, type:"spot", q:"This is a message to a choir. Tap the sentences that **drift** away from the paragraph’s job.", ask:"drift", parts:[
+    {id:"w1u4-l1-x5", after:2, type:"spot", q:"This is a message to a choir about a concert. Tap the sentences that **drift** away from that topic.", ask:"drift", parts:[
       {t:"The concert on Sunday starts at 4 p.m., so please arrive by 3:15 for a warm-up.", flag:false, why:"This sentence gives the main point, which is when the singers should arrive."},
       " ",
       {t:"Wear black clothes and bring your folder.", flag:false, why:"The singers need to know this to get ready for the concert."},
@@ -305,12 +305,12 @@ ICA.addUnit({
       {t:"Saturday, June 21", b:1, why:"The reader doesn’t know the date yet."},
       {t:"we", b:0, why:"The reader knows who’s writing, so “we” is clear from the situation."}
     ]},
-    {id:"w1u4-l2-x3", after:2, type:"match", q:"Match each short paragraph to its pattern.", pairs:[
+    {id:"w1u4-l2-x3", after:2, type:"match", q:"Match each short paragraph to the way its sentences link.", pairs:[
       ["“Heat the oil. When the oil is hot, add the onions. Once the onions are soft, add the rice.”","Chain","Each sentence ends with something new, and the next sentence starts with it: the hot oil, then the soft onions."],
       ["“The tablet is light. It has a long battery life. It also works with a pen.”","Same start","Each sentence starts with the tablet (“the tablet” or “it”), which the reader already knows."],
       ["“The tablet is light. Pens are sold separately. Ten hours is the battery life.”","Jumping","Each sentence starts with something new that isn’t linked to the sentence before."]
     ]},
-    {id:"w1u4-l2-x4", after:2, type:"order", q:"Put these sentences in order to make a smooth chain.", items:[
+    {id:"w1u4-l2-x4", after:2, type:"order", q:"Put these sentences in order, so that each one picks up where the one before ends.", items:[
       {t:"The sun warms the sea.", why:"This sentence starts the chain, and the sea is new here."},
       {t:"The warm sea gives off water vapor.", why:"This sentence starts with the sea, which we know from the sentence before. It ends with the water vapor."},
       {t:"The vapor rises and forms clouds.", why:"This sentence starts with the vapor and ends with the clouds."},
@@ -612,7 +612,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u4-l4-x1", after:0, type:"mcq", q:"Which statement about cohesion and coherence is accurate?", options:[
-      {t:"A text with many links between sentences always makes sense", why:"In the paragraph about bus routes, every sentence links to the next, and the text still has no point."},
+      {t:"A text with many links between sentences always makes sense", why:"Every sentence can link neatly to the next while the text as a whole still has no point."},
       {t:"Coherence means using as many transitions as you can in a text", why:"Transitions are one kind of cohesion. Coherence is the sense that the reader builds."},
       {t:"They are two words for the same thing", why:"The two are related, but they’re different. A text can have one without the other."},
       {t:"Cohesion is visible links; coherence is overall sense", ok:true, why:"You can see cohesion in the text. Coherence happens in the reader’s head."}
@@ -642,7 +642,7 @@ ICA.addUnit({
       {t:"Write “These two changes”", ok:true, why:"“These two changes” tells readers what angered people. If it was only one of the changes, name that one."},
       {t:"Add “However,” before “This”", why:"There’s no contrast here, and “This” would still be unclear."}
     ]},
-    {id:"w1u4-l4-x6", after:1, type:"mcq", q:"Ngozi writes instructions for a form. The Writing Lab’s Check marks “form” as repeated five times. What should she do?", options:[
+    {id:"w1u4-l4-x6", after:1, type:"mcq", q:"Ngozi writes instructions for a form. A writing tool marks “form” as repeated five times. What should she do?", options:[
       {t:"Replace some with “application,” “document” and “paperwork”", why:"This would be elegant variation. Readers might think there are several different papers."},
       {t:"Delete every second sentence that contains it", why:"Ngozi would delete information that readers need, not just the repeated word."},
       {t:"Replace them all with “it”", why:"With too many pronouns, readers don’t know what each “it” points to."},
@@ -792,7 +792,7 @@ ICA.addUnit({
       {t:"They scanned it", ok:true, why:"In the study, 79% of the test users always scanned a new page."},
       {t:"They printed it to read later", why:"The study didn’t report that people printed pages."}
     ]},
-    {id:"w1u4-l5-x4", after:2, type:"sort", q:"In an email, should each sentence **start a new paragraph** or **stay with the one before**?", buckets:["New paragraph","Stay together"], items:[
+    {id:"w1u4-l5-x4", after:2, type:"sort", q:"In an email, should each of these **start a new paragraph** or **stay with what comes before it**?", buckets:["New paragraph","Stay together"], items:[
       {t:"A move from the problem to your proposed solution", b:0, why:"The solution is a new job, so it needs a new paragraph."},
       {t:"An example of the point you just made", b:1, why:"An example should stay with the point it belongs to."},
       {t:"The reason for the request you just made", b:1, why:"If you split them, the reader loses the link between the request and the reason."},
@@ -1016,7 +1016,7 @@ ICA.addUnit({
      {t:"Leave it, because a request should come last", why:"In practical writing, the point usually goes first."},
      {t:"Put the request first, then the reasons", ok:true, why:"The manager sees the request at once and then reads the reasons."}
    ]},
-   {id:"w1u4-q04", lesson:"w1u4-l1", level:2, q:"Which job description shows that a paragraph probably needs splitting?", options:[
+   {id:"w1u4-q04", lesson:"w1u4-l1", level:2, q:"You sum up each paragraph’s job in a few words. Which summary shows that a paragraph probably needs splitting?", options:[
      {t:"“The new schedule: who works when”", why:"A schedule that shows who works when is one job."},
      {t:"“The trip: what to bring and when to arrive”", why:"What to bring and when to arrive are parts of one job: getting ready for the trip."},
      {t:"“The repairs, and also the summer party”", ok:true, why:"The repairs and the party have nothing to do with each other. When you need “and also” to join two topics, you need two paragraphs."},
@@ -1071,11 +1071,11 @@ ICA.addUnit({
      {t:"When it keeps the known thing first", ok:true, why:"Here’s an example: “The bridge was repaired. It was designed in 1931…”"},
      {t:"Only in the first sentence of a paragraph", why:"The passive can be useful anywhere in a paragraph, not only at the start."}
    ]},
-   {id:"w1u4-q13", lesson:"w1u4-l2", level:3, q:"A topic string reads: “The workshop · Three experts · Lunch · Certificates · Parking.” What does it suggest?", options:[
-     {t:"Most sentences start with something new", ok:true, why:"When the topic string jumps like this, the paragraph is usually bumpy."},
+   {id:"w1u4-q13", lesson:"w1u4-l2", level:3, q:"The sentences of a paragraph start like this: “The workshop”, “Three experts”, “Lunch”, “Certificates”, “Parking”. What does this suggest?", options:[
+     {t:"Most sentences start with something new", ok:true, why:"When the sentence openings jump like this, the paragraph is usually bumpy."},
      {t:"The paragraph is a smooth chain, one link after another", why:"In a chain, each sentence starts with something from the sentence before."},
-     {t:"The paragraph uses too many pronouns", why:"There isn’t a single pronoun in this string."},
-     {t:"The paragraph is too short", why:"A topic string shows how the sentences start, not how long the paragraph is."}
+     {t:"The paragraph uses too many pronouns", why:"There isn’t a single pronoun in these sentence openings."},
+     {t:"The paragraph is too short", why:"This list shows how the sentences start, not how long the paragraph is."}
    ]},
    {id:"w1u4-q14", lesson:"w1u4-l2", level:2, q:"Which sentence uses *this* plus a noun to sum up what came before?", options:[
      {t:"“This was a surprise to everyone.”", why:"“This” stands alone here, so we don’t know what it points to."},
@@ -1114,7 +1114,7 @@ ICA.addUnit({
      {t:"It is accepted, and it can show a clear change of direction", ok:true, why:"Writers have done it for centuries."},
      {t:"It is allowed only in fiction", why:"You can start with “but” in many kinds of writing, not only in fiction."}
    ]},
-   {id:"w1u4-q20", lesson:"w1u4-l3", level:2, q:"You remove “In addition” from a sentence, and the link is still clear. What does the delete test say?", options:[
+   {id:"w1u4-q20", lesson:"w1u4-l3", level:2, q:"You remove “In addition” from a sentence, and the link is still clear. What should you do?", options:[
      {t:"Put it back to be safe", why:"The link is clear without “In addition,” so the words add nothing."},
      {t:"Leave it out", ok:true, why:"If a transition adds nothing, the text is better without it."},
      {t:"Replace it with “Moreover”", why:"The sentence doesn’t need “In addition,” so it doesn’t need “Moreover” either."},
@@ -1151,13 +1151,13 @@ ICA.addUnit({
      {t:"Use “they” after the first mention", why:"In a long policy, “they” can point to the wrong group."},
      {t:"Use a different term in each section", why:"With a different term in each section, readers would be even more confused."}
    ]},
-   {id:"w1u4-q26", lesson:"w1u4-l4", level:2, q:"The Writing Lab marks “booking” as repeated four times in your paragraph about how to book a room. What should you do?", options:[
+   {id:"w1u4-q26", lesson:"w1u4-l4", level:2, q:"A writing tool marks “booking” as repeated four times in your paragraph about how to book a room. What should you do?", options:[
      {t:"Change three of them to reservation, slot and appointment", why:"This would be elegant variation, and it can confuse readers."},
      {t:"Delete the paragraph and start again", why:"The paragraph is fine. “Booking” is its key term, so it may be repeated."},
      {t:"Keep them, because booking is the key term", ok:true, why:"The mark is only a guess, and it’s good to repeat a key term."},
      {t:"Turn off the check", why:"The check helps you find words you’ve repeated by accident. You just have to judge each mark."}
    ]},
-   {id:"w1u4-q27", lesson:"w1u4-l4", level:3, q:"Instructions say: “Log in, then do the usual setup.” A new user is stuck. Which question about coherence does this fail?", options:[
+   {id:"w1u4-q27", lesson:"w1u4-l4", level:3, q:"Instructions say: “Log in, then do the usual setup.” A new user is stuck. Which question should the writer have asked?", options:[
      {t:"Does each paragraph have one job?", why:"The instructions do have one job. The problem is that something is missing."},
      {t:"Are the transitions correct?", why:"There’s only one transition, “then,” and it’s correct."},
      {t:"Is a step missing for a new reader?", ok:true, why:"A new user doesn’t know what “the usual setup” is."},

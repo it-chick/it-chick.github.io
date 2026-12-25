@@ -83,7 +83,7 @@ ICA.addUnit({
       ["Afghanistan","Taliban administration not recognized by most states","The Taliban have been in power in Afghanistan since August 2021."]
     ]},
     {id:"e4u26-l1-x2", type:"sort", q:"Each statement is part of the debate about India’s democracy. Is it mainly about **measurement**, or about **interpretation**?", buckets:["Measurement: how good is the indicator?","Interpretation: what do the trends mean?"], items:[
-      {t:"V-Dem’s scores rest on expert coders, and the EAC-PM paper calls such methods perception-based", b:0, why:"The statement is about how V-Dem’s data are produced."},
+      {t:"V-Dem’s scores rest on expert coders, and India’s EAC-PM advisers call such methods perception-based", b:0, why:"The statement is about how V-Dem’s data are produced."},
       {t:"Freedom House scored India 62 out of 100 in 2026, but critics question how its scores are weighted", b:0, why:"The critics are asking whether Freedom House’s scores are a reliable measure."},
       {t:"Jaffrelot argues India has become an “ethnic democracy”", b:1, why:"Jaffrelot is interpreting what the political changes in India add up to."},
       {t:"The BJP’s loss of its majority in 2024 shows elections remain competitive", b:1, why:"Everyone can see that the BJP lost its majority. The argument is about what that result means."},
@@ -482,7 +482,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u26-l4-x1", type:"order", q:"Put the Indo-Pacific’s strategic career in order.", items:[
+    {id:"e4u26-l4-x1", type:"order", q:"Put these moments in the rise of the term “Indo-Pacific” in order, earliest first.", items:[
       {t:"Gurpreet Khurana uses the term in an article on sea-lane security", why:"Khurana’s article came out in January 2007."},
       {t:"Abe speaks of the “Confluence of the Two Seas” in India’s parliament", why:"Abe gave this speech in August 2007."},
       {t:"Australia’s Defence White Paper adopts the Indo-Pacific", why:"Australia’s Defence White Paper came out in 2013."},
@@ -491,7 +491,7 @@ ICA.addUnit({
       {t:"ASEAN adopts its Outlook on the Indo-Pacific", why:"ASEAN adopted its Outlook in June 2019."},
       {t:"The EU publishes its Indo-Pacific strategy", why:"The EU published its strategy in September 2021."}
     ]},
-    {id:"e4u26-l4-x2", type:"match", q:"Match each version to its signature phrase.", pairs:[
+    {id:"e4u26-l4-x2", type:"match", q:"Match each version of the Indo-Pacific idea to its signature phrase.", pairs:[
       ["ASEAN Outlook (2019)","“Dialogue and cooperation instead of rivalry”","This phrase and ASEAN centrality are key elements of the Outlook."],
       ["India (Shangri-La, 2018)","Not “a strategy or a club of limited members”","India stresses that the region should be open to all."],
       ["Australia (2013)","A “stable Indo-Pacific”","Australia named this as one of its four key strategic interests."],
@@ -513,7 +513,7 @@ ICA.addUnit({
     {id:"e4u26-l4-x5", type:"spot", q:"An essay paragraph on the Indo-Pacific. Tap each sentence that is **inaccurate or not neutral**.", ask:"is inaccurate or not neutral", parts:[
       {t:"Abe’s 2007 speech in New Delhi spoke of a “Confluence of the Two Seas”.", flag:false, why:"Abe did use this phrase in his 2007 speech."},
       " ",
-      {t:"The Indo-Pacific is a natural region that every government defines the same way.", flag:true, why:"The chart in the lesson shows that governments draw very different maps of the region."},
+      {t:"The Indo-Pacific is a natural region that every government defines the same way.", flag:true, why:"Governments draw very different maps of the region, with different countries and oceans on them."},
       " ",
       {t:"China’s government prefers the term Asia-Pacific and has criticized Indo-Pacific strategies as aimed at containment.", flag:false, why:"The sentence is accurate, and it says that this is the view of China’s government."},
       " ",
@@ -523,7 +523,7 @@ ICA.addUnit({
     ]},
     {id:"e4u26-l4-x6", type:"mcq", q:"Kenji says: “Calling the region ‘Indo-Pacific’ is just geography.” Which reply best uses the idea of a strategic narrative?", options:[
       {t:"The label signals which partners and threats count", ok:true, why:"Names for regions are stories that shape how others see and act. This makes choosing a name a political act."},
-      {t:"He is right: names never matter", why:"In the lesson, governments argue over names because names matter to them."},
+      {t:"He is right: names never matter", why:"Governments argue over names because names matter to them."},
       {t:"Only China uses strategic narratives", why:"All governments use strategic narratives. The Indo-Pacific and the Blue Pacific are both examples."},
       {t:"Geography and politics have nothing to do with each other", why:"Mental maps connect geography and politics."}
     ]},
@@ -617,7 +617,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u26-l5-x1", type:"sort", q:"Regionalism (top-down, institutions) or regionalization (bottom-up, flows)?", buckets:["Regionalism","Regionalization"], items:[
+    {id:"e4u26-l5-x1", type:"sort", q:"Is each an example of regionalism (top-down, built by institutions) or regionalization (bottom-up, built by flows)?", buckets:["Regionalism","Regionalization"], items:[
       {t:"Governments sign the BIMSTEC Charter", b:0, why:"Governments are building an institution, so this is regionalism."},
       {t:"Electronics firms spread production across five Asian countries", b:1, why:"The firms spread their production for business reasons. The ties between the countries come from the market."},
       {t:"Students from Nepal and Bangladesh move to study in other Asian countries", b:1, why:"Students are moving across borders without a plan made by governments."},
@@ -654,7 +654,7 @@ ICA.addUnit({
       {t:"It means any state can join any regional body", why:"Regional bodies still have membership rules. The term is about how trade is treated."},
       {t:"It was invented by SAARC", why:"The idea is linked to the Pacific Economic Cooperation Council and APEC."}
     ]},
-    {id:"e4u26-l5-x6", type:"sort", q:"Which kind of explanation for “no NATO in Asia” is each argument?", buckets:["Identity (constructivist)","Power (realist)"], items:[
+    {id:"e4u26-l5-x6", type:"sort", q:"Each argument tries to explain why Asia has no alliance like NATO. Which kind of explanation is it?", buckets:["Identity (constructivist)","Power (realist)"], items:[
       {t:"US officials saw Western Europeans, but not Asian partners, as part of their own community", b:0, why:"Hemmer and Katzenstein made this argument about collective identity."},
       {t:"The United States was so much stronger than its Asian allies that it preferred bilateral deals it could control", b:1, why:"The argument is about how power is distributed between the US and its allies."},
       {t:"Asian partners feared being dragged into each other’s wars, while Washington feared allies dragging it in", b:1, why:"This argument is about interests and the fear of being pulled into an ally’s war, which is called entrapment. It belongs to the realist side."},
@@ -1408,7 +1408,7 @@ ICA.addUnit({
      {t:"Ayesha Jalal, *The Sole Spokesman* (1985)", why:"Jalal’s book is about Jinnah and the demand for Pakistan."}]},
    {id:"e4u26-q36", lesson:"e4u26-l4", level:2, q:"In 2018 India’s prime minister said India does not see the Indo-Pacific as…", options:[
      {t:"“a strategy or as a club of limited members”", ok:true, why:"India stresses inclusiveness and its own freedom of action."},
-     {t:"a region at all", why:"India uses the term itself and launched the IPOI in 2019."},
+     {t:"a region at all", why:"India uses the term itself and launched the Indo-Pacific Oceans Initiative in 2019."},
      {t:"important for trade", why:"India stresses trade and connectivity in the region."},
      {t:"a region that stretches into the Indian Ocean", why:"The Indian Ocean is at the center of India’s view."}]},
    /* ---- Lesson 5 ---- */
@@ -1437,11 +1437,11 @@ ICA.addUnit({
      {t:"Adopting European institutions everywhere in Asia", why:"Chen argues the opposite."},
      {t:"Studying only one Asian country at a time", why:"Chen wants people to compare Asian societies with each other."},
      {t:"Ending area studies", why:"Chen wants to change how people study Asia. He doesn’t want to end it."}]},
-   {id:"e4u26-q42", lesson:"e4u26-l5", level:3, q:"Kenji’s puzzle: “Why did ASEAN keep meeting through crises while SAARC stalled?” Which plan follows this lesson’s method best?", options:[
+   {id:"e4u26-q42", lesson:"e4u26-l5", level:3, q:"Kenji’s puzzle: “Why did ASEAN keep meeting through crises while SAARC stalled?” Which research plan is best?", options:[
      {t:"Define, choose indicators, test rival explanations, answer counter-arguments", ok:true, why:"Kenji has his puzzle. Next, he defines both bodies and the dates, and chooses indicators such as summits, trade and agreements. Then he tests explanations based on power, design and norms, and answers the best counter-argument."},
      {t:"Describe ASEAN’s history in detail and stop", why:"A description of ASEAN alone doesn’t compare the two bodies."},
      {t:"Assume ASEAN is better because it is older", why:"This is an assumption, and it doesn’t explain anything."},
-     {t:"Use the EU as the standard of success and grade both ASEAN and SAARC against it", why:"The lesson warns against using Europe as the yardstick for other regions."}]},
+     {t:"Use the EU as the standard of success and grade both ASEAN and SAARC against it", why:"Using Europe as the yardstick for other regions is a common mistake."}]},
    {id:"e4u26-q43", lesson:"e4u26-l5", level:3, q:"Hemmer and Katzenstein (2002) explain why there is no NATO in Asia mainly by…", options:[
      {t:"US policymakers’ shared identity with Europe, not Asia", ok:true, why:"US policymakers felt that they shared an identity with Western Europeans but not with Asian partners. This is a constructivist argument based on identity."},
      {t:"Asia’s lack of any serious security threats after 1945", why:"The Cold War brought wars to Asia, in Korea and Vietnam."},

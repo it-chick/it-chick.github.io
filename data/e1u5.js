@@ -100,7 +100,7 @@ ICA.addUnit({
       ["[論文]{ろんぶん}","A research paper","論文 is a research paper. A student’s graduation thesis is called a 卒業論文."],
       ["レポート","A written report for a course assignment","In Japanese universities, レポート usually means a written assignment for a course."],
       ["ゼミ","A small seminar class led by one teacher","ゼミ (from German “Seminar”) is a small class based on discussion. Students often take one in their later years."],
-      ["[発表]{はっぴょう}","A presentation","発表 is a presentation, for example in a ゼミ or at a conference. You’ll learn more about it in Unit 8."],
+      ["[発表]{はっぴょう}","A presentation","発表 is a presentation, for example in a ゼミ or at a conference."],
       ["[講義]{こうぎ}","A lecture","講義 is a lecture, where a teacher speaks to a class."]
     ]},
     {id:"e1u5-l1-x4", type:"mcq", q:"Which statement about academic Japanese is accurate?", options:[
@@ -231,7 +231,7 @@ ICA.addUnit({
     ]},
     {id:"e1u5-l2-x2", type:"mcq", q:"Convert 「この方法は[有効]{ゆうこう}ではありません。」 (“This method is not effective.”) to the である style of a report.", options:[
       {t:"この方法は有効ではない。", ok:true, why:"有効 is a な-adjective, so its plain negative ends in ではない."},
-      {t:"この方法は有効じゃない。", why:"じゃない is the spoken contraction of ではない. It’s plain, but it’s 話し言葉 (Lesson 3)."},
+      {t:"この方法は有効じゃない。", why:"じゃない is the spoken contraction of ではない. It’s plain, but it’s 話し言葉 (spoken language)."},
       {t:"この方法は有効ではないである。", why:"ではない is already a complete plain ending. If you add である, the sentence has two endings."},
       {t:"この方法は有効ではありませんである。", why:"ありません is polite, and you can’t add である to a polite form. Replace ではありません with ではない."}
     ]},
@@ -266,7 +266,7 @@ ICA.addUnit({
     {id:"e1u5-l2-x6", type:"mcq", q:"Toby, a master’s student in Japanese linguistics, has an assignment sheet that asks for a 2,000-字 report but says nothing about style. What is the best plan?", options:[
       {t:"Write in the である style, the usual default for reports, and ask the teacher if he is unsure.", ok:true, why:"Reports are normally written in the である style, and the teacher has the final say if Toby is unsure."},
       {t:"Write in です・ます, because it is more polite to the teacher who will read it.", why:"A report doesn’t speak to the teacher personally, so Toby doesn’t need to be polite in it. です・ます is only right if the teacher asks for it."},
-      {t:"Use です・ます for his opinions and である for facts, to show the difference.", why:"Mixing styles is an error. Toby can show what’s fact and what’s opinion with his word choice and endings (Lesson 5), and keep one style."},
+      {t:"Use です・ます for his opinions and である for facts, to show the difference.", why:"Mixing styles is an error. Toby can show what’s fact and what’s opinion with his word choice and endings, and keep one style."},
       {t:"Write in casual spoken Japanese, because reports are just homework.", why:"Reports are formal written texts, so casual speech (～だよね, ～じゃん) doesn’t fit, even in homework."}
     ]}
    ],
@@ -1012,7 +1012,7 @@ ICA.addUnit({
      {t:"Japanese for study and research: the same grammar, a different register", ok:true, why:"Academic Japanese is the Japanese of university study and research. The grammar is the same as in everyday Japanese, but the style is written, the words are precise and the endings are careful."},
      {t:"A separate kind of Japanese with its own grammar rules and words", why:"Academic Japanese uses the grammar that you already know. Only the register changes."},
      {t:"Japanese written only in kanji, without hiragana", why:"Academic texts have plenty of hiragana. They just use more 漢語 than conversation does."},
-     {t:"The polite keigo used when speaking to professors and university staff", why:"Keigo is part of university life (Unit 8), but academic Japanese is much broader. It includes reading, writing and speaking for your studies."}]},
+     {t:"The polite keigo used when speaking to professors and university staff", why:"Keigo is part of university life, but academic Japanese is much broader. It includes reading, writing and speaking for your studies."}]},
    {id:"e1u5-q02", lesson:"e1u5-l1", level:2, q:"Which sentence would fit best in a report written in the である style?", options:[
      {t:"調査の結果、朝食を食べない学生が多いことが明らかになった。", ok:true, why:"The sentence has written words (調査, 結果, 朝食), all its particles and a plain written ending."},
      {t:"アンケートしてみたら、朝ごはん食べない学生がすごく多かったんです。", why:"This sounds like conversation, because it has してみたら, すごく and the chatty んです, and を is missing."},
@@ -1047,7 +1047,7 @@ ICA.addUnit({
      {t:"Sentence style, choice of words, and sentence endings", ok:true, why:"You write である instead of です・ます, choose written words and 漢語, and use careful endings such as ～と考えられる."},
      {t:"Grammar, script and pronunciation", why:"The grammar and the scripts are the same as in everyday Japanese."},
      {t:"Keigo, katakana and furigana", why:"Keigo matters when you speak to teachers, but the three layers of academic writing are style, words and endings."},
-     {t:"Sentence length, font and paper size", why:"Formatting matters (Unit 7), but it doesn’t make the language academic."}]},
+     {t:"Sentence length, font and paper size", why:"Formatting matters, but it doesn’t make the language academic."}]},
    {id:"e1u5-q09", lesson:"e1u5-l1", level:3, q:"Kenji’s draft report uses polite です・ます throughout, with words such as しかし and 調査. His teacher asks for the usual report style. What should he change first?", options:[
      {t:"The sentence style: convert the endings from です・ます to である.", ok:true, why:"Kenji’s words are already in written style. Only the sentence style doesn’t match a report."},
      {t:"Replace しかし with でも so that the report sounds more natural and friendly.", why:"でも is spoken, so しかし is the right choice in a report."},
@@ -1082,7 +1082,7 @@ ICA.addUnit({
    {id:"e1u5-q15", lesson:"e1u5-l2", level:2, q:"Leila’s である report quotes a survey answer: 「授業が多くて、アルバイトの時間がありません」と答えた。 Is the です・ます inside the quotation a style error?", options:[
      {t:"No. A direct quotation keeps the original words.", ok:true, why:"Only Leila’s own sentences must stay in one style, and her own ending, 答えた, is plain."},
      {t:"Yes. She must change ありません to ない inside the quotation.", why:"If Leila changes a direct quotation, she misrepresents what the person said."},
-     {t:"Yes. Quotations are not allowed in reports.", why:"You can use quotations in reports, with 「」 and a source (Unit 7)."},
+     {t:"Yes. Quotations are not allowed in reports.", why:"You can use quotations in reports, with 「」 and a source."},
      {t:"No, because です・ます is always allowed in reports.", why:"です・ます isn’t always allowed. It’s only fine here because it’s inside a quotation."}]},
    {id:"e1u5-q16", lesson:"e1u5-l2", level:1, q:"Which text is normally written in です・ます style?", options:[
      {t:"An email to a teacher asking for an appointment", ok:true, why:"An email like this speaks to a particular person, so it uses です・ます (with keigo)."},

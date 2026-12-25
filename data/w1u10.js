@@ -131,7 +131,7 @@ ICA.addUnit({
       {t:"On a three-hour walk with no signal, the map showed my position the whole time.", b:2, why:"Zara tells us what happened on a real walk, and it shows that her reason is true."},
       {t:"It marks every route by difficulty.", b:1, why:"Zara gives a second reason here, because beginners can choose an easy route."},
       {t:"Of the 40 routes near my town, 15 are marked “easy,” with the distance and the climb.", b:2, why:"Readers can check these numbers in the app."}]},
-    {id:"w1u10-l1-x3", after:3, type:"mcq", q:"Why did Mehmet cut “A lot of buildings have bike racks now”?", options:[
+    {id:"w1u10-l1-x3", after:3, type:"mcq", q:"Mehmet asks a committee of neighbors for bike racks in their building, because of safety and cost. Why should he cut “A lot of buildings have bike racks now”?", options:[
       {t:"It made the letter too formal", why:"The sentence is quite informal. Mehmet’s problem is what it says."},
       {t:"Other buildings aren’t a reason for this one, and it can’t be checked", ok:true, why:"The sentence is vague and tells the committee nothing about safety or cost in this building. Mehmet’s two real reasons do."},
       {t:"It is rude to mention other buildings in a letter to a committee of neighbors", why:"It isn’t rude to mention other buildings. The sentence is just weak."},
@@ -756,7 +756,7 @@ ICA.addUnit({
       {t:"You can stop these emails at any time with one click.", b:0, why:"Readers can easily say no."},
       {t:"A donation form with “Give monthly” already checked", b:1, why:"Someone who wants to give once may end up giving every month, without really choosing it."},
       {t:"A local business has promised to match gifts up to $500 until May 1.", b:0, why:"If the business really promised this, the line is honest. It also gives the limit and the end date."}]},
-    {id:"w1u10-l5-x7", after:7, type:"mcq", q:"A club’s appeal ends: “If you can’t spare $10 for these children, what does that say about you?” Every fact in the appeal is true. Which honesty check does this line fail?", options:[
+    {id:"w1u10-l5-x7", after:7, type:"mcq", q:"A club’s appeal ends: “If you can’t spare $10 for these children, what does that say about you?” Every fact is true. An honest appeal should be true, open, free and complete enough. Which of these does this line fail?", options:[
       {t:"True", why:"The facts are true. The problem is how the line pushes readers."},
       {t:"Open", why:"We know who sent the appeal, and nobody hides what they gain."},
       {t:"Free", ok:true, why:"Readers should be able to say no easily. This line makes them feel guilty and ashamed if they do."},
@@ -1050,7 +1050,7 @@ ICA.addUnit({
       {t:"Because it is from too long ago", why:"The prize may be old, but that isn’t the main reason."},
       {t:"Because it matches none of the job’s needs", ok:true, why:"Lina really won the prize, but the letter is short. She needs the space for evidence that matches the job."},
       {t:"Because it might not be true", why:"The prize is real. Lina should leave it out for a different reason."}]},
-    {id:"w1u10-q29", lesson:"w1u10-l5", level:2, q:"In the study about Rokia described in this lesson, which letter raised the most?", options:[
+    {id:"w1u10-q29", lesson:"w1u10-l5", level:2, q:"In a well-known study, people got a letter about one hungry girl, Rokia, a letter with statistics, or both. Which letter raised the most money?", options:[
       {t:"The statistics alone", why:"The statistics alone raised the least."},
       {t:"Rokia’s story alone", ok:true, why:"People were moved more by one girl with a name than by numbers. It didn’t help to add the numbers to her story."},
       {t:"Rokia’s story with the statistics", why:"People gave less when the statistics were added than when they read only the story."},

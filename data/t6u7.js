@@ -1217,12 +1217,12 @@ ICA.addUnit({
           id:"t6u7-l3-x1",
           after:0,
           type:"mcq",
-          q:"Why did Trey Harris send his own test messages?",
+          q:"Trey Harris ran a university’s email system. A department said its email couldn’t travel more than 500 miles. Why did Harris send his own test messages?",
           options:[
             {t:"A repeated test gave him facts that he could compare", ok:true, why:"He repeated the same test and could compare where it worked and where it failed."},
             {t:"He wanted to prove to the department that it was wrong", why:"His tests showed that the department was right."},
             {t:"The department had refused to show him its own results", why:"The department had already brought him a map and clear results."},
-            {t:"He needed to fill the time until the consultant came back", why:"He wasn’t passing the time. His tests were the first real step toward the cause."}
+            {t:"He needed to fill the time until a consultant came", why:"He wasn’t passing the time. His tests were the first real step toward the cause."}
           ]
         },
         {
@@ -1584,7 +1584,7 @@ ICA.addUnit({
           id:"t6u7-l4-x1",
           after:0,
           type:"mcq",
-          q:"Why did so few people understand “Your chest X-ray was impressive”?",
+          q:"A doctor says, “Your chest X-ray was impressive,” and means bad news. In a study, few people understood this. Why?",
           options:[
             {t:"The word is long and rare, so most people had never seen it", why:"“Impressive” is a common word that most people know, and that caused the trouble."},
             {
@@ -2359,7 +2359,7 @@ ICA.addUnit({
           id:"t6u7-l6-x1",
           after:0,
           type:"mcq",
-          q:"What was wrong in the Yakima hospital case, according to the US health office?",
+          q:"A US health office investigated Yakima hospital over how patients’ records had been opened. What was wrong?",
           options:[
             {
               t:"Attackers from outside had copied the hospital’s records",
@@ -2384,7 +2384,7 @@ ICA.addUnit({
           id:"t6u7-l6-x2",
           after:1,
           type:"sort",
-          q:"Does the support worker have a work reason to open it?",
+          q:"Does the support worker have a work reason to open it or look?",
           buckets:["Yes, the task needs it", "No"],
           items:[
             {
@@ -2816,7 +2816,7 @@ ICA.addUnit({
           id:"t6u7-l7-x1",
           after:1,
           type:"mcq",
-          q:"How can a job have fewer places in ten years and still have openings every year?",
+          q:"A US forecast says a kind of job will have fewer places in ten years, but openings every year. How can both be true?",
           options:[
             {
               t:"The forecast must contain a mistake in one of the two numbers",
@@ -2903,7 +2903,7 @@ ICA.addUnit({
           id:"t6u7-l7-x6",
           after:9,
           type:"order",
-          q:"Three tickets arrive together at 1:00 p.m., with one support worker. Choose the order.",
+          q:"Three tickets arrive together at 1:00 p.m., and there’s one support worker. Put them in the order to handle them.",
           items:[
             {
               t:"“I gave my sign-in code to someone on the phone.”",
@@ -3180,7 +3180,7 @@ ICA.addUnit({
       id:"t6u7-q12",
       lesson:"t6u7-l2",
       level:3,
-      q:"In the 2008 study, developers valued steps to reproduce most, and about half of the people who write reports said steps are hard to give. Which change to a report form fits these results best?",
+      q:"A 2008 study found developers valued steps to reproduce a fault most, but about half of the people who write reports found steps hard to give. Which change to a report form fits this best?",
       options:[
         {t:"Remove the box for steps, since people find it difficult", why:"The form would lose the information that developers find most useful."},
         {t:"Reject every report that has no complete list of steps", why:"Many people find steps hard to give, so many real problems would never be reported."},
@@ -3189,7 +3189,7 @@ ICA.addUnit({
           ok:true,
           why:"The form still asks for the steps, and the prompts make them easier to write."
         },
-        {t:"Ask for three screenshots in place of the steps", why:"Far fewer developers put screenshots in their top three, so you’d lose something more useful."}
+        {t:"Ask for three screenshots in place of the steps", why:"Far fewer developers put screenshots among the three most useful things, so you’d lose something more useful."}
       ]
     },
     {

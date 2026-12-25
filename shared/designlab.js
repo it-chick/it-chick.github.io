@@ -138,18 +138,18 @@ DL.contrast = contrast; DL.nearestPass = nearestPass; DL.simulate = simHex; DL.k
    Poster studio opens, and each file downloads only when something uses it.
    ===================================================================== */
 var FONTS = [
-  {id:"ebgaramond", name:"EB Garamond", cls:"Old-style serif", kind:"serif", w:[400, 800], files:[["ebgaramond-var.woff2", "400 800"], ["ebgaramond-italic-var.woff2", "400 800", "italic"]], fb:"Georgia, serif", about:"Based on type cut by Claude Garamont in the 1500s. The thick and thin strokes differ only a little, and the curves lean as if drawn with a broad pen. Warm and bookish."},
+  {id:"ebgaramond", name:"EB Garamond", cls:"Old-style serif", kind:"serif", w:[400, 800], files:[["ebgaramond-var.woff2", "400 800"], ["ebgaramond-italic-var.woff2", "400 800", "italic"]], fb:"Georgia, serif", about:"Based on letters made by Claude Garamont in the 1500s. The thick and thin strokes differ only a little, and the curves lean as if drawn with a broad pen. Warm and bookish."},
   {id:"baskervville", name:"Baskervville", cls:"Transitional serif", kind:"serif", w:[400, 700], files:[["baskervville-var.woff2", "400 700"], ["baskervville-italic-var.woff2", "400 700", "italic"]], fb:"Georgia, serif", about:"A revival of John Baskerville’s type from the 1700s: more upright curves and sharper thick–thin contrast than old-style faces."},
   {id:"bodoni", name:"Bodoni Moda", cls:"Modern (high-contrast) serif", kind:"serif", w:[400, 900], files:[["bodonimoda-var.woff2", "400 900"], ["bodonimoda-italic-var.woff2", "400 900", "italic"]], fb:"Didot, Georgia, serif", about:"Very thin hairlines next to heavy strokes, the look of the late 1700s when pointed steel pens replaced quills. Best at large sizes, for headings."},
   {id:"zillaslab", name:"Zilla Slab", cls:"Slab serif", kind:"serif", w:[400, 700], step:300, files:[["zillaslab-400.woff2", "400"], ["zillaslab-700.woff2", "700"], ["zillaslab-400-italic.woff2", "400", "italic"], ["zillaslab-700-italic.woff2", "700", "italic"]], fb:"Rockwell, serif", about:"Thick, block-shaped serifs. Sturdy and friendly. Made for Mozilla."},
   {id:"jost", name:"Jost", cls:"Geometric sans", kind:"sans", w:[300, 900], files:[["jost-var.woff2", "300 900"], ["jost-italic-var.woff2", "300 900", "italic"]], fb:"Futura, sans-serif", about:"Built from circles, triangles and straight lines, in the spirit of 1920s geometric type like Futura."},
-  {id:"opensans", name:"Open Sans", cls:"Humanist sans", kind:"sans", w:[300, 800], files:[["opensans-var.woff2", "300 800"], ["opensans-italic-var.woff2", "300 800", "italic"]], fb:"system-ui, sans-serif", about:"Shapes that remember the pen: open curves and slightly varied strokes. Calm and easy to read for long stretches."},
-  {id:"inter", name:"Inter", cls:"Grotesque sans", kind:"sans", w:[300, 900], files:[["inter-var.woff2", "300 900"], ["inter-italic-var.woff2", "300 900", "italic"]], fb:"Helvetica, Arial, sans-serif", about:"Plain, even shapes in the tradition of grotesques like Helvetica, tuned for screens. Neutral: it lets the words speak."},
+  {id:"opensans", name:"Open Sans", cls:"Humanist sans", kind:"sans", w:[300, 800], files:[["opensans-var.woff2", "300 800"], ["opensans-italic-var.woff2", "300 800", "italic"]], fb:"system-ui, sans-serif", about:"Shapes that still look a bit like pen writing: open curves and slightly varied strokes. Calm and easy to read for long stretches."},
+  {id:"inter", name:"Inter", cls:"Grotesque sans", kind:"sans", w:[300, 900], files:[["inter-var.woff2", "300 900"], ["inter-italic-var.woff2", "300 900", "italic"]], fb:"Helvetica, Arial, sans-serif", about:"Plain, even shapes in the tradition of grotesques like Helvetica, tuned for screens. Neutral: it doesn’t pull attention away from the words."},
   {id:"atkinson", name:"Atkinson Hyperlegible", cls:"Sans for legibility", kind:"sans", w:[400, 700], step:300, files:[["atkinson-400.woff2", "400"], ["atkinson-700.woff2", "700"], ["atkinson-400-italic.woff2", "400", "italic"], ["atkinson-700-italic.woff2", "700", "italic"]], fb:"system-ui, sans-serif", about:"Designed by the Braille Institute for readers with low vision: letters that are easy to confuse, like l, I and 1, look clearly different."},
   {id:"redhatmono", name:"Red Hat Mono", cls:"Monospace", kind:"mono", w:[400, 700], files:[["redhatmono-var.woff2", "400 700"], ["redhatmono-italic-var.woff2", "400 700", "italic"]], fb:"ui-monospace, monospace", about:"Every character is the same width, like a typewriter. Good for code and for numbers that must line up."},
   {id:"pacifico", name:"Pacifico", cls:"Script", kind:"script", w:[400, 400], files:[["pacifico-400.woff2", "400"]], fb:"cursive", about:"Looks like brush lettering, with joined letters. Charming for a few words; tiring in a paragraph."},
   {id:"bebas", name:"Bebas Neue", cls:"Display", kind:"display", w:[400, 400], files:[["bebasneue-400.woff2", "400"]], fb:"Impact, sans-serif", about:"Tall, narrow capitals only. Made for big headlines and posters, not for reading text."},
-  {id:"comic", name:"Comic Relief", cls:"Casual", kind:"casual", w:[400, 700], step:300, files:[["comicrelief-400.woff2", "400"], ["comicrelief-700.woff2", "700"]], fb:"cursive", about:"A free stand-in for Comic Sans. A good way to see how much personality a typeface carries, for better or worse."},
+  {id:"comic", name:"Comic Relief", cls:"Casual", kind:"casual", w:[400, 700], step:300, files:[["comicrelief-400.woff2", "400"], ["comicrelief-700.woff2", "700"]], fb:"cursive", about:"A free stand-in for Comic Sans. A good way to see how much personality a typeface has, for better or worse."},
   {id:"notojp", name:"Noto Sans JP", cls:"Japanese sans", kind:"sans", script:"ja", w:[400, 700], step:300, files:[["notosansjp-400.woff2", "400"], ["notosansjp-700.woff2", "700"]], fb:"sans-serif", about:"Japanese kana and kanji with matching Latin letters. Part of Noto, a family that aims to cover every writing system."},
   {id:"notoarabic", name:"Noto Naskh Arabic", cls:"Arabic (Naskh)", kind:"serif", script:"ar", w:[400, 700], step:300, files:[["notonaskharabic-400.woff2", "400"], ["notonaskharabic-700.woff2", "700"]], fb:"serif", about:"Naskh is the most common style for printed Arabic. Arabic is written right to left, and letters change shape depending on their neighbors."},
   {id:"notodeva", name:"Noto Sans Devanagari", cls:"Devanagari sans", kind:"sans", script:"hi", w:[400, 700], step:300, files:[["notosansdevanagari-400.woff2", "400"], ["notosansdevanagari-700.woff2", "700"]], fb:"sans-serif", about:"Devanagari is used for Hindi, Marathi, Nepali and other languages. Most letters hang from a line across the top, the headline."}
@@ -727,7 +727,7 @@ function showCompare(){
     }
     var kind = cmpKind(w);
     if (!cmpShown()){
-      box.innerHTML = '<h2>Before and after</h2><p class="small muted" id="dl-cmphid">' + esc(Name) + ' is saved on this device (' + kind + ', ' + esc(when(w.ts)) + '). It stays hidden, so it doesn’t steer today’s work. Show it when you’re ready to compare.</p>' +
+      box.innerHTML = '<h2>Before and after</h2><p class="small muted" id="dl-cmphid">' + esc(Name) + ' is saved on this device (' + kind + ', ' + esc(when(w.ts)) + '). It stays hidden, so it doesn’t influence today’s work. Show it when you’re ready to compare.</p>' +
         '<div class="row"><button type="button" class="btn small" id="dl-cmpshow">Show my earlier version</button></div>';
       $("dl-cmpshow").onclick = function(){ var t = lst().tasks[TASK.id] = lst().tasks[TASK.id] || {}; t.cmpShown = 1; ICA.save(true); showCompare(); };
       return;
@@ -836,7 +836,7 @@ var MODES = [
   ["analogous", "Analogous", "Neighbors on the wheel: calm and natural, like a sunset or a forest. Add a dark or light color for contrast."],
   ["triadic", "Triadic", "Three colors evenly spaced around the wheel: lively and balanced. Let one lead and the others support."],
   ["split", "Split", "One color plus the two neighbors of its opposite: contrast that is gentler than complementary."],
-  ["tetradic", "Tetradic", "Two pairs of opposites (a rectangle on the wheel): rich, but hard to balance. Keep one color in charge."],
+  ["tetradic", "Tetradic", "Two pairs of opposites (a rectangle on the wheel): rich, but hard to balance. Let one color be the main one."],
   ["mono", "Monochrome", "One hue in different lightness and strength: tidy and elegant, but check that the contrast is enough."]
 ];
 var SIMS = [["none", "Typical vision", ""], ["protan", "Protanopia", "No working red-sensitive cones: reds look dark and close to green."], ["deutan", "Deuteranopia", "No working green-sensitive cones: the most common type of red–green color blindness."], ["tritan", "Tritanopia", "No working blue-sensitive cones (rare): blue and green, and yellow and pink, get confused."], ["achroma", "Achromatopsia", "No color vision at all (very rare): only lightness is left. A good test of value contrast."]];
@@ -1209,10 +1209,10 @@ var SAMPLES = {
 var PAIRNOTE = {
   "ebgaramond|ebgaramond":["good", "One family for both. EB Garamond has weights from 400 to 800 and a true italic, so headings can stand out by size and weight alone. Warm, bookish and very safe."],
   "baskervville|baskervville":["good", "One family for both. Baskervville’s crisp thick–thin contrast looks sharp in large headings. It has only 400–700 (with a true italic), so make headings clearly bigger."],
-  "bodoni|bodoni":["care", "Bodoni Moda headings look elegant, but at body sizes its hairlines get so thin that paragraphs sparkle and tire the eye. Keep it for headings and choose a calmer face for the body."],
-  "zillaslab|zillaslab":["good", "One family for both: sturdy, friendly, and its slab serifs hold up well at small sizes. There are only two weights (400 and 700), so make headings much bigger than the text."],
+  "bodoni|bodoni":["care", "Bodoni Moda headings look elegant, but at body sizes its hairlines get so thin that paragraphs seem to flicker and tire the eyes. Keep it for headings and choose a calmer face for the body."],
+  "zillaslab|zillaslab":["good", "One family for both: sturdy, friendly, and its slab serifs stay clear at small sizes. There are only two weights (400 and 700), so make headings much bigger than the text."],
   "jost|jost":["good", "One family for both: clean and modern, with weights from 300 to 900 for hierarchy. Its round geometric letters are less easy to read in long paragraphs than a humanist sans, so it suits short texts best."],
-  "opensans|opensans":["good", "One family for both: calm and easy to read, with weights up to 800 for headings. Safe, though plain: the page gets no contrast of character."],
+  "opensans|opensans":["good", "One family for both: calm and easy to read, with weights up to 800 for headings. Safe, though plain: headings and text look alike in style."],
   "inter|inter":["good", "One family for both: a neutral, screen-friendly look with weights from 300 to 900. Make headings bold and a little tighter in tracking."],
   "atkinson|atkinson":["good", "One family for both puts legibility first, which helps readers with low vision. Only 400 and 700, so build the hierarchy mostly from size."],
   "redhatmono|redhatmono":["care", "All monospace looks like code or a typewritten note. Fine for a technical page or a few lines; long paragraphs read slowly, because every letter takes the same width."],
@@ -1222,7 +1222,7 @@ var PAIRNOTE = {
 
   "baskervville|ebgaramond":["clash", "EB Garamond and Baskervville are two classic book serifs with similar shapes. Side by side they look like a font mix-up, not a choice. Use one of them for both, or pair one with a sans."],
   "bodoni|ebgaramond":["care", "Both are serifs, but their contrast differs a lot: Bodoni Moda’s hairlines against Garamond’s soft pen strokes. With Bodoni large for headings and Garamond for the text, it gives an elegant, old-fashioned editorial look. Never the other way round."],
-  "ebgaramond|zillaslab":["care", "Slab serifs and old-style serifs differ clearly, but the moods pull apart: Zilla Slab is sturdy and modern, Garamond delicate and historic. It suits a friendly bookstore or café look if the heading is clearly bigger."],
+  "ebgaramond|zillaslab":["care", "Slab serifs and old-style serifs differ clearly, but the moods are very different: Zilla Slab is sturdy and modern, Garamond delicate and historic. It suits a friendly bookstore or café look if the heading is clearly bigger."],
   "ebgaramond|jost":["good", "A geometric sans with an old-style serif is a classic modern contrast, like Futura with Garamond. Jost’s circles and Garamond’s pen strokes differ clearly, and both are calm."],
   "ebgaramond|opensans":["good", "Open Sans and EB Garamond both have shapes that come from the pen, so they feel related while looking clearly different. A safe, friendly pair."],
   "ebgaramond|inter":["good", "A plain, neutral sans with a warm old-style serif: quiet contrast. Inter stays out of the way, so Garamond’s character shows."],
@@ -1230,7 +1230,7 @@ var PAIRNOTE = {
   "ebgaramond|redhatmono":["care", "A typewriter-like mono with a book serif gives a ‘manuscript and notes’ look. It works when the mono is for small labels, dates or code; a paragraph of mono reads slowly."],
   "ebgaramond|pacifico":["care", "A brush script and an elegant old-style serif: Pacifico for a few words in the heading, Garamond for the reading. A wedding or bakery look. Keep the script big and short."],
   "bebas|ebgaramond":["care", "Tall, narrow capitals over a classical serif: a strong difference in shape, though the moods differ (poster and book). It works for a bold editorial look if Bebas is only the headline."],
-  "comic|ebgaramond":["clash", "Comic Relief’s casual, hand-drawn letters fight Garamond’s classical refinement: playful and bookish at once. Pick one mood."],
+  "comic|ebgaramond":["clash", "Comic Relief’s casual, hand-drawn letters clash with Garamond’s classical refinement: playful and bookish at once. Pick one mood."],
 
   "baskervville|bodoni":["clash", "Baskervville and Bodoni Moda are close relatives: both are upright serifs with sharp thick–thin contrast. Together they look almost the same but not quite, which reads as a mistake."],
   "baskervville|zillaslab":["care", "A slab serif and a transitional serif: the serifs differ, but both are serifs, so the contrast is mild. It works if the heading is much bigger and bolder; a sans would give clearer contrast."],
@@ -1256,7 +1256,7 @@ var PAIRNOTE = {
   "jost|zillaslab":["good", "A slab heading with a geometric sans is a classic poster pairing, like Rockwell with Futura: sturdy, friendly and clearly different."],
   "opensans|zillaslab":["good", "Zilla Slab’s block serifs with Open Sans: friendly and sturdy, with a calm, readable body."],
   "inter|zillaslab":["good", "A sturdy slab heading with a neutral sans body: clear and friendly. Inter’s plain shapes leave Zilla Slab’s serifs as the one bit of character."],
-  "atkinson|zillaslab":["good", "Both are sturdy and practical: slab against sans gives clear contrast, and the no-nonsense moods match. Good for signs, notices and instructions."],
+  "atkinson|zillaslab":["good", "Both are sturdy and practical: slab against sans gives clear contrast, and the serious, practical moods match. Good for signs, notices and instructions."],
   "redhatmono|zillaslab":["care", "Zilla Slab and Red Hat Mono share an engineered, typewriter-like feel: good for a tech blog, with the mono for code and labels. A paragraph of mono reads slowly."],
   "pacifico|zillaslab":["care", "A brush script with a chunky slab gives a retro diner or food-truck look. Pacifico for a few words; Zilla Slab can carry the rest."],
   "bebas|zillaslab":["care", "Tall, narrow capitals and a chunky slab: a loud vintage-poster look. Both are heavy, so give the page plenty of white space."],
@@ -1268,7 +1268,7 @@ var PAIRNOTE = {
   "jost|redhatmono":["care", "A geometric sans with a mono: a clean, technical look. Use the mono for labels, numbers or code, not paragraphs."],
   "jost|pacifico":["good", "A script for a few words of personality, a geometric sans for everything else."],
   "bebas|jost":["care", "Both are sans serifs, but very different widths: tall, narrow capitals against round, open letters. A modern poster look if Bebas stays in the headline."],
-  "comic|jost":["clash", "Jost’s precise geometry makes Comic Relief’s wobbly, casual shapes look careless, and the moods (exact and playful) pull apart. Choose one."],
+  "comic|jost":["clash", "Jost’s precise geometry makes Comic Relief’s wobbly, casual shapes look careless, and the moods (exact and playful) clash. Choose one."],
 
   "inter|opensans":["clash", "Open Sans and Inter are both plain, everyday sans serifs. Together they look almost the same: readers sense a difference but can’t say why. Use one of them in two weights."],
   "atkinson|opensans":["clash", "Open Sans and Atkinson are two open, readable sans serifs that look alike at a glance, so there is no clear contrast. Use one family, or pair one with a serif."],
@@ -1292,7 +1292,7 @@ var PAIRNOTE = {
   "bebas|redhatmono":["care", "Condensed poster capitals with a mono: an industrial, technical look. Keep the mono for short text, as paragraphs of mono read slowly."],
   "comic|redhatmono":["clash", "casual hand-drawn letters and a mechanical mono are opposite moods, and neither is comfortable for long reading."],
 
-  "bebas|pacifico":["clash", "both are display faces that shout in different voices: Pacifico loops and slants like a brush, Bebas Neue stands in upright, narrow capitals. Neither can set a paragraph (Bebas has no lowercase; joined script tires the eye). Pick one for the headline and a calm text face, such as Open Sans or Inter, for the body."],
+  "bebas|pacifico":["clash", "both are display faces that shout in different voices: Pacifico loops and slants like a brush, Bebas Neue stands in upright, narrow capitals. Neither works for a paragraph (Bebas has no lowercase; joined script tires the eye). Pick one for the headline and a calm text face, such as Open Sans or Inter, for the body."],
   "comic|pacifico":["clash", "two informal faces with strong character, a brush script and a casual hand-drawn sans, compete for attention. The page looks busy rather than playful."],
   "bebas|comic":["clash", "Bebas Neue’s tall poster capitals and Comic Relief’s casual letters are opposite moods: a serious poster and a playful note."]
 };
@@ -1463,7 +1463,7 @@ Type.tester = function(){
   var real = this.realCPL(p, width, sample); if (real) cpl = real;
   var latin = !sc.font, ok = cpl >= 45 && cpl <= 75, pin = $("t-cplpin");
   pin.style.left = clamp((cpl - 20) / 100 * 100, 0, 100) + "%"; $("t-cpl").className = "dl-cpl " + (latin ? (ok ? "ok" : "warn") : "na");
-  $("t-cplmsg").innerHTML = '<b>≈ ' + cpl + '</b> characters per line. ' + (!latin ? "The 45–75 guide is for alphabets like English; it doesn’t carry over directly to Japanese, Arabic or Hindi." : ok ? "Comfortable: most readers find 45–75 easy to follow." : cpl < 45 ? "Short lines: the eye jumps back too often. Widen the line or use a smaller size." : "Long lines: it’s hard to find the start of the next line. Narrow the line or use a larger size.") +
+  $("t-cplmsg").innerHTML = '<b>≈ ' + cpl + '</b> characters per line. ' + (!latin ? "The 45–75 guide is for alphabets like English; it doesn’t apply directly to Japanese, Arabic or Hindi." : ok ? "Comfortable: most readers find 45–75 easy to follow." : cpl < 45 ? "Short lines: the eye jumps back too often. Widen the line or use a smaller size." : "Long lines: it’s hard to find the start of the next line. Narrow the line or use a larger size.") +
     (clip ? ' <span class="muted">This screen fits ' + Math.round(width / K) + ' ' + U + ' of the ' + fmtN(ST.measure) + ' ' + U + ' line, so the preview shows the shorter line.</span>' : '');
   /* Line height depends on size. Body text needs about 1.3–1.6; at display sizes the same ratio makes gaps that look too
      big, so headlines from 32 px (24 pt) up are usually set at about 1.0–1.2. The lowest comfortable value runs from 1.3 at
@@ -1992,7 +1992,7 @@ Layout.viewUI = function(){
   var fr = $("l-frame"); fr.className = "dl-frame" + (f.screen && v.frame ? " " + f.screen : "");
   $("l-page").classList.toggle("bleed", !!(f.print && v.print));
   $("l-cv").style.filter = v.squint ? "blur(" + Math.max(3, Math.round(this.scale * Math.min(ST.doc.w, ST.doc.h) / 70)) + "px)" : "";
-  $("l-hint").textContent = v.squint ? "Squint test: the page is blurred so you see shapes and contrast, not words. What stands out first? Is that what should?" : f.print && (v.print || v.safe) ? (v.print ? "Red band: bleed, printed past the edge and cut off. Red dashed line: the trim (the cut). " : "") + (v.safe ? "Green dashed line: the safe area. Keep words and key pictures inside it; the shaded edge may be trimmed off." : "Turn on Safe area for the green safe line.") : f.social && v.safe ? "Shaded: a rule-of-thumb area where apps often place buttons, names and captions. Keep key words out of it." : f.pages > 1 ? "Two A4 pages side by side. The dashed line in the middle is the fold: keep words and faces away from it, because the binding swallows them. Pictures may cross it. Columns are set on each page." : iconGrid(ST.doc) && v.grid ? "Icon grid: 24 × 24 units. Build one icon from shapes and symbols inside the pink safe area; size it to the blue keylines. Blocks snap to whole units. Turn Grid off to see the icon plain." : "Drag blocks to move them. Drag a blue square handle to resize, or the round handle above a block to rotate it. With a keyboard: press Tab until a block on the page has an outline, then use the arrow keys to move it (Shift for bigger steps) and [ or ] to turn it by 15°.";
+  $("l-hint").textContent = v.squint ? "Squint test: the page is blurred so you see shapes and contrast, not words. What stands out first? Is that what should?" : f.print && (v.print || v.safe) ? (v.print ? "Red band: bleed, printed past the edge and cut off. Red dashed line: the trim (the cut). " : "") + (v.safe ? "Green dashed line: the safe area. Keep words and key pictures inside it; the shaded edge may be trimmed off." : "Turn on Safe area for the green safe line.") : f.social && v.safe ? "Shaded: a rule-of-thumb area where apps often place buttons, names and captions. Keep key words out of it." : f.pages > 1 ? "Two A4 pages side by side. The dashed line in the middle is the fold: keep words and faces away from it, because they can disappear into the binding. Pictures may cross it. Columns are set on each page." : iconGrid(ST.doc) && v.grid ? "Icon grid: 24 × 24 units. Build one icon from shapes and symbols inside the pink safe area; size it to the blue keylines. Blocks snap to whole units. Turn Grid off to see the icon plain." : "Drag blocks to move them. Drag a blue square handle to resize, or the round handle above a block to rotate it. With a keyboard: press Tab until a block on the page has an outline, then use the arrow keys to move it (Shift for bigger steps) and [ or ] to turn it by 15°.";
 };
 Layout.fit = function(){
   var mat = $("l-mat"), page = $("l-page"), d = ST.doc; if (!mat) return;
@@ -2451,7 +2451,7 @@ Layout.inspector = function(soft){
     h += '<div class="dl-sls"><label class="dl-sl"><span>Opacity</span><input type="range" id="l-op" min="0" max="1" step="0.05" value="' + (b.opacity == null ? 1 : b.opacity) + '"><output>' + Math.round((b.opacity == null ? 1 : b.opacity) * 100) + '%</output></label>' +
       '<label class="dl-sl"><span>Rotate</span><input type="range" id="l-rot" min="-180" max="180" step="15" value="' + rotOf(b) + '" aria-valuetext="' + rotOf(b) + ' degrees"><output>' + rotOf(b) + '°</output></label></div>';
     h += '<div class="dl-nums">' + [["x", "X"], ["y", "Y"], ["w", "Width"]].concat(b.kind === "icon" && !b.free ? [] : [["h", "Height"]]).concat([["rot", "Angle °"]]).map(function(n){ return '<label><span class="small">' + n[1] + '</span><input type="number" data-num="' + n[0] + '" value="' + r1(n[0] === "rot" ? rotOf(b) : b[n[0]]) + '" step="1" inputmode="decimal"' + (n[0] === "rot" ? ' min="-180" max="180"' : '') + '></label>'; }).join("") + '</div>' +
-      (b.kind === "text" ? '<label class="small dl-chk dl-hauto"><input type="checkbox" id="l-hauto"' + (b.fh > 0 ? '' : ' checked') + '> Auto height (the box grows with the words)</label><p class="small muted dl-hnote">Type a <b>Height</b> to fix the box, for example to a multiple of 8. If the words don’t fit, a warning shows under the page and the spill is shaded red.</p>' : '') +
+      (b.kind === "text" ? '<label class="small dl-chk dl-hauto"><input type="checkbox" id="l-hauto"' + (b.fh > 0 ? '' : ' checked') + '> Auto height (the box grows with the words)</label><p class="small muted dl-hnote">Type a <b>Height</b> to fix the box, for example to a multiple of 8. If the words don’t fit, a warning shows under the page and the extra words are shaded red.</p>' : '') +
       '<div class="dl-room"><button type="button" class="btn small" id="l-room">↧ Make room below</button><span class="small muted">Moves the blocks under this one down, so nothing overlaps it.</span></div></section>';
   } else {
     h += '<section class="dl-panel dl-nosel"><p class="small muted">Tap a block on the page to edit it, or add one below the page.</p></section>';
@@ -2543,7 +2543,7 @@ Layout.olapUI = function(){
   if (o.length) msg.push('<span aria-hidden="true">⚠</span> <b>Blocks overlap.</b> ' + n + ' blocks have a red dashed outline. Drag a block away, or select the upper block and tap <b>↧ Make room below</b>.');
   if (wide.length) msg.push('<span aria-hidden="true">⚠</span> <b>A word is wider than its block:</b> “' + esc(over[wide[0].id]) + '”. Make the text smaller or the block wider' + (wide[0].hyph ? '.' : ', or turn on <b>Hyphens</b> to split long words.'));
   var sp = spills(ST.doc), u = unitOf();
-  if (sp.length) msg.push('<span aria-hidden="true">⚠</span> <b>The words don’t fit the Height</b> of ' + (sp.length === 1 ? '“' + esc(layerName(sp[0][0]).slice(0, 30)) + '”' : sp.length + ' text blocks') + ': they need ' + r1(sp[0][1]) + ' ' + u + ', and the box is ' + r1(sp[0][0].fh) + ' ' + u + '. The spill is shaded red. Make the Height bigger, the words shorter or smaller, or turn on <b>Auto height</b>.');
+  if (sp.length) msg.push('<span aria-hidden="true">⚠</span> <b>The words don’t fit the Height</b> of ' + (sp.length === 1 ? '“' + esc(layerName(sp[0][0]).slice(0, 30)) + '”' : sp.length + ' text blocks') + ': they need ' + r1(sp[0][1]) + ' ' + u + ', and the box is ' + r1(sp[0][0].fh) + ' ' + u + '. The words that don’t fit are shaded red. Make the Height bigger, the words shorter or smaller, or turn on <b>Auto height</b>.');
   el.hidden = !msg.length;
   el.innerHTML = msg.join("<br>");
 };

@@ -91,7 +91,7 @@ ICA.addUnit({
       {t:"How did a country’s population size change between its last two censuses?", b:1, why:"The census figures already exist, so use them (secondary data) instead of asking people."},
       {t:"How satisfied are members of a community choir with rehearsal times, and does this differ by age group?", b:0, why:"With a short questionnaire, you can collect ratings from all the members and compare the age groups."}
     ]},
-    {id:"t4u8-l1-x2", type:"mcq", q:"In Pew’s 2008 comparison, 58% chose “the economy” from a list, but only 35% named it when answering in their own words. What is the best conclusion?", options:[
+    {id:"t4u8-l1-x2", type:"mcq", q:"In a 2008 Pew poll, 58% picked “the economy” from a list as the top issue for their vote. Only 35% of another group named it when answering in their own words. What is the best conclusion?", options:[
       {t:"The list shaped the answers, so the question format is part of what it measures.", ok:true, why:"The list prompted people to think of “the economy”. The open question measured what came to mind without any help. When you report a number like this, say which format was used."},
       {t:"The open question was wrong, so open questions should never be used in serious surveys.", why:"Neither version is wrong. The open question shows what people bring up on their own, and it found answers that the list missed (43% gave an answer that wasn’t on it)."},
       {t:"People lied in the closed version.", why:"There’s no sign that anyone lied. A list reminds people of options that they agree with but might not have thought of. This is called a format effect."},

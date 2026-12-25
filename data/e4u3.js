@@ -126,7 +126,7 @@ ICA.addUnit({
       {t:"Interpret what “face” and status meant to negotiators in a regional summit, from interviews and memoirs.", b:1, why:"Interviews and memoirs show meanings from the inside, in the negotiators’ own words."},
       {t:"Show how the meaning of “security” in a country’s defense white papers changed over thirty years.", b:1, why:"The project follows how a meaning changes in texts, which is interpretive work."}
     ]},
-    {id:"e4u3-l1-x4", type:"match", q:"Match each layer of the research stack to the question it answers.", pairs:[
+    {id:"e4u3-l1-x4", type:"match", q:"A research project rests on four layers, sometimes called the research stack. Match each layer to the question it answers.", pairs:[
       ["Ontology","What is the social world made of?","Ontology is about what exists, for example social facts, structures and meanings."],
       ["Epistemology","How can we know about it?","Epistemology asks what our knowledge rests on."],
       ["Methodology","What logic connects evidence to conclusions?","Methodology is the reasoning that turns evidence into a claim you can defend."],
@@ -271,7 +271,7 @@ ICA.addUnit({
       {t:"She should have chosen a most-different design instead.", why:"Her cases already differ a lot. The problem is that the outcome doesn’t vary at all."},
       {t:"There is no problem; a factor shared by every case must be the cause.", why:"Every case can share a factor just because that factor is common everywhere. To find out, you need cases without the outcome too."}
     ]},
-    {id:"e4u3-l2-x5", type:"sort", q:"Explanation A says a leader ordered a strike to distract voters from a scandal. Which test is each piece of evidence?", buckets:["Hoop","Smoking gun","Straw in the wind","Doubly decisive"], items:[
+    {id:"e4u3-l2-x5", type:"sort", q:"Explanation A says a leader ordered a strike to distract voters from a scandal. Which process-tracing test is each piece of evidence?", buckets:["Hoop","Smoking gun","Straw in the wind","Doubly decisive"], items:[
       {t:"Records show the leader knew of the scandal before giving the order (A requires this, but she would have known anyway).", b:0, why:"Explanation A needs this evidence, but the evidence isn’t unique to A. Passing the test keeps A alive, and failing would have ruled it out."},
       {t:"A diary entry that night: “This will take the papers off the scandal.” (Leaders rarely write such things.)", b:1, why:"A diary entry like this points strongly to A. If nobody had found it, A could still be true."},
       {t:"The leader’s approval rating rose after the strike.", b:2, why:"The higher approval rating fits A, but it would also fit a genuine security threat. The evidence is weak either way."},
@@ -698,7 +698,7 @@ ICA.addUnit({
       {t:"Timeline and references", why:"The proposal ends with the practical plan and the list of sources."}
     ]},
     {id:"e4u3-l5-x3", type:"mcq", q:"Fatima’s question is “How did officials in two foreign ministries understand the meaning of ‘regional leadership’ between 2010 and 2020?” Her methods section proposes a regression of 160 countries’ voting in the UN General Assembly. What is the problem?", options:[
-      {t:"The method doesn’t fit the question: an interpretive question about officials’ understandings needs texts, interviews or archives, not a cross-national regression.", ok:true, why:"The question and the method don’t match, so the golden thread is broken. Fatima should change one of them so that they fit together."},
+      {t:"The method doesn’t fit the question: an interpretive question about officials’ understandings needs texts, interviews or archives, not a cross-national regression.", ok:true, why:"The question and the method don’t match, so the “golden thread” that should link the parts of a project is broken. Fatima should change one of them so that they fit together."},
       {t:"Regression is never acceptable in IR.", why:"Regression is widely used in IR. It just doesn’t answer Fatima’s question."},
       {t:"She needs more countries in her regression.", why:"More countries won’t help Fatima find out what officials in two ministries understood."},
       {t:"There is no problem, because voting data are objective.", why:"Votes record what states did, not what officials meant. Fatima’s question is about meanings."}
@@ -1777,7 +1777,7 @@ ICA.addUnit({
      {t:"No gap at all", why:"When all studies rely on one kind of evidence, researchers do recognize that as a gap."}
    ]},
    {id:"e4u3-q39", lesson:"e4u3-l5", level:3, q:"Oluwaseun’s question asks how often regional organizations in Africa and Asia have suspended members since 1990. His proposed method is three in-depth interviews with officials. What is the main problem?", options:[
-     {t:"Three interviews can’t establish how often something happens", ok:true, why:"The golden thread is broken, because the method can’t answer the question. Oluwaseun needs systematic data on all relevant cases, from a dataset or a systematic document search. Interviews could add context."},
+     {t:"Three interviews can’t establish how often something happens", ok:true, why:"The method can’t answer the question, so the two don’t fit together. Oluwaseun needs systematic data on all relevant cases, from a dataset or a systematic document search. Interviews could add context."},
      {t:"Interviews are never allowed in IR", why:"Interviews are common in IR. They just can’t show how often something happens."},
      {t:"Regional organizations in Africa and Asia never suspend members", why:"Some of them do. The African Union, for example, has suspended members after coups. Oluwaseun’s problem is his design."},
      {t:"He needs a least-likely case", why:"Choosing a different case won’t help Oluwaseun. A question about frequency needs all the cases."}

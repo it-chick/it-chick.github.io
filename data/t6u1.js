@@ -1578,7 +1578,7 @@ ICA.addUnit({
           id:"t6u1-l5-x5",
           after:6,
           type:"spot",
-          q:"This is a message about a leaver. Tap the parts that **leave a way back in**.",
+          q:"This is a message about an employee who is leaving. Tap the parts that **leave a way back in**.",
           ask:"leaves a way back in",
           parts:[
             {t:"Our designer’s last day is Friday, and he finishes at 4:00 p.m.", flag:false, why:"The message gives a clear date and time."},
@@ -1828,7 +1828,7 @@ ICA.addUnit({
           id:"t6u1-l6-x1",
           after:1,
           type:"sort",
-          q:"Sort each statement by the way of getting a system that it fits best.",
+          q:"A program can be built for you, bought and run by you, or rented as a subscription. Which way does each statement fit best?",
           buckets:["Build", "Buy and run it", "Subscribe"],
           items:[
             {t:"“If we stop paying, we can’t open it.”", b:2, why:"With a subscription, the program runs on the supplier’s machines. If you stop paying, you lose access."},
@@ -2141,7 +2141,7 @@ ICA.addUnit({
           id:"t6u1-l7-x1",
           after:0,
           type:"mcq",
-          q:"In the July 2024 case, some Windows computers with the same security program had no problem at all. Which computer was probably safe?",
+          q:"On July 19, 2024, a faulty update to a security program crashed Windows computers. It went out at 04:09 UTC and was taken back at 05:27. Which computer with that program was probably safe?",
           options:[
             {t:"One that was used only by a very careful person", why:"The update came by itself. Even a very careful person couldn’t stop it, because nobody had to click on anything."},
             {

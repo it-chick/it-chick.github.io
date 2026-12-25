@@ -1814,7 +1814,7 @@ ICA.addUnit({
      "id": "h1u12-l3-x5",
      "after": 4,
      "type": "order",
-     "q": "Put the bind-off in order.",
+     "q": "Put the steps of the bind-off in order.",
      "items": [
       {
        "t": "Knit two stitches loosely",
@@ -2173,7 +2173,7 @@ ICA.addUnit({
      "id": "h1u12-l4-x2",
      "after": 2,
      "type": "order",
-     "q": "Put the swatch work in a good order.",
+     "q": "You’re knitting a swatch to check your gauge. Put the steps in order.",
      "items": [
       {
        "t": "Cast on about twice as many stitches as the gauge says",
@@ -2665,7 +2665,7 @@ ICA.addUnit({
      "id": "h1u12-l5-x1",
      "after": 1,
      "type": "order",
-     "q": "You’ve dropped a stitch in stockinette. Put the rescue in order.",
+     "q": "You’ve dropped a stitch in stockinette. Put the steps to rescue it in order.",
      "items": [
       {
        "t": "Put a safety pin through the loose loop",
@@ -2787,7 +2787,7 @@ ICA.addUnit({
      "id": "h1u12-l5-x6",
      "after": 4,
      "type": "spot",
-     "q": "Someone explains how to read a chart. Tap the mistakes.",
+     "q": "Someone explains how to read a knitting chart. Tap the mistakes.",
      "ask": "is a mistake",
      "parts": [
       {
@@ -3211,7 +3211,7 @@ ICA.addUnit({
      "id": "h1u12-l6-x1",
      "after": 1,
      "type": "order",
-     "q": "Put the dishcloth in order, from the start to the end.",
+     "q": "Put the steps for knitting a dishcloth in order, from start to end.",
      "items": [
       {
        "t": "Cast on 36 stitches",
@@ -3511,7 +3511,7 @@ ICA.addUnit({
    "id": "h1u12-q04",
    "lesson": "h1u12-l1",
    "level": 2,
-   "q": "In this unit, what does the **working needle** do?",
+   "q": "In knitting, what does the **working needle** do?",
    "options": [
     {
      "t": "It holds the stitches from the last row",
@@ -3561,7 +3561,7 @@ ICA.addUnit({
    "id": "h1u12-q06",
    "lesson": "h1u12-l1",
    "level": 3,
-   "q": "A left-handed friend is tired of advice. Which sentence is true?",
+   "q": "A left-handed friend is tired of advice about knitting. Which sentence is true?",
    "options": [
     {
      "t": "Left-handed people need special needles",
@@ -3661,7 +3661,7 @@ ICA.addUnit({
    "id": "h1u12-q10",
    "lesson": "h1u12-l2",
    "level": 2,
-   "q": "You finished a row. What comes next?",
+   "q": "You’ve knitted to the end of a row. What comes next?",
    "options": [
     {
      "t": "Cut the yarn, and tie it on again",
@@ -3986,7 +3986,7 @@ ICA.addUnit({
    "id": "h1u12-q23",
    "lesson": "h1u12-l4",
    "level": 3,
-   "q": "A sweater should be 100 cm around, with a gauge of 20. You knit all 200 stitches with a gauge of 21. How big is it?",
+   "q": "A sweater with 200 stitches is 100 cm around at a gauge of 20 stitches in 10 cm. You knit it with a gauge of 21. How big is it?",
    "options": [
     {
      "t": "About 95 cm",
@@ -4136,7 +4136,7 @@ ICA.addUnit({
    "id": "h1u12-q29",
    "lesson": "h1u12-l5",
    "level": 3,
-   "q": "You climb a ladder of five bars, but you miss one. What will you see?",
+   "q": "You’re rescuing a dropped stitch. There are five bars of yarn above it, but you miss one. What will you see?",
    "options": [
     {
      "t": "Nothing at all, because the number of stitches is right",
@@ -4161,7 +4161,7 @@ ICA.addUnit({
    "id": "h1u12-q30",
    "lesson": "h1u12-l5",
    "level": 3,
-   "q": "A wrong-side row in a chart shows, from left to right: 3 empty boxes, 2 dots, 3 empty boxes. Empty is a V on the front. What do you work?",
+   "q": "A wrong-side row in a chart shows, from left to right: 3 empty boxes, 2 dots, 3 empty boxes. Empty means a V on the front, and a dot means a bump. What do you work?",
    "options": [
     {
      "t": "P3, K2, P3",
@@ -4236,7 +4236,7 @@ ICA.addUnit({
    "id": "h1u12-q33",
    "lesson": "h1u12-l6",
    "level": 2,
-   "q": "The dishcloth has 36 stitches. Your gauge is 16 stitches in 10 cm. About how wide is it?",
+   "q": "A dishcloth has 36 stitches. Your gauge is 16 stitches in 10 cm. About how wide is it?",
    "options": [
     {
      "t": "16 cm",
@@ -4261,7 +4261,7 @@ ICA.addUnit({
    "id": "h1u12-q34",
    "lesson": "h1u12-l6",
    "level": 2,
-   "q": "Why does the dishcloth lie flat, although it has smooth squares?",
+   "q": "A checkerboard dishcloth has smooth squares, but it lies flat. Why?",
    "options": [
     {
      "t": "Cotton can never curl",
@@ -4311,7 +4311,7 @@ ICA.addUnit({
    "id": "h1u12-q36",
    "lesson": "h1u12-l6",
    "level": 3,
-   "q": "What makes the Aran “family pattern” story hard to believe?",
+   "q": "People say that every family on Ireland’s Aran Islands had its own sweater pattern. What makes this story hard to believe?",
    "options": [
     {
      "t": "Knitters can’t remember patterns",
@@ -4319,7 +4319,7 @@ ICA.addUnit({
     },
     {
      "t": "The Aran Islands had no sheep",
-     "why": "The lesson doesn’t say this, and it isn’t the reason."
+     "why": "This isn’t the reason. The problem is when people began to wear these sweaters."
     },
     {
      "t": "Fishermen never wore wool",

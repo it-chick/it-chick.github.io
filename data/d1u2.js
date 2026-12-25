@@ -717,8 +717,8 @@ ICA.addUnit({
     {id:"d1u2-l4-x2", after:2, type:"match", q:"Match each typeface to its description.", pairs:[
       ["Neue Haas Grotesk","The 1957 name of the typeface renamed Helvetica in 1960","Stempel changed the name to Helvetica so that the typeface would sell outside Switzerland."],
       ["Univers","Adrian Frutiger’s 1957 family, with numbered weights and widths","Frutiger gave each version a number instead of a name such as “bold condensed”."],
-      ["Futura","Paul Renner’s 1927 sans serif built from circles and lines","You met Futura in the last lesson. It’s a geometric sans serif, so its letters are based on simple shapes."],
-      ["Inter","A free grotesque sans serif in the Design Lab","Inter follows the tradition of Helvetica, which is also a grotesque sans serif."]
+      ["Futura","Paul Renner’s 1927 sans serif built from circles and lines","Futura is a geometric sans serif, so its letters are based on simple shapes."],
+      ["Inter","A free grotesque sans serif","Inter follows the tradition of Helvetica, which is also a grotesque sans serif."]
     ]},
     {id:"d1u2-l4-x3", after:3, type:"mcq", q:"In a layout grid, what is a gutter?", options:[
       {t:"The empty space around the edges of the page", why:"The empty space around the edges of a page is called the margin."},
@@ -726,7 +726,7 @@ ICA.addUnit({
       {t:"One cell where a column meets a row, used to place images", why:"A single cell of the grid is called a module."},
       {t:"A line under a heading", why:"A line under a heading is called a rule, and it isn’t part of the grid."}
     ]},
-    {id:"d1u2-l4-x4", after:4, type:"number", q:"The Design Lab’s plain event flyer is an A5 page 420 points wide, with margins of 28 on each side, 6 columns and gutters of 10. How wide is one column? Give the answer to one decimal place.", answer:52.3, tol:0.15, unit:"points", why:"First take away both margins: 420 − 28 − 28 = 364. Six columns have five gutters: 5 × 10 = 50. That leaves 364 − 50 = 314, and 314 ÷ 6 ≈ 52.3 points.", wrongs:[{v:60.7, tol:0.15, why:"You divided 364 by 6. Before you divide, take away the gutters too."},{v:61.7, tol:0.15, why:"You took away the gutters, but you forgot the margins."},{v:50.7, tol:0.15, why:"You counted six gutters, but there are only five gaps between six columns."}]},
+    {id:"d1u2-l4-x4", after:4, type:"number", q:"An A5 flyer is 420 points wide, with margins of 28 on each side, 6 columns and gutters of 10. How wide is one column? Give the answer to one decimal place.", answer:52.3, tol:0.15, unit:"points", why:"First take away both margins: 420 − 28 − 28 = 364. Six columns have five gutters: 5 × 10 = 50. That leaves 364 − 50 = 314, and 314 ÷ 6 ≈ 52.3 points.", wrongs:[{v:60.7, tol:0.15, why:"You divided 364 by 6. Before you divide, take away the gutters too."},{v:61.7, tol:0.15, why:"You took away the gutters, but you forgot the margins."},{v:50.7, tol:0.15, why:"You counted six gutters, but there are only five gaps between six columns."}]},
     {id:"d1u2-l4-x5", after:8, type:"mcq", q:"Why did the Tokyo 1964 team design sport pictograms?", options:[
       {t:"So that visitors who didn’t read Japanese or English could find their way", ok:true, why:"You can understand a simple figure of a swimmer or a runner in any language."},
       {t:"Because printing words was too expensive in the 1960s, even for large public events", why:"The team printed words too. The pictograms were there to help people who spoke different languages."},
@@ -1767,13 +1767,13 @@ ICA.addUnit({
       {t:"No credit at all, because styles are free", why:"Styles are free to use, but it’s honest and helpful to say what inspired you."},
       {t:"“Original Swiss poster, printed in Zurich in 1957 for the city’s concert hall”", why:"This line pretends that your study is an old original."}
     ]},
-    {id:"d1u2-l10-x5", after:4, type:"mcq", q:"Which line belongs in the “features” part of a style card for the Bauhaus?", options:[
+    {id:"d1u2-l10-x5", after:4, type:"mcq", q:"A style card has parts such as “period and place” and “features”. Which line belongs under “features” on a card for the Bauhaus?", options:[
       {t:"“It was a school in Germany, first in Weimar and then in Dessau, from 1919 to 1933”", why:"The school’s places and dates belong in “period and place”."},
       {t:"“Basic shapes, lowercase sans serif, asymmetric layout, few strong colors”", ok:true, why:"You can look at a poster and check whether it has these features."},
       {t:"“I like it because it looks modern”", why:"Liking the look is a matter of taste. It doesn’t tell anyone what the style’s features are."},
       {t:"“Gropius wanted to unite art and craft”", why:"The aim that Gropius had belongs in “the problem it was solving”."}
     ]},
-    {id:"d1u2-l10-x6", after:6, type:"mcq", q:"Your study poster uses only one Art Nouveau feature, a decorative font. Your tester can’t name the style. What should you do?", options:[
+    {id:"d1u2-l10-x6", after:6, type:"mcq", q:"You design a poster in Art Nouveau style, but it uses only one feature, a decorative font. Your tester can’t name the style. What should you do?", options:[
       {t:"Add two or three more features, such as a halo-like circle", ok:true, why:"One feature is rarely enough. When people see several together, they recognize the style."},
       {t:"Write “Art Nouveau” in large letters across the top of the poster", why:"If you write the name on the poster, people can read it, but the poster still doesn’t look like Art Nouveau."},
       {t:"Switch to a different style", why:"You don’t need to give up this style yet. Try to make it stronger first."},
@@ -2168,7 +2168,7 @@ ICA.addUnit({
      {t:"Most people could not read", why:"Many people could read. The problem was that they walked past quickly and saw the poster from far away."},
      {t:"People saw them for a few seconds while passing", ok:true, why:"Someone walking past had to understand the poster at a glance."},
      {t:"Lithography could print only a few letters", why:"Lithography could print any amount of text."},
-     {t:"Words were taxed by the letter, so printers and their customers kept every poster short", why:"The lesson doesn’t mention a tax on words. Think about how people saw these posters."}
+     {t:"Words were taxed by the letter, so printers and their customers kept every poster short", why:"A tax on words isn’t the reason. Think about how people saw these posters."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u2-q07", lesson:"d1u2-l2", level:1, q:"Who was William Morris?", options:[
@@ -2283,7 +2283,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u2-q25", lesson:"d1u2-l5", level:1, q:"Which Arabic calligraphy style is the basis of most printed Arabic text?", options:[
-     {t:"Naskh", ok:true, why:"Naskh is rounded and clear. You can try a Naskh typeface in the Design Lab."},
+     {t:"Naskh", ok:true, why:"Naskh is rounded and clear to read."},
      {t:"Kufic", why:"Kufic is angular. It was used in early copies of the Qur’an."},
      {t:"Thuluth", why:"Thuluth is large and grand, and you often see it on buildings."},
      {t:"Nastaliq, the sloping, flowing style from Iran that is used for Persian and Urdu", why:"Nastaliq is used for Persian and Urdu, but most printed Arabic is based on Naskh."}
@@ -2300,7 +2300,7 @@ ICA.addUnit({
      {t:"Draw a new symbol that looks similar and call it an adinkra symbol from somewhere in Africa", why:"“Somewhere in Africa” is vague, and a made-up symbol would mislead people."},
      {t:"Mix symbols from several countries", why:"If Amara mixes the symbols, nobody can tell where each one comes from."}
    ]},
-   {id:"d1u2-q28", lesson:"d1u2-l5", level:2, q:"What does the Devanagari headline change for a designer?", options:[
+   {id:"d1u2-q28", lesson:"d1u2-l5", level:2, q:"What should a designer expect when working with Devanagari, the script used for Hindi?", options:[
      {t:"The tops of words form a strong straight line, and lines need room for marks above and below", ok:true, why:"The strong line changes how a layout looks, and the marks above and below need extra space between lines."},
      {t:"Text must be written from right to left", why:"Devanagari is written from left to right."},
      {t:"Letters can’t be printed", why:"Devanagari is printed every day, in all kinds of texts."},
@@ -2462,7 +2462,7 @@ ICA.addUnit({
    ]},
    {id:"d1u2-q54", lesson:"d1u2-l9", level:2, q:"Why is the history of graphic design being widened today?", options:[
      {t:"Older books told it mainly through men from Europe and North America", ok:true, why:"Researchers now collect work by many more people, from many more places."},
-     {t:"Nothing important happened outside Europe", why:"Lessons 5 and 6 are full of important work from outside Europe."},
+     {t:"Nothing important happened outside Europe", why:"There’s a lot of important work from outside Europe, for example from Japan, India and Mexico."},
      {t:"Museums have stopped collecting posters", why:"Many museums still collect posters."},
      {t:"Because the old history books were found to contain no accurate dates or names at all", why:"The old books do have correct names and dates. The problem is what they left out."}
    ]},
@@ -2473,13 +2473,13 @@ ICA.addUnit({
      {t:"A written essay about a designer", why:"A style study is something you design, not an essay."},
      {t:"A list of dates", why:"A style study is a design exercise, so you make something of your own."}
    ]},
-   {id:"d1u2-q56", lesson:"d1u2-l10", level:3, q:"Tomás makes a Swiss-style study for a library talk. Testers say it “just looks plain”. What should he check first?", options:[
+   {id:"d1u2-q56", lesson:"d1u2-l10", level:3, q:"Tomás makes a poster in Swiss Style for a library talk. Testers say it “just looks plain”. What should Tomás check first?", options:[
      {t:"Whether three Swiss features, like a grid and size contrast, show", ok:true, why:"People recognize a style when they see several of its features together."},
      {t:"Whether he added enough decorative borders around the edges", why:"Swiss Style doesn’t use decorative borders."},
      {t:"Whether he used a script font", why:"Swiss Style uses sans serifs, not script fonts."},
      {t:"Whether he printed it on glossy paper so the colors look richer", why:"Glossy paper doesn’t make a poster look more Swiss."}
    ]},
-   {id:"d1u2-q57", lesson:"d1u2-l10", level:2, q:"Which belongs on a style card under “the problem it was solving”?", options:[
+   {id:"d1u2-q57", lesson:"d1u2-l10", level:2, q:"You’re filling in a style card about Swiss Style. Which note belongs under “the problem it was solving”?", options:[
      {t:"Clear information for readers of several languages", ok:true, why:"This is a problem that Swiss Style tried to solve: it had to work for people who spoke different languages."},
      {t:"Grid, flush-left sans, white space", why:"A grid and white space are features of the style."},
      {t:"MoMA website", why:"A website where you found information is a source."},
@@ -2495,10 +2495,10 @@ ICA.addUnit({
      {t:"Turn “retro and bold” into two or three movements and make quick studies", ok:true, why:"“Retro and bold” is vague. Once you pick a movement, you know which features to use."},
      {t:"Find the most famous jazz poster and copy its layout closely", why:"That would copy one particular work."},
      {t:"Ask the client to design it", why:"Designing the poster is your job, not the client’s."},
-     {t:"Use every style from the unit at once, so something will please the client", why:"If you mix every style, people won’t recognize any of them."}
+     {t:"Use every style you know at once, so something will please the client", why:"If you mix every style, people won’t recognize any of them."}
    ]},
-   {id:"d1u2-q60", lesson:"d1u2-l10", level:2, q:"When comparing your two talk posters, what is the most useful final question?", options:[
-     {t:"Which idea from the unit made the biggest difference?", ok:true, why:"The answer tells you what to keep doing in your next design."},
+   {id:"d1u2-q60", lesson:"d1u2-l10", level:2, q:"You made two posters for the same talk. When you compare them, what is the most useful final question?", options:[
+     {t:"Which design idea made the biggest difference?", ok:true, why:"The answer tells you what to keep doing in your next design."},
      {t:"Which one took longer to make?", why:"The time you spent doesn’t show what got better."},
      {t:"Which one has more colors?", why:"A poster doesn’t get better just because it has more colors."},
      {t:"Which one would a famous designer from history like more, if they could see it today?", why:"Check the posters against the brief. You can only guess what a designer from history would like."}

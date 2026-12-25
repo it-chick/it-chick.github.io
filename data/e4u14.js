@@ -126,7 +126,7 @@ ICA.addUnit({
       ["A per-unit tax on fuel","Higher prices paid, lower prices kept, fewer liters sold","The tax drives a wedge between the price buyers pay and the price sellers keep."],
       ["A per-unit subsidy on fertilizer","Lower prices paid, more fertilizer used, a budget cost","A subsidy works like a tax in reverse. It costs the government money."]
     ]},
-    {id:"e4u14-l1-x7", type:"spot", q:"A student’s summary of the debates. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
+    {id:"e4u14-l1-x7", type:"spot", q:"A student’s summary of debates about markets. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
       {t:"Hayek argued in 1945 that prices pass on information that no single planner could gather.", flag:false, why:"Hayek makes this argument in “The Use of Knowledge in Society”."},
       " ",
       {t:"Card and Krueger’s 1994 study found that a minimum-wage rise caused large job losses in fast food.", flag:true, why:"Card and Krueger found no fall in employment, and the study became famous because of that."},
@@ -256,7 +256,7 @@ ICA.addUnit({
       {t:"The unemployment rate is measured as a share of the whole population, which grew", why:"The unemployment rate is a share of the labor force. The whole population also includes people who aren’t in the labor force."},
       {t:"Inflation fell, which lowers unemployment automatically", why:"Inflation and unemployment are measured separately. When one falls, the other doesn’t change automatically."}
     ]},
-    {id:"e4u14-l2-x5", type:"match", q:"Match each question with the better measure.", pairs:[
+    {id:"e4u14-l2-x5", type:"match", q:"Match each question with the measure that answers it best.", pairs:[
       ["Which country’s people can buy more goods and services at home?","GDP per person at PPP","PPP takes local prices into account, so it shows what people can buy at home."],
       ["How large a contribution can a country pay into an international budget in dollars?","GDP at market exchange rates","A country pays into an international budget in dollars, and it buys those dollars at the market rate."],
       ["Did the volume of output grow last year?","Real GDP growth","Real figures take out price changes, so what’s left is the change in output."],
@@ -546,7 +546,7 @@ ICA.addUnit({
       ["Dollarization","Ecuador’s use of the US dollar","Ecuador uses the US dollar instead of a currency of its own."],
       ["Monetary union","The euro area","The members of the euro area share one currency and one central bank."]
     ]},
-    {id:"e4u14-l4-x7", type:"spot", q:"A student’s account of the Asian crisis. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
+    {id:"e4u14-l4-x7", type:"spot", q:"A student’s account of the 1997 Asian financial crisis. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
       {t:"Before 1997 many banks and firms in the region had borrowed short-term in dollars.", flag:false, why:"Much of this borrowing was also unhedged, so the firms had no protection if the local currency fell."},
       " ",
       {t:"Thailand floated the baht on July 2, 1997, and it fell sharply.", flag:false, why:"Thailand gave up defending the baht on that date, and its value dropped sharply."},
@@ -691,7 +691,7 @@ ICA.addUnit({
       {t:"The IMF’s October 2026 figure for Bangladesh’s GDP per person in 2026", b:0, why:"The year 2026 wasn’t over when the WEO came out in October, so its figure is a projection."},
       {t:"WDI’s figure for India’s real GDP per person in 2020", b:1, why:"The year 2020 is in the past, and the figure comes from national accounts."}
     ]},
-    {id:"e4u14-l5-x5", type:"mcq", q:"In the worked comparison, Bangladesh’s GDP per person in current dollars fell by 6.1% in 2023 while real GDP per person rose by 4.5%. What best explains the gap?", options:[
+    {id:"e4u14-l5-x5", type:"mcq", q:"Bangladesh’s GDP per person in current dollars fell by 6.1% in 2023, while its real GDP per person rose by 4.5%. What best explains the gap?", options:[
       {t:"The taka lost value against the dollar", ok:true, why:"Current-dollar figures are converted at the market exchange rate. When the taka loses value, the same output is worth fewer dollars, so the figure can fall even when output grows."},
       {t:"Bangladesh’s output fell in 2023", why:"Real output per person rose by 4.5%. Only its value in dollars fell."},
       {t:"Population fell sharply in 2023", why:"Both figures are per person, so a change in population would affect both of them."},
@@ -1289,7 +1289,7 @@ ICA.addUnit({
      {t:"The price at which the quantity buyers want equals the quantity sellers offer", ok:true, why:"At that price there’s no shortage and no surplus, so nothing pushes the price up or down."},
      {t:"The highest price any buyer is willing to pay", why:"Many buyers would be willing to pay more than the equilibrium price. The difference is their consumer surplus."},
      {t:"The price at which sellers make the largest profit", why:"In equilibrium, the quantities that buyers want and sellers offer are equal. Sellers don’t necessarily make their largest profit there."}]},
-   {id:"e4u14-q02", lesson:"e4u14-l1", level:2, q:"A disease kills many pigs in a large pork-producing country. Using the four-step method, what happens in the pork market?", options:[
+   {id:"e4u14-q02", lesson:"e4u14-l1", level:2, q:"A disease kills many pigs in a large pork-producing country. What happens in the pork market?", options:[
      {t:"Demand shifts left; price falls and quantity falls", why:"The disease affects producers. Buyers still want as much pork as before at each price."},
      {t:"Supply shifts right; price falls and quantity rises", why:"With fewer pigs, producers have less pork to sell, so supply shifts to the left."},
      {t:"Nothing shifts; only the price changes", why:"The disease changes the conditions of production, and that shifts the supply curve."},
@@ -1319,7 +1319,7 @@ ICA.addUnit({
      {t:"The fall in a firm’s profits when its costs rise after a tax", why:"Lower profits are a loss for one firm. A deadweight loss affects the whole economy, because some trades no longer happen."},
      {t:"The value of trades lost because of a tax or price control", ok:true, why:"Buyers valued these goods at more than they cost to supply, but the tax or price control stopped the trades. That value is lost to everyone."},
      {t:"The cost of storing unsold goods", why:"A price floor can lead to storage costs, but a deadweight loss is a broader idea."}]},
-   {id:"e4u14-q08", lesson:"e4u14-l1", level:3, q:"Oluwaseun argues that a minimum-wage rise must always cut jobs, “because the supply-and-demand diagram says so”. What is the strongest reply from this lesson?", options:[
+   {id:"e4u14-q08", lesson:"e4u14-l1", level:3, q:"Oluwaseun argues that a minimum-wage rise must always cut jobs, “because the supply-and-demand diagram says so”. What is the strongest reply?", options:[
      {t:"The diagram says the opposite: price floors always raise employment for everyone", why:"In the simple model, a wage floor above equilibrium means that fewer workers are hired."},
      {t:"Card and Krueger found no job losses after one rise, so the model can fail", ok:true, why:"Card and Krueger (1994) found no fall in fast-food jobs after a rise. Where employers have power over wages, the textbook prediction can fail. Other studies, such as Neumark and Wascher (2000), did find job losses, so you have to look at the evidence for each case."},
      {t:"Minimum wages are not price floors, so the model doesn’t apply", why:"A minimum wage is a price floor in the labor market. What we need to ask is whether the model’s assumptions fit."},
@@ -1498,7 +1498,7 @@ ICA.addUnit({
      {t:"The fall was caused by unusually fast population growth in 2023", why:"Both series are per person, so population growth can’t explain the gap between them."},
      {t:"The taka strengthened against the dollar", why:"If the taka had become stronger, the dollar value would have gone up."},
      {t:"The taka depreciated, so output was worth fewer dollars", ok:true, why:"When you convert the same output at a weaker exchange rate, you get fewer dollars. The fall in dollar terms mostly reflects the weaker taka, and output didn’t fall."}]},
-   {id:"e4u14-q43", lesson:"e4u14-l5", level:3, q:"Suppose a headline says: “Bangladesh is now richer than India.” Using the lesson’s figures, what is the most careful judgment?", options:[
+   {id:"e4u14-q43", lesson:"e4u14-l5", level:3, q:"In IMF projections for 2026, Bangladesh’s GDP per person is slightly ahead of India’s at market exchange rates. A headline says: “Bangladesh is now richer than India.” What is the most careful judgment?", options:[
      {t:"True for one measure and edition; India leads at PPP", ok:true, why:"The headline holds for the IMF’s market-rate projections for 2026, but at PPP India is about a fifth ahead. Name the measure, the source, the vintage and the year. Remember too that averages don’t tell you about typical households."},
      {t:"True by every measure and in every source", why:"At PPP, India is ahead. At market rates, the two countries have swapped places more than once."},
      {t:"False by every measure and in every source", why:"The IMF’s October 2026 projections put Bangladesh slightly ahead in 2026 at market rates."},

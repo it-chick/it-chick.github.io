@@ -86,7 +86,7 @@ ICA.addUnit({
       ["Burke, *Decolonization and the Evolution of International Human Rights* (2010)","Newly independent states shaped human rights at the UN in the 1950s and 1960s","Burke belongs to the group of historians who stress decolonization in this debate."],
       ["Mazower, *No Enchanted Palace* (2009)","Some UN founders saw the organization as a way to preserve empire","Mazower studied the imperial ideas behind the founding of the UN."]
     ]},
-    {id:"e4u11-l1-x3", type:"sort", q:"Which kind of history does each piece of evidence mainly support?", buckets:["A long history","Moyn’s 1970s breakthrough","Global South and 1940s origins"], items:[
+    {id:"e4u11-l1-x3", type:"sort", q:"Which history of human rights does each piece of evidence mainly support?", buckets:["A long history","Moyn’s 1970s breakthrough","Global South and 1940s origins"], items:[
       {t:"The French Declaration of the Rights of Man and of the Citizen (1789)", b:0, why:"The 1789 declaration is a classic milestone in the long story, which centers on the Enlightenment."},
       {t:"Amnesty International wins the Nobel Peace Prize in 1977", b:1, why:"Moyn uses this prize as one of the signs that a transnational movement broke through in the 1970s."},
       {t:"The American Declaration of the Rights and Duties of Man is adopted in Bogotá in 1948", b:2, why:"Sikkink and Glendon use this declaration to show that Latin America was leading before the UDHR."},
@@ -225,7 +225,7 @@ ICA.addUnit({
       {t:"Yes, but only after the Human Rights Council approves", why:"The Council plays no part in complaints to treaty bodies."},
       {t:"No, because individuals can never complain to UN bodies", why:"Individuals can complain to UN bodies, if their state has accepted the procedure."}
     ]},
-    {id:"e4u11-l2-x3", type:"match", q:"Match each output to the body and purpose.", pairs:[
+    {id:"e4u11-l2-x3", type:"match", q:"Match each output of the UN human rights system to what it is.", pairs:[
       ["Concluding observations","A treaty body’s recommendations after reviewing a state’s report","The committee writes them after a dialogue with the state’s delegation."],
       ["General comment","A treaty body’s interpretation of what a treaty requires","One example is General Comment No. 3 (1990), on states’ obligations under the ICESCR."],
       ["Views","A treaty body’s decision on an individual complaint","Views can’t be enforced, though committees say that states should implement them in good faith."],
@@ -1201,7 +1201,7 @@ ICA.addUnit({
      {t:"It was never published", why:"Vasak published the scheme in 1977."},
      {t:"It includes only civil and political rights", why:"The scheme covers three kinds of rights, including economic and solidarity rights."},
      {t:"It was rejected by every scholar immediately", why:"Teachers still use the scheme widely, although it has been criticized."}]},
-   {id:"e4u11-q09", lesson:"e4u11-l1", level:3, q:"Mei is writing about Maritain’s remark that the UNESCO participants agreed on rights “on condition that no one asks us why”. Which interpretation fits the lesson best?", options:[
+   {id:"e4u11-q09", lesson:"e4u11-l1", level:3, q:"Mei is writing about Maritain’s remark that the UNESCO participants agreed on rights “on condition that no one asks us why”. Which interpretation is best?", options:[
      {t:"They agreed on rights but not on their basis", ok:true, why:"They could agree on a list of rights without sharing a philosophy behind it. Some see this as a strength, and others see it as a weakness."},
      {t:"The drafters refused to discuss the content of rights", why:"They debated the content in great detail. What they didn’t share was the justification."},
      {t:"Maritain opposed the Declaration", why:"Maritain wasn’t opposing the Declaration. He was explaining how agreement was possible."},
@@ -1258,7 +1258,7 @@ ICA.addUnit({
      {t:"The time between signing a treaty and ratifying it at home", why:"The time between signing and ratifying is part of the treaty process. The gap is about something else."},
      {t:"A gap in the UN budget", why:"The concept has nothing to do with the UN budget."},
      {t:"The difference between two regional courts", why:"The concept doesn’t compare regional courts."}]},
-   {id:"e4u11-q20", lesson:"e4u11-l3", level:2, q:"Hathaway explained her finding by the “expressive function” of treaties. What does that mean?", options:[
+   {id:"e4u11-q20", lesson:"e4u11-l3", level:2, q:"Hathaway found that ratifying human rights treaties generally didn’t go with better behavior. She pointed to the “expressive function” of treaties. What does that mean?", options:[
      {t:"Ratifying is a cheap signal that can replace real change", ok:true, why:"A state can earn approval by signaling commitment. Because enforcement is weak, the signal costs it little."},
      {t:"Treaties express the will of the UN Secretary-General", why:"The Secretary-General doesn’t decide what’s in a treaty. Treaties are agreements between states."},
      {t:"Treaties are only about free expression", why:"“Expressive” doesn’t refer to free expression here. Hathaway means that ratification sends a signal."},
@@ -1288,7 +1288,7 @@ ICA.addUnit({
      {t:"Human rights data are fabricated", why:"Fariss didn’t say that the data are fabricated. He argued that a bias in them should be corrected."},
      {t:"Human rights have worsened everywhere since 1980", why:"His corrected estimates suggest that human rights have improved."},
      {t:"Only government statistics should be used", why:"The datasets rely mainly on reports from NGOs and the State Department."}]},
-   {id:"e4u11-q26", lesson:"e4u11-l3", level:3, q:"Tomás writes: “Since abuses persist in most countries, human rights law has failed.” Which response best uses the lesson?", options:[
+   {id:"e4u11-q26", lesson:"e4u11-l3", level:3, q:"Tomás writes: “Since abuses persist in most countries, human rights law has failed.” Which response is best?", options:[
      {t:"It depends on the benchmark", ok:true, why:"Sikkink compares today with the past and sees progress. Pessimists compare today with the ideal. Tomás could make his claim testable by naming the right, the mechanism, the type of state and the period."},
      {t:"He is right; every study shows no effect", why:"Some studies do show effects. Simmons (2009), for example, finds that they depend on conditions."},
      {t:"He is wrong; every study shows strong effects", why:"The evidence is mixed, and the effects depend on conditions."},
@@ -1350,14 +1350,14 @@ ICA.addUnit({
      {t:"Approved by the UN, popular, and cheap", why:"The law doesn’t ask whether a restriction is popular or cheap, or whether the UN approved it."},
      {t:"Temporary, secret and effective", why:"A restriction can’t be based on a secret law. Legality requires a law that people can find and read."},
      {t:"Signed, ratified and in force", why:"Signing, ratifying and entering into force are stages in the life of a treaty."}]},
-   {id:"e4u11-q38", lesson:"e4u11-l5", level:2, q:"Why does the human rights layer of non-refoulement matter for a state that is not party to the Refugee Convention?", options:[
+   {id:"e4u11-q38", lesson:"e4u11-l5", level:2, q:"A state is not a party to the Refugee Convention and wants to send people back to a country where they are in danger. Why do human rights treaties still matter?", options:[
      {t:"Other treaties, such as the ICCPR, forbid such returns too", ok:true, why:"The Convention against Torture and the ICCPR forbid their states parties to return anyone to a real risk of torture. Many Asian states are outside the Refugee Convention but are parties to these treaties."},
      {t:"Non-refoulement applies only to Refugee Convention parties", why:"Human rights treaties contain their own obligations on non-refoulement."},
      {t:"It does not matter at all", why:"It matters a lot in regions where few states are parties to the Refugee Convention."},
      {t:"It applies only to recognized refugees", why:"Everyone is protected against return to torture, not only recognized refugees."}]},
    {id:"e4u11-q39", lesson:"e4u11-l5", level:2, q:"What did the UN Human Rights Committee decide in *Teitiota v. New Zealand* (views published 2020)?", options:[
-     {t:"No violation, but a door left open", ok:true, why:"The Committee found no violation on the facts of the case. But it said that climate change could in future make return unlawful under the right to life."},
-     {t:"New Zealand must grant him refugee status", why:"The Committee found no violation, so New Zealand didn’t have to do this."},
+     {t:"No violation, but future claims could succeed", ok:true, why:"The Committee found no violation on the facts of the case. But it said that climate change could in future make return unlawful under the right to life."},
+     {t:"New Zealand must grant Teitiota refugee status", why:"The Committee found no violation, so New Zealand didn’t have to do this."},
      {t:"Climate change is irrelevant to human rights", why:"The Committee said that climate change could be relevant."},
      {t:"The case was inadmissible", why:"The Committee did examine the merits of the case."}]},
    {id:"e4u11-q40", lesson:"e4u11-l5", level:1, q:"What was distinctive about South Africa’s Truth and Reconciliation Commission?", options:[
@@ -1365,7 +1365,7 @@ ICA.addUnit({
      {t:"It prosecuted all perpetrators in an international court", why:"The TRC wasn’t a court, and it offered amnesty."},
      {t:"It was run by the United Nations", why:"The TRC was a national body, created by South African law."},
      {t:"It refused to hear victims", why:"Hearings with victims were central to the TRC’s work."}]},
-   {id:"e4u11-q41", lesson:"e4u11-l5", level:2, q:"What is a distinctive feature of Timor-Leste’s CAVR?", options:[
+   {id:"e4u11-q41", lesson:"e4u11-l5", level:2, q:"What is a distinctive feature of the CAVR, Timor-Leste’s truth commission?", options:[
      {t:"Community reconciliation and the report *Chega!*", ok:true, why:"The CAVR’s Community Reconciliation Process handled lesser offenses. *Chega!* estimated that there were at least 102,800 conflict-related deaths."},
      {t:"It covered only the year 1999", why:"The CAVR’s mandate ran from April 1974 to October 1999."},
      {t:"It sentenced Indonesian generals in its own court", why:"The CAVR had no power to prosecute anyone."},

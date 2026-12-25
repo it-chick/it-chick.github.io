@@ -1694,7 +1694,7 @@ ICA.addUnit({
        "why": "You’re safe now, so you can ask an expert for advice."
       },
       {
-       "t": "Tell them which products were used",
+       "t": "Tell the experts which products were used",
        "why": "When the experts know the names of the products, they can decide what you need."
       }
      ]
@@ -2142,7 +2142,7 @@ ICA.addUnit({
      "id": "h1u2-l4-x3",
      "after": 3,
      "type": "sort",
-     "q": "Clean it yourself, or call someone? Imagine that you’re a healthy adult.",
+     "q": "Mold at home: clean it yourself, or call someone? Imagine that you’re a healthy adult.",
      "buckets": [
       "Clean it yourself",
       "Call the owner or a professional"
@@ -3111,7 +3111,7 @@ ICA.addUnit({
      "id": "h1u2-l6-x1",
      "after": 1,
      "type": "number",
-     "q": "On your plan, **2 cm is 1 meter**. Your bed is 200 cm long. How long is the paper bed, in centimeters?",
+     "q": "On your floor plan, **2 cm is 1 meter**. Your bed is 200 cm long. How long do you draw the bed, in centimeters?",
      "answer": 4,
      "tol": 0,
      "unit": "cm",
@@ -3136,7 +3136,7 @@ ICA.addUnit({
      "id": "h1u2-l6-x2",
      "after": 4,
      "type": "match",
-     "q": "Match each problem in the cramped room with the change that solves it.",
+     "q": "A cramped room has a wardrobe, a desk, a bed and a laundry rack. Match each problem with the change that solves it.",
      "pairs": [
       [
        "The window is half hidden",
@@ -3144,7 +3144,7 @@ ICA.addUnit({
        "You’ll have more light, and the wardrobe won’t stand against a cold wall anymore."
       ],
       [
-       "The worker sits in the dark",
+       "The person at the desk sits in the dark",
        "Put the desk beside the window",
        "The person has daylight there. Light from the side is comfortable for your eyes and for a screen."
       ],
@@ -3192,7 +3192,7 @@ ICA.addUnit({
      "id": "h1u2-l6-x4",
      "after": 5,
      "type": "spot",
-     "q": "Someone describes a new plan for the same room. Tap the parts that you’d **change**.",
+     "q": "Someone describes a new plan for a small room. Tap the parts that you’d **change**.",
      "ask": "should be changed",
      "parts": [
       {
@@ -3769,7 +3769,7 @@ ICA.addUnit({
    "q": "A coworker mixed two cleaners in a small bathroom and is coughing. What do you do first?",
    "options": [
     {
-     "t": "Pour the bucket into the toilet, and flush twice",
+     "t": "Pour the mixture into the toilet, and flush twice",
      "why": "You’d go into the gas yourself, and then two people need help."
     },
     {
@@ -4041,7 +4041,7 @@ ICA.addUnit({
    "id": "h1u2-q29",
    "lesson": "h1u2-l5",
    "level": 3,
-   "q": "You want to hang a shelf in a very old building. The wall has an old board that you can’t name. What’s the best next step?",
+   "q": "You want to hang a shelf in a very old building. You don’t know what the old board on the wall is made of. What’s the best next step?",
    "options": [
     {
      "t": "Drill one small hole, and look at the dust",
@@ -4141,7 +4141,7 @@ ICA.addUnit({
    "id": "h1u2-q33",
    "lesson": "h1u2-l6",
    "level": 2,
-   "q": "The scale is 2 cm for 1 meter. A desk is 150 cm wide. How wide is the paper desk?",
+   "q": "On your floor plan, 2 cm is 1 meter. A desk is 150 cm wide. How wide do you draw the desk?",
    "options": [
     {
      "t": "1.5 cm",
@@ -4166,11 +4166,11 @@ ICA.addUnit({
    "id": "h1u2-q34",
    "lesson": "h1u2-l6",
    "level": 2,
-   "q": "Why does the desk in the new plan stand **sideways** to the window?",
+   "q": "Why is it a good idea to put a desk **sideways** to a window?",
    "options": [
     {
      "t": "The desk is too wide to fit under the window",
-     "why": "The desk would fit there. It stands sideways because of the light."
+     "why": "The width of the desk isn’t the point. A desk stands sideways because of the light."
     },
     {
      "t": "The light comes from the side, not into the eyes",
@@ -4179,11 +4179,11 @@ ICA.addUnit({
     },
     {
      "t": "The person can hide the desk behind the bed",
-     "why": "The bed is on the other side of the room."
+     "why": "A desk beside a window isn’t hidden. It stands there because of the light."
     },
     {
      "t": "The desk keeps the window from being opened",
-     "why": "The desk shouldn’t block the window, because it must stay easy to open."
+     "why": "A desk shouldn’t block a window, because the window must stay easy to open."
     }
    ]
   },
@@ -4216,7 +4216,7 @@ ICA.addUnit({
    "id": "h1u2-q36",
    "lesson": "h1u2-l6",
    "level": 3,
-   "q": "Your paper plan looks perfect. After two days in the real room, you never use the new desk place. What do you do?",
+   "q": "Your floor plan looks perfect. You try it in the real room, but after two days you still never use the desk in its new place. What do you do?",
    "options": [
     {
      "t": "Force yourself to use it, because the plan was right",

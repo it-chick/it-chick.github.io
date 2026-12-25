@@ -746,7 +746,7 @@ ICA.addUnit({
      "id": "b1u2-l1-x5",
      "after": 3,
      "type": "spot",
-     "q": "The nurse finds this website. Tap the parts that are a reason to leave and walk in through the front door.",
+     "q": "A nurse finds this visa website. Tap the parts that are a reason to leave it and look for the official website instead.",
      "ask": "is a reason to leave",
      "parts": [
       {
@@ -790,7 +790,7 @@ ICA.addUnit({
      "id": "b1u2-l1-x6",
      "after": 5,
      "type": "mcq",
-     "q": "Which rule note will still help the cook in three months?",
+     "q": "A cook who plans to move abroad writes notes about the rules. Which note will still help in three months?",
      "options": [
       {
        "t": "“Partner can work!!! Saw it on the official site.”",
@@ -1188,7 +1188,7 @@ ICA.addUnit({
      "id": "b1u2-l2-x3",
      "after": 3,
      "type": "number",
-     "q": "In country B, visitors may stay 60 days in a calendar year. The day of arrival and the day of departure both count. The online worker was there from March 3 to March 25, and from June 10 to June 27. How many days are left this year?",
+     "q": "In country B, visitors may stay 60 days in a calendar year. The day of arrival and the day of departure both count. An online worker was there from March 3 to March 25, and from June 10 to June 27. How many days are left this year?",
      "answer": 19,
      "tol": 0,
      "unit": "days",
@@ -1244,7 +1244,7 @@ ICA.addUnit({
      "id": "b1u2-l2-x5",
      "after": 2,
      "type": "sort",
-     "q": "Use the examples from December 2026 in the lesson. Which statements do they support?",
+     "q": "December 2026: Germany’s migration office says that people who join family there are entitled to work. In Singapore, a partner with a family pass who wants a job can apply for a work pass. Which statements do these facts support?",
      "buckets": [
       "Supported",
       "Not supported"
@@ -1281,7 +1281,7 @@ ICA.addUnit({
      "id": "b1u2-l2-x6",
      "after": 5,
      "type": "mcq",
-     "q": "The restaurant closes suddenly. The cook’s permission is tied to that restaurant. What’s the best first step this week?",
+     "q": "A cook’s work permission is tied to one restaurant, and that restaurant closes suddenly. What’s the best first step this week?",
      "options": [
       {
        "t": "Start at another restaurant at once, and explain later",
@@ -1666,7 +1666,7 @@ ICA.addUnit({
      "id": "b1u2-l3-x2",
      "after": 3,
      "type": "mcq",
-     "q": "The cook lives in country B now. The marriage certificate is from country C. All three countries are in the Convention and apply it to each other. Who can add the apostille?",
+     "q": "A cook is a citizen of country A and lives in country B. The cook’s marriage certificate is from country C. All three are in the Apostille Convention and apply it to each other. Who can add the apostille?",
      "options": [
       {
        "t": "The office named by country A, because the cook is a citizen there",
@@ -1691,7 +1691,7 @@ ICA.addUnit({
      "id": "b1u2-l3-x3",
      "after": 4,
      "type": "sort",
-     "q": "The cook’s family will apply in eight months. Country B wants police certificates that are no more than 90 days old. It sets no age limit for birth certificates. What should they start now, and what later?",
+     "q": "A family will apply for visas in eight months. Country B wants police certificates that are no more than 90 days old. It sets no age limit for birth certificates. What should they start now, and what later?",
      "buckets": [
       "Start now",
       "Wait for a planned day"
@@ -1710,7 +1710,7 @@ ICA.addUnit({
       {
        "t": "Ask for a new copy of the birth certificate",
        "b": 0,
-       "why": "The office at home may be slow, and the list doesn’t say how old the copy may be."
+       "why": "The office at home may be slow, and country B sets no age limit for this paper."
       },
       {
        "t": "Find out who may translate for country B",
@@ -1800,7 +1800,7 @@ ICA.addUnit({
      "id": "b1u2-l3-x6",
      "after": 5,
      "type": "mcq",
-     "q": "The year on the nurse’s certificate is wrong: 2015 instead of 2016. What should the nurse do?",
+     "q": "A nurse’s training certificate shows the wrong year: 2015 instead of 2016. What should the nurse do?",
      "options": [
       {
        "t": "Correct it neatly in the same color of ink",
@@ -2197,14 +2197,14 @@ ICA.addUnit({
      "id": "b1u2-l4-x2",
      "after": 2,
      "type": "order",
-     "q": "Someone offers paid visa advice. Put the check in order.",
+     "q": "Someone offers you paid visa advice. Put the steps for checking this person in order.",
      "items": [
       {
        "t": "Ask for the full name and registration number",
        "why": "You need the name and the number to search the register."
       },
       {
-       "t": "Walk to the register from the authority’s website",
+       "t": "Open the register through the authority’s website",
        "why": "If you start at the authority’s website, you know that the register is real."
       },
       {
@@ -2225,7 +2225,7 @@ ICA.addUnit({
      "id": "b1u2-l4-x3",
      "after": 2,
      "type": "mcq",
-     "q": "The name and number are in the register. But the register shows a different phone number and city. What now?",
+     "q": "Someone offers you paid visa advice. Their name and number are in the official register, but it shows a different phone number and city. What now?",
      "options": [
       {
        "t": "It’s fine, because the name and number are correct",
@@ -2292,7 +2292,7 @@ ICA.addUnit({
      "id": "b1u2-l4-x5",
      "after": 4,
      "type": "spot",
-     "q": "The online worker looks at an offer. Tap the parts to refuse or question before paying.",
+     "q": "You get an offer from a visa service. Tap the parts to refuse or question before paying.",
      "ask": "should be questioned before paying",
      "parts": [
       {
@@ -2676,7 +2676,7 @@ ICA.addUnit({
      "id": "b1u2-l5-x1",
      "after": 1,
      "type": "sort",
-     "q": "The online worker packs a folder. Which section does each paper belong to?",
+     "q": "An online worker sorts visa papers into a folder with sections. Which section does each paper belong to?",
      "buckets": [
       "1 Who we are",
       "2 Work and study",
@@ -2719,7 +2719,7 @@ ICA.addUnit({
      "id": "b1u2-l5-x2",
      "after": 2,
      "type": "spot",
-     "q": "Look at another family’s index. They will arrive on August 25, 2027 and apply on June 2, 2027. The list asks for passports valid six months after arrival, and police certificates no more than 90 days old when they apply. Tap the lines that show a problem.",
+     "q": "A family will apply on June 2, 2027 and arrive on August 25. They need passports valid six months after arrival, police certificates at most 90 days old on June 2, and a marriage certificate with apostille and translation. Tap the problems.",
      "ask": "shows a problem",
      "parts": [
       {
@@ -2737,7 +2737,7 @@ ICA.addUnit({
       {
        "t": "Child’s birth certificate: issued 2020, apostille and translation done",
        "flag": false,
-       "why": "The list doesn’t say how old a birth certificate may be, so this one is fine."
+       "why": "The rules don’t say how old a birth certificate may be, so this one is fine."
       },
       " ",
       {
@@ -2749,7 +2749,7 @@ ICA.addUnit({
       {
        "t": "Marriage certificate: translation done, no apostille",
        "flag": true,
-       "why": "The list asks for a translation and an apostille, and the apostille is missing."
+       "why": "The family needs a translation and an apostille, and the apostille is missing."
       },
       " ",
       {
@@ -2763,7 +2763,7 @@ ICA.addUnit({
      "id": "b1u2-l5-x3",
      "after": 4,
      "type": "number",
-     "q": "The online worker must travel on a fixed day. A decision can take up to 30 days. The worker wants a buffer of 14 days, and needs 21 days to collect the papers. How many days before the trip should the work on the papers begin?",
+     "q": "Someone must travel on a fixed day. A decision can take up to 30 days. This person wants a buffer of 14 days, and needs 21 days to collect the papers. How many days before the trip should the work on the papers begin?",
      "answer": 65,
      "tol": 0,
      "unit": "days",
@@ -2819,7 +2819,7 @@ ICA.addUnit({
      "id": "b1u2-l5-x5",
      "after": 4,
      "type": "mcq",
-     "q": "The page says: “Most decisions are made within 3 weeks. Some take up to 10 weeks.” Which number belongs in the timeline?",
+     "q": "An official page says: “Most decisions are made within 3 weeks. Some take up to 10 weeks.” Which waiting time should your plan use?",
      "options": [
       {
        "t": "3 weeks, because most people have their answer by then",
@@ -3387,7 +3387,7 @@ ICA.addUnit({
    "id": "b1u2-q06",
    "lesson": "b1u2-l1",
    "level": 3,
-   "q": "A cousin moved to country B in 2022 and says that no health check is needed. What makes this answer weak for the cook in 2027?",
+   "q": "A cook’s cousin moved to country B in 2022 and says that no health check is needed. Why is this a weak answer for the cook in 2027?",
    "options": [
     {
      "t": "Family members are usually wrong about visas",
@@ -3512,7 +3512,7 @@ ICA.addUnit({
    "id": "b1u2-q11",
    "lesson": "b1u2-l2",
    "level": 3,
-   "q": "A page says: “If you apply before your permit expires, you may continue to work under the same conditions.” The cook applied in time and now wants to change restaurants while waiting. What does the sentence allow?",
+   "q": "A page says: “If you apply before your permit expires, you may continue to work under the same conditions.” A cook applied in time and now wants to change restaurants while waiting. What does the sentence allow?",
    "options": [
     {
      "t": "Work in any restaurant until the decision arrives",
@@ -3787,20 +3787,20 @@ ICA.addUnit({
    "id": "b1u2-q22",
    "lesson": "b1u2-l4",
    "level": 2,
-   "q": "All official letters go to the cook’s adviser. The adviser is on holiday, and a deadline passes. In a country with Australia’s rule, what counts?",
+   "q": "In Australia, an adviser can be your **authorized recipient**, who gets your official visa letters. Yours is on holiday when a letter arrives, and a deadline passes. Which statement is right?",
    "options": [
     {
-     "t": "The deadline starts when the cook hears about it",
-     "why": "In that country, the letter counts as received when it reaches the adviser."
+     "t": "The deadline starts when you hear about it",
+     "why": "In Australia, a letter to your authorized recipient counts as received when it reaches that person."
     },
     {
      "t": "The deadline doesn’t apply during holidays",
-     "why": "The lesson doesn’t mention an exception for holidays."
+     "why": "The rule has no exception for your adviser’s holiday."
     },
     {
-     "t": "The letter counts as received by the cook",
+     "t": "The letter counts as received by you",
      "ok": true,
-     "why": "The letter counts from the day the adviser gets it, so agree that each one is forwarded on the same day."
+     "why": "The letter counts from the day your adviser gets it, so agree that each one is forwarded on the same day."
     },
     {
      "t": "The adviser gets a new deadline",
@@ -3812,7 +3812,7 @@ ICA.addUnit({
    "id": "b1u2-q23",
    "lesson": "b1u2-l4",
    "level": 3,
-   "q": "Two offers: A is registered, costs 600, and says “I see two risks in your case.” B isn’t in the register, costs 250, and says “No risk at all.” The country only allows registered people to charge. Which reason matters most?",
+   "q": "A is a registered adviser, charges 600 and says “I see two risks in your case.” B isn’t registered, charges 250 and says “No risk at all.” Only registered people may charge in this country. What matters most?",
    "options": [
     {
      "t": "B is cheaper, and the risks are the same",
@@ -3912,7 +3912,7 @@ ICA.addUnit({
    "id": "b1u2-q27",
    "lesson": "b1u2-l5",
    "level": 2,
-   "q": "Arrival: September 1. A decision can take up to 6 weeks. The buffer is 2 weeks. When is the day to apply?",
+   "q": "You want to arrive on September 1. A decision can take up to 6 weeks, and you want a buffer of 2 weeks. On which day should you plan to apply?",
    "options": [
     {
      "t": "July 7",

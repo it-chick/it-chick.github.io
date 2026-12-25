@@ -229,8 +229,8 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u5-l6-x1", after:2, type:"mcq", q:"On a recipe site, a script runs `document.cookie = \"lang=es\";`. The next day, Lucía opens another page on the same site. That page runs `console.log(\"Cookies: \" + document.cookie);`. What appears in the Console?", options:[
-      {t:"Cookies: lang=es", ok:true, why:"The browser kept yesterday’s cookie and gives it to every page on the same site, just like `visits=1` in Your turn 1."},
+    {id:"t1u5-l6-x1", after:2, type:"mcq", q:"On a recipe site, a script runs `document.cookie = \"lang=es\";`. A minute later, Lucía opens another page on the same site. That page runs `console.log(\"Cookies: \" + document.cookie);`. What appears in the Console?", options:[
+      {t:"Cookies: lang=es", ok:true, why:"The browser kept the cookie, so every page on the same site can read it."},
       {t:"Cookies: (with nothing after it)", why:"The list would only be empty if the cookie had been deleted, for example with `max-age=0`. A cookie stays until it expires."},
       {t:"Cookies: document.cookie", why:"`document.cookie` isn’t in quotes, so JavaScript reads the cookies and doesn’t show the words themselves."},
       {t:"An error, because the page didn’t set the cookie itself", why:"Any page on a site can read that site’s cookies, no matter which page set them."}
@@ -509,7 +509,7 @@ ICA.addUnit({
     {id:"t1u5-l2-x7", after:2, type:"mcq", q:"Dmitri turns off the advertising ID setting on his Windows laptop. What changes?", options:[
       {t:"Apps stop using that ID to personalize ads", ok:true, why:"Microsoft says that Dmitri won’t see fewer ads. They just won’t be personalized with this ID."},
       {t:"All ads disappear from Windows and every website", why:"The setting only stops apps from using the Windows advertising ID. The ads are still there."},
-      {t:"Websites can no longer use cookies", why:"You control cookies in each browser (Lesson 3), not with this Windows setting."},
+      {t:"Websites can no longer use cookies", why:"You control cookies in each browser, not with this Windows setting."},
       {t:"His Microsoft account history is deleted", why:"Dmitri can delete that history separately, in the Microsoft privacy dashboard."}
     ]},
     {id:"t1u5-l2-x9", after:3, type:"sort", q:"Sione wants strangers to see as little as possible, but his friends and family to keep in touch easily. Sort each setting choice.", buckets:["Fits his goal","Shares more than he wants"], items:[
@@ -1373,7 +1373,7 @@ ICA.addUnit({
     {id:"t1u5-l11-x1", after:3, type:"mcq", q:"Someone Dmitri met online says they will send an intimate photo of him to his family unless he pays $500 today. What should he do?", options:[
       {t:"Not pay, stop contact, keep the messages, and report to the platform and the police", ok:true, why:"Official advice says that paying usually leads to more demands. Blocking stops the contact, and the saved messages are evidence. With his reports, the platform can start removing the photo and the police can investigate."},
       {t:"Pay quickly, because then the photo will be deleted", why:"Dmitri can’t make sure that the photo is really deleted, and paying usually leads to more demands."},
-      {t:"Delete all his social media accounts at once", why:"If Dmitri deletes his accounts, he may lose evidence. eSafety suggests pausing (deactivating) them if needed."},
+      {t:"Delete all his social media accounts at once", why:"If Dmitri deletes his accounts, he may lose evidence. eSafety, Australia’s online safety agency, suggests pausing (deactivating) them if needed."},
       {t:"Reply and argue, so the person knows he isn’t scared", why:"If Dmitri replies, he stays in contact, and the person gets more chances to pressure him."}
     ]},
     {id:"t1u5-l5-x7", after:4, type:"mcq", q:"Sione’s friend says she’s being mocked in a group chat. What’s the most helpful first response?", options:[
@@ -2498,7 +2498,7 @@ ICA.addUnit({
    {id:"t1u5-q64", lesson:"t1u5-l5", level:2, q:"Dmitri’s app timer for a video app runs out, and his phone offers to ignore the limit for today. What is the timer for?", options:[
      {t:"A pause, so he can decide on purpose whether to keep watching", ok:true, why:"A timer for adults is a gentle reminder, not a lock. It gives Dmitri a moment to choose."},
      {t:"A lock that only a parent can open", why:"Controls that a parent manages can work like that, but Dmitri set this timer for himself."},
-     {t:"A punishment for using the app too much", why:"The lesson describes a timer as a reminder that you chose for yourself. It isn’t a punishment."},
+     {t:"A punishment for using the app too much", why:"A timer that you set yourself is a reminder that you chose. It isn’t a punishment."},
      {t:"A way to make the app show fewer ads", why:"A timer limits your time in the app. It doesn’t change the ads."}
    ]},
    {id:"t1u5-q65", lesson:"t1u5-l11", level:2, q:"Someone makes a fake profile with Mei’s name and photos, and messages her friends asking for money. What should she do?", options:[

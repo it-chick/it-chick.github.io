@@ -241,7 +241,7 @@ ICA.addUnit({
      "id": "e2u27-l1-x2",
      "after": 2,
      "type": "mcq",
-     "q": "Why did McGarrigle and Donaldson let a teddy bear mess up the row?",
+     "q": "McGarrigle and Donaldson asked children if a row of counters still had the same number after it was spread out or pushed together. Why did they let a teddy bear mess up the row?",
      "options": [
       {
        "t": "So that the change looked like an accident, and not like a hint from the adult",
@@ -291,7 +291,7 @@ ICA.addUnit({
      "id": "e2u27-l1-x4",
      "after": 3,
      "type": "sort",
-     "q": "How strong is the evidence for each statement, according to this lesson?",
+     "q": "How strong is the research evidence for each statement?",
      "buckets": [
       "Well supported",
       "Still open"
@@ -815,7 +815,7 @@ ICA.addUnit({
      "id": "e2u27-l2-x6",
      "after": 5,
      "type": "spot",
-     "q": "An advertisement for an app. Tap the claims that the evidence in this lesson doesn’t support.",
+     "q": "An advertisement for a brain-game app. Tap the claims that research doesn’t support.",
      "ask": "isn’t supported",
      "parts": [
       {
@@ -1609,7 +1609,7 @@ ICA.addUnit({
      "id": "e2u27-l4-x2",
      "after": 2,
      "type": "match",
-     "q": "Hiro laughs out loud during a film. Match each answer to one of the three questions with what it suggests.",
+     "q": "Hiro laughs out loud during a film. Match each fact about the laugh with what it suggests.",
      "pairs": [
       [
        "Everyone in the cinema is laughing",
@@ -1720,7 +1720,7 @@ ICA.addUnit({
      "id": "e2u27-l4-x6",
      "after": 6,
      "type": "order",
-     "q": "Your housemate has left the kitchen in a mess again. Put these steps in the order that fits the lesson.",
+     "q": "Your housemate has left the kitchen in a mess again. Put these steps in a fair and sensible order.",
      "items": [
       {
        "t": "Say what you saw: “The pans from last night are still here”",
@@ -2073,7 +2073,7 @@ ICA.addUnit({
      "id": "e2u27-l5-x2",
      "after": 2,
      "type": "order",
-     "q": "Put the five links of helping in order.",
+     "q": "Before somebody helps in an emergency, five things have to happen. Put them in order.",
      "items": [
       {
        "t": "Notice that something is happening",
@@ -2165,7 +2165,7 @@ ICA.addUnit({
      "id": "e2u27-l5-x5",
      "after": 3,
      "type": "mcq",
-     "q": "Which sentence sums up the research best?",
+     "q": "Which sentence sums up the research on bystanders best?",
      "options": [
       {
        "t": "The larger the crowd, the less help a person gets",
@@ -2178,7 +2178,7 @@ ICA.addUnit({
       {
        "t": "Others can slow each of us down, and yet somebody usually helps in real conflicts",
        "ok": true,
-       "why": "This sentence covers both the experiments and the camera study."
+       "why": "This sentence covers both the lab experiments and the camera study of real conflicts."
       },
       {
        "t": "People help only in dangerous situations",
@@ -2948,7 +2948,7 @@ ICA.addUnit({
      "id": "e2u27-l7-x1",
      "after": 0,
      "type": "mcq",
-     "q": "In Bushman’s study, why was the group that sat quietly so important?",
+     "q": "In Bushman’s study, angry students either hit a punching bag or sat quietly. Why was the quiet group so important?",
      "options": [
       {
        "t": "It showed what happens to anger when people do nothing special.",
@@ -3039,7 +3039,7 @@ ICA.addUnit({
      "id": "e2u27-l7-x4",
      "after": 2,
      "type": "match",
-     "q": "Match each kind of help to the step where it works.",
+     "q": "Anger can be seen as a chain: a spark, your reading of it, heat in the body, then an act. Match each kind of help to the step where it works.",
      "pairs": [
       [
        "More benches and shade at a waiting place",
@@ -3092,7 +3092,7 @@ ICA.addUnit({
      "id": "e2u27-l7-x6",
      "after": 5,
      "type": "mcq",
-     "q": "In the study in Liberia, chance decided who got the sessions, the money, both or neither. What did the researchers find after ten years?",
+     "q": "In a study in Liberia, men involved in crime and violence got therapy sessions, money, both or neither, by chance. What did the researchers find after ten years?",
      "options": [
       {
        "t": "Only the money, given without any sessions, still made a difference.",
@@ -7452,7 +7452,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Plant memory gets stronger in every person with each year of life",
-     "why": "You can’t jump from one village to everyone. The study also compared two groups and didn’t follow how anyone changed."
+     "why": "You can’t jump from one village to everyone. This comparison also looks at two groups and doesn’t follow how anyone changed."
     },
     {
      "t": "The older group grew up using these plants, so it may be a cohort effect",
@@ -7823,7 +7823,7 @@ ICA.addUnit({
    "id": "e2u27-q24",
    "lesson": "e2u27-l4",
    "level": 3,
-   "q": "Samira’s boss shouts at her nearly every week. A colleague says: “He’s under pressure, so you have to understand.” Which answer fits the lesson best?",
+   "q": "Samira’s boss shouts at her nearly every week. A colleague says: “He’s under pressure, so you have to understand.” Which answer is best?",
    "options": [
     {
      "t": "The pressure explains it, so it’s fine",
@@ -7873,7 +7873,7 @@ ICA.addUnit({
    "id": "e2u27-q26",
    "lesson": "e2u27-l5",
    "level": 1,
-   "q": "What did researchers conclude in 2007 about the “38 witnesses”?",
+   "q": "What did researchers conclude in 2007 about the story of the “38 witnesses” to a 1964 attack in New York?",
    "options": [
     {
      "t": "There were even more witnesses than the newspaper had said",
@@ -7973,7 +7973,7 @@ ICA.addUnit({
    "id": "e2u27-q30",
    "lesson": "e2u27-l5",
    "level": 3,
-   "q": "A city wants to use the camera study to say: “Nobody needs help from the police any more, because bystanders step in.” What’s the best objection?",
+   "q": "A city cites a study of street conflicts caught on camera and says: “Nobody needs help from the police anymore, because bystanders step in.” What’s the best objection?",
    "options": [
     {
      "t": "The study looked at public conflicts on camera, not at every kind of danger",
@@ -8123,7 +8123,7 @@ ICA.addUnit({
    "id": "e2u27-q36",
    "lesson": "e2u27-l6",
    "level": 3,
-   "q": "A company sells a “love test” for couples. It asks for age, income and personality, and predicts how happy they’ll be in ten years. What does the 2020 study suggest?",
+   "q": "A company sells a “love test” that predicts from age, income and personality how happy a couple will be in ten years. What does a large 2020 study of couples suggest?",
    "options": [
     {
      "t": "The test should work, because these are the strongest signs",
@@ -8190,7 +8190,7 @@ ICA.addUnit({
     },
     {
      "t": "Anger can be learned by watching other people who are angry.",
-     "why": "You’re thinking of learning by watching. Unit 6 has a lesson about it."
+     "why": "You’re thinking of learning by watching, which is a different idea."
     }
    ]
   },
@@ -8273,7 +8273,7 @@ ICA.addUnit({
    "id": "e2u27-q42",
    "lesson": "e2u27-l7",
    "level": 3,
-   "q": "A city wants fewer fights at its night bus stops. Which plan uses the most steps of the chain from spark to act?",
+   "q": "Anger can be seen as a chain: a spark, your reading of it, heat in the body, then an act. A city wants fewer fights at night bus stops. Which plan works on the most steps?",
    "options": [
     {
      "t": "Bigger fines for fighting, on large signs",
@@ -8423,7 +8423,7 @@ ICA.addUnit({
    "id": "e2u27-q48",
    "lesson": "e2u27-l8",
    "level": 3,
-   "q": "A company offers a free relaxation app. Staff still work 12 hours a day with no pause and no say in their tasks. How would the lesson judge this?",
+   "q": "A company offers a free relaxation app. Staff still work 12 hours a day with no pause and no say in their tasks. What’s the fairest judgment?",
    "options": [
     {
      "t": "The app is useless, because relaxation has no effect on anybody.",

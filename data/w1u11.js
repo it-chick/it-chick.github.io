@@ -130,7 +130,7 @@ ICA.addUnit({
       {t:"About 79%", ok:true, why:"In the study, 79% always scanned. It was the usual way to look at a new page."},
       {t:"About half", why:"Many more than half of the test users scanned."},
       {t:"About 30%", why:"The share was much higher, because most test users scanned."}]},
-    {id:"w1u11-l1-x2", after:2, type:"match", q:"Match each rewrite in the 1997 study with how much it improved usability.", pairs:[
+    {id:"w1u11-l1-x2", after:2, type:"match", q:"Nielsen’s 1997 study tested rewrites of a website. Match each change with how much it improved usability.", pairs:[
       ["Concise text, about half the words","58% better","No other single change in the study helped as much as cutting the text."],
       ["A scannable layout","47% better","This version had headings, lists and key words that stood out."],
       ["Objective language, no sales talk","27% better","Even when it was the only change, removing the marketese helped a lot."],
@@ -319,7 +319,7 @@ ICA.addUnit({
       ["More","More about the new bin rules","The better link says what readers will learn more about."],
       ["Download","Download the menu (PDF, 1 MB)","The better link names the file, its format and its size."],
       ["See here for times","Train times to the airport","The better link puts the topic first."]]},
-    {id:"w1u11-l2-x8", after:10, type:"mcq", q:"The title is “Book a bulky waste pickup.” Which summary follows GOV.UK’s rules best?", options:[
+    {id:"w1u11-l2-x8", after:10, type:"mcq", q:"A web page is titled “Book a bulky waste pickup.” Which summary follows GOV.UK’s rules best?", options:[
       {t:"This page is about bulky waste pickups.", why:"This summary tells you what kind of page it is and repeats the title."},
       {t:"Welcome to our bulky waste page.", why:"This summary repeats the title and adds nothing to it."},
       {t:"Read on to find out everything you need to know about our bulky waste pickup service.", why:"This summary says that there’s information, but it doesn’t give any."},
@@ -597,7 +597,7 @@ ICA.addUnit({
       {t:"This week: class trip forms due Friday, plus sports day photos", ok:true, why:"Parents see the urgent item and its deadline first."},
       {t:"Please read this email very carefully", why:"This subject line asks parents to be careful, but it doesn’t say why."}]},
     {id:"w1u11-l4-x7", after:9, type:"match", q:"Match each part of a blog post with its job.", pairs:[
-      ["The title","Tells searchers the topic in their words","The rules for titles from Lesson 2 work here too."],
+      ["The title","Tells searchers the topic in their words","A blog title works like any page title: it uses the words that people search for."],
       ["The date and the author’s name","Show whether it is current and who is speaking","Readers look at the date and the author to decide whether they can trust the advice."],
       ["The opening","Says what the reader will get","The opening makes the point first, and a long story can come later."],
       ["The headings","Let readers scan for the part they need","Each heading says what readers will find under it."]]},
@@ -972,7 +972,7 @@ ICA.addUnit({
       {t:"Customer Contact Resolution Pathway", why:"Only the team uses these words, and people don’t search for them."},
       {t:"Customer Contact Resolution Pathway (CCRP)", why:"With an abbreviation, the title is even harder to understand."},
       {t:"Pathway", why:"This title is short, but it doesn’t say what the page is about."}]},
-    {id:"w1u11-q15", lesson:"w1u11-l3", level:1, q:"What does Section IV.h of the Federal Plain Language Guidelines warn against?", options:[
+    {id:"w1u11-q15", lesson:"w1u11-l3", level:1, q:"What do the US Federal Plain Language Guidelines tell writers to avoid?", options:[
       {t:"Using lists on web pages", why:"The guidelines recommend lists, so they don’t warn against them."},
       {t:"Short paragraphs", why:"The guidelines recommend short paragraphs, so they don’t warn against them."},
       {t:"Meaningless formal language", ok:true, why:"The section is called “Avoid meaningless formal language.” One example is “The purpose of this page is to…”"},
@@ -1068,7 +1068,7 @@ ICA.addUnit({
       {t:"A translation of the speech into another language", ok:true, why:"Subtitles usually translate the speech. In some countries, people also use the word for captions."},
       {t:"A short title under the video", why:"A short title under a video is a caption or a title."}]},
     {id:"w1u11-q34", lesson:"w1u11-l5", level:2, q:"Why should someone check automatic captions before publishing a video?", options:[
-      {t:"One wrong or missing word, such as “not,” can reverse the meaning", ok:true, why:"The WAI page says that automatic captions aren’t enough unless someone checks them."},
+      {t:"One wrong or missing word, such as “not,” can reverse the meaning", ok:true, why:"WAI says that automatic captions aren’t enough unless someone checks them."},
       {t:"Automatic captions are always in the wrong language", why:"The language is usually right, but automatic captions get some words wrong."},
       {t:"Automatic captions can’t show any punctuation, so sentences run together", why:"Missing punctuation isn’t the biggest risk. Wrong words are worse."},
       {t:"Captions are only allowed if a person typed them", why:"There’s no such rule. Somebody has to check the captions, but they don’t have to type them."}]},
@@ -1076,6 +1076,6 @@ ICA.addUnit({
       {t:"Room 4 has a large table and twelve chairs.", why:"Screen reader users would hear the same information twice."},
       {t:"Photo of the meeting room", why:"“Photo of” doesn’t add anything, and the text already describes the room."},
       {t:"No alt attribute at all, because the text next to the photo already explains the room", why:"If there’s no alt attribute, some screen readers read the file name."},
-      {t:"An empty alt: the text next to it already says it", ok:true, why:"If an image only repeats the text next to it, the decision tree treats it as decorative."}]}
+      {t:"An empty alt: the text next to it already says it", ok:true, why:"If an image only repeats the text next to it, WAI’s alt decision tree treats it as decorative."}]}
   ]
 });

@@ -695,7 +695,7 @@ ICA.addUnit({
      "id": "h1u13-l1-x4",
      "after": 3,
      "type": "mcq",
-     "q": "What does a circle map show that a family tree doesn’t?",
+     "q": "A circle map has you in the middle and people in rings around you. What does it show that a family tree doesn’t?",
      "options": [
       {
        "t": "The year and the place in which each person was born",
@@ -1621,7 +1621,7 @@ ICA.addUnit({
      "id": "h1u13-l3-x1",
      "after": 1,
      "type": "order",
-     "q": "A twelve-year-old wants to learn to cook rice. Put the handing-over in order.",
+     "q": "A girl of twelve wants to learn to cook rice. You hand the job over step by step. Put the steps in order.",
      "items": [
       {
        "t": "She stands next to you and watches",
@@ -2225,7 +2225,7 @@ ICA.addUnit({
      "id": "h1u13-l4-x5",
      "after": 4,
      "type": "sort",
-     "q": "Which kind of anchor is it?",
+     "q": "An anchor is something steady that helps you through change. Which kind of anchor is each one?",
      "buckets": [
       "Place",
       "Person",
@@ -2269,7 +2269,7 @@ ICA.addUnit({
      "id": "h1u13-l4-x6",
      "after": 3,
      "type": "mcq",
-     "q": "You think about writing to a friend after two years of silence. What did the 2022 experiments suggest?",
+     "q": "You think about writing to a friend after two years of silence. What did experiments from 2022 suggest?",
      "options": [
       {
        "t": "People are usually annoyed by an old contact",
@@ -2621,7 +2621,7 @@ ICA.addUnit({
      "id": "h1u13-l5-x1",
      "after": 0,
      "type": "sort",
-     "q": "Somebody’s trip to the café gets easier. Which half does each idea help?",
+     "q": "Somebody’s trip to the café gets easier. Does each idea change the person or the place?",
      "buckets": [
       "The person",
       "The place"
@@ -3789,7 +3789,7 @@ ICA.addUnit({
      "id": "h1u13-l7-x2",
      "after": 1,
      "type": "order",
-     "q": "An old neighbor stands in front of the stairs with two bags. Put the steps in order.",
+     "q": "An old neighbor stands in front of the stairs with two bags, and you want to help. Put the steps in order.",
      "items": [
       {
        "t": "Notice: he’s put the bags down and he’s holding the rail",
@@ -3838,7 +3838,7 @@ ICA.addUnit({
      "id": "h1u13-l7-x4",
      "after": 4,
      "type": "spot",
-     "q": "A community center writes about its open day. Tap the parts that fail the swap test.",
+     "q": "A community center writes about its open day. Tap the parts that fail the swap test: swap the age or group, and they sound odd.",
      "ask": "fails the swap test",
      "parts": [
       {
@@ -3876,7 +3876,7 @@ ICA.addUnit({
      "id": "h1u13-l7-x5",
      "after": 7,
      "type": "match",
-     "q": "In a needs map, you write what you’ve seen or heard. Match each guess with something that could really be seen.",
+     "q": "Match each guess about a person with something that you could really see or hear.",
      "pairs": [
       [
        "“He’s lazy.”",
@@ -4125,7 +4125,7 @@ ICA.addUnit({
    "id": "h1u13-q06",
    "lesson": "h1u13-l1",
    "level": 3,
-   "q": "Someone’s circle map has two friends in the first ring and a brother outside all the rings. What can you say?",
+   "q": "On a circle map, you’re in the middle, with people in rings around you. Someone’s map has two friends in the first ring and a brother outside all the rings. What can you say?",
    "options": [
     {
      "t": "The map is wrong, because a brother has to come before friends",
@@ -4900,7 +4900,7 @@ ICA.addUnit({
    "id": "h1u13-q37",
    "lesson": "h1u13-l7",
    "level": 1,
-   "q": "What does “needs stay, shapes change” mean?",
+   "q": "What does this mean: across a lifetime, “needs stay, shapes change”?",
    "options": [
     {
      "t": "People of all ages need play, rest and choices, in different forms",
@@ -4975,7 +4975,7 @@ ICA.addUnit({
    "id": "h1u13-q40",
    "lesson": "h1u13-l7",
    "level": 2,
-   "q": "Which note belongs in the column “What I see or hear”?",
+   "q": "You make two columns about a person: “What I see or hear” and “What they may need”. Which note belongs in the first one?",
    "options": [
     {
      "t": "“She’s spoiled.”",

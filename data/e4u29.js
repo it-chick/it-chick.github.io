@@ -125,7 +125,7 @@ ICA.addUnit({
       {t:"Poland joins the European Union.", why:"Poland became a member on May 1, 2004."},
       {t:"Law and Justice (PiS) wins a majority and begins to change the courts.", why:"PiS won this election in October 2015."},
       {t:"The EU’s Court of Justice rules against the system for disciplining judges.", why:"The Court of Justice made this ruling in July 2021."},
-      {t:"Voters in Jagodno wait in line until almost three in the morning.", why:"The long line in Jagodno was on election day, October 15, 2023."},
+      {t:"Voters in Jagodno wait in line until almost three in the morning on the day when PiS loses its majority.", why:"The long line in Jagodno was on election day, October 15, 2023."},
       {t:"Karol Nawrocki becomes president.", why:"Nawrocki took office in August 2025. He used the veto, as Andrzej Duda had done before him."}
     ]},
     {id:"e4u29-l1-x4", after:4, type:"sort", q:"Which country does each sentence describe?", buckets:["Hungary","Poland","Romania"], items:[
@@ -136,17 +136,17 @@ ICA.addUnit({
       {t:"The EU’s Court ordered payments of €1 million a day.", b:1, why:"Poland had not obeyed an earlier order, so the Court ordered these payments in October 2021."},
       {t:"A mathematician won the second attempt.", b:2, why:"Nicușor Dan, a mathematician, won Romania’s new election in May 2025."}
     ]},
-    {id:"e4u29-l1-x5", after:4, type:"spot", q:"A student’s notes on the Romanian case. Tap the sentences that are **wrong**.", ask:"wrong", parts:[
+    {id:"e4u29-l1-x5", after:4, type:"spot", q:"A student’s notes on Romania’s presidential election of 2024–2025. Tap the sentences that are **wrong**.", ask:"wrong", parts:[
       {t:"The court canceled the election before the second round was held.", flag:false, why:"The court made its decision two days before the second round."}, " ",
       {t:"The Venice Commission said that a court may never cancel an election.", flag:true, why:"The Commission said that a court may cancel an election in exceptional cases, if there are clear reasons and evidence."}, " ",
-      {t:"The papers described coordinated accounts on TikTok.", flag:false, why:"The papers did describe TikTok accounts that worked together."}, " ",
+      {t:"The intelligence papers that officials published described coordinated accounts on TikTok.", flag:false, why:"The papers did describe TikTok accounts that worked together."}, " ",
       {t:"Călin Georgescu won the new election in May 2025.", flag:true, why:"Nicușor Dan won the new election against George Simion."}, " ",
       {t:"People still disagree about whether the court was right.", flag:false, why:"Both sides have serious arguments, so the debate goes on."}
     ]},
-    {id:"e4u29-l1-x6", after:5, type:"match", q:"Match each explanation to the scholar or scholars.", pairs:[
+    {id:"e4u29-l1-x6", after:5, type:"match", q:"Match each point about democratic backsliding in Central and Eastern Europe to the scholar or scholars who made it.", pairs:[
       ["Leaders win by saying that “the real nation” is under attack","Milada Anna Vachudova","Vachudova’s article of 2020 looks at the strategies that parties use to win."],
-      ["EU money and party friends helped such governments to survive","R. Daniel Kelemen","Kelemen looks at how the EU itself was part of the problem."],
-      ["Is it a lasting turn, or only a swerve?","Lenka Buštíková and Petra Guasti","Buštíková and Guasti thought that only Hungary was close to a lasting turn."],
+      ["EU money and party friends helped governments that weakened democracy to survive","R. Daniel Kelemen","Kelemen looks at how the EU itself was part of the problem."],
+      ["Is democratic backsliding a lasting turn, or only a swerve?","Lenka Buštíková and Petra Guasti","Buštíková and Guasti thought that only Hungary was close to a lasting turn."],
       ["Don’t use Hungary and Poland as a model for the whole region","Licia Cianetti, James Dawson and Seán Hanley","These three ask readers to look at the problems that other countries have of their own."]
     ]},
     {id:"e4u29-l1-x7", after:5, type:"explain", q:"Explain to a friend why it can be hard to repair courts after an election, even when the new government has good intentions. Use Poland, and compare it with Hungary.", size:"3–5 sentences", hint:"What can each new government do with its share of seats? What happens to judges who are already in office?", model:"Judges who were appointed under the disputed rules stay in office, and they have decided many ordinary cases. If the new government ignores the rules to remove them, it does what it criticized. In Poland, the new majority can only pass ordinary laws, and the president can veto them. In Hungary, the new majority has two thirds of the seats, so it can change the constitution itself. Its problem is different: nothing stops it from writing rules that help only its own side.", points:["Says that judges and laws stay after an election","Explains the dilemma: obeying the rules changes little, and ignoring them repeats the harm","Mentions the president’s veto in Poland","Mentions the two-thirds majority in Hungary and its risk"]}
@@ -263,7 +263,7 @@ ICA.addUnit({
       ["Montenegro","A referendum in 2006 ended its union with Serbia","In Montenegro’s referendum, 55.5% voted to leave the union."],
       ["North Macedonia","It joined NATO in 2020, after it had changed its name","Greece had objected to the old name. The Prespa Agreement solved this, so the country could join."],
       ["Serbia","It is an EU candidate, but it has chosen not to join NATO","NATO bombed Serbia in 1999, and most people there are against joining."],
-      ["Slovenia","It joined both the EU and NATO in 2004","Slovenia was the first of the seven countries to join them."]
+      ["Slovenia","It joined both the EU and NATO in 2004","Slovenia was the first of the seven countries of the former Yugoslavia to join them."]
     ]},
     {id:"e4u29-l2-x2", after:2, type:"number", q:"The chair of Bosnia’s presidency passes to the next member every eight months. A term is four years. How many times does **each** of the three members chair the presidency in one full term?", answer:2, tol:0, unit:"times", why:"Four years are 48 months, and 48 ÷ 8 = 6 turns. With three members, that makes 6 ÷ 3 = **2** turns each.", wrongs:[
       {v:6, tol:0, why:"There are 6 turns for all three members together. Divide them by three."},
@@ -275,7 +275,7 @@ ICA.addUnit({
       {t:"Take a case to a European court", why:"Ana could go to a European court. Sejdić and Finci did, and they won."},
       {t:"Stand for the state presidency", ok:true, why:"The three seats are reserved for a Bosniak, a Croat and a Serb, so Ana can’t run as one of the “Others”. A European court ruled against this in 2009."}
     ]},
-    {id:"e4u29-l2-x4", after:3, type:"sort", q:"Who is most likely to say it?", buckets:["A leader of Republika Srpska","A civic party","A large Croat party"], items:[
+    {id:"e4u29-l2-x4", after:3, type:"sort", q:"In Bosnia and Herzegovina, who is most likely to say each sentence?", buckets:["A leader of Republika Srpska","A civic party","A large Croat party"], items:[
       {t:"“A foreign official has taken powers that were promised to us in 1995.”", b:0, why:"Leaders of Republika Srpska often use this argument against the High Representative, a foreign official."},
       {t:"“Voters from another group are choosing our member of the presidency.”", b:2, why:"Bosniaks and Croats vote together in the Federation. There are more Bosniaks, so some Croats feel that others choose their member."},
       {t:"“A form shouldn’t ask me for my ethnic group before I can run for office.”", b:1, why:"Civic parties put the citizen before the ethnic group, as Sejdić and Finci did in their case."},
@@ -294,7 +294,7 @@ ICA.addUnit({
       {t:"It becomes a candidate for the EU.", why:"The EU made it a candidate in 2005, but the dispute over the name wasn’t solved yet."},
       {t:"Two governments sign an agreement at Lake Prespa.", why:"The Prespa Agreement was signed on June 17, 2018."},
       {t:"It joins NATO under its new name.", why:"The country joined NATO in March 2020, after the name was settled."},
-      {t:"Parliament accepts a plan about Bulgarians and the constitution.", why:"Parliament voted for this plan in July 2022."}
+      {t:"Parliament accepts a plan that includes naming Bulgarians in the constitution.", why:"Parliament voted for this plan in July 2022."}
     ]},
     {id:"e4u29-l2-x7", after:5, type:"explain", q:"Choose one dispute from this lesson: the presidency of Bosnia and Herzegovina, Kosovo’s status or the Macedonian language. Explain it so that people on **both** sides would say, “Yes, that’s our view.”", size:"4–6 sentences", hint:"Name each side exactly. Use “says that” for claims. Add one fact that both sides accept.", model:"Kosovo’s parliament declared independence in 2008, and both sides accept that date. Kosovo’s government says that its people were oppressed and driven out by Serbia’s forces, and that they then chose their own state. It points to the many states that recognize it, among them the United States and most EU members. Serbia’s government says that Kosovo is still its province, and that Security Council Resolution 1244 confirms Serbia’s borders. It points out that Kosovo isn’t a UN member. The International Court of Justice said that the declaration didn’t violate international law, but it didn’t decide whether Kosovo is a state.", points:["Names who holds each view, not whole peoples","Gives each side’s best argument","Uses “says that” or similar words for claims","Includes a fact, a date or a document that both sides accept"]}
    ],
@@ -536,7 +536,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["eura-union-state","eura-gagauzia","eura-transnistria","breakaway-state","diaspora","sanctions"]}]}
    ],
    try:[
-    {id:"e4u29-l4-x1", after:1, type:"sort", q:"Belarus or Moldova?", buckets:["Belarus","Moldova"], items:[
+    {id:"e4u29-l4-x1", after:1, type:"sort", q:"Does each fact describe Belarus or Moldova?", buckets:["Belarus","Moldova"], items:[
       {t:"The constitution says that the country is neutral.", b:1, why:"Moldova’s constitution of 1994 says this. Belarus has a military alliance with Russia."},
       {t:"The same president has been in office since 1994.", b:0, why:"Alyaksandr Lukashenka has been president of Belarus since 1994."},
       {t:"Governments have lost elections and left.", b:1, why:"In Moldova, this has happened several times."},
@@ -544,7 +544,7 @@ ICA.addUnit({
       {t:"It has been an EU candidate since June 2022.", b:1, why:"Moldova became a candidate on the same day as Ukraine."},
       {t:"Large state companies make tractors and fertilizer.", b:0, why:"In Belarus, the state owns much of the industry."}
     ]},
-    {id:"e4u29-l4-x2", after:2, type:"mcq", q:"What did people get, and what did they give, in the “unwritten bargain” that researchers describe in Belarus?", options:[
+    {id:"e4u29-l4-x2", after:2, type:"mcq", q:"What did people get, and what did they give, in the “unwritten bargain” between state and society that researchers describe in Belarus?", options:[
       {t:"They got free elections and gave up their pensions.", why:"The state offered pensions as part of the bargain, so people didn’t give them up. And the elections weren’t free."},
       {t:"They got EU membership and gave up their currency.", why:"Belarus isn’t a member of the EU."},
       {t:"They got steady jobs and pay, and stayed out of politics.", ok:true, why:"People accepted this as long as the state looked after them. When wages stopped growing and the state seemed careless in the pandemic, the bargain got weaker."},
@@ -683,7 +683,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["eura-federal-subject","federalism","eura-foreign-agent-law","eura-list-experiment","social-desirability-bias","eura-informational-autocracy"]}]}
    ],
    try:[
-    {id:"e4u29-l5-x1", after:1, type:"mcq", q:"Why do Russian law and most other states give different numbers of federal subjects?", options:[
+    {id:"e4u29-l5-x1", after:1, type:"mcq", q:"Why does Russian law give a different number of Russia’s federal subjects (its regions and republics) than most other states do?", options:[
       {t:"Russia counts its time zones as subjects.", why:"Time zones have nothing to do with the number of federal subjects."},
       {t:"Russia has closed six of its poorer republics since 2018.", why:"No republic was closed. Russia’s list got longer."},
       {t:"Russia counts six regions of Ukraine that it has annexed.", ok:true, why:"The six are Crimea, Sevastopol and four other regions. The UN General Assembly calls these annexations invalid, so most states don’t count them."},
@@ -695,25 +695,25 @@ ICA.addUnit({
       ["A retired teacher in a village, who grows potatoes and has a pension","The third Russia","The third Russia is made up of villages and small towns."],
       ["A clerk in Tuva whose office is paid for by the federal budget","The fourth Russia","The fourth Russia is made up of poorer republics that depend on federal money."]
     ]},
-    {id:"e4u29-l5-x3", after:3, type:"sort", q:"Is this the rule **on paper**, or how it works **in practice**?", buckets:["On paper","In practice"], items:[
+    {id:"e4u29-l5-x3", after:3, type:"sort", q:"Is each sentence about Russia the rule **on paper**, or how things work **in practice**?", buckets:["On paper","In practice"], items:[
       {t:"The courts are independent.", b:0, why:"The constitution says this. But in political cases, judges almost never go against the state."},
       {t:"Candidates for governor need signatures that the ruling party can refuse.", b:1, why:"The ruling party can refuse to sign, and that keeps many opponents off the ballot."},
       {t:"A president may serve two terms.", b:0, why:"The constitution has this limit. But in 2020, the earlier terms of the man in office were set to zero."},
       {t:"Parties in the Duma rarely oppose the president’s main policies.", b:1, why:"There are several parties in the Duma, but they don’t form a real opposition."},
       {t:"Governors are chosen by voters.", b:0, why:"The law says that voters choose. But the choice is already limited before the vote."}
     ]},
-    {id:"e4u29-l5-x4", after:4, type:"spot", q:"Tap the sentences that are **not accurate**.", ask:"not accurate", parts:[
+    {id:"e4u29-l5-x4", after:4, type:"spot", q:"Tap the sentences about Russia and its “foreign agent” law that are **not accurate**.", ask:"not accurate", parts:[
       {t:"Only organizations, never single people, can be called foreign agents in Russia.", flag:true, why:"Later laws also covered media and single people."}, " ",
       {t:"Officials compare the law with one in the United States.", flag:false, why:"Officials point to a US law of 1938."}, " ",
       {t:"The European Court of Human Rights ruled against the law in 2024.", flag:false, why:"The Court made this ruling in October 2024."}, " ",
       {t:"Memorial collected information about Stalin’s victims.", flag:false, why:"Memorial did this work until a court closed it in December 2021."}, " ",
       {t:"Russia is still a member of the Council of Europe.", flag:true, why:"Russia left the Council of Europe in March 2022, when it was also being expelled."}
     ]},
-    {id:"e4u29-l5-x5", after:5, type:"number", q:"In a list experiment, group A (three harmless statements) has an average of 1.6. Group B (the same three and one sensitive statement) has an average of 2.0. About what percent of people agree with the sensitive statement?", answer:40, tol:0.5, unit:"%", why:"Subtract the averages: 2.0 − 1.6 = 0.4, and 0.4 is **40%**.", wrongs:[
+    {id:"e4u29-l5-x5", after:5, type:"number", q:"In a list experiment, people say how many statements are true for them. Group A (three harmless statements) averages 1.6. Group B (the same three and one sensitive statement) averages 2.0. About what percent agree with the sensitive one?", answer:40, tol:0.5, unit:"%", why:"Subtract the averages: 2.0 − 1.6 = 0.4, and 0.4 is **40%**.", wrongs:[
       {v:20, tol:1, why:"You divided the difference by two. The difference between the averages is already the share, so you can use it as it is."},
       {v:50, tol:1, why:"You may have divided 2.0 by the four statements. Compare the two averages instead."}
     ], hint2:"Subtract the averages. The fourth statement is the only difference between the groups."},
-    {id:"e4u29-l5-x6", after:5, type:"mcq", q:"In a study of 2022, 71% said directly that they supported the war, and the list experiment gave 61%. Which conclusion is most careful?", options:[
+    {id:"e4u29-l5-x6", after:5, type:"mcq", q:"In a 2022 study in Russia, 71% said directly that they supported the war in Ukraine. A list experiment, which asks indirectly, gave 61%. Which conclusion is most careful?", options:[
       {t:"Some people probably hid their real view, but many did support the war.", ok:true, why:"The gap of 10 points suggests that some people hid their doubts. But 61% is still more than half, and the method has its limits, too."},
       {t:"Nobody supported the war.", why:"Even in the list experiment, more than half supported the war."},
       {t:"Exactly 10% of all Russians were afraid of the police on that day.", why:"The gap of 10 points can have several causes. It doesn’t measure how many people were afraid."},
@@ -816,7 +816,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["eura-laiklik","secularism","eura-alevis","eura-kurds","eura-kayyum","competitive-authoritarianism"]}]}
    ],
    try:[
-    {id:"e4u29-l6-x1", after:1, type:"order", q:"Put these steps in the history of the republic in order.", items:[
+    {id:"e4u29-l6-x1", after:1, type:"order", q:"Put these steps in the history of the Turkish Republic in order.", items:[
       {t:"The caliphate is abolished.", why:"The caliphate was abolished in the 1920s, soon after the republic began."},
       {t:"Women win the right to vote in national elections.", why:"Women won this right in December 1934."},
       {t:"The party of the republic’s founders loses an election and leaves office.", why:"The founders’ party lost the election in May 1950."},
@@ -824,7 +824,7 @@ ICA.addUnit({
       {t:"Part of the army tries to take power and fails.", why:"The attempt to take power failed on July 15, 2016."},
       {t:"Voters accept a presidential system.", why:"The referendum took place on April 16, 2017."}
     ]},
-    {id:"e4u29-l6-x2", after:2, type:"match", q:"Match each word to its meaning.", pairs:[
+    {id:"e4u29-l6-x2", after:2, type:"match", q:"Match each Turkish word to its meaning.", pairs:[
       ["*Laik*","Secular, in the constitution’s sense","Turkish took the word from the French *laïc*."],
       ["Diyanet","The state office that pays imams","The Diyanet serves Sunni Islam."],
       ["*Cemevi*","A gathering house of the Alevis","At a *cemevi*, men and women take part in the ceremony together."],
@@ -843,16 +843,16 @@ ICA.addUnit({
       {t:"The treaty of 1923 protected the Kurds as a minority.", flag:true, why:"The treaty of 1923 named only non-Muslim minorities, so the Kurds weren’t included."}, " ",
       {t:"In 2025, the PKK announced that it would dissolve.", flag:false, why:"The PKK announced this in May 2025, after Abdullah Öcalan had called for it."}
     ]},
-    {id:"e4u29-l6-x5", after:4, type:"number", q:"In the referendum of April 2017, 51.4% voted yes and 48.6% voted no. By how many percentage points did “yes” win?", answer:2.8, tol:0.05, unit:"percentage points", why:"The gap is 51.4 − 48.6 = **2.8** percentage points.", wrongs:[
+    {id:"e4u29-l6-x5", after:4, type:"number", q:"In Türkiye’s referendum of April 2017, 51.4% voted yes and 48.6% voted no. By how many percentage points did “yes” win?", answer:2.8, tol:0.05, unit:"percentage points", why:"The gap is 51.4 − 48.6 = **2.8** percentage points.", wrongs:[
       {v:1.4, tol:0.05, why:"You measured the distance from 50%. The question asks for the gap between yes and no."},
       {v:100, tol:0.1, why:"You added the two numbers. Subtract them instead."}
     ], hint2:"Subtract the smaller share from the larger one."},
-    {id:"e4u29-l6-x6", after:5, type:"sort", q:"What kind of statement is it?", buckets:["A decision or fact on record","A side’s claim","A scholar’s judgment"], items:[
+    {id:"e4u29-l6-x6", after:5, type:"sort", q:"Each statement is about politics in Türkiye. What kind of statement is it?", buckets:["A decision or fact on record","A side’s claim","A scholar’s judgment"], items:[
       {t:"“Voters accepted the new system in April 2017.”", b:0, why:"You can look up the official result of the referendum."},
       {t:"“The courts are being used to remove a rival.”", b:1, why:"The opposition says this about the case. The government sees it differently."},
       {t:"“Türkiye fits the definition of competitive authoritarianism.”", b:2, why:"Esen and Gümüşçü argued this. They started from a definition and checked whether Türkiye fits it."},
       {t:"“Our courts are independent, and nobody is above the law.”", b:1, why:"The government says this about the courts. The opposition disagrees."},
-      {t:"“A court canceled the party congress of 2023.”", b:0, why:"The ruling of May 2026 is on record. People can still disagree about whether it was right."}
+      {t:"“A court canceled the main opposition party’s congress of 2023.”", b:0, why:"The ruling of May 2026 is on record. People can still disagree about whether it was right."}
     ]},
     {id:"e4u29-l6-x7", after:4, type:"explain", q:"Choose one of the three arguments. Write the strongest version of **both** sides so that a reader can’t tell which one you prefer.", size:"4–6 sentences", hint:"Use about the same number of words for each side. Avoid words such as “claim” for one side and “show” for the other.", model:"Supporters of the presidential system say that voters now choose directly who governs. They remember the 1990s, when weak coalitions fell one after another, and they say that a country with difficult neighbors must decide quickly. They add that the people approved the system. Opponents say that powers that used to be shared are now held by one person. They point out that parliament can control the government less, and that the president can lead a party and choose many judges. They also say that a vote held in a state of emergency wasn’t fair.", points:["Gives at least two reasons for each side","Uses similar space for both","Uses equal verbs, such as “say” for both","Adds no verdict of your own"]}
    ],
@@ -972,12 +972,12 @@ ICA.addUnit({
       ["Article 18","A visiting warship leaves the Black Sea after 20 days","Warships of states without a coast on the Black Sea can stay there for 21 days at most, so this ship leaves in time."],
       ["Article 19","A warship of a country at war is turned back","Türkiye isn’t in the war, and the ship isn’t going home to its base. So it can’t pass."]
     ]},
-    {id:"e4u29-l7-x2", after:1, type:"number", q:"A country without a Black Sea coast wants to send warships of 6,000 tons each. Foreign warships in the Straits at the same time may weigh no more than 15,000 tons together. How many of these ships can be in the Straits at once?", answer:2, tol:0, unit:"ships", why:"Two ships weigh 12,000 tons, which is under 15,000. Three ships would weigh 18,000 tons, which is too much. So the answer is **2**.", wrongs:[
+    {id:"e4u29-l7-x2", after:1, type:"number", q:"A country without a Black Sea coast wants to send warships of 6,000 tons each. Foreign warships in the Turkish Straits at the same time may weigh no more than 15,000 tons together. How many of these ships can be there at once?", answer:2, tol:0, unit:"ships", why:"Two ships weigh 12,000 tons, which is under 15,000. Three ships would weigh 18,000 tons, which is too much. So the answer is **2**.", wrongs:[
       {v:2.5, tol:0.01, why:"You divided 15,000 by 6,000 and got 2.5, but there are no half ships. Round down."},
       {v:3, tol:0, why:"Three ships would weigh 3 × 6,000 = 18,000 tons, and that’s over the limit."},
       {v:5, tol:0, why:"You used 30,000 tons, which is the limit for the Black Sea itself (Article 18). The question is about the Straits."}
     ], hint2:"Divide the limit by the weight of one ship, and round down."},
-    {id:"e4u29-l7-x3", after:2, type:"sort", q:"During the war in Ukraine, was each step closer to Ukraine and NATO, or closer to Russia?", buckets:["Closer to Ukraine and NATO","Closer to Russia"], items:[
+    {id:"e4u29-l7-x3", after:2, type:"sort", q:"During the war in Ukraine, did each of these steps by Türkiye bring it closer to Ukraine and NATO, or closer to Russia?", buckets:["Closer to Ukraine and NATO","Closer to Russia"], items:[
       {t:"Selling drones to Ukraine", b:0, why:"The drones helped Ukraine’s army from the first weeks of the war."},
       {t:"Not joining the sanctions", b:1, why:"Türkiye kept trading with Russia, and that trade grew."},
       {t:"Supporting Ukraine’s borders at the UN, Crimea included", b:0, why:"Türkiye has never recognized Russia’s annexation of Crimea."},
@@ -996,9 +996,9 @@ ICA.addUnit({
       {t:"Officers backed by Athens seize power, and Turkish troops land.", why:"Both of these events happened in July 1974."},
       {t:"A state is declared in the north, and only Türkiye recognizes it.", why:"The state in the north was declared in November 1983."},
       {t:"Voters in the north accept a UN plan, and voters in the south reject it.", why:"Both sides voted on April 24, 2004."},
-      {t:"The EU protects one cheese with two names.", why:"The EU protected the cheese under both of its names in April 2021."}
+      {t:"The EU protects one cheese with two names, halloumi and hellim.", why:"The EU protected the cheese under both of its names in April 2021."}
     ]},
-    {id:"e4u29-l7-x6", after:4, type:"spot", q:"A travel guide wants to be neutral. Tap the sentences that take a side or are **wrong**.", ask:"takes a side or is wrong", parts:[
+    {id:"e4u29-l7-x6", after:4, type:"spot", q:"A travel guide about Cyprus wants to be neutral. Tap the sentences that take a side or are **wrong**.", ask:"takes a side or is wrong", parts:[
       {t:"Cyprus has been divided since 1974, and the UN keeps a buffer zone between the two sides.", flag:false, why:"The sentence gives only facts, and both sides can accept them."}, " ",
       {t:"The Turkish army saved the island, as everyone knows.", flag:true, why:"The guide takes one side’s view here. With “as everyone knows”, it also claims that everybody shares this view."}, " ",
       {t:"Turkish Cypriots had no problems before 1974.", flag:true, why:"After the violence of 1963, many Turkish Cypriots had to flee into protected areas."}, " ",
@@ -1319,7 +1319,7 @@ ICA.addUnit({
      {t:"Romania", ok:true, why:"Romania’s court canceled the election two days before the second round."},
      {t:"Hungary", why:"Hungary’s parliament chooses the president, so there’s no public vote to cancel."},
      {t:"Estonia", why:"In Estonia, members of parliament or a special assembly elect the president."}]},
-   {id:"e4u29-q02", lesson:"e4u29-l1", level:1, q:"In 2010, Fidesz and its partner won about 53% of the party-list vote and 68% of the seats. Why was 68% so important?", options:[
+   {id:"e4u29-q02", lesson:"e4u29-l1", level:1, q:"In Hungary’s election of 2010, Fidesz and its partner won about 53% of the party-list vote and 68% of the seats. Why was 68% so important?", options:[
      {t:"It let them join the euro without a referendum", why:"Hungary hasn’t joined the euro, and the share of seats doesn’t decide that."},
      {t:"It gave them the right to govern for 16 years", why:"Fidesz still had to win three more elections to govern that long."},
      {t:"It was enough to change the constitution alone", ok:true, why:"They needed two thirds of the seats to change the constitution, and 68% is a little more than that."},
@@ -1344,7 +1344,7 @@ ICA.addUnit({
      {t:"Only the EU may appoint judges in member states", why:"Member states appoint their own judges. They have to follow EU rules on independence when they do."},
      {t:"A court can work well without any judges for several years", why:"A court needs judges to work. But that isn’t the main problem with the minister’s plan."},
      {t:"It breaks the same rule that it is meant to defend", ok:true, why:"The minister wants to defend the law by ignoring it. This is the restoration dilemma: the next government could do the same."}]},
-   {id:"e4u29-q07", lesson:"e4u29-l1", level:3, q:"Which evidence would best support the idea of a “swerve, not a turn”?", options:[
+   {id:"e4u29-q07", lesson:"e4u29-l1", level:3, q:"Some scholars ask whether democratic backsliding is a lasting turn or only a swerve. Which evidence would best support “a swerve, not a turn”?", options:[
      {t:"A party that weakened the courts later loses an election and leaves office", ok:true, why:"If the party can lose and leave, the change wasn’t permanent. Buštíková and Guasti call that kind of change a swerve."},
      {t:"A party stays in power for twenty years and faces no real opponent in any election", why:"If a party stays that long without a real opponent, that supports the idea of a lasting turn."},
      {t:"A country’s economy grows faster than its neighbor’s", why:"A growing economy doesn’t tell you whether courts and other checks on power are working."},
@@ -1364,7 +1364,7 @@ ICA.addUnit({
      {t:"The Court said that the declaration of 2008 did not violate international law", ok:true, why:"The Court looked only at the declaration. It didn’t decide whether Kosovo is a state."},
      {t:"The Court decided that Kosovo is a province of Serbia and must return to its rule", why:"The Court didn’t say that Kosovo must return to Serbian rule."},
      {t:"The Court refused to answer the question", why:"The Court did answer the question, in July 2010."}]},
-   {id:"e4u29-q11", lesson:"e4u29-l2", level:2, q:"In 2009, a European court ruled in favor of Dervo Sejdić and Jakob Finci. What was unfair, according to the court?", options:[
+   {id:"e4u29-q11", lesson:"e4u29-l2", level:2, q:"In 2009, a European court ruled in favor of Dervo Sejdić and Jakob Finci of Bosnia and Herzegovina. What was unfair, according to the court?", options:[
      {t:"They weren’t allowed to vote in local elections", why:"Voting wasn’t the problem. The case was about who could be elected to the top offices."},
      {t:"Their school taught only one of three languages", why:"Divided schools are a real problem in the country, but this case was about something else."},
      {t:"They had lost their homes during the war", why:"The case wasn’t about homes or property."},
@@ -1379,7 +1379,7 @@ ICA.addUnit({
      {t:"Macedonian is a real language, so Bulgaria’s view needs no mention", why:"A fair report also says what the other side claims."},
      {t:"Macedonian is a dialect, and scholars everywhere have agreed on this for many years", why:"The sentence presents one side’s claim as a fact. It also isn’t true that all scholars agree."},
      {t:"Balkan nations always argue about language", why:"The sentence judges whole peoples, and it doesn’t explain what the dispute is about."}]},
-   {id:"e4u29-q14", lesson:"e4u29-l2", level:3, q:"A country has held elections for twenty years, but its courts are weak and joining the EU looks far away. What would Florian Bieber’s article of 2018 lead you to expect?", options:[
+   {id:"e4u29-q14", lesson:"e4u29-l2", level:3, q:"A country has held elections for twenty years, but its courts are weak and joining the EU looks far away. What would Florian Bieber’s 2018 article on the Western Balkans lead you to expect?", options:[
      {t:"That the elections will soon be abolished by law", why:"Bieber writes about systems that keep holding elections, but not on fair terms."},
      {t:"That a government may find it easier to bend the rules", ok:true, why:"Bieber gives two reasons: weak institutions at home and an EU with less influence. So watch the courts, the media and the elections."},
      {t:"That democracy is safe, because the country has voted so often", why:"Voting often isn’t enough when the institutions are weak."},
@@ -1434,7 +1434,7 @@ ICA.addUnit({
      {t:"Treat it as a court judgment that ends every question about that year", why:"One expert investigated and wrote the report. A court didn’t make a judgment here."},
      {t:"Use only the parts that the government accepted", why:"The government didn’t take part in the report at all."},
      {t:"Use its findings, name the author, and add that the government didn’t cooperate", ok:true, why:"Your readers then know what was found, who found it and who disagrees."}]},
-   {id:"e4u29-q25", lesson:"e4u29-l4", level:2, q:"Why did the votes of Moldovans abroad matter so much in the referendum of 2024?", options:[
+   {id:"e4u29-q25", lesson:"e4u29-l4", level:2, q:"Why did the votes of Moldovans abroad matter so much in the 2024 referendum on joining the EU?", options:[
      {t:"Each vote from abroad was counted twice", why:"Every vote was counted once."},
      {t:"Only people abroad were allowed to vote", why:"Most of the votes came from inside the country."},
      {t:"Inside the country, “no” was slightly ahead", ok:true, why:"“Yes” won by only about 10,000 votes in all, so the votes from abroad made the difference."},
@@ -1469,10 +1469,10 @@ ICA.addUnit({
      {t:"The interviewer promises to destroy all of the answers after one week", why:"The design of the experiment protects people. They don’t need a promise."},
      {t:"Only people without political views are asked", why:"The people who take part are chosen at random."},
      {t:"The sensitive statement is written in another language", why:"All the statements are in the same language."}]},
-   {id:"e4u29-q32", lesson:"e4u29-l5", level:2, q:"What is the government’s argument for making lessons in languages such as Tatar voluntary, and what do critics answer?", options:[
-     {t:"Lessons cost too much; critics say that they are free", why:"In the lesson, the government didn’t talk about the cost."},
-     {t:"The languages have no alphabets; critics say that they do", why:"These languages have long written traditions, and nobody in the lesson said otherwise."},
-     {t:"Republics no longer exist; critics say that they do", why:"The republics still exist, and nobody in the lesson says that they don’t."},
+   {id:"e4u29-q32", lesson:"e4u29-l5", level:2, q:"What is the Russian government’s argument for making lessons in languages such as Tatar voluntary, and what do critics answer?", options:[
+     {t:"Lessons cost too much; critics say that they are free", why:"The government’s argument wasn’t about what the lessons cost."},
+     {t:"The languages have no alphabets; critics say that they do", why:"These languages have long written traditions, and that isn’t part of the dispute."},
+     {t:"Republics no longer exist; critics say that they do", why:"The republics still exist, and neither side of this dispute says that they don’t."},
      {t:"No child should be forced; critics say that hours and speakers are lost", ok:true, why:"Russian stays compulsory, so critics worry that the other language is the one that loses."}]},
    {id:"e4u29-q33", lesson:"e4u29-l5", level:2, q:"Which statement about Russia’s “foreign agent” laws is accurate?", options:[
      {t:"They have applied only to spies who were convicted in court", why:"Nobody has to be convicted first. The list includes musicians and scientists."},
@@ -1484,7 +1484,7 @@ ICA.addUnit({
      {t:"The leader gives up control of the television channels", why:"Informational autocrats want to control information, so they wouldn’t give up the television channels."},
      {t:"A government buys the main TV channel and shows how well the leader works", ok:true, why:"An informational autocrat wants people to believe that the leader is competent, and television is a good way to do that."},
      {t:"All elections are canceled, and the leader says openly that he rules by force", why:"Informational autocrats usually keep elections and hide the force that they use."}]},
-   {id:"e4u29-q35", lesson:"e4u29-l5", level:3, q:"Why did Frye and his colleagues warn in 2023 about their own method?", options:[
+   {id:"e4u29-q35", lesson:"e4u29-l5", level:3, q:"Why did Frye and his colleagues warn in 2023 about their own method, the list experiment?", options:[
      {t:"A longer list can lower the answers by itself, even without fear", ok:true, why:"The longer list alone may cause a gap. So when researchers find one, they can’t be sure that people are hiding something."},
      {t:"Their first study had asked only members of the government", why:"The first study used samples of the population."},
      {t:"List experiments are illegal in most countries of the world", why:"List experiments are a normal research tool."},
@@ -1519,7 +1519,7 @@ ICA.addUnit({
      {t:"No: the opposition didn’t really win", why:"The opposition did win. The CHP came first across the country."},
      {t:"Yes: political science articles are valid for only five years", why:"An argument isn’t wrong just because it’s a few years old."},
      {t:"No: the idea is that elections are real but the field is unfair", ok:true, why:"The opposition can win a real election even when the conditions are unfair. What happens after such a win is also evidence."}]},
-   {id:"e4u29-q42", lesson:"e4u29-l6", level:3, q:"A reporter writes, “The mayor was convicted, so the case was fair.” What is wrong with the reasoning?", options:[
+   {id:"e4u29-q42", lesson:"e4u29-l6", level:3, q:"A reporter in Türkiye writes, “The mayor was convicted, so the case was fair.” What is wrong with the reasoning?", options:[
      {t:"Nothing: courts are fair by definition", why:"We can’t take this for granted. People disagree about whether the courts are independent."},
      {t:"A conviction shows the result, not whether the court was independent", ok:true, why:"To judge whether the court was independent, you’d have to look at the evidence, the process and the judges."},
      {t:"Mayors can’t be convicted in Türkiye", why:"Mayors can be convicted in Türkiye. The question is whether the court worked fairly."},
@@ -1534,7 +1534,7 @@ ICA.addUnit({
      {t:"It stopped the membership talks with the EU", why:"The EU did say that the talks were at a standstill, but that had nothing to do with the planes."},
      {t:"It received S-400 missiles from Russia", ok:true, why:"The US said that the Russian missiles could put the plane’s secrets at risk."},
      {t:"It accepted Sweden into NATO", why:"Türkiye accepted Sweden into NATO in January 2024."}]},
-   {id:"e4u29-q45", lesson:"e4u29-l7", level:2, q:"A war begins between two Black Sea states. Türkiye isn’t in it. A warship of one of them is in the Atlantic, and its base is in the Black Sea. May it pass?", options:[
+   {id:"e4u29-q45", lesson:"e4u29-l7", level:2, q:"A war begins between two Black Sea states. Türkiye isn’t in it. A warship of one of them is in the Atlantic, and its base is in the Black Sea. Under the Montreux Convention, may it pass the Turkish Straits?", options:[
      {t:"No, because all warships are stopped in any war", why:"Article 19 has an exception, so not every warship is stopped."},
      {t:"Yes, because it’s returning to its base", ok:true, why:"Article 19 allows a warship to pass if it’s returning to its base."},
      {t:"Only if NATO’s members all agree in a vote", why:"NATO doesn’t decide anything under this treaty."},
@@ -1544,7 +1544,7 @@ ICA.addUnit({
      {t:"Both sides said yes, but Greece and Türkiye stopped the plan", why:"The plan failed because the south rejected it."},
      {t:"The south said yes and the north said no", why:"It was the other way around."},
      {t:"The north said yes, and the south said no", ok:true, why:"In the north, 65% voted for the plan. In the south, 76% voted against it."}]},
-   {id:"e4u29-q47", lesson:"e4u29-l7", level:2, q:"What does the customs union of 1996 explain best?", options:[
+   {id:"e4u29-q47", lesson:"e4u29-l7", level:2, q:"What does the EU–Türkiye customs union of 1996 explain best?", options:[
      {t:"Why Turkish-made cars and machines are common in EU shops", ok:true, why:"In the customs union, industrial goods cross the border without customs duties."},
      {t:"Why Turkish citizens can move to any EU country without a visa or a job", why:"The customs union is about goods. It doesn’t give people the right to move."},
      {t:"Why Türkiye uses the euro", why:"Türkiye uses the lira."},

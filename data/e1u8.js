@@ -278,7 +278,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e1u8-l2-x1", type:"order", q:"Put the moves of a good answer in 質疑応答 in order.", items:[
+    {id:"e1u8-l2-x1", type:"order", q:"Put the parts of a good answer in 質疑応答 in order.", items:[
       {t:"「ご質問ありがとうございます。」", why:"Thank the person for the question before you do anything else."},
       {t:"「〜ということでしょうか。」", why:"Next, check that you’ve understood the question."},
       {t:"「結論から申し上げますと、〜です。」", why:"When you answer, give your conclusion first."},
@@ -1362,7 +1362,7 @@ ICA.addUnit({
      {t:"ご覧になられる", why:"This doubles the 尊敬語. ご覧になる is enough."},
      {t:"お帰りになられる", why:"This doubles the 尊敬語. お帰りになる is enough."}
    ]},
-   {id:"e1u8-q32", lesson:"e1u8-l4", level:2, q:"When does 〜させていただく fit best, according to the guidelines?", options:[
+   {id:"e1u8-q32", lesson:"e1u8-l4", level:2, q:"When does 〜させていただく fit best, according to 敬語の指針, Japan’s official guidelines on keigo?", options:[
      {t:"When you act with permission and benefit from it", ok:true, why:"It fits when you do something with the other person’s permission and benefit from it, for example 「録音させていただいてもよろしいでしょうか」."},
      {t:"Whenever you want to sound extra polite to someone senior", why:"People who do this end up using it too much, as in 在籍させていただいております."},
      {t:"Only for the professor’s actions", why:"You use 〜させていただく for things that you do yourself."},

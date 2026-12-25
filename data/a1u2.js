@@ -107,7 +107,7 @@ ICA.addUnit({
    try:[
     {id:"a1u2-l1-x1", after:2, type:"mcq", q:"Which situation shows **listening**, not only hearing?", options:[
       {t:"Ana hears her neighbor’s radio through the wall all evening.", why:"The sound of the radio reaches Ana, but she isn’t trying to work out what it means. She’s only hearing it."},
-      {t:"Ana repeats back the bus times her neighbor gave her, to check them.", ok:true, why:"Ana takes in the message, works out its meaning and responds to it. These are the three parts of the ILA definition."},
+      {t:"Ana repeats back the bus times her neighbor gave her, to check them.", ok:true, why:"Ana takes in the message, works out its meaning and responds to it. These are the three parts of listening as the International Listening Association defines it."},
       {t:"Ana says “Mm-hm” while reading her messages.", why:"Ana is responding to the sound of a voice, not to the message. This may be pseudo-listening."},
       {t:"Ana notices that someone in the café is speaking Portuguese at the next table.", why:"If you only notice a sound or a language, you’re hearing. You’re listening when you work out what the message means and respond to it."}
     ]},
@@ -391,7 +391,7 @@ ICA.addUnit({
     {id:"a1u2-l3-x1", after:0, type:"mcq", q:"According to Rogers and Farson, what does “listening for total meaning” mean?", options:[
       {t:"Remembering every word exactly", why:"You don’t need to remember every word. Total meaning is about the content and the feeling behind it."},
       {t:"Hearing the content and the feeling or attitude under it", ok:true, why:"Rogers and Farson wrote about a machinist who says he’s “finally finished with that damned lathe setup”. The extra words show a feeling that the plain fact doesn’t."},
-      {t:"Checking whether the facts are true", why:"If you check whether facts are true, you’re listening critically (Lesson 7). It matters, but Rogers and Farson meant something else here."},
+      {t:"Checking whether the facts are true", why:"If you check whether facts are true, you’re listening critically. It matters, but Rogers and Farson meant something else here."},
       {t:"Waiting until the speaker has said everything before you react", why:"It helps to wait, but total meaning is about what you listen for, not about when you react."}
     ]},
     {id:"a1u2-l3-x2", after:1, type:"mcq", q:"Wei listens to his manager with his eyes on the table, as he was taught to do with seniors. His new colleague thinks Wei is not listening. What is the best advice?", options:[
@@ -568,13 +568,13 @@ ICA.addUnit({
       ". ",
       {t:"“Show your staff card at the gate.”", flag:false, why:"Without this detail, people may be turned away at the gate."}
     ]},
-    {id:"a1u2-l4-x7", after:8, type:"mcq", q:"In Dr. Mensah’s message, why does the model summary keep “a thousand units a day for three months” exactly?", options:[
+    {id:"a1u2-l4-x7", after:8, type:"mcq", q:"Dr. Mensah says that a low vitamin D level is common in winter and prescribes “a thousand units a day for three months”. Why should a short summary keep the dose and time exactly?", options:[
       {t:"A wrong number here could cause real harm.", ok:true, why:"If the patient gets the dose or the time wrong, it could hurt them. No other mistake in this message costs as much."},
       {t:"Doctors like patients to repeat their exact words.", why:"The summary uses the patient’s own words. Only the numbers stay the same."},
       {t:"It makes the summary longer and more polite.", why:"The summary should be short. The numbers are in it because they matter."},
-      {t:"Because “very common in winter” was left out.", why:"It was a separate choice to leave this out. You can drop background, but you have to keep the numbers that you need to act."}
+      {t:"Because “common in winter” can be left out.", why:"It’s a separate choice to leave this out. You can drop background, but you have to keep the numbers that you need to act."}
     ]},
-    {id:"a1u2-l4-x8", after:10, type:"mcq", q:"A colleague summarizes Hana’s update as: “Walk-ins are now only from eight to ten. After that, you need an appointment.” What important point is missing?", options:[
+    {id:"a1u2-l4-x8", after:10, type:"mcq", q:"Hana’s update: mornings were too crowded and people waited over an hour, so walk-ins are now only from eight to ten. Urgent patients are still seen later. A summary says only: “Walk-ins are eight to ten, then by appointment.” What important point is missing?", options:[
       {t:"The reason: the mornings were far too crowded", why:"The reason is useful, but the staff will do the same thing without it."},
       {t:"Urgent patients are still seen after ten", ok:true, why:"Without this point, staff might turn away someone who’s unwell. Always keep what changes people’s actions."},
       {t:"Hana’s name", why:"The colleague knows that Hana gave the update, and her name doesn’t change what anyone does."},
@@ -706,7 +706,7 @@ ICA.addUnit({
       {t:"“You were late again, weren’t you?”", why:"This is a leading question, and it still blames the person."},
       {t:"“Is there a reason you can’t be on time?”", why:"It has the form of a question, but it’s still an accusation."}
     ]},
-    {id:"a1u2-l5-x7", after:8, type:"mcq", q:"Sione says the hard part is water, because the lot has no tap. Which question is a **follow-up question**?", options:[
+    {id:"a1u2-l5-x7", after:8, type:"mcq", q:"Sione is telling you about a plan for a community garden. He says the hard part is water, because the lot has no tap, and he hopes a bakery will share its water. Which question is a **follow-up question**?", options:[
       {t:"“Do you like gardening?”", why:"You could ask Sione this without hearing anything he said."},
       {t:"“What will you do if the bakery says no to the water?”", ok:true, why:"Sione talked about the water problem, and this question asks him more about it."},
       {t:"“How’s your week going?”", why:"This question changes the topic and ignores Sione’s plan."},
@@ -1410,7 +1410,7 @@ ICA.addUnit({
       {t:"It shows the writer is unsure about everything in the message.", why:"The writer isn’t unsure about everything. They only want to get the details right."},
       {t:"It is required by law in business messages.", why:"There’s no law about this. It’s a useful habit."}
     ]},
-    {id:"a1u2-l10-x7", after:8, type:"mcq", q:"In Esi’s recap for Mr. Navarro, which detail is most important not to lose?", options:[
+    {id:"a1u2-l10-x7", after:8, type:"mcq", q:"Esi, a caterer, writes a recap of a phone order: lunch for 40, one guest who can’t eat nuts and a deposit to pay. The customer, Mr. Navarro, said “Perfect”. Which detail is most important not to lose?", options:[
       {t:"That one guest can’t eat nuts", ok:true, why:"A mistake with an allergy can make someone sick, so it matters more than any other detail."},
       {t:"That Mr. Navarro said “Perfect”", why:"“Perfect” is only a polite reaction, and Esi doesn’t have to act on it."},
       {t:"That the call was on the phone", why:"It doesn’t change anything that people have to do."},
@@ -1537,22 +1537,22 @@ ICA.addUnit({
       " · ",
       {t:"End: donate", flag:false, why:"Rosa ends with a request, so it belongs at the end of the summary."}
     ]},
-    {id:"a1u2-l11-x5", after:6, type:"mcq", q:"Summary A of Rosa’s talk says “it’s a good idea because tools are expensive”. What is the main problem?", options:[
+    {id:"a1u2-l11-x5", after:6, type:"mcq", q:"Someone sums up Rosa’s talk about a new tool library and writes: “It’s a good idea because tools are expensive.” Rosa gave that reason. What is the main problem?", options:[
       {t:"It presents Rosa’s reason as the summarizer’s own view.", ok:true, why:"Rosa gave this reason. A fair summary says “she said” and doesn’t judge the idea as good or bad."},
       {t:"Tools are not expensive.", why:"It doesn’t matter here if tools are expensive. The problem is that we can’t tell whose view this is."},
-      {t:"It is too short to cover the talk.", why:"Summary A is long. Its problems are the order, the missing details and a judgment that doesn’t belong there."},
+      {t:"It is too short to cover the talk.", why:"The sentence isn’t too short. The problem is that it sounds like the summarizer’s own judgment."},
       {t:"It uses the word “because”, which a summary should avoid.", why:"You can give reasons in a summary. Just make it clear that they’re the speaker’s."}
     ]},
-    {id:"a1u2-l11-x6", after:6, type:"match", q:"Match each problem in a summary to the rubric point it fails.", pairs:[
+    {id:"a1u2-l11-x6", after:6, type:"match", q:"Match each problem in a summary to the checklist point it fails.", pairs:[
       ["The first sentence is about the speaker saying hello","Main point first","After this sentence, the listener still doesn’t know what the talk was about."],
       ["“From May” instead of “from March”","Numbers","Dates, times and figures must be exact."],
       ["The summary repeats the speaker’s sentences one by one","Own words","If you repeat every sentence, you’re copying and not summarizing."],
       ["The summary takes 95 seconds","Time","The summary should take 60 seconds or less."]
     ]},
-    {id:"a1u2-l11-x7", after:8, type:"mcq", q:"What is the fairest way to compare your baseline and after-take?", options:[
+    {id:"a1u2-l11-x7", after:8, type:"mcq", q:"You record a summary before you practice and again after. What is the fairest way to compare the two recordings?", options:[
       {t:"Remember how the first one felt and compare it with the second.", why:"You can’t rely on your memory. Play both recordings."},
       {t:"Play both and check each against the same rubric.", ok:true, why:"The comparison is fair, because you use the same rubric for both."},
-      {t:"Only listen to the after-take, since it is newer.", why:"If you don’t listen to the baseline, you can’t tell what has changed."},
+      {t:"Only listen to the second one, since it is newer.", why:"If you don’t listen to the first recording, you can’t tell what has changed."},
       {t:"Ask whether the second one sounds more native.", why:"Your summary should be clear and accurate. You don’t need a particular accent."}
     ]},
     {id:"a1u2-l11-x8", after:8, type:"mcq", q:"In Dalia’s talk, which of these is a key detail a summary must get right?", options:[
@@ -1880,7 +1880,7 @@ ICA.addUnit({
   ],
   bank:[
    /* Lesson 1 */
-   {id:"a1u2-q01", lesson:"a1u2-l1", level:1, q:"Which part of the ILA definition of listening is missing from plain hearing?", options:[
+   {id:"a1u2-q01", lesson:"a1u2-l1", level:1, q:"The International Listening Association (ILA) defines listening. Which part of that definition is missing from plain hearing?", options:[
      {t:"Building meaning from the message and responding to it", ok:true, why:"When you hear, you only take in sound. When you listen, you also work out the meaning and respond."},
      {t:"Sound reaching the ears", why:"The sound reaches your ears when you hear and also when you listen, so nothing is missing here."},
      {t:"Being in the same room as the speaker", why:"You can listen to someone on the phone. And you can be in the same room and hear a person without listening."},
@@ -1926,7 +1926,7 @@ ICA.addUnit({
      {t:"Reply-rehearsing", why:"The story doesn’t say that Noor was planning an answer."},
      {t:"Noise", why:"Noise would make it hard to hear all parts of the message, not only the goals."},
      {t:"Failure to comprehend", why:"The story doesn’t say that the goals were hard to understand. Noor just didn’t remember them."}]},
-   {id:"a1u2-q10", lesson:"a1u2-l2", level:1, q:"What does this course suggest when an idea comes to you while someone is still talking?", options:[
+   {id:"a1u2-q10", lesson:"a1u2-l2", level:1, q:"An idea comes to you while someone is still talking. What is the best thing to do?", options:[
      {t:"Say it right away before you forget", why:"If you interrupt, the speaker has to stop, and you’ll miss the rest."},
      {t:"Keep repeating it in your head", why:"When you repeat your idea in your head, you’re rehearsing a reply and not listening anymore."},
      {t:"Write one word to hold it, then return to the speaker", ok:true, why:"One word on paper is enough to remember the idea, and you can go on listening."},
@@ -2055,7 +2055,7 @@ ICA.addUnit({
      {t:"Fixing your own mistakes quickly", why:"The fix-it reflex is about other people’s problems, not about your own mistakes."},
      {t:"Repairing a misheard word", why:"If you misheard a word, you need a clarifying question or a repair request."},
      {t:"Changing the topic to something easier to talk about", why:"If you change the topic, you avoid the problem. The fix-it reflex tries to solve it."}]},
-   {id:"a1u2-q35", lesson:"a1u2-l6", level:3, q:"While you are listening, a friend says something that suggests they might harm themselves. What does this course advise?", options:[
+   {id:"a1u2-q35", lesson:"a1u2-l6", level:3, q:"While you are listening, a friend says something that suggests they might harm themselves. What is the best thing to do?", options:[
      {t:"Keep reflecting feelings and change nothing else", why:"It’s important to listen, but your friend needs more help than everyday support now."},
      {t:"Take it seriously and help them reach professional or emergency help", ok:true, why:"You can listen with empathy, but you aren’t a therapist. Your friend’s safety comes first."},
      {t:"Change the subject to cheer them up", why:"Your friend may feel that nobody hears them, at a very dangerous moment."},
@@ -2190,10 +2190,10 @@ ICA.addUnit({
      {t:"It avoids having to talk to the person directly", why:"You still talk to the person. The chat only helps you."},
      {t:"Call apps require it", why:"No app requires this. It’s a good habit, because the number will be exact."}]},
    /* Lesson 11 */
-   {id:"a1u2-q61", lesson:"a1u2-l11", level:1, q:"In the before–during–after method, what happens in the 15 seconds **after** the talk?", options:[
+   {id:"a1u2-q61", lesson:"a1u2-l11", level:1, q:"You have to sum up a talk that you are hearing. What should you do in the 15 seconds right after it ends, before you speak?", options:[
      {t:"Choose your first sentence and the details you will use", ok:true, why:"If you plan for a moment, your summary will be clearer and shorter."},
      {t:"Start speaking immediately", why:"If you speak without a plan, your summary often gets long and unclear."},
-     {t:"Listen to the talk again", why:"In this task, you listen only once and then summarize."},
+     {t:"Listen to the talk again", why:"In real life, you often hear a talk only once, so there’s nothing to play again."},
      {t:"Write a full transcript", why:"You don’t have time for a transcript, and you don’t need one."}]},
    {id:"a1u2-q62", lesson:"a1u2-l11", level:2, q:"Which sentence keeps a speaker’s view as theirs in a summary?", options:[
      {t:"“Remote work is better for everyone.”", why:"This sentence sounds like a fact, but it’s only the speaker’s view."},
@@ -2205,17 +2205,17 @@ ICA.addUnit({
      {t:"One or two", ok:true, why:"One or two examples make the idea clear, and you still have time for the rest."},
      {t:"None, ever", why:"The listener can imagine it better if you give an example or two."},
      {t:"As many as you remember", why:"When you summarize, you have to choose, even if you remember more."}]},
-   {id:"a1u2-q64", lesson:"a1u2-l11", level:3, q:"Your baseline summary was 85 seconds and started with “So, um, she said good evening…”. Your after-take was 50 seconds and started with the main point but got one time wrong. What is the best next step?", options:[
+   {id:"a1u2-q64", lesson:"a1u2-l11", level:3, q:"Your first recorded summary was 85 seconds long and started with “So, um, she said good evening…”. The second was 50 seconds and started with the main point but got one time wrong. What is the best next step?", options:[
      {t:"Practice checking numbers and times, while keeping the new structure", ok:true, why:"The structure is better now. You only have to work on the numbers."},
-     {t:"Go back to the old way, since the new take had an error", why:"The new structure is clearly better. Keep it, and work on the one weak point."},
+     {t:"Go back to the old way, since the second one had an error", why:"The new structure is clearly better. Keep it, and work on the one weak point."},
      {t:"Stop practicing; it is good enough", why:"There’s still one clear weakness, and it’s easy to work on."},
-     {t:"Focus on sounding more native", why:"The rubric looks at clarity and accuracy, not at your accent."}]},
+     {t:"Focus on sounding more native", why:"What counts is that your summary is clear and accurate, not what accent you have."}]},
    {id:"a1u2-q65", lesson:"a1u2-l11", level:1, q:"Why does this unit repeat the same task at the start and the end?", options:[
      {t:"To compare two takes of the same task", ok:true, why:"You can compare the two takes fairly, because the task and the rubric are the same."},
      {t:"Because there was no other talk available", why:"The unit has many clips. The task is repeated on purpose."},
      {t:"To test your memory of the talk", why:"You compare how well you listened and summarized. It isn’t about how much you remember from the first time."},
      {t:"Because the first take doesn’t count", why:"The first take does count. It’s your baseline, the point where you started."}]},
-   {id:"a1u2-q66", lesson:"a1u2-l11", level:2, q:"Which rubric point does this summary fail? “Rosa said hello, and she’s from the library, and they have drills and tents and a telescope and…”", options:[
+   {id:"a1u2-q66", lesson:"a1u2-l11", level:2, q:"Which rule for a good spoken summary does this one break? “Rosa said hello, and she’s from the library, and they have drills and tents and a telescope and…”", options:[
      {t:"Main point first", ok:true, why:"The summary never says what the talk was about: a new library of things."},
      {t:"Speaker’s view kept as theirs", why:"The summary doesn’t have any views in it. Something bigger is missing."},
      {t:"Numbers", why:"No number in this summary is wrong, because it never gets to any numbers."},

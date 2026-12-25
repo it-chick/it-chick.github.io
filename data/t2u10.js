@@ -566,7 +566,7 @@ ICA.addUnit({
       {t:"`source .venv/bin/activate`", why:"Activate the environment before you install anything. Then the packages go into this project’s environment and not into the system’s."},
       {t:"`python3 -m pip install requests`", why:"Now you can install what the project needs, and it goes into the active environment."},
       {t:"`python3 -m pip freeze > requirements.txt`", why:"pip can only list packages that are already installed, so this step comes after installing."},
-      {t:"`git init`, a `.gitignore` listing `.venv/` and `.env`, then commit everything, including `requirements.txt`", why:"`requirements.txt` has to exist before you can commit it. The `.gitignore` keeps `.venv` (and any `.env`) out of Git, and Lesson 8 shows how."}
+      {t:"`git init`, a `.gitignore` listing `.venv/` and `.env`, then commit everything, including `requirements.txt`", why:"`requirements.txt` has to exist before you can commit it. The `.gitignore` keeps `.venv` (and any `.env`) out of Git."}
     ]},
       {id:"t2u10-l3-x8", after:2, type:"explain", q:"Explain why a Python project should use a virtual environment and commit a `requirements.txt` file, but not commit the `.venv` folder itself.", hint:"What goes wrong when two projects need different versions of the same package?", model:"If every project installs packages into the one Python on your computer, they clash. One project may need version 1 of a package and another version 2. Some systems refuse such installs anyway. A virtual environment gives each project its own folder with its own Python and packages. `pip freeze > requirements.txt` records exactly which packages and versions the project uses. Then anyone can rebuild the same environment with `pip install -r requirements.txt`. The `.venv` folder itself is large and specific to your computer, and it can always be rebuilt. So it isn’t committed.", points:["Says installing everything in one Python causes version clashes between projects", "Says a virtual environment keeps each project’s packages separate", "Says `requirements.txt` records the packages and versions so others can rebuild", "Says `.venv` is large, computer-specific and rebuildable, so it isn’t committed"]}
    ],
@@ -791,7 +791,7 @@ ICA.addUnit({
       ["Formatter (Black, `ruff format`, Prettier)","Rewrites layout automatically; never changes behavior","A formatter only changes spaces, line breaks and quotes, so you can run it every time you save."],
       ["Linter (`ruff check`, Pylint, ESLint)","Reads code without running it and warns about likely mistakes","A linter finds slips, such as an undefined name, before the program runs."],
       ["Style guide (PEP 8)","A shared set of choices about how code should look","In a style guide, people agree on how the code should look. Formatters and linters help you follow it."],
-      ["Docstring","Tells callers what a function does and needs","A docstring is the first string inside the function. `help()` shows it, and so do editors (Lesson 3)."]
+      ["Docstring","Tells callers what a function does and needs","A docstring is the first string inside the function. `help()` shows it, and so do editors."]
     ]},
     {id:"t2u10-l1-x7", after:4, type:"mcq", q:"Fatima’s script passes `ruff check` with no warnings and was formatted by Black. What does that tell her?", options:[
       {t:"It’s tidy, but she still doesn’t know if it’s right", ok:true, why:"Black made the layout consistent, and the linter found no common slips. Neither of them checks that the program does what it should. For that, Fatima needs tests and a person who reads the code."},
@@ -1865,7 +1865,7 @@ ICA.addUnit({
      {t:"Tests must never contain numbers", why:"Tests usually do contain the numbers that you expect."},
      {t:"Nothing: that’s the recommended way to write tests", why:"If the function already has a bug, a test like this can’t find it."}
    ]},
-   {id:"t2u10-q16", lesson:"t2u10-l9", level:3, q:"Ana’s club page passes the W3C validator and shows no Console errors. Which checklist item still needs a person?", options:[
+   {id:"t2u10-q16", lesson:"t2u10-l9", level:3, q:"Ana’s club page passes the W3C validator and shows no Console errors. Which check still needs a person?", options:[
      {t:"Whether the content is correct and meaningful", ok:true, why:"A person has to check whether the dates, prices and alt text are right, for example. Tools find mistakes in the syntax, but only someone who knows the content can judge whether it’s correct and makes sense."},
      {t:"Whether tags are properly nested", why:"The validator already checks that."},
      {t:"Whether a script threw an error", why:"The Console already shows that."},
@@ -1936,10 +1936,10 @@ ICA.addUnit({
    {id:"t2u10-q27", lesson:"t2u10-l11", level:1, q:"An AI tool uses `statistics.middle()` in its answer. Ana has never heard of it. What should she do?", options:[
      {t:"Check the official docs for the `statistics` module", ok:true, why:"In the docs, Ana can see whether the function exists in her version. (She probably needs `statistics.median()`.)"},
      {t:"Trust it: the tool wouldn’t mention a function that doesn’t exist", why:"AI tools are known to invent function names, so Ana shouldn’t rely on it."},
-     {t:"Install a package called `middle`", why:"It’s risky to install an unknown package because of a guess (Lesson 11)."},
+     {t:"Install a package called `middle`", why:"It’s risky to install an unknown package because of a guess."},
      {t:"Ask the same tool “are you sure?” and accept the answer", why:"It may help to ask again, but the tool can be confident and wrong twice. Ana can rely on the documentation."}
    ]},
-   {id:"t2u10-q28", lesson:"t2u10-l11", level:2, q:"In the review loop (ask, read, test, understand, keep), what should happen if a test fails?", options:[
+   {id:"t2u10-q28", lesson:"t2u10-l11", level:2, q:"You check AI-written code in a loop: ask, read, test, understand, keep. What should happen if a test fails?", options:[
      {t:"Go back: don’t keep the code yet", ok:true, why:"Fix the code, ask again with more detail, or write it yourself. Go on to the next step only when the code passes the review."},
      {t:"Keep it anyway; the tool knows best", why:"A failing test shows that the code doesn’t do what you need."},
      {t:"Delete the test", why:"The test has found a problem. If you delete it, you only hide the bug."},
@@ -1977,7 +1977,7 @@ ICA.addUnit({
      {t:"A hallucination", why:"The invented name was a hallucination. But when someone publishes harmful code under it, that’s an attack, and the attack has its own name."}
    ]},
    {id:"t2u10-q34", lesson:"t2u10-l12", level:2, q:"Mei looks up `fastcsvtools`, suggested by an AI tool, on pypi.org. A page exists. It was created three days ago, has one release, and has no link to a source repository. What should she do?", options:[
-     {t:"Not install it; use the standard `csv` module or a well-known package", ok:true, why:"The package is brand-new and has no link to its source code, and the lesson warns about both. Python already has `csv` for this task."},
+     {t:"Not install it; use the standard `csv` module or a well-known package", ok:true, why:"The package is brand-new and has no link to its source code, and both are warning signs. Python already has `csv` for this task."},
      {t:"Install it, because a page exists", why:"Anyone can publish a package on PyPI, so a page there doesn’t mean that you can trust it."},
      {t:"Install it outside a virtual environment, so it can’t do harm", why:"Outside a virtual environment, the package would get into the system’s Python. And even inside one, harmful code isn’t safe."},
      {t:"Ask the AI tool whether the package is safe, and trust whatever it answers", why:"The tool invented the name or repeated it from somewhere, so Mei can’t rely on its answer. She should check the package herself."}
@@ -2001,7 +2001,7 @@ ICA.addUnit({
      {t:"Use a personal account so his employer doesn’t see", why:"With a personal account, Kenji may break his contract or data protection law."}
    ]},
    {id:"t2u10-q38", lesson:"t2u10-l5", level:2, q:"Which statement about the copyright status of AI-generated code is most accurate?", options:[
-     {t:"It varies between countries and is unsettled in places", ok:true, why:"The terms of the tool also matter, and so do the licenses of any code that it copied. So take this lesson as general guidance and not as legal advice."},
+     {t:"It varies between countries and is unsettled in places", ok:true, why:"The terms of the tool also matter, and so do the licenses of any code that it copied. So this is general guidance and not legal advice."},
      {t:"AI-generated code is always public domain, everywhere in the world", why:"There isn’t one rule that applies everywhere."},
      {t:"The AI tool owns all code it generates", why:"The terms of the tool usually say who owns the code, and it’s rarely the tool. It also depends on the law."},
      {t:"Licenses never apply to AI output", why:"If a tool repeats code that has a license, that license can still matter."}
@@ -2115,7 +2115,7 @@ ICA.addUnit({
      {t:"Functions are not allowed to print", why:"Functions are allowed to print, but then they’re less flexible."},
      {t:"Printing inside a function causes an error", why:"There’s no error. The function would print the number when it runs."}
    ]},
-   {id:"t2u10-q57", lesson:"t2u10-l6", level:2, q:"Ana notices that two lines in her script look alike. It is the first time she has seen this pattern. What does the common rule of thumb from this lesson suggest?", options:[
+   {id:"t2u10-q57", lesson:"t2u10-l6", level:2, q:"Ana notices that two lines in her script look alike. It is the first time she has seen this pattern. What does a common rule of thumb about repeated code suggest?", options:[
      {t:"Wait: move code into a function when the same idea appears a third time", ok:true, why:"Two lines that look alike may change for different reasons. When you see the same idea a third time, it’s more likely to be the same knowledge."},
      {t:"Always merge them at once", why:"If you merge lines too early, you may tie together things that aren’t really the same."},
      {t:"Never merge similar lines", why:"Repeated knowledge does belong in one place, once you’re sure that it’s the same rule."},
@@ -2151,7 +2151,7 @@ ICA.addUnit({
      {t:"Ages can be negative", why:"Ages can’t be negative, so it’s a good idea to check. But `assert` is the wrong tool for it."},
      {t:"Asserts only work inside test files", why:"`assert` works in any Python file."}
    ]},
-   {id:"t2u10-q63", lesson:"t2u10-l3", level:2, q:"On Windows 10 or 11, why does the lesson save the package list with `python -m pip freeze | Out-File -Encoding ascii requirements.txt` instead of `>`?", options:[
+   {id:"t2u10-q63", lesson:"t2u10-l3", level:2, q:"On Windows 10 or 11, why should you save the package list with `python -m pip freeze | Out-File -Encoding ascii requirements.txt` instead of `>`?", options:[
      {t:"In Windows PowerShell 5.1, `>` saves the file as UTF-16, which Git shows as unreadable binary data", ok:true, why:"`Out-File -Encoding ascii` saves plain text, and both Git and pip can read that well."},
      {t:"`>` doesn’t work on Windows at all", why:"`>` does work on Windows, but Git treats the file that it makes as binary."},
      {t:"`Out-File` installs the packages too", why:"`Out-File` only writes text into a file."},

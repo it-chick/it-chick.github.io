@@ -1531,14 +1531,14 @@ ICA.addUnit({
      "id": "t8u1-l3-x2",
      "after": 2,
      "type": "sort",
-     "q": "One number or two? Use the three rules.",
+     "q": "Does Unicode give each pair one shared number, or two?",
      "buckets": [
       "One number, different drawings",
       "Two numbers"
      ],
      "items": [
       {
-       "t": "*Straight* with and without the line on its left side",
+       "t": "The character for *straight*, with and without a line on its left side",
        "b": 0,
        "why": "The line on the left side is only a habit of the region, so the character stays the same."
       },
@@ -1553,7 +1553,7 @@ ICA.addUnit({
        "why": "The simplified and the traditional form look too different to share one number."
       },
       {
-       "t": "The grass part with three or with four strokes",
+       "t": "The grass part of a Chinese character with three or four strokes",
        "b": 0,
        "why": "People see the same character, with three strokes or with four."
       },
@@ -1605,7 +1605,7 @@ ICA.addUnit({
      "id": "t8u1-l3-x4",
      "after": 5,
      "type": "match",
-     "q": "Match each text with its label.",
+     "q": "Match each text with its language label.",
      "pairs": [
       [
        "A leaflet in Maasai",
@@ -1633,7 +1633,7 @@ ICA.addUnit({
      "id": "t8u1-l3-x5",
      "after": 1,
      "type": "number",
-     "q": "The word *flower* is one shared character with a grass part at the top. In Japan it has 7 strokes, and 3 of them are the grass part. The lower part is the same everywhere. How many strokes does it have in the shape used in Taiwan?",
+     "q": "The character for *flower* has a grass part on top. In Japan it has 7 strokes, 3 of them in the grass part. In Taiwan, the grass part has 4, and the rest is the same. How many strokes are there in Taiwan?",
      "answer": 8,
      "tol": 0,
      "unit": "strokes",
@@ -2407,14 +2407,14 @@ ICA.addUnit({
      "id": "t8u1-l5-x1",
      "after": 0,
      "type": "mcq",
-     "q": "A town wants an emoji of its favorite cake. It has collected 20,000 signatures. What will help the proposal most?",
+     "q": "A town wants a new emoji of its favorite cake. It has collected 20,000 signatures. What will help its proposal to Unicode most?",
      "options": [
       {
        "t": "Collecting another 20,000 signatures before the summer",
        "why": "The guidelines don’t count petitions, however long they are."
       },
       {
-       "t": "Showing how often people search for the cake, next to *elephant*",
+       "t": "Showing how often people search for the cake, compared with *elephant*",
        "ok": true,
        "why": "The guidelines ask for this kind of evidence, because it shows how many people might use the emoji."
       },
@@ -2432,7 +2432,7 @@ ICA.addUnit({
      "id": "t8u1-l5-x2",
      "after": 2,
      "type": "sort",
-     "q": "What do the guidelines say about each idea?",
+     "q": "Under Unicode’s rules for new emoji, what does each point do for a proposal?",
      "buckets": [
       "Helps the proposal",
       "Hurts the proposal",
@@ -2512,7 +2512,7 @@ ICA.addUnit({
      "id": "t8u1-l5-x4",
      "after": 3,
      "type": "number",
-     "q": "In July 2026, there were 8 full members with one vote each and 4 supporting members with half a vote each. How many votes were there in all?",
+     "q": "In July 2026, Unicode’s technical committee had 8 full members with one vote each and 4 supporting members with half a vote each. How many votes were there in all?",
      "answer": 10,
      "tol": 0,
      "unit": "votes",
@@ -2567,7 +2567,7 @@ ICA.addUnit({
      "id": "t8u1-l5-x6",
      "after": 5,
      "type": "mcq",
-     "q": "In the study from 2016, people disagreed one time in four about the same picture. What follows for your messages?",
+     "q": "In a 2016 study, two people looking at the same emoji disagreed one time in four about whether it felt positive, neutral or negative. What follows for your messages?",
      "options": [
       {
        "t": "Emoji are useless, because nobody understands them",
@@ -2968,7 +2968,7 @@ ICA.addUnit({
    "id": "t8u1-q13",
    "lesson": "t8u1-l3",
    "level": 1,
-   "q": "The four drawings of the character for *straight* differ a little. What do they have in common?",
+   "q": "The character for *straight* is drawn a little differently for Chinese, Japanese and Korean readers. What do the drawings have in common?",
    "options": [
     {
      "t": "The same font",
@@ -2977,10 +2977,10 @@ ICA.addUnit({
     {
      "t": "The same number in Unicode",
      "ok": true,
-     "why": "All four have one number, and each region has its own habit of drawing it."
+     "why": "All the drawings share one number, and each region has its own habit of drawing the character."
     },
     {
-     "t": "The same pronunciation in four languages",
+     "t": "The same pronunciation in all three languages",
      "why": "Each language has its own way to say the word."
     },
     {
@@ -3043,7 +3043,7 @@ ICA.addUnit({
    "id": "t8u1-q16",
    "lesson": "t8u1-l3",
    "level": 2,
-   "q": "What was the main point of Masataka Ohta’s criticism in 1995?",
+   "q": "What was the main point of Masataka Ohta’s criticism of Unicode in 1995?",
    "options": [
     {
      "t": "The number alone doesn’t tell you which language a text is in",
@@ -3160,7 +3160,7 @@ ICA.addUnit({
     },
     {
      "t": "Changing a printed text into a digital one",
-     "why": "Turning a printed text into a digital one is called text recognition. It’s a topic of the next unit."
+     "why": "Turning a printed text into a digital one is called text recognition."
     }
    ]
   },
@@ -3318,7 +3318,7 @@ ICA.addUnit({
    "id": "t8u1-q27",
    "lesson": "t8u1-l5",
    "level": 2,
-   "q": "Which argument helps a proposal most?",
+   "q": "Which argument helps a proposal for a new emoji most?",
    "options": [
     {
      "t": "“There’s already a cat, so we need a hamster and a rabbit.”",
@@ -3393,7 +3393,7 @@ ICA.addUnit({
    "id": "t8u1-q30",
    "lesson": "t8u1-l5",
    "level": 3,
-   "q": "A small community asks for its script to be added. The committee asks if the letters are still changing. Why?",
+   "q": "A small community asks for its script to be added to Unicode. The committee asks if the letters are still changing. Why?",
    "options": [
     {
      "t": "A number can’t be taken back, so the letters should be settled first",

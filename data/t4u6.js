@@ -466,7 +466,7 @@ ICA.addUnit({
       {t:"Critical theory, which every study of schools must use.", why:"Critical approaches fit questions about power and change. No stance is required for a whole field."}
     ]},
     {id:"t4u6-l6-x7", type:"sort", q:"Which family of stances does each quality standard mainly come from?", buckets:["Post-positivist","Interpretivist","Critical"], items:[
-      {t:"Internal validity: could something other than the cause explain the result?", b:0, why:"Post-positivists check above all whether another cause could explain the result (Lesson 6)."},
+      {t:"Internal validity: could something other than the cause explain the result?", b:0, why:"Post-positivists check above all whether another cause could explain the result."},
       {t:"Statistical generalization from a random sample to a population", b:0, why:"Post-positivists aim to generalize from a probability sample to a population."},
       {t:"Test–retest reliability of a measure", b:0, why:"Test–retest reliability is about measuring consistently, which matters to post-positivists."},
       {t:"Credibility: participants recognize the account as true to their experience", b:1, why:"Credibility is one of Lincoln and Guba’s trustworthiness criteria for interpretive research."},
@@ -572,7 +572,7 @@ ICA.addUnit({
    try:[
     {id:"t4u6-l3-x1", type:"mcq", q:"Why does **random assignment** make an experiment such a strong test of cause?", options:[
       {t:"Chance makes the groups alike on average, even in things nobody measured.", ok:true, why:"Because the groups are alike on average, a difference afterwards is most likely due to the intervention. That’s how experiments can rule out confounding variables, even unknown ones."},
-      {t:"It makes the sample represent the whole population.", why:"To represent the population, you need random **sampling**, which is about generalizing. Random assignment makes the comparison between groups fair (Lesson 5 compares the two)."},
+      {t:"It makes the sample represent the whole population.", why:"To represent the population, you need random **sampling**, which is about generalizing. Random assignment makes the comparison between groups fair."},
       {t:"It makes the experiment cheaper.", why:"Random assignment costs almost nothing extra, but its strength has nothing to do with saving money."},
       {t:"It guarantees that participants don’t know they’re taking part in a study.", why:"Participants usually do know about the study, and they must consent. Random assignment decides who gets the intervention. It doesn’t keep the study secret."}
     ]},
@@ -890,7 +890,7 @@ ICA.addUnit({
       {t:"Data collection and analysis", why:"Next you say how you’ll gather the data and how you’ll turn them into an answer."},
       {t:"Ethics, limitations and timeline", why:"At the end you show that the plan is safe and achievable, and you’re honest about its limits."}
     ]},
-    {id:"t4u6-l5-x6", type:"spot", q:"Fatima drafted this proposal summary. Tap each part where the **alignment** breaks.", ask:"an alignment problem", parts:[
+    {id:"t4u6-l5-x6", type:"spot", q:"Fatima drafted this proposal summary. Tap each part that breaks the **alignment**, the fit between question, design, sample, measures and conclusion.", ask:"an alignment problem", parts:[
       {t:"Question: What share of households in her district use solar lamps?", flag:false, why:"Fatima asks a clear descriptive question."},
       " ",
       {t:"Design: a cross-sectional household survey.", flag:false, why:"A one-off survey fits a question about “what share” of households do something."},

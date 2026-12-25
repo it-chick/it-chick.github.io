@@ -688,7 +688,7 @@ ICA.addUnit({
       " ",
       {t:"Everyone agrees that the rival forum was set up to destroy it.", flag:true, why:"The writer claims to know the motives but doesn’t support this. It’s better to say whose view it is: “some analysts argue…; its members say…”."}
     ]},
-    {id:"e4u9-l5-x7", type:"mcq", q:"Fatima argues that a government’s large cut to an agency’s voluntary funding, without leaving it, is a form of voice. Which point best supports her?", options:[
+    {id:"e4u9-l5-x7", type:"mcq", q:"Fatima argues that a government’s large cut to an agency’s voluntary funding, without leaving it, is a form of “voice” in Hirschman’s sense. Which point best supports her?", options:[
       {t:"The government stays a member and uses financial pressure to push for changes it wants", ok:true, why:"For Hirschman, you use your voice when you stay and protest. This government does it with money."},
       {t:"Funding cuts are the same as formal withdrawal", why:"If a government withdraws, it’s no longer a member. After a cut it still is, and that’s why the cut can be voice."},
       {t:"Voluntary funding is a legal obligation", why:"Members don’t have to pay voluntary contributions. Assessed contributions are the ones that are a legal obligation."},

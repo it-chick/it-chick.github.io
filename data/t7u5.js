@@ -572,7 +572,7 @@ ICA.addUnit({
           id:"t7u5-l2-x2",
           after:4,
           type:"sort",
-          q:"Which check does each sentence belong to?",
+          q:"A school has a plan to watch students. Is each sentence about need, choice, limits or honesty?",
           buckets:["Need", "Choice", "Limits", "Honesty"],
           items:[
             {t:"“Only the school nurse can see the messages.”", b:2, why:"This sentence limits who can see the messages."},
@@ -623,18 +623,18 @@ ICA.addUnit({
           id:"t7u5-l2-x5",
           after:7,
           type:"spot",
-          q:"Imagine this message from a parent to a 15-year-old. Tap the parts that don’t fit the honesty or limits checks.",
-          ask:"breaks a check",
+          q:"Imagine this message from a parent to a 15-year-old. Tap the parts that keep a secret or set no limit.",
+          ask:"secret or no limit",
           parts:[
             {t:"I worry when you come home late.", flag:false, why:"The parent gives an honest reason."},
             " ",
             {t:"Let’s share locations on Friday and Saturday evenings.", flag:false, why:"The parent asks for only two evenings a week, so there’s a clear limit."},
             " ",
-            {t:"I’ve also been reading your messages since March.", flag:true, why:"The parent did this in secret, so it fails the honesty check."},
+            {t:"I’ve also been reading your messages since March.", flag:true, why:"The parent did this in secret, so it wasn’t honest."},
             " ",
             {t:"You can see my location too.", flag:false, why:"Both of them can see each other’s location, so it’s open and fair."},
             " ",
-            {t:"I’ll keep doing this for as long as I like.", flag:true, why:"There’s no end and no date to talk about it again, so it fails the limits check."}
+            {t:"I’ll keep doing this for as long as I like.", flag:true, why:"There’s no end and no date to talk about it again, so there’s no limit."}
           ]
         },
         {
@@ -961,7 +961,7 @@ ICA.addUnit({
           id:"t7u5-l3-x2",
           after:1,
           type:"mcq",
-          q:"Police raise the threshold so that only very similar faces give an alert. What happens?",
+          q:"Police raise the threshold of a face recognition system, so now only very similar faces give an alert. What happens?",
           options:[
             {
               t:"Fewer wrong alerts, and more wanted people are found",
@@ -976,7 +976,7 @@ ICA.addUnit({
           id:"t7u5-l3-x3",
           after:3,
           type:"number",
-          q:"Imagine a concert with 50,000 visitors. The system gives a wrong alert for 1 in every 10,000 people who aren’t on the list. It also correctly finds 5 people who are. About how many alerts are there in total?",
+          q:"Imagine a concert with 50,000 visitors and face recognition at the door. It gives a wrong alert for 1 in every 10,000 people who aren’t on the list. It also correctly finds 5 people who are. About how many alerts are there in total?",
           answer:10,
           tol:0.5,
           unit:"alerts",
@@ -992,7 +992,7 @@ ICA.addUnit({
           id:"t7u5-l3-x4",
           after:4,
           type:"mcq",
-          q:"Nine of 16 wrong alerts in London were about Black people. What should a careful reader say?",
+          q:"Nine of 16 wrong alerts from London police face recognition were about Black people. What should a careful reader say?",
           options:[
             {
               t:"The share looks high, the numbers are small, and it needs study",
@@ -1017,7 +1017,7 @@ ICA.addUnit({
           id:"t7u5-l3-x5",
           after:5,
           type:"match",
-          q:"Match each decision with the question at its center.",
+          q:"Match each decision about face recognition with the question at its center.",
           pairs:[
             ["Wales, 2020", "Are the rules clear about who and where?", "The rules let the police decide too much about who was on the list and where they used it."],
             ["Buenos Aires, 2022", "Is anyone overseeing it, and is the list correct?", "Nobody was overseeing the system as they should, and the list had errors."],
@@ -1329,7 +1329,7 @@ ICA.addUnit({
           id:"t7u5-l4-x1",
           after:0,
           type:"mcq",
-          q:"Which part of the TraceTogether story is function creep?",
+          q:"Singapore’s app TraceTogether was made to find people who had been near someone with COVID-19. Which later fact is an example of function creep?",
           options:[
             {t:"Virus-tracing data could also be used by police", ok:true, why:"The data was collected for virus tracing, and then the police got a second use for it."},
             {
@@ -1374,7 +1374,7 @@ ICA.addUnit({
           id:"t7u5-l4-x4",
           after:5,
           type:"mcq",
-          q:"What was the South African court’s point about telling people?",
+          q:"In a 2021 case about secret recording of phone calls, what was the South African court’s point about telling people?",
           options:[
             {t:"Police must warn suspects before they listen to their calls", why:"If suspects were warned first, the surveillance would be useless. The court didn’t ask for that."},
             {t:"Telling people afterward is a check on abuse", ok:true, why:"People should be told once it can’t harm the investigation. If they never find out, nobody can stop the abuse."},
@@ -1694,7 +1694,7 @@ ICA.addUnit({
           id:"t7u5-l5-x1",
           after:0,
           type:"mcq",
-          q:"How do the Indian decisions of 2017 and 2018 fit together?",
+          q:"India’s Supreme Court ruled on privacy in 2017 and on the identity system Aadhaar in 2018. How do the two decisions fit together?",
           options:[
             {t:"The second decision removed the basic right that the first one had created", why:"The right stayed. In the second decision, the court used it to set limits."},
             {
@@ -1765,7 +1765,7 @@ ICA.addUnit({
           id:"t7u5-l5-x5",
           after:6,
           type:"mcq",
-          q:"A European newspaper is stopped from printing holiday photos of a private person. In Whitman’s comparison, which idea is at work?",
+          q:"A European newspaper is stopped from printing holiday photos of a private person. James Whitman compared Europe and the United States. Which of his ideas is at work?",
           options:[
             {t:"Liberty: keeping the government out of the home", why:"Whitman links this idea with American law. The problem in this case is a newspaper, not the government."},
             {t:"Dignity: control over how you are shown to the public", ok:true, why:"Whitman sees this kind of control as the center of European privacy law."},
@@ -2457,7 +2457,7 @@ ICA.addUnit({
           id:"t7u5-l7-x1",
           after:0,
           type:"mcq",
-          q:"What does the CalMatters analysis allow us to say?",
+          q:"CalMatters studied reports from 59 people who used a California website to ask data brokers to delete their data. 154 companies missed some requests. What can we say?",
           options:[
             {t:"Data brokers have now deleted all the data of Californians", why:"The reports covered only 59 people, and some companies did nothing."},
             {
@@ -2514,7 +2514,7 @@ ICA.addUnit({
           id:"t7u5-l7-x5",
           after:0,
           type:"number",
-          q:"California has about 39 million people. If 500,000 signed up for DROP, about what percentage is that? Round to one decimal place.",
+          q:"California has about 39 million people. If 500,000 signed up for DROP, the state’s data deletion website, about what percentage is that? Round to one decimal place.",
           answer:1.3,
           tol:0.05,
           unit:"%",
@@ -3188,14 +3188,14 @@ ICA.addUnit({
         {t:"Shopping lists are always secret by law in every country", why:"Laws differ from country to country. The problem in this village is that someone could recognize a family."},
         {t:"The list doesn’t include enough products to be useful", why:"The list has enough products for someone to recognize the buyer."},
         {t:"Together, the facts may point to one family", ok:true, why:"Each fact says little, but in a small village all of them together can fit just one family. This is the aggregation effect."},
-        {t:"There’s no problem, because no name is on the list", why:"There were no names on the Strava map either, and it still revealed something."}
+        {t:"There’s no problem, because no name is on the list", why:"The Strava fitness map had no names either, and it still showed where military bases were."}
       ]
     },
     {
       id:"t7u5-q04",
       lesson:"t7u5-l1",
       level:2,
-      q:"Imagine that a city says: “Our new sensors make the park safer.” Which of the five questions is still completely open?",
+      q:"Imagine that a city says: “Our new sensors make the park safer.” Which question does this leave completely open?",
       options:[
         {t:"Is the park in a city?", why:"The sentence already says that the park is in a city."},
         {t:"What is kept, and for how long?", ok:true, why:"The city doesn’t say anything about records."},
@@ -3231,7 +3231,7 @@ ICA.addUnit({
       id:"t7u5-q07",
       lesson:"t7u5-l2",
       level:1,
-      q:"What did the judge in Ohio decide in 2022?",
+      q:"In 2022, a US judge ruled on a university that made a student show their room on camera before an online test. What did the judge decide?",
       options:[
         {t:"Universities may not give tests on a computer", why:"Universities may still give online tests."},
         {t:"Students must pay for their own test supervisors", why:"The case wasn’t about who pays for a test."},
@@ -3243,35 +3243,35 @@ ICA.addUnit({
       id:"t7u5-q08",
       lesson:"t7u5-l2",
       level:1,
-      q:"Which question belongs to the “choice” check?",
+      q:"A school wants a new camera. You ask about need, choice, limits and honesty. Which question is about choice?",
       options:[
-        {t:"Is there really a problem to solve?", why:"This question belongs to the need check."},
+        {t:"Is there really a problem to solve?", why:"This question is about need."},
         {t:"Can the person say no without a real loss?", ok:true, why:"If people lose something when they say no, their agreement means little."},
-        {t:"When will the video be deleted?", why:"This question is part of the limits check."},
-        {t:"Has everyone been told clearly that there is a camera?", why:"This question belongs to the honesty check."}
+        {t:"When will the video be deleted?", why:"This question is about limits."},
+        {t:"Has everyone been told clearly that there is a camera?", why:"This question is about honesty."}
       ]
     },
     {
       id:"t7u5-q09",
       lesson:"t7u5-l2",
       level:2,
-      q:"A school asks parents to sign a form for face recognition at the lunch counter. Students who don’t sign must wait at the end of the line. Which check is weakest?",
+      q:"A school asks parents to sign a form for face recognition at the lunch counter. Students who don’t sign must wait at the end of the line. What is weakest here: need, choice or honesty?",
       options:[
         {t:"Choice", ok:true, why:"Students who don’t sign have to wait longer every day, so it’s hard for a family to say no."},
-        {t:"Honesty", why:"The school has told the parents, so honesty isn’t the weakest check."},
+        {t:"Honesty", why:"The school has told the parents, so honesty isn’t the weakest point."},
         {t:"Need, because schools never have long lines", why:"The line may be a real problem. We don’t know."},
-        {t:"None, because a signed form settles everything", why:"The parents in the Swedish case had agreed too, and it wasn’t enough."}
+        {t:"None, because a signed form settles everything", why:"In a Swedish school case about face recognition, the parents had agreed too, and it wasn’t enough."}
       ]
     },
     {
       id:"t7u5-q10",
       lesson:"t7u5-l2",
       level:2,
-      q:"Your cousin shares her location with her parents on weekends, and she can see theirs. They agreed to talk about it again in June. Why is this close to the “care” side?",
+      q:"Your cousin shares her location with her parents on weekends, and she can see theirs. They agreed to talk about it again in June. Why is this more like care than control?",
       options:[
         {t:"Location apps never make mistakes", why:"Location apps do make mistakes. Your cousin’s plan feels like care for a different reason."},
         {t:"Parents are always allowed to do what they like", why:"Laws and good sense both set limits for parents."},
-        {t:"It’s open, limited and shared", ok:true, why:"Your cousin knows about it, it’s only on weekends, and they’ll talk about it again. A secret app would fail these checks."},
+        {t:"It’s open, limited and shared", ok:true, why:"Your cousin knows about it, it’s only on weekends, and they’ll talk about it again. A secret app with no end would be very different."},
         {t:"It costs nothing", why:"A free app can also be used for control."}
       ]
     },
@@ -3291,11 +3291,11 @@ ICA.addUnit({
       id:"t7u5-q12",
       lesson:"t7u5-l2",
       level:3,
-      q:"What do the Swedish school case and the Ohio case have in common?",
+      q:"A Swedish school used face recognition to take attendance. A US university scanned a student’s room before a test. What did the rulings on these cases have in common?",
       options:[
         {t:"In both, a good goal didn’t excuse the method", ok:true, why:"Both decisions accepted the goal, but they didn’t accept the way the school tried to reach it."},
         {t:"In both, a machine confused one student with another", why:"Neither case was about this kind of mistake."},
-        {t:"In both, the students had never been told", why:"The Swedish parents had agreed, and the student in Ohio got an email."},
+        {t:"In both, the students had never been told", why:"The Swedish parents had agreed, and the US student got an email."},
         {t:"In both, a court closed the school for a time", why:"Neither school was closed."}
       ]
     },
@@ -3339,9 +3339,9 @@ ICA.addUnit({
       id:"t7u5-q16",
       lesson:"t7u5-l3",
       level:2,
-      q:"What was the main problem in the Welsh case of 2020?",
+      q:"What was the main problem in the 2020 Welsh court case about police face recognition?",
       options:[
-        {t:"The rules left “who” and “where” too open", ok:true, why:"The rules didn’t say clearly who could be on the list and where the police could use it. A later London policy was judged clear enough."},
+        {t:"The rules left “who” and “where” too open", ok:true, why:"The rules didn’t say clearly who could be on the list and where the police could use it. Later, a court found a London police policy clear enough."},
         {t:"Face recognition had been banned by Parliament", why:"Parliament hadn’t banned it."},
         {t:"The cameras had been bought from the wrong company, without a contract", why:"The case wasn’t about the company that sold the cameras."},
         {t:"The software recognized every single face correctly", why:"The software did make mistakes, and the case wasn’t about perfect results."}
@@ -3411,7 +3411,7 @@ ICA.addUnit({
       id:"t7u5-q22",
       lesson:"t7u5-l4",
       level:2,
-      q:"What did the European Court of Human Rights say in 2021 about bulk collection?",
+      q:"What did the European Court of Human Rights say in 2021 about governments collecting communications in bulk?",
       options:[
         {t:"It’s always forbidden, whatever the safeguards are", why:"The court didn’t say this."},
         {t:"It can be allowed, with full safeguards", ok:true, why:"The court wants safeguards from beginning to end. The UK’s earlier system didn’t have them."},
@@ -3435,7 +3435,7 @@ ICA.addUnit({
       id:"t7u5-q24",
       lesson:"t7u5-l4",
       level:3,
-      q:"Which sentence describes the state of Section 702 on December 23, 2026 most carefully?",
+      q:"Which sentence describes the state of Section 702, a US surveillance law, on December 23, 2026 most carefully?",
       options:[
         {t:"The program had ended for good in June 2026", why:"The law expired in June, but collection continued under earlier approvals."},
         {t:"A warrant was now needed for each search about an American", why:"The extension didn’t include this rule."},
@@ -3495,7 +3495,7 @@ ICA.addUnit({
       id:"t7u5-q29",
       lesson:"t7u5-l5",
       level:3,
-      q:"Imagine that a minister says, “Privacy isn’t part of our culture.” What does this lesson suggest you ask first?",
+      q:"Imagine that a minister says, “Privacy isn’t part of our culture.” What should you ask first?",
       options:[
         {t:"Which other minister has said the same thing?", why:"Two ministers may share the same interest, so a second one doesn’t prove much."},
         {t:"When was the country’s first telephone installed?", why:"The date of the first telephone doesn’t tell you if the claim is true."},
@@ -3579,7 +3579,7 @@ ICA.addUnit({
       id:"t7u5-q36",
       lesson:"t7u5-l6",
       level:3,
-      q:"Someone says, “A study shows that the GDPR killed innovation.” They mean the 2022 app store study. What is the fairest reply?",
+      q:"A 2022 study linked the start of the GDPR, an EU privacy law, to many apps leaving Google’s app store. Someone says it shows the law killed innovation. What is the fairest reply?",
       options:[
         {t:"“The study is wrong, because privacy is a human right.”", why:"Your values can’t show that a count is wrong."},
         {t:"“It’s true, so all privacy laws should end.”", why:"The study didn’t look at the benefits, or at other laws."},
@@ -3651,11 +3651,11 @@ ICA.addUnit({
       id:"t7u5-q42",
       lesson:"t7u5-l7",
       level:3,
-      q:"Why does this unit call a change of rule stronger than opting out alone?",
+      q:"Why can changing a rule be stronger than opting out alone?",
       options:[
         {t:"A rule is always written faster than a setting is changed", why:"It usually takes much longer to write a rule."},
         {t:"People who opt out alone are doing something wrong", why:"Opting out is a good step, and it helps the people who do it."},
-        {t:"Rules never have costs or side effects", why:"Rules do have costs and side effects. Lesson 6 looks at some of them."},
+        {t:"Rules never have costs or side effects", why:"Rules do have costs and side effects."},
         {t:"It also protects people who have no time, money or choice", ok:true, why:"A rule covers everyone at the same time, so people don’t have to act one by one."}
       ]
     }

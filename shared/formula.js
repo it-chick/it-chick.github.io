@@ -54,7 +54,7 @@ function tokenize(src, opts){
     if (m){
       var after = s.slice(i+m[0].length);
       if (/^\s*[xX\u00d7]\s*(\d|\$?[A-Za-z]{1,3}\$?\d)/.test(after)) throw syntax("To multiply, use * (an asterisk), not × or x.", i+m[0].length);
-      if (/^[A-Za-z]/.test(after)) throw syntax("A number runs straight into letters here (“"+(m[0]+after).slice(0, 8)+"”). Is an operator such as * missing, or is it meant to be a cell address like B2 (letter first)?", st);
+      if (/^[A-Za-z]/.test(after)) throw syntax("A number is stuck to letters here (“"+(m[0]+after).slice(0, 8)+"”). Is an operator such as * missing, or is it meant to be a cell address like B2 (letter first)?", st);
       i += m[0].length; push("num", parseFloat(m[0].replace(",", ".")), st); continue;
     }
     m = /^\$?[A-Za-z]{1,3}\$?\d+(?::\$?[A-Za-z]{1,3}\$?\d+)?(?![A-Za-z0-9_(.])/.exec(s.slice(i));

@@ -195,7 +195,7 @@ ICA.addUnit({
           id:"t6u4-l1-x2",
           after:1,
           type:"mcq",
-          q:"Which sentence fits the OECD’s definition best?",
+          q:"Which sentence fits the OECD’s definition of AI best?",
           options:[
             {
               t:"AI is a machine that has its own goals and feelings",
@@ -214,7 +214,7 @@ ICA.addUnit({
           id:"t6u4-l1-x3",
           after:2,
           type:"match",
-          q:"Match each example with the smallest box it belongs to.",
+          q:"AI includes machine learning, machine learning includes neural networks, and large language models are one kind of network. Match each example with its label.",
           pairs:[
             [
               "A chess program that follows strategies written by experts",
@@ -224,12 +224,12 @@ ICA.addUnit({
             [
               "A simple spam filter that counts words in past emails",
               "Machine learning, but not a neural network",
-              "The filter learns from examples by counting words. You’ll build one in Lesson 4."
+              "The filter learns from examples by counting words."
             ],
             [
               "A phone that turns speech into text, using many layers",
               "Neural network, but not a language model",
-              "This network turns sound into words. Lesson 6 explains the layers."
+              "This network uses many layers to turn sound into words, but it isn’t a language model."
             ],
             ["A chatbot that drafts an email", "Large language model", "A large language model writes text piece by piece."]
           ]
@@ -532,7 +532,7 @@ ICA.addUnit({
           id:"t6u4-l2-x3",
           after:3,
           type:"mcq",
-          q:"What did AlphaGo learn from the 30 million human moves?",
+          q:"AlphaGo, a program that plays the game of Go, first studied 30 million moves by human players. What did it learn from them?",
           options:[
             {t:"To guess which move a strong player would make", ok:true, why:"AlphaGo learned to guess the next move of a strong player, and it was right 57% of the time. Self-play came later."},
             {t:"The rules of Go", why:"People gave AlphaGo the rules. The human moves taught it what good players do."},
@@ -544,10 +544,10 @@ ICA.addUnit({
           id:"t6u4-l2-x4",
           after:3,
           type:"sort",
-          q:"Who or what supplied it: people directly, or training on examples and games?",
+          q:"Deep Blue was a chess program, and AlphaGo plays the game of Go. Did people supply each of these directly, or did it come from training?",
           buckets:["Supplied directly by people", "Came from training"],
           items:[
-            {t:"Deep Blue’s 8,000 or so features", b:0, why:"The people who built Deep Blue designed these features."},
+            {t:"Deep Blue’s 8,000 or so features for judging a chess position", b:0, why:"The people who built Deep Blue designed these features."},
             {t:"How much Deep Blue should value a safe king", b:0, why:"The builders set most of these values by hand."},
             {t:"AlphaGo’s sense of which moves look promising", b:1, why:"AlphaGo learned this from human games and then from self-play."},
             {t:"The rules of Go in AlphaGo’s program", b:0, why:"People gave the program the rules."},
@@ -561,7 +561,7 @@ ICA.addUnit({
           q:"Why is it hard to write rules for “Is there a cat in this photo?”",
           options:[
             {t:"Computers can’t store that many rules", why:"Computers have enough storage. The problem is that we don’t know what to write."},
-            {t:"Photos can’t be turned into numbers that a computer can read", why:"Photos can be turned into numbers. Lesson 10 shows how."},
+            {t:"Photos can’t be turned into numbers that a computer can read", why:"Photos can be turned into numbers, because each dot of a picture can be stored as numbers."},
             {t:"Cats have no features in common", why:"Cats do have features in common, but these change with the pose, the light and the cat."},
             {t:"People recognize cats but can’t fully explain how", ok:true, why:"To write a rule, you first have to explain how you recognize a cat."}
           ]
@@ -799,7 +799,7 @@ ICA.addUnit({
           id:"t6u4-l3-x1",
           after:2,
           type:"order",
-          q:"Put the steps in order, from the world to a tested model.",
+          q:"Put the steps of building and testing a spam filter in order.",
           items:[
             {t:"Collect emails that people have received", why:"Without examples, the model would have nothing to learn from."},
             {t:"Remove copies and private details", why:"You clean the emails first, so that people don’t spend time labeling copies."},
@@ -841,7 +841,7 @@ ICA.addUnit({
           id:"t6u4-l3-x4",
           after:6,
           type:"match",
-          q:"Match each training set with the mistake you would expect.",
+          q:"Match each set of training examples with the mistake you would expect from the model.",
           pairs:[
             ["Recordings of news readers only", "Trouble with children and strong accents", "News readers speak clearly, and mostly in one style, so the model hasn’t heard other ways of speaking."],
             ["Photos of one brand of phone", "Trouble with other makers’ phones", "The model may think that a phone must look like that brand."],
@@ -865,7 +865,7 @@ ICA.addUnit({
           id:"t6u4-l3-x6",
           after:7,
           type:"spot",
-          q:"Imagine that a seller shows you part of another data card. Tap the parts that should worry a buyer.",
+          q:"A seller shows you a description of the data behind a model for phone calls. Tap the parts that should worry a buyer.",
           ask:"should worry a buyer",
           parts:[
             {t:"12,000 recordings of phone calls", flag:false, why:"There’s nothing wrong with 12,000 recordings. Look at the other details too."},
@@ -1126,7 +1126,7 @@ ICA.addUnit({
           id:"t6u4-l4-x2",
           after:2,
           type:"number",
-          q:"A new rule for the soup is 8 + 4 × classes. On the five evenings (2, 3, 4, 5 and 6 classes), 14, 19, 22, 29 and 31 bowls were sold. What is the average miss, in bowls?",
+          q:"A café guesses its soup sales in bowls with the rule 8 + 4 × classes that evening. On five evenings with 2, 3, 4, 5 and 6 classes, it sold 14, 19, 22, 29 and 31 bowls. On average, how many bowls is the rule off by?",
           answer:1.4,
           tol:0.05,
           unit:"bowls",
@@ -1142,7 +1142,7 @@ ICA.addUnit({
           id:"t6u4-l4-x3",
           after:6,
           type:"number",
-          q:"Use the word scores: printer +1, slow +1, laptop +2, room −3, cancel −1. Other words count 0. What is the total for “My laptop is slow again”?",
+          q:"A program adds word scores to sort a message as IT (above zero) or room booking (below zero): printer +1, slow +1, laptop +2, room −3, cancel −1. Other words count 0. What is the total for “My laptop is slow again”?",
           answer:3,
           tol:0.1,
           unit:"",
@@ -1158,7 +1158,7 @@ ICA.addUnit({
           id:"t6u4-l4-x4",
           after:4,
           type:"mcq",
-          q:"A ninth training message arrives: “The laptop in my room is broken,” label IT. What happens to the score of “room”?",
+          q:"A program gives a word +1 for each “IT” message with it and −1 for each “Rooms” message. “Room” now scores −3. A new IT message says, “The laptop in my room is broken.” What happens to the score of “room”?",
           options:[
             {t:"It stays at −3, because the message is about a laptop", why:"The method only counts words. It doesn’t know what the message is about."},
             {t:"It goes to −4, because the word appeared again", why:"The message has the label IT, so “room” gets +1, not −1."},
@@ -1170,7 +1170,7 @@ ICA.addUnit({
           id:"t6u4-l4-x5",
           after:7,
           type:"mcq",
-          q:"The model gives message A a score of +5 and message B a score of +1. Which statement is right?",
+          q:"A model scores help desk messages: above zero means “IT problem.” It gives message A a score of +5 and message B a score of +1. Which statement is right?",
           options:[
             {t:"A is certainly an IT problem", why:"A high score means that the message is similar to the IT examples. It isn’t proof."},
             {t:"A looks more like the IT examples than B does", ok:true, why:"Message A has the higher score, so its words point more strongly to IT."},
@@ -1182,7 +1182,7 @@ ICA.addUnit({
           id:"t6u4-l4-x6",
           after:3,
           type:"order",
-          q:"Put the steps of training and using the word-score model in order.",
+          q:"A model sorts messages into “IT” or “Rooms” by giving each word a score. Put the steps of training and using it in order.",
           items:[
             {t:"Collect old messages", why:"The method needs examples first."},
             {t:"Label each one IT or Rooms", why:"The labels tell the method where to add and where to take away."},
@@ -1438,7 +1438,7 @@ ICA.addUnit({
           id:"t6u4-l5-x2",
           after:2,
           type:"number",
-          q:"A different model sorts 40 new messages. It gets 30 right, 6 wrong, and can’t say for 4. What is its accuracy, if only right answers count?",
+          q:"A model sorts 40 new messages. It gets 30 right, 6 wrong, and can’t say for 4. What is its accuracy, if only right answers count?",
           answer:75,
           tol:0.5,
           unit:"%",
@@ -1499,13 +1499,13 @@ ICA.addUnit({
           id:"t6u4-l5-x6",
           after:1,
           type:"order",
-          q:"Put the steps of an honest test in order.",
+          q:"Put the steps of an honest test of a model in order.",
           items:[
             {t:"Set some labeled examples aside", why:"You have to do this before training, or the model may see the test examples."},
             {t:"Train the model on the other examples", why:"The model trains only on the other examples, and the test examples stay hidden."},
             {t:"Let the model answer the hidden examples", why:"The model has never seen these examples before, so its answers show what it can do."},
             {t:"Count right answers, false alarms and misses", why:"Count each kind of mistake, because accuracy alone can hide the important one."},
-            {t:"Test again in the place where it will be used", why:"The result can change in a new place. Zech’s team found this when they tried a new hospital."}
+            {t:"Test again in the place where it will be used", why:"The result can change in a new place. John Zech’s team found this when they tried an X-ray model at a new hospital."}
           ]
         },
         {
@@ -1716,7 +1716,7 @@ ICA.addUnit({
           id:"t6u4-l6-x1",
           after:1,
           type:"number",
-          q:"Use the garden party’s weights: rain 3, wind 1, many small children 2. It is likely to rain and it is windy, and there are no small children. What is the total?",
+          q:"To decide whether to move a garden party indoors, you add a weight for each “yes”: rain 3, wind 1, many small children 2. Above 3, the party moves. Rain is likely and it is windy, but there are no small children. What is the total?",
           answer:4,
           tol:0.1,
           unit:"",
@@ -1768,7 +1768,7 @@ ICA.addUnit({
           id:"t6u4-l6-x5",
           after:8,
           type:"sort",
-          q:"Is this set by people, or found by training?",
+          q:"In a neural network, is this set by people, or found by training?",
           buckets:["Set by people", "Found by training"],
           items:[
             {t:"How many layers the network has", b:0, why:"People choose the number of layers when they design the network."},
@@ -1785,7 +1785,7 @@ ICA.addUnit({
           q:"Why did networks need more than one layer?",
           options:[
             {t:"One layer is much too slow, even for a modern computer", why:"One layer is very fast. The problem is that it can’t learn every pattern."},
-            {t:"Some patterns can’t be made with one weighted sum", ok:true, why:"With only one weighted sum, a network can’t learn some patterns. The stairs light is the smallest famous example."},
+            {t:"Some patterns can’t be made with one weighted sum", ok:true, why:"With only one weighted sum, a network can’t learn some patterns. A stair light that is on when exactly one of its two switches is up is a famous small example."},
             {t:"Each layer stores the examples of one year", why:"Layers don’t store examples by date. They hold weights."},
             {t:"The brain has layers, so the law requires them", why:"No law says so. Layers are used because they work."}
           ]
@@ -2041,7 +2041,7 @@ ICA.addUnit({
           id:"t6u4-l7-x1",
           after:1,
           type:"mcq",
-          q:"Pair counting has produced the pieces *play, er, s* and *ing*. How is the new word “players” cut?",
+          q:"A model’s list of word pieces has *play, er, s*, *ing* and all single letters. How is the new word “players” cut?",
           options:[
             {t:"It can’t be cut, because it is new", why:"The model can always cut new words into pieces, if necessary into letters."},
             {t:"play + er + s", ok:true, why:"The model uses the largest pieces in its list, and here they are *play*, *er* and *s*."},
@@ -2053,7 +2053,7 @@ ICA.addUnit({
           id:"t6u4-l7-x2",
           after:3,
           type:"number",
-          q:"A service charges by the token. A text has 400 tokens in one language and 1,400 in another. How many times as much does the second one cost?",
+          q:"A service charges by the token. The same text has 400 tokens in one language and 1,400 in another. How many times as much does the second one cost?",
           answer:3.5,
           tol:0.05,
           unit:"times",
@@ -2069,7 +2069,7 @@ ICA.addUnit({
           id:"t6u4-l7-x3",
           after:7,
           type:"number",
-          q:"Two words have these neighbor counts: soup (hot 4, bowl 3, wheel 0) and stew (hot 3, bowl 3, wheel 0). What is the total difference?",
+          q:"We count how often words appear near “soup” and “stew.” Soup: hot 4, bowl 3, wheel 0. Stew: hot 3, bowl 3, wheel 0. What is the total difference between the counts?",
           answer:1,
           tol:0.05,
           unit:"",
@@ -2084,7 +2084,7 @@ ICA.addUnit({
           id:"t6u4-l7-x4",
           after:4,
           type:"match",
-          q:"Match each effect with its cause.",
+          q:"These are problems that language models can have. Match each one with its cause.",
           pairs:[
             ["The model says “strawberry” has two r’s", "It receives pieces, not letters", "The model gets the word as a few numbers, so it doesn’t see the letters."],
             [
@@ -2103,7 +2103,7 @@ ICA.addUnit({
           id:"t6u4-l7-x5",
           after:5,
           type:"sort",
-          q:"Which words would probably be close in an embedding made from ordinary text?",
+          q:"An embedding puts words that are used in similar ways close together. Which of these words would probably be close to “doctor”?",
           buckets:["Probably close to “doctor”", "Probably far from “doctor”"],
           items:[
             {t:"nurse", b:0, why:"“Nurse” has the same neighbors as “doctor”: hospital, patient, clinic."},
@@ -2117,7 +2117,7 @@ ICA.addUnit({
           id:"t6u4-l7-x6",
           after:9,
           type:"mcq",
-          q:"In Caliskan’s study, why were some jobs closer to words for men?",
+          q:"In a 2017 study by Aylin Caliskan and others, a computer learned word meanings from web text. Why were some jobs closer to words for men?",
           options:[
             {t:"The researchers added the connection by hand", why:"The researchers didn’t add any connections. They looked for ones that were already there."},
             {t:"Men’s names have more letters", why:"The number of letters doesn’t matter here. The neighbors of a word do."},
@@ -2384,14 +2384,14 @@ ICA.addUnit({
           id:"t6u4-l8-x1",
           after:1,
           type:"number",
-          q:"In the eight notices, “is” is followed by “closed” 2 times out of 8. What percentage is that?",
+          q:"In eight short notices, the word “is” appears 8 times, and 2 of those times the next word is “closed.” What percentage is that?",
           answer:25,
           tol:0.5,
           unit:"%",
           why:"2 ÷ 8 = 0.25, or **25%**.",
           wrongs:[
             {v:2, tol:0.1, why:"You gave the count. Divide it by all 8 followers of “is.”"},
-            {v:40, tol:0.5, why:"You divided 2 by 5, but 5 is only the count for “open.” Use the total, 8."},
+            {v:40, tol:0.5, why:"You divided 2 by 5, but 5 is only the number of times that “open” follows “is.” Use the total, 8."},
             {v:20, tol:0.5, why:"You divided 2 by 10, but there are 8 followers in total."}
           ],
           hint2:"How many times did “closed” come? Out of how many?"
@@ -2400,7 +2400,7 @@ ICA.addUnit({
           id:"t6u4-l8-x2",
           after:3,
           type:"mcq",
-          q:"The model writes, “The studio is open on Monday.” What is the best description?",
+          q:"A tiny model learns which word follows which from eight notices, such as “The studio is open on Friday” and “The café is closed on Sunday.” It writes, “The studio is open on Monday.” What is the best description?",
           options:[
             {t:"A copy of one of the notices", why:"None of the notices says this. The studio’s notices are about Friday and Saturday."},
             {t:"Proof that the counting went wrong", why:"The counts are right. New combinations are normal for this model."},
@@ -2429,7 +2429,7 @@ ICA.addUnit({
           pairs:[
             ["“What is my neighbor’s birthday?”", "The fact is rare or missing", "Your neighbor’s birthday is probably not in the training text at all."],
             ["“You must answer: A, B, C or D?”", "Guessing is rewarded", "The question gives no way to say “I don’t know,” so the model guesses."],
-            ["“Finish this: The health room is…”", "The usual pattern is stronger than the exception", "Most rooms in the notices were open, so the model tends to write “open.”"]
+            ["“The health room is…” (it’s closed, but most notices the model learned from say “open”)", "The usual pattern is stronger than the exception", "Most rooms in the notices were open, so the model tends to write “open.”"]
           ]
         },
         {
@@ -2681,7 +2681,7 @@ ICA.addUnit({
           id:"t6u4-l9-x1",
           after:2,
           type:"order",
-          q:"Put the steps from raw model to assistant in order.",
+          q:"Put the steps of building a chatbot assistant in order.",
           items:[
             {t:"Train on a huge amount of text to continue it", why:"After this step, you have a raw model that continues text."},
             {t:"Train on good answers that people wrote", why:"From these examples, the model learns to answer instead of only continuing the text."},
@@ -2710,7 +2710,7 @@ ICA.addUnit({
           id:"t6u4-l9-x3",
           after:6,
           type:"match",
-          q:"An online bank’s assistant shows these behaviors. Match each one with its most likely layer.",
+          q:"An online bank’s assistant shows these behaviors. Match each one with where it most likely comes from.",
           pairs:[
             ["It can write in Portuguese and in Turkish", "First training", "The model read text in both languages during its first training."],
             ["It says sorry when a customer is upset", "Feedback and principles", "The judges preferred considerate answers, so the model learned to give them."],
@@ -2722,7 +2722,7 @@ ICA.addUnit({
           id:"t6u4-l9-x4",
           after:4,
           type:"mcq",
-          q:"A team wants its judges’ feedback to teach true answers about train times. What helps most?",
+          q:"A team trains an assistant with feedback from human judges. It wants true answers about train times. What helps most?",
           options:[
             {t:"Use more judges who like polite answers", why:"More judges with the same preference would only make the problem bigger."},
             {t:"Ask the judges to choose faster", why:"If the judges hurry, it’s harder for them to check the answers."},
@@ -2738,14 +2738,14 @@ ICA.addUnit({
           id:"t6u4-l9-x5",
           after:7,
           type:"sort",
-          q:"After feedback training, what usually changes a lot, and what changes less?",
+          q:"When a raw language model is trained with human feedback, what usually changes a lot, and what changes less?",
           buckets:["Changes a lot", "Changes less"],
           items:[
             {t:"It answers the question instead of continuing it", b:0, why:"Learning to answer is the main effect of feedback training."},
             {t:"Its tone becomes polite", b:0, why:"It’s easy to teach a style with examples and choices."},
             {t:"It learns facts that appeared nowhere in its training", b:1, why:"When judges prefer one answer to another, they don’t add facts that were missing from the training."},
             {t:"It follows a request such as “in three lines”", b:0, why:"The examples show the model how to follow instructions."},
-            {t:"It stops making things up completely", b:1, why:"In the 2022 study, the model made things up less often, but it still did it."}
+            {t:"It stops making things up completely", b:1, why:"In a 2022 study of this kind of training, the model made things up less often, but it still did it."}
           ]
         },
         {
@@ -3018,20 +3018,20 @@ ICA.addUnit({
           id:"t6u4-l10-x2",
           after:2,
           type:"order",
-          q:"Put the training of a diffusion model in order.",
+          q:"A diffusion model makes pictures. Put the steps of training it in order.",
           items:[
             {t:"Take a picture from the training data", why:"The program needs a picture from the training data before it can do anything else."},
             {t:"Add random noise to it", why:"The program adds the noise itself, so it knows which part is noise."},
             {t:"Ask the network which part is noise", why:"Now the network has to guess which part is noise."},
             {t:"Compare the guess with the noise that was added", why:"The program knows which noise it added, so no person has to label anything."},
-            {t:"Adjust the weights a little", why:"The network improves through many small corrections, as in Lesson 6."}
+            {t:"Adjust the weights a little", why:"The network improves through many small corrections."}
           ]
         },
         {
           id:"t6u4-l10-x3",
           after:3,
           type:"number",
-          q:"In the toy, a noisy grid of 25 squares agrees with the letter X in 14 squares. The toy corrects 4 squares in each step. How many squares are still wrong after one step?",
+          q:"A toy program turns a noisy grid of 25 squares into the letter X. At the start, 14 squares agree with the X. It corrects 4 wrong squares in each step. How many squares are still wrong after one step?",
           answer:7,
           tol:0.1,
           unit:"squares",
@@ -3047,7 +3047,7 @@ ICA.addUnit({
           id:"t6u4-l10-x4",
           after:6,
           type:"match",
-          q:"Match each strange result with its cause.",
+          q:"Match each strange result from an AI picture or video tool with its cause.",
           pairs:[
             [
               "You asked for a street with no cars, and there are cars",
@@ -3080,7 +3080,7 @@ ICA.addUnit({
           type:"mcq",
           q:"Why does the same request give you two different pictures in a diffusion tool?",
           options:[
-            {t:"Each picture starts from different random dots", ok:true, why:"The random dots at the start change the result. In our toy, the starting noise decided between L, X and T."},
+            {t:"Each picture starts from different random dots", ok:true, why:"The random dots at the start change the result, even when the request stays the same."},
             {t:"The model learns a new style after every picture", why:"The model’s weights usually stay the same while you use it."},
             {t:"The tool never shows a picture twice, to protect artists", why:"The tool has no rule like that. You get different results because the start is random."},
             {t:"Somebody at the company changes the words", why:"No person is in the middle of this process."}
@@ -3780,9 +3780,9 @@ ICA.addUnit({
       id:"t6u4-q07",
       lesson:"t6u4-l2",
       level:1,
-      q:"In this lesson, what does “search” mean?",
+      q:"In AI, what does “search” mean?",
       options:[
-        {t:"Looking for a page on the web", why:"In everyday life, you search the web. In this lesson, a program tries possible choices."},
+        {t:"Looking for a page on the web", why:"In everyday life, you search the web. In AI, search means that a program tries possible choices."},
         {t:"Asking people for good examples", why:"You collect examples for learning, not for search."},
         {t:"Trying many choices and keeping the best one", ok:true, why:"The program also needs a way to score each choice. Otherwise it can’t know which one is best."},
         {t:"Reading a rule to find a mistake", why:"When you read a rule to find a mistake, you’re checking the rule."}
@@ -3868,7 +3868,7 @@ ICA.addUnit({
       id:"t6u4-q14",
       lesson:"t6u4-l3",
       level:1,
-      q:"How did ImageNet’s team decide whether a picture fit its word?",
+      q:"ImageNet is a large collection of photos, each sorted under a word. How did its team decide whether a picture fit its word?",
       options:[
         {t:"A program compared it with a picture from a printed dictionary", why:"The team had no picture like that. People looked at the photos."},
         {t:"Fei-Fei Li checked every picture herself", why:"There were millions of pictures, so many people shared the work."},
@@ -3940,9 +3940,9 @@ ICA.addUnit({
       id:"t6u4-q20",
       lesson:"t6u4-l4",
       level:1,
-      q:"In the soup example, what is a “miss”?",
+      q:"A café uses a rule to guess how many bowls of soup it will sell. What is a “miss” of this rule?",
       options:[
-        {t:"An evening when the café was closed", why:"All five evenings were normal."},
+        {t:"An evening when the café was closed", why:"A miss isn’t about closed evenings. It compares a guess with the real number."},
         {t:"A customer who came to the café and left without buying any soup", why:"The model doesn’t count those people."},
         {t:"The distance between the rule’s guess and the real number", ok:true, why:"The miss shows how far the guess is from the truth. Training looks for numbers that make it small."},
         {t:"A mistake in the café’s accounts", why:"The café’s accounts are right. The guess is what’s wrong."}
@@ -4116,7 +4116,7 @@ ICA.addUnit({
       id:"t6u4-q34",
       lesson:"t6u4-l6",
       level:2,
-      q:"A neuron must say “right” above 0. A card on the right has squares C and D marked, with weights C = −1 and D = 0. After the learning rule, what are C and D?",
+      q:"A neuron adds the weights of a card’s marked squares and says “right” above 0, else “left.” After a mistake, each marked weight moves by 1. A card that belongs on the right marks C (weight −1) and D (weight 0). What are their new weights?",
       options:[
         {t:"−1 and 0, because the answer was correct", why:"The total was −1, so the neuron said “left,” and that was wrong."},
         {t:"−2 and −1", why:"You moved the weights in the wrong direction. The total has to go up for a right-hand card."},
@@ -4149,7 +4149,7 @@ ICA.addUnit({
         {t:"The network has too few weights for 500 photos", why:"The network has far more weights than it needs to remember 500 photos."},
         {t:"The new photos were labeled by a computer", why:"Nothing in the question says that a computer labeled the photos."},
         {t:"The network has only one layer", why:"Nothing in the question says that. Look at the huge number of weights for so few photos."},
-        {t:"It had enough weights to memorize the photos", ok:true, why:"The network remembered the photos instead of learning a pattern. This is overfitting, from Lesson 5, in a network."}
+        {t:"It had enough weights to memorize the photos", ok:true, why:"The network remembered the photos instead of learning a pattern. This is called overfitting."}
       ]
     },
     {
@@ -4180,7 +4180,7 @@ ICA.addUnit({
       id:"t6u4-q39",
       lesson:"t6u4-l7",
       level:2,
-      q:"The pieces *un, lock, ed* and *ing* are in the list, and so are all letters. How many tokens is “unlocked”?",
+      q:"A model’s list of word pieces has *un, lock, ed*, *ing* and all letters. How many tokens is “unlocked”?",
       options:[
         {t:"1, because it is one word", why:"The whole word “unlocked” isn’t in the list."},
         {t:"2", why:"“Locked” isn’t in the list, so it must be cut again."},
@@ -4192,7 +4192,7 @@ ICA.addUnit({
       id:"t6u4-q40",
       lesson:"t6u4-l7",
       level:2,
-      q:"Neighbor counts are: bus (road 5, ticket 4, sing 0), tram (road 4, ticket 4, sing 0), choir (road 0, ticket 1, sing 5). What is the difference between bus and choir?",
+      q:"We count how often words appear near other words. Bus: road 5, ticket 4, sing 0. Tram: road 4, ticket 4, sing 0. Choir: road 0, ticket 1, sing 5. What is the total difference between the counts for bus and choir?",
       options:[
         {t:"13", ok:true, why:"Add the differences in the three columns: 5 + 3 + 5 = 13. The two words are far apart."},
         {t:"1", why:"You found the difference between bus and tram."},
@@ -4339,7 +4339,7 @@ ICA.addUnit({
       id:"t6u4-q51",
       lesson:"t6u4-l9",
       level:2,
-      q:"Judges always preferred longer answers, even when the extra lines said nothing new. What will the trained model probably do?",
+      q:"While a model was being trained with feedback, the judges always preferred longer answers, even when the extra lines said nothing new. What will the model probably do?",
       options:[
         {t:"Write shorter answers, to save time", why:"The judges didn’t reward short answers."},
         {t:"Refuse questions that can be answered in a few words", why:"The judges didn’t reward refusing either."},

@@ -395,13 +395,13 @@ ICA.addUnit({
           id:"t5u4-l1-x1",
           after:0,
           type:"mcq",
-          q:"What does the Samsung case show best?",
+          q:"In 2023, according to news reports, Samsung staff pasted company code into ChatGPT to get help with their work. What does this case show best?",
           options:[
             {t:"AI tools attack the companies that use them", why:"According to the reports, staff put the code into the tool themselves. The tool didn’t break in anywhere."},
             {t:"Only engineers and programmers need to think about this", why:"Anyone who pastes text can make the same mistake, for example in an office, a clinic or a shop."},
             {
               t:"Nobody at Samsung had thought about the risk",
-              why:"About 65% of the people who answered an April 2023 survey said these tools carried a security risk."
+              why:"In Samsung’s own survey that April, about 65% of those who answered said these tools carried a security risk."
             },
             {
               t:"Ordinary work can cause a leak, with no thief",
@@ -414,7 +414,7 @@ ICA.addUnit({
           id:"t5u4-l1-x2",
           after:2,
           type:"sort",
-          q:"Which part of the red list does each item belong to?",
+          q:"Never paste these into an AI chat. Which kind is each one?",
           buckets:["A key", "About another person", "A work secret"],
           items:[
             {t:"The code for the shop’s back door", b:0, why:"Anyone who has the code can get into the shop, so it works like a key."},
@@ -758,12 +758,12 @@ ICA.addUnit({
           id:"t5u4-l2-x1",
           after:1,
           type:"sort",
-          q:"Is each detail direct, or a clue?",
+          q:"Does each detail point to a person directly, or is it only a clue?",
           buckets:["Direct detail", "Clue"],
           items:[
             {t:"An email address", b:0, why:"An email address belongs to one person or one mailbox."},
             {t:"“Our newest nurse”", b:1, why:"There is no name here, but everyone at the clinic knows who the newest nurse is."},
-            {t:"A membership number", b:0, why:"The library can look up the number and find one person."},
+            {t:"A membership number", b:0, why:"The organization can look up the number and find one person."},
             {t:"“She moved here from Chile in May”", b:1, why:"Many people have moved here from Chile, but very few of them work in the same office."},
             {t:"A photo of a signed form", b:0, why:"The photo shows a signature and probably a name too."},
             {t:"“The parent who always comes by horse”", b:1, why:"Very few parents come by horse, so this fact works almost like a name."}
@@ -789,7 +789,7 @@ ICA.addUnit({
           id:"t5u4-l2-x3",
           after:2,
           type:"match",
-          q:"Match each change with the move it shows.",
+          q:"You’re removing private details from a text. Match each change with the name of the step.",
           pairs:[
             ["“Ms. Oyelaran” becomes [CUSTOMER]", "Swap", "A label takes the place of the name."],
             ["“at 9:40 on 3 June” becomes “one morning”", "Blur", "The detail is still in the text, but now it’s less exact."],
@@ -801,7 +801,7 @@ ICA.addUnit({
           id:"t5u4-l2-x4",
           after:3,
           type:"spot",
-          q:"A mechanic has cleaned a request, but some clues are still there. Tap the parts that could point to a real person.",
+          q:"A mechanic removed a name from a request to an AI tool, but some clues are still there. Tap the parts that could point to a real person.",
           ask:"points to a person",
           parts:[
             "Write a short text to ",
@@ -1148,7 +1148,7 @@ ICA.addUnit({
           q:"You turn off the training switch in a tool. What has definitely changed?",
           options:[
             {t:"The maker no longer stores any of the chats", why:"Storage is a separate question, and it has its own time limits."},
-            {t:"New chats won’t be used to train models", ok:true, why:"The switch controls training. On the pages in this lesson, it works for new chats."},
+            {t:"New chats won’t be used to train models", ok:true, why:"The switch controls training. On the privacy pages we checked, it works for new chats."},
             {t:"Reviewers can’t read any chats", why:"Human review is a separate question too, and some tools have no switch for it."},
             {t:"All of your old chats have been deleted", why:"You have to delete chats in a separate step, and that has its own delay."}
           ]
@@ -1537,7 +1537,7 @@ ICA.addUnit({
           id:"t5u4-l4-x5",
           after:2,
           type:"spot",
-          q:"A coworker sends this summary of a policy: Tap the parts that change the meaning of the original rule. The original says, “Staff may use the office AI assistant for first drafts. Staff must not enter members’ names. Staff should check facts with a second source.”",
+          q:"A policy says: “Staff may use the office AI assistant for first drafts. Staff must not enter members’ names. Staff should check facts with a second source.” Tap the parts of this summary that change the rules.",
           ask:"changes the rule",
           parts:[
             {t:"We can use the office AI assistant for first drafts.", flag:false, why:"“Can” and “may” both give permission here."},
@@ -1819,7 +1819,7 @@ ICA.addUnit({
           id:"t5u4-l5-x2",
           after:0,
           type:"mcq",
-          q:"The agent had worked well on a small test inbox. Why didn’t the good test protect the real one?",
+          q:"A researcher’s AI agent worked well on a small test inbox, but on the real one it started deleting emails. Why didn’t the good test protect the real one?",
           options:[
             {t:"The test had been done by another person", why:"The researcher had tested the agent personally."},
             {t:"Tests are of no use with AI tools", why:"Tests do help, but this one was too different from the real job."},
@@ -1831,7 +1831,7 @@ ICA.addUnit({
           id:"t5u4-l5-x3",
           after:2,
           type:"match",
-          q:"Match each habit with an example.",
+          q:"You’re giving an AI agent access to your files. Match each safety habit with an example.",
           pairs:[
             ["Narrow the place", "“Only the folder called Summer Fair”", "The agent can only go into this one folder."],
             ["Narrow the power", "“Read only, no changes”", "“Read only” limits what the tool can do with the files."],
@@ -2157,7 +2157,7 @@ ICA.addUnit({
           id:"t5u4-l6-x1",
           after:1,
           type:"mcq",
-          q:"What is the fairest summary of the 13 experiments?",
+          q:"Researchers ran 13 experiments on trust when people’s use of AI becomes known. What is the fairest summary of the results?",
           options:[
             {t:"Honesty about AI always increases trust", why:"The experiments found the opposite: trust fell after people told others."},
             {t:"It is safer to say nothing about AI", why:"Trust dropped the most when someone else exposed the use of AI."},
@@ -2169,12 +2169,12 @@ ICA.addUnit({
           id:"t5u4-l6-x2",
           after:2,
           type:"sort",
-          q:"Does each case need a note?",
+          q:"Does each case need a note that says AI was used?",
           buckets:["Write a note", "No note needed"],
           items:[
             {t:"AI wrote half of a report for a client", b:0, why:"The client relies on what the report says, so they should know."},
             {t:"A spell-checker corrected two words in an email", b:1, why:"The spell-checker didn’t write any content, and nobody would feel misled."},
-            {t:"A course asks students to say how they used AI", b:0, why:"The course has a rule about this, so the first question already gives you a yes."},
+            {t:"A course asks students to say how they used AI", b:0, why:"The course has a rule about this, so you should always write a note."},
             {t:"You asked AI for ten title ideas and then wrote your own", b:1, why:"None of the tool’s ideas are in your work, so you don’t need a note unless a rule asks for more."},
             {t:"AI translated a safety notice for visitors", b:0, why:"Visitors rely on the notice, and they should know if nobody has checked the translation."},
             {t:"You used AI to find a better word for “nice” in a shopping note", b:1, why:"Nobody relies on a shopping note, and nobody would mind."}
@@ -2184,7 +2184,7 @@ ICA.addUnit({
           id:"t5u4-l6-x3",
           after:3,
           type:"match",
-          q:"Match each sentence with its part of the note.",
+          q:"A note about AI use has four parts: tool, job, me and check. Match each sentence with its part.",
           pairs:[
             ["“We used the assistant in our office software.”", "Tool", "This sentence says which tool was used."],
             ["“It turned our notes into a table.”", "Job", "This sentence says what the tool did."],
@@ -2492,7 +2492,7 @@ ICA.addUnit({
           id:"t5u4-l7-x1",
           after:0,
           type:"mcq",
-          q:"Why did Thaler’s picture get no copyright?",
+          q:"Stephen Thaler asked for US copyright on a picture that his AI system had made, and was refused. Why?",
           options:[
             {t:"The picture was too similar to an older one", why:"The case wasn’t about whether he had copied an older picture."},
             {t:"He had used AI for a small part of it", why:"He said that AI had made all of the picture, and the case was about that claim."},
@@ -2654,7 +2654,7 @@ ICA.addUnit({
       id:"t5u4-q01",
       lesson:"t5u4-l1",
       level:1,
-      q:"Which of these belongs on the red list for **any** AI chat, even an approved one?",
+      q:"Which of these should **never** go into any AI chat, even an approved one?",
       options:[
         {t:"A password", ok:true, why:"A password is a key. Keys never go into an AI chat, and no writing task needs them."},
         {t:"A list of public holidays", why:"A list of public holidays is general information that everyone may see."},
@@ -2711,7 +2711,7 @@ ICA.addUnit({
           ok:true,
           why:"It’s good that the chat was deleted. But the employer needs to know about it to check the risk and tell the client if necessary."
         },
-        {t:"Nothing: once a chat is deleted, the information is gone", why:"Makers may keep copies for some time, as Lesson 3 explains."}
+        {t:"Nothing: once a chat is deleted, the information is gone", why:"Makers may keep copies for some time, even after you delete a chat."}
       ]
     },
     {
@@ -2721,7 +2721,7 @@ ICA.addUnit({
       q:"A manager writes, “Anyone who pastes customer data into an AI tool will be punished.” What is the likely problem with this message?",
       options:[
         {t:"Customer data is always safe in AI tools", why:"Customer data isn’t always safe in AI tools. The rule has a good aim, but the message may backfire."},
-        {t:"Managers aren’t allowed to make rules about AI tools at all", why:"Employers can set such rules. Lesson 4 looks at how to read them."},
+        {t:"Managers aren’t allowed to make rules about AI tools at all", why:"Employers can set such rules."},
         {t:"It will make customers send fewer emails", why:"The message is for staff, so customers don’t see it."},
         {t:"People may hide a mistake instead of reporting it", ok:true, why:"People who are afraid stay silent, and then nobody can limit the damage."}
       ]
@@ -2742,12 +2742,12 @@ ICA.addUnit({
       id:"t5u4-q08",
       lesson:"t5u4-l2",
       level:1,
-      q:"Which move should you try first?",
+      q:"You’re removing private details from a text. Which step should you try first?",
       options:[
         {t:"Swap", why:"Swapping is useful, but you don’t need to swap a detail that you can delete."},
         {t:"Drop", ok:true, why:"A detail that isn’t there can’t leak. So first ask yourself what the task doesn’t need."},
         {t:"Blur", why:"Blurring helps with details that you must keep in some form."},
-        {t:"Check", why:"You check at the end, when you’ve finished the other moves."}
+        {t:"Check", why:"You check at the end, when you’ve finished the other steps."}
       ]
     },
     {
@@ -2794,7 +2794,7 @@ ICA.addUnit({
       id:"t5u4-q12",
       lesson:"t5u4-l2",
       level:3,
-      q:"In Sweeney’s study 87% of people were unique on three facts, and in Golle’s study 63% were. What is a fair conclusion?",
+      q:"Two studies asked how many people are the only one with their ZIP code, birth date and sex. Sweeney found 87%, and Golle found 63%. What is a fair conclusion?",
       options:[
         {t:"One of them must have invented the results", why:"Researchers can work honestly and still get different results, because their data and methods are different."},
         {t:"The risk has disappeared, because the number went down", why:"Even the lower number, 63%, is more than half of the population."},
@@ -2813,7 +2813,7 @@ ICA.addUnit({
       q:"What does **data retention** mean?",
       options:[
         {t:"How fast an AI tool gives an answer", why:"The speed of the answers has nothing to do with keeping data."},
-        {t:"How long a company keeps your information", ok:true, why:"Retention is about storage time. It’s question 1 of the three, and it has its own rules."},
+        {t:"How long a company keeps your information", ok:true, why:"Retention is about storage time. It has its own rules, separate from the rules about training."},
         {t:"How many people use the same account", why:"A shared account is a different problem."},
         {t:"How well a tool remembers your favorite style", why:"Remembering your style is a feature of the tool. Retention is about how information is stored."}
       ]
@@ -2848,12 +2848,12 @@ ICA.addUnit({
       level:2,
       q:"You read an online article from 2024 about an AI tool’s storage times. What should you do before you rely on it?",
       options:[
-        {t:"Trust it, because privacy rules rarely change", why:"Privacy rules do change. Three of the four makers in this lesson updated a page in the second half of 2026."},
+        {t:"Trust it, because privacy rules rarely change", why:"Privacy rules do change. Three of four big AI makers we checked updated a page in the second half of 2026."},
         {t:"Ask the AI tool how long it stores your chats", why:"The tool can give you a wrong or old answer about itself."},
         {
           t:"Check the maker’s own page and its date",
           ok:true,
-          why:"Names, times and apps change. One of the pages in this lesson covers only an older version of an app."
+          why:"Names, times and apps change. Some pages also cover only an older version of an app."
         },
         {t:"Look for a second article from the same year", why:"A second article from 2024 can be out of date too."}
       ]
@@ -2902,11 +2902,11 @@ ICA.addUnit({
       id:"t5u4-q20",
       lesson:"t5u4-l4",
       level:1,
-      q:"Which question is **not** one of the six to ask about a policy?",
+      q:"You’re reading a workplace policy on AI. Which question will **not** help you follow it?",
       options:[
-        {t:"Which tools are approved?", why:"This is question 1 of the six."},
-        {t:"What information must stay out?", why:"This is question 2 of the six."},
-        {t:"Who checks the result?", why:"This is question 4 of the six."},
+        {t:"Which tools are approved?", why:"This one matters, because you need to know which tools you may use."},
+        {t:"What information must stay out?", why:"This one matters, because some information must never go into the tool."},
+        {t:"Who checks the result?", why:"This one matters, because you need to know whose job the checking is."},
         {t:"How old is the maker of the tool?", ok:true, why:"The age of the company tells you nothing about your own duties."}
       ]
     },
@@ -3082,7 +3082,7 @@ ICA.addUnit({
         {
           t:"Check it carefully, and add a short note",
           ok:true,
-          why:"Customers rely on this text, so the check matters most. In the lesson’s diagram, the second question also leads to a note."
+          why:"Customers rely on this text, so the check matters most, and they should also know that AI helped."
         },
         {t:"Nothing, because it is only a website", why:"Customers can expect the shop to do what its website says."},
         {t:"Add “Made with AI” in place of a check", why:"If the warranty text promises something wrong, a label doesn’t correct it."},
@@ -3117,7 +3117,7 @@ ICA.addUnit({
       id:"t5u4-q36",
       lesson:"t5u4-l6",
       level:3,
-      q:"One study found that softer wording didn’t stop the drop in trust. What can you fairly conclude for your own notes?",
+      q:"One study found that softer wording didn’t stop the drop in trust when people said they had used AI. What can you fairly conclude for your own notes?",
       options:[
         {t:"Notes are useless, so leave them out", why:"Notes still tell readers what was checked, and trust drops even more if someone else exposes the use of AI."},
         {t:"Write them to inform, not to win sympathy", ok:true, why:"If soft words don’t protect you, fill the note with facts that the reader can use."},
@@ -3129,7 +3129,7 @@ ICA.addUnit({
       id:"t5u4-q37",
       lesson:"t5u4-l7",
       level:1,
-      q:"What does **human authorship** mean in this lesson?",
+      q:"In copyright, what does **human authorship** mean?",
       options:[
         {t:"A person owns the computer that was used", why:"You don’t make a creative choice by owning a computer."},
         {t:"A person made creative choices in the work", ok:true, why:"Officials look at what the person did, whichever tool was used."},
@@ -3181,7 +3181,7 @@ ICA.addUnit({
       id:"t5u4-q41",
       lesson:"t5u4-l7",
       level:3,
-      q:"Suppose a blog says, “The UK has ended copyright for computer-made works.” Its source is the March 2026 government report. What is wrong?",
+      q:"Suppose a blog says, “The UK has ended copyright for computer-made works.” Its source is a UK government report from March 2026. What is wrong?",
       options:[
         {t:"The report was about privacy, not copyright", why:"The report was about copyright and AI."},
         {t:"The report says that all AI-assisted works lose protection", why:"According to the report, works with human creativity would stay protected."},

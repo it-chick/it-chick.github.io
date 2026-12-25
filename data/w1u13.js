@@ -149,7 +149,7 @@ ICA.addUnit({
     {id:"w1u13-l1-x6", after:6, type:"mcq", q:"Kenji’s story has a main character, Clara, and her new coworker from Ghana, Abena. In the draft, Abena appears only to explain Ghanaian food to Clara. What is the best advice for Kenji?", options:[
       {t:"Give Abena a want of her own, so she is a person in the story, not only a guide", ok:true, why:"If a character is only there to help the hero, she’s a type. A want of her own makes Abena a full person, and it often makes the story better too."},
       {t:"Remove Abena, because writers should only write characters from their own culture", why:"Writers can write characters from many backgrounds. They need to write them as full people, with care, and check the details."},
-      {t:"Make Abena speak with a strong accent, spelled out, so readers know where she is from", why:"When an accent is spelled out, it often reads as if the writer is making fun of the person. In Lesson 4, you’ll see better ways to show how people speak."},
+      {t:"Make Abena speak with a strong accent, spelled out, so readers know where she is from", why:"When an accent is spelled out, it often reads as if the writer is making fun of the person. Word choice and rhythm show how people speak much better."},
       {t:"Add more facts about Ghana, so the story teaches readers something", why:"Facts about Ghana don’t turn Abena into a person. She needs her own wants and choices."}]},
     {id:"w1u13-l1-x7", after:2, type:"match", q:"Match each vague want with a specific one that could carry a story.", pairs:[
       ["To be rich","To sell the family’s old car for enough to pay this month’s rent","There’s a sum to reach and a deadline, and the reader can watch the character try to sell the car."],
@@ -704,7 +704,7 @@ ICA.addUnit({
       ["Strange tales","Pu Songling’s stories of ghosts and fox spirits","Pu Songling’s stories come from China. They’re short tales about strange events."],
       ["Retold ghost stories","Hearn’s Kwaidan","Hearn retold old Japanese tales in English."],
       ["Microrrelato","Monterroso’s one-sentence dinosaur story","A microrrelato is a very short story in Spanish."]]},
-    {id:"w1u13-l5-x3", after:1, type:"mcq", q:"At the end of “The Story of an Hour,” the doctors say Louise Mallard died “of joy.” Why is that ending so strong?", options:[
+    {id:"w1u13-l5-x3", after:1, type:"mcq", q:"In Kate Chopin’s “The Story of an Hour,” Louise Mallard hears that her husband is dead and secretly feels free. Then she sees him alive and dies. The doctors say she died “of joy.” Why is that ending so strong?", options:[
       {t:"Because it proves the doctors were correct about her heart", why:"By the end, readers don’t trust the doctors’ explanation. They have reason to doubt it."},
       {t:"Because it explains her feelings directly, in the narrator’s words", why:"The narrator doesn’t explain her feelings at the end. The ending is so strong because something is left unsaid."},
       {t:"Because readers have been in her mind and understand something the doctors don’t", ok:true, why:"We know that Louise felt free. The doctors don’t, so when we hear their explanation, we understand something very different."},
@@ -902,7 +902,7 @@ ICA.addUnit({
       {t:"Everyone in Siti’s village, even the old fishermen, said she was the bravest girl they knew.", why:"The people in the village give Siti the label here, but it’s still a label."},
       {t:"Siti held out her hand to the barking dog until it stopped and sniffed her fingers.", ok:true, why:"Siti does something, so the reader can see that she’s brave."},
       {t:"Siti thought that courage was important.", why:"We only learn what Siti thinks. We don’t see her do anything brave."}]},
-    {id:"w1u13-q03", lesson:"w1u13-l1", level:2, q:"Of the five ways to show a character, which usually shows the most?", options:[
+    {id:"w1u13-q03", lesson:"w1u13-l1", level:2, q:"Which of these usually shows the most about a character?", options:[
       {t:"Appearance", why:"Appearance helps readers picture someone, but it doesn’t show much about who they are."},
       {t:"What other people say about them", why:"Other people’s words can be useful. You learn more when you see what the character does under pressure."},
       {t:"Their name", why:"A name can fit a place and time, but it doesn’t show much about the person."},

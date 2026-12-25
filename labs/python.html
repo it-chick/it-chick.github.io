@@ -13,10 +13,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
-<script src="../shared/engine.js?v=h5897aec318"></script>
+<script src="../shared/engine.js?v=h13639e62cb"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/pylab.js?v=hf31a8764e4"></script>
-<script src="../data/lab-python.js?v=he82c95f839"></script>
+<script src="../data/lab-python.js?v=h5241212de6"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -251,7 +251,7 @@ document.addEventListener("click", function(e){
   if (e.target.id === "reset"){ var ed = document.getElementById("ed"); ed.value = cur.start || ""; ed.dispatchEvent(new Event("input")); document.getElementById("fb").innerHTML = ""; document.getElementById("out").innerHTML = '<span class="dim">Press ▶ Run to see what your program prints.</span>'; return; }
   if (e.target.id === "hint"){ var hs = cur.hints || [], i = Math.min(hintN, hs.length - 1); hintN++; document.getElementById("fb").innerHTML = '<div class="fb"><b class="h">Hint '+(i+1)+' of '+hs.length+'</b><p>'+md(hs[i] || "")+'</p></div>'; return; }
   if (e.target.id === "show"){
-    document.getElementById("fb").innerHTML = '<div class="fb"><b class="h">One answer</b><figure class="codeblk"><figcaption><span>Python</span></figcaption><pre><code>'+esc(cur.solution || "")+'</code></pre></figure><p>'+md(cur.explain || "")+'</p><p class="small muted">Try typing it in yourself and pressing Check: typing it once helps it stick.</p></div>';
+    document.getElementById("fb").innerHTML = '<div class="fb"><b class="h">One answer</b><figure class="codeblk"><figcaption><span>Python</span></figcaption><pre><code>'+esc(cur.solution || "")+'</code></pre></figure><p>'+md(cur.explain || "")+'</p><p class="small muted">Try typing it in yourself and pressing Check: typing it once helps you remember it.</p></div>';
   }
 });
 function route(){ var id = location.hash.slice(1); if (id === "scratch" || (id && BY[id])) challenge(id); else { cur = null; home(); } }

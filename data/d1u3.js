@@ -487,7 +487,7 @@ ICA.addUnit({
     {id:"d1u3-l3-x1", after:0, type:"mcq", q:"In design, what does **value** mean?", options:[
       {t:"How much a design costs to print", why:"In design and art, value has nothing to do with price. It’s about how something looks."},
       {t:"How light or dark a color or area is", ok:true, why:"Value is lightness, and it runs from near white to near black."},
-      {t:"How bright and strong a color is", why:"How bright and strong a color is, is called saturation. You’ll meet it in Unit 4."},
+      {t:"How bright and strong a color is", why:"How bright and strong a color is, is called saturation."},
       {t:"Which color family a color belongs to, such as red or blue", why:"The color family, such as red or blue, is called hue."}
     ]},
     {id:"d1u3-l3-x2", after:1, type:"mcq", q:"A poster has red text on a green background, and both colors are about equally dark. Who is likely to have trouble reading it?", options:[
@@ -989,7 +989,7 @@ ICA.addUnit({
       {t:"Always in the exact center", why:"The center is the entry point only if something there stands out, and here nothing does."},
       {t:"Near the top left, as in every language in the world", why:"Not every language starts at the top left. Reading direction depends on the language."}
     ]},
-    {id:"d1u3-l6-x7", after:7, type:"sort", q:"For the Riverside Clean-up Day poster, which level does each fact belong to?", buckets:["Level 1","Level 2","Level 3"], items:[
+    {id:"d1u3-l6-x7", after:7, type:"sort", q:"You’re making a poster for a river clean-up day. Which level of the hierarchy does each fact belong to? Level 1 is what people see first.", buckets:["Level 1","Level 2","Level 3"], items:[
       {t:"Riverside Clean-up Day", b:0, why:"The name tells people what the event is, so it comes first."},
       {t:"Saturday, September 19 · 9 a.m. to noon", b:1, why:"People can only come if they know when it is."},
       {t:"Meet at the boathouse, River Road", b:1, why:"People can only come if they know where to meet."},
@@ -1141,7 +1141,7 @@ ICA.addUnit({
       {t:"Flush right", why:"English is read from left to right. In flush right text, each line starts in a different place."},
       {t:"Each line aligned differently, for interest", why:"If every line is aligned differently, the paragraph is very hard to read."}
     ]},
-    {id:"d1u3-l7-x4", after:3, type:"mcq", q:"A play triangle is centered in a round button by its box, but it looks too far to the left. What should you do?", options:[
+    {id:"d1u3-l7-x4", after:3, type:"mcq", q:"A play triangle is placed in a round button by centering its box, but it looks too far to the left. What should you do?", options:[
       {t:"Nudge it a little to the right, toward its point", ok:true, why:"This is optical alignment. Most of the triangle’s area is near its flat side, so centering its box makes it look too far left."},
       {t:"Leave it, because the numbers say it is centered", why:"The numbers may be right, but people see the button, and to them it looks wrong."},
       {t:"Make the button square instead of round", why:"In a square button, the triangle would still look off-center."},
@@ -1487,7 +1487,7 @@ ICA.addUnit({
       {t:"Never use any ratio for text sizes", why:"A ratio is helpful because it gives you clear steps between sizes."},
       {t:"Use 1.618 for print and 1.0 for screens", why:"With a ratio of 1.0, every size would be the same."}
     ]},
-    {id:"d1u3-l9-x7", after:8, type:"match", q:"Match each design to what its size and distance need.", pairs:[
+    {id:"d1u3-l9-x7", after:8, type:"match", q:"Match each design to what it needs for its size and viewing distance.", pairs:[
       ["A billboard seen from a moving car","Very few words, very large","The people in the car are far away and have only a few seconds to read."],
       ["A poster on a bulletin board","A title readable from a few steps away","People walk past a bulletin board a few steps away."],
       ["A phone app icon","One simple shape with no fine detail","The icon is tiny on the screen, so fine details would disappear."],
@@ -1647,7 +1647,7 @@ ICA.addUnit({
       {t:"A", ok:true, why:"The corners keep the direction of each side, so your eye completes the square. The principle is called closure."},
       {t:"B", why:"The lines in panel B point in random directions, so there’s no shape for the eye to complete."}
     ]},
-    {id:"d1u3-l10-x10", after:10, type:"match", q:"On the flat night market poster, match each change to the principle it uses.", pairs:[
+    {id:"d1u3-l10-x10", after:10, type:"match", q:"A night market poster has all its text in one size. Match each change to the principle it uses.", pairs:[
       ["A big gap above and below the date and place","Proximity","The distance shows people which lines belong together."],
       ["The when-and-where lines are all bold","Similarity","The bold lines look alike, so people read them as one group."],
       ["A pale panel behind the date and place","Common region","The panel puts one boundary around both lines, so they look like a group."],
@@ -1758,7 +1758,7 @@ ICA.addUnit({
       {t:"Nothing at all, because the two principles cancel out", why:"People still see groups, because the stronger difference usually wins."},
       {t:"Diagonal lines running from corner to corner", why:"Nothing in the figure lines up on a diagonal."}
     ]},
-    {id:"d1u3-l12-x2", after:2, type:"mcq", q:"Which corrected sentence about Gestalt is the most accurate?", options:[
+    {id:"d1u3-l12-x2", after:2, type:"mcq", q:"Which sentence about the Gestalt principles is the most accurate?", options:[
       {t:"The principles describe how most people tend to group what they see", ok:true, why:"Researchers see the principles as tendencies. They don’t work for everyone every time."},
       {t:"The principles were proven wrong, so designers shouldn’t use them", why:"Only Köhler’s brain-field theory was not supported. The grouping effects still are."},
       {t:"The principles work the same way for every person, every time", why:"People differ, and the principles can compete with each other."},
@@ -1770,7 +1770,7 @@ ICA.addUnit({
       {t:"Add more colors to every cell so that the table looks more lively", why:"Extra colors add noise, and people would still read down the columns."},
       {t:"Write “read across” at the top of the table in large letters", why:"A line of instructions can’t fix a layout that groups things the wrong way."}
     ]},
-    {id:"d1u3-l12-x3", after:6, type:"match", q:"On the program poster, match each choice to the principle it uses.", pairs:[
+    {id:"d1u3-l12-x3", after:6, type:"match", q:"A poster shows the program of a one-day event. Match each choice to the principle it uses.", pairs:[
       ["A pale panel behind all the morning sessions","Common region","The panel puts one boundary around the morning sessions, so they look like a group."],
       ["A thin line with a dot at each session","Connectedness","The thin line joins the sessions, so people see them together."],
       ["Every time in the same bold blue","Similarity","The times look alike, so people see that they’re the same kind of information."],
@@ -2617,7 +2617,7 @@ ICA.addUnit({
      {t:"Pick the most decorative typeface", why:"Choose the typeface later. It should help people see the order."},
      {t:"Add a border", why:"A border doesn’t help you decide what is most important."}
    ]},
-   {id:"d1u3-q33", lesson:"d1u3-l6", level:2, q:"With the squint test on, your poster looks like an even gray block. What does that mean?", options:[
+   {id:"d1u3-q33", lesson:"d1u3-l6", level:2, q:"In a squint test, your poster looks like an even gray block. What does that mean?", options:[
      {t:"There is no clear entry point; the levels are too similar", ok:true, why:"If the hierarchy is strong, you still see it when the poster is blurred."},
      {t:"The poster is perfectly balanced, so nothing needs to change", why:"An even gray block doesn’t show good balance. It shows that nothing stands out."},
      {t:"The text is too large", why:"Large text would show up as a dark shape in the blur."},
@@ -2803,7 +2803,7 @@ ICA.addUnit({
      {t:"Only the colors change, so that each version has its own palette", why:"If only the colors change, you rarely get three real options."}
    ]},
    {id:"d1u3-q63", lesson:"d1u3-l11", level:2, q:"A design “feels wrong” but you don’t know why. What is a good method?", options:[
-     {t:"Check it against the toolbox, one principle at a time", ok:true, why:"With a checklist, you can turn a vague feeling into something that you can fix."},
+     {t:"Check it against a list of principles, one at a time", ok:true, why:"With a checklist, you can turn a vague feeling into something that you can fix."},
      {t:"Start again from the beginning with a completely new typeface", why:"A new typeface may not solve the real problem, and you’d have to start again."},
      {t:"Add more decoration", why:"If the structure is weak, decoration rarely helps."},
      {t:"Make everything bigger", why:"If everything is bigger, there’s less contrast between the parts."}
@@ -2814,13 +2814,13 @@ ICA.addUnit({
      {t:"Change the hierarchy in each one so that a different fact comes first", why:"The order of the facts should stay the same in all the versions."},
      {t:"Add a fourth version that is also similar", why:"One more similar version doesn’t give him a new option."}
    ]},
-   {id:"d1u3-q65", lesson:"d1u3-l11", level:2, q:"Which is the strongest reason for starring one version?", options:[
+   {id:"d1u3-q65", lesson:"d1u3-l11", level:2, q:"You have three versions of a poster. Which is the strongest reason to choose one as the best?", options:[
      {t:"“People remembered the slogan and the place, which the job needs.”", ok:true, why:"The reason uses what people remembered, and links it to the job."},
      {t:"“It was the quickest to make.”", why:"A design that was quick to make may still not work."},
      {t:"“It uses my favorite color.”", why:"A favorite color is a matter of taste. It isn’t linked to the job."},
      {t:"“It has the most elements, colors and shapes of the three versions.”", why:"A design isn’t better just because it has more in it."}
    ]},
-   {id:"d1u3-q66", lesson:"d1u3-l13", level:1, q:"In the before-and-after comparison, what does “describe” mean?", options:[
+   {id:"d1u3-q66", lesson:"d1u3-l13", level:1, q:"When you compare two versions of a design, what does “describe” mean?", options:[
      {t:"Say what you see, without judging", ok:true, why:"You describe first. Analyzing and judging come later."},
      {t:"Say which one you like", why:"When you say which one you like, you’re judging, and that comes last."},
      {t:"Explain why one version is better than the other", why:"When you explain why one is better, you’re already analyzing and judging."},
@@ -2872,15 +2872,15 @@ ICA.addUnit({
      {t:"Rank the facts into levels and sketch a few thumbnails", ok:true, why:"Plan first, and then build only the option you chose."},
      {t:"Open the old poster and polish it", why:"Start fresh, and compare the new poster with the old one later."},
      {t:"Choose the colors before anything else", why:"Hierarchy and composition come before colors."},
-     {t:"Add every principle from the unit at once", why:"You don’t need every principle. Use the ones that help with this job."}
+     {t:"Add every design principle you know at once", why:"You don’t need every principle. Use the ones that help with this job."}
    ]},
-   {id:"d1u3-q75", lesson:"d1u3-l13", level:1, q:"In a before-and-after comparison, what does “judge” mean?", options:[
+   {id:"d1u3-q75", lesson:"d1u3-l13", level:1, q:"When you compare two versions of a design, what does “judge” mean?", options:[
      {t:"Say which version does the job better, and why", ok:true, why:"A judgment links what people see to the purpose of the poster."},
      {t:"List what is on each poster", why:"When you list what is there, you’re describing."},
      {t:"Explain what the eye sees first", why:"When you explain what the eye sees first, you’re analyzing."},
      {t:"Say which version you like more", why:"Liking a version isn’t enough. A judgment needs a reason linked to the job."}
    ]},
-   {id:"d1u3-q76", lesson:"d1u3-l13", level:2, q:"With the Squint test on, your first poster is one even gray block. What does this show?", options:[
+   {id:"d1u3-q76", lesson:"d1u3-l13", level:2, q:"In a squint test, your first poster is one even gray block. What does this show?", options:[
      {t:"It has no clear hierarchy or groups", ok:true, why:"Strong levels and groups are still visible when a poster is blurred. In an even block, everything is equal."},
      {t:"Its colors are too bright", why:"The Squint test shows light, dark and shapes. It doesn’t show how bright the colors are."},
      {t:"It has too much empty space", why:"If there were a lot of empty space, you’d see clear gaps in the blur."},
@@ -2892,7 +2892,7 @@ ICA.addUnit({
      {t:"Radial balance", why:"The lines don’t spread out from a center."},
      {t:"Texture", why:"Texture is a quality of a surface. It doesn’t group things."}
    ]},
-   {id:"d1u3-q78", lesson:"d1u3-l13", level:3, q:"Your final poster has light gold text on deep navy, with a contrast of about 10:1. What can you say?", options:[
+   {id:"d1u3-q78", lesson:"d1u3-l13", level:3, q:"A poster has light gold text on deep navy, with a contrast of about 10:1. What can you say?", options:[
      {t:"It passes the 4.5:1 that WCAG asks for normal text", ok:true, why:"10:1 is well above 4.5:1."},
      {t:"It fails, because gold and navy are different hues", why:"Contrast depends on how light or dark the colors are, not on their hues."},
      {t:"It passes only if the text is very large", why:"A ratio of 10:1 is high enough for text of any size."},

@@ -406,7 +406,7 @@ ICA.addUnit({
       {t:"A new mining law requires minerals to be processed at home.", why:"The mining law came in 2009."},
       {t:"A ban on exporting raw ore is enforced, then relaxed.", why:"The ban was enforced in 2014 and relaxed in 2017."},
       {t:"Nickel ore exports are banned again.", why:"The ban has been back since January 1, 2020."},
-      {t:"A WTO panel rules against the ban after an EU complaint, and Indonesia appeals.", why:"This was in November–December 2022. The Appellate Body isn’t working, so the appeal is still pending and the ruling hasn’t become binding (Unit 15)."},
+      {t:"A WTO panel rules against the ban after an EU complaint, and Indonesia appeals.", why:"This was in November–December 2022. The Appellate Body isn’t working, so the appeal is still pending and the ruling hasn’t become binding."},
       {t:"Indonesia produces about two-thirds of world nickel mine output.", why:"The USGS gave this estimate for 2025."}
     ]},
     {id:"e4u25-l3-x7", type:"spot", q:"A briefing note on migration in ASEAN. Tap the statements that are **inaccurate or misleading**.", ask:"inaccurate claims", parts:[
@@ -530,7 +530,7 @@ ICA.addUnit({
       {t:"The Quad", b:1, why:"The Quad’s members are Australia, India, Japan and the United States. None of them belongs to ASEAN."},
       {t:"AUKUS", b:1, why:"AUKUS is made up of Australia, the United Kingdom and the United States."}
     ]},
-    {id:"e4u25-l4-x5", type:"number", q:"The *State of Southeast Asia 2026* survey had 2,008 respondents, and 52% chose China if forced to align. About how many respondents is that? (Round to the nearest whole person.)", answer:1044, tol:2, unit:"people", why:"2,008 × 0.52 = 1,044.16, so about 1,044 people chose China. The rest, about 964, chose the United States.", wrongs:[
+    {id:"e4u25-l4-x5", type:"number", q:"The *State of Southeast Asia 2026* survey had 2,008 respondents, and 52% chose China when forced to side with China or the US. About how many respondents is that? (Round to the nearest whole person.)", answer:1044, tol:2, unit:"people", why:"2,008 × 0.52 = 1,044.16, so about 1,044 people chose China. The rest, about 964, chose the United States.", wrongs:[
       {v:964, tol:2, why:"You found the 48% who chose the United States (2,008 × 0.48)."},
       {v:104416, tol:10, why:"You multiplied by 52. Change the percentage to a decimal first, so 52% becomes 0.52."},
       {v:3862, tol:5, why:"You divided 2,008 by 0.52. To find a share of a total, multiply."}
@@ -674,7 +674,7 @@ ICA.addUnit({
     {id:"e4u25-l5-x6", type:"spot", q:"A paragraph from a seminar paper. Tap the sentences that **essentialize religion or ethnicity**.", ask:"essentializing claims", parts:[
       {t:"Indonesia’s state recognizes six religions.", flag:false, why:"This claim is accurate and specific."},
       " ",
-      {t:"Buddhists are naturally peaceful, so Buddhist nationalism cannot be violent.", flag:true, why:"No religion is peaceful or violent by nature. The lesson asks which organizations and conditions matter."},
+      {t:"Buddhists are naturally peaceful, so Buddhist nationalism cannot be violent.", flag:true, why:"No religion is peaceful or violent by nature. What matters is which organizations, leaders and conditions are involved."},
       " ",
       {t:"Ma Ba Tha campaigned for four laws passed in 2015; supporters and critics disagree about their purpose.", flag:false, why:"This sentence names the group and the year, and it mentions both sides."},
       " ",
@@ -1449,7 +1449,7 @@ ICA.addUnit({
      {t:"The National Unity Government", why:"The National Unity Government was only formed in 2021."},
      {t:"Thailand’s army", why:"The protests were in Myanmar, and Myanmar’s monks led them."}]},
    {id:"e4u25-q42", lesson:"e4u25-l5", level:3, q:"Amara writes that “Buddhist countries are peaceful by nature, so nationalist violence there must come from outside.” What is the best critique?", options:[
-     {t:"No religion is peaceful or violent by nature", ok:true, why:"Amara should use evidence to analyze organizations, leaders and political conditions. The lesson warns against essentializing religion."},
+     {t:"No religion is peaceful or violent by nature", ok:true, why:"Amara should use evidence to analyze organizations, leaders and political conditions, and not assume that a religion has one fixed nature."},
      {t:"She should say Buddhist countries are violent by nature", why:"Amara would make the same mistake the other way around."},
      {t:"Religion never matters in politics", why:"Religion can matter a great deal. The question is how it matters, and through whom."},
      {t:"She should cite only government statements", why:"If Amara uses sources from only one side, her claim is still essentialist."}]},

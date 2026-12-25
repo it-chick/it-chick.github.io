@@ -656,7 +656,7 @@ ICA.addUnit({
       {t:"It focuses on a few famous thinkers in parts of Eurasia and leaves out much of the world.", ok:true, why:"Critics say that the idea ignores Africa, the Americas and Oceania. They also say that it treats different changes as if they were one."},
       {t:"It claims that religion began in 1949.", why:"Jaspers wrote about the idea in 1949. The Axial Age itself is about 800–200 BCE."},
       {t:"It ranks Christianity and Greek philosophy above all other religions and traditions of thought in the world.", why:"Jaspers’s idea covers several traditions, and it doesn’t claim to rank them."}]},
-    {id:"e2u10-l6-x3", after:4, type:"sort", q:"Which way of spreading does each example show?", buckets:["Missionaries","Trade","Ruler converts","Conquest"], items:[
+    {id:"e2u10-l6-x3", after:4, type:"sort", q:"Which way of spreading a religion does each example show?", buckets:["Missionaries","Trade","Ruler converts","Conquest"], items:[
       {t:"Buddhist missions sent to Sri Lanka in the 200s BCE", b:0, why:"These people were sent to Sri Lanka to teach, so they were missionaries."},
       {t:"Muslim merchants settle in East African port towns", b:1, why:"The merchants settled in the port towns and brought Islam with them, so it spread through trade."},
       {t:"King Ezana of Aksum adopts Christianity in the 300s CE", b:2, why:"When King Ezana converted, the official religion of his whole kingdom changed."},
@@ -779,7 +779,7 @@ ICA.addUnit({
       {t:"The monsoon winds blow one way for part of the year and the other way for the rest.", ok:true, why:"Sailors could go out with one monsoon and come home with the next."},
       {t:"The Indian Ocean has almost no wind, so sailors rowed their ships calmly in every season of the year.", why:"The Indian Ocean has strong seasonal winds, and the ships there used sails."},
       {t:"They followed the coast of Europe.", why:"These routes ran between Africa, Arabia and Asia, far away from Europe."}]},
-    {id:"e2u10-l7-x3", after:4, type:"sort", q:"On which network did each happen?", buckets:["Silk Roads","Indian Ocean","Trans-Saharan"], items:[
+    {id:"e2u10-l7-x3", after:4, type:"sort", q:"On which trade network did each of these happen?", buckets:["Silk Roads","Indian Ocean","Trans-Saharan"], items:[
       {t:"Sogdian merchants trade between Samarkand and Chinese cities.", b:0, why:"The Sogdians were some of the most important traders on the Silk Roads, which went over land."},
       {t:"Kilwa’s merchants buy Chinese porcelain with gold and ivory.", b:1, why:"Kilwa was a Swahili port on the Indian Ocean, so its goods came by ship."},
       {t:"Camel caravans carry salt from Taghaza to the Sahel.", b:2, why:"Traders crossed the Sahara mainly to exchange salt for gold."},
@@ -795,7 +795,7 @@ ICA.addUnit({
       ["Blue-and-white bowl at Kilwa","Goods joined China, Persia and East Africa","The porcelain was made in China with cobalt from Persia, and the buyers were Swahili."],
       ["Paper in Samarkand by the 700s","Technologies moved west from China","Paper-making came from China to Samarkand, and it spread to Baghdad soon after."],
       ["Buddhist monks with caravans","Religions traveled with traders","Monks and merchants used the same routes, so Buddhism traveled along with the goods."],
-      ["Plague in the 1300s","Diseases spread along trade routes","The plague moved along the same routes as the traders. You’ll read more about it in Lesson 11."]]},
+      ["Plague in the 1300s","Diseases spread along trade routes","The plague moved along the same routes as the traders."]]},
     {id:"e2u10-l7-x6", after:6, type:"explain", q:"A textbook map shows only one “Silk Road” from China to Rome. Explain what it leaves out, using the lesson.", size:"3–5 sentences", model:"There was no single road: the Silk Roads were many land routes between oasis towns, and the name was only invented in 1877. Most goods moved in relays, not in one journey from China to Rome. The map also leaves out the Indian Ocean sea routes and the trans-Saharan routes, which linked Africa, Arabia, India and China. And it leaves out what else moved: religions, paper, ideas, enslaved people and diseases.", points:["Says it was many routes, not one","Mentions relay trade or the 1877 name","Names another network left out","Mentions things besides goods that moved"]}
    ],
    apply:{intro:"These tasks help you see long-distance exchange in objects and places you can find.",
@@ -1272,12 +1272,12 @@ ICA.addUnit({
    "id": "e2u10-l13-x2",
    "after": 1,
    "type": "mcq",
-   "q": "A phone set to Bashkir, a language of Russia, shows *kön* for “day”, *ay* for “month” and *yıl* for “year” (in Latin letters). What is the best conclusion?",
+   "q": "Turkish has *gün* (day), *ay* (month) and *yıl* (year). A phone set to Bashkir, a language of Russia, shows these words in Latin letters as *kön*, *ay* and *yıl*. What is the best conclusion?",
    "options": [
     {
      "t": "Bashkir is probably a Turkic language.",
      "ok": true,
-     "why": "All three words fit the Turkic pattern in the table."
+     "why": "All three words are very close to the Turkish *gün*, *ay* and *yıl*."
     },
     {
      "t": "Bashkir is a dialect of Persian.",
@@ -1970,7 +1970,7 @@ ICA.addUnit({
       ["Primitive tribes","The society’s own name, with what they did","If you use a society’s own name, you don’t rank peoples or lump them together."],
       ["The Middle Ages (for China)","A period named by region and dates, such as “Song China, 960–1279”","The names for periods in European history don’t fit other regions well."],
       ["Discovered (for a place where people lived)","Reached, or arrived in","People already lived in these places, so nobody “discovered” them."]]},
-    {id:"e2u10-l12-x4", after:4, type:"mcq", q:"What did the 2024 studies suggest about Rapa Nui?", options:[
+    {id:"e2u10-l12-x4", after:4, type:"mcq", q:"What did studies published in 2024 suggest about the population of Rapa Nui (Easter Island)?", options:[
       {t:"That the population crashed long before 1722 because the islanders cut down every tree to move their statues, as the old story says.", why:"This is the older story, and the 2024 studies challenged it."},
       {t:"That the population stayed fairly stable until the 1860s, when Peruvian slave raids and disease caused great losses.", ok:true, why:"The studies point to the disaster after 1862. It’s documented, and we know who was responsible."},
       {t:"That no one lived there before 1722.", why:"People had settled Rapa Nui centuries before 1722."},
@@ -2421,7 +2421,7 @@ ICA.addUnit({
  "options": [
   {
    "t": "Letters from Sogdian merchants to their families",
-   "why": "The Sogdian letters were written on paper and found near Dunhuang (Lesson 7)."
+   "why": "The Sogdian letters were written on paper and found near Dunhuang."
   },
   {
    "t": "A dictionary of Turkic words explained in Arabic",
@@ -2584,7 +2584,7 @@ ICA.addUnit({
       {t:"The headline is wrong: people reached Australia only about 10,000 years ago, after farming began in Asia and spread south by sea.", why:"People were in Australia tens of thousands of years earlier, long before anyone farmed."},
       {t:"The headline is proven: all scientists agree on 65,000 years.", why:"Some researchers question the dating at Madjedbebe, so scientists don’t all agree."},
       {t:"It can’t be known, because there are no written records.", why:"Scientists can date tools and layers of soil, so we have evidence even without writing."}]},
-    {id:"e2u10-q05", lesson:"e2u10-l1", level:3, q:"Amara visits a museum label that says: “The first humans appeared 300,000 years ago in Morocco.” What is the main problem with it?", options:[
+    {id:"e2u10-q05", lesson:"e2u10-l1", level:3, q:"At a museum, Amara reads a label: “The first humans appeared 300,000 years ago in Morocco.” What is the main problem with it?", options:[
       {t:"The date is far too old for any hominin.", why:"Hominins are millions of years old. The date of 300,000 years is for our own species."},
       {t:"Morocco is not in Africa.", why:"Morocco is in North Africa."},
       {t:"It mixes up “humans” in general with our species, and turns one oldest find into a single birthplace.", ok:true, why:"Jebel Irhoud has the oldest known *Homo sapiens* fossils, but they aren’t the first hominins. Researchers also suggest that our species formed across much of Africa."},
@@ -2610,7 +2610,7 @@ ICA.addUnit({
       {t:"It is where wheat was first domesticated, according to the written records that its builders left on the pillars.", why:"There are no written records from this time. Göbekli Tepe is known for its monuments."},
       {t:"It was the first city, with tens of thousands of people.", why:"Göbekli Tepe was a place for rituals. The first cities came thousands of years later."},
       {t:"It shows farming began in the Americas.", why:"Göbekli Tepe is in southeast Türkiye, which is in southwest Asia."}]},
-    {id:"e2u10-q10", lesson:"e2u10-l2", level:2, q:"Hana reads that a 2014 review counted “at least 11” independent centers, while an older book says “three”. What is the best explanation?", options:[
+    {id:"e2u10-q10", lesson:"e2u10-l2", level:2, q:"Hana reads that a 2014 review counted “at least 11” independent centers where farming began, while an older book says “three”. What is the best explanation?", options:[
       {t:"The older book is about a different planet’s history.", why:"The review and the book are both about Earth. Their numbers differ because of the evidence and the definitions they use."},
       {t:"The review is wrong, because new research is always less reliable than older books written by experts with more experience.", why:"New research often uses better methods. You should check it, but don’t dismiss it."},
       {t:"Farming began in more places after the older book was written.", why:"The past hasn’t changed since the older book was written. We just have more evidence now."},
@@ -2646,13 +2646,13 @@ ICA.addUnit({
       {t:"The graves prove the village had a king.", why:"The graves suggest inequality. To say that there was a king, you’d need much more evidence."},
       {t:"Some people or families probably had more wealth or status.", ok:true, why:"Archaeologists usually read graves like these this way. How the inequality came about is debated."},
       {t:"The rich graves must belong to foragers who lived there long before the farmers came.", why:"The question says that the graves are from the farming period. If they were older, dating would show it."}]},
-    {id:"e2u10-q17", lesson:"e2u10-l3", level:3, q:"Oluwaseun says: “Farming caused inequality. Once people farmed, kings and classes always followed.” Which reply reflects the lesson best?", options:[
+    {id:"e2u10-q17", lesson:"e2u10-l3", level:3, q:"Oluwaseun says: “Farming caused inequality. Once people farmed, kings and classes always followed.” Which reply fits the evidence best?", options:[
       {t:"Farming made big gaps between rich and poor possible, but experts disagree on whether they had to follow.", ok:true, why:"Graeber and Wengrow, among others, argue that early farmers organized themselves in many different ways."},
       {t:"He is right: every farming society in every region had a king and a ruling class within about a century.", why:"Some farming communities stayed fairly equal for a long time."},
       {t:"He is wrong: farming reduced inequality everywhere.", why:"Grave goods and stored wealth show that inequality often grew after farming began."},
       {t:"Inequality existed only among foragers, never among farmers.", why:"There was inequality among both foragers and farmers, in different forms."}]},
-    {id:"e2u10-q18", lesson:"e2u10-l3", level:3, q:"Suppose a study of one valley finds early farmers there were *taller* than the foragers before them. How should a historian treat this?", options:[
-      {t:"As proof that the 2011 review was completely wrong", why:"One case can’t overturn a pattern that many studies have found."},
+    {id:"e2u10-q18", lesson:"e2u10-l3", level:3, q:"Reviews of many studies found that health often got worse with early farming. Suppose one valley’s early farmers were *taller* than the foragers before them. How should a historian treat this?", options:[
+      {t:"As proof that those reviews were completely wrong", why:"One case can’t overturn a pattern that many studies have found."},
       {t:"As a mistake to ignore", why:"An exception is real evidence, so you shouldn’t ignore it. The reviews themselves say that health didn’t decline in every case."},
       {t:"As proof that farming improved people’s health everywhere, so the earlier studies can be set aside", why:"One valley can’t show what happened everywhere."},
       {t:"As a real exception that fits a general pattern with regional variation", ok:true, why:"The reviews describe what happened in most places. Diets and conditions weren’t the same everywhere, so you’d expect some exceptions."}]},
@@ -2770,14 +2770,14 @@ ICA.addUnit({
       {t:"They got gold and silver each year from the lands Europeans ruled in the Americas.", why:"Europeans only had colonies in the Americas much later."},
       {t:"They mined salt in their own forests.", why:"Most of the salt came from desert mines to the north."},
       {t:"They were isolated from other regions.", why:"These states weren’t isolated. They grew rich because they were connected to other regions."}]},
-    {id:"e2u10-q41", lesson:"e2u10-l7", level:3, q:"A website says: “Before 1500, Africa had no part in world trade.” Which evidence from the lesson best refutes it?", options:[
+    {id:"e2u10-q41", lesson:"e2u10-l7", level:3, q:"A website says: “Before 1500, Africa had no part in world trade.” Which evidence best refutes it?", options:[
       {t:"The Sahara is the largest hot desert.", why:"This fact is about geography and doesn’t tell you anything about trade."},
       {t:"Zhang Qian traveled to Central Asia.", why:"Zhang Qian’s journey is about China and Central Asia, not Africa."},
       {t:"The Silk Road was named in 1877.", why:"This is about a name, and it doesn’t show what role Africa played."},
       {t:"West African gold crossed the Sahara and Chinese porcelain reached Kilwa.", ok:true, why:"Africa was central to both trans-Saharan trade and Indian Ocean trade."}]},
-    {id:"e2u10-q42", lesson:"e2u10-l7", level:3, q:"Kenji writes: “Slavery on these trade routes just happened.” How should he revise it?", options:[
+    {id:"e2u10-q42", lesson:"e2u10-l7", level:3, q:"Kenji is writing about the old trade routes across Africa and Asia: “Slavery on these routes just happened.” How should he revise the sentence?", options:[
       {t:"Keep it: the record names no one.", why:"The record often does name raiding states, traders and markets."},
-      {t:"Name who captured and sold people, such as raiding states and traders, and where the record shows it.", ok:true, why:"Historians name the people who acted where the evidence allows it, and they give estimates as ranges."},
+      {t:"Name who captured and sold people, such as raiding states and traders, wherever the record shows this.", ok:true, why:"Historians name the people who acted where the evidence allows it, and they give estimates as ranges."},
       {t:"Say that the enslaved people chose to travel.", why:"Enslaved people had no choice. They were captured and sold."},
       {t:"Remove the topic. The numbers are not certain, and historians should only write about events when they have exact figures.", why:"If the numbers are uncertain, historians give a range. They don’t leave the topic out."}]},
 
@@ -2796,8 +2796,8 @@ ICA.addUnit({
       {t:"The Mongols had no leaders of their own.", why:"The khans and commanders were Mongol. The officials took care of the administration."},
       {t:"Those officials had conquered the Mongols.", why:"The Mongols were the conquerors here."},
       {t:"It was required by a treaty signed with the Ming dynasty after the Mongols lost a war.", why:"There was never a treaty like this."}]},
-    {id:"e2u10-q46", lesson:"e2u10-l8", level:2, q:"What started Chinggis Khan’s war against Khwarazm, according to the lesson?", options:[
-      {t:"A dispute over religion", why:"The yassa didn’t favor any religion. The war began because merchants and an envoy were killed."},
+    {id:"e2u10-q46", lesson:"e2u10-l8", level:2, q:"What started Chinggis Khan’s war against Khwarazm?", options:[
+      {t:"A dispute over religion", why:"Religion wasn’t the cause. The war began because merchants and an envoy were killed."},
       {t:"A Khwarazmian invasion of Mongolia that burned Chinggis Khan’s home pastures", why:"Khwarazm didn’t invade Mongolia."},
       {t:"The killing of a Mongol trade caravan and of one of Chinggis’s envoys", ok:true, why:"After these killings, Chinggis led a war of revenge from 1219."},
       {t:"A famine on the steppe", why:"The sources say that the killings were the cause."}]},
@@ -2807,7 +2807,7 @@ ICA.addUnit({
       {t:"Use it to show that a massacre took place. But treat the number as probably too high, and compare other evidence.", ok:true, why:"Historians accept that massacres happened, but they debate the totals."},
       {t:"Replace it with a smaller number without explanation.", why:"When historians use a different number, they explain their estimate and their sources."}]},
     {id:"e2u10-q48", lesson:"e2u10-l8", level:3, q:"Ana writes: “The Mongols killed millions, but the trade they created made up for it.” What is the main problem?", options:[
-      {t:"It treats gains as canceling deaths, an idea that the lesson rejects.", ok:true, why:"Trade can’t cancel out deaths. A careful account describes both and names who did what, and it doesn’t use one to excuse the other."},
+      {t:"It treats the gains from trade as if they canceled out the deaths.", ok:true, why:"Trade can’t cancel out deaths. A careful account describes both and names who did what, and it doesn’t use one to excuse the other."},
       {t:"The Mongols created no trade at all, because they destroyed every road and market they conquered.", why:"The Pax Mongolica did help trade and travel."},
       {t:"The Mongols killed no one.", why:"The massacres are well documented. Only the totals are debated."},
       {t:"Trade is not a subject for historians.", why:"Historians study trade a lot, and it’s a central subject."}]},
@@ -2868,7 +2868,7 @@ ICA.addUnit({
       {t:"It should say 5 percent.", why:"Estimates for the affected regions are far higher than 5 percent."},
       {t:"It gives false precision and a world total, when historians give regional ranges such as 30–65 percent for Europe.", ok:true, why:"Historians can only give ranges, and many regions have no reliable figures at all."},
       {t:"It should say the plague killed no one outside Europe, because Asia and Africa have no records from the 1300s at all.", why:"The Middle East and North Africa also lost about a third of their people."}]},
-    {id:"e2u10-q60", lesson:"e2u10-l10", level:3, q:"Mei is writing about Strasbourg in 1349. Which sentence follows the lesson’s rule on responsibility?", options:[
+    {id:"e2u10-q60", lesson:"e2u10-l10", level:3, q:"Mei is writing about Strasbourg in 1349. Which sentence says clearly who was responsible?", options:[
       {t:"“Many Jews in Strasbourg, like many Christians, died during the plague years of 1348 and 1349, and the city suffered greatly.”", why:"The Jews of Strasbourg were murdered. This sentence hides that, and it doesn’t say who did it."},
       {t:"“The plague caused violence against Jews.”", why:"A disease can’t choose to kill a group of people. In Strasbourg, people did this."},
       {t:"“Christians have always attacked Jews.”", why:"This sentence blames a whole people across all times."},
@@ -2889,7 +2889,7 @@ ICA.addUnit({
       {t:"As labor owed in turns, called mit’a", ok:true, why:"Households took turns working on farms, roads and buildings and in the army."},
       {t:"As a share of all the trade with Europe and Asia, collected in silver", why:"The Inca had no trade with Europe before the 1530s."},
       {t:"In shells", why:"People in Kongo used shells as money, but the Inca didn’t."}]},
-    {id:"e2u10-q64", lesson:"e2u10-l11", level:2, q:"Why are Ibn Battuta’s writings about Mali useful but needing care?", options:[
+    {id:"e2u10-q64", lesson:"e2u10-l11", level:2, q:"Ibn Battuta’s writings about Mali are useful. Why do they also need care?", options:[
       {t:"They were written by Mali’s kings and court historians, so they show only the official view.", why:"Ibn Battuta didn’t belong to Mali’s court. He was a visitor from Morocco."},
       {t:"They are oral traditions.", why:"Ibn Battuta’s accounts are written texts."},
       {t:"They are a visitor’s account, with his own views and aims.", ok:true, why:"An outsider’s account can add useful details, but it also reflects the writer’s own point of view."},
@@ -2899,7 +2899,7 @@ ICA.addUnit({
       {t:"Say that the question cannot be answered, because no written records survive and the stones have never been dated by scientists.", why:"Archaeologists have found a clear answer to this question."},
       {t:"Say it was built by Europeans.", why:"There’s no evidence that Europeans built it."},
       {t:"Explain that archaeology shows the Shona people’s ancestors built it, and that the claim came from colonial-era writers.", ok:true, why:"The false claim was useful in politics. Rhodesia’s white-minority government spread it, for example."}]},
-    {id:"e2u10-q66", lesson:"e2u10-l11", level:3, q:"Sione is writing about Inca rule. Which sentence best follows the lesson?", options:[
+    {id:"e2u10-q66", lesson:"e2u10-l11", level:3, q:"Sione is writing about Inca rule. Which sentence is the most accurate and complete?", options:[
       {t:"“The Inca were a peaceful people who never fought.”", why:"Inca rulers fought wars and conquered other peoples to expand their state."},
       {t:"“Inca rulers built roads and storehouses. They also conquered their neighbors and forced whole communities to move.”", ok:true, why:"This version says that the rulers acted, and it includes both their achievements and the harm they did."},
       {t:"“The Andes had no organized state before the Spanish.”", why:"Tawantinsuyu and earlier states such as Wari were highly organized."},
@@ -2922,15 +2922,15 @@ ICA.addUnit({
       {t:"Because the Maya had no cities", why:"The Maya built many large cities."}]},
     {id:"e2u10-q70", lesson:"e2u10-l12", level:2, q:"Why do historians use the word “civilization” carefully?", options:[
       {t:"Because it is too long for textbooks", why:"Historians don’t mind long words. They have a different reason."},
-      {t:"Because it was used in the 1800s to rank peoples and justify colonial rule", ok:true, why:"You may remember this from International Relations, Unit 25, where it was called the “standard of civilization”."},
+      {t:"Because it was used in the 1800s to rank peoples and justify colonial rule", ok:true, why:"In international relations, this idea was known as the “standard of civilization”."},
       {t:"Because the word was only invented in the year 2000, so older writers could not have used it in that sense", why:"The word is centuries old."},
       {t:"Because it only applies to Rome", why:"People have used the word for many societies, often to rank them."}]},
     {id:"e2u10-q71", lesson:"e2u10-l12", level:3, q:"Kenji reads: “Geography made European conquest of the Americas inevitable.” What is the strongest criticism?", options:[
       {t:"Geography had no effect on history.", why:"Geography did matter. The problem is saying that it decided everything."},
-      {t:"There was no European conquest of the Americas, only peaceful trade and treaties, so there is nothing to explain.", why:"The conquests are documented, and you can read about them in Unit 14."},
+      {t:"There was no European conquest of the Americas, only peaceful trade and treaties, so there is nothing to explain.", why:"The conquests are well documented."},
       {t:"Calling it inevitable hides the choices of the rulers, companies and soldiers who carried it out.", ok:true, why:"People made these choices. An explanation shouldn’t take the responsibility away from those who acted."},
       {t:"It should say the Americas conquered Europe.", why:"The Americas never conquered Europe."}]},
-    {id:"e2u10-q72", lesson:"e2u10-l12", level:3, q:"A documentary says Rapa Nui’s people “destroyed themselves”. Using the lesson, which response is best?", options:[
+    {id:"e2u10-q72", lesson:"e2u10-l12", level:3, q:"A documentary says the people of Rapa Nui (Easter Island) “destroyed themselves”. Which response is best?", options:[
       {t:"Agree: the 2024 studies proved it.", why:"The 2024 studies challenged this story."},
       {t:"Say that no one lived on the island before 1722, so the story is about European sailors, not islanders.", why:"People had settled the island centuries before 1722."},
       {t:"Say nothing can be known.", why:"There is evidence, and experts debate it. That’s different from knowing nothing."},

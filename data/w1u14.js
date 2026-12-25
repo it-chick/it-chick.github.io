@@ -139,13 +139,13 @@ ICA.addUnit({
       {t:"It explains in a third line what the comparison means", why:"The poem has only two lines, and it never explains."},
       {t:"It uses a simile with *like* to join the faces and the petals", why:"The poem doesn’t use *like* or *as*. It puts the two images next to each other."},
       {t:"It names the feeling the crowd gives the speaker", why:"The poem doesn’t name a feeling. The reader gets it from the images."}]},
-    {id:"w1u14-l1-x4", after:4, type:"order", q:"Put these steps down the ladder, from the most abstract to the image.", items:[
+    {id:"w1u14-l1-x4", after:4, type:"order", q:"Put these in order, from the most abstract idea to a concrete image.", items:[
       {t:"freedom", why:"Freedom is an abstract idea. Readers understand it, but they can’t see it."},
       {t:"a day off", why:"*A day off* is more concrete than *freedom*, but it’s still general, and there’s nothing to see."},
       {t:"a Sunday morning with nowhere to go", why:"This phrase is specific, because it gives a time and a situation."},
       {t:"bare feet on the cool kitchen tiles at 10 a.m.", why:"This is an image. It shows one thing in one place at one moment, and you can feel the cool tiles."}]},
-    {id:"w1u14-l1-x5", after:5, type:"mcq", q:"In Ifeoma’s second draft, why does the line “the way she checked the sky” work better than “I miss my mother”?", options:[
-      {t:"It is longer, and longer lines sound more poetic", why:"The line isn’t better because it’s longer. The second draft is even shorter overall."},
+    {id:"w1u14-l1-x5", after:5, type:"mcq", q:"Ifeoma, far from her mother, writes: “Every morning I check the soil / the way she checked the sky.” Why is this better than “I miss my mother”?", options:[
+      {t:"It is longer, and longer lines sound more poetic", why:"The line isn’t better because it’s longer. Ifeoma’s poem with this line is even shorter than her first try."},
       {t:"It uses a rare word that makes the whole poem sound serious and important", why:"Every word in the line is plain. The picture makes it strong, not the vocabulary."},
       {t:"It tells the reader exactly which feeling to have", why:"The line doesn’t name any feeling, and it works better because of that."},
       {t:"It shows a habit she shares with her mother, far away", ok:true, why:"The reader sees two people who do the same small thing far apart. The poem doesn’t have to mention the distance, because the reader feels it."}]},
@@ -292,13 +292,13 @@ ICA.addUnit({
       {t:"a kind cat came to the kitchen", b:0, why:"*Kind, cat, came* and *kitchen* don’t all start with the same letter, but they start with the same *k* sound."},
       {t:"cats and cities", b:1, why:"Both words start with the letter *c*, but you hear a *k* sound in one and an *s* sound in the other."},
       {t:"silver salt on the sidewalk", b:0, why:"*Silver, salt* and *sidewalk* all start with an *s* sound."},
-      {t:"the old man opened a window", b:1, why:"*Old* and *opened* start with the same vowel sound. But in this lesson, alliteration repeats a first consonant sound, and no first consonant sound repeats here."}]},
+      {t:"the old man opened a window", b:1, why:"*Old* and *opened* start with the same vowel sound. Here, alliteration means repeating a first consonant sound, and no first consonant sound repeats in this line."}]},
     {id:"w1u14-l2-x5", after:4, type:"mcq", q:"Which line is in **iambic** rhythm (da-DUM, da-DUM…)?", options:[
       {t:"The bread is warm, the street is wet.", ok:true, why:"Read it aloud: the BREAD is WARM, the STREET is WET. You hear four weak-strong pairs."},
       {t:"Hurry, hurry, nobody’s waiting.", why:"HUR-ry, HUR-ry starts strong-weak, and that’s the opposite pattern."},
       {t:"Rain. Snow. Wind.", why:"The line has three strong syllables, with no weak ones between them."},
       {t:"Underneath the umbrella of trees", why:"In most of this line, there are two weak syllables before each strong one. Iambic rhythm has only one."}]},
-    {id:"w1u14-l2-x6", after:7, type:"mcq", q:"A poem repeats “Before you leave” at the start of four lines. The last line is only “Before you leave, before you leave.” What does the change do?", options:[
+    {id:"w1u14-l2-x6", after:7, type:"mcq", q:"A poem’s first three lines each start “Before you leave” and name a chore. The last line is only “Before you leave, before you leave.” What does the change do?", options:[
       {t:"It shows the writer ran out of ideas", why:"The writer chose this change and broke the pattern on purpose."},
       {t:"It fixes a rhyme that was missing", why:"The change has nothing to do with rhyme."},
       {t:"It breaks the list, so we hear the real wish: don’t leave", ok:true, why:"This time, no chore comes after the phrase, so “before you leave” becomes the message itself."},
@@ -436,12 +436,12 @@ ICA.addUnit({
       {t:"It shows the reader that the two lines rhyme", why:"*You* and *all* don’t rhyme, and the line break isn’t there for a rhyme."},
       {t:"It ends the sentence at the end of the first line", why:"The sentence runs on into the second line, so this is enjambment."},
       {t:"It marks a caesura, a pause inside the line", why:"A caesura is a pause inside a line, but this break comes at the end of one."}]},
-    {id:"w1u14-l3-x4", after:2, type:"mcq", q:"In Whitman’s poem, the first four lines all start with *When* and get longer. Why?", options:[
+    {id:"w1u14-l3-x4", after:2, type:"mcq", q:"In Whitman’s “When I Heard the Learn’d Astronomer”, the first four lines all start with *When* and get longer. Why?", options:[
       {t:"Whitman had to follow a fixed meter in every line", why:"The poem has no fixed meter, because it’s free verse."},
       {t:"To make the poem rhyme", why:"The lines don’t rhyme."},
       {t:"To give the reader four separate poems", why:"The four lines belong together. They’re part of one long sentence."},
       {t:"To build the feeling of a lecture that won’t end", ok:true, why:"The word *When* comes back, the lines grow, and the facts and figures pile up. The reader starts to feel as tired as the speaker."}]},
-    {id:"w1u14-l3-x5", after:2, type:"mcq", q:"Why does Whitman’s last line work as an ending?", options:[
+    {id:"w1u14-l3-x5", after:2, type:"mcq", q:"Whitman’s astronomer poem goes from long lines about a lecture to “Look’d up in perfect silence at the stars.” Why does this last line work as an ending?", options:[
       {t:"It explains the meaning of the whole poem in plain words, so nobody misses it", why:"The last line doesn’t explain anything. It shows the speaker looking at the stars."},
       {t:"After long, busy lines, it is short, quiet and ends on an image", ok:true, why:"The shape of the lines changes with the mood, so the reader feels the silence that the speaker found."},
       {t:"It rhymes with the line before", why:"*Time* and *stars* don’t rhyme."},
@@ -592,7 +592,7 @@ ICA.addUnit({
     {id:"w1u14-l4-x4", after:2, type:"mcq", q:"In a pantun, how are the first two lines (the shadow) connected to the last two (the meaning)?", options:[
       {t:"The shadow explains the meaning step by step", why:"The two halves don’t follow each other logically."},
       {t:"The meaning repeats the shadow in other words", why:"The two halves say different things."},
-      {t:"By rhyme and by a feeling the reader senses, not by logic", ok:true, why:"The *abab* rhymes tie the halves together, and the reader feels a link, as with the golden bananas and the debt of gold."},
+      {t:"By rhyme and by a feeling the reader senses, not by logic", ok:true, why:"The *abab* rhymes tie the halves together, and the reader feels a link between them."},
       {t:"They are not connected at all, and readers shouldn’t look for a link", why:"There is a link. The reader feels it, although the poem doesn’t say it."}]},
     {id:"w1u14-l4-x5", after:5, type:"spot", q:"Here is the second couplet of a ghazal. Tap the radif.", ask:"is the radif", parts:[
       {t:"My father", flag:false, why:"The line starts here, but the radif comes at the end."},
@@ -737,7 +737,7 @@ ICA.addUnit({
       {t:"A creature eats its own heart; it says the heart is bitter, but it likes it", ok:true, why:"This sentence says in plain words what happens, and it doesn’t add an interpretation."},
       {t:"A poem that shows that all people secretly enjoy pain", why:"This is an interpretation, and it’s stronger than the words support. A paraphrase only says what happens."},
       {t:"The speaker eats a heart in the desert with a friend", why:"The creature eats the heart. The speaker only watches and asks."}]},
-    {id:"w1u14-l5-x4", after:2, type:"mcq", q:"Which reading of “In the desert” is best supported by the words of the poem?", options:[
+    {id:"w1u14-l5-x4", after:2, type:"mcq", q:"In Stephen Crane’s “In the desert”, a creature eats its own heart. It says the heart is bitter, but “I like it … because it is my heart.” Which reading fits best?", options:[
       {t:"It is about a picnic that goes wrong", why:"The poem doesn’t have any words that suggest a picnic."},
       {t:"It shows that the speaker is the creature’s brother", why:"The speaker says *Friend* to be polite. Nothing suggests that they’re family."},
       {t:"It is about holding on to pain because it is yours", ok:true, why:"*Bitter*, *I like it* and *because it is my heart* all support this reading."},
@@ -952,9 +952,9 @@ ICA.addUnit({
       {t:"Treating the thing directly, with no extra words", ok:true, why:"This was the Imagists’ most important idea."},
       {t:"Explaining every image so readers can’t misunderstand", why:"The Imagists didn’t explain their images."},
       {t:"Using rare and old-fashioned words", why:"The Imagists wanted plain, exact words."}]},
-    {id:"w1u14-q05", lesson:"w1u14-l1", level:3, q:"Oluwaseun’s poem about his first winter abroad says: “It was so cold and I felt so alone.” Which revision best follows this lesson?", options:[
+    {id:"w1u14-q05", lesson:"w1u14-l1", level:3, q:"Oluwaseun’s poem about his first winter abroad says: “It was so cold and I felt so alone.” Which revision is best?", options:[
       {t:"“It was so very cold and I felt so very alone.”", why:"The word *very* makes the sentence stronger, but there’s still no image."},
-      {t:"“Winter is a cold and lonely season for everyone far from home.”", why:"This version is more general, but the lesson asks for something more concrete."},
+      {t:"“Winter is a cold and lonely season for everyone far from home.”", why:"This version is more general, but a poem needs something more concrete."},
       {t:"“Loneliness and coldness filled my heart.”", why:"The line has two abstract words and a cliché."},
       {t:"“I read the one letter in my mailbox with gloves on.”", ok:true, why:"The gloves show the cold, and the one letter shows how alone he is. You see both in one concrete moment."}]},
     {id:"w1u14-q06", lesson:"w1u14-l1", level:2, q:"Why do many poets cut a final line that explains the image?", options:[
@@ -1040,7 +1040,7 @@ ICA.addUnit({
       {t:"She should check it on a phone and keep her real breaks", ok:true, why:"Ana didn’t choose the wraps. If she checks the poem on a phone, she can avoid confusion."},
       {t:"Poems should never be posted online", why:"Many poets share poems online. Ana only has to check the layout."}]},
     /* ---- Lesson 4 ---- */
-    {id:"w1u14-q22", lesson:"w1u14-l4", level:1, q:"What are the two halves of a pantun called in this lesson?", options:[
+    {id:"w1u14-q22", lesson:"w1u14-l4", level:1, q:"What are the two halves of a pantun called?", options:[
       {t:"The shadow and the meaning", ok:true, why:"Lines 1–2 are the shadow (*pembayang* or *sampiran*), and lines 3–4 are the meaning (*maksud* or *isi*)."},
       {t:"The octave and the sestet", why:"The octave and the sestet are parts of an Italian sonnet."},
       {t:"The radif and the qafia", why:"The radif and the qafia are parts of a ghazal."},
@@ -1050,7 +1050,7 @@ ICA.addUnit({
       {t:"Malay, then French", why:"The pantun is Malay, and the pantoum came from it in French."},
       {t:"Italian, then English", why:"The sonnet went from Italian to English."},
       {t:"Arabic, then Persian and Urdu", ok:true, why:"The ghazal began in Arabic and grew in Persian, Urdu and many other languages."}]},
-    {id:"w1u14-q24", lesson:"w1u14-l4", level:2, q:"In a ghazal with the radif *at night*, which second line follows the pattern of a later couplet, after a first couplet rhyming on *rain* and *train*?", options:[
+    {id:"w1u14-q24", lesson:"w1u14-l4", level:2, q:"A ghazal’s first couplet rhymes “rain” and “train”, each followed by the radif “at night”. Which can be the second line of a later couplet?", options:[
       {t:"“and every window holds a small light.”", why:"The line doesn’t end with the radif."},
       {t:"“the city counts its coins again at night.”", ok:true, why:"*Again* has the *-ain* rhyme, and the radif *at night* follows it."},
       {t:"“at night, the city counts its coins.”", why:"The radif is at the start here, but it must come at the end of the line."},
@@ -1093,7 +1093,7 @@ ICA.addUnit({
       {t:"The poem is about a party that ends late", why:"The poem doesn’t have any words that suggest a party."}]},
     {id:"w1u14-q32", lesson:"w1u14-l5", level:1, q:"Which word often marks a turn in a poem?", options:[
       {t:"*and*", why:"*And* usually adds something, so it rarely marks a turn."},
-      {t:"*but*", ok:true, why:"*But* (or *yet*) often shows that a poem changes direction, as in Crane’s *But I like it*."},
+      {t:"*but*", ok:true, why:"*But* (or *yet*) often shows that a poem changes direction, as when Stephen Crane writes *But I like it*."},
       {t:"*the*", why:"*The* is an article, and it doesn’t show a change."},
       {t:"*very*", why:"*Very* makes the next word stronger, but it doesn’t show a change of direction."}]},
     {id:"w1u14-q33", lesson:"w1u14-l5", level:3, q:"Mei writes: “The poem is about sadness.” Her teacher asks her to make it stronger. What should she add?", options:[
@@ -1106,9 +1106,9 @@ ICA.addUnit({
       {t:"“Stop 14, 7:40 a.m.”", ok:true, why:"The title gives a place and a time, so the reader pictures one real bench at one moment."},
       {t:"“A Poem”", why:"Readers can already see that it’s a poem, so the title adds nothing."},
       {t:"“Untitled Bench Poem About a Bench”", why:"The title says the subject twice and adds nothing new."}]},
-    {id:"w1u14-q35", lesson:"w1u14-l5", level:2, q:"Tomás revises a poem. Which change follows this unit’s revision checklist?", options:[
+    {id:"w1u14-q35", lesson:"w1u14-l5", level:2, q:"Tomás revises a poem. Which change makes it stronger?", options:[
       {t:"Changing *the light was beautiful* to *light on wet tiles*", ok:true, why:"*Beautiful* is an abstract judgment. With the wet tiles, readers get an image."},
-      {t:"Adding a final line that explains what the poem means", why:"The checklist says the opposite: cut lines that explain the poem."},
+      {t:"Adding a final line that explains what the poem means", why:"It’s usually better to cut lines that explain the poem."},
       {t:"Ending more lines on *the* and *of*", why:"*The* and *of* are weak words, so the line breaks would be wasted."},
       {t:"Changing the word order so that the lines rhyme at the end", why:"If Tomás twists the word order for a rhyme, the rhyme sounds forced."}]}
   ]

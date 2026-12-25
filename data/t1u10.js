@@ -336,7 +336,7 @@ ICA.addUnit({
      "id": "t1u10-l1-x10",
      "after": 2,
      "type": "mcq",
-     "q": "Kenji will explain a new expense form to 12 managers who already use the old one every week. Which note on his audience card helps him plan most?",
+     "q": "Kenji will explain a new expense form to 12 managers who already use the old one every week. Which note about these managers helps him plan most?",
      "options": [
       {
        "t": "“They know the old form well. They care about saving time.”",
@@ -704,7 +704,7 @@ ICA.addUnit({
     {
      "id": "t1u10-l1-x4",
      "type": "number",
-     "q": "Tomás has a 15-minute slot and must leave 4 minutes for questions. Using the textbook’s rough guide of about one minute per slide, how many slides should he plan, at most?",
+     "q": "Tomás has a 15-minute slot and must leave 4 minutes for questions. Using a rough guide of about one minute per slide, how many slides should he plan, at most?",
      "answer": 11,
      "tol": 0,
      "unit": "slides",
@@ -720,7 +720,7 @@ ICA.addUnit({
       },
       {
        "v": 44,
-       "why": "You calculated with 15 seconds per slide. The textbook says that only for slides with nothing but a picture. For normal slides, plan about a minute each."
+       "why": "You calculated with 15 seconds per slide. That short time is a guide only for slides with nothing but a picture. For normal slides, plan about a minute each."
       }
      ],
      "after": 4
@@ -2009,7 +2009,7 @@ ICA.addUnit({
      "id": "t1u10-l3-x9",
      "after": 0,
      "type": "mcq",
-     "q": "Ana’s slide says “Our new opening hours: 8:00 to 18:00”. Which picture does a job on it?",
+     "q": "Ana’s slide says “Our new opening hours: 8:00 to 18:00”. Which picture would really help the audience, and not just decorate the slide?",
      "options": [
       {
        "t": "A clock-face sign showing the new hours, as it will hang on the door",
@@ -3024,7 +3024,7 @@ ICA.addUnit({
       {
        "t": "Testing the room or the meeting software beforehand",
        "b": 0,
-       "why": "If you’ve tested everything, there’s less that can surprise you. The textbook also says that you should practice in the same room if you can."
+       "why": "If you’ve tested everything, there’s less that can surprise you. It also helps to practice in the same room if you can."
       }
      ],
      "after": 3
@@ -5719,7 +5719,7 @@ ICA.addUnit({
    "id": "t1u10-q03",
    "lesson": "t1u10-l1",
    "level": 1,
-   "q": "According to the textbook, how should a presentation’s purpose be defined?",
+   "q": "What is a good way to define a presentation’s purpose?",
    "options": [
     {
      "t": "As the action you want the audience to take",
@@ -6486,7 +6486,7 @@ ICA.addUnit({
     },
     {
      "t": "Tell herself to calm down until her heart slows",
-     "why": "It’s hard to force yourself to be calm when you’re nervous. In the study, people did better when they called the feeling excitement than when they told themselves to calm down."
+     "why": "It’s hard to force yourself to be calm when you’re nervous. In one study, people did better when they called the feeling excitement than when they told themselves to calm down."
     }
    ]
   },
@@ -7099,7 +7099,7 @@ ICA.addUnit({
     {
      "t": "Photo: “Night market” by A. Mensah, Wikimedia Commons, CC BY 4.0",
      "ok": true,
-     "why": "This credit has the title, author, source and license, so all four parts of TASL are there."
+     "why": "This credit has all four things a good credit needs: the title, author, source and license."
     },
     {
      "t": "Photo from Google",

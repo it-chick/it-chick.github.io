@@ -13,11 +13,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
-<script src="../shared/engine.js?v=h5897aec318"></script>
+<script src="../shared/engine.js?v=h13639e62cb"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
-<script src="../shared/catalog.js?v=hd8c84111b0"></script>
+<script src="../shared/catalog.js?v=h4c897be435"></script>
 <script src="../shared/datalab.js?v=h4146a8e50b"></script>
-<script src="../data/lab-data.js?v=h49ed82d024"></script>
+<script src="../data/lab-data.js?v=he8235c8f02"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -178,7 +178,7 @@ async function check(){
   var st = store(); st[ch.id] = st[ch.id] || {}; st[ch.id].tries = (st[ch.id].tries || 0) + 1; st[ch.id].code = code;
   if (ok && !st[ch.id].done) st[ch.id].done = Date.now();
   ICA.save();
-  var h = '<div class="fb '+(ok ? "ok" : "bad")+'"><b class="h">'+(ok ? "✓ "+["That’s it!","Nicely done.","Spot on.","Yes!"][ch.i % 4] : res.error ? "It didn’t run" : "Not quite yet")+'</b>'+errHtml(res.error)+
+  var h = '<div class="fb '+(ok ? "ok" : "bad")+'"><b class="h">'+(ok ? "✓ "+["That’s it!","Nicely done.","Exactly right.","Yes!"][ch.i % 4] : res.error ? "It didn’t run" : "Not quite yet")+'</b>'+errHtml(res.error)+
     '<ul>'+res.results.map(function(r){ return '<li><span aria-hidden="true">'+(r.ok ? "✅" : "⬜")+'</span><span>'+esc(r.t)+(r.ok ? "" : '<span class="sr-only"> (not yet)</span>')+'</span>'+(r.ok ? "" : '<span class="why muted">'+esc(r.msg)+'</span>')+'</li>'; }).join("")+'</ul>'+
     (res.warnText ? res.warnText.map(function(w){ return '<p class="note">Warning: '+esc(w)+'</p>'; }).join("") : "")+
     (ok ? '<p>'+md(ch.explain || "")+'</p>' : '')+'</div>';
@@ -201,7 +201,7 @@ document.addEventListener("click", function(e){
   if (e.target.id === "check"){ check(); return; }
   if (e.target.id === "reset"){ var ed = document.getElementById("ed"); ed.value = cur.start || ""; ed.dispatchEvent(new Event("input")); document.getElementById("fb").innerHTML = ""; return; }
   if (e.target.id === "hint"){ var hs = cur.hints || [], i = Math.min(hintN, hs.length - 1); hintN++; document.getElementById("fb").innerHTML = '<div class="fb"><b class="h">Hint '+(i+1)+' of '+hs.length+'</b><p>'+md(hs[i] || "")+'</p></div>'; return; }
-  if (e.target.id === "show"){ document.getElementById("fb").innerHTML = '<div class="fb"><b class="h">One answer</b><figure class="codeblk"><figcaption><span>'+(cur.kind === "sql" ? "SQL" : "R")+'</span></figcaption><pre><code>'+esc(cur.solution || "")+'</code></pre></figure><p>'+md(cur.explain || "")+'</p><p class="small muted">Try typing it in yourself and pressing Check: typing it once helps it stick.</p></div>'; }
+  if (e.target.id === "show"){ document.getElementById("fb").innerHTML = '<div class="fb"><b class="h">One answer</b><figure class="codeblk"><figcaption><span>'+(cur.kind === "sql" ? "SQL" : "R")+'</span></figcaption><pre><code>'+esc(cur.solution || "")+'</code></pre></figure><p>'+md(cur.explain || "")+'</p><p class="small muted">Try typing it in yourself and pressing Check: typing it once helps you remember it.</p></div>'; }
 });
 function route(){ var id = location.hash.slice(1); if (id && BY[id]) challenge(id); else { cur = null; home(); } }
 window.addEventListener("hashchange", route);

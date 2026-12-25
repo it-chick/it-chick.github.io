@@ -109,7 +109,7 @@ function startTap(box){
       if (g.pass && Math.abs(g.delay - (st.tapDelay || 0)) > 0.015){ st.tapDelay = Math.round(g.delay * 1000) / 1000; ICA.save(true); }
       want.forEach(function(n, i){ glow(el, n.c, g.marks[i] === "ok" ? "t-ok" : g.marks[i] === "miss" ? "t-miss" : "t-off"); });
       var tips = []; g.marks.forEach(function(m, i){ if (m !== "ok" && tips.length < 3) tips.push("note " + (i + 1) + (m === "miss" ? " is missing" : " was a little " + m)); });
-      sayer.innerHTML = "<b>" + (g.pass ? (g.ok === want.length ? "Perfect!" : "You’ve got the rhythm!") : "Good try.") + "</b> " + g.ok + " of " + want.length + " right on time." + (tips.length ? " " + tips.join(", ").replace(/^n/, "N") + "." : "") + (g.extra ? " " + g.extra + " extra tap" + (g.extra > 1 ? "s" : "") + "." : "") + (g.pass ? "" : " Listen once more, and count out loud.") + (g.delay > 0.05 && g.pass ? ' <span class="small muted">(Your device plays sound a little late. I’ve allowed for that.)</span>' : "");
+      sayer.innerHTML = "<b>" + (g.pass ? (g.ok === want.length ? "Perfect!" : "You’ve got the rhythm!") : "Good try.") + "</b> " + g.ok + " of " + want.length + " right on time." + (tips.length ? " " + tips.join(", ").replace(/^n/, "N") + "." : "") + (g.extra ? " " + g.extra + " extra tap" + (g.extra > 1 ? "s" : "") + "." : "") + (g.pass ? "" : " Listen once more, and count out loud.") + (g.delay > 0.05 && g.pass ? ' <span class="small muted">(Your device plays sound a little late. I’ve taken that into account.)</span>' : "");
       if (box._done) box._done(g); }, (0.25 + (beats + 0.4) * beat) * 1000));
   });
 }

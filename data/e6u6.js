@@ -319,7 +319,7 @@ ICA.addUnit({
       ["Achebe said that English could carry African experience if it were altered to suit its new surroundings.","This sentence gives the main idea of Achebe’s essay in other words."],
       ["Achebe wrote his novels in Igbo.","Achebe wrote his novels in English, for example *Things Fall Apart*."]
     ]),
-    {id:"e6u6-l3-x2", type:"sort", q:"Which position is each statement closest to?", buckets:["Achebe (1965)","Ngũgĩ (1986)"], items:[
+    {id:"e6u6-l3-x2", type:"sort", q:"Which writer’s position on English is each statement closest to?", buckets:["Achebe (1965)","Ngũgĩ (1986)"], items:[
       {t:"English can carry African experience if it is changed to suit its new surroundings.", b:0, why:"This is the main point of Achebe’s essay: English can be changed to suit African experience."},
       {t:"African literature should be written in African languages.", b:1, why:"This is Ngũgĩ’s main point in *Decolonising the Mind*."},
       {t:"A writer can use Igbo proverbs and speech patterns inside English sentences.", b:0, why:"Achebe’s novels use English in this way, with Igbo proverbs and speech patterns."},
@@ -442,7 +442,7 @@ ICA.addUnit({
       ["It is the official language of Jamaica.","The official language of Jamaica is English."],
       ["It is spoken by nobody under 60.","Research doesn’t support this. Many Jamaicans of all ages use Jamaican Creole."]
     ]),
-    {id:"e6u6-l4-x2", type:"sort", q:"What does the small word in each example do?", buckets:["Marks an action in progress","Links two things (identity)","Says where something is","Marks a negative past"], items:[
+    {id:"e6u6-l4-x2", type:"sort", q:"What does the small word do in each Jamaican Creole example?", buckets:["Marks an action in progress","Links two things (identity)","Says where something is","Marks a negative past"], items:[
       {t:"*a* in *Mi a ron*", b:0, why:"*A* comes before the verb *ron*, so it marks an action in progress."},
       {t:"*a* in *Dat a fi mi buk*", b:1, why:"*A* comes before a noun phrase, *fi mi buk*, so it links two things."},
       {t:"*de* in *Mi de ya*", b:2, why:"In *Mi de ya*, *de* says where the speaker is."},
@@ -550,27 +550,27 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    M("e6u6-l5-x1","Which of these is the most careful claim about a recording from Kingston?",2,[
+    M("e6u6-l5-x1","You hear a speaker from Kingston read a paragraph in English. Which of these is the most careful claim?",2,[
       ["“Jamaicans all drop their *r*.”","“All” goes too far. Descriptions say that the *r* after a vowel varies in Jamaican English, and one speaker can’t show a rule."],
-      ["“The Kingston speaker has the best accent in the unit.”","This claim ranks accents, and no accent is “the best.”"],
+      ["“The Kingston speaker has the best accent of all.”","This claim ranks accents, and no accent is “the best.”"],
       ["“I will note whether this speaker has the *r*. One speaker is one person.”","Descriptions say that the *r* varies in Jamaican English, so the listener checks for it and adds a limit. The claim is true whatever the speaker does."],
       ["“The Kingston speaker uses Jamaican Creole in the recording of the paragraph.”","The speaker reads a paragraph in English, so the recording can’t show the creole."]
     ]),
     {id:"e6u6-l5-x2", type:"sort", q:"Sort each place by what descriptions say about the *r* after a vowel.", buckets:["Described as rhotic","Described as non-rhotic"], items:[
       {t:"Barbados", b:0, why:"Descriptions of Barbadian English say that it is rhotic."},
       {t:"Ghana", b:1, why:"Descriptions of Ghanaian English say that it is non-rhotic."},
-      {t:"New Zealand", b:1, why:"New Zealand English is typically non-rhotic (Unit 4)."},
-      {t:"Scotland", b:0, why:"Scottish English is described as rhotic, so speakers pronounce this *r* (Unit 3)."},
+      {t:"New Zealand", b:1, why:"New Zealand English is typically non-rhotic."},
+      {t:"Scotland", b:0, why:"Scottish English is described as rhotic, so speakers pronounce this *r*."},
       {t:"Nigeria", b:1, why:"Summaries of Nigerian English describe it as non-rhotic."},
-      {t:"Canada", b:0, why:"English in Canada is typically rhotic (Unit 4)."},
+      {t:"Canada", b:0, why:"English in Canada is typically rhotic."},
       {t:"Kenya", b:1, why:"A summary of Kenyan English describes it as non-rhotic."},
-      {t:"Australia", b:1, why:"Australian English is typically non-rhotic (Unit 4)."}
+      {t:"Australia", b:1, why:"Australian English is typically non-rhotic."}
     ]},
-    {id:"e6u6-l5-x3", type:"order", q:"Put the steps of a listening plan in the best order.", items:[
+    {id:"e6u6-l5-x3", type:"order", q:"You want to study a recording in an English accent that’s new to you. Put the steps of a listening plan in the best order.", items:[
       {t:"Listen once for the message and to get used to the voice", why:"First listen to the whole recording. You can look at the details later."},
       {t:"Listen again for words that may be new", why:"A new word such as *matatu* can stop you from understanding the rest, so look for these words early."},
       {t:"Listen a third time for one feature, such as the *r* or one vowel", why:"It’s easier to listen for one feature at a time than for everything at once."},
-      {t:"Write one careful claim with three parts", why:"You need the evidence first, so write your claim at the end."}
+      {t:"Write one careful claim about what you heard", why:"You need the evidence first, so write your claim at the end."}
     ]},
     {id:"e6u6-l5-x4", type:"match", q:"Match each feature to the words in the paragraph where you can listen for it.", pairs:[
       ["The *r* after a vowel","*store*, *her*, *brother*","In each of these words, there’s an *r* after a vowel."],
@@ -876,7 +876,7 @@ ICA.addUnit({
      ["“That one tag is a recorded feature of Nigerian English.”","Researchers record that speakers use one tag for many kinds of sentences. If Mei isn’t sure what Obinna means, she can also ask."],
      ["“Please say it in standard English.”","Obinna’s tag is a feature of a variety, and this reply treats it as a problem."],
      ["“Nigerian English has no grammar.”","Every variety has grammar, and Nigerian English does too."]]),
-   Q("e6u6-q08","e6u6-l1",3,"A manager says, “A feature of Nigerian English is in eWAVE, so no exam can mark it down.” What is wrong?",3,[
+   Q("e6u6-q08","e6u6-l1",3,"A manager says, “A feature of Nigerian English is in eWAVE, a database of grammar features, so no exam can mark it down.” What is wrong?",3,[
      ["Nothing is wrong.","The manager mixes up two claims. A feature can be documented and still not be accepted everywhere."],
      ["eWAVE does not record any grammar features of Nigerian English at all.","eWAVE records many grammar features of Nigerian English."],
      ["Features never occur in exams.","People can use features in many settings, and an exam is one of them."],
@@ -884,7 +884,7 @@ ICA.addUnit({
    Q("e6u6-q09","e6u6-l1",1,"What is Krio?",2,[
      ["A dialect of Ghanaian English","People speak Krio in Sierra Leone, not in Ghana."],
      ["A word for a traffic jam","Krio isn’t a word for traffic. It’s the name of a language."],
-     ["An English-based creole that many people in Sierra Leone use between ethnic groups","You’ll study Krio in full in Unit 7."],
+     ["An English-based creole that many people in Sierra Leone use between ethnic groups","Krio has its own grammar, and it lets people from different language groups talk to each other."],
      ["A school subject only","Krio isn’t only for school. Many people speak it in daily life."]]),
    /* ---- Lesson 2 ---- */
    Q("e6u6-q10","e6u6-l2",1,"What is a *matatu*?",1,[
@@ -922,7 +922,7 @@ ICA.addUnit({
      ["“Yes. She does not know any of them well enough to keep them apart.”","The opposite is true. You need to know several systems well before you can switch between them."],
      ["“Sheng is a mistake in Kiswahili.”","Sheng isn’t a mistake. Researchers study it as a variety with its own words."],
      ["“She should pick one language.”","The young woman doesn’t have to give up any of her languages."]]),
-   Q("e6u6-q17","e6u6-l2",3,"A website says, “Kiswahili was brought to East Africa by the British.” What does this lesson say?",1,[
+   Q("e6u6-q17","e6u6-l2",3,"A website says, “Kiswahili was brought to East Africa by the British.” Which reply is correct?",1,[
      ["The website is right.","Kiswahili is much older than British rule, so the website is wrong."],
      ["Kiswahili was a trade language long before colonial rule.","Traders on the coast used Kiswahili. British rule brought English to East Africa, but not Kiswahili."],
      ["Kiswahili came from Zimbabwe.","Zimbabwe’s largest languages are Shona and Ndebele, so Kiswahili doesn’t come from there."],
@@ -968,7 +968,7 @@ ICA.addUnit({
      ["Teach in languages that students and teachers understand best.","The report also says that adding a few more languages of teaching could bring large gains."],
      ["Children should not learn a second language.","The report supports adding some languages, so it isn’t against learning more than one."],
      ["Language policy has no effect on learning.","The report says that language policy does affect learning."]]),
-   Q("e6u6-q26","e6u6-l3",3,"In 2022, Nigeria adopted a policy of local languages for the first six years of primary school. What happened next, according to the lesson?",3,[
+   Q("e6u6-q26","e6u6-l3",3,"In 2022, Nigeria adopted a policy of local languages for the first six years of primary school. What happened next?",3,[
      ["It was in place in every school by the next year, with no further work needed.","There was a lot of work to do, because the policy called for new materials and teacher training. It was later cancelled."],
      ["It was extended to the universities.","The policy was only about the first six years of primary school."],
      ["It is still in force, and nobody has debated it.","The policy isn’t in force anymore. It was cancelled in 2025, and people debated that decision."],
@@ -1004,7 +1004,7 @@ ICA.addUnit({
      ["A list of official languages","DeCamp didn’t make a list of languages. He described a range of speech."],
      ["A range of speech between creole and standard, with no sharp border","DeCamp’s range is called a post-creole continuum."],
      ["A school policy","DeCamp described how people speak, not what schools should do."]]),
-   Q("e6u6-q33","e6u6-l4",2,"Which label names the end of the continuum closest to standard English?",0,[
+   Q("e6u6-q33","e6u6-l4",2,"On the range (the “continuum”) from creole to standard English, which label names the end closest to standard English?",0,[
      ["Acrolect","The other end of the continuum is called the *basilect*."],
      ["Basilect","The basilect is the end that’s furthest from standard English."],
      ["Mesolect","The mesolect is the wide middle of the continuum."],
@@ -1019,18 +1019,18 @@ ICA.addUnit({
      ["June 1948","The ship had 1,027 passengers, and most of them came from the Caribbean."],
      ["1807","The *Empire Windrush* didn’t arrive in 1807. Its voyage was much later."],
      ["2018","In 2018, the Windrush scandal became public. The ship had arrived many years before."]]),
-   Q("e6u6-q36","e6u6-l4",3,"A website calls MLE “fake Jamaican”. What do researchers say?",2,[
+   Q("e6u6-q36","e6u6-l4",3,"A website calls Multicultural London English (MLE) “fake Jamaican”. What do researchers say?",2,[
      ["The website is right.","The website is wrong, and researchers don’t use this nickname."],
      ["MLE comes only from Jamaica, and its speakers are all of Jamaican descent.","MLE has other sources too, not only Jamaica."],
      ["MLE has many sources, from the Caribbean, South Asia, Africa and London.","The people who speak MLE come from many different backgrounds."],
      ["MLE does not exist.","MLE does exist, and researchers have described it."]]),
    /* ---- Lesson 5 ---- */
-   Q("e6u6-q37","e6u6-l5",1,"What can the “Please call Stella” paragraph show?",0,[
+   Q("e6u6-q37","e6u6-l5",1,"In an accent archive, each speaker reads the same “Please call Stella” paragraph. What can these readings show?",0,[
      ["Pronunciation only","Every speaker reads the same words, so you can’t learn anything about their own grammar or vocabulary."],
      ["Grammar and code-switching","The speakers read a fixed text, so you can’t hear their own grammar or code-switching."],
      ["Which creole a speaker uses","The speakers read in English, so the paragraph can’t show which creole they use."],
      ["The speaker’s ethnicity","The archive doesn’t tell you a speaker’s ethnicity, and you can’t hear it in the paragraph."]]),
-   Q("e6u6-q38","e6u6-l5",1,"Which word in the paragraph is a good place to listen for the *r* after a vowel?",2,[
+   Q("e6u6-q38","e6u6-l5",1,"Which of these words is a good place to listen for the *r* after a vowel?",2,[
      ["*Wednesday*","*Wednesday* has no *r* after a vowel."],
      ["*snake*","*Snake* has no *r* at all."],
      ["*store*","You can also listen for this *r* in *her* and *brother*."],
@@ -1040,7 +1040,7 @@ ICA.addUnit({
      ["What the speaker does, what is typical, and a limit","The limit reminds you that one speaker is one person, so you don’t claim more than the evidence shows."],
      ["A guess about the speaker’s ethnicity and first language","The archive doesn’t give the speaker’s ethnicity, and a guess doesn’t belong in a careful claim."],
      ["A joke, a name and a place","A joke, a name and a place don’t make a careful claim."]]),
-   Q("e6u6-q40","e6u6-l5",2,"The archive says that the Harare speaker has lived in the US for nine years. Why does this matter for a listener?",3,[
+   Q("e6u6-q40","e6u6-l5",2,"An accent archive says that a woman from Harare has lived in the US for nine years. Why does this matter for a listener?",3,[
      ["It shows that the speaker has no accent.","Every speaker has an accent, and living in the US doesn’t change that."],
      ["It shows that the speaker is not from Zimbabwe.","The speaker is from Harare, so she is from Zimbabwe."],
      ["It shows that the speaker uses Creole.","The speaker reads a paragraph in English, so the clip can’t show this."],
@@ -1050,10 +1050,10 @@ ICA.addUnit({
      ["The speaker is not from Ghana.","One feature can’t tell you where a speaker comes from."],
      ["The descriptions are wrong.","Descriptions give tendencies, and one speaker can’t show that they’re wrong."],
      ["The speaker made a mistake.","Pronouncing the *r* isn’t a mistake."]]),
-   Q("e6u6-q42","e6u6-l5",3,"A listener says, “The Guyana speaker reads in English, so she cannot speak Hindi.” What is wrong?",2,[
-     ["Nothing is wrong.","The archive says that the speaker also uses Hindi, so the listener is wrong."],
+   Q("e6u6-q42","e6u6-l5",3,"A listener hears a woman from Guyana read a paragraph in English and says, “She reads in English, so she cannot speak Hindi.” What is wrong?",2,[
+     ["Nothing is wrong.","The listener is wrong, because people often speak more than the language they are reading."],
      ["She does not read in English.","The speaker does read the paragraph in English."],
-     ["A reading in English cannot show which other languages a person uses.","You can find the speaker’s languages in the archive, but you can’t hear them in the clip."],
+     ["A reading in English cannot show which other languages a person uses.","The clip has only an English text, so you can’t hear in it which other languages she speaks."],
      ["Hindi is a form of English.","Hindi isn’t a form of English. It’s a different language."]]),
    Q("e6u6-q43","e6u6-l5",3,"Yuki finds a Nairobi clip hard to follow and says, “Kenyan English is too hard to understand.” What is the best reply?",1,[
      ["“You are right. It is hard for everyone.”","Some listeners will find the clip easy. It depends on their experience."],

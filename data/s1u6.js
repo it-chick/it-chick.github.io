@@ -638,7 +638,7 @@ ICA.addUnit({
      "id": "s1u6-l1-x4",
      "after": 3,
      "type": "order",
-     "q": "Put the four rounds of listening in the order that the lesson suggests.",
+     "q": "You listen to a short clip in a new language four times. Put the rounds in a sensible order.",
      "items": [
       {
        "t": "Listen for the main idea, without the text",
@@ -704,8 +704,8 @@ ICA.addUnit({
      "id": "s1u6-l1-x6",
      "after": 7,
      "type": "spot",
-     "q": "Read this study plan. Tap the parts that **the lesson would change**.",
-     "ask": "the lesson would change",
+     "q": "Read this plan for learning a language. Tap the parts that you should **change**.",
+     "ask": "should change",
      "parts": [
       {
        "t": "I’ll learn phrases for my weekly call with my aunt.",
@@ -1114,10 +1114,10 @@ ICA.addUnit({
      "id": "s1u6-l2-x4",
      "after": 4,
      "type": "sort",
-     "q": "Is each problem like the rice (more of one, **more** of the other) or like the fence (more of one, **less** of the other)?",
+     "q": "In each case, when the first thing goes up, does the second go **up** too, or **down**?",
      "buckets": [
-      "Like the rice",
-      "Like the fence"
+      "Goes up too",
+      "Goes down"
      ],
      "items": [
       {
@@ -1165,7 +1165,7 @@ ICA.addUnit({
       {
        "v": 10.67,
        "tol": 0.05,
-       "why": "You used the rice method: 8 ÷ 3 × 4. But four machines can’t need more time than three."
+       "why": "You let the time grow with the number of machines: 8 ÷ 3 × 4. But four machines can’t need more time than three."
       },
       {
        "v": 24,
@@ -1475,7 +1475,7 @@ ICA.addUnit({
      "id": "s1u6-l3-x2",
      "after": 2,
      "type": "match",
-     "q": "Match each pair of boxes with the best words for the arrow.",
+     "q": "These pairs are from concept maps. Match each pair with the best words for the arrow.",
      "pairs": [
       [
        "seed → plant",
@@ -1531,7 +1531,7 @@ ICA.addUnit({
      "id": "s1u6-l3-x4",
      "after": 3,
      "type": "mcq",
-     "q": "What did the 2011 study by Karpicke and Blunt show?",
+     "q": "In 2011, Karpicke and Blunt compared ways to study science texts. What did they find?",
      "options": [
       {
        "t": "Concept maps never help anybody to learn",
@@ -1556,9 +1556,9 @@ ICA.addUnit({
      "id": "s1u6-l3-x5",
      "after": 4,
      "type": "sort",
-     "q": "You’re learning about the history of a port city. Which notes are **pegs** for your first map, and which are **details** for later?",
+     "q": "You’re learning the history of a port city. Which notes belong on your first, simple map, and which are **details** for later?",
      "buckets": [
-      "Pegs for the first map",
+      "For the first map",
       "Details for later"
      ],
      "items": [
@@ -1598,7 +1598,7 @@ ICA.addUnit({
      "id": "s1u6-l3-x6",
      "after": 6,
      "type": "spot",
-     "q": "Read these notes for a map about bread. Tap the arrows that **don’t say how the two things are connected**.",
+     "q": "These are arrows from a concept map about bread. Tap the ones that **don’t say how the two things are connected**.",
      "ask": "doesn’t say how the two things are connected",
      "parts": [
       {
@@ -2378,7 +2378,7 @@ ICA.addUnit({
      "id": "s1u6-l5-x2",
      "after": 2,
      "type": "order",
-     "q": "Put the loop in the order from the lesson.",
+     "q": "You learn a movement by watching an example and trying it. Put the steps in order.",
      "items": [
       {
        "t": "Watch for the whole movement",
@@ -2393,12 +2393,12 @@ ICA.addUnit({
        "why": "When you try it slowly, you find out where it’s hard."
       },
       {
-       "t": "Look at the model again, and find one difference",
-       "why": "You’ve tried it now, so you know what to look for in the model."
+       "t": "Look at the example again, and find one difference",
+       "why": "You’ve tried it now, so you know what to look for in the example."
       },
       {
        "t": "Change that one thing, and try again",
-       "why": "After this change, the loop starts again, and you can ask a better question."
+       "why": "After this change, you go around again, and you can ask a better question."
       }
      ]
     },
@@ -2431,7 +2431,7 @@ ICA.addUnit({
      "id": "s1u6-l5-x4",
      "after": 4,
      "type": "match",
-     "q": "Match each learner with the most useful “mirror”.",
+     "q": "Match each learner with the most useful way to check themselves.",
      "pairs": [
       [
        "Someone who hurries when they play the drum",
@@ -2501,8 +2501,8 @@ ICA.addUnit({
      "id": "s1u6-l5-x6",
      "after": 5,
      "type": "spot",
-     "q": "Read this practice plan for the guitar. Tap the parts that **the lesson would change**.",
-     "ask": "the lesson would change",
+     "q": "Read this practice plan for the guitar. Tap the parts that you should **change**.",
+     "ask": "should change",
      "parts": [
       {
        "t": "I’ll begin with the change from the second to the third chord.",
@@ -2864,7 +2864,7 @@ ICA.addUnit({
      "id": "s1u6-l6-x1",
      "after": 0,
      "type": "match",
-     "q": "A mixed question, from the whole unit. Match each learner’s sentence with the method that they’re using.",
+     "q": "Match each learner’s sentence with the method that they’re using.",
      "pairs": [
       [
        "“I’ve covered the last two steps.”",
@@ -2892,7 +2892,7 @@ ICA.addUnit({
      "id": "s1u6-l6-x2",
      "after": 1,
      "type": "order",
-     "q": "Put the three questions, and what follows, in order.",
+     "q": "You’re choosing how to learn something. Put these questions in a sensible order.",
      "items": [
       {
        "t": "What do I want to be able to do?",
@@ -3428,7 +3428,7 @@ ICA.addUnit({
    "id": "s1u6-q03",
    "lesson": "s1u6-l1",
    "level": 2,
-   "q": "Tomás listened to a clip twice, and then read along. What should he do next?",
+   "q": "Tomás is practicing listening. He heard a clip twice, and then read along. What should he do next?",
    "options": [
     {
      "t": "Choose a new and longer clip right away",
@@ -3553,7 +3553,7 @@ ICA.addUnit({
    "id": "s1u6-q08",
    "lesson": "s1u6-l2",
    "level": 1,
-   "q": "What does *fading* mean in this lesson?",
+   "q": "When you learn from solved examples, what does **fading** mean?",
    "options": [
     {
      "t": "The help gets smaller, step by step",
@@ -3753,7 +3753,7 @@ ICA.addUnit({
    "id": "s1u6-q16",
    "lesson": "s1u6-l3",
    "level": 2,
-   "q": "“Because the salt stays behind when seawater evaporates, rain isn’t salty.” Where does this fact belong on the water map?",
+   "q": "Where does this fact belong on a map of the water cycle: “Rain isn’t salty, because salt stays behind when seawater evaporates”?",
    "options": [
     {
      "t": "On the arrow from the clouds to the rain",
@@ -3803,15 +3803,15 @@ ICA.addUnit({
    "id": "s1u6-q18",
    "lesson": "s1u6-l3",
    "level": 3,
-   "q": "Two history books draw very different “maps” of the same event. What is the most sensible reaction?",
+   "q": "Two history books explain the same event very differently. What is the most sensible reaction?",
    "options": [
     {
      "t": "One of the authors must be lying",
      "why": "The two authors may have asked different questions, so neither has to be lying."
     },
     {
-     "t": "History is only opinion, so any map is as good as another",
-     "why": "You can check a map against the evidence, and some maps fit it better than others."
+     "t": "History is only opinion, so any explanation is as good as another",
+     "why": "You can check each explanation against the evidence, and some fit it better than others."
     },
     {
      "t": "Compare what each one starts from, and its evidence",
@@ -3878,7 +3878,7 @@ ICA.addUnit({
    "id": "s1u6-q21",
    "lesson": "s1u6-l4",
    "level": 2,
-   "q": "`cups = 2`, then `print(cups * 10)`. Which single change makes it show 50?",
+   "q": "A program says `cups = 2`, then `print(cups * 10)`. Which single change makes it show 50?",
    "options": [
     {
      "t": "Change `print` to `total`",
@@ -3978,7 +3978,7 @@ ICA.addUnit({
    "id": "s1u6-q25",
    "lesson": "s1u6-l5",
    "level": 1,
-   "q": "What does the lesson say about watching somebody do a movement?",
+   "q": "You want to learn a movement. How useful is it to watch somebody do it?",
    "options": [
     {
      "t": "Watching is enough if the video is good",
@@ -4003,7 +4003,7 @@ ICA.addUnit({
    "id": "s1u6-q26",
    "lesson": "s1u6-l5",
    "level": 1,
-   "q": "You watch a model for the second time. What should you do differently?",
+   "q": "You’re learning a movement, and you watch the example a second time. What should you do differently?",
    "options": [
     {
      "t": "Watch at double speed, since you know it",
@@ -4103,7 +4103,7 @@ ICA.addUnit({
    "id": "s1u6-q30",
    "lesson": "s1u6-l5",
    "level": 3,
-   "q": "A craft book shows a grip that hurts Lucía’s thumb. What fits the lesson best?",
+   "q": "A craft book shows a grip that hurts Lucía’s thumb. What should Lucía do?",
    "options": [
     {
      "t": "Keep to the book, because there is one correct grip",
@@ -4153,10 +4153,10 @@ ICA.addUnit({
    "id": "s1u6-q32",
    "lesson": "s1u6-l6",
    "level": 1,
-   "q": "Which two helpers suit nearly every goal?",
+   "q": "Which two study habits help with nearly every goal?",
    "options": [
     {
-     "t": "Recall, and spreading it out",
+     "t": "Recall, and spreading out your practice",
      "ok": true,
      "why": "Recall and spreading out your practice also have the strongest research behind them."
     },
@@ -4253,7 +4253,7 @@ ICA.addUnit({
    "id": "s1u6-q36",
    "lesson": "s1u6-l6",
    "level": 3,
-   "q": "A plan has seven methods for one small goal. What would you suggest?",
+   "q": "A study plan has seven methods for one small goal. What would you suggest?",
    "options": [
     {
      "t": "Add three more, to be on the safe side",

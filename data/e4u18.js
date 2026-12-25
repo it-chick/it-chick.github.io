@@ -90,13 +90,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u18-l1-x1", type:"order", q:"Put these steps in time order, earliest first.", items:[
+    {id:"e4u18-l1-x1", type:"order", q:"Put these steps in the history of the Sustainable Development Goals in time order, earliest first.", items:[
       {t:"The General Assembly adopts the Millennium Declaration", why:"This happened in September 2000. The MDGs were later drawn from the Millennium Declaration."},
       {t:"Rio+20 agrees to develop sustainable development goals", why:"The Rio+20 conference took place in June 2012."},
       {t:"General Assembly decision 67/555 sets the Open Working Group’s membership", why:"The decision came on January 22, 2013. It set up 30 seats, shared by 70 countries."},
       {t:"The Open Working Group adopts its proposal of 17 goals and 169 targets", why:"The group adopted its proposal by acclamation on July 19, 2014."},
       {t:"All UN members adopt the 2030 Agenda (resolution 70/1)", why:"The UN members adopted the Agenda on September 25, 2015."},
-      {t:"The General Assembly adopts the global indicator framework", why:"The framework came last, on July 6, 2017 (resolution 71/313). You’ll read about it in Lesson 2."}
+      {t:"The General Assembly adopts the global indicator framework", why:"The framework came last, on July 6, 2017 (resolution 71/313)."}
     ]},
     {id:"e4u18-l1-x2", type:"sort", q:"Does each feature describe the **MDGs**, the **SDGs**, or **both**?", buckets:["MDGs","SDGs","Both"], items:[
       {t:"Drafted mainly by officials of the UN, the World Bank, the IMF and the OECD", b:0, why:"A small group of officials drew up the MDGs from the Millennium Declaration."},
@@ -106,7 +106,7 @@ ICA.addUnit({
       {t:"Have numerical targets with a deadline", b:2, why:"Both sets have targets with a deadline: 2015 for most MDGs and 2030 for the SDGs."},
       {t:"Eight goals, mainly social", b:0, why:"There were eight MDGs. The SDGs have 17 goals and also cover economic, environmental and institutional issues."}
     ]},
-    {id:"e4u18-l1-x3", type:"mcq", q:"Why did the Open Working Group share most of its 30 seats among pairs and trios of countries?", options:[
+    {id:"e4u18-l1-x3", type:"mcq", q:"The Open Working Group drafted the SDGs. Why did it share most of its 30 seats among pairs and trios of countries?", options:[
       {t:"To keep the group small enough to negotiate while letting far more governments (70) take part as members", ok:true, why:"Countries shared seats within their regional groups, so 70 of them could take part. Other states and civil society could also attend the sessions."},
       {t:"Because the UN Charter limits working groups to 30 states", why:"The UN Charter has no rule like this. The size of the group was a political choice made at Rio+20."},
       {t:"Because only countries that had met the MDGs were allowed a seat of their own", why:"The seats were given out through the regional groups. A country’s MDG results didn’t matter for this."},
@@ -119,7 +119,7 @@ ICA.addUnit({
       ["The Economist (2015)","169 targets are too many to set priorities","The magazine made fun of the long list by calling it “The 169 commandments”."],
       ["Kamau, Chasek & O’Connor (2018)","An insider account of how the SDGs were negotiated","Their book is *Transforming Multilateral Diplomacy*. One of the authors co-chaired the negotiations, and the other two watched them closely."]
     ]},
-    {id:"e4u18-l1-x5", type:"mcq", q:"Use Nilsson, Griggs and Visbeck’s scale. How would you score this link? Irrigated farmland is expanded to end hunger (Goal 2). The basin’s groundwater is already falling (Goal 6, sustainable water use).", options:[
+    {id:"e4u18-l1-x5", type:"mcq", q:"Nilsson, Griggs and Visbeck score links between SDG targets from +3 to −3. Irrigated farmland is expanded to end hunger (Goal 2), but the basin’s groundwater is already falling (Goal 6, water). How would you score this link?", options:[
       {t:"Negative (constraining or worse): progress on one target makes the other harder", ok:true, why:"If you take more water from an aquifer that’s already falling, it gets harder to use water sustainably. The exact score depends on the context, and the scale is meant to show this."},
       {t:"+3, indivisible: one cannot happen without the other", why:"Hunger can also be reduced without using up groundwater, for example with better rain-fed yields, more efficient water use or imports."},
       {t:"0, consistent: there is no link", why:"The two targets are clearly linked, because irrigation uses water from the same basin."},
@@ -138,7 +138,7 @@ ICA.addUnit({
     ]},
     {id:"e4u18-l1-x7", type:"mcq", q:"Tomás argues in a seminar: “The SDGs failed because there are too many of them.” Which reply is the most precise?", options:[
       {t:"He must show that the number of targets, not other factors, slowed progress", ok:true, why:"Tomás mixes up a criticism of the list with a claim about results. To support his claim, he’d need evidence that the number of targets caused the slow progress, and not money, conflict or growth."},
-      {t:"He is wrong, because the SDGs are on track", why:"The UN’s own 2026 report says most targets are off track (Lesson 2). The open question is whether the number of goals is the reason."},
+      {t:"He is wrong, because the SDGs are on track", why:"The UN’s own 2026 report says most targets are off track. The open question is whether the number of goals is the reason."},
       {t:"He is right, because the MDGs had only eight goals and all of them were met", why:"Not all of the MDG targets were met, and people still debate how much the MDGs achieved."},
       {t:"The number of goals is irrelevant because the goals are integrated", why:"The links between the goals are a reason to have many of them, but it’s still fair to ask which ones should come first."}
     ]},
@@ -233,7 +233,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u18-l2-x1", type:"order", q:"Put the chain from household to headline in order.", items:[
+    {id:"e4u18-l2-x1", type:"order", q:"Put the steps behind a global SDG headline in order, from first to last.", items:[
       {t:"A household survey records income, food and water use", why:"Most social indicators start with a survey, a census or administrative records."},
       {t:"The national statistics office compiles and validates the data", why:"National statistics offices are the main producers of the data, so they work on the survey results next."},
       {t:"A custodian agency applies the agreed method and builds comparable series", why:"The custodian agency makes the national data comparable. For undernourishment, for example, this is FAO."},
@@ -258,7 +258,7 @@ ICA.addUnit({
       ["Voluntary local review","A city’s or region’s self-assessment of SDG progress, with no official status","Kitakyushu, Toyama, Shimokawa and New York City released the first ones in 2018."],
       ["Spillover","Effects of one country’s actions, such as consumption, on other countries’ ability to meet the goals","A country can affect others far away through what it buys, for example. The SDSN measures these effects separately."]
     ]},
-    {id:"e4u18-l2-x5", type:"sort", q:"Is each statement a **strength** that supporters claim for the VNR and HLPF system, or a **weakness** that critics point to?", buckets:["Strength claimed by supporters","Weakness raised by critics"], items:[
+    {id:"e4u18-l2-x5", type:"sort", q:"Countries report on the SDGs in voluntary national reviews (VNRs) at a UN forum, the HLPF. Is each statement a **strength** that supporters claim for this system, or a **weakness** that critics point to?", buckets:["Strength claimed by supporters","Weakness raised by critics"], items:[
       {t:"Preparing a review makes ministries and statisticians work together", b:0, why:"Studies often find that preparing the review already improves coordination between offices."},
       {t:"Governments choose what to report and what to leave out", b:1, why:"When governments report on themselves, they can pick the good news and leave out the rest."},
       {t:"Countries learn from each other’s policies in an open forum", b:0, why:"The forum was set up so that countries could learn from each other, and supporters say it does this."},
@@ -372,14 +372,14 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u18-l3-x1", type:"sort", q:"Which approach does each statement express best?", buckets:["WID","WAD","GAD"], items:[
+    {id:"e4u18-l3-x1", type:"sort", q:"Which approach to women and development does each statement express best?", buckets:["WID","WAD","GAD"], items:[
       {t:"Projects fail when they ignore women farmers; give women credit and training so development is more efficient", b:0, why:"WID wanted to bring women into existing development projects and often argued that this makes development more efficient."},
       {t:"Women have always been part of development, but as cheap labor in an unequal global economy", b:1, why:"WAD uses this Marxist-feminist argument: women were already included, but on unequal terms."},
       {t:"Look at power between women and men in households, markets and states, and change the institutions that reproduce it", b:2, why:"GAD looks at the relations between women and men, and at the institutions that keep them unequal."},
       {t:"Create a women’s unit in each donor agency to run income projects", b:0, why:"Special women’s units and income projects were typical WID measures in the 1970s."},
       {t:"Ask how a project changes who decides, not only who receives", b:2, why:"GAD asks about relations and decisions, so it matters who has a say in the project."}
     ]},
-    {id:"e4u18-l3-x2", type:"sort", q:"Practical or strategic gender need (Moser)?", buckets:["Practical gender need","Strategic gender need"], items:[
+    {id:"e4u18-l3-x2", type:"sort", q:"Is each a practical or a strategic gender need, in Caroline Moser’s sense?", buckets:["Practical gender need","Strategic gender need"], items:[
       {t:"A water pump closer to the village", b:0, why:"The pump makes a daily task easier, but it doesn’t change who fetches the water."},
       {t:"A law giving wives equal rights to inherit land", b:1, why:"The law changes who can own land, so it makes an unequal relationship more equal."},
       {t:"A child-care center at the market", b:0, why:"Child care helps women with the roles they already have, though it can also open up new options."},
@@ -687,7 +687,7 @@ ICA.addUnit({
       {t:"Monitor indicators and risks", why:"Monitoring goes on while the project is being carried out."},
       {t:"Evaluate, and feed lessons into the next project", why:"The evaluation comes at the end. It’s the step that people skip or ignore most often."}
     ]},
-    {id:"e4u18-l5-x2", type:"match", q:"A school-meals project. Match each logframe entry to its row or column.", pairs:[
+    {id:"e4u18-l5-x2", type:"match", q:"For a school-meals project, match each logframe entry to its row or column.", pairs:[
       ["Goal","Better learning outcomes in the region","The project only contributes to this long-term change. Other things affect learning in the region too."],
       ["Purpose","Children attend school regularly and eat a daily meal","The project itself is responsible for this change."],
       ["Output","Kitchens running in 60 schools","The project delivers the running kitchens."],
@@ -1457,7 +1457,7 @@ ICA.addUnit({
      {t:"GAD ignores women and studies only men", why:"GAD looks at women and men in relation to each other, and the position of women is still central."},
      {t:"WID was about men’s roles in development", why:"WID focused on women, as the name says."},
      {t:"GAD rejects all development projects as harmful", why:"GAD wants to change how projects are designed. It doesn’t want to end them all."}]},
-   {id:"e4u18-q21", lesson:"e4u18-l3", level:3, q:"A program reports that 10,000 women opened bank accounts and calls this “10,000 women empowered”. Using Kabeer, what is the main problem?", options:[
+   {id:"e4u18-q21", lesson:"e4u18-l3", level:3, q:"A program reports that 10,000 women opened bank accounts and calls this “10,000 women empowered”. In Naila Kabeer’s terms, what is the main problem?", options:[
      {t:"An account is a resource, not evidence of agency", ok:true, why:"The report doesn’t tell you who decides about the money (agency) or what the women achieved with it. An account can help, but having one isn’t empowerment yet."},
      {t:"Bank accounts cannot be resources", why:"Bank accounts are resources. The mistake is to treat them as the whole of empowerment."},
      {t:"Kabeer says only collective action counts as empowerment", why:"Kabeer includes both individual and collective agency."},
@@ -1508,7 +1508,7 @@ ICA.addUnit({
      {t:"De Waal says famines are caused by too little food production", why:"De Waal doesn’t go back to the idea that famines come from low supply."},
      {t:"De Waal denies that famines still occur", why:"De Waal writes about recent famines, so he doesn’t deny them."},
      {t:"De Waal agrees completely with Sen and adds nothing", why:"De Waal does add something new: he puts more weight on political causes."}]},
-   {id:"e4u18-q31", lesson:"e4u18-l4", level:3, q:"A minister says: “There can be no famine here; our granaries are full.” Using this lesson, what is the best reply?", options:[
+   {id:"e4u18-q31", lesson:"e4u18-l4", level:3, q:"A minister says: “There can be no famine here; our granaries are full.” What is the best reply?", options:[
      {t:"Full granaries do not guarantee access, so check incomes and prices too", ok:true, why:"If wages fall or prices rise, some groups can lose their entitlement to food even when there’s plenty. The classic case is Bengal in 1943."},
      {t:"The minister is right: famine can only follow a fall in total food supply", why:"Sen criticized this view, because it only looks at the total supply."},
      {t:"Granaries are irrelevant to food security", why:"It does matter whether there’s enough food, but that alone isn’t enough."},
@@ -1528,7 +1528,7 @@ ICA.addUnit({
      {t:"1948, in the Universal Declaration", why:"The Universal Declaration doesn’t mention water explicitly."},
      {t:"1992, in the Dublin Statement", why:"The Dublin Statement called water an economic good, not a human right."},
      {t:"2015, in the SDGs", why:"The SDGs do include water in Goal 6, but the right had already been recognized before that."}]},
-   {id:"e4u18-q35", lesson:"e4u18-l4", level:3, q:"An agency proposes to run its health and food programs in a war zone jointly with the government’s development ministry, under the nexus. A humanitarian NGO objects. What is its most likely concern?", options:[
+   {id:"e4u18-q35", lesson:"e4u18-l4", level:3, q:"An agency proposes to run its health and food programs in a war zone jointly with the government’s development ministry, under the humanitarian–development–peace nexus. A humanitarian NGO objects. What is its most likely concern?", options:[
      {t:"Working with one party could compromise its neutrality and access", ok:true, why:"If the NGO works closely with one side of the conflict, it may no longer be seen as neutral and independent. Then it could lose access to people on the other sides. This is the main worry about the nexus."},
      {t:"Development programs are always illegal in war under humanitarian law", why:"Development programs aren’t always illegal in a war. The NGO is worried about its principles and its access to people."},
      {t:"The nexus bans cooperation with governments", why:"The nexus encourages organizations to coordinate, also with governments."},
@@ -1579,7 +1579,7 @@ ICA.addUnit({
      {t:"More adjectives describing the program’s success", why:"Adjectives don’t make the evidence any stronger."},
      {t:"Removing the costs to keep it short", why:"Decision-makers need to know the costs."},
      {t:"Stating that the trial proves it works everywhere", why:"One trial can’t prove that a program works everywhere."}]},
-   {id:"e4u18-q45", lesson:"e4u18-l5", level:3, q:"Oluwaseun wants a seminar argument that links the four units of the sustainable development cluster. Which plan is strongest?", options:[
+   {id:"e4u18-q45", lesson:"e4u18-l5", level:3, q:"Oluwaseun wants a seminar argument that links four course units on sustainable development: its ideas, its finance, the climate and the SDGs. Which plan is strongest?", options:[
      {t:"One cross-cutting debate, evidence from two units, and honest limits", ok:true, why:"Oluwaseun could choose one debate, such as who decides and who pays, and use evidence from at least two units. The argument should also say what the evidence can’t show."},
      {t:"Summarize each unit in turn", why:"A summary only repeats the content. Oluwaseun needs an argument."},
      {t:"Argue that the SDGs solve every problem raised in the other three units", why:"There’s no evidence for such a big claim."},

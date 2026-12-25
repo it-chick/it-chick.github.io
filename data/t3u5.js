@@ -109,7 +109,7 @@ ICA.addUnit({
     {id:"t3u5-l1-x9", after:2, type:"number", q:"The clinic waits are in A2:A16: 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41. A cell has the formula `=COUNTIFS($A$2:$A$16,\">=\"&C3,$A$2:$A$16,\"<\"&D3)`, with 15 in C3 and 25 in D3. What number does it show?", answer:3, tol:0, unit:"waits", hint2:"Count the waits that are at least 15 and less than 25.", why:"The tests become `>=15` and `<25`. Three waits are at least 15 but less than 25 minutes: 15, 18 and 22.", wrongs:[
       {v:2, tol:0, why:"You left out the 15. `>=` means “at least”, so a wait of 15 minutes counts too."},
       {v:4, tol:0, why:"You may have counted the 14 or the 41. Only 15, 18 and 22 are at least 15 and under 25."},
-      {v:7, tol:0, why:"You’d get 7 for the bin from 10 to under 20, as in Your turn 3. The bin here is 15 to under 25."}
+      {v:7, tol:0, why:"7 would be the count for the bin from 10 to under 20. The bin here is 15 to under 25."}
     ]},
     {id:"t3u5-l1-x1", after:4, type:"number", q:"Look at the museum frequency table: 16 visitors under 10 minutes, 27 from 10 to under 20, 11 from 20 to under 30, then 3, 1, 1, 1. How many of the 60 visitors stayed **less than 20 minutes**?", answer:43, tol:0, unit:"visitors", why:"Add the two bins below 20 minutes: 16 (0 to under 10) + 27 (10 to under 20) = 43. You’d also find 43 as the running total at the end of the second row. 43 ÷ 60 ≈ 72% of visitors.", wrongs:[
       {v:27, tol:0, why:"27 is only the bin from 10 to under 20. Visitors who stayed under 10 minutes also stayed less than 20, so add those 16 too."},
@@ -123,8 +123,8 @@ ICA.addUnit({
       ["Bar chart","Counts for separate categories, such as bus, car and bicycle","A bar chart compares categories. Its bars have gaps between them and can be in any order."]
     ]},
     {id:"t3u5-l1-x2", after:4, type:"mcq", q:"Two charts show the same 60 visit times. One uses bins 5 minutes wide, the other bins 30 minutes wide. Which statement is right?", options:[
-      {t:"Both are honest; they just show different detail.", ok:true, why:"Wide bins hide the long right tail. Narrow bins show more detail, but also more chance bumps. Neither chart is false, but they emphasize different things. That’s why you try several bin widths and report the one you use."},
-      {t:"The 30-minute version is more accurate because it has fewer bars.", why:"With fewer bars, you see less detail, and the chart doesn’t get more accurate. Here, 54 of the 60 visitors end up in one bar, so you can’t see the shape."},
+      {t:"Both are honest; they just show different detail.", ok:true, why:"Wide bins can hide a long tail. Narrow bins show more detail, but also more chance bumps. Neither chart is false, but they emphasize different things. That’s why you try several bin widths and report the one you use."},
+      {t:"The 30-minute version is more accurate because it has fewer bars.", why:"With fewer bars, you see less detail, and the chart doesn’t get more accurate. Very wide bins can put most visits in one bar, so you can’t see the shape."},
       {t:"The 5-minute version is always best because narrower bins mean more precision.", why:"With only 60 values, very narrow bins show random bumps that may not mean anything. More bins aren’t automatically better."},
       {t:"They can’t both be right, so one must contain an error.", why:"Both charts count the same values correctly. They only cut the number line into bins in different ways."}
     ]}
@@ -459,10 +459,10 @@ ICA.addUnit({
       {t:"Weights of 500 apples from one orchard, with a symmetric, single-peaked histogram", ok:true, why:"The histogram of the apple weights has the bell-like shape that the rule needs, and there are plenty of values."},
       {t:"The incomes of everyone in a city", why:"Incomes are strongly skewed right. If you used the rule here, mean − 2 SD would give you negative incomes."},
       {t:"Arrival times at a café with a breakfast rush and a lunch rush", why:"A bell shape has only one peak, and these arrival times have two. The rule describes one symmetric hill."},
-      {t:"The 15 clinic waits, with one 41-minute wait", why:"These waits are skewed right and have an outlier. In fact, 87% of them are within 1 SD, not 68%."}
+      {t:"15 waits at a clinic, most of them short, and one of 41 minutes", why:"These waits are skewed right and have an outlier. In fact, 87% of them are within 1 SD, not 68%."}
     ]},
     {id:"t3u5-l2-x6", after:4, type:"mcq", q:"A report says: “Volunteers gave a mean of 7 hours (SD 8.7).” Lucía notices that the mean minus one SD is negative. What does that tell her?", options:[
-      {t:"The hours are probably strongly skewed right.", ok:true, why:"Hours can’t be negative. When the SD of such data is larger than the mean, there’s probably a long tail on the right. Here, one person gave 30 hours. In Lesson 7, you’ll see summaries that suit such data better."},
+      {t:"The hours are probably strongly skewed right.", ok:true, why:"Hours can’t be negative. When the SD of such data is larger than the mean, there’s probably a long tail on the right. The median and IQR suit such data better."},
       {t:"There must be a calculation error, because an SD can’t be bigger than the mean.", why:"An SD can be bigger than the mean. The data are then very spread out compared with their center, often because of a long tail."},
       {t:"Some volunteers gave negative hours.", why:"Nobody can give negative hours. You get the negative number when you use a symmetric summary for skewed data."},
       {t:"The sample is too small for an SD.", why:"You can calculate an SD for any data set with 2 or more values. The problem here is the shape of the data, not the size of the sample."}
@@ -680,12 +680,12 @@ ICA.addUnit({
       {t:"Work out the fences: Q1 − 1.5 × IQR and Q3 + 1.5 × IQR", why:"You need the IQR to work out the fences. The fences then decide how far the whiskers may reach."},
       {t:"Draw whiskers to the most extreme values inside the fences, and plot anything beyond them as points", why:"This step comes last, because you need the fences to tell which values are inside them and which are beyond."}
     ]},
-    {id:"t3u5-l3-x6", after:4, type:"sort", q:"For the clinic data, Q1 = 8, Q3 = 15 and the fences are −2.5 and 25.5 minutes. If each of these new waits were added, would the boxplot draw it as a separate point? (Assume the quartiles don’t change.)", buckets:["Beyond a fence: drawn as a point","Inside the fences: within a whisker"], items:[
+    {id:"t3u5-l3-x6", after:4, type:"sort", q:"A clinic’s waiting times have Q1 = 8 minutes, Q3 = 15 and fences at −2.5 and 25.5. If each of these new waits were added, would the boxplot draw it as a separate point? (Assume the quartiles don’t change.)", buckets:["Beyond a fence: drawn as a point","Inside the fences: within a whisker"], items:[
       {t:"26 minutes", b:0, why:"The upper fence is 25.5, and 26 is just above it. The boxplot shows this wait as a separate point."},
       {t:"25 minutes", b:1, why:"25 is just below the upper fence of 25.5, so the upper whisker would get longer to reach it."},
       {t:"1 minute", b:1, why:"The lower fence is −2.5, so every real wait of zero minutes or more is above it."},
       {t:"60 minutes", b:0, why:"60 minutes is far beyond the upper fence of 25.5, so this wait is clearly a potential outlier."},
-      {t:"19 minutes", b:1, why:"19 minutes is well inside the fences, between Q3 and the end of the whisker."}
+      {t:"19 minutes", b:1, why:"19 minutes is well inside the fences, so it isn’t drawn as a separate point."}
     ]},
     {id:"t3u5-l8-x1", after:4, type:"number", q:"Eight bus trips took 14, 16, 17, 18, 19, 21, 22, 35 minutes. By the textbook method, Q1 = 16.5 and Q3 = 21.5. Where does the **upper whisker** end?", answer:22, tol:0, unit:"minutes", hint2:"Work out the upper fence first. Then find the largest trip that is not above it.", why:"The IQR is 21.5 − 16.5 = 5, and 1.5 × 5 = 7.5. So the upper fence is 21.5 + 7.5 = 29. The longest trip inside the fence took 22 minutes, so the whisker ends there. The 35 is a separate point.", wrongs:[
       {v:35, tol:0, why:"35 is the maximum, but it’s beyond the upper fence (29). The whisker stops at the largest value inside the fence, which is 22."},
@@ -997,12 +997,12 @@ ICA.addUnit({
       {v:0.875, tol:0.01, why:"You found the gap between the means. The question asks about the medians: 7 − 5.5."},
       {v:2, tol:0.01, why:"With 8 values, the median is halfway between the 4th and the 5th. P’s median is (5 + 6) ÷ 2 = 5.5, not 5."}
     ]},
-    {id:"t3u5-l4-x5", after:3, type:"sort", q:"From the streetlight repair data (A: median 5, IQR 4, one 21-day repair; B: median 8.5, IQR 5, no outliers; 12 repairs each), which statements are justified?", buckets:["Justified by the data","Not justified"], items:[
-      {t:"The typical repair took longer in District B than in District A.", b:0, why:"B’s median (8.5 days) is well above A’s (5 days). It’s even above A’s Q3."},
+    {id:"t3u5-l4-x5", after:3, type:"sort", q:"Districts A and B had 12 streetlight repairs each. A: median 5 days, IQR 4, one repair took 21 days. B: median 8.5 days, IQR 5, no outliers. Which statements do these data justify?", buckets:["Justified by the data","Not justified"], items:[
+      {t:"The typical repair took longer in District B than in District A.", b:0, why:"B’s median (8.5 days) is well above A’s (5 days)."},
       {t:"The middle halves of the two districts are similarly spread out.", b:0, why:"The IQRs are 4 and 5 days, so the middle halves are about equally spread out."},
       {t:"District B’s crews are slower workers.", b:1, why:"The data show that there’s a difference, but not why. The types of faults, the distances or the number of staff could explain it."},
       {t:"District A’s repairs are far more variable, because its SD is larger.", b:1, why:"A’s SD is larger mostly because of one 21-day repair. A’s IQR is actually slightly smaller than B’s."},
-      {t:"Every repair in B took longer than every repair in A.", b:1, why:"The two groups overlap a lot. A’s 21-day repair is the slowest of all, and B’s fastest repair took 3 days."},
+      {t:"Every repair in B took longer than every repair in A.", b:1, why:"The two groups overlap a lot. A’s 21-day repair, for example, took much longer than the typical repair in B."},
       {t:"One repair in A was unusually slow and is worth investigating.", b:0, why:"21 days is beyond A’s upper fence (13.5), so this repair is a potential outlier and worth checking."}
     ]},
     {id:"t3u5-l10-x2", after:4, type:"mcq", q:"Suppose Town North had 120 bicycle thefts last year and Town South had 60. North has 200,000 people and South has 50,000. Which comparison is fairest?", options:[
@@ -1795,7 +1795,7 @@ ICA.addUnit({
      {t:"No, because the SD always grows with sample size.", why:"The SD doesn’t keep growing either. (The range does tend to grow when you have more data.)"}
    ]},
    {id:"t3u5-q18", lesson:"t3u5-l9", level:2, q:"Before one extreme value is removed, a data set has range 37 and IQR 7. After removing it, which pair of results is most plausible?", options:[
-     {t:"Range 18, IQR 6", ok:true, why:"The range depends on the extreme value, so it gets much smaller. The IQR depends on the middle half, so it hardly moves. (These numbers come from the clinic data.)"},
+     {t:"Range 18, IQR 6", ok:true, why:"The range depends on the extreme value, so it gets much smaller. The IQR depends on the middle half, so it hardly moves."},
      {t:"Range 37, IQR 3", why:"If you remove the most extreme value, the range has to change. The IQR is robust, so it shouldn’t fall to less than half."},
      {t:"Range 36, IQR 18", why:"One extreme value can’t make the IQR jump like that when it’s removed. And the range would fall by more than one."},
      {t:"Range and IQR both unchanged", why:"The range depends directly on the most extreme value, so it has to change."}
@@ -1831,7 +1831,7 @@ ICA.addUnit({
      {t:"Test A: z = 1.6, compared with z = 1.5 on Test B", why:"You swapped the two results. Test A gives 150 ÷ 100 = 1.5, and Test B gives 8 ÷ 5 = 1.6."},
      {t:"Exactly equal on both", why:"The z-scores are close (1.5 and 1.6), but they aren’t equal."}
    ]},
-   {id:"t3u5-q31", lesson:"t3u5-l4", level:3, q:"In the clinic data (mean 13.1, SD 9.0), the 41-minute wait has z ≈ 3.1 and the 4-minute wait has z ≈ −1.0. Why are these two z-scores so different in size, although both are the most extreme values?", options:[
+   {id:"t3u5-q31", lesson:"t3u5-l4", level:3, q:"A clinic’s waits have mean 13.1 minutes and SD 9.0. The longest, 41 minutes, has z ≈ 3.1, and the shortest, 4 minutes, has z ≈ −1.0. Both are the most extreme values, so why are the two z-scores so different in size?", options:[
      {t:"The waits are skewed right: a long tail allows big positive z-scores, and the floor at zero stops big negative ones", ok:true, why:"In skewed data, the same z-score means different things on the two sides of the mean. Percentiles describe a position better here."},
      {t:"One of the z-scores must be miscalculated", why:"Both calculations are right: (41 − 13.1) ÷ 9.0 ≈ 3.1 and (4 − 13.1) ÷ 9.0 ≈ −1.0."},
      {t:"Negative z-scores are always smaller", why:"When data are symmetric, you find large negative z-scores as often as large positive ones."},

@@ -657,7 +657,7 @@ ICA.addUnit({
             },
             {
               t:"She was told it would rain on the way home.",
-              why:"If someone had told her, you’d see a verb of telling or ～そうです (Lesson 5). [降]{ふ}られる means that the rain fell on her."
+              why:"If someone had told her, you’d see a verb of telling or ～そうです. [降]{ふ}られる means that the rain fell on her."
             },
             {t:"The rain stopped just as she went home.", why:"Cheska doesn’t use a word for “stop” (やむ). The passive shows that the rain affected her."},
             {t:"She was glad it rained on the way home.", why:"With the suffering passive, the speaker usually isn’t happy. The rain was a nuisance for Cheska."}
@@ -5919,7 +5919,7 @@ ICA.addUnit({
       options:[
         {t:"ほめられました", ok:true, why:"ほめる is ichidan, so you drop る, add られる and then use ました."},
         {t:"ほめました", why:"ほめました is active: “Mariya praised the teacher”. It doesn’t fit に or the meaning."},
-        {t:"ほめさせました", why:"ほめさせました is the causative (Lesson 3): “made someone praise”."},
+        {t:"ほめさせました", why:"ほめさせました is the causative: “made someone praise”."},
         {t:"ほめれました", why:"ほめれる is a casual potential (ら[抜]{ぬ}き) and never a passive. The passive is ほめられる."}
       ]
     },
@@ -5978,7 +5978,7 @@ ICA.addUnit({
         {t:"can’t eat (potential)", ok:true, why:"が marks the thing that you can or can’t eat, and there’s no doer with に: “I can’t eat spicy food.”"},
         {t:"isn’t eaten (passive)", why:"A passive would need a different topic and usually a doer with に. Here, [私]{わたし} is the person who eats."},
         {t:"doesn’t eat (respectful)", why:"People don’t use respectful forms about themselves."},
-        {t:"isn’t made to eat (causative-passive)", why:"For that, you’d need 食べさせられません (Lesson 4)."}
+        {t:"isn’t made to eat (causative-passive)", why:"For that, you’d need 食べさせられません."}
       ]
     },
     {

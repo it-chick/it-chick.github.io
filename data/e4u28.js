@@ -114,7 +114,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u28-l1-x1", after:1, type:"mcq", q:"Why did the Urals suit Russia’s government in the 1700s, according to Mark Bassin?", options:[
+    {id:"e4u28-l1-x1", after:1, type:"mcq", q:"According to Mark Bassin, why did it suit Russia’s government in the 1700s to treat the Urals as the edge of Europe?", options:[
       {t:"They were the highest mountains in the world known at that time", why:"The Urals aren’t high, and nobody argued that they were."},
       {t:"They gave the empire a European center and an Asian Siberia, like other empires’ homelands and colonies", why:"With this line, Russia could be seen as a European empire. It had a homeland in Europe and a colony in Asia.", ok:true},
       {t:"Greek geographers had already put the border there, and Russian scholars wanted to respect that older tradition", why:"The Greeks drew the border at the river Tanais (the Don), far to the west of the Urals."},
@@ -137,9 +137,9 @@ ICA.addUnit({
     {id:"e4u28-l1-x4", after:3, type:"order", q:"Put these steps in order, from the earliest to the latest.", items:[
       {t:"The Council of Europe is founded", why:"The Council of Europe was founded in 1949, so it’s the oldest step here."},
       {t:"Türkiye signs an agreement that links it to the European Communities", why:"Türkiye signed this agreement in 1963."},
-      {t:"Voters’ choice takes effect and Greenland leaves the European Community", why:"Greenland left in 1985, after its voters had chosen to go."},
+      {t:"Greenland leaves the European Community after its voters choose to go", why:"Greenland left in 1985, after its voters had chosen to go."},
       {t:"Morocco applies to join the European Communities", why:"Morocco applied in July 1987. Türkiye had applied in April of the same year."},
-      {t:"The Council of Europe opens a door to Armenia, Azerbaijan and Georgia", why:"The door opened in 1994. The three countries joined in 1999 and 2001."},
+      {t:"The Council of Europe’s Assembly says Armenia, Azerbaijan and Georgia can apply", why:"The Assembly said this in 1994. The three countries joined in 1999 and 2001."},
       {t:"The Council of Europe expels Russia", why:"Russia was expelled on March 16, 2022."}
     ]},
     {id:"e4u28-l1-x5", after:4, type:"match", q:"Match each writer to the argument.", pairs:[
@@ -295,7 +295,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u28-l2-x1", after:1, type:"order", q:"Put the life of the charger law in order.", items:[
+    {id:"e4u28-l2-x1", after:1, type:"order", q:"Put these steps in the making of the EU’s common phone charger law in order.", items:[
       {t:"Phone makers sign a voluntary agreement", why:"The phone makers signed this agreement in 2009."},
       {t:"The Parliament votes to ask for a law", why:"The Parliament voted in January 2020, by 582 votes to 40."},
       {t:"The Commission publishes its proposal", why:"The proposal came in September 2021. The formal procedure only starts at this point."},
@@ -303,7 +303,7 @@ ICA.addUnit({
       {t:"The Parliament and the Council pass the final text", why:"Both passed the final text in October 2022."},
       {t:"The rule begins to apply to new phones", why:"The rule began to apply on December 28, 2024, after countries had changed their own laws."}
     ]},
-    {id:"e4u28-l2-x2", after:1, type:"match", q:"Match each actor to its part in making the law.", pairs:[
+    {id:"e4u28-l2-x2", after:1, type:"match", q:"Match each actor to its part in making an EU law.", pairs:[
       ["European Commission","Writes the proposal","The Commission has the near-exclusive right to start an EU law."],
       ["European Parliament","Edits and votes, for the voters who elected it","Voters elect the members of the Parliament every five years."],
       ["Council of the EU","Edits and votes, for the national governments","One minister from each member state sits in the Council."],
@@ -477,14 +477,14 @@ ICA.addUnit({
       {t:"An accession treaty is signed", why:"The treaty sets the date and the conditions for joining."},
       {t:"Every member state ratifies the treaty", why:"The country can only join after all members have ratified the treaty."}
     ]},
-    {id:"e4u28-l3-x2", after:3, type:"match", q:"Match each country to its story, as of December 2026.", pairs:[
+    {id:"e4u28-l3-x2", after:3, type:"match", q:"Match each country to its EU membership story, as of December 2026.", pairs:[
       ["Croatia","The last country to join, in 2013","As of December 2026, nobody had joined after Croatia."],
       ["Montenegro","The most advanced candidate, with most chapters closed","Montenegro’s government wants to join in 2028."],
       ["North Macedonia","A candidate since 2005 whose first cluster hadn’t opened","North Macedonia must first change its constitution, under a compromise of 2022."],
       ["Iceland","A country whose voters refused to restart talks","Icelanders voted on August 29, 2026."],
       ["Moldova","It applied in 2022 and saw its last cluster open in December 2026","Ukraine’s last cluster opened at the same time."]
     ]},
-    {id:"e4u28-l3-x3", after:4, type:"mcq", q:"According to Schimmelfennig and Sedelmeier, when do the EU’s conditions work best?", options:[
+    {id:"e4u28-l3-x3", after:4, type:"mcq", q:"According to Schimmelfennig and Sedelmeier, when do the EU’s conditions for candidate countries work best?", options:[
       {t:"When the EU gives as much money as possible in the first year", why:"Money can help, but the authors put more weight on a believable reward and on what the changes cost the leaders."},
       {t:"When the reward is believable and the changes don’t cost leaders too much power", ok:true, why:"If one of these two is missing, governments have less reason to change anything."},
       {t:"When the country is small, because small countries have fewer laws to change", why:"Size doesn’t explain it. North Macedonia is small and has waited for two decades."},
@@ -658,7 +658,7 @@ ICA.addUnit({
       {t:"The ECB sets one rate for large countries and another for small ones", why:"The ECB has one main rate for all the countries, large or small."},
       {t:"France sets the rate for the others", why:"The ECB’s Governing Council decides, with people from all the euro countries."}
     ]},
-    {id:"e4u28-l4-x3", after:2, type:"sort", q:"Who decides or pays, mostly?", buckets:["The national budget","The EU budget or EU borrowing","The ECB"], items:[
+    {id:"e4u28-l4-x3", after:2, type:"sort", q:"Who mostly decides or pays for each of these?", buckets:["The national budget","The EU budget or EU borrowing","The ECB"], items:[
       {t:"Teachers’ salaries in Portugal", b:0, why:"Each country pays for its own schools."},
       {t:"The main interest rate in Slovakia", b:2, why:"Slovakia uses the euro, so the ECB sets the rate."},
       {t:"NextGenerationEU grants of 2021–2026", b:1, why:"The EU borrowed this money for its member states."},
@@ -666,7 +666,7 @@ ICA.addUnit({
       {t:"The amount of new euro banknotes printed each year", b:2, why:"The ECB approves the amount, and then the national central banks have the notes printed."},
       {t:"Support for a new tram line under the EU’s regional funds", b:1, why:"The regional funds are a large part of the EU budget."}
     ]},
-    {id:"e4u28-l4-x4", after:3, type:"match", q:"Match each position on common borrowing to its main reason.", pairs:[
+    {id:"e4u28-l4-x4", after:3, type:"match", q:"Match each position on common EU borrowing to its main reason.", pairs:[
       ["“Do it again”","Shared goals such as defense are cheaper to pay for together","You often hear this from France, Spain and Italy."],
       ["“Once was enough”","The people who decide on spending should also pay for it","You often hear this from the Netherlands, Austria and the Nordic members."],
       ["“Yes, but not at our cost”","New priorities mustn’t cut money for farms and poorer regions","You often hear this from Poland and several other countries."]
@@ -840,7 +840,7 @@ ICA.addUnit({
       {v:12, tol:0.5, why:"You only counted the largest of the three groups (84 ÷ 720). Add up all the seats first."},
       {v:35, tol:0.5, why:"You divided 187 by the seats of the other groups (533). Divide by all 720."}
     ], hint2:"Add the seats, divide by 720 and multiply by 100."},
-    {id:"e4u28-l5-x5", after:4, type:"match", q:"Match each finding to the explanation that it supports most directly.", pairs:[
+    {id:"e4u28-l5-x5", after:4, type:"match", q:"Match each finding to the explanation for the rise of protest parties that it supports most directly.", pairs:[
       ["Votes for protest parties rose in areas where imports closed factories","The economy","Rodrik’s explanation starts with the shocks of globalization, such as imports that close factories."],
       ["Voters with traditional views on family and religion moved to a new party","Culture","Norris and Inglehart say that some voters are reacting to changing values."],
       ["Towns that had been losing people for decades voted differently from the growing capital","Place","Rodríguez-Pose stresses that some regions have been declining for a long time."],
@@ -1457,7 +1457,7 @@ ICA.addUnit({
      {t:"“The Dutch are a careful people.”", why:"The sentence makes a claim about national character."},
      {t:"“The Netherlands is right, because the southern countries have always spent too much money.”", why:"The sentence is still unfair. It’s only unfair to the other side now."},
      {t:"“Nobody knows what the Netherlands thinks.”", why:"The Dutch government has often explained its position."}]},
-   {id:"e4u28-q29", lesson:"e4u28-l5", level:1, q:"In Esping-Andersen’s types, which countries are usually named as social democratic?", options:[
+   {id:"e4u28-q29", lesson:"e4u28-l5", level:1, q:"In Esping-Andersen’s types of welfare state, which countries are usually named as social democratic?", options:[
      {t:"Germany and Austria", why:"Germany and Austria are usually called conservative."},
      {t:"The United Kingdom and Ireland", why:"The UK and Ireland are usually called liberal."},
      {t:"Denmark and Sweden", ok:true, why:"In these countries, services are for all residents, and taxes are high."},
@@ -1484,7 +1484,7 @@ ICA.addUnit({
      {t:"The two words mean the same", why:"Researchers use the two words for different things."}]},
    {id:"e4u28-q34", lesson:"e4u28-l5", level:3, q:"Region X has lost factories and young people for thirty years. In its latest election, a protest party won. What can you conclude?", options:[
      {t:"The decline caused the result", why:"The decline may have helped, but you can’t prove it with one case."},
-     {t:"The result fits the “places” explanation, but other causes must be checked", ok:true, why:"To check other causes, you could look at similar regions that voted differently."},
+     {t:"It fits the idea that long decline fuels protest, but check other causes", ok:true, why:"To check other causes, you could look at similar regions that voted differently."},
      {t:"The voters were too old to understand the program", why:"The sentence insults the voters and doesn’t explain anything."},
      {t:"Every region that loses people will vote in this way at the next election, and at the one after that", why:"Portugal and Ireland show that similar regions don’t always vote the same way."}]},
    {id:"e4u28-q35", lesson:"e4u28-l5", level:3, q:"Denmark and France both raised the pension age, but only France had huge protests. Which question helps most to explain it?", options:[
@@ -1517,7 +1517,7 @@ ICA.addUnit({
      {t:"It was first used by France in November 2015", ok:true, why:"France used it after the attacks in Paris."},
      {t:"It forces neutral members to send troops to any country that has been attacked", why:"The article respects the special position of neutral members."},
      {t:"It’s only a speech, not a treaty text", why:"The article is part of the Treaty on European Union."}]},
-   {id:"e4u28-q41", lesson:"e4u28-l6", level:3, q:"Meijer and Brooks (2021) and Posen (2020) disagree. What exactly is the disagreement about?", options:[
+   {id:"e4u28-q41", lesson:"e4u28-l6", level:3, q:"Meijer and Brooks (2021) and Posen (2020) disagree about Europe’s security. What exactly is the disagreement about?", options:[
      {t:"Whether Russia invaded Ukraine in 2022", why:"Both texts were written before the full-scale invasion."},
      {t:"Whether Europeans could defend themselves without the United States", ok:true, why:"The authors judge armies, money and unity differently."},
      {t:"Whether Finland should have built so many shelters under its cities after the Second World War", why:"The authors write about military power, not about shelters."},

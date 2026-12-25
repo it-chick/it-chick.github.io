@@ -134,7 +134,7 @@ ICA.addUnit({
         {t:"Revising can mean adding, cutting or moving whole parts", ok:true, why:"When you revise, you look at the text again and change what it says and in what order."},
         {t:"Experienced writers revise less than beginners do", why:"Sommers found the opposite. Experienced writers made more big changes than beginners did."},
         {t:"You should revise each sentence before you write the next one", why:"If you stop to revise each sentence, you may never finish the draft. Write a whole draft first, and then revise."}]},
-      {id:"w1u6-l1-x5", after:4, type:"mcq", q:"In Noor’s book club email, which change is a **revision**, not an edit?", options:[
+      {id:"w1u6-l1-x5", after:4, type:"mcq", q:"Noor is improving an email to a book club. Which change is a **revision**, not an edit?", options:[
         {t:"Adding the date and time of the next meeting", ok:true, why:"The date and time were missing, and adding missing content is revising."},
         {t:"Changing “Lots of us” to “Many of us”", why:"Noor only changes one word for another, so this is editing."},
         {t:"Adding a comma after “Unfortunately”", why:"You add commas when you edit or proofread."},
@@ -160,7 +160,7 @@ ICA.addUnit({
       {id:"w1u6-l1-x8", after:7, type:"match", q:"Match each text with a sensible amount of revision.", pairs:[
         ["A chat message to a friend","Reread once: is the point clear?","Not much can go wrong with a chat message, so a quick check is enough."],
         ["An email to a coworker","Check the purpose and first lines, then names and dates","An email at work matters a bit more, so do a short check."],
-        ["A job application","All five questions, a break and a second reader","A lot depends on a job application, so it’s worth the extra time."]]}
+        ["A job application","A full revision, a break and a second reader","A lot depends on a job application, so it’s worth the extra time."]]}
     ],
     apply:{intro:"Use the revision questions on something you really need to write this week. You can do it at any time and come back to the lesson later.", tasks:[
       {t:"Revise before you send", how:["Choose one real email or message you need to send.","Write it, then take a short break or change the form.","Ask the five revision questions. Make the biggest change first.","Don’t paste private or work-confidential text into online tools while you practice."]},
@@ -653,7 +653,7 @@ ICA.addUnit({
         {t:"Change it to “Questions can be sent to the office”", why:"The new sentence is still passive, and it still doesn’t say who should act."},
         {t:"Delete it, because notices don’t need contact details", why:"Readers need to know where to ask."},
         {t:"Change it: “If you have questions, please ask the office.”", ok:true, why:"The reader is the one who will ask, so speak directly to them."}]},
-      {id:"w1u6-l5-x10", after:4, type:"mcq", q:"Which prompt keeps you the writer?", options:[
+      {id:"w1u6-l5-x10", after:4, type:"mcq", q:"Which prompt to an AI tool keeps you the writer of your report?", options:[
         {t:"“List five questions a reader might ask about my report on the new bus routes.”", ok:true, why:"You ask only for ideas. You still choose what to use and write the report yourself."},
         {t:"“Write my report on the new bus routes for me.”", why:"The tool would then be the writer, not you."},
         {t:"“Rewrite my report on the new bus routes so it sounds better.”", why:"“Sounds better” is vague, so the tool has to guess, and it may change facts."},
@@ -809,8 +809,8 @@ ICA.addUnit({
       {t:"The whole text: purpose, content and order", ok:true, why:"When you revise, you ask whether the whole text does what it should do."},
       {t:"The font and the layout", why:"The layout matters, but you don’t look at it when you revise."},
       {t:"Only the first sentence", why:"In a revision pass, you look at the whole text, not just one sentence."}]},
-    {id:"w1u6-q02", lesson:"w1u6-l1", level:1, q:"Which revision question comes first?", options:[
-      {t:"Does each paragraph do one job?", why:"The question about paragraphs is the last of the five."},
+    {id:"w1u6-q02", lesson:"w1u6-l1", level:1, q:"When you revise a draft, which question should you ask first?", options:[
+      {t:"Does each paragraph do one job?", why:"Paragraphs are a smaller matter. You check them after the purpose, the content and the order."},
       {t:"Is the point first?", why:"You look at the order after the purpose, the reader and the content."},
       {t:"Is anything missing?", why:"You can’t tell what is missing until you know the purpose."},
       {t:"What should the text do?", ok:true, why:"You ask about the purpose first, because everything else depends on it."}]},
@@ -876,7 +876,7 @@ ICA.addUnit({
       {t:"Style guides require one", why:"There’s no rule that you need a scraps file. It’s just a helpful habit."}]},
     {id:"w1u6-q15", lesson:"w1u6-l3", level:1, q:"What does a **read-aloud check** catch best?", options:[
       {t:"Wrong numbers", why:"A wrong number sounds fine when you read it aloud."},
-      {t:"A file that you forgot to attach to the email", why:"You can’t hear that a file is missing. You check for it in pass 5."},
+      {t:"A file that you forgot to attach to the email", why:"You can’t hear that a file is missing. You check for that separately, before you send the email."},
       {t:"Missing words and very long sentences", ok:true, why:"You hear it when a word is missing, and you run out of breath when a sentence is too long."},
       {t:"Wrong facts", why:"A wrong fact can sound fine. You have to check facts against a source."}]},
     {id:"w1u6-q16", lesson:"w1u6-l3", level:1, q:"Why doesn’t a spell-checker catch “form” typed for “from”?", options:[
@@ -889,7 +889,7 @@ ICA.addUnit({
       {t:"Running the spell-checker again with its grammar check turned on", why:"Checkers miss real-word errors, names and dates."},
       {t:"Changing the font color", why:"A new color makes the text look a little different and may help a bit, but passes help more."},
       {t:"Proofreading in passes, one kind of error at a time", ok:true, why:"Elif will find more by looking for one kind of error at a time."}]},
-    {id:"w1u6-q18", lesson:"w1u6-l3", level:3, q:"A notice says “Saturday, June 6” at the top and “See you on Sunday!” at the end. Which pass catches this?", options:[
+    {id:"w1u6-q18", lesson:"w1u6-l3", level:3, q:"You proofread in passes, one kind of error at a time. A notice says “Saturday, June 6” at the top and “See you on Sunday!” at the end. Which pass catches this?", options:[
       {t:"Names, numbers, dates and days", ok:true, why:"In this pass, you check every day and date against the others."},
       {t:"Missing words and doubled words", why:"The notice has no missing or doubled words."},
       {t:"Punctuation and format", why:"The punctuation in the notice is fine."},
@@ -898,7 +898,7 @@ ICA.addUnit({
       {t:"Check that your facts are true", why:"Autocorrect doesn’t know whether your facts are true."},
       {t:"Change a name or rare word into a common one", ok:true, why:"Autocorrect may not know a name or a rare word, so check these yourself."},
       {t:"Reorder your paragraphs", why:"Autocorrect only changes single words as you type."},
-      {t:"Find the attachment you forgot and add it to the email", why:"Autocorrect doesn’t know about your files. You check for attachments yourself, in pass 5."}]},
+      {t:"Find the attachment you forgot and add it to the email", why:"Autocorrect doesn’t know about your files. You check for attachments yourself before you send the email."}]},
     {id:"w1u6-q20", lesson:"w1u6-l3", level:2, q:"Which line is most useful on a personal error list?", options:[
       {t:"Check all the grammar and spelling carefully in every sentence", why:"This line is too general. You wouldn’t know what to look for first."},
       {t:"Be careful", why:"“Be careful” doesn’t tell you what to check."},

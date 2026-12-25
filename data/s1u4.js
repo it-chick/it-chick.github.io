@@ -676,7 +676,7 @@ ICA.addUnit({
      "id": "s1u4-l2-x4",
      "after": 2,
      "type": "match",
-     "q": "Match each heavy part with the change that makes **that** part lighter.",
+     "q": "Each person finds it hard to start. Match each reason with the change that makes it easier.",
      "pairs": [
       [
        "“I’m scared that my accent sounds silly.”",
@@ -1085,7 +1085,7 @@ ICA.addUnit({
      "id": "s1u4-l3-x3",
      "after": 2,
      "type": "mcq",
-     "q": "What does the diary study from Singapore allow you to say?",
+     "q": "A study in Singapore used diaries to record phone use and small memory slips each day. What does it allow you to say?",
      "options": [
       {
        "t": "Checking a phone makes everybody forgetful",
@@ -1110,7 +1110,7 @@ ICA.addUnit({
      "id": "s1u4-l3-x4",
      "after": 3,
      "type": "match",
-     "q": "Match each problem with the layer and the change that fit it.",
+     "q": "Match each thing that breaks your focus with a change that fits it.",
      "pairs": [
       [
        "“Pay the water bill!” pops into your head in the middle of a page",
@@ -1176,7 +1176,7 @@ ICA.addUnit({
      "id": "s1u4-l3-x6",
      "after": 4,
      "type": "order",
-     "q": "You’re in the middle of an exercise, and a neighbor knocks. Put these steps in the order that fits this lesson.",
+     "q": "You’re in the middle of an exercise, and a neighbor knocks. Put these steps in a sensible order.",
      "items": [
       {
        "t": "Finish the word that you’re writing",
@@ -1641,13 +1641,13 @@ ICA.addUnit({
       {
        "t": "Short breaks can help you to feel a little fresher.",
        "flag": false,
-       "why": "The review from 2022 found something like this too."
+       "why": "A 2022 review of studies on short breaks found something like this too."
       },
       " ",
       {
        "t": "They’re proven to double your results.",
        "flag": true,
-       "why": "The review found no clear gain in performance overall."
+       "why": "A 2022 review of studies on short breaks found no clear gain in performance overall."
       },
       " ",
       {
@@ -1659,7 +1659,7 @@ ICA.addUnit({
       {
        "t": "Any other rhythm will harm your learning.",
        "flag": true,
-       "why": "Nothing in this lesson supports that claim. In one study, 24 and 6 and also 12 and 3 went well."
+       "why": "Nothing supports that claim. In one study, 24 minutes of work with 6 of rest went well, and so did 12 with 3."
       },
       " ",
       {
@@ -2002,7 +2002,7 @@ ICA.addUnit({
      "id": "s1u4-l5-x2",
      "after": 2,
      "type": "match",
-     "q": "Which of the four questions does each change answer?",
+     "q": "Match each change to a study plan with the question that it answers.",
      "pairs": [
       [
        "“I’ll listen to the chapter instead of reading it.”",
@@ -2148,7 +2148,7 @@ ICA.addUnit({
       },
       {
        "t": "Listening has been shown to harm people’s reading in later life",
-       "why": "The lesson doesn’t say that listening harms anyone’s reading."
+       "why": "There’s no sign that listening to books harms anyone’s reading."
       },
       {
        "t": "Only a teacher may decide who can listen to a book",
@@ -2456,7 +2456,7 @@ ICA.addUnit({
      "id": "s1u4-l6-x2",
      "after": 1,
      "type": "mcq",
-     "q": "What does the study of school Spanish suggest about a gap of two years?",
+     "q": "A study tested the Spanish that people still knew long after school. What does it suggest about a gap of two years?",
      "options": [
       {
        "t": "Everything will still be there, exactly as it was",
@@ -2481,7 +2481,7 @@ ICA.addUnit({
      "id": "s1u4-l6-x3",
      "after": 2,
      "type": "order",
-     "q": "Put the return session in order.",
+     "q": "You’re coming back to a course after a break. Put the steps of your first session in order.",
      "items": [
       {
        "t": "Close everything, and write what you remember",
@@ -2572,7 +2572,7 @@ ICA.addUnit({
      "id": "s1u4-l6-x6",
      "after": 5,
      "type": "match",
-     "q": "Match what each person says with the choice that fits.",
+     "q": "Each person is deciding about a course or a hobby. Match what they say with the choice that fits.",
      "pairs": [
       [
        "“I love the piano, but I can’t stand this book.”",
@@ -2600,7 +2600,7 @@ ICA.addUnit({
      "id": "s1u4-l6-x7",
      "after": 7,
      "type": "spot",
-     "q": "Read this plan for a comeback. Tap the parts that make a **second break** more likely.",
+     "q": "Someone plans to start studying again after a break. Tap the parts that make a **second break** more likely.",
      "ask": "makes a second break more likely",
      "parts": [
       {
@@ -3123,7 +3123,7 @@ ICA.addUnit({
      "id": "s1u4-l7-x4",
      "after": 4,
      "type": "spot",
-     "q": "Tap the signals that will work **without a long discussion with yourself**.",
+     "q": "Your study plan has a full, a medium and a tiny week. Signals tell you when to change the size. Tap the signals that you can follow **without a long discussion with yourself**.",
      "ask": "will work as a signal",
      "parts": [
       {
@@ -3161,7 +3161,7 @@ ICA.addUnit({
      "id": "s1u4-l7-x5",
      "after": 6,
      "type": "match",
-     "q": "This plan for learning Arabic has some weak places. Match each one with its repair.",
+     "q": "A plan for learning Arabic has a medium and a tiny week for hard times, a signal for changing to them and a way back after a gap. Match each weak part with its repair.",
      "pairs": [
       [
        "Tiny: study for 30 minutes a day",
@@ -3309,7 +3309,7 @@ ICA.addUnit({
    "id": "s1u4-q07",
    "lesson": "s1u4-l2",
    "level": 1,
-   "q": "What is **procrastination**, as this lesson uses the word?",
+   "q": "What is **procrastination**?",
    "options": [
     {
      "t": "Resting because you’re tired",
@@ -3451,7 +3451,7 @@ ICA.addUnit({
     },
     {
      "t": "They work only if you say them aloud every morning",
-     "why": "The lesson doesn’t say that you have to repeat them aloud."
+     "why": "Nothing shows that you have to repeat them aloud."
     }
    ]
   },
@@ -3509,7 +3509,7 @@ ICA.addUnit({
    "id": "s1u4-q15",
    "lesson": "s1u4-l3",
    "level": 2,
-   "q": "You’re reading a difficult page, and you suddenly remember that you need batteries. What fits this lesson best?",
+   "q": "You’re reading a difficult page, and you suddenly remember that you need batteries. What’s the best thing to do?",
    "options": [
     {
      "t": "Order them now, so that it’s done",
@@ -3584,15 +3584,15 @@ ICA.addUnit({
    "id": "s1u4-q18",
    "lesson": "s1u4-l3",
    "level": 3,
-   "q": "Two sisters each spend three hours a day on their phones. One uses hers in two long pieces. The other picks it up 90 times. Both want to study in the afternoon. What does this lesson suggest?",
+   "q": "Two sisters each spend three hours a day on their phones. One uses hers in two long pieces. The other picks it up 90 times. Both want to study in the afternoon. What is the best advice?",
    "options": [
     {
      "t": "Both should delete all their apps today",
-     "why": "The lesson asks you for only one or two small changes."
+     "why": "It’s enough to make one or two small changes."
     },
     {
      "t": "Neither can study until she’s down to one hour",
-     "why": "The diary study didn’t link slips with the total time on the phone."
+     "why": "A study with daily diaries didn’t link memory slips with the total time on the phone."
     },
     {
      "t": "The second sister could choose set times to check",
@@ -3609,7 +3609,7 @@ ICA.addUnit({
    "id": "s1u4-q19",
    "lesson": "s1u4-l4",
    "level": 1,
-   "q": "What does the long review of sleep and memory show?",
+   "q": "What does a long review of research on sleep and memory show?",
    "options": [
     {
      "t": "Dreams tell you what to study next",
@@ -3634,7 +3634,7 @@ ICA.addUnit({
    "id": "s1u4-q20",
    "lesson": "s1u4-l4",
    "level": 1,
-   "q": "In this lesson, what is a **short break**?",
+   "q": "In research on study breaks, what is a **short break**?",
    "options": [
     {
      "t": "A day off after a hard week",
@@ -3643,11 +3643,11 @@ ICA.addUnit({
     {
      "t": "A pause of about ten minutes or less",
      "ok": true,
-     "why": "The review from 2022 looked at breaks of this length."
+     "why": "A 2022 review of studies on short breaks looked at pauses of this length."
     },
     {
      "t": "The time between two courses, such as a month in summer",
-     "why": "A month between two courses is called a gap. You’ll read about gaps in Lesson 6."
+     "why": "A month between two courses is called a gap."
     },
     {
      "t": "A change from one subject to another",
@@ -3684,7 +3684,7 @@ ICA.addUnit({
    "id": "s1u4-q22",
    "lesson": "s1u4-l4",
    "level": 2,
-   "q": "You feel a bit flat after half an hour of reading on a screen. Which break fits this lesson best?",
+   "q": "You feel a bit flat after half an hour of reading on a screen. Which break is best?",
    "options": [
     {
      "t": "Read the news on the same screen",
@@ -3709,7 +3709,7 @@ ICA.addUnit({
    "id": "s1u4-q23",
    "lesson": "s1u4-l4",
    "level": 3,
-   "q": "A manager reads about the Dutch study and says, “Science has proved that everyone must stop every 24 minutes.” What’s the best answer?",
+   "q": "A manager reads about a study of students who took a fixed break after every 24 minutes. The manager says, “Science has proved that everyone must do this.” What’s the best answer?",
    "options": [
     {
      "t": "That’s right, because students are like all other people",
@@ -3725,7 +3725,7 @@ ICA.addUnit({
      "why": "The study is still a good reason to try fixed breaks."
     },
     {
-     "t": "The free breaks won in that study, so nobody should plan any",
+     "t": "Breaks at freely chosen times won in that study, so nobody should plan any",
      "why": "The fixed breaks did better in that study."
     }
    ]
@@ -3784,24 +3784,24 @@ ICA.addUnit({
    "id": "s1u4-q26",
    "lesson": "s1u4-l5",
    "level": 1,
-   "q": "Which are the lesson’s **four questions**?",
+   "q": "You want to change a study plan so that it fits your life. Which four questions help most?",
    "options": [
     {
      "t": "When? How much? In what form? With whose help?",
      "ok": true,
-     "why": "You can ask these questions whether you have a label or not."
+     "why": "Each answer gives you something to change: the time, the amount, the form or the help."
     },
     {
      "t": "Who? What? Where? Why?",
-     "why": "A reporter could use these questions for a news story, but the lesson has four others."
+     "why": "A reporter could use these questions for a news story, but they don’t ask how much you study or in what form."
     },
     {
      "t": "Why me? Why now? How long? Who’s to blame?",
-     "why": "The four questions help you to find changes. They don’t ask for causes or blame."
+     "why": "These questions look for causes and blame. They don’t help you to find changes."
     },
     {
      "t": "Which app? Which price? Which color? Which size?",
-     "why": "You don’t have to buy anything to answer the four questions."
+     "why": "You don’t have to buy anything to make a plan fit your life."
     }
    ]
   },
@@ -3909,7 +3909,7 @@ ICA.addUnit({
    "id": "s1u4-q31",
    "lesson": "s1u4-l6",
    "level": 1,
-   "q": "What is the **first** step of a return session?",
+   "q": "You’re coming back to a course after a break. What is the **first** step?",
    "options": [
     {
      "t": "Reread the last three chapters",
@@ -3922,7 +3922,7 @@ ICA.addUnit({
     },
     {
      "t": "Buy a new notebook and new pens",
-     "why": "New pens are lovely, but you don’t need them for a return session."
+     "why": "New pens are lovely, but you don’t need them to start again."
     },
     {
      "t": "Work out how many days you’ve missed",
@@ -3934,7 +3934,7 @@ ICA.addUnit({
    "id": "s1u4-q32",
    "lesson": "s1u4-l6",
    "level": 1,
-   "q": "What did the study of school Spanish show?",
+   "q": "A study tested how much school Spanish adults still knew long after their classes. What did it show?",
    "options": [
     {
      "t": "Languages can be learned only while you’re at school",
@@ -4059,7 +4059,7 @@ ICA.addUnit({
    "id": "s1u4-q37",
    "lesson": "s1u4-l7",
    "level": 1,
-   "q": "What is the **tiny week** for?",
+   "q": "Your study plan has a “tiny week” for bad times. What is it for?",
    "options": [
     {
      "t": "Learning the hardest new topic quickly",
@@ -4084,7 +4084,7 @@ ICA.addUnit({
    "id": "s1u4-q38",
    "lesson": "s1u4-l7",
    "level": 1,
-   "q": "What does a **signal** do in this plan?",
+   "q": "A study plan has a full, a medium and a tiny week. What does a **signal** do in this plan?",
    "options": [
     {
      "t": "It tells you which size of week to use",
@@ -4109,7 +4109,7 @@ ICA.addUnit({
    "id": "s1u4-q39",
    "lesson": "s1u4-l7",
    "level": 2,
-   "q": "A choir singer is learning a new piece. An extra work project fills her week. Which is the best **medium** version?",
+   "q": "A choir singer is learning a new piece. An extra work project fills her week. Which is the best **medium** (smaller) version of her practice?",
    "options": [
     {
      "t": "Learn the whole piece, but skip dinner on two days",
@@ -4134,7 +4134,7 @@ ICA.addUnit({
    "id": "s1u4-q40",
    "lesson": "s1u4-l7",
    "level": 2,
-   "q": "Which of these is tiny enough for a day with a fever?",
+   "q": "Which study task is tiny enough for a day with a fever?",
    "options": [
     {
      "t": "Watch a lecture, and write a one-page summary",
@@ -4159,7 +4159,7 @@ ICA.addUnit({
    "id": "s1u4-q41",
    "lesson": "s1u4-l7",
    "level": 3,
-   "q": "For five weeks in a row, somebody’s signals have said “tiny”. What’s the best way to understand this?",
+   "q": "Somebody’s study plan has signals that say when to do a smaller week. For five weeks in a row, they’ve said “tiny”. What’s the best way to understand this?",
    "options": [
     {
      "t": "It’s a hard period, so tiny is the ordinary week for now",
@@ -4184,11 +4184,11 @@ ICA.addUnit({
    "id": "s1u4-q42",
    "lesson": "s1u4-l7",
    "level": 3,
-   "q": "Two people made plans. Plan A has six slots and no other size. Plan B has three slots, a medium week, a tiny week and two signals. In which way is Plan B stronger?",
+   "q": "Plan A has six study times a week and no smaller version. Plan B has three, a medium week, a tiny week and two signals for changing. In which way is Plan B stronger?",
    "options": [
     {
      "t": "It has more minutes of study in an ordinary week",
-     "why": "Plan A has six slots, so it probably has more minutes."
+     "why": "Plan A has six study times, so it probably has more minutes."
     },
     {
      "t": "It will surely lead to better results in the exam",

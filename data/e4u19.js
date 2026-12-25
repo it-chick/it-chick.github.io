@@ -862,8 +862,8 @@ ICA.addUnit({
       ["Unable or unwilling to seek protection","Their own state can’t or won’t protect them, or they fear it","If their own state can and will protect them, they don’t need refugee protection."]
     ]},
     {id:"e4u19-l3-x3", after:1, type:"mcq", q:"Tomás left his country because a long drought ruined his farm. Nobody threatened or targeted him. Under the **1951 Convention’s** definition, is he a refugee?", options:[
-      {t:"No: there is no persecution linked to one of the five reasons.", ok:true, why:"Hardship from a drought alone isn’t persecution for a Convention reason. Tomás’s need is real, but the 1951 definition doesn’t cover it. Other forms of help may still apply (Unit 20 looks at climate and mobility)."},
-      {t:"Yes, because he is outside his country and cannot go home.", why:"Being outside your country is only one of the five parts, and a person must meet all five."},
+      {t:"No: there is no persecution linked to one of the five reasons.", ok:true, why:"Hardship from a drought alone isn’t persecution for a Convention reason. Tomás’s need is real, but the 1951 definition doesn’t cover it. Other forms of help may still apply."},
+      {t:"Yes, because he is outside his country and cannot go home.", why:"Being outside your country is only one part of the definition, and a person must meet every part."},
       {t:"Yes, because anyone who crosses a border in hardship is a refugee.", why:"The legal definition is narrower than this. It requires a well-founded fear of persecution for one of five reasons."},
       {t:"No, because only people from Europe can be refugees.", why:"The 1967 Protocol removed that limit, so the definition now applies worldwide."}
     ]},
@@ -878,7 +878,7 @@ ICA.addUnit({
       {t:"A person is a refugee once they meet the definition; recognition confirms it.", ok:true, why:"UNHCR’s Handbook explains that recognition declares a fact that already exists. It doesn’t create the person’s refugee status."},
       {t:"A person becomes a refugee only on the day a state declares it.", why:"This statement has it backwards. Recognition declares the status and doesn’t create it."},
       {t:"Refugees must declare their nationality at the border.", why:"“Declaratory” describes how the status works in law. It has nothing to do with forms at the border."},
-      {t:"Any person who declares themselves a refugee is one.", why:"A person must meet all five parts of the definition. It isn’t enough to say that you’re a refugee."}
+      {t:"Any person who declares themselves a refugee is one.", why:"A person must meet every part of the legal definition. It isn’t enough to say that you’re a refugee."}
     ]},
     {id:"e4u19-l3-x10", after:3, type:"number", q:"An imaginary country made 800 asylum decisions in a year: 240 granted refugee status, 160 granted another form of protection and 400 were refusals. What is the **recognition rate**, the share granted refugee status?", answer:30, tol:0.05, unit:"%", why:"Recognition rate = refugee decisions ÷ all decisions × 100 = 240 ÷ 800 × 100 = **30%**.", wrongs:[
       {v:50, tol:0.05, why:"50% is the total protection rate: (240 + 160) ÷ 800 × 100. The recognition rate counts only refugee status."},
@@ -886,7 +886,7 @@ ICA.addUnit({
       {v:0.3, tol:0.01, why:"0.3 is the fraction. Multiply it by 100 to get a percentage."}
     ]},
     {id:"e4u19-l3-x11", after:4, type:"mcq", q:"Kenji’s asylum claim is refused because officials believe his own police could protect him. A year later an appeal court finds they could not, and recognizes him as a refugee. What does his case show?", options:[
-      {t:"A first refusal is not final proof; decisions can be wrong and changed on appeal.", ok:true, why:"A refusal is a legal finding, and findings can be mistaken. In Kenji’s case the court decided that part 5 of the definition was met after all."},
+      {t:"A first refusal is not final proof; decisions can be wrong and changed on appeal.", ok:true, why:"A refusal is a legal finding, and findings can be mistaken. In Kenji’s case the court decided that he met the definition after all."},
       {t:"He became a refugee only on the day the court decided.", why:"Refugee status is declaratory. Kenji met the definition all along, and the court confirmed it."},
       {t:"The first officials proved that he had lied.", why:"The officials made a judgment about police protection, not about lying, and the court found that this judgment was wrong."},
       {t:"Appeals are only for people who entered with a visa.", why:"Refugee law doesn’t link the right to appeal to how a person entered the country."}
@@ -1250,11 +1250,11 @@ ICA.addUnit({
       " ",
       {t:"These are exact counts of people taken in 2024.", flag:true, why:"This claim is inaccurate. The figures are estimates: 60 countries were fully reassessed, and the rest were extended from the 2020 edition."}
     ]},
-    {id:"e4u19-l11-x2", after:6, type:"mcq", q:"Suppose a report says “Immigration hit 900,000”. Which of the six questions does the headline leave **most** unclear?", options:[
+    {id:"e4u19-l11-x2", after:6, type:"mcq", q:"Suppose a report says “Immigration hit 900,000”. What does this headline leave **most** unclear?", options:[
       {t:"Stock or flow, and when: 900,000 living here, or arriving in one year, and which year?", ok:true, why:"Without a period and a date, you can’t tell whether 900,000 is a flow over a year or a stock, and you can’t compare it with anything."},
       {t:"Whether the number is written in digits", why:"A number measures the same thing whether it’s written in digits or in words."},
       {t:"Whether 900,000 is more than zero", why:"Everyone can see that 900,000 is more than zero. It’s more useful to ask what the number counts, and when."},
-      {t:"Whether the reporter likes migration", why:"The writer’s views may matter, but the six questions are about the number itself: who, what kind, when, source, how exact, compared with what."}
+      {t:"Whether the reporter likes migration", why:"The writer’s views may matter, but first ask about the number itself: who it counts, when, and where it comes from."}
     ]}
    ],
    apply:{
@@ -2070,7 +2070,7 @@ ICA.addUnit({
      {t:"Construction workers are forced migrants, so “migrant” is correct", why:"The question doesn’t say that anyone was forced. Look at how the newspaper uses the two words."},
      {t:"“Expat” is a legal status given only to professionals", why:"“Expat” isn’t a legal status anywhere."}]},
    {id:"e4u19-q60", lesson:"e4u19-l9", level:2, q:"Some politicians and writers keep the word “illegal” for people who entered without permission. What is their main argument?", options:[
-     {t:"The word is plain and accurate, because a law was broken", ok:true, why:"This is View 2 in the lesson. People with the other view reply that an act can break a law, but a person can’t be illegal."},
+     {t:"The word is plain and accurate, because a law was broken", ok:true, why:"People who object to the word reply that an act can break a law, but a person can’t be illegal."},
      {t:"Asylum seekers have no right to seek protection", why:"This isn’t their argument for the word. International law also recognizes the right to seek asylum."},
      {t:"The UN asked everyone to use it in 1975", why:"The 1975 UN resolution asked people to say “non-documented or irregular migrant workers”, not “illegal”."},
      {t:"“Illegal” is the official term used in the 1951 Refugee Convention", why:"The Convention defines refugees, and it doesn’t use “illegal immigrant”."}]},
@@ -2250,7 +2250,7 @@ ICA.addUnit({
      {t:"The end of West Germany’s guest-worker scheme", why:"West Germany’s scheme ended in 1973, and this didn’t displace millions of people."},
      {t:"The Chinese Exclusion Act", why:"The Chinese Exclusion Act was a US law of 1882."},
      {t:"The arrival of the Empire Windrush", why:"The Empire Windrush arrived in 1948 with around a thousand passengers."}]},
-   {id:"e4u19-q40", lesson:"e4u19-l12", level:3, q:"Using the middle of each of McKeown’s three ranges for 1846–1940, about what share of long-distance migrants left from Europe?", options:[
+   {id:"e4u19-q40", lesson:"e4u19-l12", level:3, q:"McKeown found three great migration systems in 1846–1940: from Europe, from India and southern China, and from north-east Asia and Russia. About what share of these migrants left from Europe?", options:[
      {t:"About a third", ok:true, why:"Europe’s middle figure is about 56.5 million, and all three systems together moved about 155 million. The share is about 36%."},
      {t:"Almost all of them", why:"This is the traditional story that McKeown challenged. Two Asian systems were of similar size."},
      {t:"About a tenth", why:"Europe’s system was similar in size to each of the other two, so its share was far more than a tenth."},

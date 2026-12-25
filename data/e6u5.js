@@ -571,13 +571,13 @@ ICA.addUnit({
       ["Intelligibility","Recognizing the words and sounds","Intelligibility is the first of the three levels."],
       ["Comprehensibility","Knowing what the sentence means","Comprehensibility is the second of the three levels."],
       ["Interpretability","Seeing what the speaker means by the words","Interpretability is the third of the three levels."],
-      ["Accommodation","A speaker or a listener adjusting to help understanding","You’ll look at accommodation in detail in Unit 8."],
-      ["Gist","The main point of what the speaker is doing","In the listening routine, you listen for the gist first."]
+      ["Accommodation","A speaker or a listener adjusting to help understanding","Speakers and listeners change how they talk or listen so that they understand each other better."],
+      ["Gist","The main point of what the speaker is doing","When you listen to a new speaker, try to catch the gist first."]
     ]},
     {id:"e6u5-l5-x5", type:"spot", q:"A classmate writes these notes after the listening lab. Tap each note that **ranks, overgeneralizes or judges**.", ask:"ranks or overgeneralizes", parts:[
       "“", {t:"The Singapore speaker has a funnier accent than the Mumbai speaker.", flag:true, why:"The note ranks two accents, and *funnier* is a judgment."}, " ", {t:"I did not hear a strong *r* in *store* in the Colombo recording.", flag:false, why:"This note is fine. The classmate reports what they heard from one speaker."}, " ", {t:"All Indians pronounce the *th* in *thick* as a *t*.", flag:true, why:"Some speakers do this and others don’t, so the note overgeneralizes."}, " ", {t:"The speaker from Islamabad lived in the US for four years, so some features may come from there.", flag:false, why:"This note is fine. It’s a careful reminder that the speaker has lived in more than one place."}, " ", {t:"The Kuala Lumpur speaker is hard to understand, so Malaysian English is hard to understand.", flag:true, why:"One listener found one speaker difficult. This doesn’t tell you how hard a whole variety is to understand."}, "”"
     ]},
-    {id:"e6u5-l5-x6", type:"number", q:"The lab has eight speakers. Four are from South Asia, two from Singapore, one from the Philippines and one from Malaysia. How many speakers are from Southeast Asia?", answer:4, tol:0, unit:"speakers", why:"Singapore, the Philippines and Malaysia are in Southeast Asia: 2 + 1 + 1 = 4.", wrongs:[{v:8, tol:0, why:"You counted all eight speakers, including the four from South Asia."},{v:3, tol:0, why:"You may have counted the countries. Count the speakers instead: Singapore has two."}], hint2:"Add the speakers from Singapore, the Philippines and Malaysia."},
+    {id:"e6u5-l5-x6", type:"number", q:"A set of recordings has eight speakers. Four are from South Asia, two from Singapore, one from the Philippines and one from Malaysia. How many speakers are from Southeast Asia?", answer:4, tol:0, unit:"speakers", why:"Singapore, the Philippines and Malaysia are in Southeast Asia: 2 + 1 + 1 = 4.", wrongs:[{v:8, tol:0, why:"You counted all eight speakers, including the four from South Asia."},{v:3, tol:0, why:"You may have counted the countries. Count the speakers instead: Singapore has two."}], hint2:"Add the speakers from Singapore, the Philippines and Malaysia."},
     M("e6u5-l5-x7","You will hear a speaker from Dhaka. The archive says that Bengali is the first language, that English started at school at age 16, and that the speaker has lived in the US for one year. Whatever you hear, which note is the most careful?",2,[
       ["“Bangladeshis do not pronounce the *r* after a vowel.”","One speaker can’t show you a pattern for the whole of Bangladesh."],
       ["“This speaker started English late, so the speaker is a weak speaker of English.”","*Weak* is a judgment. The age when someone started English doesn’t show how well they use it now."],
@@ -895,10 +895,10 @@ ICA.addUnit({
      ["“Yes, all Bangladeshis sound like this.”","Daniel has heard one speaker, so he can’t say anything about all Bangladeshis."],
      ["“No, the speaker has lost the Bangladeshi accent after a year in the US.”","*Lost* is a judgment, and you can’t tell this from a clip."],
      ["“Bangladeshi English is not real English.”","Bangladeshi English is English, and every variety is a full system."]]),
-   Q("e6u5-q18","e6u5-l2",2,"Which is the most careful summary of language in schools in these countries?",2,[
+   Q("e6u5-q18","e6u5-l2",2,"Which is the most careful summary of what people think about English in schools in South and Southeast Asia?",2,[
      ["Everybody agrees that English-medium schools are best.","People disagree about this, and each view has its reasons."],
      ["Everybody agrees that home languages should replace English.","People disagree about this question too."],
-     ["Families often see English as a route to study and work, and others worry about cost, inequality and the status of home languages.","Both views exist in these countries, so a fair summary reports both."],
+     ["Families often see English as a route to study and work, and others worry about cost, inequality and the status of home languages.","Both views exist, so a fair summary reports both."],
      ["School policy has no effect on the variety of English.","School policy does have an effect. It shapes who learns English and how they learn it."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u5-q19","e6u5-l3",1,"Which are the four official languages of Singapore?",1,[
@@ -912,7 +912,7 @@ ICA.addUnit({
      ["Please say it again","*Can!* answers a question. It doesn’t ask the speaker to repeat anything."],
      ["I do not know","*Can!* is a clear answer, so it doesn’t express doubt."]]),
    Q("e6u5-q21","e6u5-l3",1,"Who described the Singapore English speech continuum in 1975?",3,[
-     ["Gupta","Gupta is known in this lesson for writing about diglossia in 1994."],
+     ["Gupta","Gupta is known for writing about diglossia in 1994."],
      ["Kachru","Kachru’s work from 1983 is about India."],
      ["Schneider","Schneider’s model came later, in 2003 and 2007."],
      ["Platt","Platt used the terms acrolect, mesolect and basilect for the levels of the continuum."]]),
@@ -926,7 +926,7 @@ ICA.addUnit({
      ["It adds a tone that depends on context.","*Lah* can sound friendly, firm or insistent, so researchers are careful when they describe it."],
      ["It is a mistake in grammar.","*Lah* is a regular particle, not a grammar mistake."],
      ["It is used only in Malaysia.","People use *lah* in both Singapore and Malaysia."]]),
-   Q("e6u5-q24","e6u5-l3",2,"Which feature can a reading of the “Please call Stella” paragraph show?",0,[
+   Q("e6u5-q24","e6u5-l3",2,"A speaker reads aloud a fixed English paragraph that begins “Please call Stella”. Which feature can this reading show?",0,[
      ["Pronunciation","The words are already on the page, so a reading only shows you how the speaker pronounces them."],
      ["The use of particles","The text has no particles in it, and reading aloud isn’t casual talk."],
      ["Code-switching","The reader follows a fixed text and doesn’t choose which language to use."],
@@ -945,7 +945,7 @@ ICA.addUnit({
      ["Everyone supports it, because standard English helps in school and at work.","The movement also has critics, so not everyone supports it."],
      ["Everyone opposes it.","The movement also has supporters, and they have their reasons too."],
      ["Supporters stress school and work, and critics stress identity.","Supporters say that standard English helps with school, work and international communication. Critics see colloquial English as part of their identity and fear that the campaign judges speakers. A fair summary reports both."],
-     ["It had no effect on anyone.","The lesson doesn’t say this, and the summary leaves out both views."]]),
+     ["It had no effect on anyone.","Nothing supports this claim, and it leaves out both views."]]),
    /* ---- Lesson 4 ---- */
    Q("e6u5-q28","e6u5-l4",1,"When did the Thomasites arrive in the Philippines?",2,[
      ["1898","The Treaty of Paris was signed in 1898."],
@@ -962,10 +962,10 @@ ICA.addUnit({
      ["Make the light brighter and dimmer","Both phrases are about switching the light, not about how bright it is."],
      ["Turn off the light and turn on the light","You have the two meanings the wrong way around."],
      ["Turn on the light and turn off the light","These phrases follow the pattern of the Tagalog verbs for *open* and *close*."]]),
-   Q("e6u5-q31","e6u5-l4",2,"Which is a Taglish sentence pattern from the lesson?",1,[
+   Q("e6u5-q31","e6u5-l4",2,"Which of these is a real Taglish sentence pattern?",1,[
      ["A sentence in only one language","Taglish always mixes two languages."],
      ["*Mag-submit ka ng report bukas.* (a Tagalog frame with an English verb)","The speaker needs to know the grammar of both languages to build this sentence."],
-     ["A sentence with no verb","The example in the lesson does have a verb."],
+     ["A sentence with no verb","A missing verb isn’t what makes a sentence Taglish. Taglish mixes Tagalog and English."],
      ["A sentence in a third language","Taglish is a mix of Tagalog and English, so there’s no third language in it."]]),
    Q("e6u5-q32","e6u5-l4",2,"What does Republic Act 12027 (2024) say about the medium of instruction from kindergarten to Grade 3?",2,[
      ["It must be English only.","English isn’t the only medium. The act returns to Filipino and, until the law says otherwise, English."],
@@ -1013,7 +1013,7 @@ ICA.addUnit({
      ["Compare with a typical pattern","You compare with a typical pattern later in the routine."],
      ["Decide whether the accent is good","The routine never asks you to rank an accent."],
      ["Listen for the gist","First, ask yourself what the speaker is doing. You can listen for the details later."]]),
-   Q("e6u5-q41","e6u5-l5",2,"Which note is the most careful?",0,[
+   Q("e6u5-q41","e6u5-l5",2,"You write a note after listening to a speaker. Which note is the most careful?",0,[
      ["“I needed two listenings for this clip.”","The listener describes their own listening and doesn’t blame the speaker."],
      ["“This speaker is unclear.”","This note makes it sound as if the speaker caused the problem."],
      ["“This accent is hard.”","This note treats the listener’s difficulty as a fact about the accent."],
@@ -1025,7 +1025,7 @@ ICA.addUnit({
      ["As a way to rank the speakers","The routine isn’t about ranking, and neither is the table."]]),
    Q("e6u5-q43","e6u5-l5",3,"Mariya hears a speaker say, “Please prepone the meeting.” She does not know the word. What should she do?",2,[
      ["Decide that the speaker made a mistake","*Prepone* is a regular word of Indian English, so the speaker didn’t make a mistake."],
-     ["Ignore the word and guess","Mariya wants to become an interpreter, and a good interpreter doesn’t guess."],
+     ["Ignore the word and guess","A good interpreter doesn’t guess, because a guess can easily be wrong."],
      ["Ask, “Do you mean an earlier time?”","Mariya checks the meaning politely. Her question treats the problem as something they share, not as the speaker’s mistake."],
      ["Tell the speaker to say *postpone*","*Postpone* means something different, and this reply treats *prepone* as an error."]]),
    Q("e6u5-q44","e6u5-l5",3,"A listener says, “I could not understand the speaker from Singapore, so Singapore English is hard to understand.” What is the best response?",3,[

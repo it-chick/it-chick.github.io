@@ -556,7 +556,7 @@ ICA.addUnit({
       " ",
       {t:"The twelve studies I found all involved children aged 5–11,", flag:false, why:"This part is good. It describes what the evidence covers, and it’s specific enough for a reader to check."},
       " ",
-      {t:"and most measured eating only at school lunch.", flag:false, why:"This is another accurate observation from the matrix. It names a limit in the methods that’s worth noting."}
+      {t:"and most measured eating only at school lunch.", flag:false, why:"This is another accurate observation about the studies. It names a limit in the methods that’s worth noting."}
     ]},
     {id:"t4u5-l4-x7", type:"explain", q:"Two studies disagree about whether a school breakfast program raises attendance. Before deciding which one is right, what should you check, and why?", size:"3–4 sentences", hint:"Think about the ways two studies can differ, and what your synthesis matrix can show you.", model:"Before choosing a side, I’d check whether the studies actually differ in what they measured, who or where they studied, how they did it, when, how they defined the program, and how good each study was. Often a disagreement turns out to be conditional: the program may help in one setting but not another. Explaining the difference is one of the most useful things a review does, and if I can’t explain it, I should say so honestly, because that is itself a gap.", points:["Names several ways studies can differ (measures, setting, method, timing, definitions, quality)", "Says the disagreement may be conditional rather than one study being wrong", "Says an unexplained conflict should be stated as a gap"]}
    ],
@@ -701,8 +701,8 @@ ICA.addUnit({
       {t:"“Research proves flexible deadlines reduce stress.”", why:"This version loses the citation and turns one study into “research” in general, so it’s less accurate than before."},
       {t:"“Mbeki (2020) argued that flexible deadlines reduce stress.”", why:"“Argued” suits a claim or an opinion, but Mbeki reported a finding from data. Readers also still can’t see how limited the evidence is."}
     ]},
-    {id:"t4u5-l5-x6", type:"mcq", q:"Tomás reverse-outlines his draft. Seven paragraphs in a row begin with an author’s name and each discusses one study. What does this most likely show, and what should he do?", options:[
-      {t:"It’s organized by source; he should regroup it by theme, using his matrix", ok:true, why:"When every paragraph starts with an author, the text is usually summary. If Tomás regroups his material by idea, each paragraph can make one claim across several studies, and that’s synthesis."},
+    {id:"t4u5-l5-x6", type:"mcq", q:"Tomás outlines his finished draft, paragraph by paragraph. Seven paragraphs in a row begin with an author’s name and each discusses one study. What does this most likely show, and what should he do?", options:[
+      {t:"It’s organized by source; he should regroup it by theme", ok:true, why:"When every paragraph starts with an author, the text is usually summary. If Tomás regroups his material by idea, each paragraph can make one claim across several studies, and that’s synthesis."},
       {t:"Nothing is wrong; starting each paragraph with the author is required in APA style", why:"APA allows you to name the author in the sentence, but it doesn’t require it. The problem here is the structure, not the citation format."},
       {t:"He should add more sources so each paragraph is longer", why:"With more summaries, he’d have a longer list but no more synthesis."},
       {t:"He should remove all citations to make it read more smoothly", why:"Tomás has to cite every source he uses. He can fix the draft by organizing it by idea, and the citations stay."}

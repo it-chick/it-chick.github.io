@@ -119,12 +119,12 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u5-l1-x1", after:1, type:"mcq", q:"Ravi records a talk in the Speaking Lab and wants to know if he rocks from foot to foot. What should he do?", options:[
+    {id:"a1u5-l1-x1", after:1, type:"mcq", q:"Ravi records a talk in the Speaking Lab, which records only sound. He wants to know if he rocks from foot to foot. What should he do?", options:[
       {t:"Listen closely to the recording for the sound of his feet moving on the floor", why:"The Lab records only sound, and you usually can’t hear someone rocking."},
       {t:"Record first, then repeat part of it in front of a mirror", ok:true, why:"The Lab can’t see Ravi, but a mirror shows him his posture and his feet."},
       {t:"Wait for the Lab’s rubric to tell him", why:"Ravi has to check off the rubric himself. The Lab doesn’t see his body."},
       {t:"Nothing: posture can’t be checked alone", why:"Ravi can check his posture himself with a mirror or a second device."}]},
-    {id:"a1u5-l1-x2", after:2, type:"match", q:"Match each example to its channel.", pairs:[
+    {id:"a1u5-l1-x2", after:2, type:"match", q:"Match each example to its nonverbal channel.", pairs:[
       ["Leaning toward a friend who is telling a story","Posture and movement","When you lean toward someone, you change your posture."],
       ["Holding up three fingers for “three options”","Gestures","The hands show the number, so this is a gesture."],
       ["Standing half a meter away instead of one meter","Space and distance","The space channel is about how close you stand to someone."],
@@ -294,7 +294,7 @@ ICA.addUnit({
       {t:"Showing attention", why:"Tomás shows Nadia his attention when he looks at her, so this job is happening."},
       {t:"Giving an exact time", ok:true, why:"Eyes can’t tell anyone an exact fact, such as a time. You need words for that."},
       {t:"Collecting feedback about how Nadia reacts", why:"When Tomás looks at Nadia, he can see how she reacts, so this job is happening too."}]},
-    {id:"a1u5-l2-x2", after:1, type:"mcq", q:"What is the most accurate summary of the 2016 London eye contact study?", options:[
+    {id:"a1u5-l2-x2", after:1, type:"mcq", q:"A 2016 London study asked how long people like eye contact to last. What is the most accurate summary of it?", options:[
       {t:"Everyone wants exactly 3.3 seconds of eye contact", why:"The 3.3 seconds were only an average. Most people chose between two and five seconds."},
       {t:"People liked about three seconds on average; treat it as a rough guide", ok:true, why:"This summary gives the result, and it also mentions the main limit that the researchers named."},
       {t:"Longer eye contact always makes people trust you more, especially in job interviews", why:"Nobody in the study chose more than nine seconds, and the study didn’t measure trust."},
@@ -304,7 +304,7 @@ ICA.addUnit({
       {t:"Ask Wen’s manager privately whether there is a problem with Wen’s attitude", why:"Less eye contact isn’t a problem in itself. It can come from personal habit, culture or neurodivergence."},
       {t:"Match Wen’s comfort and judge Wen by words and actions", ok:true, why:"People feel comfortable with different amounts of eye contact. It doesn’t show by itself whether someone is honest or interested."},
       {t:"Assume Wen is hiding something", why:"Looking away has little connection with lying, so it doesn’t mean that Wen is hiding something."}]},
-    {id:"a1u5-l2-x4", after:3, type:"sort", q:"Accurate or myth?", buckets:["Accurate","Myth"], items:[
+    {id:"a1u5-l2-x4", after:3, type:"sort", q:"Is each statement about eye contact accurate, or a myth?", buckets:["Accurate","Myth"], items:[
       {t:"Most people in a 63-country survey believed liars avoid eye contact.", b:0, why:"In the Global Deception Research Team’s survey, about 72% of people said so."},
       {t:"Avoiding eye contact is a reliable sign of lying.", b:1, why:"A 2003 review found that looking away has little connection with lying."},
       {t:"People often look away while they plan what to say.", b:0, why:"It’s normal to look away while you think about what to say."},
@@ -317,7 +317,7 @@ ICA.addUnit({
       {t:"Including people at the back and in the corners", flag:false, why:"The people at the back and in the corners should feel included too."}," ",
       {t:"Reading from the page while speaking", flag:true, why:"You lose the room if your eyes stay on the page. Look down, look up, and then speak."}," ",
       {t:"Looking away briefly to think", flag:false, why:"It’s natural to look away for a moment while you think."}]},
-    {id:"a1u5-l2-x6", after:7, type:"order", q:"Put the steps of the method for speaking from notes in order.", items:[
+    {id:"a1u5-l2-x6", after:7, type:"order", q:"Put these steps for speaking to a group from written notes in order.", items:[
       {t:"Look down and pick up a short phrase silently", why:"First, take a few words from the page."},
       {t:"Look up at one person", why:"Before you speak, find a listener."},
       {t:"Say the phrase to that person", why:"Speak only when your eyes are up."},
@@ -454,7 +454,7 @@ ICA.addUnit({
       ["A student tilts his head and frowns at a new term","Showing confusion","The student’s frown and tilted head can mean “I don’t follow”."],
       ["You smile as you ask a stranger to move their bag","Politeness","A smile makes your request sound softer."],
       ["A speaker raises her eyebrows on the word “never”","Marking a word","The speaker raises her eyebrows to stress the most important word."]]},
-    {id:"a1u5-l3-x2", after:1, type:"mcq", q:"What did the 2019 review by Barrett and colleagues conclude?", options:[
+    {id:"a1u5-l3-x2", after:1, type:"mcq", q:"What did the 2019 review by Barrett and colleagues conclude about faces and emotions?", options:[
       {t:"Each emotion has one face that everyone makes and reads", why:"This is the older view, and the review questioned it."},
       {t:"Faces vary for each emotion; context matters", ok:true, why:"The review found that people’s faces vary from person to person, and with the situation and culture."},
       {t:"Faces carry no information about feelings at all", why:"The review doesn’t say that faces mean nothing. It says that you can’t read them reliably without the context."},
@@ -597,9 +597,9 @@ ICA.addUnit({
       ["Drawing a spiral in the air for “a spiral staircase”","Illustrator","The hand shows the shape of the staircase."],
       ["Small hand movements on each stressed word","Beat","The hands move in time with the stressed words."],
       ["Twisting a ring during a question","Self-touch","The listener doesn’t learn anything from this. The person is often just nervous."]]},
-    {id:"a1u5-l4-x3", after:3, type:"mcq", q:"Which gesture in Leila’s flatbread explanation would help a listener most?", options:[
+    {id:"a1u5-l4-x3", after:3, type:"mcq", q:"Leila explains to a friend how to make flatbread. Which of these gestures would help the friend most?", options:[
       {t:"Scratching her ear while thinking", why:"This is only self-touch, and it doesn’t tell the listener anything."},
-      {t:"Cupping her hands into a ball the size of an orange", ok:true, why:"The words “about this big” don’t give a size, but Leila’s hands show it."},
+      {t:"Cupping her hands into a ball the size of an orange", ok:true, why:"Leila’s hands show the size of the dough, which words like “about this big” can’t do."},
       {t:"The thumbs-up at the end", why:"We see that Leila is pleased, but we don’t learn anything about the recipe."},
       {t:"Tapping the table on “just three things”, to stress the number", why:"A beat stresses the words but gives no new information."}]},
     {id:"a1u5-l4-x4", after:4, type:"mcq", q:"Ama will give a talk to a group from many countries. Which advice from this lesson fits best?", options:[
@@ -894,21 +894,21 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u5-l6-x1", after:1, type:"match", q:"Match each situation to the zone Hall described for it.", pairs:[
+    {id:"a1u5-l6-x1", after:1, type:"match", q:"Match each situation to its distance zone, as Edward T. Hall described them.", pairs:[
       ["Comforting a crying child","Intimate","You have to touch the child to comfort them, and that belongs to close relationships."],
       ["Chatting with a friend over coffee","Personal","Friends usually stand or sit about an arm’s length apart when they talk."],
       ["Asking a store clerk about a price","Social","You use this zone every day with people you don’t know well."],
       ["Giving a speech to 80 people","Public","When you speak to a group, you usually stand farther away."]]},
-    {id:"a1u5-l6-x2", after:2, type:"mcq", q:"Which statement about the 42-country study is accurate?", options:[
+    {id:"a1u5-l6-x2", after:2, type:"mcq", q:"A study looked at personal distance in 42 countries. Which statement about it is accurate?", options:[
       {t:"It measured real conversations on the street", why:"The participants marked distances on a drawing. Nobody watched real conversations."},
       {t:"It found that everyone in a country prefers the same distance from strangers and friends", why:"The study gave averages, and people in the same country differ from each other."},
       {t:"Average distances for strangers ranged from about 80 cm to about 1.4 m", ok:true, why:"Argentina had the smallest average for strangers, and Romania had the largest."},
       {t:"It found no differences by gender or age", why:"The study did find differences. Women and older people tended to prefer more distance."}]},
-    {id:"a1u5-l6-x3", after:2, type:"mcq", q:"Your new colleague comes from a country with a small average distance in the study. What can you conclude about how close they like to stand?", options:[
+    {id:"a1u5-l6-x3", after:2, type:"mcq", q:"Your new colleague comes from a country where the average comfortable distance is small. What can you conclude about how close they like to stand?", options:[
       {t:"They will stand very close", why:"An average doesn’t tell you what one person will do."},
       {t:"Nothing certain; follow their lead", ok:true, why:"The number is only an average, and your colleague’s own habits may be very different."},
       {t:"They will be offended if you stand back", why:"You can’t know this from a country’s average."},
-      {t:"They have no personal space", why:"Everyone in the study named a distance that felt comfortable to them."}]},
+      {t:"They have no personal space", why:"Everybody has a distance that feels comfortable to them."}]},
     {id:"a1u5-l6-x4", after:3, type:"mcq", q:"According to expectancy violations theory, what decides whether someone standing unusually close feels good or bad?", options:[
       {t:"Only the exact distance in centimeters", why:"According to the theory, the same distance can feel good or bad."},
       {t:"How the two people see each other", ok:true, why:"It can feel warm when a friend stands close to you, but threatening when a stranger or a rival does."},
@@ -926,7 +926,7 @@ ICA.addUnit({
       {t:"“Some people prefer more space, so just say if you do.”", flag:false, why:"The speaker knows that people differ and invites them to say what they prefer."}," ",
       {t:"“They never look you in the eye.”", flag:true, why:"“They never” is a stereotype, because people differ."}," ",
       {t:"“What’s usual where you’re from?”", flag:false, why:"The speaker really wants to know what the other person thinks."}]},
-    {id:"a1u5-l6-x7", after:5, type:"mcq", q:"Ikaika needs to talk to a colleague who uses a wheelchair about a change in the schedule. What should he do with space?", options:[
+    {id:"a1u5-l6-x7", after:5, type:"mcq", q:"Ikaika needs to talk with a colleague who uses a wheelchair about a change in the schedule. How should Ikaika place himself?", options:[
       {t:"Stand close and lean over to be friendly", why:"The colleague is sitting. If Ikaika leans over them, it can feel as if he’s talking down to them."},
       {t:"Sit down or step back so they are at a similar eye level", ok:true, why:"When both are at a similar height, Ikaika doesn’t have to talk down from above."},
       {t:"Talk from across the room so as not to crowd them or their wheelchair", why:"This is too far away for a personal conversation."},
@@ -1210,10 +1210,10 @@ ICA.addUnit({
       {t:"A display rule", why:"A display rule is a social rule about which feelings to show."},
       {t:"Postural congruence", why:"In postural congruence, people copy each other’s posture."},
       {t:"A cue cluster", why:"A cue cluster is a group of several signals that come together."}]},
-    {id:"a1u5-l8-x2", after:1, type:"sort", q:"Supported by research, or not supported?", buckets:["Supported","Not supported"], items:[
+    {id:"a1u5-l8-x2", after:1, type:"sort", q:"Is each statement about lies and body signals supported by research, or not?", buckets:["Supported","Not supported"], items:[
       {t:"Most people worldwide believe liars avoid eye contact.", b:0, why:"In a survey in 63 countries, about 72% of people said so."},
       {t:"Liars reliably avoid eye contact.", b:1, why:"Looking away has little connection with lying."},
-      {t:"People detect lies from behavior at about chance or a little better.", b:0, why:"Two reviews found this: one by the GAO, with more than 400 studies, and the one from Unit 1."},
+      {t:"People detect lies from behavior at about chance or a little better.", b:0, why:"Two reviews found this. One of them, by the GAO, looked at more than 400 studies."},
       {t:"Touching your nose is a reliable sign of lying.", b:1, why:"In real life, nobody has a nose like Pinocchio’s. No single cue shows that someone is lying."},
       {t:"Many possible cues to lying show no link or only a weak one.", b:0, why:"DePaulo looked at 158 cues in a 2003 review and found this."}]},
     {id:"a1u5-l8-x3", after:2, type:"mcq", q:"A trainer promises that after a two-hour microexpression course, you will “spot any liar”. What is the most accurate reply?", options:[
@@ -1519,22 +1519,22 @@ ICA.addUnit({
       ["Posture and movement","Move on transitions, and stand still for key lines","When you move, people notice a new point. When you stand still, they can take in the key line."],
       ["Space","Let the other person set the distance","Follow the other person and don’t guess what they like."],
       ["Timing","Wait about five seconds after a question","People need this quiet time to think."]]},
-    {id:"a1u5-l10-x2", after:2, type:"mcq", q:"What should you count to compare take A and take B fairly?", options:[
+    {id:"a1u5-l10-x2", after:2, type:"mcq", q:"You describe a room twice, with your hands still and then free. What should you count to compare the two recordings fairly?", options:[
       {t:"Only the total length of each take, since shorter means more fluent", why:"The length alone doesn’t show how fluent or clear you were."},
       {t:"Mid-phrase “um”s, vague words and restarts", ok:true, why:"Now you can see how fluent you were and whether your words gave the facts."},
-      {t:"How loud each take was", why:"The experiment doesn’t test how loud you are."},
+      {t:"How loud each take was", why:"This test is about fluency and clear words, not about how loud you are."},
       {t:"How many sentences you used", why:"The number of sentences doesn’t show how fluent you were."}]},
-    {id:"a1u5-l10-x3", after:2, type:"mcq", q:"With free hands, Sun-hee had fewer “um”s but more vague words like “about here”. What should she do next?", options:[
+    {id:"a1u5-l10-x3", after:2, type:"mcq", q:"Sun-hee described a room twice. With free hands, there were fewer “um”s but more vague words like “about here”. What should Sun-hee do next?", options:[
       {t:"Go back to holding her hands still, so she can’t use vague words", why:"Sun-hee spoke more fluently when she could use her hands."},
       {t:"Keep gesturing, and say the facts too", ok:true, why:"Sun-hee’s hands can help her find the words, but the words have to give the sizes and places."},
       {t:"Stop describing rooms", why:"Sun-hee should learn to describe rooms more clearly, so she shouldn’t stop."},
       {t:"Speak faster", why:"If Sun-hee speaks faster, her words will still be vague."}]},
-    {id:"a1u5-l10-x4", after:2, type:"mcq", q:"Your take A and take B show almost no difference. What does that mean?", options:[
+    {id:"a1u5-l10-x4", after:2, type:"mcq", q:"A 1996 study found that gestures helped people talk about space more fluently. You describe a room twice, hands still and then free, and hear almost no difference. What does that mean?", options:[
       {t:"You did the task wrong", why:"You may have done everything right. People get different results."},
       {t:"The 1996 study must have been false or badly done", why:"The study found an average effect, and one person’s result can’t disprove that."},
       {t:"It’s normal: the effect was an average", ok:true, why:"Some people see a big change, and others see none."},
       {t:"You should never gesture", why:"Your gestures can still help listeners, even if you weren’t more fluent."}]},
-    {id:"a1u5-l10-x5", after:4, type:"spot", q:"Tap the cues on this talk card that are used well.", ask:"is used well", parts:[
+    {id:"a1u5-l10-x5", after:4, type:"spot", q:"A talk card uses ‖ for pause, ✋ for gesture, → for move, 🙂 for smile and 👀 for where to look. Tap the cues that are used well.", ask:"is used well", parts:[
       {t:"‖ before the key number", flag:true, why:"With a pause before it, people notice the key number."}," ",
       {t:"✋ on every single sentence", flag:false, why:"If you plan a gesture for every sentence, your talk starts to look like a dance."}," ",
       {t:"→ step to a new spot at “Second…”", flag:true, why:"When you move at “Second…”, people can see that a new point is starting."}," ",
@@ -1803,7 +1803,7 @@ ICA.addUnit({
      {t:"Glance at her phone between sentences", why:"If Shira looks at a screen, her colleague will think that she isn’t listening."}]},
    /* ---- Lesson 3 ---- */
    {id:"a1u5-q13", lesson:"a1u5-l3", level:1, q:"What are display rules?", options:[
-     {t:"Rules for how to set up a screen", why:"In this unit, the term is about feelings, not screens."},
+     {t:"Rules for how to set up a screen", why:"Here, the term is about showing feelings, not about screens."},
      {t:"Social rules about showing feelings", ok:true, why:"Ekman and Friesen used the term with this meaning."},
      {t:"Rules that every face in the world follows, whatever the culture", why:"Display rules are different from group to group and from setting to setting."},
      {t:"Laws about what people may wear", why:"The term has nothing to do with clothes."}]},
@@ -1846,14 +1846,14 @@ ICA.addUnit({
    {id:"a1u5-q21", lesson:"a1u5-l4", level:2, q:"On a phone call, Mo explains the way to the fire exits while holding a pile of papers in both hands. He keeps saying “um” in the middle of sentences. What might help him?", options:[
      {t:"Put the papers down to free his hands", ok:true, why:"With free hands, speakers often find words about space and direction more easily."},
      {t:"Speak faster so the pauses are shorter", why:"Mo is looking for the right words, and speaking faster won’t help him find them."},
-     {t:"Hold the papers tighter to stay calm", why:"In the study from this lesson, people described space less fluently when their hands were still."},
+     {t:"Hold the papers tighter to stay calm", why:"In a 1996 study, people described space less fluently when their hands were still."},
      {t:"Nothing: the listener can’t see his hands", why:"Gestures help the speaker too, not only the listener."}]},
    {id:"a1u5-q22", lesson:"a1u5-l4", level:2, q:"Dev uses the same chopping gesture on every sentence. What is the problem?", options:[
      {t:"Chopping gestures are rude everywhere", why:"The gesture isn’t rude. If Dev repeats it all the time, it just doesn’t mean anything."},
      {t:"The gesture no longer shows anything, so it distracts", ok:true, why:"A gesture helps when it shows size, order or contrast. Dev’s gesture shows none of these anymore."},
      {t:"He should gesture only with his left hand", why:"It doesn’t matter which hand Dev uses."},
      {t:"Gestures should be below the waist", why:"The usual advice is to gesture between your waist and your shoulders."}]},
-   {id:"a1u5-q23", lesson:"a1u5-l4", level:3, q:"Aiko explains a machine to colleagues in several countries. Which plan follows the lesson best?", options:[
+   {id:"a1u5-q23", lesson:"a1u5-l4", level:3, q:"Aiko explains a machine to colleagues in several countries. Which plan is best?", options:[
      {t:"Use many emblems to save words", why:"Emblems may mean different things to different people."},
      {t:"Illustrators, facts in words, pointing with an open hand", ok:true, why:"People in different countries understand illustrators more easily, and the words make everything exact."},
      {t:"Keep her hands in her pockets to avoid offense", why:"Without gestures, Aiko would lose the help they give."},
@@ -1865,7 +1865,7 @@ ICA.addUnit({
      {t:"Only during pauses", why:"Most gestures come together with words, not in the pauses."}]},
    /* ---- Lesson 5 ---- */
    {id:"a1u5-q25", lesson:"a1u5-l5", level:1, q:"What is a home base for a speaker?", options:[
-     {t:"The room where you practice your talk before the day", why:"In this unit, a home base is a position of your body."},
+     {t:"The room where you practice your talk before the day", why:"For a speaker, a home base is a way of standing, not a room."},
      {t:"A balanced position you start from and return to", ok:true, why:"Your feet are hip-width apart, your weight is even and your knees are soft."},
      {t:"The lectern you stand behind to speak", why:"A lectern is a piece of furniture. A home base is a way of standing."},
      {t:"The first slide you show at the start of a talk", why:"A home base has nothing to do with slides."}]},
@@ -1920,7 +1920,7 @@ ICA.addUnit({
      {t:"A circle or U-shape", ok:true, why:"Everyone can talk and see the others’ faces."},
      {t:"Everyone standing in a line", why:"In a line, people can’t see each other."},
      {t:"You at a desk, volunteers in a corridor", why:"The volunteers can’t have a good discussion if they’re out in a corridor."}]},
-   {id:"a1u5-q36", lesson:"a1u5-l6", level:1, q:"What does expectancy violations theory say?", options:[
+   {id:"a1u5-q36", lesson:"a1u5-l6", level:1, q:"What does expectancy violations theory say about someone who comes unusually close?", options:[
      {t:"Breaking distance expectations always ends badly, whoever does it", why:"According to the theory, it can end well or badly."},
      {t:"It depends on how people see each other", ok:true, why:"It can feel warm when a friend comes close, but threatening when a rival does."},
      {t:"People never notice distance", why:"The theory says that we do notice distance."},
@@ -1959,7 +1959,7 @@ ICA.addUnit({
    /* ---- Lesson 8 ---- */
    {id:"a1u5-q43", lesson:"a1u5-l8", level:1, q:"What is a behavior baseline?", options:[
      {t:"How a person usually behaves", ok:true, why:"If you know what’s normal for someone, you can notice changes. They matter more than single cues."},
-     {t:"The lowest score on a test", why:"“Baseline” has another meaning in this unit. It’s about behavior."},
+     {t:"The lowest score on a test", why:"“Baseline” has another meaning here. It’s about how a person behaves."},
      {t:"The first impression you have of someone", why:"You need to know how someone normally behaves over time, and a first impression is too short for that."},
      {t:"A rule for good posture", why:"A good, balanced position is called a home base."}]},
    {id:"a1u5-q44", lesson:"a1u5-l8", level:2, q:"A training video tells interviewers they can spot a lying candidate by watching for nervous movements. What should an interviewer do instead?", options:[
@@ -1969,7 +1969,7 @@ ICA.addUnit({
      {t:"Trust the video, as trained officers can do it", why:"Reviews found that trained people also detect lies at about chance level."}]},
    {id:"a1u5-q45", lesson:"a1u5-l8", level:3, q:"Zainab, usually lively, is quiet in a meeting the day after her team lost a big client. What should her colleague do first?", options:[
      {t:"Decide she is angry at the team", why:"The colleague would only be guessing at Zainab’s feelings."},
-     {t:"Notice the change, then ask openly", ok:true, why:"The colleague follows the steps from the lesson. They notice the baseline, the cluster, the context and the change, and then they check by asking."},
+     {t:"Notice the change, then ask openly", ok:true, why:"The colleague compares this with how Zainab usually is, thinks about the context, and then checks by asking."},
      {t:"Tell the manager she seems negative", why:"The colleague would be turning a guess into a judgment."},
      {t:"Ignore it, since body signals never mean anything useful", why:"Signals can be useful clues, so they’re worth checking."}]},
    {id:"a1u5-q46", lesson:"a1u5-l8", level:2, q:"A colleague says, “I saw a tiny flash of fear on his face, so he’s hiding something.” What is the best reply?", options:[
@@ -1986,7 +1986,7 @@ ICA.addUnit({
      {t:"Several signals together", ok:true, why:"Several cues together tell you more than one."},
      {t:"A group of people standing together", why:"The word “cluster” isn’t about people here. It’s about signals."},
      {t:"One very strong signal", why:"One signal isn’t a cluster, even if it’s very strong."},
-     {t:"A list of body language meanings", why:"The lesson warns you about lists like this."}]},
+     {t:"A list of body language meanings", why:"Lists like this can mislead you, because one signal can mean many things."}]},
    /* ---- Lesson 9 ---- */
    {id:"a1u5-q49", lesson:"a1u5-l9", level:1, q:"What is backlighting on a video call?", options:[
      {t:"Bright light behind you", ok:true, why:"The camera adjusts to the bright background, so your face gets dark."},
@@ -2019,9 +2019,9 @@ ICA.addUnit({
      {t:"Because most cameras can’t focus on anything closer than that", why:"Most cameras can focus closer than that. You sit there because you look better on screen."},
      {t:"To hide the background", why:"If you sit back, people usually see more of the background."}]},
    /* ---- Lesson 10 ---- */
-   {id:"a1u5-q55", lesson:"a1u5-l10", level:2, q:"In the two-take experiment, Ines had fewer mid-phrase “um”s with free hands. What does this most likely show?", options:[
-     {t:"Gestures helped her find words", ok:true, why:"The 1996 study found this pattern too."},
-     {t:"She is lying in take A", why:"Fillers aren’t signs of lying."},
+   {id:"a1u5-q55", lesson:"a1u5-l10", level:2, q:"Ines describes a room twice. With free hands, she has fewer “um”s in the middle of phrases than with still hands. What does this most likely show?", options:[
+     {t:"Gestures helped her find words", ok:true, why:"A 1996 study found this too: gestures helped people talk about space."},
+     {t:"She was lying while her hands were still", why:"Fillers aren’t signs of lying."},
      {t:"Gestures always make speech faster for everyone", why:"The study was about how fluently people talk about space, and the effect isn’t the same for everyone."},
      {t:"Her microphone worked better", why:"Ines used the same setup for both takes."}]},
    {id:"a1u5-q56", lesson:"a1u5-l10", level:2, q:"How many body cues does the lesson suggest planning for a 90-second talk card?", options:[
@@ -2029,13 +2029,13 @@ ICA.addUnit({
      {t:"Four to six, for the key moments", ok:true, why:"Plan cues only for the few moments that matter."},
      {t:"None at all; let it all come naturally", why:"A few planned cues help people notice your key moments."},
      {t:"At least twenty, to be well prepared", why:"Twenty cues are far too many for 90 seconds."}]},
-   {id:"a1u5-q57", lesson:"a1u5-l10", level:1, q:"Why record the after take before listening to the starting take?", options:[
+   {id:"a1u5-q57", lesson:"a1u5-l10", level:1, q:"You want to compare recordings from before and after practice. Why make the second recording before you listen to the first?", options:[
      {t:"So the first take doesn’t influence you", ok:true, why:"The comparison is only fair if you do the task fresh."},
-     {t:"Because the Lab deletes the first take once you record again", why:"The Lab doesn’t delete it. You can play both takes."},
+     {t:"Because the first recording is deleted once you record again", why:"The first recording isn’t deleted. You can play both."},
      {t:"To save time", why:"You do it to make the comparison fair, not to save time."},
      {t:"Because the tasks are different", why:"You do the same task in both takes."}]},
-   {id:"a1u5-q58", lesson:"a1u5-l10", level:3, q:"Comparing his two takes, Teo finds he still shifts his weight but uses far better words for direction. What is the best next step?", options:[
-     {t:"Work on everything from the unit at once, starting tomorrow", why:"It’s more realistic to work on one habit at a time."},
+   {id:"a1u5-q58", lesson:"a1u5-l10", level:3, q:"Teo compares recordings and mirror notes from before and after practice. He still shifts his weight, but uses far better words for direction. What is the best next step?", options:[
+     {t:"Work on every body habit at once, starting tomorrow", why:"It’s more realistic to work on one habit at a time."},
      {t:"Practice a home base for a week", ok:true, why:"Teo can concentrate on one clear habit, practice it and check it."},
      {t:"Stop recording himself", why:"Teo needs the recordings to see his progress."},
      {t:"Try a power pose instead", why:"Teo would still shift his weight."}]},

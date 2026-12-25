@@ -363,17 +363,17 @@ ICA.addUnit({
       {t:"Ask “What was the name of your first pet?” as a security question", b:1, why:"Other people can often guess the answer or find it online. NIST says that services must not ask security questions."},
       {t:"Force a password change when there is evidence it was leaked", b:0, why:"If somebody else may know the password, it has to be changed. This is the only time when a change is required."}
     ]},
-    {id:"t1u3-l2-x3", after:3, type:"number", q:"A different generator picks words at random from a smaller list of 2,000 words. How many times more possible passphrases are there with **4** words than with **3** words?", answer:2000, tol:0, unit:"times", why:"For each word, there are 2,000 choices. Three words give 2,000 × 2,000 × 2,000 possible passphrases, and a fourth word multiplies that by 2,000 again. So there are exactly 2,000 times as many.", wrongs:[
+    {id:"t1u3-l2-x3", after:3, type:"number", q:"A passphrase generator picks words at random from a list of 2,000 words. How many times more possible passphrases are there with **4** words than with **3** words?", answer:2000, tol:0, unit:"times", why:"For each word, there are 2,000 choices. Three words give 2,000 × 2,000 × 2,000 possible passphrases, and a fourth word multiplies that by 2,000 again. So there are exactly 2,000 times as many.", wrongs:[
       {v:1.33, tol:0.01, why:"You compared the number of words (4 ÷ 3). But each extra word multiplies the number of possible passphrases."},
       {v:8000, tol:0, why:"You multiplied 2,000 by the number of words (4). The extra word multiplies the total by 2,000 only once."},
       {v:2001, tol:0, why:"You’re close, but you have to multiply, not add. Any of the 2,000 words can follow each passphrase, so there are exactly 2,000 times as many."},
-      {v:7776, tol:0, why:"The EFF list has 7,776 words, but this generator uses a list of 2,000 words. Each extra word multiplies the possibilities by 2,000."}
+      {v:7776, tol:0, why:"A well-known word list from the EFF has 7,776 words, but this generator uses a list of 2,000 words. Each extra word multiplies the possibilities by 2,000."}
     ], hint2:"Write the total for 3 words as 2,000 × 2,000 × 2,000, then add one more word."},
     {id:"t1u3-l2-x8", after:4, type:"mcq", q:"Wen is choosing passphrases. For which account should she use **five** random words rather than three?", options:[
-      {t:"Her password manager, which protects all her other passwords", ok:true, why:"If someone cracks this passphrase, they can see every password Wen has saved. In Your turn 2, you saw how much each extra word adds."},
+      {t:"Her password manager, which protects all her other passwords", ok:true, why:"If someone cracks this passphrase, they can see every password Wen has saved. Each extra random word makes it much harder to crack."},
       {t:"A recipe website she rarely uses", why:"For an everyday account like this one, three random words are fine, as long as Wen uses them only there and saves them in her manager."},
       {t:"Every account the same, so she only has to remember one", why:"If Wen uses one passphrase everywhere, she’s reusing it. A leak at one site would open all her other accounts."},
-      {t:"None: the number of words makes no difference", why:"The number of words makes a big difference. As the code showed, each random word multiplies the possibilities by the size of the word list."}
+      {t:"None: the number of words makes no difference", why:"The number of words makes a big difference. Each random word multiplies the possibilities by the size of the word list."}
     ]}
    ],
    apply:{intro:"Practice with made-up passphrases only. Your real one comes in Lesson 4.", tasks:[
@@ -2170,7 +2170,7 @@ ICA.addUnit({
      {t:"Two-step verification on his email", why:"This would stop a later step. The attacker could still try the password, and then the second step would block them."},
      {t:"Checking his email settings for unknown rules", why:"This would only help Oluwaseun find the attacker after they’re already in."}
    ]},
-   {id:"t1u3-q46", lesson:"t1u3-l1", level:1, q:"Which of the five basic habits stops a scam message to your contacts at the very last step?", options:[
+   {id:"t1u3-q46", lesson:"t1u3-l1", level:1, q:"Which security habit stops a scam message to your contacts at the very last step?", options:[
      {t:"Contacts checking by calling you on a number they know", ok:true, why:"Even if someone takes over your account, your contacts can call the number they know and find out that the request is fake."},
      {t:"Installing updates on every phone and computer you use", why:"Updates fix flaws in software. They don’t help once someone is already using your account to message people."},
      {t:"Backups", why:"Backups protect your files, but not your contacts’ money."},
@@ -2245,10 +2245,10 @@ ICA.addUnit({
      {t:"Your password manager’s primary passphrase", why:"This is your most important secret. Never type it anywhere except in the password manager itself."}
    ]},
    {id:"t1u3-q49", lesson:"t1u3-l2", level:1, q:"In the Python Lab, what does `print(7776 ** 2)` show?", options:[
-     {t:"`60466176`", ok:true, why:"`**` means “to the power of”, so Python calculates 7,776 × 7,776. This is the number of two-word passphrases from the EFF list."},
+     {t:"`60466176`", ok:true, why:"Two stars mean “to the power of”, so Python calculates 7,776 × 7,776. This is the number of two-word passphrases from a list of 7,776 words."},
      {t:"`15552`", why:"You multiplied 7,776 × 2. One `*` multiplies, but two `**` raise a number to a power."},
      {t:"`77762`", why:"Python doesn’t write the 2 after the other digits. It calculates with the numbers."},
-     {t:"An error, because `**` isn’t allowed", why:"`**` is Python’s sign for a power. You used it in Your turn 1."}
+     {t:"An error, because `**` isn’t allowed", why:"Two stars are Python’s sign for a power, so there’s no error."}
    ]},
    /* ---- Lesson 4 (t1u3-l7) · Password managers and breaches ---- */
    {id:"t1u3-q13", lesson:"t1u3-l7", level:2, q:"How does a password manager help protect you from phishing?", options:[
@@ -2386,7 +2386,7 @@ ICA.addUnit({
      {t:"It is a look-alike domain", why:"This domain doesn’t imitate another name. Look at its ending, which is a normal one."},
      {t:"The domain is only `co.uk`", why:"`co.uk` is only the ending, and many companies use it. The name before it tells you who the owner is."}
    ]},
-   {id:"t1u3-q57", lesson:"t1u3-l4", level:2, q:"In the Python Lab, what does `print(\"www.greenleaf.example\".split(\".\"))` show?", options:[
+   {id:"t1u3-q57", lesson:"t1u3-l4", level:2, q:"In Python, what does `print(\"www.greenleaf.example\".split(\".\"))` show?", options:[
      {t:"`['www', 'greenleaf', 'example']`", ok:true, why:"`.split(\".\")` cuts the text at every dot and shows the pieces as a list. If you read it from the right, you see `example` first, then `greenleaf`."},
      {t:"`['www.greenleaf.example']`", why:"You’d get this if the text had no dots. This one has two dots, so Python cuts it into three pieces."},
      {t:"`['www', 'greenleaf.example']`", why:"`.split` cuts at every dot, so it cuts at the second one too."},
@@ -2486,7 +2486,7 @@ ICA.addUnit({
      {t:"So that anyone who finds the device can unlock it", why:"A stranger who finds the device shouldn’t be able to unlock it, so keep the key safely away from it."}
    ]},
    {id:"t1u3-q61", lesson:"t1u3-l10", level:1, q:"How many times more possible PINs does a 6-digit PIN have than a 4-digit PIN?", options:[
-     {t:"100 times", ok:true, why:"10 ** 6 is 1,000,000 and 10 ** 4 is 10,000. When you divide them, you get 100, as in Your turn 1."},
+     {t:"100 times", ok:true, why:"10 ** 6 is 1,000,000 and 10 ** 4 is 10,000. When you divide them, you get 100."},
      {t:"2 times", why:"A 6-digit PIN has two more digits, but each one multiplies the possibilities by 10."},
      {t:"20 times", why:"You calculated 2 × 10. Each extra digit multiplies by 10, so for two extra digits you need 10 × 10."},
      {t:"1,000,000 times", why:"There are 1,000,000 possible 6-digit PINs. The question asks how many times more that is than with 4 digits."}
@@ -2498,7 +2498,7 @@ ICA.addUnit({
      {t:"Buy a new phone with the same number", why:"Mia should have the SIM blocked soon. But first, she needs to lock the phone from another device."}
    ]},
    {id:"t1u3-q63", lesson:"t1u3-l10", level:2, q:"Why must Find My or Find Hub be turned on **before** a phone is lost?", options:[
-     {t:"It can’t be switched on from another device once the phone is gone", ok:true, why:"The setting is on the phone itself, so check it now (Your turn 3)."},
+     {t:"It can’t be switched on from another device once the phone is gone", ok:true, why:"The setting is on the phone itself, so check it now."},
      {t:"It only works in the first hour after it is turned on", why:"It works for as long as it’s turned on."},
      {t:"It slows the phone down if turned on later", why:"Your phone won’t get slower when you turn it on."},
      {t:"The phone company turns it on only for new phones", why:"You control this setting yourself. The phone company doesn’t."}
@@ -2553,16 +2553,16 @@ ICA.addUnit({
      {t:"Reply to the scam text asking for a refund", why:"A reply only shows that Lucía’s number is active, and then she may get even more scams."},
      {t:"Call the phone number shown on the fake page", why:"The phone number on the fake page belongs to the scammers."}
    ]},
-   {id:"t1u3-q44", lesson:"t1u3-l12", level:3, q:"Priya’s email account was hacked, and she has just got back in. Following this lesson’s plan, what should she check before changing the password?", options:[
+   {id:"t1u3-q44", lesson:"t1u3-l12", level:3, q:"Priya’s email account was hacked, and she has just got back in. What should she check before changing the password?", options:[
      {t:"Forwarding rules, filters and recovery details she doesn’t recognize", ok:true, why:"Attackers add these so that they can get back in. If Priya removes them first, her mail is no longer secretly copied to the attacker. (The NCSC says to check rules and forwarding before you change passwords. It’s also a good idea to check the recovery details.)"},
-     {t:"Whether her antivirus is up to date", why:"Priya should update her devices, but that comes later in the plan. First, she has to take away the attacker’s hidden access."},
+     {t:"Whether her antivirus is up to date", why:"Priya should update her devices, but that can come later. First, she has to take away the attacker’s hidden access."},
      {t:"Her social media privacy settings", why:"Priya can check these another day. They don’t stop an attacker who has set up forwarding on her email."},
      {t:"Whether her new password meets all of the site’s length and symbol rules", why:"The new password matters, but if there are still forwarding rules, the attacker can keep reading Priya’s mail."}
    ]},
-   {id:"t1u3-q69", lesson:"t1u3-l12", level:2, q:"Why does the plan say to sign out other devices **after** changing the password, not before?", options:[
+   {id:"t1u3-q69", lesson:"t1u3-l12", level:2, q:"Your email was hacked. Why should you sign out other devices **after** changing the password, not before?", options:[
      {t:"Otherwise the attacker could sign straight back in with the old password", ok:true, why:"Signing out other devices only helps when the old password no longer works."},
-     {t:"Signing out first would delete her emails", why:"Your emails aren’t deleted when you sign out devices."},
-     {t:"The email provider doesn’t allow sign-outs until the password has been changed", why:"You can sign out devices at any time. The plan puts the new password first because that’s safer."},
+     {t:"Signing out first would delete your emails", why:"Your emails aren’t deleted when you sign out devices."},
+     {t:"The email provider doesn’t allow sign-outs until the password has been changed", why:"You can sign out devices at any time. It’s just safer to set the new password first."},
      {t:"It doesn’t matter which comes first", why:"The order does matter. While the old password still works, the attacker could sign back in."}
    ]},
    {id:"t1u3-q70", lesson:"t1u3-l12", level:1, q:"Where do you check for forwarding in Gmail?", options:[
@@ -2578,7 +2578,7 @@ ICA.addUnit({
      {t:"It is safe if they already know details of her case", why:"Scammers may know the details because they ran the first scam."}
    ]},
    {id:"t1u3-q72", lesson:"t1u3-l12", level:3, q:"Omar finds a filter in his email that deletes every message containing “password reset” or “new sign-in”. Why would an attacker add this?", options:[
-     {t:"To hide the alerts that would tell him someone is in his account", ok:true, why:"If the alerts and reset emails are deleted, Omar doesn’t notice the attacker. He should remove the filter and follow the plan."},
+     {t:"To hide the alerts that would tell him someone is in his account", ok:true, why:"If the alerts and reset emails are deleted, Omar doesn’t notice the attacker. He should remove the filter and secure the account."},
      {t:"To save space in his inbox", why:"A filter that hides security alerts isn’t there to save space. It’s a sign that someone has taken over the account."},
      {t:"Email providers add it automatically", why:"Email providers don’t hide security alerts from you."},
      {t:"To block spam", why:"Real security alerts aren’t spam. If they’re deleted, it only helps an attacker."}

@@ -705,7 +705,7 @@ ICA.addUnit({
      "id": "s1u5-l1-x6",
      "after": 3,
      "type": "order",
-     "q": "Someone wants to learn a new stitch from a video. Put the steps in the order that this lesson suggests.",
+     "q": "Someone wants to learn a new stitch from a video. Put the steps in a sensible order.",
      "items": [
       {
        "t": "Watch the stitch once, to see what good looks like",
@@ -1135,7 +1135,7 @@ ICA.addUnit({
      "id": "s1u5-l2-x4",
      "after": 5,
      "type": "number",
-     "q": "In the review from 2014, differences in deliberate practice went with 21% of the differences between people in music. What percentage of the differences was linked to other things, or to things that the studies couldn’t measure?",
+     "q": "A 2014 review found that differences in deliberate practice went with 21% of the differences between people in music. What percentage was linked to other things, or to things that the studies couldn’t measure?",
      "answer": 79,
      "tol": 0.5,
      "unit": "%",
@@ -1149,7 +1149,7 @@ ICA.addUnit({
       {
        "v": 74,
        "tol": 0.5,
-       "why": "74 is the rest for games: 100 − 26. For music, start from 21."
+       "why": "In games, practice went with 26%, so 74 is the rest there. For music, start from 21."
       }
      ]
     },
@@ -1505,7 +1505,7 @@ ICA.addUnit({
      "id": "s1u5-l3-x1",
      "after": 0,
      "type": "order",
-     "q": "From an earlier lesson: put the four steps of the loop in order, with this example from the badminton court.",
+     "q": "A badminton player practices a serve in a loop of four steps. Put the steps in order.",
      "items": [
       {
        "t": "“I want the shuttle to drop just behind the net.”",
@@ -1983,7 +1983,7 @@ ICA.addUnit({
      "id": "s1u5-l4-x2",
      "after": 3,
      "type": "sort",
-     "q": "Slip, gap or mix-up?",
+     "q": "What kind of mistake is each one: a slip, a gap or a mix-up?",
      "buckets": [
       "Slip",
       "Gap",
@@ -2064,7 +2064,7 @@ ICA.addUnit({
      "id": "s1u5-l4-x4",
      "after": 2,
      "type": "mcq",
-     "q": "In the small study of pianists, what went with better playing on the next day?",
+     "q": "In a small study, pianists practiced a hard passage. What went with better playing on the next day?",
      "options": [
       {
        "t": "More minutes of practice than the others",
@@ -2401,7 +2401,7 @@ ICA.addUnit({
      "id": "s1u5-l5-x1",
      "after": 0,
      "type": "match",
-     "q": "From an earlier lesson: match each mistake with the help that fits.",
+     "q": "Match each mistake with the help that fits.",
      "pairs": [
       [
        "You knew the word, but you were rushing",
@@ -2495,7 +2495,7 @@ ICA.addUnit({
      "id": "s1u5-l5-x4",
      "after": 3,
      "type": "sort",
-     "q": "Which change fits best: harder, easier or less?",
+     "q": "Should each learner make the practice harder, make it easier, or do less?",
      "buckets": [
       "Harder",
       "Easier",
@@ -2551,11 +2551,11 @@ ICA.addUnit({
       {
        "t": "Teaching it may help some students a little, in some schools",
        "ok": true,
-       "why": "This sentence fits both the doubts and the large experiment."
+       "why": "This sentence fits both the doubts and a large experiment."
       },
       {
        "t": "It works the same way for everyone, in every school that has tried it",
-       "why": "In the large experiment, the effect depended on the school."
+       "why": "In a large experiment, the effect depended on the school."
       }
      ]
     },
@@ -2882,7 +2882,7 @@ ICA.addUnit({
      "id": "s1u5-l6-x1",
      "after": 2,
      "type": "match",
-     "q": "Match each session with what its owner might say at the end.",
+     "q": "A learner practices a skill in four short sessions. Match each session with what the learner might say at the end.",
      "pairs": [
       [
        "Session 1: look and choose",
@@ -3021,7 +3021,7 @@ ICA.addUnit({
      "id": "s1u5-l6-x5",
      "after": 2,
      "type": "order",
-     "q": "This is session 2 for someone who’s learning a guitar chord change. Put it in order.",
+     "q": "Someone is learning a guitar chord change. Put the steps of their second practice session in order.",
      "items": [
       {
        "t": "Before opening the notes, remember what went wrong last time",
@@ -3033,7 +3033,7 @@ ICA.addUnit({
       },
       {
        "t": "Set one goal: four slow changes without stopping the beat",
-       "why": "The loop needs a clear aim before you start."
+       "why": "You need a clear aim before you start."
       },
       {
        "t": "Try, listen, and change one thing, several times",
@@ -3053,7 +3053,7 @@ ICA.addUnit({
      "id": "s1u5-l6-x6",
      "after": 4,
      "type": "mcq",
-     "q": "A nurse has changing work shifts and can’t set four dates. Which plan keeps the idea best?",
+     "q": "A nurse has changing work shifts and can’t set dates for four practice sessions. Which plan is best?",
      "options": [
       {
        "t": "Do all four sessions on the next day off, and be finished",
@@ -3064,7 +3064,7 @@ ICA.addUnit({
        "why": "A month with regular hours may not come soon."
       },
       {
-       "t": "Four sessions, each on the first free evening after two nights",
+       "t": "Four sessions, each on the first free evening after two nights of sleep",
        "ok": true,
        "why": "The nurse still has gaps between the sessions, and the dates can move."
       },
@@ -3133,7 +3133,7 @@ ICA.addUnit({
    "id": "s1u5-q01",
    "lesson": "s1u5-l1",
    "level": 1,
-   "q": "What does *know-how* mean in this lesson?",
+   "q": "What does *know-how* mean?",
    "options": [
     {
      "t": "Being able to name all the parts and tools of a skill",
@@ -3233,7 +3233,7 @@ ICA.addUnit({
    "id": "s1u5-q05",
    "lesson": "s1u5-l1",
    "level": 3,
-   "q": "In the experiments about watching, people saw a skill many times. Which conclusion goes **too far**?",
+   "q": "People who watched a skill like dart throwing many times felt surer that they could do it, but they weren’t better. Which conclusion goes **too far**?",
    "options": [
     {
      "t": "Feeling ready isn’t proof that you are",
@@ -3283,7 +3283,7 @@ ICA.addUnit({
    "id": "s1u5-q07",
    "lesson": "s1u5-l2",
    "level": 1,
-   "q": "What’s the right order of the loop in this lesson?",
+   "q": "You practice a skill in a loop of four steps. What’s the right order?",
    "options": [
     {
      "t": "Try, aim, change, check",
@@ -3311,8 +3311,8 @@ ICA.addUnit({
    "q": "What is the “10,000 hours” rule?",
    "options": [
     {
-     "t": "The result of the review from 2014",
-     "why": "The review looked at how much practice explains the differences between people. It didn’t give a number of hours."
+     "t": "The result of a 2014 review of studies about practice",
+     "why": "That review looked at how much practice explains the differences between people. It didn’t give a number of hours."
     },
     {
      "t": "The official definition of deliberate practice",
@@ -3325,7 +3325,7 @@ ICA.addUnit({
     },
     {
      "t": "The time that most people need to learn a language",
-     "why": "The lesson doesn’t say this, and the time depends on the person and the language."
+     "why": "The time depends a lot on the person and the language."
     }
    ]
   },
@@ -3358,7 +3358,7 @@ ICA.addUnit({
    "id": "s1u5-q10",
    "lesson": "s1u5-l2",
    "level": 2,
-   "q": "Every single try has worked for ten minutes. What does the lesson suggest?",
+   "q": "In practice, every single try has worked for ten minutes. What’s the best thing to do?",
    "options": [
     {
      "t": "Make it a little harder",
@@ -3408,7 +3408,7 @@ ICA.addUnit({
    "id": "s1u5-q12",
    "lesson": "s1u5-l2",
    "level": 3,
-   "q": "A pianist practices one difficult bar until it’s perfect. In the concert piece, it falls apart again. Which reason fits this lesson best?",
+   "q": "A pianist practices one difficult bar until it’s perfect. In the concert piece, it falls apart again. What’s the most likely reason?",
    "options": [
     {
      "t": "The bar was too short to be worth practicing",
@@ -3433,7 +3433,7 @@ ICA.addUnit({
    "id": "s1u5-q13",
    "lesson": "s1u5-l3",
    "level": 1,
-   "q": "What is feedback, as this lesson uses the word?",
+   "q": "When you’re practicing a skill, what is **feedback**?",
    "options": [
     {
      "t": "A grade or a score that a teacher gives at the end",
@@ -3458,7 +3458,7 @@ ICA.addUnit({
    "id": "s1u5-q14",
    "lesson": "s1u5-l3",
    "level": 1,
-   "q": "What did the review of 435 studies find?",
+   "q": "A review of 435 studies looked at feedback. What did it find?",
    "options": [
     {
      "t": "Feedback always helps, whatever it says",
@@ -3508,7 +3508,7 @@ ICA.addUnit({
    "id": "s1u5-q16",
    "lesson": "s1u5-l3",
    "level": 2,
-   "q": "Two coworkers give you opposite advice about how to end a customer call. What does this lesson suggest?",
+   "q": "Two coworkers give you opposite advice about how to end a customer call. What’s the best thing to do?",
    "options": [
     {
      "t": "Try each way on a real or practice call, and compare",
@@ -3658,7 +3658,7 @@ ICA.addUnit({
    "id": "s1u5-q22",
    "lesson": "s1u5-l4",
    "level": 2,
-   "q": "Which note is most useful in the last column of an error log?",
+   "q": "An error log has a last column for “next time.” Which note is most useful there?",
    "options": [
     {
      "t": "When I’ve pinned the hem, I’ll try it on",
@@ -3683,7 +3683,7 @@ ICA.addUnit({
    "id": "s1u5-q23",
    "lesson": "s1u5-l4",
    "level": 3,
-   "q": "A learner writes down all forty mistakes from one language lesson, feels tired, and never opens the notebook again. Which change fits this lesson best?",
+   "q": "A learner writes down all forty mistakes from one language lesson, feels tired, and never opens the notebook again. Which change is best?",
    "options": [
     {
      "t": "Write the forty mistakes in a nicer notebook, sorted by color",
@@ -3833,11 +3833,11 @@ ICA.addUnit({
    "id": "s1u5-q29",
    "lesson": "s1u5-l5",
    "level": 3,
-   "q": "A coach tells a runner, “You didn’t improve because you didn’t believe in yourself.” What does the research in this lesson say about this?",
+   "q": "A coach tells a runner, “You didn’t improve because you didn’t believe in yourself.” What does research on beliefs and learning say about this?",
    "options": [
     {
      "t": "It agrees, because mindset decides most of what people achieve",
-     "why": "The two large reviews found a weak link overall."
+     "why": "Two large reviews found a weak link overall."
     },
     {
      "t": "It says that belief is harmful, and coaches should avoid the topic",
@@ -3858,7 +3858,7 @@ ICA.addUnit({
    "id": "s1u5-q30",
    "lesson": "s1u5-l5",
    "level": 3,
-   "q": "Someone in a hard year with night shifts and a sick parent plays one song every Sunday, and doesn’t improve. How does this lesson see it?",
+   "q": "Someone in a hard year with night shifts and a sick parent plays one song every Sunday, and doesn’t improve. What’s a fair view of this?",
    "options": [
     {
      "t": "Keeping a skill in a hard year can be a good decision",
@@ -3883,7 +3883,7 @@ ICA.addUnit({
    "id": "s1u5-q31",
    "lesson": "s1u5-l6",
    "level": 1,
-   "q": "What is the job of session 1?",
+   "q": "In a plan of four practice sessions, what is the job of the first one?",
    "options": [
     {
      "t": "To repeat the hard part until it’s perfect",
@@ -3908,7 +3908,7 @@ ICA.addUnit({
    "id": "s1u5-q32",
    "lesson": "s1u5-l6",
    "level": 1,
-   "q": "Why does session 4 come after a longer gap?",
+   "q": "In a plan of four practice sessions, why does the last one come after a longer gap?",
    "options": [
     {
      "t": "To find out what has stayed",
@@ -3917,10 +3917,10 @@ ICA.addUnit({
     },
     {
      "t": "To give you time to buy better tools and materials",
-     "why": "You don’t need the gap for shopping, and most skills here need very few tools."
+     "why": "You don’t need the gap for shopping, and you can practice with the tools that you already have."
     },
     {
-     "t": "Because people need a holiday after three sessions",
+     "t": "Because people need a vacation after three sessions",
      "why": "Rest is good, but this isn’t why there’s a longer gap."
     },
     {
@@ -3933,7 +3933,7 @@ ICA.addUnit({
    "id": "s1u5-q33",
    "lesson": "s1u5-l6",
    "level": 2,
-   "q": "Which session 3 fits a person who practiced one salsa turn in session 2?",
+   "q": "Session 2 was about one salsa turn. Session 3 is for mixing and varying. Which plan fits session 3?",
    "options": [
     {
      "t": "The same turn, with the same song, twenty more times",
@@ -3958,7 +3958,7 @@ ICA.addUnit({
    "id": "s1u5-q34",
    "lesson": "s1u5-l6",
    "level": 2,
-   "q": "Someone missed session 3 because a child was ill. What does the lesson suggest?",
+   "q": "Someone planned four practice sessions and missed the third because a child was ill. What’s the best thing to do?",
    "options": [
     {
      "t": "Start the whole plan again from session 1, on a better week",
@@ -3971,7 +3971,7 @@ ICA.addUnit({
     },
     {
      "t": "Do sessions 3 and 4 together on the same evening to catch up",
-     "why": "Then there would be no gap before the real test."
+     "why": "Then there would be no gap before the last session, which shows how much has stayed."
     },
     {
      "t": "Skip session 3 and never mention it",

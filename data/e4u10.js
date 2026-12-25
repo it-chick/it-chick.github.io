@@ -379,7 +379,7 @@ ICA.addUnit({
       ["*Wall* advisory opinion (2004)","Article 51 concerns attacks by one state against another","The ICJ read Article 51 narrowly here, which matters for attacks by non-state actors."],
       ["South Summit, Havana (2000)","Rejects a “right” of humanitarian intervention","The Group of 77 stated this position at the summit."]
     ]},
-    {id:"e4u10-l3-x3", type:"sort", q:"Place each scenario on the timing spectrum.", buckets:["Attack under way","Imminent attack","Not imminent"], items:[
+    {id:"e4u10-l3-x3", type:"sort", q:"How close in time is the attack in each scenario?", buckets:["Attack under way","Imminent attack","Not imminent"], items:[
       {t:"Missiles from State B are striking State A’s cities.", b:0, why:"An armed attack is already happening, so Article 51 applies directly."},
       {t:"State B’s fleet is sailing toward A with launch orders already issued, according to reliable intelligence.", b:1, why:"The attack is about to happen, so this is a case of anticipatory self-defense. Lawyers would judge it by the Caroline standard."},
       {t:"State B might build a weapon in five years that could threaten A.", b:2, why:"The threat is distant and uncertain. Using force now would be preventive, and that’s widely rejected without Council approval."},
@@ -513,7 +513,7 @@ ICA.addUnit({
       {v:100, tol:0, why:"You calculated 300 − 200, as if one state could take its full 200 nm. A median line divides the distance equally."},
       {v:300, tol:0, why:"300 nm is the whole distance between the coasts. The question asks for one state’s share."}
     ], hint2:"The median line is halfway between the two coasts."},
-    {id:"e4u10-l4-x3", type:"sort", q:"Under Article 121 and the arbitration’s reading of it, what does each feature generate?", buckets:["Full zones (EEZ and shelf)","Territorial sea only","No zones of its own"], items:[
+    {id:"e4u10-l4-x3", type:"sort", q:"Under Article 121 of UNCLOS, as read by the 2016 South China Sea tribunal, what does each feature generate?", buckets:["Full zones (EEZ and shelf)","Territorial sea only","No zones of its own"], items:[
       {t:"A large island with towns, farms and an economy of its own", b:0, why:"This is a full island under Article 121(2), so it has all the zones."},
       {t:"A bare high-tide rock that cannot sustain human habitation or economic life", b:1, why:"Under Article 121(3), a rock like this gets only 12 nm."},
       {t:"A reef visible only at low tide, far from any other land", b:2, why:"The reef is a low-tide elevation. Outside any territorial sea, it doesn’t generate a territorial sea of its own."},
@@ -526,7 +526,7 @@ ICA.addUnit({
       {t:"Whether the high-tide Spratly features generate an EEZ.", why:"The tribunal did decide this. It found that they’re rocks with no EEZ."},
       {t:"Whether island-building harmed the marine environment.", why:"The tribunal did decide this. It found severe harm to coral reefs."}
     ]},
-    {id:"e4u10-l4-x5", type:"spot", q:"A practice news paragraph on the arbitration. Tap each sentence that is **inaccurate or not neutral**.", ask:"inaccurate or not neutral", parts:[
+    {id:"e4u10-l4-x5", type:"spot", q:"A practice news paragraph on the 2016 South China Sea arbitration. Tap each sentence that is **inaccurate or not neutral**.", ask:"inaccurate or not neutral", parts:[
       {t:"In 2016 an arbitral tribunal under UNCLOS ruled on a case brought by the Philippines.", flag:false, why:"The sentence gives the facts and doesn’t take a side."},
       " ",
       {t:"The tribunal awarded the Spratly Islands to the Philippines.", flag:true, why:"The tribunal didn’t rule on sovereignty over any feature."},
@@ -682,7 +682,7 @@ ICA.addUnit({
       " ",
       {t:"The Court has no police and depends on states to make arrests.", flag:false, why:"The post is right about this. The Court needs states to make arrests for it."}
     ]},
-    {id:"e4u10-l5-x7", type:"mcq", q:"Which statement about the ECCC in Cambodia is most balanced?", options:[
+    {id:"e4u10-l5-x7", type:"mcq", q:"Which statement about the ECCC, the Khmer Rouge tribunal in Cambodia, is most balanced?", options:[
       {t:"It drew public interest but was slow, costly and criticized.", ok:true, why:"The court drew large public attendance and built a lasting archive. But it convicted only three people and faced allegations of political interference. The statement gives the main points of both supporters and critics."},
       {t:"It was a complete failure that achieved nothing.", why:"The statement is one-sided. The court convicted senior leaders, including for genocide, and it reached many people."},
       {t:"It was a purely international court with no Cambodian judges.", why:"The ECCC was a hybrid court with both Cambodian and international judges."},

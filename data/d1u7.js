@@ -179,8 +179,8 @@ ICA.addUnit({
       {t:"B", ok:true, why:"This spread has narrow inside margins, wider outside margins and the widest margin at the bottom."}
     ]},
     {id:"d1u7-l1-x8", after:12, type:"sort", q:"You changed a square post to the Story format. Which of these still need fixing?", buckets:["Needs fixing","Fine"], items:[
-      {t:"The tagline is in the shaded band at the bottom", b:0, why:"Phone apps often cover that area with buttons and captions, so the tagline may be hidden."},
-      {t:"The picture runs into the top shaded band, with no words in it", b:1, why:"Pictures may go into the shaded band. You only need to keep key words out of it."},
+      {t:"The tagline is at the very bottom of the screen", b:0, why:"Phone apps often cover that area with buttons and captions, so the tagline may be hidden."},
+      {t:"A picture with no words in it runs to the very top of the screen", b:1, why:"Pictures may go there. Apps often cover the top and bottom of a Story, so you only need to keep key words out of those areas."},
       {t:"A big empty gap in the middle, left over from stretching", b:0, why:"The gap is there because the old positions were stretched. Lay the page out again instead."},
       {t:"The text blocks start at the left margin", b:1, why:"Text blocks that start at the left margin are well aligned."},
       {t:"The title touches the right edge of the page", b:0, why:"The title should stay inside the margins, like every text block."}
@@ -454,7 +454,7 @@ ICA.addUnit({
       {t:"A newspaper front page with eight stories", why:"Eight stories on one page need many columns."},
       {t:"A website home page on a wide computer screen", why:"A wide screen usually needs several columns."}
     ]},
-    {id:"d1u7-l3-x2", after:1, type:"mcq", q:"Body text is 10 pt on an A4 page, with 499 pt inside the margins. Using the half-the-size rule, how many text columns give a comfortable measure?", options:[
+    {id:"d1u7-l3-x2", after:1, type:"mcq", q:"Body text is 10 pt, and a character is about half that wide. An A4 page has 499 pt inside the margins. How many text columns give comfortable line lengths?", options:[
       {t:"Two", ok:true, why:"Each column is about 245 pt wide, and 245 ÷ 5 pt per character gives about 49 characters."},
       {t:"One", why:"499 ÷ 5 gives about 100 characters per line, which is too long."},
       {t:"Three", why:"Each column is about 160 pt wide, and 160 ÷ 5 gives about 32 characters. That’s short for body text."},
@@ -611,7 +611,7 @@ ICA.addUnit({
       {t:"8", why:"8 would be 2 columns × 4 rows, but the picture stops above the last row."},
       {t:"16", why:"The whole grid has 16 modules, and the picture covers only part of it."}
     ]},
-    {id:"d1u7-l4-x3", after:1, type:"number", q:"A page is 600 px tall with margins of 40 and 4 rows. The gap between rows is 20 px. How tall is one row?", answer:115, tol:0.5, unit:"px", why:"600 − 2 × 40 = 520. There are 3 gaps: 3 × 20 = 60. 520 − 60 = 460, and 460 ÷ 4 = 115 px.", wrongs:[{v:130, tol:0.5, why:"You forgot the gaps between the rows and calculated 520 ÷ 4 = 130."},{v:110, tol:0.5, why:"You counted 4 gaps. Between 4 rows there are only 3."}]},
+    {id:"d1u7-l4-x3", after:1, type:"number", q:"A page is 600 px tall, with 40-px margins at the top and bottom, and 4 rows. The gap between rows is 20 px. How tall is one row?", answer:115, tol:0.5, unit:"px", why:"600 − 2 × 40 = 520. There are 3 gaps: 3 × 20 = 60. 520 − 60 = 460, and 460 ÷ 4 = 115 px.", wrongs:[{v:130, tol:0.5, why:"You forgot the gaps between the rows and calculated 520 ÷ 4 = 130."},{v:110, tol:0.5, why:"You counted 4 gaps. Between 4 rows there are only 3."}]},
     {id:"d1u7-l4-x4", after:3, type:"mcq", q:"A website has a fixed header, a wide main area and a narrow area for links on the right, on every page. What kind of grid is this?", options:[
       {t:"A hierarchical grid", ok:true, why:"The zones have different sizes. They’re drawn for this kind of page and used the same way on every page."},
       {t:"A manuscript grid", why:"A manuscript grid has only one column."},
@@ -630,11 +630,11 @@ ICA.addUnit({
       {t:"The gutter is too narrow", why:"The gutter changes the space between the columns, not the height of the lines."},
       {t:"The baseline grid is set too wide for the text", why:"The left column fits the grid, so the grid is right."}
     ]},
-    {id:"d1u7-l4-x7", after:7, type:"match", q:"In the Design Lab, one line of text takes Size × Line height. Match each setting to the space one line takes.", pairs:[
+    {id:"d1u7-l4-x7", after:7, type:"match", q:"One line of text takes its size × its line height. Match each setting to the space one line takes.", pairs:[
       ["Size 10, Line height 1.2","12 pt","10 × 1.2 = 12, so the text fits a 12-point grid."],
       ["Size 10, Line height 1.4","14 pt","10 × 1.4 = 14, so the text fits a 14-point grid."],
       ["Size 12, Line height 1.5","18 pt","12 × 1.5 = 18, so each line takes 18 points."],
-      ["Size 9, Line height 1.6","14.4 pt","9 × 1.6 = 14.4. That’s close to 14, but the text drifts a little more with every line."]
+      ["Size 9, Line height 1.6","14.4 pt","9 × 1.6 = 14.4. That’s close to a 14-point grid, but the text drifts a little more with every line."]
     ]},
     {id:"d1u7-l4-x8", after:7, type:"mcq", q:"Body text follows a 14-point baseline grid. How big should the gap between two paragraphs be?", options:[
       {t:"14 pt: one empty line", ok:true, why:"If you leave a whole line empty, the next paragraph stays on the grid."},
@@ -1121,7 +1121,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u7-l7-x1", after:0, type:"mcq", q:"A bakery’s website shows a generic stock photo of people laughing at a table. What does the 2010 NN/g finding suggest?", options:[
+    {id:"d1u7-l7-x1", after:0, type:"mcq", q:"In 2010, NN/g tracked which web pictures people look at. A bakery’s site shows a stock photo of people laughing at a table. What does that research suggest?", options:[
       {t:"Many will skip it; show the real bread", ok:true, why:"In the study, people looked at pictures that gave them information and ignored pictures that were only decoration."},
       {t:"It is the best choice, because people always look at faces first", why:"Faces draw the eye, but people in the study often ignored generic filler."},
       {t:"Pictures of any kind make no difference to what people look at on websites", why:"It does make a difference. People looked closely at pictures that gave them information."},
@@ -1157,7 +1157,7 @@ ICA.addUnit({
       {t:"Check the contrast against the dark trees only", why:"Test the worst spot behind the letters, where the photo is busiest and lightest."},
       {t:"Add a second color to every other word", why:"The background would still be light on one side and dark on the other."}
     ]},
-    {id:"d1u7-l7-x6", after:5, type:"mcq", q:"In the Design Lab, your text is on a picture with no shape behind it. The contrast line says it passes. What should you do?", options:[
+    {id:"d1u7-l7-x6", after:5, type:"mcq", q:"Your text is on a picture with no shape behind it. The Design Lab says the contrast passes. What should you do?", options:[
       {t:"Don’t trust it: the check can’t see pictures", ok:true, why:"The check only compares the text with the page color and with shapes."},
       {t:"Trust it: the lab checks every pixel of the picture", why:"The lab doesn’t check pictures at all."},
       {t:"Make the picture smaller until the number changes", why:"The size of the picture can’t change the number, because the check ignores pictures."},
@@ -1506,7 +1506,7 @@ ICA.addUnit({
       {t:"Text that is at least 20 px tall on every screen", why:"This criterion is about how wide the layout is, not about how big the text is."},
       {t:"Pages that load in under three seconds on a phone with a slow connection", why:"Loading time is about speed, and this criterion is about layout."}
     ]},
-    {id:"d1u7-l9-x6", after:3, type:"number", q:"WCAG’s 320 CSS px matches a window of a certain width zoomed to 400%. How wide is that window?", answer:1280, tol:0, unit:"px", why:"320 × 4 = 1280 px. At 400% zoom, a 1280-px window shows as much as a 320-px one.", wrongs:[{v:80, tol:0, why:"You divided by 4. When you zoom in, the window shows less, so multiply: 320 × 4 = 1280."},{v:720, tol:0, why:"400% means 4 times: 320 × 4 = 1280."}]},
+    {id:"d1u7-l9-x6", after:3, type:"number", q:"A browser window zoomed to 400% has room for only 320 CSS px of width. How wide is that window at 100%?", answer:1280, tol:0, unit:"px", why:"320 × 4 = 1280 px. At 400% zoom, a 1280-px window shows as much as a 320-px one.", wrongs:[{v:80, tol:0, why:"You divided by 4. When you zoom in, the window shows less, so multiply: 320 × 4 = 1280."},{v:720, tol:0, why:"400% means 4 times: 320 × 4 = 1280."}]},
     {id:"d1u7-l9-x7", after:6, type:"number", q:"A desktop layout is 1440 px wide with margins of 72, 12 columns and gutters of 24. How wide is a block that spans 4 columns?", answer:416, tol:0.5, unit:"px", why:"One column is (1440 − 144 − 264) ÷ 12 = 86 px. Add 4 columns and 3 gutters: 4 × 86 + 3 × 24 = 344 + 72 = 416 px.", wrongs:[{v:344, tol:0.5, why:"You left out the 3 gutters inside the span."},{v:440, tol:0.5, why:"You counted 4 gutters. A 4-column span has 3."}]},
     {id:"d1u7-l9-x8", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="320" height="90" rx="4" stroke-width="2"/><rect class="d-inkf" x="22" y="22" width="120" height="10"/><rect class="d-softf" x="22" y="40" width="296" height="4"/><rect class="d-softf" x="22" y="48" width="296" height="4"/><rect class="d-softf" x="22" y="56" width="296" height="4"/><rect class="d-sage" x="22" y="70" width="296" height="20" rx="10" stroke-width="1.5"/></svg>', alt:"A wide desktop screen. The text lines run across the whole width, and a rounded button also stretches across the whole width.", q:"A phone layout was stretched to a desktop screen. What are the two main problems?", options:[
       {t:"Very long lines and a huge button", ok:true, why:"Limit the text to about 75 characters per line, and choose a button size that suits the screen."},
@@ -2367,7 +2367,7 @@ ICA.addUnit({
      {t:"Folios", why:"Page numbers are called folios."},
      {t:"Spreads", why:"Two facing pages are called a spread."}
    ]},
-   {id:"d1u7-q20", lesson:"d1u7-l4", level:2, q:"Why could Karl Gerstner’s 58-unit grid for Capital hold 2, 3, 4, 5 or 6 columns?", options:[
+   {id:"d1u7-q20", lesson:"d1u7-l4", level:2, q:"Why could Karl Gerstner’s 58-unit grid for the magazine Capital hold 2, 3, 4, 5 or 6 columns?", options:[
      {t:"With 2-unit gutters, 58 divides evenly", ok:true, why:"For example, you get 2 columns of 28 or 6 columns of 8, with 2-unit gutters."},
      {t:"Because 58 is a multiple of 6", why:"58 isn’t a multiple of 6. The numbers only work because of the gutters."},
      {t:"Because every page had 58 lines", why:"The units were counted across the page, not down."},
@@ -2471,11 +2471,11 @@ ICA.addUnit({
      {t:"At the bottom right", why:"People start reading at the top, not at the bottom."},
      {t:"At the center, always", why:"A strong focal point can draw the eye anywhere, but reading starts at the top right."}
    ]},
-   {id:"d1u7-q37", lesson:"d1u7-l6", level:3, q:"On a booking screen, Reserve is at the bottom. A colleague wants to move it to the top left “because heatmaps show most attention there”. What is the best reply?", options:[
+   {id:"d1u7-q37", lesson:"d1u7-l6", level:3, q:"On a booking screen, the Reserve button is at the bottom. A colleague wants to move it to the top left “because heatmaps show most attention there”. What is the best reply?", options:[
      {t:"Keep it at the end of the path", ok:true, why:"People read the information first and then decide, so the button belongs after it."},
      {t:"Agree: actions should always be top left", why:"What a heatmap shows depends on the page and the task."},
      {t:"Remove Reserve and let users call instead", why:"The screen would lose its main action."},
-     {t:"Put Reserve in both places, the same size as the name", why:"If two things are equally strong, they compete for attention."}
+     {t:"Put Reserve in both places, as large as the main heading", why:"If two things are equally strong, they compete for attention."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u7-q38", lesson:"d1u7-l7", level:1, q:"What is a scrim?", options:[
@@ -2601,7 +2601,7 @@ ICA.addUnit({
      {t:"Checks, grid, body, headline", why:"You can’t check a page that you haven’t built yet."},
      {t:"Colors, fonts, then decide the grid at the end", why:"The grid should guide where you put things from the start."}
    ]},
-   {id:"d1u7-q58", lesson:"d1u7-l10", level:3, q:"Thandiwe’s page 15 has a pull quote and a bright green fact box. In a pointing test, readers see the fact box first. The plan was headline first. What should she change?", options:[
+   {id:"d1u7-q58", lesson:"d1u7-l10", level:3, q:"Thandiwe’s page has a pull quote and a bright green fact box. She wants readers to see the headline first, but in a test they see the fact box first. What should she change?", options:[
      {t:"Calm the fact box’s color", ok:true, why:"If the box is calmer, the headline can lead."},
      {t:"Delete the headline", why:"The headline should lead, so don’t take it away."},
      {t:"Add a second bright box to balance the first", why:"A second bright box would compete with the headline even more."},
@@ -2632,7 +2632,7 @@ ICA.addUnit({
      {t:"Make the body text smaller", why:"Smaller body text would still be under the quote."},
      {t:"Put the quote on top; readers can guess the hidden words", why:"Never hide words behind another block."}
    ]},
-   {id:"d1u7-q69", lesson:"d1u7-l12", level:2, q:"The blocks above a pull quote end at Y 328 and Y 300, on a 14-point baseline grid. Where should the rule above the quote go?", options:[
+   {id:"d1u7-q69", lesson:"d1u7-l12", level:2, q:"Two text blocks side by side end at Y 328 and Y 300, on a 14-point baseline grid. Below them you want one line of space, then a rule, then a pull quote. Where should the rule go?", options:[
      {t:"Y 342", ok:true, why:"The rule goes one line below the longer block: 328 + 14 = 342."},
      {t:"Y 314", why:"Y 314 is inside the longer block, which ends at 328."},
      {t:"Y 300", why:"The longer block ends at 328, not at 300."},
@@ -2687,7 +2687,7 @@ ICA.addUnit({
      {t:"It makes the poster print better", why:"Your notes don’t change how the poster prints."},
      {t:"Readers of the poster need to know", why:"You write these notes for yourself, not for the people who see the poster."}
    ]},
-   {id:"d1u7-q66", lesson:"d1u7-l11", level:2, q:"Which grid suits the phone version of the article?", options:[
+   {id:"d1u7-q66", lesson:"d1u7-l11", level:2, q:"Which grid suits the phone version of a magazine article?", options:[
      {t:"4 columns, margins about 20 px", ok:true, why:"Most blocks on the phone span all 4 columns."},
      {t:"12 columns, margins about 72 px", why:"This grid suits a wide desktop screen."},
      {t:"6 columns of A4", why:"The phone needs its own grid."},

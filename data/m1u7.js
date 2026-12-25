@@ -3000,7 +3000,7 @@ ICA.addUnit({
      "id": "m1u7-l2-x3",
      "after": 2,
      "type": "sort",
-     "q": "These moves come from our four bars. Is each one a **step** or a **skip**?",
+     "q": "In C major, is each of these moves a **step** or a **skip**?",
      "buckets": [
       "Step",
       "Skip"

@@ -628,7 +628,7 @@ ICA.addUnit({
       {t:"Copy of ", flag:true, why:"The computer added “Copy of” automatically, and it doesn’t tell anyone why the copy exists. Rename the file to say what it is, or delete it."},"budget.xlsx\n",
       {t:"what-do-you-think?", flag:true, why:"Windows doesn’t allow a question mark in file names, and it has a special meaning in web addresses. The name also doesn’t say what the file is."},".docx\n","2026-02-11_",
       {t:"food-bank", flag:false, why:"This is a clear project name. The hyphen joins the two words, so both people and computers can read it."},"_schedule_v01.xlsx"]},
-    {id:"t1u2-l3-x4", after:3, type:"mcq", q:"Fatima needs to name the minutes of the residents’ association meeting held on February 9, 2026, second draft. Which name follows the guidance best?", options:[
+    {id:"t1u2-l3-x4", after:3, type:"mcq", q:"Fatima needs to name the minutes of the residents’ association meeting held on February 9, 2026, second draft. Which name is the best?", options:[
       {t:"`2026-02-09_residents-assoc_minutes_v02.docx`", ok:true, why:"This name starts with the ISO date, then says clearly which project and what content it is. The version number has a leading zero, and there are no spaces or special characters."},
       {t:"Minutes 9 Feb (draft 2).docx", why:"This name has spaces and parentheses, and its date won’t sort in time order. The “2” in “draft 2” also has no leading zero."},
       {t:"`09-02-2026_minutes_v2.docx`", why:"People in different countries may read this date differently, and with the day first the files don’t sort in time order. The version number also needs a leading zero."},
@@ -1802,7 +1802,7 @@ ICA.addUnit({
      {t:"Because computers can’t read single digits", why:"Computers can read single digits without any trouble. Think about how the files are sorted."},
      {t:"So the newest version is always listed first", why:"A leading zero puts the versions in order from oldest to newest, so the newest isn’t at the top."},
      {t:"Because Windows doesn’t allow single-digit numbers in names", why:"Windows allows any digits in file names."}]},
-   {id:"t1u2-q21", lesson:"t1u2-l3", level:1, q:"Which file name follows the naming guidance best?", options:[
+   {id:"t1u2-q21", lesson:"t1u2-l3", level:1, q:"Which file name follows good naming advice best?", options:[
      {t:"`2026-02-11_choir_concert-program_v03.pdf`", ok:true, why:"This name has an ISO date, the project, the content and a version number with a leading zero. It has no spaces or special characters."},
      {t:"Choir program FINAL!!.pdf", why:"This name has spaces, exclamation marks and the word “final”, but no date."},
      {t:"cp3.pdf", why:"A computer has no problem with this name, but people can’t tell what it means."},
@@ -2005,7 +2005,7 @@ ICA.addUnit({
      {t:"Delete the email in which he sent the invitation", why:"The access is saved with the folder, not in the email, so the roommate could still open it."},
      {t:"Rename the folder", why:"The roommate’s access stays with the folder, even if it has a new name."},
      {t:"Wait; shared access ends after a year", why:"Sharing doesn’t end on its own unless the owner sets an end date."}]},
-   {id:"t1u2-q61", lesson:"t1u2-l5", level:2, q:"Mei’s photos are on her phone and synced to iCloud Photos. Nothing else. Using the lesson’s counting rule, how many independent copies does she have?", options:[
+   {id:"t1u2-q61", lesson:"t1u2-l5", level:2, q:"Mei’s photos are on her phone and synced to iCloud Photos. Nothing else. Count the original, and every copy that a deletion on the phone can’t reach. How many independent copies does she have?", options:[
      {t:"1", ok:true, why:"The photos on Mei’s phone are the original. The iCloud copy is linked to them, because a deletion on the phone reaches it too. So it doesn’t count as independent."},
      {t:"2", why:"You counted the iCloud copy as independent. But if Mei deletes a photo on her phone, it disappears from iCloud as well."},
      {t:"3", why:"Mei’s photos are in only two places, and one of them is linked to the other."},

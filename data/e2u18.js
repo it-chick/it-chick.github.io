@@ -203,7 +203,7 @@ ICA.addUnit({
     {id:"e2u18-l2-x2", after:3, type:"number", q:"South Africa’s National Assembly has 400 members. To amend the Bill of Rights, at least two-thirds of all members must vote yes (and six provinces must agree in the second chamber). What is the smallest number of yes votes needed in the National Assembly?", answer:267, tol:0, unit:"votes", why:"Work out two-thirds of 400: 400 × 2 ÷ 3 = 266.67. You can’t split a vote, so round up to 267 votes.", wrongs:[
       {v:266, tol:0, why:"266 is less than 266.67, so it’s just below two-thirds. Always round up for a supermajority."},
       {v:201, tol:0, why:"201 is a simple majority of all members. A constitutional amendment needs two-thirds."},
-      {v:300, tol:0, why:"300 is 75%, which you’d need to change section 1. The Bill of Rights needs two-thirds."},
+      {v:300, tol:0, why:"300 is 75%, the share needed to change the founding values in section 1 of the constitution. The Bill of Rights needs two-thirds."},
       {v:133, tol:1, why:"You found about one-third, which is 133. Two-thirds is twice as many."}
     ]},
     {id:"e2u18-l2-x3", after:4, type:"mcq", q:"Germany’s Basic Law says no amendment may touch the principles of human dignity, democracy and federalism. What is this kind of rule called?", options:[
@@ -305,7 +305,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u18-l3-x1", after:3, type:"sort", q:"Sort each description into the arrangement it best fits.", buckets:["Unitary (centralized or decentralized)","Devolved","Federal"], items:[
+    {id:"e2u18-l3-x1", after:3, type:"sort", q:"How is power shared between the center and the regions? Choose the best fit for each description.", buckets:["Unitary (centralized or decentralized)","Devolved","Federal"], items:[
       {t:"Regional governments run hospitals under a national law. Parliament can change that law by a simple majority.", b:0, why:"The regions have real tasks, but they got them from an ordinary national law. That makes this a decentralized unitary state."},
       {t:"The constitution lists the provinces’ powers, and changing the list needs most provinces to agree.", b:2, why:"The constitution divides the power, and the center can’t change that alone. This is a federal arrangement."},
       {t:"An elected regional parliament makes some laws, under a national act that could in law be repealed.", b:1, why:"The center passed on some law-making power, but it could legally take it back. This is called devolution."},
@@ -318,7 +318,7 @@ ICA.addUnit({
       {t:"Federal states are always larger.", why:"Many federations are large, but Switzerland and Belgium are small. Size doesn’t decide it."},
       {t:"Unitary states cannot hold regional elections; their regional leaders are always appointed by the center.", why:"Many unitary states hold regional elections, and Japan and Indonesia are two examples."}
     ]},
-    {id:"e2u18-l3-x3", after:3, type:"match", q:"Match each country to its arrangement.", pairs:[
+    {id:"e2u18-l3-x3", after:3, type:"match", q:"Match each country to the way power is shared between its central government and its regions.", pairs:[
       ["Nigeria","A federation of 36 states and a Federal Capital Territory","Nigeria’s constitution divides power between the federal government and the states."],
       ["Japan","A unitary state with 47 prefectures","People in each prefecture elect a governor and an assembly. But the prefectures’ powers come from national law."],
       ["United Kingdom","A unitary state with devolved parliaments and assemblies","Scotland, Wales and Northern Ireland received devolved powers through laws passed in 1998."],
@@ -553,7 +553,7 @@ ICA.addUnit({
       {v:300, tol:0, why:"300 is two-thirds, which is a supermajority. You only need a simple majority to form a government."},
       {v:451, tol:0, why:"That’s more seats than the whole parliament has. Halve 450, then add one."}
     ]},
-    {id:"e2u18-l5-x4", after:4, type:"mcq", q:"In Germany, opposition parties want to remove the chancellor, but they cannot agree on who should replace her or him. What happens under Article 67?", options:[
+    {id:"e2u18-l5-x4", after:4, type:"mcq", q:"In Germany, opposition parties want to remove the chancellor, but they cannot agree on who should replace her or him. What happens under Article 67 of the Basic Law?", options:[
       {t:"They can remove the chancellor anyway, and the president governs until an election", why:"Article 67 doesn’t let them remove the chancellor without electing a successor."},
       {t:"They cannot remove the chancellor unless they elect a successor in the same vote", ok:true, why:"This is called a constructive vote of no confidence. It makes sure that a government can’t fall without a replacement."},
       {t:"The courts choose a new chancellor", why:"The courts play no role in choosing the chancellor."},
@@ -682,7 +682,7 @@ ICA.addUnit({
       {t:"In a presidential system, voters elect the president and the lawmakers in two votes", flag:false, why:"This is correct. The president and the lawmakers each get their own mandate from the voters."}, ". ",
       {t:"The legislature can remove the president at any time if it dislikes the president’s plans", flag:true, why:"Presidents serve fixed terms. A legislature can’t remove one over plans it dislikes, because impeachment is for serious wrongdoing."}, ". ",
       {t:"France has a semi-presidential system", flag:false, why:"This is correct. France’s 1958 constitution is the classic example."}, ". ",
-      {t:"Cheibub found that presidentialism itself caused most breakdowns", flag:true, why:"Cheibub argued that a history of military rule explained most of the difference, and not presidentialism itself."}, ". ",
+      {t:"Cheibub found that presidentialism itself caused most breakdowns of democracy", flag:true, why:"Cheibub argued that a history of military rule explained most of the difference, and not presidentialism itself."}, ". ",
       {t:"India is a presidential system because it has a president", flag:true, why:"India’s president is mostly ceremonial, and the government answers to the Lok Sabha. That makes India parliamentary."}, "."
     ]},
     {id:"e2u18-l6-x6", after:5, type:"explain", q:"Explain how a semi-presidential system differs from the other two systems.", size:"3–5 sentences", model:"A semi-presidential system has a president elected by voters for a fixed term. This is like a presidential system. The legislature cannot remove the president over policy. But there is also a prime minister and cabinet. They answer to the legislature, which can remove them by a vote of no confidence. This is like a parliamentary system. So two people share executive power. When the president’s opponents control the legislature, the president must choose a prime minister from their side. This is called cohabitation.", points:["Names the directly elected president with a fixed term","Names the prime minister and cabinet responsible to the legislature","Says executive power is shared between two people","Mentions cohabitation or how control of the legislature matters"]}
@@ -779,7 +779,7 @@ ICA.addUnit({
       {v:41, tol:0, why:"41 is how many seats Party P has. It’s the largest party, but it doesn’t have a majority."},
       {v:80, tol:0, why:"80 is two-thirds of 120, which is a supermajority. You only need a simple majority to govern."}
     ]},
-    {id:"e2u18-l7-x3", after:3, type:"sort", q:"Using the same parliament (120 seats; P 41, Q 33, R 26, S 20; majority 61), sort each coalition.", buckets:["Minimal winning","Majority, but not minimal","Not a majority"], items:[
+    {id:"e2u18-l7-x3", after:3, type:"sort", q:"A parliament has 120 seats. Party P has 41, Q has 33, R has 26 and S has 20, so a majority is 61. Sort each coalition.", buckets:["Minimal winning","Majority, but not minimal","Not a majority"], items:[
       {t:"P + R (67)", b:0, why:"Together they have 67, which is a majority. R alone has only 26 and P alone has 41, so both are needed."},
       {t:"P + Q (74)", b:0, why:"They have 74 together, which is a majority. P alone has 41 and Q alone has 33, so both are needed."},
       {t:"P + Q + S (94)", b:1, why:"They have 94, which is a majority. But P + Q already have 74, so they don’t need S."},
@@ -1327,7 +1327,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u18-l12-x1", after:1, type:"match", q:"Match each question from the toolkit to the concept that answers it.", pairs:[
+    {id:"e2u18-l12-x1", after:1, type:"match", q:"Match each question about a country’s political system to the concept that answers it.", pairs:[
       ["Can the legislature remove the government between elections?","Parliamentary, presidential or semi-presidential system","These systems differ in whether the government depends on the legislature’s confidence."],
       ["Can the center remove the regions’ powers alone?","Unitary, devolved or federal state","If the center can’t do this alone, the state is federal. This question separates federal states from the others."],
       ["How hard is it to change the basic rules?","Amendment procedure and entrenchment","Supermajorities, referendums and regional approval all make change harder."],
@@ -1338,11 +1338,11 @@ ICA.addUnit({
       {v:39, tol:0, why:"You compared 140 with a simple majority (101). Amendments need three-fifths."},
       {v:60, tol:0, why:"60 is the number of seats that the other parties hold. Find out how far 140 is above the minimum."}
     ]},
-    {id:"e2u18-l12-x3", after:3, type:"mcq", q:"In Aldoria, one of the three coalition parties leaves the government after a dispute. The remaining two parties no longer have a majority. What is most likely?", options:[
-      {t:"The government continues until its fixed term ends, as it would in a presidential system, since coalitions cannot fall", why:"Aldoria is parliamentary, so its government needs the House’s confidence. It can’t just continue without it."},
-      {t:"The monarch takes over the government", why:"A constitutional monarch is mostly ceremonial and doesn’t govern."},
+    {id:"e2u18-l12-x3", after:3, type:"mcq", q:"Aldoria has a parliamentary system. One of the three parties in its coalition leaves the government after a dispute, and the other two have no majority. What is most likely?", options:[
+      {t:"The government continues until its fixed term ends, as it would in a presidential system, since coalitions cannot fall", why:"In a parliamentary system, the government needs parliament’s confidence. It can’t just continue without it."},
+      {t:"The monarch takes over the government", why:"In a parliamentary system, a monarch is mostly ceremonial and doesn’t govern."},
       {t:"The government may lose a confidence vote. Then comes a new coalition, a minority government or an early election", ok:true, why:"These are the usual outcomes in a parliamentary system when a coalition loses its majority."},
-      {t:"The provinces choose a new prime minister", why:"The provinces have protected powers, but they don’t choose the national government."}
+      {t:"The provinces choose a new prime minister", why:"Provinces can have powers of their own, but they don’t choose the national government."}
     ]},
     {id:"e2u18-l12-x4", after:4, type:"sort", q:"Which features make it harder to concentrate power, and which make it easier?", buckets:["Harder to concentrate power","Easier to concentrate power"], items:[
       {t:"Amendment needs two-thirds of both chambers and a referendum", b:0, why:"One party can’t easily rewrite the rules if the constitution is this strongly entrenched."},
@@ -1760,13 +1760,13 @@ ICA.addUnit({
      {t:"Kofi is right and Lucía is wrong, because federalism always improves policy", why:"The evidence on federalism is mixed, so you can’t say that one side is right and the other is wrong."},
      {t:"Lucía is right and Kofi is wrong, because unitary states never differ by region", why:"Regions can also differ from each other in a decentralized unitary state."},
      {t:"Both describe real features of federalism; which matters more depends on design, history and values", ok:true, why:"If regions can choose their own policies, people’s rights can also differ from place to place. Kofi and Lucía are describing two sides of the same thing."},
-     {t:"Neither point is about federalism", why:"Both are common arguments in the debate about federalism, as you saw in Lesson 3."}]},
+     {t:"Neither point is about federalism", why:"Both are common arguments in the debate about federalism: one is about trying different policies, the other about equal rights."}]},
    /* ---- Lesson 4 (e2u18-l4) ---- */
    {id:"e2u18-q19", lesson:"e2u18-l4", level:1, q:"What does the “separation of powers” mean?", options:[
      {t:"Dividing power between the national government and regional governments, so each level has its own tasks", why:"Dividing power between levels is federalism. The separation of powers is about the branches of government."},
      {t:"Giving the jobs of making laws, carrying them out and judging disputes to different bodies", ok:true, why:"The three bodies are the legislature, the executive and the judiciary, and each has one main job."},
      {t:"Keeping religion out of government", why:"This is a different idea, often called the separation of religion and state."},
-     {t:"Splitting the legislature into two chambers", why:"A legislature with two chambers is called bicameral (Lesson 8)."}]},
+     {t:"Splitting the legislature into two chambers", why:"A legislature with two chambers is called bicameral."}]},
    {id:"e2u18-q20", lesson:"e2u18-l4", level:1, q:"Which is an example of a check by the **legislature** on the **executive**?", options:[
      {t:"A president vetoes a bill", why:"With a veto, the executive checks the legislature."},
      {t:"A court cancels a law", why:"When a court cancels a law, the courts are checking the legislature."},
@@ -1889,7 +1889,7 @@ ICA.addUnit({
    {id:"e2u18-q43", lesson:"e2u18-l8", level:1, q:"What does “bicameral” mean?", options:[
      {t:"A legislature with two chambers", ok:true, why:"In December 2026, the IPU listed 82 national parliaments with two chambers."},
      {t:"A legislature elected every two years", why:"“Bicameral” is about the number of chambers. It doesn’t tell you how often there are elections."},
-     {t:"A system with two main parties", why:"If there are two main parties, it’s called a two-party system (Unit 22)."},
+     {t:"A system with two main parties", why:"If there are two main parties, it’s called a two-party system."},
      {t:"A government formed by two parties", why:"If two parties form a government together, it’s a two-party coalition."}]},
    {id:"e2u18-q44", lesson:"e2u18-l8", level:1, q:"What is legislative oversight?", options:[
      {t:"The legislature writing the constitution", why:"Oversight means watching the executive. It isn’t about writing constitutions."},
@@ -1942,7 +1942,7 @@ ICA.addUnit({
      {t:"Appointees may follow voters’ choices more closely, but they may have less expertise and be open to patronage", ok:true, why:"With appointees, elected leaders have more control. With a neutral civil service, a country keeps more expertise."},
      {t:"There is no downside, because elected leaders should control everything", why:"Critics point out that a country can lose expertise and slide into patronage."},
      {t:"There is no upside, because officials never resist new policies", why:"Supporters of the plan argue that career officials can sometimes resist change."}]},
-   {id:"e2u18-q54", lesson:"e2u18-l9", level:3, q:"A city lets residents vote in neighborhood meetings on how to spend part of the city’s budget. Which idea from the lesson does this follow, and where did it start?", options:[
+   {id:"e2u18-q54", lesson:"e2u18-l9", level:3, q:"A city lets residents vote in neighborhood meetings on how to spend part of the city’s budget. What is this called, and where did it start?", options:[
      {t:"New Public Management, which began in Porto Alegre", why:"New Public Management was a reform of civil services in the 1980s and 90s, in countries such as New Zealand."},
      {t:"Ministerial responsibility, which began in India", why:"Ministerial responsibility means that ministers answer to parliament."},
      {t:"Participatory budgeting, which Porto Alegre in Brazil began in 1989", ok:true, why:"Many cities have tried versions of this idea since then, and the results have been mixed."},
@@ -1968,11 +1968,11 @@ ICA.addUnit({
      {t:"Military regime", why:"In a military regime, a group of officers holds power."},
      {t:"Single-party regime", why:"In a single-party regime, a party organization holds power."},
      {t:"Electoral democracy", why:"This is a kind of democracy, and Geddes sorted autocracies."}]},
-   {id:"e2u18-q59", lesson:"e2u18-l10", level:3, q:"Oluwaseun reads that Country N “held elections, so it is a democracy”. The same article says the election commission is run by the president’s relatives and opposition rallies were banned. Which conclusion fits the lesson best?", options:[
+   {id:"e2u18-q59", lesson:"e2u18-l10", level:3, q:"Oluwaseun reads that Country N “held elections, so it is a democracy”. The same article says the election commission is run by the president’s relatives and opposition rallies were banned. Which conclusion fits best?", options:[
      {t:"Country N is a liberal democracy", why:"The elections weren’t free and fair, so Country N isn’t even an electoral democracy."},
      {t:"Country N is a closed autocracy", why:"Country N does hold multiparty elections, so it isn’t a closed autocracy."},
      {t:"Country N looks like an electoral autocracy: elections are held, but not under free and fair conditions", ok:true, why:"The president’s relatives run the election commission, and the opposition can’t hold rallies. So there are elections, but there’s no real democracy."},
-     {t:"There is no way to say anything without a democracy index", why:"Indices help, but you can already get a likely answer from the lesson’s questions."}]},
+     {t:"There is no way to say anything without a democracy index", why:"Indices help, but the facts here already point to a likely answer: the elections were not free or fair."}]},
    {id:"e2u18-q60", lesson:"e2u18-l10", level:3, q:"Ana says: “Hybrid regimes are always moving toward democracy.” Which reply is best supported?", options:[
      {t:"True: every hybrid regime eventually becomes a democracy", why:"Many hybrid regimes have lasted for decades, and some have become more autocratic."},
      {t:"Hybrid regimes can stay in the middle for a long time, or move in either direction", ok:true, why:"A hybrid regime isn’t always on its way to something else. It can be stable."},
@@ -2028,7 +2028,7 @@ ICA.addUnit({
    {id:"e2u18-q70", lesson:"e2u18-l12", level:2, q:"Why might two countries with almost identical constitutions work very differently?", options:[
      {t:"Because constitutions have no effect at all", why:"Rules shape what’s possible, even if they don’t decide everything."},
      {t:"Because one must have a hidden second constitution", why:"You don’t need a hidden text to explain this. The two countries differ in practice."},
-     {t:"Because practice depends on party systems, courts, leaders, history and citizens, as well as the text", ok:true, why:"As you saw in Lesson 1, what a constitution says and what really happens can be different."},
+     {t:"Because practice depends on party systems, courts, leaders, history and citizens, as well as the text", ok:true, why:"What a constitution says and what really happens can be very different."},
      {t:"Because identical constitutions are illegal under international law, so one country must have changed its text", why:"No law forbids identical constitutions. Countries often borrow from each other."}]},
    {id:"e2u18-q71", lesson:"e2u18-l12", level:3, q:"Mei compares Country A (federal, two equal chambers, coalition government) with Country B (unitary, one chamber, single-party majority). A new law is needed urgently. What is the most reasonable prediction?", options:[
      {t:"Country A will pass it faster because it has more institutions", why:"More institutions usually mean more steps and more bargaining."},

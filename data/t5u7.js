@@ -146,7 +146,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["ai-workflow","ai-task-card"]}]}
    ],
    try:[
-    {id:"t5u7-l1-x1", after:0, type:"mcq", q:"What made the AI’s job in the Swedish trial “narrow”?", options:[
+    {id:"t5u7-l1-x1", after:0, type:"mcq", q:"In a large Swedish trial of AI in breast screening, what made the AI’s job “narrow”?", options:[
       {t:"It was used in one part of one country, with a small group of women", why:"More than 105,000 women joined the trial. The word “narrow” describes the AI’s job, not the number of people."},
       {t:"It scored and marked images, and radiologists made the decisions", ok:true, why:"The software did one clear part of the work. Doctors still read the images and decided which women to call back."},
       {t:"It worked only when no radiologist was free to read the images", why:"Radiologists read the images in both groups. The AI’s scores decided how many of them would read each exam."},
@@ -158,13 +158,13 @@ ICA.addUnit({
       {t:"Tell callers how much of a medicine to give a child", b:1, why:"A wrong amount could be dangerous for the child, so callers should talk to a pharmacist, a nurse or a doctor."},
       {t:"Turn a museum’s own opening hours into a post for each holiday", b:0, why:"The post contains no private information, and you can check it against the official hours."},
       {t:"Write replies from customers’ full bank records", b:1, why:"You can’t write these replies without very private details."}]},
-    {id:"t5u7-l1-x3", after:2, type:"match", q:"Match each “no” with the problem it warns you about.", pairs:[
-      ["It doesn’t come back","You spend more time planning than you save","Planning a workflow takes time, and you only get that time back when you use it often."],
+    {id:"t5u7-l1-x3", after:2, type:"match", q:"You’re choosing a first task for AI. Match each warning sign with the problem behind it.", pairs:[
+      ["You only do the task once","You spend more time planning than you save","Planning a workflow takes time, and you only get that time back when you use it often."],
       ["You can’t check it","A wrong answer looks the same as a right one","Without a reliable source, all you can judge is how the text sounds."],
       ["A mistake is big or hard to undo","Someone may be hurt while you are still learning","You’ll make mistakes while you learn, so start with a task where they don’t do much harm."],
       ["It needs private details","Other people’s information goes into the tool","Those people didn’t agree to that, so choose a task that doesn’t need their details."]]},
     {id:"t5u7-l1-x4", after:3, type:"mcq", q:"Every month, a school office sends parents the same payment reminder. Only the month and the date change. What should the office try first?", options:[
-      {t:"An AI tool, because the task comes back every month", why:"It does come back, but that’s only one of the four questions. The text hardly changes, so there’s nothing new to draft."},
+      {t:"An AI tool, because the task comes back every month", why:"It does come back, but that isn’t enough. The text hardly changes, so there’s nothing new to draft."},
       {t:"An AI tool, but with a person who checks each reminder", why:"The text is already right. With AI, somebody would have to check new wording every month for no reason."},
       {t:"A template with two blanks", ok:true, why:"The wording is already good. With a template it stays the same, and you only have to check the month and the date."},
       {t:"Nothing, because reminders to parents are always private", why:"Only the month and the date change in this reminder, and neither of them is private."}]},
@@ -267,7 +267,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["human-checkpoint","ai-workflow","automation-bias"]}]}
    ],
    try:[
-    {id:"t5u7-l2-x1", after:1, type:"sort", q:"Give each step of a museum’s workflow the best label.", buckets:["Person","Plain tool","AI drafts, person checks"], items:[
+    {id:"t5u7-l2-x1", after:1, type:"sort", q:"Who or what should do each step of a museum’s work?", buckets:["Person","Plain tool","AI drafts, person checks"], items:[
       {t:"Tell a school that its visit must be canceled", b:0, why:"The teacher may be upset or need another date, so a person should talk to them."},
       {t:"Add up the number of visitors for the month", b:1, why:"A formula adds up the numbers and gets the same right answer every time."},
       {t:"Turn an expert’s long text into a short label for visitors", b:2, why:"The AI makes a new, shorter text from the expert’s text, and the expert can check it."},
@@ -297,7 +297,7 @@ ICA.addUnit({
       {t:"Use AI for the design step as well as the draft step", why:"This might save some time, but the check still comes too late."},
       {t:"Move the reading to before printing", ok:true, why:"Printing is the first step that’s hard to undo, so somebody should read the newsletter before it."},
       {t:"Print fewer copies, so that there are fewer mistakes to correct", why:"If there’s a mistake in the newsletter, it’s in every copy, even if you print fewer."}]},
-    {id:"t5u7-l2-x6", after:5, type:"mcq", q:"A clinic’s front-desk coordinator compares a new, plainer leaflet with the approved one and finds no lost numbers. Why does the nurse still need to read it?", options:[
+    {id:"t5u7-l2-x6", after:5, type:"mcq", q:"A clinic’s front-desk coordinator compares a new, plainer leaflet with the approved one and finds no lost numbers. Why does a nurse still need to read it?", options:[
       {t:"Two checks are always better than one check", why:"A second check that looks for the same thing doesn’t add much. The nurse looks for something different."},
       {t:"The nurse writes better plain English than the coordinator", why:"That may be true or not, but the nurse’s check is about medicine, not style."},
       {t:"The coordinator may have been too busy to compare well", why:"If that were the problem, the clinic should give the coordinator more time."},
@@ -431,7 +431,7 @@ ICA.addUnit({
       {t:"Anything new or unexpected stays out automatically", ok:true, why:"If you list what’s forbidden, you’ll always forget something. With a short list of what’s allowed, everything else stays out."},
       {t:"It is shorter, and AI tools give better answers to short texts", why:"The length doesn’t matter here. The rule is there to protect the children’s information."},
       {t:"Parents can read the rule and agree to it more easily", why:"Parents may well find it easier, but that isn’t what makes the rule safer."},
-      {t:"The law in every country asks for this kind of rule", why:"Laws differ from country to country, and the lesson doesn’t say that they all ask for this."}]},
+      {t:"The law in every country asks for this kind of rule", why:"Laws differ from country to country, so you can’t say that they all ask for this."}]},
     {id:"t5u7-l3-x7", after:7, type:"explain", q:"Why should you write a stop rule before you start, and not when a problem appears?", size:"3–4 sentences", model:"When a problem appears, I am usually in a hurry, and I want the work to be finished. Then it is easy to tell myself that the text is probably fine. If the rule already says “three wrong entries means we write by hand”, there is nothing to discuss. The rule also helps a coworker who is new and doesn’t know what is normal.", points:["Mentions pressure or lack of time when problems appear","Says that a clear rule makes the decision for you","Adds that others can use the rule too, or gives an example"]}
    ],
    apply:{intro:"Add the third part of your guide: the rule card.",
@@ -651,7 +651,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["ai-workflow","guardrail","human-checkpoint","failure-plan","paraphrase-testing"]}]}
    ],
    try:[
-    {id:"t5u7-l5-x1", after:1, type:"match", q:"Match each sentence with the part of the guide where it belongs.", pairs:[
+    {id:"t5u7-l5-x1", after:1, type:"match", q:"A team writes a one-page guide for an AI task. Match each sentence with the part where it belongs.", pairs:[
       ["“If away: the assistant manager.”","Purpose, owner, dates","This line says who takes over when the owner isn’t there."],
       ["“Delete the guest’s name and room number.”","Never put in","This step protects private details, because they’re gone before the tool sees the text."],
       ["“Two wrong prices? Write all the replies by hand.”","Check, and stop if…","The rule has a clear number, and it says what to do instead."],
@@ -679,7 +679,7 @@ ICA.addUnit({
       {t:"“Screening with AI support was not worse, with much less reading.”", ok:true, why:"The difference could be due to chance, so “not worse” is the careful thing to say. The reading work did fall."},
       {t:"“With AI support, fewer women became ill with breast cancer.”", why:"Screening finds cancers that are already there. These numbers show how many it may have missed, not how many women became ill."},
       {t:"“The results show that any hospital can now use any AI tool.”", why:"The study tested one system in one country, and its radiologists were moderately to highly experienced. Other hospitals and tools may be different."}]},
-    {id:"t5u7-l5-x6", after:8, type:"sort", q:"The guide says “Next review: June”. Which events are a reason to review it sooner?", buckets:["Review it now","It can wait until June"], items:[
+    {id:"t5u7-l5-x6", after:8, type:"sort", q:"A team’s guide for an AI task says “Next review: June”. Which events are a reason to review it sooner?", buckets:["Review it now","It can wait until June"], items:[
       {t:"The AI tool has a new version, and the drafts look different", b:0, why:"You did your test with the old version, so you don’t know how well the new one works."},
       {t:"The log shows the same mistake twice this month", b:0, why:"When a mistake comes back, it has a cause that you haven’t found yet."},
       {t:"A coworker prefers a different font", b:1, why:"A new font doesn’t change the work or its risks."},
@@ -716,20 +716,20 @@ ICA.addUnit({
       {t:"The steps of a task, in order, where an AI tool does at least one", ok:true, why:"A workflow covers the whole task from start to finish. The AI’s part may be only one step of it."},
       {t:"A long and detailed request that you type into an AI tool", why:"A request that you type into an AI tool is called a prompt. It can be one part of a workflow."},
       {t:"A list of all the AI tools that a workplace has approved", why:"A list like this is useful, but it doesn’t describe how a task is done."}]},
-    {id:"t5u7-q02", lesson:"t5u7-l1", level:1, q:"Which of these is one of the four questions for a first task?", options:[
+    {id:"t5u7-q02", lesson:"t5u7-l1", level:1, q:"Which question helps you choose a good first task for AI?", options:[
       {t:"Can we check the result against something reliable?", ok:true, why:"If you have no reliable source, you can’t tell a right answer from a wrong one."},
       {t:"Which AI tool is the most popular with other companies this year?", why:"Start with the task when you choose. If the task is a bad one for AI, a popular tool won’t change that."},
-      {t:"Can we finish the whole project within a single week?", why:"None of the four questions is about speed. A small task usually gets done quickly anyway."},
+      {t:"Can we finish the whole project within a single week?", why:"Speed isn’t the point here. A small task usually gets done quickly anyway."},
       {t:"Will the results impress our customers and our manager?", why:"People may be impressed by a task that isn’t safe or useful."}]},
     {id:"t5u7-q03", lesson:"t5u7-l1", level:2, q:"A swimming school wants to try AI. Which task is the best first project?", options:[
       {t:"Decide which children move up to the deep pool", why:"A mistake here could be dangerous. The decision needs a teacher who has seen the child swim."},
       {t:"Write to one family about their unpaid bill", why:"You’d need private details for this letter, and the school writes it only once."},
       {t:"Turn the monthly pool timetable into a notice", ok:true, why:"The school needs this notice every month and can check it against the timetable. The notice contains nothing private."},
       {t:"Answer parents’ questions about ear infections", why:"These questions are about health, so parents need a nurse, a pharmacist or a doctor."}]},
-    {id:"t5u7-q04", lesson:"t5u7-l1", level:2, q:"A community center’s task card says, “The AI’s job: write the event notice, and it also answers questions and updates the website.” What is the best advice?", options:[
-      {t:"Keep all three jobs, but choose a more advanced tool that can handle them", why:"A better tool doesn’t solve the problem. For three jobs, the center needs three maps and three sets of checks."},
+    {id:"t5u7-q04", lesson:"t5u7-l1", level:2, q:"A community center plans an AI project and writes, “The AI’s job: write the event notice, and it also answers questions and updates the website.” What is the best advice?", options:[
+      {t:"Keep all three jobs, but choose a more advanced tool that can handle them", why:"A better tool doesn’t solve the problem. For three jobs, the center needs three plans and three sets of checks."},
       {t:"Keep one job, such as drafting the notice", ok:true, why:"One job is easier to check and to fix. The center can add the others later."},
-      {t:"Take the line out, because a task card is only about people", why:"The card needs a line about the AI’s job, but the line should say one clear thing."},
+      {t:"Take the line out, because a project plan is only about people", why:"The plan needs a line about the AI’s job, but the line should say one clear thing."},
       {t:"Add more detail about how the website is built", why:"The task is too big already, and more detail doesn’t make it any smaller."}]},
     {id:"t5u7-q05", lesson:"t5u7-l1", level:3, q:"A team tried AI for its monthly report. Afterward, the manager asks, “Did it save time?” Nobody can say. What was missing at the start?", options:[
       {t:"A second AI tool for the same report, so that the two could be compared", why:"If you compare two tools, you find out which one is faster. You still don’t know whether either beats the old way."},
@@ -738,7 +738,7 @@ ICA.addUnit({
       {t:"A note of how long the report took before", ok:true, why:"If nobody wrote down the old time, there’s nothing to compare the new time with."}]},
     {id:"t5u7-q06", lesson:"t5u7-l1", level:3, q:"A housing office wants AI to summarize the complaints it receives. Each complaint contains names, addresses and health problems. What is the best next step?", options:[
       {t:"Go ahead, because a summary doesn’t show the names", why:"The tool would still get all the private details before it writes the summary."},
-      {t:"Look for a smaller task, such as counting complaints by type without any details", ok:true, why:"When one answer is “no”, make the task smaller or choose another one. You can count types of complaints without any private text."},
+      {t:"Look for a smaller task, such as counting complaints by type without any details", ok:true, why:"The private details are the problem, so make the task smaller. You can count types of complaints without any private text."},
       {t:"Ask the tool to forget the private details after it has read them", why:"A request like this doesn’t control what gets stored, so the details shouldn’t go in at all."},
       {t:"Start with a few complaints, and add the rest if nothing goes wrong", why:"Even a single complaint contains someone’s private details."}]},
     /* L2 */
@@ -752,7 +752,7 @@ ICA.addUnit({
       {t:"Tell a volunteer that her tour has been canceled", why:"The volunteer may be disappointed, so a person should tell her."},
       {t:"Choose the winner of a photo competition", why:"People may ask why someone won, so judges should make this decision."},
       {t:"Send the same confirmation to each person who signs up", ok:true, why:"The text never changes, so an automatic email with fixed wording is enough."}]},
-    {id:"t5u7-q09", lesson:"t5u7-l2", level:2, q:"A shop’s map says: 1. AI drafts the price list. 2. Post it online. 3. The owner checks it. What should change?", options:[
+    {id:"t5u7-q09", lesson:"t5u7-l2", level:2, q:"A shop’s plan for its price list says: 1. AI drafts it. 2. Post it online. 3. The owner checks it. What should change?", options:[
       {t:"The owner should check the list twice after it has been posted", why:"By then, customers may already have seen a wrong price."},
       {t:"The check should come before posting", ok:true, why:"Posting is the step that’s hard to undo, so the owner should check the list before it."},
       {t:"AI should post the list too, so that the owner has more time", why:"With this change, a wrong price could go online even more easily."},
@@ -850,7 +850,7 @@ ICA.addUnit({
       {t:"“Prices are very important to our customers, so be careful here.”", why:"This sentence gives a reason to be careful, but it doesn’t say what to do."},
       {t:"“The prices should then be checked by someone in the team.”", why:"The sentence doesn’t say who checks the prices, or what they compare them with."},
       {t:"“Large language models sometimes produce prices that are wrong.”", why:"This is background information. The coworker needs to know what to do."}]},
-    {id:"t5u7-q28", lesson:"t5u7-l5", level:2, q:"A guide was written in March. In May, the AI tool gets a new version. What should the owner do?", options:[
+    {id:"t5u7-q28", lesson:"t5u7-l5", level:2, q:"A guide for an AI task was written in March, with a review planned for September. In May, the AI tool gets a new version. What should the owner do?", options:[
       {t:"Wait for the review in September, because the date is on the page", why:"The guide has to be reviewed by September at the latest, but the owner can do it earlier."},
       {t:"Run a short test with old examples, and update the guide if needed", ok:true, why:"The March test was done with the old version, and the new one may behave differently."},
       {t:"Go back to doing the task by hand from now on, to be safe", why:"The owner may not have to give up the tool. A short test will show."},

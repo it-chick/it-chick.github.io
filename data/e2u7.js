@@ -293,7 +293,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u7-l3-x1", after:1, type:"number", q:"An island has 2.4 million people and a land area of 16,000 km². What is its arithmetic density, in people per km²?", answer:150, tol:0.5, unit:"people per km²", why:"To get arithmetic density, divide the population by the land area: 2,400,000 ÷ 16,000 = **150 people per km²**.", wrongs:[{v:0.0067, tol:0.0005, why:"You divided the area by the population. Density is the number of people divided by the area."},{v:15, tol:0.1, why:"Check your zeros: 2,400,000 ÷ 16,000 is 150, not 15."},{v:1500, tol:1, why:"Check your zeros: 2,400,000 ÷ 16,000 is 150, not 1,500."}], hint2:"Write both numbers in full: 2,400,000 people ÷ 16,000 km²."},
-    {id:"e2u7-l3-x2", after:2, type:"number", q:"The same island has 2.4 million people but only 4,000 km² of arable land. What is its physiological density, in people per km² of arable land?", answer:600, tol:1, unit:"people per km² of arable land", why:"To get physiological density, divide the population by the arable land: 2,400,000 ÷ 4,000 = **600 people per km²** of farmland. This is four times the arithmetic density, because only a quarter of the land can be farmed.", wrongs:[{v:150, tol:1, why:"You used all the land, so you got the arithmetic density. For physiological density, divide by the farmland only."},{v:60, tol:0.5, why:"Check your zeros: 2,400,000 ÷ 4,000 is 600."}], hint2:"Divide the whole population by the arable area, not the total area."},
+    {id:"e2u7-l3-x2", after:2, type:"number", q:"An island has 2.4 million people but only 4,000 km² of arable land. What is its physiological density, in people per km² of arable land?", answer:600, tol:1, unit:"people per km² of arable land", why:"To get physiological density, divide the population by the arable land: 2,400,000 ÷ 4,000 = **600 people per km²** of farmland. This is four times the arithmetic density, because only a quarter of the land can be farmed.", wrongs:[{v:150, tol:1, why:"You used all the land, so you got the arithmetic density. For physiological density, divide by the farmland only."},{v:60, tol:0.5, why:"Check your zeros: 2,400,000 ÷ 4,000 is 600."}], hint2:"Divide the whole population by the arable area, not the total area."},
     {id:"e2u7-l3-x3", after:2, type:"match", q:"Match each measure to what it divides.", pairs:[
       ["Arithmetic density","Total population ÷ total land area","Arithmetic density is the simplest measure, because every square kilometer counts the same."],
       ["Physiological density","Total population ÷ arable land","Physiological density shows how many people each unit of farmland supports."],
@@ -502,7 +502,7 @@ ICA.addUnit({
       {t:"Longer paid parental leave for both parents.", b:1, why:"Paid leave makes it easier to combine work and children, so it may raise births a little."}]},
     {id:"e2u7-l5-x5", after:5, type:"mcq", q:"A government with very low fertility wants more births. Which policy fits the Cairo 1994 principle that people decide freely how many children to have?", options:[
       {t:"Offering paid parental leave and cheaper childcare.", ok:true, why:"This policy supports people who want children, and it doesn’t force anyone."},
-      {t:"Banning contraception so that more pregnancies occur.", why:"A ban takes away people’s free choice. In 1966, Ceaușescu’s government in Romania banned most abortions and made contraception almost impossible to get. It caused great harm (Lesson 8)."},
+      {t:"Banning contraception so that more pregnancies occur.", why:"A ban takes away people’s free choice. In 1966, Ceaușescu’s government in Romania banned most abortions and made contraception almost impossible to get. It caused great harm."},
       {t:"Fining women who have no children by age 35.", why:"If the government penalizes people for their choices, that’s coercion."},
       {t:"Requiring every couple to have at least three children.", why:"When there’s a quota on births, people no longer have the right to decide."}]},
     {id:"e2u7-l5-x6", after:5, type:"explain", q:"A commentator says, “Fertility is high in some countries because of their culture.” Using the lesson, explain why researchers find this explanation too simple.", size:"3–5 sentences", model:"Fertility has fallen in every major region, religion and culture, sometimes very fast, as in Bangladesh and Iran. These falls followed changes in conditions: more children surviving, more girls in school, more people in cities and easier access to contraception. So fertility responds to circumstances people face, not to a fixed culture. Ideas do matter, but they change too, and they work together with health, education and costs.", points:["Gives a real example of rapid decline","Names at least two conditions, such as child survival, education or contraception","Says ideas and culture change and are not fixed","Avoids blaming a people or religion"]}
@@ -670,13 +670,13 @@ ICA.addUnit({
       {t:"People aged 40–44 have a higher birth rate.", why:"A bar shows how many people are in an age group. It doesn’t show their birth rate."},
       {t:"The country has fewer men than women.", why:"A dent in one age group tells you nothing about men and women overall. To compare them, look at the two sides of the pyramid."},
       {t:"The census forgot that age group.", why:"Undercounts do happen, but a dent in a single age group usually has a demographic cause."}]},
-    {id:"e2u7-l7-x2", after:2, type:"sort", q:"Which shape would each population most likely have?", buckets:["Expansive","Constrictive","Near-stationary"], items:[
+    {id:"e2u7-l7-x2", after:2, type:"sort", q:"Which shape would each population’s pyramid most likely have?", buckets:["Expansive","Constrictive","Near-stationary"], items:[
       {t:"Fertility of 6 for decades; many children", b:0, why:"With such high fertility, each new cohort is larger than the last. That gives the pyramid a wide base."},
       {t:"Fertility below 1.3 for 30 years; long lives", b:1, why:"Each new cohort is smaller than the one before, so the pyramid has a narrow base."},
       {t:"Fertility near 2 for many decades; long lives", b:2, why:"With fertility near 2, cohorts stay similar in size until old age."},
       {t:"A country where about half of the people are under 15", b:0, why:"In a very young population, the youngest age groups are the largest, so the base is wide."},
       {t:"A country where 29% are aged 65 and over", b:1, why:"A very old population, like Japan’s in 2025, has a wide top and a narrower base."}]},
-    {id:"e2u7-l7-x3", after:3, type:"match", q:"Match each local pyramid to the place it most likely describes.", pairs:[
+    {id:"e2u7-l7-x3", after:3, type:"match", q:"Match each local population pyramid to the place it most likely describes.", pairs:[
       ["Big bulge at ages 18–24, both sexes","A university town","Students arrive at about 18 and leave after their studies, so this age group is unusually large."],
       ["Wide bars at ages 65 and over, few children","A coastal retirement town","Retirees move to the coast, and few young families live there."],
       ["Many more men than women aged 25–45","A city with many male labor migrants","When men move to a city for work, they can add a lot of people of working age to one side of the pyramid."],
@@ -968,7 +968,7 @@ ICA.addUnit({
       {t:"The two countries are equally urban.", why:"The two countries use different definitions, so equal percentages don’t show that they’re equally urban."},
       {t:"Country E is more urban, because its lower threshold shows that more of its people live in cities and towns.", why:"A lower threshold makes the urban share look higher. It doesn’t make the country more urban by a common measure."},
       {t:"One of the countries must have made an error.", why:"Both countries may be correct by their own definitions, and that’s why it’s hard to compare them."}]},
-    {id:"e2u7-l10-x2", after:2, type:"sort", q:"Under the Degree of Urbanization, how would each place be classified?", buckets:["City","Town or semi-dense area","Rural area"], items:[
+    {id:"e2u7-l10-x2", after:2, type:"sort", q:"The UN’s Degree of Urbanization method sorts places on a map grid. How would it classify each of these places?", buckets:["City","Town or semi-dense area","Rural area"], items:[
       {t:"80,000 people in touching cells, each with 3,000 people per km²", b:0, why:"The place has more than 1,500 people per km² and more than 50,000 people in total, so it’s a city."},
       {t:"12,000 people in touching cells with 600 people per km²", b:1, why:"The place has more than 300 people per km² and more than 5,000 in total, but it isn’t dense or large enough for a city."},
       {t:"Farms and hamlets with 40 people per km²", b:2, why:"With fewer than 300 people per km², the place counts as rural."},
@@ -1606,7 +1606,7 @@ ICA.addUnit({
       {t:"The slow loss of population in places that are far from the capital city", why:"Distance decay describes how flows change with distance. It isn’t about remote places losing people."},
       {t:"The wearing away of roads over time", why:"Distance decay has nothing to do with the condition of roads."},
       {t:"A rule that nobody moves more than 100 km", why:"Distance decay is a tendency, not a fixed limit."}]},
-    {id:"e2u7-q50", lesson:"e2u7-l9", level:1, q:"Which group was larger in the UN figures the lesson cites?", options:[
+    {id:"e2u7-q50", lesson:"e2u7-l9", level:1, q:"Which group was larger, according to UN figures?", options:[
       {t:"International migrants (about 304 million people in mid-2024)", why:"Internal migrants were estimated at about 740 million, which is more."},
       {t:"Internal migrants (about 740 million, UNDP 2009 estimate)", ok:true, why:"Far more people move within their own country than to another one."},
       {t:"They were exactly equal", why:"The two estimates are far apart."},
@@ -1691,7 +1691,7 @@ ICA.addUnit({
       {t:"“Long-term renters are pushed out” and “local shops that served the old community close”", why:"Both of these are arguments about harm."},
       {t:"“Old buildings are repaired” and “long-term renters are pushed out”", ok:true, why:"Repaired buildings are a benefit, and renters who are pushed out are a harm."},
       {t:"“Rents rise” and “rents fall”", why:"These two statements contradict each other. They aren’t arguments from two sides."}]},
-    {id:"e2u7-q67", lesson:"e2u7-l12", level:1, q:"A news story says, “The city added 500,000 people.” Which question from the checklist helps most to judge whether that is fast growth?", options:[
+    {id:"e2u7-q67", lesson:"e2u7-l12", level:1, q:"A news story says, “The city added 500,000 people.” Which question helps most to judge whether that is fast growth?", options:[
       {t:"Count, rate or share? Compare it with the city’s population and the years.", ok:true, why:"500,000 more people is a big change for a city of 1 million, but a much smaller one for a city of 30 million."},
       {t:"Is the city beautiful?", why:"A city’s beauty doesn’t tell you how fast it’s growing."},
       {t:"What is the mayor’s party?", why:"The mayor’s party doesn’t help you judge the size of the change."},
@@ -1714,7 +1714,7 @@ ICA.addUnit({
     {id:"e2u7-q71", lesson:"e2u7-l12", level:3, q:"Sione imagines a country with a TFR of 3.0, 40% of people under 15 and a capital 7 times bigger than the second city. Which summary is best?", options:[
       {t:"A young, growing population with strong momentum and a primate city", ok:true, why:"The high fertility and many children show growth and momentum, and the huge capital shows a primate city."},
       {t:"An aging, shrinking population with a balanced, rank-size city system", why:"With a TFR of 3.0 and 40% of people under 15, the population is young and growing."},
-      {t:"An overpopulated country that must cut births", why:"The lesson avoids the label “overpopulated”, and the data don’t support a judgment like that."},
+      {t:"An overpopulated country that must cut births", why:"“Overpopulated” is a loaded label, and these data don’t support a judgment like that."},
       {t:"A country in stage 5 of the transition", why:"A country in stage 5 has very low fertility."}]},
     {id:"e2u7-q72", lesson:"e2u7-l12", level:3, q:"A post says, “Country N will definitely reach 90 million by 2080.” What is the main problem?", options:[
       {t:"Any 2080 figure is a projection that depends on assumptions; “definitely” is wrong.", ok:true, why:"It would be better to write “projects” and to name the source and the scenario."},

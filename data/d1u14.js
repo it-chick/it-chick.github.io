@@ -307,7 +307,7 @@ ICA.addUnit({
       {t:"A convention: a big artwork on top, the details small at the bottom", ok:true, why:"All five posters do this, so people expect it. You can follow the convention or break it on purpose."},
       {t:"That posters must have a picture on top", why:"It’s common to put a picture on top, but you don’t have to."},
       {t:"That the details don’t matter to visitors", why:"The details are small, but they can still be important to visitors."},
-      {t:"That one of the five is clearly the best and should be copied for Ama’s poster", why:"An audit helps Ama learn from the posters. She shouldn’t copy one."}
+      {t:"That one of the five is clearly the best and should be copied for the next poster", why:"An audit helps you learn from the posters. You shouldn’t copy one."}
     ]},
     {id:"d1u14-l2-x10", after:7, type:"mcq", q:"Which question is best for a quick talk with a neighbor about the open studios?", options:[
       {t:"“What would make you stop and read a notice about an art event?”", ok:true, why:"The question is open. People can answer in their own words, and it doesn’t push them toward an answer."},
@@ -772,7 +772,7 @@ ICA.addUnit({
       {t:"They ask first, “I have an opinion about the photo. Do you want to hear it?”", ok:true, why:"The responder asks first, so the artist can say yes or no."},
       {t:"They say it at the very start, so it is out of the way", why:"Opinions come last in this process, not first."},
       {t:"They write it on a card and give it only to the facilitator, who decides whether to read it out", why:"Responders say their opinions out loud, but they ask for permission first."},
-      {t:"They never give opinions", why:"Responders can give opinions in step 4 if the artist agrees."}
+      {t:"They never give opinions", why:"Responders can give opinions in the last step, if the artist agrees."}
     ]},
     {id:"d1u14-l4-x6", after:10, type:"match", q:"Match each situation to a fitting critique format.", pairs:[
       ["Thirty people, ten minutes, several languages","Silent critique with written notes","In a silent critique, all thirty people can write at the same time, and nobody has to speak."],
@@ -1087,7 +1087,7 @@ ICA.addUnit({
       {t:"A website banner", b:1, why:"The banner is a new deliverable that nobody agreed on."},
       {t:"Moving the date on the post in round two", b:0, why:"The post is part of the agreement, and this is the second of the two rounds."},
       {t:"A third round of changes", b:1, why:"Leila agreed on two rounds, so a third one is extra."},
-      {t:"Printing 200 posters", b:1, why:"The agreement says that printing isn’t included."}
+      {t:"Printing 200 posters", b:1, why:"Printing isn’t one of the things that they agreed on."}
     ]},
     {id:"d1u14-l6-x4", after:5, type:"mcq", q:"What is spec work?", options:[
       {t:"Doing full design work for free in the hope of being chosen or paid later", ok:true, why:"Many design “contests” ask for spec work like this."},
@@ -1759,8 +1759,8 @@ ICA.addUnit({
       {t:"Facilitating takes special training and a certificate", why:"Anyone can do it with a simple script. You don’t need a certificate."},
       {t:"The facilitator decides what to change in the design afterward", why:"The facilitator only leads the session. The designer decides what to change."}
     ]},
-    {id:"d1u14-l10-x3", after:7, type:"mcq", q:"In step 1, a responder says, “The date should be bigger.” What should the facilitator do?", options:[
-      {t:"Kindly ask them to keep it for step 4, or turn it into a question for now", ok:true, why:"In step 1, people only say what stood out. Opinions have to wait until step 4."},
+    {id:"d1u14-l10-x3", after:7, type:"mcq", q:"A Critical Response session starts with what stood out. In this step, a responder says, “The date should be bigger.” What should the facilitator do?", options:[
+      {t:"Kindly ask them to keep it for the opinion step, or turn it into a question for now", ok:true, why:"In the first step, people only say what stood out. Opinions have to wait until the last step."},
       {t:"Ask the designer to change it immediately", why:"The designer makes changes after the critique, not during it."},
       {t:"End the session early", why:"You don’t need to stop. A few friendly words are enough to get back to the steps."},
       {t:"Ignore it and let everyone add their opinions freely, in any order they like", why:"The steps don’t work anymore if everyone gives opinions at any time."}
@@ -1883,7 +1883,7 @@ ICA.addUnit({
       {t:"Adjust the details, and save a version", why:"Details come after the hierarchy, because they often move when the hierarchy changes."},
       {t:"Do the final checks before print", why:"Before you print, check the words, contrast, fit and real size, and show it to someone new."}
     ]},
-    {id:"d1u14-l12-x2", after:0, type:"mcq", q:"Your log has three “act” changes: a wrong date, a symbol that is a little too big, and a headline people see third instead of first. Which comes first?", options:[
+    {id:"d1u14-l12-x2", after:0, type:"mcq", q:"Your feedback log has three changes to make: a wrong date, a symbol that is a little too big, and a headline people see third instead of first. Which comes first?", options:[
       {t:"The wrong date", ok:true, why:"With a wrong date, people may come on the wrong day, so fix mistakes first."},
       {t:"The headline", why:"The hierarchy is important, but mistakes come first."},
       {t:"The symbol", why:"The symbol is a detail, so it can wait until the end."},
@@ -1899,7 +1899,7 @@ ICA.addUnit({
       {t:"Try a new typeface for the headline", b:1, why:"A new typeface is a new idea, so it needs its own round of feedback."},
       {t:"Look at it printed at A4 from two meters", b:0, why:"You see the poster the way people will see it on the wall."},
       {t:"Add a new idea a friend mentioned yesterday", b:1, why:"It’s too late for new ideas. Keep this one for the next round."},
-      {t:"Check that every symbol shows ✓ for contrast", b:0, why:"Symbols need a contrast of 3 : 1."}
+      {t:"Check that every symbol passes the contrast check", b:0, why:"Symbols need a contrast of 3 : 1."}
     ]},
     {id:"d1u14-l12-x5", after:3, type:"mcq", q:"The poster says “Saturday, October 10”, but the event starts on Saturday, October 9. Which check would catch this?", options:[
       {t:"Checking each date against a calendar", ok:true, why:"On a calendar, you’d see that the day and the date don’t go together. Both must match the real event."},
@@ -1915,7 +1915,7 @@ ICA.addUnit({
       {t:"“Next time I will talk to five people from the audience before I sketch anything.”", ok:true, why:"The sentence names something you can really do differently."},
       {t:"“The poster is much better now.”", why:"The poster may be better, but the sentence doesn’t say what to do next time."},
       {t:"“I like the yellow.”", why:"The sentence is about your taste. You can’t use it on your next project."},
-      {t:"“The process took a long time, so next time I will skip the critique and the co-design session.”", why:"The critique and the co-design session changed the poster most, so don’t skip them."}
+      {t:"“The process took a long time, so next time I will skip the critique and the co-design session.”", why:"The critique and the co-design session help you find real problems, so don’t skip them."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2280,7 +2280,7 @@ ICA.addUnit({
    {id:"d1u14-q01", lesson:"d1u14-l1", level:1, q:"What are the four phases of the Double Diamond?", options:[
      {t:"Discover, Define, Develop, Deliver", ok:true, why:"You find the problem in the first diamond and the solution in the second."},
      {t:"Empathize, Define, Ideate, Prototype", why:"These are four of the five modes from Stanford’s d.school."},
-     {t:"Research, Sketch, Make, Test", why:"These are the steps of the simpler loop from Unit 1, without Revise."},
+     {t:"Research, Sketch, Make, Test", why:"These are steps of a simple design loop, not the phases of the Double Diamond."},
      {t:"Plan, Do, Check, Act, as used in quality management in factories", why:"Plan, Do, Check, Act is a different cycle. It comes from quality management."}
    ]},
    {id:"d1u14-q02", lesson:"d1u14-l1", level:2, q:"Sione is asked to “make a new website for the swimming pool”. Following the first diamond, what should he do first?", options:[
@@ -2295,7 +2295,7 @@ ICA.addUnit({
      {t:"Let the most senior person decide every question that comes up in the project", why:"The framework asks people to work together. It doesn’t put one person in charge of everything."},
      {t:"Avoid prototypes", why:"The framework wants you to iterate and test early, so prototypes help."}
    ]},
-   {id:"d1u14-q04", lesson:"d1u14-l1", level:2, q:"Which criticism of design thinking is fair, according to this lesson?", options:[
+   {id:"d1u14-q04", lesson:"d1u14-l1", level:2, q:"Which criticism of design thinking is fair?", options:[
      {t:"A short workshop can leave the people affected without any real say", ok:true, why:"You can feel empathy for people and still not let them decide anything."},
      {t:"Design thinking was invented by one company in 2017 and has never been used anywhere else since", why:"The ideas and the name are much older than 2017."},
      {t:"Prototypes are always a waste of time", why:"Quick prototypes are one of the useful parts of design thinking."},
@@ -2339,12 +2339,12 @@ ICA.addUnit({
      {t:"Asking her to bring her own moodboard, made at home with images from magazines", why:"It’s part of Kenji’s job to suggest a direction."}
    ]},
    {id:"d1u14-q11", lesson:"d1u14-l11", level:2, q:"Why put moodboards away while you sketch?", options:[
-     {t:"So you don’t copy a strong reference by accident", ok:true, why:"A strong example can pull your ideas toward it, and you may not notice. Lesson 4 explains why."},
+     {t:"So you don’t copy a strong reference by accident", ok:true, why:"A strong example can pull your ideas toward it, and you may not notice. This is called design fixation."},
      {t:"Because moodboards are against the rules in most design schools and studios", why:"Moodboards aren’t against the rules. Many designers use them."},
      {t:"Because the client owns them", why:"It doesn’t matter for this who owns the moodboard."},
      {t:"So you forget the feeling you chose", why:"You should keep the feeling in mind. You just don’t want to copy the details."}
    ]},
-   {id:"d1u14-q12", lesson:"d1u14-l11", level:3, q:"Priya’s moodboard includes an AI-generated image of “local artists at work”. The client wants it on the final poster as a photo of the real artists. What is the right step?", options:[
+   {id:"d1u14-q12", lesson:"d1u14-l11", level:3, q:"Priya’s moodboard includes an AI-generated image of “local artists at work”. The client wants it on the finished poster as a photo of the real artists. What is the right step?", options:[
      {t:"Use real photos of the artists, taken with their permission, or label the image clearly as AI", ok:true, why:"The people in an AI image aren’t real, so you can’t show them as the real artists."},
      {t:"Use it, because nobody can tell the difference", why:"The people in the image are invented. If you show them as real artists, you mislead the audience."},
      {t:"Use it, but crop it so the faces can’t be seen", why:"Even without faces, people would still think that they’re looking at the real artists."},
@@ -2430,7 +2430,7 @@ ICA.addUnit({
      {t:"Kind, specific, helpful", ok:true, why:"A good critique is about the work, points to one part of it and helps with the next draft."},
      {t:"Short, fast, final", why:"Berger’s tests aren’t about speed. A critique can take time."},
      {t:"Positive, negative, positive", why:"Positive, negative, positive is called the feedback sandwich."},
-     {t:"Describe, analyze, judge, which you learned in the first unit", why:"Describe, analyze, judge is the order you learned in Unit 1."}
+     {t:"Describe, analyze, judge, the steps for looking at art", why:"Describe, analyze, judge is an order for looking closely at a work. It isn’t Berger’s test."}
    ]},
    {id:"d1u14-q20", lesson:"d1u14-l4", level:2, q:"In a Critical Response session, a responder asks, “Isn’t the photo too dark?” during step 3. What is the problem?", options:[
      {t:"It is an opinion hidden in a question; step 3 needs neutral questions", ok:true, why:"The question tells the artist that the photo is too dark. A neutral question would be “What did you want the photo to show?”"},
@@ -2442,7 +2442,7 @@ ICA.addUnit({
      {t:"Liz Lerman, in 1990", ok:true, why:"Liz Lerman is a choreographer, and people in many fields use her process today."},
      {t:"Ed Catmull, in 2014", why:"Catmull wrote about Pixar’s Braintrust."},
      {t:"The UK Design Council, in 2004", why:"The Design Council created the Double Diamond."},
-     {t:"Edmund Feldman, the art educator whose stages you used in the first unit", why:"Feldman’s stages are a different method."}
+     {t:"Edmund Feldman, the art educator known for stages of art criticism", why:"Feldman’s stages are a different method."}
    ]},
    {id:"d1u14-q22", lesson:"d1u14-l4", level:2, q:"Thirty people from five countries must critique a design in ten minutes. Which format fits best?", options:[
      {t:"Silent critique with written notes", ok:true, why:"Everyone can write at the same time and at their own pace."},
@@ -2672,14 +2672,14 @@ ICA.addUnit({
      {t:"To make the colors brighter", why:"Gray takes the colors away. You do this to see the design with fresh eyes."},
      {t:"Because these are rules in every design school’s critique guide around the world", why:"You can use these tools if they help you. They aren’t rules."}
    ]},
-   {id:"d1u14-q59", lesson:"d1u14-l10", level:2, q:"In step 1, a responder says, “The title should be blue.” What should the facilitator say?", options:[
-     {t:"“Hold that for step 4, or can you make it a question for now?”", ok:true, why:"In step 1, people only say what stood out. Opinions have to wait until step 4."},
+   {id:"d1u14-q59", lesson:"d1u14-l10", level:2, q:"A critique begins with a step for saying only what stood out. In it, a responder says, “The title should be blue.” What should the facilitator say?", options:[
+     {t:"“Hold that for the opinion step, or can you make it a question for now?”", ok:true, why:"In the first step, people only say what stood out. Opinions have to wait until the last step."},
      {t:"“Good idea, let’s change it.”", why:"The designer decides about changes, and only after the critique."},
      {t:"“Let’s vote now on whether the title should be blue.”", why:"A vote would skip the steps, and it’s the designer who decides."},
      {t:"Nothing at all; any comment is welcome in any step, and the format is only a suggestion", why:"If any comment is allowed at any time, the steps don’t help anymore."}
    ]},
    {id:"d1u14-q60", lesson:"d1u14-l12", level:3, q:"After the critique, Rafael has twelve comments. Which plan is best?", options:[
-     {t:"Log all twelve, choose up to three “act” changes, and save a version after each", ok:true, why:"If Rafael makes only a few changes per round, he can see what each one does."},
+     {t:"Log all twelve, choose up to three to act on, and save a version after each", ok:true, why:"If Rafael makes only a few changes per round, he can see what each one does."},
      {t:"Act on all twelve at once", why:"With twelve changes at once, Rafael can’t see what each one did."},
      {t:"Act only on comments from his friends", why:"Rafael should choose by the brief and look for comments that come up more than once."},
      {t:"Ignore them all and keep the design exactly as it was before the critique took place", why:"If nothing changes, the critique was a waste of everyone’s time."}
@@ -2690,13 +2690,13 @@ ICA.addUnit({
      {t:"The designer’s answers to every possible criticism, prepared in advance so nobody can argue", why:"In a critique, the designer should listen and not defend the work."},
      {t:"Only the poster, with no words", why:"The group wouldn’t know the steps or the designer’s questions."}
    ]},
-   {id:"d1u14-q68", lesson:"d1u14-l12", level:1, q:"In the final round, how many changes go into one saved version?", options:[
+   {id:"d1u14-q68", lesson:"d1u14-l12", level:1, q:"You’re making the last changes to a design. How many changes should go into one saved version?", options:[
      {t:"One main change, with a name that says what changed", ok:true, why:"With one change per version, you can see what each change did."},
      {t:"All of them", why:"With all the changes in one version, you can’t see what each one did."},
      {t:"As many as you can make in an hour", why:"The time you need doesn’t matter. It matters how many changes you put into one version."},
      {t:"None: save only the very last version, so the list of saved versions stays short and tidy", why:"If a change goes wrong, you can’t go back to an earlier version."}
    ]},
-   {id:"d1u14-q69", lesson:"d1u14-l12", level:2, q:"Your log has three “act” changes: a wrong website address, a headline people see last, and a symbol that is a little too large. In which order should you make them?", options:[
+   {id:"d1u14-q69", lesson:"d1u14-l12", level:2, q:"Your feedback log has three changes to make: a wrong website address, a headline people see last, and a symbol that is a little too large. In which order should you make them?", options:[
      {t:"Website address, then headline, then symbol", ok:true, why:"Fix mistakes first, then the hierarchy, then the details."},
      {t:"Symbol, then headline, then website address", why:"The symbol is a detail, so it should come last."},
      {t:"Headline, then symbol, then website address", why:"The wrong address is a mistake, and mistakes come first."},
@@ -2705,18 +2705,18 @@ ICA.addUnit({
    {id:"d1u14-q70", lesson:"d1u14-l12", level:2, q:"Why not add a new idea at the final stage?", options:[
      {t:"It hasn’t had any feedback, so it may bring new problems", ok:true, why:"Nobody has given feedback on the idea yet. Save it for the next round."},
      {t:"New ideas are never good", why:"Many new ideas are good, but you have to test them first."},
-     {t:"The lab doesn’t allow changes after ★ best", why:"The lab does allow changes. The problem is that nobody has given feedback on the new idea."},
+     {t:"Design apps don’t allow changes this late in a project", why:"You can still make changes. The problem is that nobody has given feedback on the new idea."},
      {t:"Because clients always reject anything they didn’t see at the first meeting", why:"Clients don’t always do that."}
    ]},
    {id:"d1u14-q71", lesson:"d1u14-l12", level:1, q:"What does a five-second test show?", options:[
      {t:"What a fresh viewer notices and remembers first", ok:true, why:"You check the hierarchy with someone who sees the design for the first time."},
-     {t:"Whether all text passes contrast", why:"For this, you use the contrast check in the lab."},
+     {t:"Whether all text passes contrast", why:"For this, you use a contrast checker."},
      {t:"Whether the dates are correct", why:"For this, you have to proofread the poster."},
      {t:"How long it takes to print the poster at a copy shop", why:"The test is about what people see. It has nothing to do with printing."}
    ]},
-   {id:"d1u14-q72", lesson:"d1u14-l12", level:3, q:"Your final poster meets every rubric point, but in a five-second test a neighbor remembers only the photo. What is the best next step?", options:[
-     {t:"Log it as a “test” item, try a version where the headline leads, and test again", ok:true, why:"Only one person said this, but it’s worth a test."},
-     {t:"Ignore it, since the rubric is met", why:"The rubric is useful, but it can’t replace real viewers."},
+   {id:"d1u14-q72", lesson:"d1u14-l12", level:3, q:"Your poster is well made, but in a five-second test a neighbor remembers only the photo. What is the best next step?", options:[
+     {t:"Write it down, try a version where the headline leads, and test again", ok:true, why:"Only one person said this, but it’s worth a test."},
+     {t:"Ignore it, since the poster is already well made", why:"A well-made poster can still fail with real viewers, so don’t ignore them."},
      {t:"Remove the photo and all the color", why:"One comment isn’t enough reason for such a big change."},
      {t:"Ask the neighbor to look again for longer, until they notice the headline", why:"People who walk past a poster won’t look at it for longer."}
    ]}

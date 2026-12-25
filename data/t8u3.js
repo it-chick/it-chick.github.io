@@ -539,14 +539,14 @@ ICA.addUnit({
      "id": "t8u3-l1-x1",
      "after": 3,
      "type": "order",
-     "q": "Put the events in order, from the earliest to the latest.",
+     "q": "Put these events in the history of machine translation in order, from the earliest to the latest.",
      "items": [
       {
        "t": "A computer shows sixty Russian sentences in English",
        "why": "This happened in 1954. The computer had 250 words and six rules."
       },
       {
-       "t": "A committee advises against paying for more research",
+       "t": "A committee advises against paying for more translation research",
        "why": "This happened in 1966. After the committee’s report, the work almost stopped in the United States."
       },
       {
@@ -567,7 +567,7 @@ ICA.addUnit({
      "id": "t8u3-l1-x2",
      "after": 6,
      "type": "match",
-     "q": "Match each result with the idea that most likely produced it.",
+     "q": "Match each translation result with the method that most likely produced it.",
      "pairs": [
       [
        "“I couldn’t translate this. No rule fits.”",
@@ -576,7 +576,7 @@ ICA.addUnit({
       ],
       [
        "*Hear* becomes *bravo*, because the training texts came from a parliament",
-       "Counting in pairs",
+       "Counting words in pairs of sentences",
        "The system had counted correctly, but its numbers only fit texts from a parliament."
       ],
       [
@@ -664,7 +664,7 @@ ICA.addUnit({
      "id": "t8u3-l1-x5",
      "after": 2,
      "type": "sort",
-     "q": "Which texts are a small world, like a weather report, and which are open?",
+     "q": "For machine translation, some texts are a “small world” with few words and fixed patterns, like weather reports. Which of these texts are a small world, and which are open?",
      "buckets": [
       "Small world",
       "Open world"
@@ -706,7 +706,7 @@ ICA.addUnit({
      "id": "t8u3-l1-x6",
      "after": 3,
      "type": "mcq",
-     "q": "A system learned only from cookbooks. Then it meets the sentence “They beat us three times this year.” Which mistake is the most likely?",
+     "q": "A translation system learned only from cookbooks. Then it meets the sentence “They beat us three times this year.” Which mistake is the most likely?",
      "options": [
       {
        "t": "It refuses, because sport is not allowed",
@@ -1018,7 +1018,7 @@ ICA.addUnit({
      "id": "t8u3-l2-x1",
      "after": 1,
      "type": "number",
-     "q": "The human reference is “Bring your broken lamp on Friday”. A machine writes “Bring your old lamp on Friday”. What percentage of the machine’s **words** also appear in the reference?",
+     "q": "A human translation, the reference, says “Bring your broken lamp on Friday”. A machine writes “Bring your old lamp on Friday”. What percentage of the machine’s **words** also appear in the reference?",
      "answer": 83.3,
      "tol": 0.8,
      "unit": "%",
@@ -1045,7 +1045,7 @@ ICA.addUnit({
      "id": "t8u3-l2-x2",
      "after": 2,
      "type": "sort",
-     "q": "The original says: “Free repair evening on June 7. Children under 12 need an adult.” Is each mistake major or minor for the reader?",
+     "q": "A translated notice has mistakes. The original says: “Free repair evening on June 7. Children under 12 need an adult.” Is each mistake major or minor for the reader?",
      "buckets": [
       "Major",
       "Minor"
@@ -1112,7 +1112,7 @@ ICA.addUnit({
      "id": "t8u3-l2-x4",
      "after": 4,
      "type": "order",
-     "q": "Put the steps of a small, honest test in order.",
+     "q": "Put the steps of a small, honest test of a translation tool in order.",
      "items": [
       {
        "t": "Choose ten sentences from your own page",
@@ -1140,7 +1140,7 @@ ICA.addUnit({
      "id": "t8u3-l2-x5",
      "after": 4,
      "type": "mcq",
-     "q": "You have one question for a reader of the Amharic version. Which one tells you most?",
+     "q": "A notice was translated into Amharic. You may ask one reader of that version one question. Which question tells you most about the translation?",
      "options": [
       {
        "t": "“Is this translation good?”",
@@ -1165,7 +1165,7 @@ ICA.addUnit({
      "id": "t8u3-l2-x6",
      "after": 1,
      "type": "mcq",
-     "q": "A team changes its system. The BLEU score on the same test rises from 30 to 34. What may the team say?",
+     "q": "A team changes its translation system. The BLEU score on the same test rises from 30 to 34. What may the team say?",
      "options": [
       {
        "t": "Four more sentences in every hundred are now correct",
@@ -1444,7 +1444,7 @@ ICA.addUnit({
      "id": "t8u3-l3-x1",
      "after": 2,
      "type": "number",
-     "q": "Somebody says: “Please call me back after six” (6 words). The system writes: “Please call me back at six”. What is the word error rate, in percent?",
+     "q": "Somebody says: “Please call me back after six” (6 words). A speech-to-text system writes: “Please call me back at six”. What is the word error rate, in percent?",
      "answer": 16.7,
      "tol": 0.8,
      "unit": "%",
@@ -1471,7 +1471,7 @@ ICA.addUnit({
      "id": "t8u3-l3-x2",
      "after": 1,
      "type": "order",
-     "q": "Put the steps that a spoken sentence goes through in order.",
+     "q": "A system turns speech into text. Put the steps that a spoken sentence goes through in order.",
      "items": [
       {
        "t": "The air moves",
@@ -1499,7 +1499,7 @@ ICA.addUnit({
      "id": "t8u3-l3-x3",
      "after": 3,
      "type": "mcq",
-     "q": "In the US study, the gap was still there when speakers of both groups had said the same phrases. What does that tell us?",
+     "q": "A study found that US speech recognition systems made more errors for Black speakers than for white speakers. The gap stayed when both groups had said the same phrases. What does that tell us?",
      "options": [
       {
        "t": "The recordings of one group were too short",
@@ -1524,7 +1524,7 @@ ICA.addUnit({
      "id": "t8u3-l3-x4",
      "after": 2,
      "type": "sort",
-     "q": "Which errors would change what the library does, and which would the staff simply understand?",
+     "q": "A speech system writes down messages for a library. Which errors would change what the library does, and which would the staff simply understand?",
      "buckets": [
       "Changes the action",
       "Staff will understand"
@@ -1566,7 +1566,7 @@ ICA.addUnit({
      "id": "t8u3-l3-x5",
      "after": 4,
      "type": "mcq",
-     "q": "A clinic wants to record talks with patients and let a speech system write the notes. Which rule fits best with what the 2023 test found?",
+     "q": "A 2023 test found that a widely used speech system sometimes wrote phrases that nobody had said. A clinic wants such a system to write notes on talks with patients. Which rule fits best?",
      "options": [
       {
        "t": "The person who was there reads the notes, and the recording is kept until then",
@@ -1954,7 +1954,7 @@ ICA.addUnit({
       },
       {
        "t": "A recording belongs to a company, and a synthetic voice belongs to nobody",
-       "why": "In the Beijing case, the voice artist had rights in both the recording and the synthetic voice."
+       "why": "In a 2024 court case in Beijing, a voice artist had rights in both the recording and the synthetic voice."
       },
       {
        "t": "A recording sounds human, and a synthetic voice never does",
@@ -1983,7 +1983,7 @@ ICA.addUnit({
       {
        "t": " and share them with partners.",
        "flag": true,
-       "why": "The contract doesn’t say who the partners are. In the Beijing case, the trouble began when the recordings were passed on."
+       "why": "The contract doesn’t say who the partners are. In a court case in Beijing, the trouble began when a company passed the recordings on."
       },
       " ",
       {
@@ -2009,7 +2009,7 @@ ICA.addUnit({
      "id": "t8u3-l4-x4",
      "after": 4,
      "type": "sort",
-     "q": "Is a clear permission from the person enough, or is something still missing?",
+     "q": "Someone wants to use a synthetic copy of a person’s voice. Is there a clear permission, or is something still missing?",
      "buckets": [
       "Clear yes",
       "Something is missing"
@@ -2051,7 +2051,7 @@ ICA.addUnit({
      "id": "t8u3-l4-x5",
      "after": 0,
      "type": "mcq",
-     "q": "What did the review from Sheffield suggest?",
+     "q": "A review in Sheffield, England, looked at voice banks for patients whose illness may affect their speech. What did it suggest?",
      "options": [
       {
        "t": "Tell people about voice banks early, while they can still record",
@@ -2076,7 +2076,7 @@ ICA.addUnit({
      "id": "t8u3-l4-x6",
      "after": 4,
      "type": "number",
-     "q": "In a test like the one from 2025, you hear 50 AI voices. You recognize them as AI in 60 percent of the cases. How many AI voices do you take for **real**?",
+     "q": "In a 2025 study, people recognized AI voices as AI about 60 percent of the time. Say you hear 50 AI voices and do just as well. How many of them do you take for **real**?",
      "answer": 20,
      "tol": 0.4,
      "unit": "voices",
@@ -2512,7 +2512,7 @@ ICA.addUnit({
      "id": "t8u3-l5-x4",
      "after": 3,
      "type": "mcq",
-     "q": "Why do the five researchers worry about training a system only on television interpreters?",
+     "q": "Why do researchers worry about teaching a computer sign language only from television interpreters?",
      "options": [
       {
        "t": "Television pictures are too small for computers",
@@ -2537,7 +2537,7 @@ ICA.addUnit({
      "id": "t8u3-l5-x5",
      "after": 4,
      "type": "spot",
-     "q": "Tap the parts of this product page that are **good signs**, according to the guidelines.",
+     "q": "Tap the parts of this product page for a signing avatar that are **good signs**, according to the guidelines of the World Federation of the Deaf.",
      "ask": "is a good sign",
      "parts": [
       {
@@ -2680,7 +2680,7 @@ ICA.addUnit({
    "id": "t8u3-q01",
    "lesson": "t8u3-l1",
    "level": 1,
-   "q": "What did the computer in New York know in January 1954?",
+   "q": "In January 1954, a computer in New York translated more than sixty Russian sentences into English. What did it know?",
    "options": [
     {
      "t": "Every word of a large Russian dictionary",
@@ -2730,7 +2730,7 @@ ICA.addUnit({
    "id": "t8u3-q03",
    "lesson": "t8u3-l1",
    "level": 2,
-   "q": "Why did the weather system in Canada work so well?",
+   "q": "Why did the computer system that translated weather reports in Canada work so well?",
    "options": [
     {
      "t": "It had the largest computer of its time",
@@ -2755,7 +2755,7 @@ ICA.addUnit({
    "id": "t8u3-q04",
    "lesson": "t8u3-l1",
    "level": 2,
-   "q": "A neural system and an old rule-based system both make mistakes. Which mistake is typical for the **neural** one?",
+   "q": "A neural translation system and an old rule-based one both make mistakes. Which mistake is typical for the **neural** one?",
    "options": [
     {
      "t": "It stops, because no rule fits",
@@ -2780,7 +2780,7 @@ ICA.addUnit({
    "id": "t8u3-q05",
    "lesson": "t8u3-l1",
    "level": 3,
-   "q": "From a few pairs, you learn that *A B* means *red car* and *C B* means *red door*. Which guess is the best for *C*?",
+   "q": "In an unknown language, *A B* means *red car* and *C B* means *red door*. Which guess is the best for *C*?",
    "options": [
     {
      "t": "*Door*",
@@ -2805,7 +2805,7 @@ ICA.addUnit({
    "id": "t8u3-q06",
    "lesson": "t8u3-l1",
    "level": 3,
-   "q": "A tool was trained mainly on laws and contracts. You use it for a letter to a neighbor. What should you expect?",
+   "q": "A translation tool was trained mainly on laws and contracts. You use it for a letter to a neighbor. What should you expect?",
    "options": [
     {
      "t": "A perfect letter, because laws are harder than letters",
@@ -2830,7 +2830,7 @@ ICA.addUnit({
    "id": "t8u3-q07",
    "lesson": "t8u3-l2",
    "level": 1,
-   "q": "What does BLEU count?",
+   "q": "BLEU is an automatic score for machine translation. What does it count?",
    "options": [
     {
      "t": "How many readers like the text",
@@ -2880,7 +2880,7 @@ ICA.addUnit({
    "id": "t8u3-q09",
    "lesson": "t8u3-l2",
    "level": 2,
-   "q": "Why isn’t a BLEU score of 35 “35 percent correct”?",
+   "q": "A translation system gets a BLEU score of 35. Why doesn’t that mean “35 percent correct”?",
    "options": [
     {
      "t": "Because the best possible score is 35",
@@ -2905,7 +2905,7 @@ ICA.addUnit({
    "id": "t8u3-q10",
    "lesson": "t8u3-l2",
    "level": 2,
-   "q": "In your own test, why should you decide the limit **before** you see the results?",
+   "q": "You’re testing translation tools. Why should you decide what score is good enough **before** you see the results?",
    "options": [
     {
      "t": "So that the readers finish sooner",
@@ -2930,7 +2930,7 @@ ICA.addUnit({
    "id": "t8u3-q11",
    "lesson": "t8u3-l2",
    "level": 3,
-   "q": "A test shows no difference between human and machine for single sentences. For whole articles, people prefer the human version. Which explanation fits?",
+   "q": "In a translation test, judges see no difference between human and machine for single sentences. For whole articles, they prefer the human version. Which explanation fits?",
    "options": [
     {
      "t": "Some problems only show when sentences stand together",
@@ -2955,7 +2955,7 @@ ICA.addUnit({
    "id": "t8u3-q12",
    "lesson": "t8u3-l2",
    "level": 3,
-   "q": "Version A has four minor mistakes. Version B has one: “Take the medicine *with* food” has become “*without* food”. A major mistake counts 5 and a minor one 1. Which statement is right?",
+   "q": "Translation A of a medicine label has four minor mistakes. Translation B has one: “Take the medicine *with* food” has become “*without* food”. A major mistake counts 5 and a minor one 1. Which statement is right?",
    "options": [
     {
      "t": "B is better, because one mistake is less than four",
@@ -3005,7 +3005,7 @@ ICA.addUnit({
    "id": "t8u3-q14",
    "lesson": "t8u3-l3",
    "level": 1,
-   "q": "Which three kinds of errors go into the word error rate?",
+   "q": "Which three kinds of errors go into the word error rate of a speech-to-text system?",
    "options": [
     {
      "t": "Changed, left out and added words",
@@ -3030,7 +3030,7 @@ ICA.addUnit({
    "id": "t8u3-q15",
    "lesson": "t8u3-l3",
    "level": 2,
-   "q": "Somebody says 25 words. The system changes 2, leaves out 1 and adds 2. What’s the word error rate?",
+   "q": "Somebody says 25 words. A speech-to-text system changes 2, leaves out 1 and adds 2. What’s the word error rate?",
    "options": [
     {
      "t": "5 percent",
@@ -3055,7 +3055,7 @@ ICA.addUnit({
    "id": "t8u3-q16",
    "lesson": "t8u3-l3",
    "level": 2,
-   "q": "The Flemish children in the Dutch study speak Dutch as their first language. Why did the system understand them badly?",
+   "q": "A speech recognition system understood Flemish children from Belgium badly, although Dutch is their first language. Why?",
    "options": [
     {
      "t": "They read more slowly than all the other groups in the study",
@@ -3105,7 +3105,7 @@ ICA.addUnit({
    "id": "t8u3-q18",
    "lesson": "t8u3-l3",
    "level": 3,
-   "q": "A doctor pauses for a long time while dictating. Later, the text contains a sentence about a drug that the doctor never mentioned. What probably happened?",
+   "q": "A doctor pauses for a long time while dictating to a speech system. Later, the text contains a sentence about a drug that the doctor never mentioned. What probably happened?",
    "options": [
     {
      "t": "The system filled the silence with likely words",
@@ -3180,7 +3180,7 @@ ICA.addUnit({
    "id": "t8u3-q21",
    "lesson": "t8u3-l4",
    "level": 2,
-   "q": "Why did the court in Beijing decide for the voice artist?",
+   "q": "A voice artist’s recordings were turned into an AI voice and sold. Why did a court in Beijing decide for the artist?",
    "options": [
     {
      "t": "The artist’s name was written on the product",
@@ -3230,7 +3230,7 @@ ICA.addUnit({
    "id": "t8u3-q23",
    "lesson": "t8u3-l4",
    "level": 3,
-   "q": "Which sentence is the best start for a voice permission?",
+   "q": "Which sentence is the best start for a permission to use a synthetic copy of your voice?",
    "options": [
     {
      "t": "“You may use my voice for all purposes, now and in the future.”",
@@ -3255,7 +3255,7 @@ ICA.addUnit({
    "id": "t8u3-q24",
    "lesson": "t8u3-l4",
    "level": 3,
-   "q": "A museum wants the voice of a famous actor who has died. Fans say, “She’d have loved it!” What’s missing?",
+   "q": "A museum wants to use a synthetic copy of the voice of a famous actor who has died. Fans say, “She’d have loved it!” What’s missing?",
    "options": [
     {
      "t": "A better microphone",
@@ -3405,7 +3405,7 @@ ICA.addUnit({
    "id": "t8u3-q30",
    "lesson": "t8u3-l5",
    "level": 3,
-   "q": "A system finds the right entry for a single sign in 91 of 100 cases, among ten suggestions. A company concludes: “So we can translate conversations.” What’s wrong?",
+   "q": "A system looks up single signs. In 91 of 100 cases, the right entry is among its ten suggestions. A company concludes: “So we can translate conversations.” What’s wrong?",
    "options": [
     {
      "t": "Finding single signs is a much smaller task",

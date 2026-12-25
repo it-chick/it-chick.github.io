@@ -1282,7 +1282,7 @@ ICA.addUnit({
           {t:"*benkyō* (study)", b:0, why:"In べんきょう, the long *o* after きょ is spelled with う, as usual."}
         ]
       },
-      {id:"e3u1-l8-x1", after:7, type:"type", q:"Type *ōkii* (big) in hiragana.", answer:"おおきい", hint:"This word is on the short list.", hint2:"Long *ō* is usually おう, but *ōkii* is one of the おお words. Type *ookii*.", wrongs:[{v:"おうきい", why:"Most long *ō* sounds are spelled おう, but *ōkii* is one of the few words with おお: おおきい."}], why:"おおきい (*ōkii*, big) is one of the few words spelled with おお. On a keyboard you type *ookii*.", book:"On paper: write *ōkii* (big) in hiragana. Answer: おおきい."},
+      {id:"e3u1-l8-x1", after:7, type:"type", q:"Type *ōkii* (big) in hiragana.", answer:"おおきい", hint:"This is one of the few words that don’t spell long *ō* the usual way.", hint2:"Long *ō* is usually おう, but *ōkii* is one of the おお words. Type *ookii*.", wrongs:[{v:"おうきい", why:"Most long *ō* sounds are spelled おう, but *ōkii* is one of the few words with おお: おおきい."}], why:"おおきい (*ōkii*, big) is one of the few words spelled with おお. On a keyboard you type *ookii*.", book:"On paper: write *ōkii* (big) in hiragana. Answer: おおきい."},
       {id:"e3u1-l3-x6", after:7, type:"spot", q:"Cheska wrote a list of words in hiragana. Tap the spellings that break the standard rules.", ask:"is misspelled",
         parts:[
           {t:"おかあさん", flag:false, why:"Cheska spelled this one well. In hiragana, you write a long *ā* by adding あ."},

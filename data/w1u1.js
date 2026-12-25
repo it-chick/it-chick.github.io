@@ -398,12 +398,12 @@ ICA.addUnit({
         {t:"The typos, because readers notice them first", why:"Typos matter, but Amara may waste time on sentences that will change later."},
         {t:"The font and layout", why:"A better layout doesn’t help if the answer is missing."},
         {t:"The length of every sentence", why:"Working on sentence length is editing. It comes after the big problem is solved."}]},
-      {id:"w1u1-l3-x7", after:7, type:"match", q:"Match each job to the amount of process it needs.", pairs:[
+      {id:"w1u1-l3-x7", after:7, type:"match", q:"Match each writing job to how much of the writing process it needs.", pairs:[
         ["A chat message to a friend","A few seconds, mostly in your head","Not much can go wrong, and your friend shares your situation."],
         ["An email to a company","Plan in your head, reread once","The reader is a stranger, so it helps to read the email carefully once."],
         ["A notice for 40 apartments","Draft, then ask one person to read it","Many people will read the notice, so a mistake could cause a lot of trouble."],
         ["A job application","Every stage, with breaks between drafts","A lot depends on a job application, so take the time for every stage."]]},
-      {id:"w1u1-l3-x8", after:9, type:"spot", q:"Which parts of this sentence, based on Dana’s email, could you cut or shorten without losing a fact?", ask:"can be cut or shortened", parts:[
+      {id:"w1u1-l3-x8", after:9, type:"spot", q:"Which parts of this sentence from an email could you cut or shorten without losing a fact?", ask:"can be cut or shortened", parts:[
         {t:"I am writing this email in order to inform you all that", flag:true, why:"The reader can see that it’s an email, so start with the news."},
         " ",
         {t:"due to the fact that", flag:true, why:"You can say “because” and lose nothing."},
@@ -512,13 +512,13 @@ ICA.addUnit({
         {t:"Who started the idea?", why:"It’s nice to know who had the idea, but readers can join without it."},
         {t:"Why do people like books?", why:"People can take part without knowing this."},
         {t:"Where is it?", ok:true, why:"The post doesn’t say where the book swap is, so nobody can come along."},
-        {t:"How old is the shelf?", why:"Readers don’t need the age of the shelf to join a book swap."}]},
-      {id:"w1u1-l4-x5", after:6, type:"mcq", q:"Lucía keeps rewriting the first paragraph of her report and never gets past it. Which fix matches the cause?", options:[
+        {t:"How old are the books?", why:"Readers don’t need the age of the books to join a book swap."}]},
+      {id:"w1u1-l4-x5", after:6, type:"mcq", q:"Lucía keeps rewriting the first paragraph of a report and never gets past it. What would help most?", options:[
         {t:"Read three more reports on the topic before she writes again", why:"Lucía has enough material. She’s stuck on the opening, so more reading won’t help."},
         {t:"Wait until she feels inspired", why:"Lucía may wait for a long time, and the report still won’t be written."},
         {t:"Change the font of the report", why:"A new font doesn’t change what she writes."},
         {t:"Type [opening here] and start with the part she knows best", ok:true, why:"Lucía can leave the opening for now and move on. Openings are often easier to write last."}]},
-      {id:"w1u1-l4-x6", after:7, type:"mcq", q:"What did Robert Boice report about the new university teachers he studied?", options:[
+      {id:"w1u1-l4-x6", after:7, type:"mcq", q:"What did Robert Boice report about writing by the new university teachers he studied?", options:[
         {t:"Brief, regular sessions produced more than long ones", ok:true, why:"Boice found that brief, regular sessions worked better than long “binges.”"},
         {t:"Those who waited for big blocks of free time produced the most", why:"Boice reported the opposite."},
         {t:"Writing only when inspired gave the best results", why:"Boice didn’t find that inspiration gave the best results."},
@@ -609,7 +609,7 @@ ICA.addUnit({
         ". It is ",
         {t:"very special for me", flag:true, why:"The reader doesn’t learn why the place is special. Show the reason with a detail."},
         "."]},
-      {id:"w1u1-l5-x3", after:3, type:"order", q:"Put the steps for writing your new piece in order.", items:[
+      {id:"w1u1-l5-x3", after:3, type:"order", q:"Put the steps for writing a description of a place in order.", items:[
         {t:"Name your reader and write a purpose sentence", why:"Start with the writing situation, because it helps you with all the other steps."},
         {t:"Find details with a freewrite or a list", why:"Collect your material before you choose an order for it."},
         {t:"Choose an order: walk through, time of day, or wide to close", why:"Now you have your details, and you can put them in order."},
@@ -619,9 +619,9 @@ ICA.addUnit({
         ["“From the gate, the path turns left past the pond…”","Walk through","The text moves through the place in the same way as a visitor."],
         ["“At 6 a.m. the first vans arrive. By noon…”","Time of day","The text moves from hour to hour."],
         ["“The whole bay is a curve of white sand. Near the rocks, one boat…”","Wide to close","The text starts with the big picture and then moves to one detail."]]},
-      {id:"w1u1-l5-x5", after:5, type:"mcq", q:"What is the best way to judge whether your new version is better than your first?", options:[
-        {t:"Choose the one with more words", why:"A longer text isn’t always better. The rubric asks for 150 to 250 words."},
-        {t:"Read both as your named reader, and check the rubric points one by one", ok:true, why:"A text works if it reaches its purpose with its reader, so read it with that reader’s eyes."},
+      {id:"w1u1-l5-x5", after:5, type:"mcq", q:"What is the best way to judge whether your second version of a text is better than your first?", options:[
+        {t:"Choose the one with more words", why:"A longer text isn’t always better. Extra words can hide what matters."},
+        {t:"Read both as the person you wrote for, and check your list of goals one by one", ok:true, why:"A text works if it reaches its purpose with its reader, so read it with that reader’s eyes."},
         {t:"Choose the one with the lower readability grade, because a lower grade is clearer", why:"A formula counts sentence and word length. It can’t see details or order."},
         {t:"Choose the one that took longer to write", why:"The time you spent doesn’t show how well the text works."}]},
       {id:"w1u1-l5-x6", after:6, type:"mcq", q:"Which reflection sentence will help a writer most next time?", options:[
@@ -642,7 +642,7 @@ ICA.addUnit({
     {id:"w1u1-q01", lesson:"w1u1-l1", level:1, q:"What is a **writing situation**?", options:[
       {t:"Its reader, purpose and context", ok:true, why:"The reader, the purpose and the context shape a text before you choose any words."},
       {t:"The room where the writer works", why:"The room where you write isn’t part of the writing situation, but the reader’s context is."},
-      {t:"A difficult moment when you can’t write", why:"If you can’t write, you’re stuck. You learned about this in lesson 4."},
+      {t:"A difficult moment when you can’t write", why:"That is being stuck, which is a different thing from the writing situation."},
       {t:"The grammar rules for a type of text", why:"Grammar rules are about sentences, not about the situation."}]},
     {id:"w1u1-q02", lesson:"w1u1-l1", level:2, q:"Kofi writes to his whole apartment building: “The thing in the yard is fixed now.” What should he change first?", options:[
       {t:"Make the message more formal", why:"The message isn’t too casual. Some information is missing."},
@@ -772,7 +772,7 @@ ICA.addUnit({
       {t:"Plan, draft, revise, edit, share", why:"These are the stages of the writing process."},
       {t:"Reader, purpose, context", why:"These three make up the writing situation."},
       {t:"Title, body, ending", why:"These are the parts of a text."}]},
-    {id:"w1u1-q27", lesson:"w1u1-l4", level:2, q:"Ji-woo has a report due, and the task feels too big to start. Which fix matches the cause?", options:[
+    {id:"w1u1-q27", lesson:"w1u1-l4", level:2, q:"Ji-woo has a report due, and the task feels too big to start. What would help most?", options:[
       {t:"Wait for a free weekend, then write the whole report in one go", why:"People who wait for a big block of time often start even later."},
       {t:"Write one small part, such as a list of the three findings", ok:true, why:"It’s easy to start a small part, and then the report is on its way."},
       {t:"Read more about report writing first", why:"Reading can become a way to avoid starting."},
@@ -813,7 +813,7 @@ ICA.addUnit({
       {t:"Walk through, from the entrance to the back", ok:true, why:"The reader moves through the place in the same way as a visitor."},
       {t:"The order you remembered things in, without a plan", why:"Your memories may jump around, and that can confuse a reader."},
       {t:"Longest sentences first", why:"The length of your sentences has nothing to do with the place."}]},
-    {id:"w1u1-q35", lesson:"w1u1-l5", level:3, q:"Rosa’s new piece has a lower readability grade than her first one. What can she conclude?", options:[
+    {id:"w1u1-q35", lesson:"w1u1-l5", level:3, q:"Rosa’s new text gets a lower grade from a readability formula than the old one did. What can Rosa conclude?", options:[
       {t:"Her new piece is clearer, because the number dropped", why:"The formula counts sentence and word length. It can’t see meaning or details."},
       {t:"Her sentences or words are shorter; she must still judge it as a reader", ok:true, why:"The number only gives Rosa a rough idea. It doesn’t tell her how good the piece is."},
       {t:"Her new piece is worse", why:"A lower readability grade doesn’t mean that a text is worse."},
@@ -833,16 +833,16 @@ ICA.addUnit({
       {t:"Cut most of the details so that the piece is shorter", why:"The exact details are the best thing about Theo’s piece."},
       {t:"Fix the spelling and punctuation first", why:"The order is a higher-order concern, so Theo should fix it before spelling and punctuation."},
       {t:"Add more adjectives to the kitchen parts", why:"With more adjectives, the text would still jump between the kitchen and the garden."}]},
-    {id:"w1u1-q39", lesson:"w1u1-l5", level:1, q:"Which reflection sentence is most useful for next time?", options:[
-      {t:"“My writing is much better now than it was at the start of the unit.”", why:"This may be true, but it doesn’t say what you should do again."},
+    {id:"w1u1-q39", lesson:"w1u1-l5", level:1, q:"After a writing task, you note what you learned. Which sentence is most useful for next time?", options:[
+      {t:"“My writing is much better now than it was a month ago.”", why:"This may be true, but it doesn’t say what you should do again."},
       {t:"“I will name my reader before I draft, because it changed my ending.”", ok:true, why:"The writer names a specific action and gives the reason for it."},
       {t:"“Writing is hard.”", why:"This sentence is about a feeling. It isn’t a plan."},
       {t:"“I did the task.”", why:"This sentence doesn’t say what you learned."}]},
-    {id:"w1u1-q40", lesson:"w1u1-l5", level:2, q:"Your description is 320 words and the brief says 150 to 250. What is the best way to shorten it?", options:[
+    {id:"w1u1-q40", lesson:"w1u1-l5", level:2, q:"Your description is 320 words, but the task asks for 150 to 250. What is the best way to shorten it?", options:[
       {t:"Cut the details that don’t serve your reader and purpose", ok:true, why:"Keep what matters for your reader, and cut the rest."},
       {t:"Shorten every sentence by a word or two", why:"You’d lose a few words but keep everything that doesn’t help the reader."},
       {t:"Delete the whole last paragraph, whatever it happens to say", why:"The last paragraph may be your ending, so don’t cut it without looking."},
-      {t:"Leave it long: the word limit is only a guide", why:"The brief asks for 150 to 250 words, and you have 320. Choose what matters most."}]}
+      {t:"Leave it long: the word limit is only a guide", why:"The task asks for 150 to 250 words, and you have 320. Choose what matters most."}]}
   ],
   cpBank:[
     {id:"w1u1-cp01", lesson:"w1u1-l1", level:2, q:"Sofia’s message says, “The class is moved.” Her reader joined the class yesterday. What is missing?", options:[

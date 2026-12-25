@@ -98,7 +98,7 @@ ICA.addUnit({
       {t:"Xi Jinping Thought is written into the Party constitution.", why:"Xi Jinping Thought was added to the Party constitution in October 2017."},
       {t:"The NPC removes the presidential two-term limit.", why:"The NPC removed the limit in March 2018."},
       {t:"Xi begins a third term as General Secretary.", why:"Xi’s third term as General Secretary began in October 2022."},
-      {t:"The defense ministry announces an investigation into Zhang Youxia.", why:"The ministry announced the investigation in January 2026."}
+      {t:"The defense ministry announces an investigation into Zhang Youxia, a top military leader.", why:"The ministry announced the investigation in January 2026."}
     ]},
     {id:"e4u24-l1-x4", type:"match", q:"Match each argument to its author.", pairs:[
       ["Policy emerges from bargaining among ministries and regions","Lieberthal & Oksenberg (1988)","Lieberthal and Oksenberg’s idea is known as fragmented authoritarianism."],
@@ -108,7 +108,7 @@ ICA.addUnit({
       ["Partial reform traps China in corruption and decay","Minxin Pei (2006)","Pei made this argument in *China’s Trapped Transition*."]
     ]},
     {id:"e4u24-l1-x5", type:"mcq", q:"A Party plenum changes a formulation from “basic role” to “decisive role” for the market. Which conclusion is best supported?", options:[
-      {t:"The leadership is signaling a priority; whether policy follows must be checked against later evidence", ok:true, why:"Tifa show what the leadership intends and what officials should say. To find out whether policy was really carried out, you need separate evidence."},
+      {t:"The leadership is signaling a priority; whether policy follows must be checked against later evidence", ok:true, why:"Official formulations (tifa) show what the leadership intends and what officials should say. To find out whether policy was really carried out, you need separate evidence."},
       {t:"China has become a free-market economy", why:"New wording can’t show that the economy has changed. In fact, the state sector was strengthened after 2013."},
       {t:"The change is meaningless propaganda and can be ignored", why:"Formulations matter to officials, so they’re worth tracking. The mistake is to read them as results."},
       {t:"The National People’s Congress must have voted against the state sector", why:"A plenum decision is a Party document, and it says nothing about a vote in the NPC."}
@@ -245,7 +245,7 @@ ICA.addUnit({
       {t:"Ports and railways are planned to link markets to China across several regions.", b:0, why:"A planned network fits a geopolitical strategy, though it doesn’t prove that there is one."},
       {t:"State banks and firms competed with each other for the same deals.", b:1, why:"Chinese banks and firms were working against each other here, which suggests they weren’t following one plan."}
     ]},
-    {id:"e4u24-l2-x5", type:"mcq", q:"Which finding best supports Johnston’s 2003 argument about China?", options:[
+    {id:"e4u24-l2-x5", type:"mcq", q:"In 2003, Johnston argued that China was mostly a status quo power, one that accepts the existing international order. Which finding best supports this argument?", options:[
       {t:"By the early 2000s China had joined most major international institutions and largely followed their rules", ok:true, why:"Johnston measured how far China took part and followed the rules. He found more status quo behavior than critics assumed, except on issues such as Taiwan."},
       {t:"China built artificial islands in the South China Sea after 2013", why:"China built the islands after Johnston wrote, and they’re usually cited against a status quo reading."},
       {t:"Allison counted 12 wars in 16 power transitions", why:"Allison’s count supports the Thucydides’s Trap argument, not Johnston’s."},
@@ -261,7 +261,7 @@ ICA.addUnit({
     {id:"e4u24-l2-x7", type:"spot", q:"A student’s paragraph on China’s rise. Tap the sentences that are **inaccurate or unattributed opinion**.", ask:"inaccurate or unattributed", parts:[
       {t:"Graham Allison’s *Destined for War* (2017) argued that a rising power challenging a ruling one has often led to war.", flag:false, why:"This sentence sums up the argument accurately and says whose it is."},
       " ",
-      {t:"The Belt and Road is obviously a debt trap designed to seize ports.", flag:true, why:"This sentence presents an opinion as fact and doesn’t say whose it is. The evidence is debated (see Unit 15), so name who makes the claim and who criticizes it."},
+      {t:"The Belt and Road is obviously a debt trap designed to seize ports.", flag:true, why:"This sentence presents an opinion as fact and doesn’t say whose it is. The evidence is debated, so name who makes the claim and who criticizes it."},
       " ",
       {t:"China’s government says the Global Security Initiative supports the UN Charter. Some critics argue it puts state sovereignty above human rights.", flag:false, why:"This passage is fine, because it says who holds each of the two positions."},
       " ",
@@ -376,7 +376,7 @@ ICA.addUnit({
       {t:"Leaders point to the fates of Iraq and Libya, which gave up or lacked nuclear weapons.", b:0, why:"The leaders draw a lesson about how to survive an external threat, so this fits the security model."},
       {t:"Officials present the bomb as proof that the country now ranks among the world’s strategic powers.", b:2, why:"The officials are talking about prestige and rank among states, which fits the norms and status model."}
     ]},
-    {id:"e4u24-l3-x4", type:"mcq", q:"Tomás writes: “Soviet archives proved Cumings wrong: the war was simply Stalin’s aggression.” What is the most accurate response?", options:[
+    {id:"e4u24-l3-x4", type:"mcq", q:"Tomás writes: “Soviet archives proved Cumings wrong: the Korean War was simply Stalin’s aggression.” What is the most accurate response?", options:[
       {t:"Stalin approved the attack, but most historians still weigh civil-war roots", ok:true, why:"The archives showed that Stalin approved Kim Il Sung’s plan in 1950, so it’s now clear who decided to attack. Most historians combine this with the civil-war roots that Cumings stressed."},
       {t:"The archives proved South Korea started the war", why:"The archives showed something else: Stalin approved the North’s plan to attack."},
       {t:"Soviet archives on Korea have never been opened", why:"Many Soviet documents were released in the 1990s, and Weathersby and others have studied them."},
@@ -1204,9 +1204,9 @@ ICA.addUnit({
      {t:"The link holds for provincial leaders, not clearly at the top; state your scope", ok:true, why:"Li and Zhou found this link for provincial leaders, but Shih, Adolph and Liu found that factional ties mattered more at the top. Both findings can be right at different levels, so say which level you mean."},
      {t:"Growth has no relation to promotion at all", why:"This goes too far. Li and Zhou did find a link at the provincial level."},
      {t:"The correlation proves causation because it is based on official provincial data", why:"Official data can’t turn a correlation into a cause. People also debate how reliable these data are."},
-     {t:"Promotion in China is random", why:"None of the studies here finds that. Researchers debate which factors matter."}]},
+     {t:"Promotion in China is random", why:"The research doesn’t show that. Scholars debate which factors matter."}]},
    {id:"e4u24-q05", lesson:"e4u24-l1", level:2, q:"In 2013 the Party changed the market’s role from “basic” to “decisive”. How should a researcher treat this change?", options:[
-     {t:"As a signal of stated priorities, to check against later policy", ok:true, why:"Tifa show what the leadership intends. To find out what later policies did, you need separate evidence."},
+     {t:"As a signal of stated priorities, to check against later policy", ok:true, why:"Official formulations (tifa) show what the leadership intends. To find out what later policies did, you need separate evidence."},
      {t:"As proof that China privatized its state sector", why:"China didn’t privatize the state sector. It was strengthened in the following years."},
      {t:"As meaningless, since all official Party texts are just propaganda", why:"Formulations matter to officials, so they’re worth tracking."},
      {t:"As a law passed by the National People’s Congress", why:"A Party plenum made this decision. It wasn’t a law passed by the NPC."}]},

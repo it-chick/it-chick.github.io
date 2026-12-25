@@ -487,7 +487,7 @@ ICA.addUnit({
       ["Statelessness","Ravi is not considered a national by any state under its law","UN law uses this definition: a stateless person isn’t considered a national by any state under its law."],
       ["Naturalization","Thandiwe passes a language test and becomes a citizen of her new country","Thandiwe wasn’t born a citizen. She gained citizenship later through an application."]
     ]},
-    {id:"e4u21-l2-x6", after:4, type:"spot", q:"Sione wrote these notes on Lessons 3 and 4. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
+    {id:"e4u21-l2-x6", after:4, type:"spot", q:"Sione wrote these notes about nationality and citizenship. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
       {t:"Jus soli means citizenship by birthplace.", flag:false, why:"*Jus soli* means “right of the soil,” so citizenship depends on where you’re born."},
       " ",
       {t:"Most countries in the Americas use it with few conditions.", flag:false, why:"Most countries in the Americas do this. There are narrow exceptions, such as diplomats’ children."},
@@ -606,11 +606,11 @@ ICA.addUnit({
       {t:"The limit was removed for every state in 1951.", why:"The 1967 Protocol removed the limits, but a state that already used the Europe-only option could keep it. Türkiye did."},
       {t:"She must go back to the country she fled.", why:"The case doesn’t say this, and it’s forbidden to return a refugee to persecution."}
     ]},
-    {id:"e4u21-l3-x9", after:1, type:"mcq", q:"Tomás meets all five tests of the refugee definition, but no state has examined his claim yet. Is he a refugee?", options:[
+    {id:"e4u21-l3-x9", after:1, type:"mcq", q:"Tomás fully meets the legal definition of a refugee, but no state has examined his claim yet. Is he a refugee?", options:[
       {t:"Yes: status is declaratory, so recognition will confirm what is already true.", ok:true, why:"A person is a refugee as soon as they meet the definition. When a state recognizes Tomás, it only declares something that’s already true."},
-      {t:"No: only recognition by a government makes someone a refugee.", why:"The lesson warns about this common mistake. A government confirms refugee status, but it doesn’t create it."},
+      {t:"No: only recognition by a government makes someone a refugee.", why:"This is a common mistake. A government confirms refugee status, but it doesn’t create it."},
       {t:"Only after UNHCR gives him a card.", why:"A card is a document that records someone’s status. It doesn’t make the person a refugee."},
-      {t:"Only if he entered with a visa.", why:"None of the five tests asks for a visa. Many refugees can’t get one before they flee."}
+      {t:"Only if he entered with a visa.", why:"The refugee definition doesn’t ask for a visa. Many refugees can’t get one before they flee."}
     ]},
     {id:"e4u21-l3-x3", after:1, type:"spot", q:"Tap each part of this paraphrase that is **not** part of the 1951 refugee definition.", ask:"not part of the definition", parts:[
       "A refugee is a person who ",
@@ -1016,7 +1016,7 @@ ICA.addUnit({
       {t:"It isn’t binding; it aims at predictable responsibility-sharing.", ok:true, why:"The UN General Assembly affirmed the Compact in December 2018 to make responsibility-sharing more predictable. 181 states voted for it, the United States and Hungary voted against it, and three abstained."},
       {t:"It is a binding treaty that replaced the 1951 Refugee Convention.", why:"The Compact is a political commitment. It builds on the 1951 Convention and doesn’t replace it."},
       {t:"Every UN member voted for it.", why:"The United States and Hungary voted against, and three states abstained."},
-      {t:"It only covers migrant workers.", why:"The Compact is about refugees. Other agreements cover migrant workers (Lesson 10)."}
+      {t:"It only covers migrant workers.", why:"The Compact is about refugees. Other agreements cover migrant workers."}
     ]},
     {id:"e4u21-l4-x8", after:4, type:"explain", q:"Explain the three durable solutions for refugees. Explain why many refugees still end up in protracted situations.", size:"4–5 sentences", model:"Durable solutions let refugees rebuild a normal life with full rights. Voluntary repatriation is going home by free choice once it is safe. Local integration means gaining secure legal status, work and a place in the host society, sometimes ending in citizenship. Resettlement is a planned move to a third country that agrees to admit refugees permanently. When none of these happens, for example because danger continues at home, local integration is limited and resettlement places are scarce, refugees can spend decades in exile. UNHCR calls it protracted when 25,000 or more refugees from one country have spent at least five consecutive years in one low- or middle-income host country.", points:["Explains voluntary repatriation", "Explains local integration", "Explains resettlement", "Explains why refugees can end up in protracted exile when none is available"]}
    ],
@@ -1509,7 +1509,7 @@ ICA.addUnit({
       {v:3, tol:0.05, why:"You only counted the exchange-rate margin (3 percent). Add the $7 fee."},
       {v:13, tol:0.05, why:"$13 is the cost in dollars. The question asks for a percentage of $200."}
     ], hint2:"Work out the margin in dollars: how many pesos are lost, divided by 100 pesos per dollar. Then add the fee and divide by 200."},
-    {id:"e4u21-l12-x1", after:5, type:"number", q:"Kenji sends $400 a month. Provider P charges a $4 fee and a 3% margin. Provider Q charges a $9 fee and a 1% margin. How many dollars a **year** does he save by using the cheaper one?", answer:36, tol:0, unit:"$", why:"P costs $4 + 3% of $400 ($12) = $16 a month. Q costs $9 + 1% of $400 ($4) = $13 a month. With Q, Kenji saves $3 a month, and 12 × $3 = **$36** a year.", wrongs:[
+    {id:"e4u21-l12-x1", after:5, type:"number", q:"Kenji sends $400 a month. Provider P charges a $4 fee and a 3% exchange-rate margin. Provider Q charges a $9 fee and a 1% margin. How many dollars a **year** does he save by using the cheaper one?", answer:36, tol:0, unit:"$", why:"P costs $4 + 3% of $400 ($12) = $16 a month. Q costs $9 + 1% of $400 ($4) = $13 a month. With Q, Kenji saves $3 a month, and 12 × $3 = **$36** a year.", wrongs:[
       {v:3, tol:0, why:"You found the saving for one month. Multiply by 12 for a year."},
       {v:60, tol:0, why:"You only compared the fees ($9 − $4 = $5, × 12), and that makes the wrong provider look cheaper. Add the margins: P costs $16 and Q costs $13."},
       {v:96, tol:0, why:"You only compared the margins ($12 − $4 = $8, × 12). Add the fees too."}
@@ -1951,10 +1951,10 @@ ICA.addUnit({
      {t:"Rich and poor countries are separated by physical walls almost everywhere.", why:"The term is about unequal access to visa-free travel. It doesn’t refer to walls."},
      {t:"Cell phone access differs between countries.", why:"In this term, “mobility” means international travel. It has nothing to do with cell phones."},
      {t:"Everyone now travels freely without visas.", why:"Many people still need visas, and access to visa-free travel remains very unequal."}]},
-   {id:"e4u21-q08", lesson:"e4u21-l10", level:3, q:"A politician says: “Our border is under attack; we must deploy the army now.” Using the lesson’s concepts, what is the best analysis?", options:[
+   {id:"e4u21-q08", lesson:"e4u21-l10", level:3, q:"A politician says: “Our border is under attack; we must deploy the army now.” What is the best analysis?", options:[
      {t:"It is a securitizing move.", ok:true, why:"The politician presents migration as a threat to survival to justify extraordinary measures. When you call this a securitizing move, you haven’t decided whether the policy is right. You still need to look at the evidence and the effects."},
      {t:"It is a neutral statistical statement.", why:"The words “under attack” present migration as a threat. The sentence contains no statistics."},
-     {t:"It proves that migrants are dangerous.", why:"A politician’s speech makes a claim, but it doesn’t prove it. The lesson asks you to check the evidence."},
+     {t:"It proves that migrants are dangerous.", why:"A politician’s speech makes a claim, but it doesn’t prove it. A claim like this has to be checked against the evidence."},
      {t:"It is an example of jus soli.", why:"*Jus soli* is a rule about citizenship by birthplace. It has no connection with this speech."}]},
    {id:"e4u21-q09", lesson:"e4u21-l6", level:3, q:"Javier can visit a country for 90 days without a visa, but takes a paid job there during his stay. What is the most likely problem?", options:[
      {t:"Visa-free visits usually don’t allow paid work.", ok:true, why:"Visa-free visits usually allow tourism or business meetings. Paid work usually needs a work visa or permit, so Javier may be breaking the conditions of his stay."},
@@ -2018,7 +2018,7 @@ ICA.addUnit({
      {t:"Membership of a particular social group", why:"Membership of a particular social group is one of the five reasons."}]},
    {id:"e4u21-q21", lesson:"e4u21-l3", level:2, q:"Amara fled violence but is still inside her own country. In law, what is she?", options:[
      {t:"An internally displaced person, because she hasn’t crossed an international border", ok:true, why:"The refugee definitions only cover people outside their own country. Internally displaced people need protection too, but it comes under other rules."},
-     {t:"A refugee under the 1951 Convention", why:"The first test is that the person is outside her country, and Amara isn’t."},
+     {t:"A refugee under the 1951 Convention", why:"The definition only covers a person who is outside their country, and Amara isn’t."},
      {t:"A stateless person", why:"The question doesn’t say that Amara has no nationality."},
      {t:"A denizen", why:"Denizens live abroad for a long time without being citizens. Amara is still in her own country."}]},
    {id:"e4u21-q22", lesson:"e4u21-l8", level:3, q:"Dmitri asks for asylum at a border. Before examining his claim, officials plan to send him straight back to the country he fled. Why is this a problem?", options:[
@@ -2081,7 +2081,7 @@ ICA.addUnit({
      {t:"Yes: eight years is longer than five, so it is protracted.", why:"Eight years is long enough, but time is only one of the three conditions. The group must also have at least 25,000 people."},
      {t:"No: the host must be a high-income country.", why:"The definition is about low- and middle-income host countries, not high-income ones."},
      {t:"Yes: every refugee group becomes protracted after one year in exile, whatever its size.", why:"The definition asks for five years in a row, and the group must also be large enough."}]},
-   {id:"e4u21-q34", lesson:"e4u21-l9", level:1, q:"What did the UN General Assembly vote on the Global Compact on Refugees in December 2018 show?", options:[
+   {id:"e4u21-q34", lesson:"e4u21-l9", level:1, q:"What did the UN General Assembly’s vote on the Global Compact on Refugees in December 2018 show?", options:[
      {t:"Very wide support, but not every state: 181 in favor and 2 against", ok:true, why:"The United States and Hungary voted against the Compact, and three states abstained. Almost every other UN member voted for it."},
      {t:"Every UN member state voted in favor.", why:"Two states voted against the Compact, and three abstained."},
      {t:"Most UN member states voted against it.", why:"Most states supported it: 181 voted in favor and only 2 against."},
@@ -2141,7 +2141,7 @@ ICA.addUnit({
      {t:"Because banks deliberately hide all transfers", why:"Transfers through banks are recorded. Most of the missing money goes through informal channels."},
      {t:"Because remittances are counted only every ten years", why:"The World Bank publishes estimates at least once a year."},
      {t:"They don’t: figures are exact.", why:"The figures aren’t exact. It’s well known that some of the money isn’t measured."}]},
-   {id:"e4u21-q46", lesson:"e4u21-l1", level:2, q:"Kenji’s new landlord must see his residence permit before signing the lease. Where does this check happen in the three zones of border control?", options:[
+   {id:"e4u21-q46", lesson:"e4u21-l1", level:2, q:"Border control can happen before travel, at the border line or inside the country. Kenji’s new landlord must see his residence permit before signing the lease. Where does this check happen?", options:[
      {t:"Inside the country", ok:true, why:"Employers, landlords and banks check people who already live in the country, long after they’ve crossed the line. So researchers count this as control inside the country."},
      {t:"Before travel", why:"Checks before travel happen abroad, for example when someone applies for a visa or an airline looks at documents."},
      {t:"At the line", why:"Checks at the line happen at airports, seaports and land crossings."},

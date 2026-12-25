@@ -931,7 +931,7 @@ ICA.addUnit({
           id:"t6u3-l3-x4",
           after:2,
           type:"mcq",
-          q:"In that shop, the owner also spends two hours a month looking after a bought server and none on a rented one. She could spend that time serving customers. What changes?",
+          q:"A shop saves $360 in four years if it buys a server instead of renting one. But the owner must then spend two hours a month looking after it, time taken from customers. What changes?",
           options:[
             {
               t:"Nothing, because she doesn’t pay herself by the hour",
@@ -970,7 +970,7 @@ ICA.addUnit({
             [
               "“What does it cost to move our data out?”",
               "A large fee on the last bill",
-              "Many providers charge you for data that leaves. Lesson 7 shows where this fee appears."
+              "Many providers charge you for data that leaves. This charge is called an egress fee."
             ],
             [
               "“Who here knows how it is set up?”",
@@ -1240,7 +1240,7 @@ ICA.addUnit({
             [
               "A backup from last week that can’t be changed",
               "Someone deletes the wrong thing, and every copy deletes it too",
-              "If your copies update at once, they repeat your mistakes too. Lesson 5 explains why."
+              "If your copies update at once, they repeat your mistakes too. An old copy that nobody can change doesn’t."
             ]
           ]
         },
@@ -1568,7 +1568,7 @@ ICA.addUnit({
           id:"t6u3-l5-x1",
           after:0,
           type:"mcq",
-          q:"GitLab’s daily backup failed every day. Why did nobody know?",
+          q:"In 2017, the company GitLab lost data and found that its daily database backup had been failing. Why had nobody known?",
           options:[
             {t:"The engineers had decided to switch it off to save money", why:"The engineers hadn’t switched it off. They believed that the backup was running."},
             {
@@ -1634,13 +1634,13 @@ ICA.addUnit({
           id:"t6u3-l5-x5",
           after:6,
           type:"mcq",
-          q:"In the Friday test, the backup report said “0 errors,” but a folder was missing. What is the best explanation?",
+          q:"A restore test finds that one whole folder is missing from the backup. Yet the nightly report always says “0 errors”. What is the most likely explanation?",
           options:[
             {t:"The backup program was broken and hid its errors", why:"The program wasn’t broken. It did what its settings told it to do."},
-            {t:"The tester restored the files in the wrong way", why:"The tester did open four files. The fifth couldn’t come back, because its folder was never in the backup."},
-            {t:"Someone deleted the folder from the backup in January", why:"The folder couldn’t be deleted from the backup, because the job never had it on its list."},
+            {t:"The tester restored the files in the wrong way", why:"Other files came back, so the method worked. A folder that was never in the backup can’t come back."},
+            {t:"Someone deleted the folder from the backup by hand", why:"If the folder had been on the job’s list, the next night’s backup would have copied it again."},
             {
-              t:"The new folder wasn’t on the job’s list",
+              t:"The folder wasn’t on the job’s list",
               ok:true,
               why:"“0 errors” means that the job copied everything on its list. It doesn’t tell you that something is missing from the list."
             }
@@ -1903,7 +1903,7 @@ ICA.addUnit({
           id:"t6u3-l6-x1",
           after:1,
           type:"match",
-          q:"Match the software word to its picture from the port.",
+          q:"Think of software as a busy port with shipping containers. Match each software word to its picture.",
           pairs:[
             ["Image", "The plan that every identical box is packed from", "You can make many running copies from one image."],
             ["Container", "One closed box with everything inside", "A container holds the app and the parts that the app needs."],
@@ -2617,7 +2617,7 @@ ICA.addUnit({
           id:"t6u3-l8-x1",
           after:0,
           type:"order",
-          q:"Put the events of the October 2025 outage in order.",
+          q:"In October 2025, a large cloud provider had a long outage. Put the events in order.",
           items:[
             {t:"Two automatic programs collide, and an address becomes empty", why:"The outage started with this fault, shortly before midnight Pacific time."},
             {t:"Computers can’t find a database service that is still running", why:"The database service was healthy, but other computers couldn’t reach it without its address."},
@@ -3359,7 +3359,7 @@ ICA.addUnit({
         {
           t:"Check what happens at 8:30, because the pattern follows busy times",
           ok:true,
-          why:"The server is slow when the working day starts. Thirty people signing in at once would explain it, and then new disks might change nothing."
+          why:"The server is slow when the working day starts. Many people signing in at once would explain it, and then new disks might change nothing."
         },
         {t:"Move the backup from 1 a.m. to 8:30, when people are there to watch", why:"The backup would add heavy work at the busiest time."},
         {t:"Restart the server at 8:25 every day so that it starts fresh", why:"The server might still be starting when everyone arrives."}
@@ -3440,7 +3440,7 @@ ICA.addUnit({
       options:[
         {
           t:"Wait, because every system still works",
-          why:"The room is getting hotter every hour. In London, almost three hours passed between the first alert and the peak."
+          why:"The room is getting hotter every hour, so waiting only leaves less time to act."
         },
         {
           t:"Switch off the least important systems now",
@@ -3509,7 +3509,7 @@ ICA.addUnit({
           t:"Staff time is always the largest cost of a server",
           why:"Staff time often matters, but it isn’t always the largest cost. For large systems, the machines may cost more."
         },
-        {t:"The two choices need different amounts of care", ok:true, why:"One choice may need many more hours than the other. In the lesson’s five-year table, staff time changed the result."},
+        {t:"The two choices need different amounts of care", ok:true, why:"One choice may need many more hours than the other, and those hours can change which one is cheaper."},
         {t:"The cloud provider will send a bill for those hours", why:"The provider charges for its services. It doesn’t send a bill for your own team’s hours."},
         {t:"A table with a zero in it can’t be added up correctly", why:"You can add a zero without any problem. The trouble is that it isn’t true."}
       ]

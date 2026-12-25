@@ -328,7 +328,7 @@ WL.explainError = function(msg){
   if (/Assignment to constant variable/.test(msg)) return "A const can’t be given a new value. Use let for a variable that changes (like a counter).";
   if (/Unexpected end of input/.test(msg)) return "The code ends while something is still open: usually a missing } or ). Count them: every { needs a }, every ( needs a ).";
   if ((m = /Unexpected token '?([^']*)'?/.exec(msg))) return "JavaScript didn’t expect “"+m[1]+"” here. Look just before it: a missing comma, bracket, quote or operator is the usual cause.";
-  if (/Malformed arrow function parameter list/.test(msg)) return "Something just before an arrow (=>) is off: usually a missing comma between the arguments, as in addEventListener(\"click\", () => { … }).";
+  if (/Malformed arrow function parameter list/.test(msg)) return "Something just before an arrow (=>) is wrong: usually a missing comma between the arguments, as in addEventListener(\"click\", () => { … }).";
   if (/Invalid or unexpected token/.test(msg)) return "There’s a character JavaScript can’t read here, often a curly quote or a quote that’s never closed.";
   if (/missing \) after argument list/.test(msg)) return "A function call is missing its closing “)”, or the things inside need commas between them.";
   if (/has already been declared/.test(msg)) return "This name is declared twice. Declare it once with const or let, and after that just use it.";

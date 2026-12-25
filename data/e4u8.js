@@ -82,7 +82,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u8-l1-x1", type:"sort", q:"Where on Nye’s spectrum does each action fall?", buckets:["Coercion","Inducement","Agenda-setting","Attraction"], items:[
+    {id:"e4u8-l1-x1", type:"sort", q:"Joseph Nye places kinds of power on a spectrum from hard to soft. Where on this spectrum does each action fall?", buckets:["Coercion","Inducement","Agenda-setting","Attraction"], items:[
       {t:"A government threatens tariffs unless a neighbor changes its fishing policy.", b:0, why:"The government threatens a punishment, so this is coercion, the hardest end of the spectrum."},
       {t:"A donor offers a large loan if a country signs a port agreement.", b:1, why:"The donor offers a reward for a decision, which is inducement. The country is paid, not attracted."},
       {t:"A chair of talks drafts the agenda so that a rival’s favorite proposal never comes up for discussion.", b:2, why:"The chair keeps an option off the table, which is agenda-setting. Bachrach and Baratz called this the second face of power."},
@@ -104,7 +104,7 @@ ICA.addUnit({
       {t:"The country must have used sharp power.", why:"The case doesn’t mention any manipulation or censorship. If you want to claim sharp power, you need separate evidence for it."},
       {t:"Popular dramas are hard power.", why:"Popular culture is a soft power resource. Hard power means coercion or payment."}
     ]},
-    {id:"e4u8-l1-x4", type:"mcq", q:"Which statement is the best summary of Mattern’s critique?", options:[
+    {id:"e4u8-l1-x4", type:"mcq", q:"Which statement is the best summary of Mattern’s critique of soft power?", options:[
       {t:"Narratives can trap listeners, so attraction can coerce.", ok:true, why:"Mattern says that attraction is built through narratives. With representational force, a narrative threatens the listeners’ identity if they refuse. So soft power can be coercive in its own way, and it “isn’t so soft”."},
       {t:"Soft power is impossible to measure, so it should be dropped.", why:"Hall and others criticized how soft power is measured. Mattern writes about how attraction is produced."},
       {t:"Only authoritarian states use soft power.", why:"Mattern’s main example was a US framing after 2001, and her argument applies to any actor."},
@@ -286,7 +286,7 @@ ICA.addUnit({
       {t:"Exchanges are hard power.", why:"Exchanges are a soft power tool. The objection has to be about the evidence for their effect."},
       {t:"Favorable views never matter.", why:"This goes too far, and it isn’t about the method. Goldsmith and Horiuchi, for example, found that foreign opinion can affect cooperation."}
     ]},
-    {id:"e4u8-l2-x7", type:"mcq", q:"Why does Cull include Sayyid Qutb among his cases of failure?", options:[
+    {id:"e4u8-l2-x7", type:"mcq", q:"The Egyptian writer Sayyid Qutb studied in the United States in 1948–50. Why does the historian Cull count this as a failure of public diplomacy?", options:[
       {t:"His exchange produced hostility, not attraction.", ok:true, why:"Qutb studied in the United States in 1948–50 and returned deeply hostile to American society. Contact can help people understand each other, but it can also make them reject each other."},
       {t:"He ran a broadcaster that spread false news.", why:"Qutb was an educator and writer. Cull uses his case to talk about exchange, not broadcasting."},
       {t:"He was the official who closed the US information agency.", why:"US legislation folded the agency into the State Department in 1999. Qutb had nothing to do with it."},
@@ -387,7 +387,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u8-l3-x1", type:"match", q:"Match each piece of evidence to the dimension of Anholt’s hexagon it mainly concerns.", pairs:[
+    {id:"e4u8-l3-x1", type:"match", q:"Match each piece of evidence to the dimension of Anholt’s nation brand hexagon it mainly concerns.", pairs:[
       ["Foreign shoppers trust the country’s cars and electronics","Exports","Exports are about a country’s products and the image they have because of where they’re made."],
       ["Respondents abroad think its government is competent and fair","Governance","Governance is about how people see the government and its conduct."],
       ["Its films, music and heritage are admired","Culture","Culture includes a country’s heritage and its culture today."],
@@ -413,7 +413,7 @@ ICA.addUnit({
       {t:"*Winter Sonata* becomes a hit in Japan", why:"The series was a hit in Japan in 2003–04."},
       {t:"The Korea Creative Content Agency is created", why:"The agency was created in 2009, and it brought several public support bodies together."},
       {t:"“Gangnam Style” passes one billion YouTube views", why:"It passed one billion views in December 2012 and was the first video to do so."},
-      {t:"Reports of informal Chinese restrictions after the THAAD decision", why:"These reports began in 2016."},
+      {t:"Reports of informal Chinese limits after the THAAD missile defense decision", why:"These reports began in 2016."},
       {t:"*Parasite* wins the Oscar for Best Picture", why:"*Parasite* won in 2020, as the first film not in English to win this Oscar."}
     ]},
     {id:"e4u8-l3-x5", type:"mcq", q:"What does Iwabuchi mean by “brand nationalism” in Japan’s case?", options:[
@@ -715,7 +715,7 @@ ICA.addUnit({
       {t:"Recommendations", why:"Good recommendations are specific, feasible and linked to the evidence."},
       {t:"Sources", why:"The list of sources comes at the end, and it should be short and reliable."}
     ]},
-    {id:"e4u8-l5-x5", type:"spot", q:"Tap each sentence in this draft brief that **breaks the style rules**.", ask:"breaks the style rules", parts:[
+    {id:"e4u8-l5-x5", type:"spot", q:"A good policy brief is clear, specific and careful with evidence. Tap each sentence in this draft brief that breaks these rules.", ask:"breaks the style rules", parts:[
       {t:"Key message: exchanges are associated with lasting ties, but evidence of policy impact is limited.", flag:false, why:"This message is clear, and it says openly how limited the evidence is."},
       " ",
       {t:"Since time immemorial, humanity has sought to understand the Other through culture.", flag:true, why:"This is a vague opening from an essay. A brief starts with the main point and the decision."},
@@ -728,7 +728,7 @@ ICA.addUnit({
     ]},
     {id:"e4u8-l5-x6", type:"match", q:"Match each country case to a limit or debate scholars raise about it.", pairs:[
       ["Japan","Unresolved history issues limit appeal among some neighbors","Japan’s culture can be popular while people still disagree about the past."],
-      ["South Korea","Political shocks such as the THAAD dispute can block cultural flows","After the THAAD decision, there were reports of informal restrictions in China from 2016."],
+      ["South Korea","Political shocks, like the THAAD missile dispute, can block cultural flows","After the THAAD decision, there were reports of informal restrictions in China from 2016."],
       ["China","Views of the country differ sharply between regions despite large investment","Surveys show a contrast between high-income countries and parts of Africa."],
       ["India","Rich assets not yet converted into influence","Thussu makes this argument about India."],
       ["Nigeria","Largely market-led success with little state strategy","Nollywood and Afrobeats grew mainly through markets and fans."]
@@ -1296,7 +1296,7 @@ ICA.addUnit({
      {t:"A longer quotation from Nye defining soft power", why:"A definition can’t show that one thing caused another."},
      {t:"Photographs of cultural events in the partner countries", why:"The photographs would show that there were events, not that the events affected the vote."}]},
    /* ---- Lesson 2 ---- */
-   {id:"e4u8-q10", lesson:"e4u8-l2", level:1, q:"Which element of Cull’s taxonomy does he see as the foundation of the others?", options:[
+   {id:"e4u8-q10", lesson:"e4u8-l2", level:1, q:"Cull divides public diplomacy into several elements. Which one does he see as the foundation of the others?", options:[
      {t:"Listening", ok:true, why:"Cull puts listening first, because without it the other elements become a monologue."},
      {t:"Advocacy", why:"Advocacy is one of the elements, but Cull puts a different one first."},
      {t:"International broadcasting", why:"Broadcasting is an important element, but in Cull’s scheme it isn’t the foundation."},
@@ -1357,11 +1357,11 @@ ICA.addUnit({
      {t:"In a South Korean government law of 1999", why:"South Korea did pass a law on cultural industries in 1999, but the term came from Chinese journalists."},
      {t:"In a US magazine in 2012, after “Gangnam Style”", why:"By 2012, the term was already more than ten years old."},
      {t:"In Japan, after *Winter Sonata*", why:"*Winter Sonata* spread the term in Japan in 2003–04, but the term came from China."}]},
-   {id:"e4u8-q22", lesson:"e4u8-l3", level:2, q:"Which statement about the Korean Wave is best supported by the evidence discussed?", options:[
+   {id:"e4u8-q22", lesson:"e4u8-l3", level:2, q:"Which statement about the Korean Wave is best supported by the evidence?", options:[
      {t:"Industry and fans led; the state supported it.", ok:true, why:"The wave grew from private companies, platforms and fans, and state policy supported and strengthened it. Most scholars describe a combination, not a wave that was led only by the state or only by the market."},
      {t:"It was entirely planned by the government from the start.", why:"This goes too far, because private companies and fans played central roles."},
      {t:"The government played no role at all.", why:"This goes too far. A 1999 law and later agencies supported the cultural industries."},
-     {t:"It has removed all political tensions in the region.", why:"There’s evidence against this, such as the reported restrictions in China after THAAD and anti-Korean sentiment in Japan."}]},
+     {t:"It has removed all political tensions in the region.", why:"There’s evidence against this, such as anti-Korean sentiment in Japan and the reported restrictions in China after South Korea agreed to host the THAAD missile defense system."}]},
    {id:"e4u8-q23", lesson:"e4u8-l3", level:3, q:"Mei is writing about Confucius Institutes. Which sentence best fits academic neutrality?", options:[
      {t:"Critics see a risk of self-censorship; China rejects this.", ok:true, why:"In full, critics such as the AAUP argue that the institutes risk self-censorship inside universities. China’s government says that they don’t interfere with academic freedom, and many hosts value their teaching. Mei names each concern and reply and says whose it is."},
      {t:"Confucius Institutes are clearly espionage centers.", why:"This sentence states a conclusion as a fact without any support."},

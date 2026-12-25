@@ -256,7 +256,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t2u7-l6-x1", type:"mcq", after:0, q:"A lesson shows this output box:\n\n`$ git --version`\n`git version 2.43.0`\n\nWhat should Kofi type in his terminal?", options:[
+    {id:"t2u7-l6-x1", type:"mcq", after:0, q:"A tutorial shows these two lines from a terminal:\n\n`$ git --version`\n`git version 2.43.0`\n\nWhat should Kofi type in his terminal?", options:[
       {t:"`git --version`", ok:true, why:"The `$` stands for the prompt, which the terminal shows by itself. The second line is what Git prints back."},
       {t:"`$ git --version`", why:"The `$` is the prompt, and the terminal already shows it. If Kofi types it too, the terminal tries to run a command called `$`."},
       {t:"Both lines, one after the other", why:"Only the first line is a command. The second line, `git version 2.43.0`, is Git’s answer."},
@@ -1075,7 +1075,7 @@ ICA.addUnit({
       {t:"The commits, but not their messages", why:"Nothing has reached GitHub yet, so the colleague can’t see any part of the commits."},
       {t:"An error saying Fatima is offline", why:"GitHub doesn’t know what’s happening in Fatima’s local repository until she pushes."}
     ]},
-    {id:"t2u7-l4-x3", type:"sort", after:1, q:"Safe ways to let Git sign in to GitHub, or not?", buckets:["Safe","Not safe"], items:[
+    {id:"t2u7-l4-x3", type:"sort", after:1, q:"Are these safe ways to handle signing in to GitHub, or not?", buckets:["Safe","Not safe"], items:[
       {t:"`gh auth login` and sign in through the browser", b:0, why:"GitHub’s own command-line tool lets you sign in on github.com and stores your credential securely."},
       {t:"Git Credential Manager’s browser sign-in", b:0, why:"Git Credential Manager comes with Git for Windows. You sign in on GitHub itself, and it stores your credential securely."},
       {t:"Paste a token into a file in the repository so you don’t forget it", b:1, why:"Anything you commit can end up public, and the history keeps it. Never put a token in a repository."},
@@ -1093,7 +1093,7 @@ ICA.addUnit({
     {id:"t2u7-l4-x9", type:"mcq", after:2, q:"Sione pushes `main` for the first time with `git push -u origin main`. What does the `-u` do?", options:[
       {t:"It links his `main` to GitHub’s `main`, so later he can just type `git push`", ok:true, why:"Git prints `branch 'main' set up to track 'origin/main'`. From then on, a plain `git push` knows where to go."},
       {t:"It uploads only the files he changed", why:"Every push sends only the commits that GitHub doesn’t have yet, with or without `-u`."},
-      {t:"It updates GitHub’s copy even if someone else pushed first", why:"The `-u` can’t do that. You’ll see in Lesson 8 what happens when someone else pushed first."},
+      {t:"It updates GitHub’s copy even if someone else pushed first", why:"The `-u` can’t do that. It only records which branch on GitHub your `main` is linked to."},
       {t:"It makes the repository public", why:"You choose on GitHub whether a repository is public. A Git command doesn’t change that."}
     ]},
     {id:"t2u7-l4-x10", type:"spot", after:3, q:"Ama ran some commands in her terminal. Tap every output that shows she is **inside** a repository, where she should **not** clone.", ask:"inside a repository", mono:true, parts:[
@@ -2051,7 +2051,7 @@ ICA.addUnit({
      {t:"Deletes the `master` branch in existing repositories", why:"The setting only affects repositories that you create with `git init` from now on."}
    ]},
    {id:"t2u7-q07", lesson:"t2u7-l6", level:3, q:"Mei uses a school Chromebook. The Linux development environment option is grayed out. What’s the realistic plan?", options:[
-     {t:"Learn on GitHub’s website and with the exercises for now", ok:true, why:"Mei’s administrator has turned Linux off, which is common on managed Chromebooks. She can learn everything in this unit by reading and on the website, and use Git on another computer later."},
+     {t:"Learn on GitHub’s website and with the exercises for now", ok:true, why:"Mei’s administrator has turned Linux off, which is common on managed Chromebooks. She can learn the ideas by reading and practice on the website, and use Git on another computer later."},
      {t:"Use `sudo` in Chrome’s address bar to force Linux on", why:"`sudo` is a Linux command, so it doesn’t work in a browser. Mei also can’t override what her administrator has set."},
      {t:"Install Git for Windows on the Chromebook", why:"Programs for Windows don’t run on ChromeOS."},
      {t:"Git can’t be learned without installing it", why:"Mei can learn the ideas, use the website and do the exercises without having Git on her computer."}
@@ -2153,7 +2153,7 @@ ICA.addUnit({
      {t:"Creating a branch copies every file into a new folder", ok:true, why:"This statement is false. A branch is only a label on a commit. You have one folder, and it changes to match when you switch."},
      {t:"A branch is a label that points at a commit", why:"This statement is true. A branch is only a label."},
      {t:"The label moves forward when you commit on that branch", why:"This statement is true. With each new commit, the branch you’re on moves forward."},
-     {t:"A new branch takes only a few dozen bytes", why:"This statement is true. In a test, a branch was a 41-byte file with one commit’s hash in it."}
+     {t:"A new branch takes only a few dozen bytes", why:"This statement is true. A branch is a tiny file, about 41 bytes, with one commit’s hash in it."}
    ]},
    {id:"t2u7-q22", lesson:"t2u7-l3", level:1, q:"Which command creates a branch called `gallery` and switches to it?", options:[
      {t:"`git switch -c gallery`", ok:true, why:"With `-c`, Git creates the branch, and `switch` moves you onto it. (`git checkout -b gallery` is the older way to do the same.)"},
@@ -2266,7 +2266,7 @@ ICA.addUnit({
      {t:"`fetch` uploads your commits and `pull` downloads them", why:"To upload commits, you use `push`. `fetch` and `pull` both download."},
      {t:"`pull` only works on GitHub Desktop", why:"`git pull` is a standard Git command, so you can also use it without GitHub Desktop."}
    ]},
-   {id:"t2u7-q35", lesson:"t2u7-l9", level:3, q:"Amara’s push was rejected, so she ran `git pull` and then `git push`. On GitHub’s commit list, which commit now appears that neither she nor Kenji wrote a message for?", options:[
+   {id:"t2u7-q35", lesson:"t2u7-l9", level:3, q:"Amara’s push was rejected because Kenji had pushed first, so she ran `git pull` and then `git push`. Which commit now appears on GitHub that neither of them wrote a message for?", options:[
      {t:"A merge commit, “Merge branch 'main' of …”", ok:true, why:"When Amara pulled, Git joined Kenji’s commit and hers with a merge commit and wrote the message itself. Her push then sent it to GitHub."},
      {t:"A commit called “Rejected push”", why:"When a push is rejected, nothing is sent, so no commit is made."},
      {t:"A copy of every commit, made by GitHub", why:"GitHub stores the commits it receives. It doesn’t make copies of them."},
@@ -2290,7 +2290,7 @@ ICA.addUnit({
      {t:"His branch has 3 merge conflicts", why:"Files with conflicts are listed as “both modified”. “Ahead” counts commits."},
      {t:"He has 3 files that are staged", why:"You’ll find staged files under “Changes to be committed”. They don’t count as “ahead”."}
    ]},
-   {id:"t2u7-q59", lesson:"t2u7-l9", level:3, q:"Kenji pushed a commit a minute ago. Amara runs `git status` without fetching, and it says “Your branch is up to date with 'origin/main'”. Why?", options:[
+   {id:"t2u7-q59", lesson:"t2u7-l9", level:3, q:"Kenji pushed a commit to the repository he shares with Amara a minute ago. Amara runs `git status` without fetching, and it says “Your branch is up to date with 'origin/main'”. Why?", options:[
      {t:"`git status` compares with what Git last fetched, not with GitHub right now", ok:true, why:"Amara’s repository doesn’t know about Kenji’s push until she runs `git fetch` or `git pull`."},
      {t:"Kenji’s push failed", why:"We can’t tell from this message. `git status` doesn’t contact GitHub, so it wouldn’t know."},
      {t:"Git ignores commits made by other people", why:"When Amara pulls, she gets everyone’s commits. She just hasn’t fetched these yet."},
@@ -2316,7 +2316,7 @@ ICA.addUnit({
      {t:"Nothing; it’s just a comment for people to read", why:"People can read it, but GitHub reads it too. It recognizes closing keywords such as “Fixes”."}
    ]},
    {id:"t2u7-q46", lesson:"t2u7-l5", level:3, q:"A reviewer writes on Priya’s PR: “This is wrong.” Which rewrite would be most helpful?", options:[
-     {t:"“The link says `Events.html` but the file is `events.html`, so it gives a 404. Could you fix the E?”", ok:true, why:"This comment names the line, says why it matters and suggests a fix, and it’s kind."},
+     {t:"“The link says `Events.html` but the file is `events.html`, so it gives a 404. Could you fix the E?”", ok:true, why:"This comment says what’s wrong, why it matters and how to fix it, and it’s kind."},
      {t:"“This is very wrong, and I think it needs a lot more work before anyone can merge it.”", why:"There are more words now, but they don’t help Priya. She still doesn’t know what’s wrong or why."},
      {t:"“Did you even test this before you opened the pull request? Please be more careful.”", why:"This comment is unkind, and it doesn’t say what’s wrong. A review should be about the change, not the person."},
      {t:"Approve it without comment, and fix the problem later yourself", why:"The problem would go live, and Priya wouldn’t find out what was wrong."}

@@ -117,12 +117,12 @@ ICA.addUnit({
       {t:"Why our club should buy a new boat", b:1, why:"The speaker wants the club to choose one thing, so this is persuading."},
       {t:"The three types of visa for students", b:0, why:"The talk describes three categories and doesn’t say that one of them is better."},
       {t:"The best phone you can buy this year", b:1, why:"“Best” is an opinion, and the speaker wants you to share it."}]},
-    {id:"a1u9-l1-x2", after:2, type:"mcq", q:"In Rozenblit and Keil’s studies, what happened after people wrote a step-by-step explanation of a device?", options:[
+    {id:"a1u9-l1-x2", after:2, type:"mcq", q:"In Rozenblit and Keil’s studies, people rated how well they understood a device, then explained it step by step. What happened to their ratings?", options:[
       {t:"They rated their understanding higher", why:"The opposite happened. Writing the explanation showed people what they didn’t know."},
       {t:"They rated their understanding lower", ok:true, why:"The devices felt familiar, but when people tried to explain them, they noticed the gaps in their knowledge."},
       {t:"Their rating did not change", why:"With devices, people’s ratings went down after they explained them."},
       {t:"They refused to rate a second time", why:"People did rate themselves again. The studies report new ratings after each step."}]},
-    {id:"a1u9-l1-x3", after:2, type:"mcq", q:"For which of these did Rozenblit and Keil find no drop in ratings after people explained?", options:[
+    {id:"a1u9-l1-x3", after:2, type:"mcq", q:"In Rozenblit and Keil’s studies, people rated their understanding, explained, and rated it again. For which of these did the ratings not drop?", options:[
       {t:"How a flush toilet works", why:"The flush toilet was one of the clearest cases where people thought they knew more than they did."},
       {t:"How a cylinder lock works", why:"The ratings for the lock did drop, especially after people were asked how to open it without a key."},
       {t:"The plot of a film they had seen", ok:true, why:"For stories, like the plots of films, the ratings didn’t fall after people explained them."},
@@ -130,7 +130,7 @@ ICA.addUnit({
     {id:"a1u9-l1-x4", after:3, type:"mcq", q:"Amaya will explain the office’s new phone system to her team tomorrow. She uses it every day and feels sure she knows it. What is the best test of her understanding?", options:[
       {t:"Read the user guide again, from start to finish, the night before", why:"When you read something again, it feels as if you understand it, but you don’t see what’s missing."},
       {t:"Ask herself if it feels familiar", why:"The phone system feels familiar because Amaya uses it every day. That feeling is what misleads people."},
-      {t:"Explain it out loud, step by step, and mark any “somehow”", ok:true, why:"When Amaya tries to explain each step, she’ll notice the ones that she can’t explain."},
+      {t:"Explain it out loud, step by step, and mark each “somehow”", ok:true, why:"When Amaya tries to explain each step, she’ll notice the ones that she can’t explain."},
       {t:"Make her slides first", why:"Slides can hide what Amaya doesn’t know. She has to try explaining without any help."}]},
     {id:"a1u9-l1-x5", after:6, type:"order", q:"Put the four parts of a clear explanation in their usual order.", items:[
       {t:"The point: the answer in one sentence", why:"When listeners hear the point first, they know what the rest is for."},
@@ -255,7 +255,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u9-l2-x1", after:0, type:"mcq", q:"Why did the tappers in Newton’s study expect listeners to name so many songs?", options:[
+    {id:"a1u9-l2-x1", after:0, type:"mcq", q:"In Newton’s study, people tapped the rhythm of well-known songs and expected listeners to name many of them. Why did the tappers expect this?", options:[
       {t:"They chose very easy songs", why:"The songs were well known; the listeners still named only 3 of 120."},
       {t:"They heard the tune in their heads while they tapped", ok:true, why:"The tappers added the melody in their heads without noticing, so the taps sounded clear to them."},
       {t:"They tapped faster than the listeners could follow", why:"The study doesn’t explain the result with the speed of the tapping."},
@@ -413,7 +413,7 @@ ICA.addUnit({
       {t:"The two things share relationships, such as what pushes or causes what", ok:true, why:"An analogy helps when the parts of both things act on each other in the same way."},
       {t:"The familiar thing is funny or surprising, so listeners remember it better later", why:"Listeners may pay more attention, but that doesn’t help the analogy explain anything."},
       {t:"The analogy is long and detailed", why:"A long analogy doesn’t make it clearer which parts belong together."}]},
-    {id:"a1u9-l3-x4", after:3, type:"mcq", q:"What does Gick and Holyoak’s study suggest a speaker should do with an analogy?", options:[
+    {id:"a1u9-l3-x4", after:3, type:"mcq", q:"In Gick and Holyoak’s study, people read a story that could help them solve a new problem. What does the study suggest a speaker should do with an analogy?", options:[
       {t:"Avoid analogies, because people don’t understand them", why:"People used the story well when they were told to, so analogies can help a lot."},
       {t:"Say the analogy, then let listeners find the connection themselves", why:"Without a hint, many people didn’t notice the connection."},
       {t:"Say clearly how the familiar thing connects to the new one", ok:true, why:"It made a big difference when people were told to use the story. You can help your listeners in the same way."},
@@ -423,7 +423,7 @@ ICA.addUnit({
       ["The pipes","The blood vessels","Pipes and blood vessels both carry the liquid away and back."],
       ["The valves","The heart valves","In both cases, the valves stop the liquid from flowing backward."],
       ["The water","The blood","The water and the blood are both the liquid that is moved."]]},
-    {id:"a1u9-l3-x6", after:4, type:"mcq", q:"“Memory is like a desk, and storage is like a filing cabinet.” Which sentence names the analogy’s most important limit for a computer user?", options:[
+    {id:"a1u9-l3-x6", after:4, type:"mcq", q:"“A computer’s memory is like a desk, and its storage is like a filing cabinet.” Which sentence names the most important limit of this analogy for a user?", options:[
       {t:"“A real desk is made of wood, and a computer is made of metal and plastic.”", why:"It’s true, but it doesn’t help anyone understand how memory works."},
       {t:"“When the computer is switched off, the desk is cleared, so unsaved work is lost.”", ok:true, why:"This difference explains a real problem: why you lose work that you haven’t saved."},
       {t:"“Some people have very messy desks.”", why:"A messy desk has nothing to do with how computers work."},
@@ -554,7 +554,7 @@ ICA.addUnit({
       " ",{t:"Step three: tap Confirm.", flag:false, why:"This step has only one action, and it starts with the verb."},
       " ",{t:"Oh, and make sure your old address is copied somewhere first.", flag:true, why:"The warning comes too late, because the old address is already gone by now."},
       " ",{t:"You’ll see a green message that says “Saved”.”", flag:false, why:"The green message is a checkpoint, so listeners know that the step worked."}]},
-    {id:"a1u9-l4-x5", after:3, type:"mcq", q:"What did Tom and Denis find about route directions?", options:[
+    {id:"a1u9-l4-x5", after:3, type:"mcq", q:"What did the researchers Tom and Denis find about route directions for walkers?", options:[
       {t:"Street names guided walkers better than landmarks did", why:"The study found the opposite: landmarks guided walkers better."},
       {t:"Landmarks guided walkers better than street names did", ok:true, why:"You can see and remember a landmark more easily than a small street sign."},
       {t:"Distances in meters were the most helpful kind of direction for walkers", why:"The study didn’t look at distances. It compared landmarks and street names."},
@@ -822,7 +822,7 @@ ICA.addUnit({
       {t:"Experts are not interested in learning anything new at all", why:"Experts may be very interested, but they have to process too much at once."},
       {t:"Beginner explanations are usually wrong, or at least too simple to be accurate", why:"A beginner explanation can be completely correct and still slow experts down."},
       {t:"Experts can’t understand simple words", why:"Experts understand simple words, of course. It’s extra work for them to hear things that they already know."}]},
-    {id:"a1u9-l6-x3", after:3, type:"sort", q:"Which listener does each move suit better?", buckets:["Beginners","Experts"], items:[
+    {id:"a1u9-l6-x3", after:3, type:"sort", q:"You’re explaining something. Is each of these better for beginners or for experts?", buckets:["Beginners","Experts"], items:[
       {t:"Define each new term the first time", b:0, why:"Beginners don’t know these words yet, so they need an explanation."},
       {t:"Lead with what changed", b:1, why:"Experts already know the rest, so they want to hear what’s new."},
       {t:"Give an example for each main idea", b:0, why:"With an example, beginners can imagine what the idea means."},
@@ -953,13 +953,13 @@ ICA.addUnit({
     {id:"a1u9-l7-x2", after:1, type:"mcq", q:"Laila puts her whole script on the slides and reads it aloud. Which principle does this go against most directly?", options:[
       {t:"The multimedia principle", why:"Laila does use words and a screen. The problem is that the same text is there twice."},
       {t:"The redundancy principle", ok:true, why:"The text on the screen repeats what Laila says, and that doesn’t help people learn more deeply."},
-      {t:"The expertise reversal effect, from lesson 6", why:"That effect is about how much your listeners already know."},
+      {t:"The expertise reversal effect", why:"That effect is about how much your listeners already know."},
       {t:"The signaling principle", why:"Signaling means that you highlight what matters. Laila’s main problem is that the slides repeat her words."}]},
     {id:"a1u9-l7-x3", after:1, type:"match", q:"Match each principle to what a speaker does.", pairs:[
       ["Coherence: cut the extras","Removes the funny photo that has no link to the point","The photo isn’t needed, and it would only distract people from the point."],
       ["Signaling","Says “Look at the red bar” and points","The speaker’s words and hand show people where to look."],
       ["Redundancy","Shows labels, not the full sentences being spoken","It doesn’t help people if they have to read the same sentences that they hear."],
-      ["Talking while it is shown","Explains the chart while people can see it","People learn better when they hear the words and see the picture at the same time."]]},
+      ["Timing: talk while the picture is up","Explains the chart while people can see it","People learn better when they hear the words and see the picture at the same time."]]},
     {id:"a1u9-l7-x4", after:2, type:"order", q:"Put the steps for using a visual in order.", items:[
       {t:"Say what they are about to see", why:"Tell people what’s coming, so that they know what to look for."},
       {t:"Show it and pause", why:"People will look at the picture anyway, so give them a moment."},
@@ -1214,7 +1214,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u9-l9-x1", after:0, type:"mcq", q:"According to the AHRQ guide, what happens when you ask patients “Do you have any questions?”", options:[
+    {id:"a1u9-l9-x1", after:0, type:"mcq", q:"According to a guide for doctors from the AHRQ, a US health agency, what happens when you ask patients “Do you have any questions?”", options:[
       {t:"Most of them answer “no”, even if they have questions", ok:true, why:"That’s why the guide recommends “What questions do you have?”"},
       {t:"Most of them ask several questions about the details", why:"The guide says that the opposite happens."},
       {t:"They feel the doctor is rushing them, and so they leave without a word", why:"The guide doesn’t say that patients leave. It’s about how they answer."},
@@ -1525,7 +1525,7 @@ ICA.addUnit({
       {t:"“The question is how the library affects local stores. I don’t have figures, but it buys from two local stores.”", ok:true, why:"The speaker says the question again in neutral words, admits that they don’t have figures, and adds a fact that helps."},
       {t:"“Yes, probably, but stores have always had to change when new ideas come along.”", why:"This is only a guess and an opinion, but it sounds like a fact."},
       {t:"“Let’s keep this positive tonight. Next question, please.”", why:"The person doesn’t get an answer to their question."}]},
-    {id:"a1u9-l11-x7", after:14, type:"mcq", q:"After comparing your two CityCycle takes, what is the most useful next step?", options:[
+    {id:"a1u9-l11-x7", after:14, type:"mcq", q:"You recorded the same explanation twice and compared the two takes. What is the most useful next step?", options:[
       {t:"Delete the first take, since the second is better", why:"Keep the first take, because it shows you how far you’ve come."},
       {t:"Choose one specific thing to keep practicing", ok:true, why:"You get better when you practice one clear thing at a time."},
       {t:"Record it ten more times today", why:"It rarely helps to record many takes if you don’t know what you want to improve."},
@@ -1791,7 +1791,7 @@ ICA.addUnit({
   ],
   bank:[
    /* ---- Lesson 1 ---- */
-   {id:"a1u9-q01", lesson:"a1u9-l1", level:1, q:"What is an informative speech, according to *Exploring Public Speaking*?", options:[
+   {id:"a1u9-q01", lesson:"a1u9-l1", level:1, q:"According to the textbook *Exploring Public Speaking*, what is an informative speech?", options:[
      {t:"A speech that tries to change the audience’s opinion about a topic", why:"A speech that tries to change opinions is persuasive, not informative."},
      {t:"A speech based on facts that helps people understand, without taking sides", ok:true, why:"The textbook defines it like this."},
      {t:"Any speech that includes numbers, charts or other statistics from published research", why:"You can use numbers in any kind of speech."},
@@ -1827,7 +1827,7 @@ ICA.addUnit({
      {t:"Finding it hard to imagine not knowing something you know", ok:true, why:"Camerer, Loewenstein and Weber gave this effect its name."},
      {t:"Forgetting what you learned at school as you get older and stop using it", why:"If you lose what you learned, that’s forgetting, and the curse is something else."},
      {t:"Refusing to share knowledge", why:"People with the curse of knowledge may be very happy to share what they know."}]},
-   {id:"a1u9-q08", lesson:"a1u9-l2", level:2, q:"In Newton’s tapping study, what did the tappers predict, and what happened?", options:[
+   {id:"a1u9-q08", lesson:"a1u9-l2", level:2, q:"In Newton’s study, people tapped well-known songs for listeners to name. What did the tappers predict, and what happened?", options:[
      {t:"They predicted about half; listeners named 3 of 120 songs", ok:true, why:"The tappers expected far more than the listeners could really do."},
      {t:"They predicted very few; listeners named most songs", why:"It was the other way around."},
      {t:"They predicted about half; listeners named about half", why:"The tappers did predict about half, but listeners named only 3 of 120."},
@@ -1873,7 +1873,7 @@ ICA.addUnit({
      {t:"Listeners who don’t follow baseball may not know what it means", ok:true, why:"An analogy only helps when listeners know the thing that you compare with."},
      {t:"It is too long and too formal for an international group of colleagues", why:"The phrase is short and informal."},
      {t:"It is an example, not an analogy", why:"It doesn’t matter what you call it. Listeners need to know what a home run is."}]},
-   {id:"a1u9-q17", lesson:"a1u9-l3", level:2, q:"*Exploring Public Speaking* gives advice about the number of examples. What is it?", options:[
+   {id:"a1u9-q17", lesson:"a1u9-l3", level:2, q:"What advice does the textbook *Exploring Public Speaking* give about the number of examples?", options:[
      {t:"Use at least five examples for every point you make", why:"The textbook says the opposite."},
      {t:"One good example is better than several weak ones", ok:true, why:"A good example helps listeners more than a lot of weak ones."},
      {t:"Avoid examples in informative speeches", why:"Examples are one of the main ways to support a point."},
@@ -1904,7 +1904,7 @@ ICA.addUnit({
      {t:"It has four actions in one step", ok:true, why:"Listeners can follow more easily if each step has only one action."},
      {t:"It uses verbs", why:"It’s good to start a step with a verb."},
      {t:"It is too short", why:"The length is fine, but there are too many actions."}]},
-   {id:"a1u9-q23", lesson:"a1u9-l4", level:2, q:"Which directions follow Tom and Denis’s finding?", options:[
+   {id:"a1u9-q23", lesson:"a1u9-l4", level:2, q:"Which directions follow what the researchers Tom and Denis found?", options:[
      {t:"“Take Pine Street, then Rowan Lane, then Ash Road.”", why:"You only hear street names here, and Tom and Denis found that something else helps more."},
      {t:"“Turn right at the gas station, and it’s just past the big school.”", ok:true, why:"You can see a gas station or a school more easily than a street sign."},
      {t:"“Walk 350 meters north, then 120 meters east, then 80 meters north again.”", why:"When you’re walking, it’s hard to measure meters or to know where north is."},
@@ -1982,7 +1982,7 @@ ICA.addUnit({
      {t:"Putting your full script on the slide", why:"If your script is on the slide, people read what they already hear. That’s redundancy."},
      {t:"Using sound effects between slides", why:"Signaling has nothing to do with sound effects. It’s about what people should look at."},
      {t:"Using only pictures", why:"The principle isn’t about using fewer words. It’s about showing people where to look."}]},
-   {id:"a1u9-q38", lesson:"a1u9-l7", level:2, q:"Which use of a visual follows this lesson’s sequence?", options:[
+   {id:"a1u9-q38", lesson:"a1u9-l7", level:2, q:"You show a visual during a talk. Which order is best?", options:[
      {t:"Show it, read every label aloud, leave it up for the rest of the talk", why:"If you read every label and leave the picture up, people stop listening to you."},
      {t:"Say what it is, show it, pause, point to one part, explain, move on", ok:true, why:"You introduce the visual, show it, point to a part, explain it, and then take it away."},
      {t:"Show it before the talk begins and never mention it", why:"If nobody explains the visual, people wonder what it’s for."},
@@ -2055,7 +2055,7 @@ ICA.addUnit({
      {t:"Nobody", why:"Something isn’t clear yet, and someone has to do something about it."},
      {t:"The listener’s manager, who should arrange extra training", why:"The manager has no part in this method."}]},
    {id:"a1u9-q52", lesson:"a1u9-l9", level:2, q:"What does “chunk and check” mean?", options:[
-     {t:"Explain everything, then check once at the end", why:"The guide advises you not to wait until the end."},
+     {t:"Explain everything, then check once at the end", why:"It’s better not to wait until the end, so check after each part."},
      {t:"Explain one small part, check it, then move on", ok:true, why:"If you check after each part, you notice early when something isn’t clear."},
      {t:"Cut the explanation short", why:"You don’t have to explain less. You only divide the explanation into parts."},
      {t:"Check your notes before every sentence, so you don’t forget anything", why:"You check what your listener understood, not your notes."}]},
@@ -2116,7 +2116,7 @@ ICA.addUnit({
      {t:"One main point", ok:true, why:"If Jae-won explains two points well, listeners get more from it than from three in a hurry."},
      {t:"The check question", why:"The check question is short and useful, so it should stay."},
      {t:"The closing", why:"At the closing, listeners hear the main point again, so it should stay."}]},
-   {id:"a1u9-q64", lesson:"a1u9-l11", level:2, q:"In the model tool library talk, which part is the analogy’s limit?", options:[
+   {id:"a1u9-q64", lesson:"a1u9-l11", level:2, q:"A speaker explains a tool library by comparing it with a book library. Which line names the limit of this analogy?", options:[
      {t:"“A library for tools.”", why:"This is the analogy itself, not its limit."},
      {t:"“With a power tool, a staff member gives you a safety check.”", ok:true, why:"You don’t get a safety check when you borrow a book, so here the two are different."},
      {t:"“About six hundred members.”", why:"This number tells you how big the library is. It has nothing to do with the analogy’s limit."},

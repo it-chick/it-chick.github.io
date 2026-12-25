@@ -649,7 +649,7 @@ ICA.addUnit({
       {t:"One vote almost never decides a big election and voting has costs, yet millions of people vote.", ok:true, why:"Downs (1957) showed that someone who only thinks of their own benefit would often stay home. But that isn’t what people do."},
       {t:"The candidate with the most votes sometimes loses, because seats or electoral votes decide the result.", why:"This can happen in some systems, but it isn’t what people call the paradox of voting."},
       {t:"Turnout is always higher in rich countries.", why:"Turnout isn’t always higher in rich countries, and the paradox is about something else."},
-      {t:"People vote for parties they don’t like.", why:"This is closer to strategic voting, which you saw in Lesson 4."}
+      {t:"People vote for parties they don’t like.", why:"This is closer to strategic voting: choosing a party you like less because it has a better chance."}
     ]},
     {id:"e2u19-l6-x3", after:2, type:"sort", q:"Which part of the civic voluntarism model does each reason for not voting fit?", buckets:["Can’t (resources)","Don’t want to (engagement)","Nobody asked (recruitment)"], items:[
       {t:"Lin can’t take time off work on voting day", b:0, why:"Lin doesn’t have the time, and time is a resource."},
@@ -980,10 +980,10 @@ ICA.addUnit({
       {t:"Joining a street demonstration", b:1, why:"Demonstrations aren’t part of the formal process of making decisions."},
       {t:"Signing an online petition run by a private group", b:1, why:"A private group runs this petition, so it works through public pressure. Some petitions are part of an official system, but this one isn’t."}
     ]},
-    {id:"e2u19-l9-x2", after:1, type:"match", q:"Match each part of Tilly’s description with its example.", pairs:[
+    {id:"e2u19-l9-x2", after:1, type:"match", q:"Match each part of Tilly’s description of a social movement with its example.", pairs:[
       ["Sustained campaign","A group makes demands to the government every year for a decade","A movement lasts for a long time. It’s more than a single event."],
       ["Repertoire of contention","Marches, petitions and sit-ins that people already know how to organize","These are the methods that people in a certain time and place already know."],
-      ["Unity","Participants wear the same color and use the same slogan","The U in WUNC stands for unity, so participants show that they belong together."],
+      ["Unity","Participants wear the same color and use the same slogan","WUNC means worthiness, unity, numbers and commitment. Matching colors and slogans show unity."],
       ["Numbers","Organizers count 40,000 people at a rally","A large crowd shows how many people support the movement."]
     ]},
     {id:"e2u19-l9-x3", after:2, type:"mcq", q:"For decades, workers in an industry had low pay but no movement formed. Then a new union gained funding, trained organizers and built a national network, and a movement grew. Which explanation fits best?", options:[
@@ -1745,7 +1745,7 @@ ICA.addUnit({
       {t:"Universal suffrage", why:"With universal suffrage, more people can vote, not fewer."},
       {t:"An independent electoral commission", why:"A commission like this runs elections. It isn’t a way to block voters."}
     ]},
-    {id:"e2u19-q11", lesson:"e2u19-l2", level:3, q:"A history quiz says: “Women got the vote first in the West and last in Asia and Africa.” Which facts from this lesson best show this is wrong?", options:[
+    {id:"e2u19-q11", lesson:"e2u19-l2", level:3, q:"A history quiz says: “Women got the vote first in the West and last in Asia and Africa.” Which facts best show this is wrong?", options:[
       {t:"Sri Lanka gave women the vote in 1931 and Senegal in 1945, while Switzerland waited until 1971.", ok:true, why:"These dates show that some countries in Asia and Africa were ahead of some Western ones."},
       {t:"New Zealand gave women the vote in 1893.", why:"This is true, but it doesn’t contradict the claim about Asia and Africa."},
       {t:"The United Kingdom gave women equal votes in 1928, many years after some other Western countries had.", why:"This date is from a Western country, so it doesn’t show anything about Asia or Africa."},
@@ -1759,9 +1759,9 @@ ICA.addUnit({
     ]},
     {id:"e2u19-q13", lesson:"e2u19-l3", level:1, q:"What is an electoral system?", options:[
       {t:"The set of rules that turns votes into seats", ok:true, why:"The rules cover how people vote, how districts are drawn and how votes are counted."},
-      {t:"The organization that runs elections", why:"That’s the electoral management body, which you met in Lesson 1."},
+      {t:"The organization that runs elections", why:"That’s the electoral management body, the organization that runs elections."},
       {t:"The list of all registered voters", why:"That’s called the voter list or the register."},
-      {t:"The group of parties in parliament", why:"That’s closer to the party system, which you met in Lesson 7."}
+      {t:"The group of parties in parliament", why:"That’s closer to the party system: the parties and how they compete with each other."}
     ]},
     {id:"e2u19-q14", lesson:"e2u19-l3", level:1, q:"In a closed-list PR system, what does the voter choose?", options:[
       {t:"A party only; the party’s ranking decides which candidates take its seats", ok:true, why:"In an open list, voters can also mark candidates."},
@@ -1783,7 +1783,7 @@ ICA.addUnit({
     ]},
     {id:"e2u19-q17", lesson:"e2u19-l3", level:3, q:"In an imaginary country using FPTP, Party X wins 39% of the votes and 61% of the seats. A commentator says this “proves the election was rigged”. What is the best response?", options:[
       {t:"FPTP often gives the leading party many more seats than votes, so this result alone doesn’t show cheating.", ok:true, why:"If a party wins many districts by small margins, you get a result like this, even under fair rules."},
-      {t:"The result is impossible under FPTP, so cheating is certain.", why:"This result is quite possible under FPTP, as the Norland example shows."},
+      {t:"The result is impossible under FPTP, so cheating is certain.", why:"This result is quite possible under FPTP, because narrow wins in many districts can add up to many seats."},
       {t:"Under FPTP, seats always match votes exactly.", why:"FPTP isn’t proportional, so seats and votes often differ a lot."},
       {t:"The result shows that the country really uses proportional representation, not FPTP as its officials claim.", why:"PR would give the party close to 39% of the seats. A gap like this points to a plurality system."}
     ]},
@@ -1815,7 +1815,7 @@ ICA.addUnit({
       {t:"Strategic voting", ok:true, why:"It’s part of the psychological effect that Duverger described."},
       {t:"The mechanical effect", why:"The mechanical effect is about how the counting rules treat votes, not about what voters choose."},
       {t:"A natural threshold", why:"A threshold is about seats and vote shares, not about how a voter decides."},
-      {t:"Gerrymandering", why:"Gerrymandering is about drawing district boundaries, as you saw in Lesson 5."}
+      {t:"Gerrymandering", why:"Gerrymandering is about drawing district boundaries to help one side."}
     ]},
     {id:"e2u19-q23", lesson:"e2u19-l4", level:3, q:"A country with list PR changes from one national district of 100 seats to 25 districts of 4 seats each, using the same formula. What is the most likely effect?", options:[
       {t:"Small parties win fewer seats, and the largest parties win more than their share.", ok:true, why:"When each district has fewer seats, the natural threshold goes up, and that hurts small parties."},
@@ -1833,7 +1833,7 @@ ICA.addUnit({
       {t:"Drawing district boundaries to give an advantage to one party or group", ok:true, why:"The name comes from an 1812 map that Governor Elbridge Gerry of Massachusetts signed."},
       {t:"Counting votes twice", why:"That would be cheating in the count. Gerrymandering is about drawing boundaries."},
       {t:"Giving every district exactly the same number of voters, so that every vote has equal weight", why:"Equal districts prevent malapportionment, but someone can still gerrymander them."},
-      {t:"Voting for a candidate who is not your first choice", why:"That’s strategic voting, which you saw in Lesson 4."}
+      {t:"Voting for a candidate who is not your first choice", why:"That’s strategic voting, a choice that voters make, not a way of drawing boundaries."}
     ]},
     {id:"e2u19-q26", lesson:"e2u19-l5", level:1, q:"What does “packing” mean in gerrymandering?", options:[
       {t:"Crowding the other side’s voters into a few districts they win by huge margins", ok:true, why:"The other side’s extra votes in those few districts are wasted."},
@@ -1855,7 +1855,7 @@ ICA.addUnit({
     ]},
     {id:"e2u19-q29", lesson:"e2u19-l5", level:3, q:"A party’s voters live mainly in big cities. Under a map drawn by an independent commission, it still wins fewer seats than its vote share. What is the best explanation?", options:[
       {t:"Where its voters live packs them into city districts, even with no plan to do so", ok:true, why:"Chen and Rodden (2013) showed that geography alone can pack voters who live close together."},
-      {t:"The commission must have been secretly biased", why:"This is possible, but the lesson shows that geography alone can lead to this result. You’d need more evidence."},
+      {t:"The commission must have been secretly biased", why:"This is possible, but geography alone can also lead to this result. You’d need more evidence."},
       {t:"The party must have had fewer votes than reported", why:"The question says that the party’s vote share is higher than its seat share."},
       {t:"PR always produces this pattern", why:"PR with large districts makes this pattern weaker. It’s typical of single-member districts."}
     ]},
@@ -1873,7 +1873,7 @@ ICA.addUnit({
     ]},
     {id:"e2u19-q32", lesson:"e2u19-l6", level:1, q:"According to the civic voluntarism model (Verba, Schlozman and Brady, 1995), people don’t take part because…", options:[
       {t:"they can’t, they don’t want to, or nobody asked them", ok:true, why:"These three reasons match resources, engagement and recruitment."},
-      {t:"the law forbids them", why:"If the law excludes people, that’s a question of suffrage (Lesson 2). The model explains why people who may vote don’t take part."},
+      {t:"the law forbids them", why:"If the law excludes people, that’s a question of who has the right to vote. The model explains why people who may vote don’t take part."},
       {t:"they are paid not to", why:"The model doesn’t mention payment."},
       {t:"elections are always unfair", why:"The model is about people’s resources, motivation and networks."}
     ]},
@@ -1903,8 +1903,8 @@ ICA.addUnit({
     ]},
     {id:"e2u19-q37", lesson:"e2u19-l7", level:1, q:"Which of these is a political party?", options:[
       {t:"An organized group that puts forward candidates under a shared name to win public office", ok:true, why:"A party tries to win office through elections, and other groups don’t."},
-      {t:"A group of doctors that lobbies the health ministry and endorses friendly candidates at election time", why:"That’s an interest group (Lesson 8). It tries to influence decisions but doesn’t run its own candidates."},
-      {t:"The body that runs elections", why:"That’s the electoral management body, which you met in Lesson 1."},
+      {t:"A group of doctors that lobbies the health ministry and endorses friendly candidates at election time", why:"That’s an interest group. It tries to influence decisions but doesn’t run its own candidates."},
+      {t:"The body that runs elections", why:"That’s the electoral management body. It organizes elections but doesn’t compete in them."},
       {t:"A newspaper that supports one side", why:"A newspaper can support one side, but it doesn’t put forward candidates."}
     ]},
     {id:"e2u19-q38", lesson:"e2u19-l7", level:1, q:"What did Otto Kirchheimer mean by a “catch-all party” (1966)?", options:[
@@ -1946,7 +1946,7 @@ ICA.addUnit({
     {id:"e2u19-q44", lesson:"e2u19-l8", level:1, q:"What is lobbying?", options:[
       {t:"Communicating with officials to influence a decision", ok:true, why:"A group’s own staff can do this, or it can hire professional lobbyists."},
       {t:"Paying officials in secret for a decision", why:"That’s bribery, and it’s a crime. Lobbying is a legal way to communicate with officials."},
-      {t:"Drawing district boundaries", why:"Drawing district boundaries was the topic of Lesson 5. It isn’t lobbying."},
+      {t:"Drawing district boundaries", why:"Drawing district boundaries decides which voters are in which district. It isn’t lobbying."},
       {t:"Running for office", why:"Candidates and parties run for office. Lobbyists don’t."}
     ]},
     {id:"e2u19-q45", lesson:"e2u19-l8", level:2, q:"A tax break saves 300 airlines a large amount each, and costs each of 60 million taxpayers a few cents. Using Olson’s logic, who is more likely to lobby?", options:[
@@ -1959,7 +1959,7 @@ ICA.addUnit({
       {t:"Former ministers must wait two years before lobbying their old ministry.", ok:true, why:"This is called a cooling-off period. It slows down people who move between government and lobbying jobs."},
       {t:"Polling stations must open at 7 a.m.", why:"This is a rule about elections and has nothing to do with lobbying."},
       {t:"Parties must publish their programs and their lists of donors before every election.", why:"This rule is about parties, not about former officials."},
-      {t:"District sizes must be nearly equal.", why:"That rule is about boundaries, as you saw in Lesson 5."}
+      {t:"District sizes must be nearly equal.", why:"That rule is about district boundaries, not about former officials."}
     ]},
     {id:"e2u19-q47", lesson:"e2u19-l8", level:3, q:"Suppose a government publishes every meeting between ministers and outside groups. Researchers find that 80% of meetings on energy policy were with energy companies. Which conclusion is best supported?", options:[
       {t:"Some groups get more meetings, but meetings alone don’t prove the companies got what they wanted.", ok:true, why:"The number of meetings shows who gets access. To show influence, you’d also have to compare the decisions with what each side asked for."},
@@ -2003,8 +2003,8 @@ ICA.addUnit({
       {t:"Selective incentives: members got insurance", why:"The question doesn’t mention any private benefits for members."},
       {t:"Duverger’s law: the electoral system changed", why:"The question doesn’t say anything about the electoral system."}
     ]},
-    {id:"e2u19-q54", lesson:"e2u19-l9", level:3, q:"A writer says online activism is “useless slacktivism”. Which reply fits the evidence in this lesson best?", options:[
-      {t:"Some online actions change little, but online tools also help movements recruit and grow, so effects vary.", ok:true, why:"The lesson gives both the criticism and the reply to it."},
+    {id:"e2u19-q54", lesson:"e2u19-l9", level:3, q:"A writer says online activism is “useless slacktivism”. Which reply fits the evidence best?", options:[
+      {t:"Some online actions change little, but online tools also help movements recruit and grow, so effects vary.", ok:true, why:"The criticism has some truth, but online tools can also help movements, so effects vary."},
       {t:"Online activism always succeeds.", why:"There’s no evidence that it always succeeds."},
       {t:"Online activism is not political participation, because posting and signing online can never influence decisions.", why:"With posts, petitions and online campaigns, people can try to influence decisions, so these do count as participation."},
       {t:"Only parties can use the internet.", why:"Individuals, groups and movements all use digital tools."}
@@ -2034,7 +2034,7 @@ ICA.addUnit({
       {t:"Fixes every possible bias in the poll, including differences between people who answer and who don’t", why:"Weighting corrects the age mix. Within each group, people who answer may still differ from people who don’t."}
     ]},
     {id:"e2u19-q59", lesson:"e2u19-l10", level:3, q:"After an election, a review finds that polls were wrong because the people who agreed to answer were more interested in politics than other voters, even after weighting. What was the main problem?", options:[
-      {t:"Unrepresentative samples caused by nonresponse", ok:true, why:"The UK’s inquiry in 2015 came to a similar conclusion."},
+      {t:"Unrepresentative samples caused by nonresponse", ok:true, why:"A UK inquiry into the polls for the 2015 election came to a similar conclusion."},
       {t:"The margin of error was too small", why:"The margin of error only covers chance. Here the problem was who answered."},
       {t:"Leading questions", why:"The review doesn’t mention the wording of the questions."},
       {t:"Too few polls were published", why:"If there had been more polls with the same problem, they would have been wrong in the same way."}
@@ -2069,7 +2069,7 @@ ICA.addUnit({
       {t:"One group was paid more.", why:"Payment wasn’t the difference. Only the wording changed."},
       {t:"One group read a false fact.", why:"Both descriptions were true."}
     ]},
-    {id:"e2u19-q65", lesson:"e2u19-l11", level:3, q:"A commentator claims: “Social media algorithms have trapped almost everyone in an echo chamber.” What does the evidence in this lesson suggest?", options:[
+    {id:"e2u19-q65", lesson:"e2u19-l11", level:3, q:"A commentator claims: “Social media algorithms have trapped almost everyone in an echo chamber.” What does the evidence suggest?", options:[
       {t:"The evidence is mixed: most people see varied news, and big feed experiments found no clear short-term change in attitudes.", ok:true, why:"Some people do get one-sided news, but they’re mostly a small minority who are very interested in politics."},
       {t:"The claim is fully proven by research.", why:"The research doesn’t support the words “almost everyone”."},
       {t:"Algorithms have no effect at all on what people see, because users themselves choose every account and page in their feeds.", why:"Algorithms do affect what people see. The question is how much they affect attitudes."},
@@ -2085,7 +2085,7 @@ ICA.addUnit({
       {t:"Growing dislike and distrust between supporters of different parties", ok:true, why:"Affective polarization is about feelings, and they can get colder even when people don’t disagree more on issues."},
       {t:"Growing disagreement on issues", why:"Disagreement about issues is called ideological polarization."},
       {t:"Politicians voting more along party lines in the national legislature", why:"When politicians do this, it’s a sign of elite polarization."},
-      {t:"Falling turnout", why:"Turnout was the topic of Lesson 6, and it’s something different."}
+      {t:"Falling turnout", why:"Turnout is the share of people who vote. It isn’t about feelings between party supporters."}
     ]},
     {id:"e2u19-q68", lesson:"e2u19-l12", level:1, q:"What does a “feeling thermometer” in a survey measure?", options:[
       {t:"How warmly or coldly people feel toward a party or group, from 0 to 100", ok:true, why:"The gap between the ratings for people’s own party and for other parties measures affective polarization."},
@@ -2105,8 +2105,8 @@ ICA.addUnit({
       {t:"Gerrymandering", why:"Gerrymandering is about district lines, not about who supports which party."},
       {t:"The two-step flow", why:"The two-step flow is about how messages from the media spread."}
     ]},
-    {id:"e2u19-q71", lesson:"e2u19-l12", level:3, q:"A writer claims: “Social media alone caused polarization everywhere.” Which response is best supported by this unit?", options:[
-      {t:"Trends differ by country, the evidence on social media is mixed, and there are other possible causes.", ok:true, why:"This response uses evidence from both Lesson 11 and Lesson 12."},
+    {id:"e2u19-q71", lesson:"e2u19-l12", level:3, q:"A writer claims: “Social media alone caused polarization everywhere.” Which response fits the evidence best?", options:[
+      {t:"Trends differ by country, the evidence on social media is mixed, and there are other possible causes.", ok:true, why:"Countries have followed different trends, and studies of social media have not all pointed the same way."},
       {t:"The claim is proven by the 2023 feed experiments.", why:"In those experiments, attitudes didn’t change measurably in the short term."},
       {t:"Polarization has never been measured.", why:"Researchers do measure polarization, for example with feeling thermometers and voting scores."},
       {t:"Polarization fell in every country, so there is nothing for social media or anything else to explain.", why:"Polarization rose in some countries and fell in others."}

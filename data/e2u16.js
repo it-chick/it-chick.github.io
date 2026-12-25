@@ -906,7 +906,7 @@ ICA.addUnit({
       {v:7500, tol:0, why:"You taxed all the income at 30%, but Kenji’s income doesn’t reach the 30% bracket."},
       {v:15000, tol:0, why:"You found the amount that’s taxed at 10%. To get the tax, multiply it by 0.10."}
     ], hint2:"Tax only the slice from 10,000 to 25,000, at 10%."},
-    {id:"e2u16-l8-x3", after:1, type:"mcq", q:"Under the same practice tax, Ana earns 100,000 pesos and pays 21,000. What are her average and marginal rates?", options:[
+    {id:"e2u16-l8-x3", after:1, type:"mcq", q:"An imaginary country taxes income at 0% up to 10,000 pesos, 10% from 10,000 to 40,000, and 30% above that. Ana earns 100,000 pesos and pays 21,000. What are her average and marginal rates?", options:[
       {t:"Average 21%, marginal 30%", ok:true, why:"Ana’s average rate is 21,000 ÷ 100,000 = 21%. Her last peso is in the 30% bracket, so her marginal rate is 30%."},
       {t:"Average 30%, marginal 21%", why:"You swapped the two rates. The marginal rate is the rate on the last peso (30%)."},
       {t:"Average 30%, marginal 30%", why:"The lower slices of Ana’s income are taxed at 0% and 10%, so her average is below 30%."},
@@ -1140,27 +1140,27 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u16-l10-x1", after:0, type:"number", q:"A government’s debt ratio is 102% of GDP. The average interest rate on its debt is 5% and nominal GDP grows by 2%. It runs a primary surplus of 1% of GDP. Estimate next year’s debt ratio.", answer:104, tol:0.1, unit:"% of GDP", why:"First, 102 × 1.05 ÷ 1.02 = 105. Then subtract the primary surplus: 105 − 1 = **104% of GDP**. The ratio still rises, because r is so far above g that the surplus can’t make up for it.", wrongs:[
+    {id:"e2u16-l10-x1", after:0, type:"number", q:"A government’s debt ratio is 102% of GDP. The average interest rate on its debt is 5% and nominal GDP grows by 2%. It runs a primary surplus of 1% of GDP. Estimate next year’s debt ratio.", answer:104, tol:0.1, unit:"% of GDP", why:"First, 102 × 1.05 ÷ 1.02 = 105. Then subtract the primary surplus: 105 − 1 = **104% of GDP**. The ratio still rises, because the interest rate is so far above growth that the surplus can’t make up for it.", wrongs:[
       {v:105, tol:0.1, why:"You left out the primary surplus. A surplus of 1% of GDP lowers the ratio by about 1 point."},
       {v:106, tol:0.1, why:"You added the surplus, but you need to subtract it."},
-      {v:98.1, tol:0.1, why:"You swapped r and g (102 × 1.02 ÷ 1.05 − 1). Interest makes the debt grow, and growth makes GDP grow."}
+      {v:98.1, tol:0.1, why:"You swapped the interest rate and growth (102 × 1.02 ÷ 1.05 − 1). Interest makes the debt grow, and growth makes GDP grow."}
     ], hint2:"102 × 1.05 ÷ 1.02, then subtract 1."},
     {id:"e2u16-l10-x2", after:0, type:"sort", q:"In each case, with a primary balance of zero, does the debt ratio tend to rise or fall?", buckets:["Tends to fall","Tends to rise"], items:[
-      {t:"Interest rate 2%, nominal growth 6%", b:0, why:"r is below g, so the debt grows more slowly than GDP."},
-      {t:"Interest rate 7%, nominal growth 3%", b:1, why:"r is above g, so the debt grows faster than GDP."},
-      {t:"Interest rate 4%, nominal growth 9% (high inflation)", b:0, why:"High inflation raises nominal GDP, so r is below g here."},
-      {t:"Interest rate 5%, nominal GDP falls by 1% in a recession", b:1, why:"GDP is shrinking, so r is far above g."}
+      {t:"Interest rate 2%, nominal growth 6%", b:0, why:"The interest rate is below growth, so the debt grows more slowly than GDP."},
+      {t:"Interest rate 7%, nominal growth 3%", b:1, why:"The interest rate is above growth, so the debt grows faster than GDP."},
+      {t:"Interest rate 4%, nominal growth 9% (high inflation)", b:0, why:"High inflation raises nominal GDP, so the interest rate is below growth here."},
+      {t:"Interest rate 5%, nominal GDP falls by 1% in a recession", b:1, why:"GDP is shrinking, so the interest rate is far above growth."}
     ]},
     {id:"e2u16-l10-x3", after:1, type:"mcq", q:"According to the IMF’s April 2026 Fiscal Monitor, why was Japan’s debt ratio expected to fall, and why might this advantage shrink?", options:[
-      {t:"Nominal GDP was growing faster than the low average interest rate; but as old debt is replaced at higher rates, r rises", ok:true, why:"The ratio fell because r was below g. As bond yields rise, that gap gets smaller over time."},
-      {t:"Japan was running very large primary surpluses; but these would end soon", why:"The IMF said that r was below g. It didn’t point to large primary surpluses, and Japan’s overall balance was a deficit."},
+      {t:"Nominal GDP was growing faster than the low average interest rate; but as old debt is replaced at higher rates, that average rises", ok:true, why:"The ratio fell because the interest rate was below growth. As bond yields rise, that gap gets smaller over time."},
+      {t:"Japan was running very large primary surpluses; but these would end soon", why:"The IMF said that the interest rate was below growth. It didn’t point to large primary surpluses, and Japan’s overall balance was a deficit."},
       {t:"Japan was repaying all its debt; but it would borrow again later", why:"Japan wasn’t repaying its debt in full. The ratio fell because GDP grew faster."},
       {t:"Japan’s debt was in foreign currency, which became cheaper", why:"Japan’s debt is mostly in its own currency."}
     ]},
-    {id:"e2u16-l10-x4", after:2, type:"match", q:"Match each country situation to the factor it shows.", pairs:[
+    {id:"e2u16-l10-x4", after:2, type:"match", q:"Each situation makes a government’s debt easier or harder to carry. Match it to the reason.", pairs:[
       ["Most debt is owed in US dollars by a country whose currency is falling","Currency: harder to carry","When the local currency falls, debt in a foreign currency gets heavier."],
       ["Local pension funds and banks hold most of the bonds","Who lends: easier to carry","Lenders from the same country are less likely to leave suddenly."],
-      ["Nominal GDP grows 7% while debt costs 3%","r below g: easier to carry","The debt ratio tends to fall here, even if the government has no surplus."],
+      ["Nominal GDP grows 7% while debt costs 3%","Rate below growth: easier to carry","The debt ratio tends to fall here, even if the government has no surplus."],
       ["The government collects only a small share of GDP in taxes","Tax base: harder to carry","With low tax revenue, it’s harder for the government to find the money for interest."],
       ["Lenders fear the government may stop paying","Trust: harder to carry","When lenders are afraid, interest rates rise, and this can make the thing they fear come true."]
     ]},
@@ -1823,7 +1823,7 @@ ICA.addUnit({
      {t:"110,000 naira", why:"You found what last year’s 100,000-naira basket costs now. Ngozi’s savings buy less, not more."},
      {t:"100,000 naira, because the number of notes is the same", why:"Ngozi has the same number of notes, but each note buys less."},
      {t:"About 90,909 naira", ok:true, why:"Divide the savings by 1 plus the inflation rate: 100,000 ÷ 1.10 = 90,909 (rounded)."}]},
-   {id:"e2u16-q05", lesson:"e2u16-l1", level:3, q:"A friend says: “Bitcoin is money now, because a café near me accepts it.” Using the three functions, which reply is most accurate?", options:[
+   {id:"e2u16-q05", lesson:"e2u16-l1", level:3, q:"A friend says: “Bitcoin is money now, because a café near me accepts it.” Using the three functions of money, which reply is most accurate?", options:[
      {t:"Yes: if anyone accepts it as payment, it does all three jobs of money.", why:"One café shows that people use bitcoin a little as a medium of exchange. It doesn’t tell you anything about the other two functions."},
      {t:"One café shows limited use as payment, but few prices are stated in it and its value swings a lot, so it does the other two jobs poorly.", ok:true, why:"Central banks and the IMF check each function separately when they assess crypto-assets. Wide price swings make bitcoin weaker as a store of value and a unit of account."},
      {t:"No: only things issued by a government can ever be used as payment.", why:"People have paid with many things that didn’t come from a government, such as shells and cigarettes. You need to ask how well something does the three jobs."},
@@ -1831,7 +1831,7 @@ ICA.addUnit({
    {id:"e2u16-q06", lesson:"e2u16-l1", level:2, q:"According to the Bank of England’s 2014 estimate, what made up about 97% of broad money in the United Kingdom?", options:[
      {t:"Banknotes", why:"Notes and coins together were only about 3% of broad money."},
      {t:"Gold held by the central bank", why:"The pound is fiat money, and people don’t spend gold."},
-     {t:"Bank deposits", ok:true, why:"Most money is the balances in bank accounts. Lesson 2 shows that bank lending creates most of them."},
+     {t:"Bank deposits", ok:true, why:"Most money is the balances in bank accounts, and bank lending creates most of them."},
      {t:"Crypto-assets", why:"Crypto-assets don’t count as broad money, and they were a tiny share of payments."}]},
    /* ---- Lesson 2 (e2u16-l2) ---- */
    {id:"e2u16-q07", lesson:"e2u16-l2", level:1, q:"Which item is a **liability** for a commercial bank?", options:[
@@ -1889,7 +1889,7 @@ ICA.addUnit({
      {t:"Shops always borrow for longer periods", why:"The loans can have the same length. The main reason is risk."},
      {t:"Lenders see a higher risk that the shop won’t repay, so they add a risk premium", ok:true, why:"The lender is more likely to lose money on a small new shop, so it asks for extra interest."},
      {t:"Inflation is higher for small shops than for governments, so lenders charge them more", why:"In one economy, expected inflation is the same for both borrowers."},
-     {t:"Governments are not allowed to pay interest", why:"Governments pay interest on their bonds (Lessons 9 and 10)."}]},
+     {t:"Governments are not allowed to pay interest", why:"Governments pay interest on their bonds."}]},
    {id:"e2u16-q18", lesson:"e2u16-l3", level:3, q:"Two lenders both say “12% a year”. Lender A adds interest once a year. Lender B adds 1% every month. After one year, how do the two compare?", options:[
      {t:"They are the same: 12% is 12%", why:"It matters how often interest is added. With monthly compounding, you pay interest on interest within the year."},
      {t:"Lender A costs more, because it adds the interest all at once", why:"If interest is added once a year, there’s no interest on interest within the year, so Lender A costs less."},
@@ -1913,11 +1913,11 @@ ICA.addUnit({
      {t:"Inflation is exactly on target", why:"The target is 4%, not 5.5%."}]},
    {id:"e2u16-q22", lesson:"e2u16-l4", level:1, q:"What is the “time-inconsistency” argument for central bank independence?", options:[
      {t:"Central banks can’t predict inflation accurately over time", why:"Forecasting is hard, but the argument isn’t about that."},
-     {t:"Interest rates take time to affect the economy", why:"When rates need time to affect the economy, it’s called a lag (Lesson 5). Time inconsistency is something else."},
+     {t:"Interest rates take time to affect the economy", why:"When rates need time to affect the economy, it’s called a lag. Time inconsistency is something else."},
      {t:"Governments change too often to set any policy", why:"The argument is about temptation and trust. It isn’t about how often governments change."},
      {t:"A government may promise low inflation but later be tempted to use cheap money for a short boom, so its promise isn’t believed", ok:true, why:"If an independent bank with a clear target makes the decision, people find it easier to believe that inflation will stay low."}]},
    {id:"e2u16-q23", lesson:"e2u16-l4", level:3, q:"A politician says: “Our central bank is unelected, so it should simply follow the finance minister’s instructions on interest rates.” Which reply fairly states both sides?", options:[
-     {t:"The politician is wrong, because independence is always better.", why:"This reply takes a side, but the lesson gives arguments on both sides."},
+     {t:"The politician is wrong, because independence is always better.", why:"This reply takes a side, but there are serious arguments on both sides."},
      {t:"Supporters say independence guards against political pressure and lowers inflation. Critics say unelected officials need more control by voters. Public reporting tries to balance the two.", ok:true, why:"This reply gives the main argument and evidence for independence and the main criticism. It also says how countries try to balance them."},
      {t:"The politician is right, because studies show independence does nothing to inflation.", why:"In rich countries, independence goes together with lower inflation. Critics ask whether one causes the other."},
      {t:"Central banks are private companies, so the government has no say.", why:"Most central banks are public institutions, and governments or laws usually set their mandates."}]},
@@ -1953,7 +1953,7 @@ ICA.addUnit({
      {t:"It can lower world energy prices directly by raising its interest rate, which solves both problems at once", why:"Interest rates don’t set world energy prices. They work through demand and expectations."},
      {t:"It should use QE, because rates are near zero", why:"The question doesn’t say that rates are near zero. QE would also add stimulus, and that doesn’t help against high inflation."}]},
    {id:"e2u16-q30", lesson:"e2u16-l5", level:3, q:"Two people discuss QE. Ama says it lowered long-term interest rates and helped prevent a deeper recession. Ben says it raised house and share prices, helping people who already owned them. What is the fairest summary?", options:[
-     {t:"Ama is right and Ben is wrong", why:"Both points come up in research and debate, and the lesson doesn’t pick a side."},
+     {t:"Ama is right and Ben is wrong", why:"Both points come up in research and debate, so neither person is simply wrong."},
      {t:"Ben is right and Ama is wrong", why:"Most studies find that QE did lower long-term rates, as Ama says."},
      {t:"Both describe effects found or argued in research; economists still debate how large each was", ok:true, why:"The evidence that QE lowered long-term rates is fairly strong. Economists still debate how much it affected wealth and growth."},
      {t:"Neither is right, because QE has no effect on interest rates, house prices, share prices or anything else", why:"Studies generally find that QE affects at least long-term interest rates."}]},
@@ -1978,7 +1978,7 @@ ICA.addUnit({
      {t:"220,500 naira", why:"You multiplied by 1.05. To find the price today, divide."},
      {t:"200,000 naira", ok:true, why:"Divide the payment by 1 plus the rate: 210,000 ÷ 1.05 = 200,000."},
      {t:"210,000 naira", why:"When rates are positive, a payment that’s a year away is worth less today."}]},
-   {id:"e2u16-q35", lesson:"e2u16-l6", level:3, q:"A central bank unexpectedly raises interest rates. Within minutes, both bond prices and share prices fall. Which explanation fits this lesson?", options:[
+   {id:"e2u16-q35", lesson:"e2u16-l6", level:3, q:"A central bank unexpectedly raises interest rates. Within minutes, both bond prices and share prices fall. Why?", options:[
      {t:"Higher rates make fixed future payments and expected profits worth less today, and make new bonds more attractive", ok:true, why:"To price bonds and shares, investors discount future payments. A higher rate lowers the value of both."},
      {t:"The central bank sold all its shares", why:"Most central banks don’t hold company shares. The prices fall because investors discount future payments more."},
      {t:"Companies must pay higher dividends to shareholders when interest rates rise, so their profits shrink", why:"Companies don’t have to raise dividends when rates rise. Share prices usually fall for a different reason."},
@@ -2009,9 +2009,9 @@ ICA.addUnit({
      {t:"120,000 pounds in total", why:"The limit applies to each bank. If the banks are unconnected, it isn’t a limit on a person’s total."},
      {t:"85,000 pounds from each bank", why:"85,000 was the old limit. It went up to 120,000 on 1 December 2025."},
      {t:"Nothing, because deposit insurance in the UK covers only businesses", why:"Deposit insurance covers the deposits of individuals too."}]},
-   {id:"e2u16-q41", lesson:"e2u16-l7", level:3, q:"Silicon Valley Bank failed in 2023 after depositors ran. Which combination of facts from this lesson best explains why?", options:[
+   {id:"e2u16-q41", lesson:"e2u16-l7", level:3, q:"Silicon Valley Bank failed in 2023 after depositors ran. Which combination of facts best explains why?", options:[
      {t:"It held no capital, and all its deposits were insured", why:"If the deposits had been insured, depositors would have had little reason to run."},
-     {t:"The central bank had raised deposit insurance limits too high", why:"The lesson doesn’t say anything like this. Most of the bank’s deposits were above the limit."},
+     {t:"The central bank had raised deposit insurance limits too high", why:"Higher limits weren’t the problem. Most of the bank’s deposits were above the limit."},
      {t:"Most deposits were uninsured, and its long-term bonds had lost value when rates rose, so depositors feared losses and withdrew fast", ok:true, why:"Three things came together: large uninsured balances, losses on long bonds and fast online communication."},
      {t:"It was forced to sell shares on the stock market every day", why:"The bank’s problems came from its deposits and bond losses, not from selling shares every day."}]},
    {id:"e2u16-q42", lesson:"e2u16-l7", level:3, q:"A banking group argues: “Higher capital rules only make loans more expensive.” Which reply fairly reflects the evidence and debate?", options:[
@@ -2025,7 +2025,7 @@ ICA.addUnit({
      {t:"A tax on company profits, paid by each firm", why:"The company pays tax on its own profits, so it’s a direct tax."},
      {t:"A goods and services tax (GST) added to prices", ok:true, why:"Sellers collect the GST and pass it on in their prices, so it’s indirect."},
      {t:"A yearly tax on land", why:"The owner pays the tax directly, on their own property."}]},
-   {id:"e2u16-q44", lesson:"e2u16-l8", level:2, q:"Under the lesson’s practice tax (0% up to 10,000; 10% to 40,000; 30% above), Oluwaseun earns 50,000 pesos. How much tax does he pay?", options:[
+   {id:"e2u16-q44", lesson:"e2u16-l8", level:2, q:"In an imaginary country, income tax is 0% up to 10,000 pesos, 10% on income from 10,000 to 40,000, and 30% above that. Oluwaseun earns 50,000 pesos. How much tax does he pay?", options:[
      {t:"15,000 pesos", why:"You taxed all 50,000 at 30%, but only the slice above 40,000 is taxed at 30%."},
      {t:"6,000 pesos", ok:true, why:"Oluwaseun pays nothing on the first 10,000, then 30,000 × 10% = 3,000 and 10,000 × 30% = 3,000. Together, that’s 6,000."},
      {t:"5,000 pesos", why:"You taxed all the income at 10%, but the slice above 40,000 is taxed at 30%."},
@@ -2045,7 +2045,7 @@ ICA.addUnit({
      {t:"Patients bear most of it, because they keep buying when the price rises", ok:true, why:"When buyers can’t respond much to the price, sellers can pass most of a tax on to them."},
      {t:"The tax disappears, because medicine prices are fixed", why:"The question doesn’t say that prices are fixed, and prices usually adjust."},
      {t:"Manufacturers bear all of it, because they make the medicine that is taxed", why:"Manufacturers might bear part of the tax, but patients can’t respond much, so most of it falls on them."}]},
-   {id:"e2u16-q48", lesson:"e2u16-l8", level:3, q:"A politician says: “Our VAT is unfair to the poor, so it should be abolished.” Another says: “It is fair, because the rich pay more VAT in money.” Which statement best uses this lesson?", options:[
+   {id:"e2u16-q48", lesson:"e2u16-l8", level:3, q:"A politician says: “Our VAT is unfair to the poor, so it should be abolished.” Another says: “It is fair, because the rich pay more VAT in money.” Which statement is most accurate?", options:[
      {t:"The first is right: all indirect taxes are always unfair", why:"Whether a tax system is fair depends on all of it, including exemptions and what the revenue pays for."},
      {t:"The second is right: paying more money means a tax is progressive", why:"To see if a tax is progressive or regressive, look at shares of income, not at amounts of money."},
      {t:"Against yearly income, a VAT is often regressive. But exemptions, a lifetime view and what the money pays for also matter to fairness", ok:true, why:"This statement compares the tax with people’s income and names the main points of the debate."},
@@ -2076,7 +2076,7 @@ ICA.addUnit({
      {t:"Debt changed between morning and evening", why:"Yearly debt ratios don’t move by 13 points in a day."},
      {t:"They use different definitions, such as net versus gross debt, or central versus general government", ok:true, why:"Always check which kind of debt and which level of government a figure covers."},
      {t:"One report uses euros and the other uses US dollars, which have a different value from one day to the next", why:"A ratio to GDP has no currency, so it doesn’t matter which one the report uses."}]},
-   {id:"e2u16-q54", lesson:"e2u16-l9", level:3, q:"Country A owes most of its debt to domestic pension funds in its own currency. Country B owes most of its debt to foreign investors in US dollars. Both have the same debt-to-GDP ratio. Which statement fits this lesson?", options:[
+   {id:"e2u16-q54", lesson:"e2u16-l9", level:3, q:"Country A owes most of its debt to domestic pension funds in its own currency. Country B owes most of its debt to foreign investors in US dollars. Both have the same debt-to-GDP ratio. Which statement is most accurate?", options:[
      {t:"They face exactly the same risks, because the ratio is the same", why:"The ratio is only part of the picture. It also matters who holds the debt and in which currency."},
      {t:"Country B’s debt is likely harder to manage, because it becomes heavier if its currency falls against the dollar", ok:true, why:"When the local currency loses value, debt in a foreign currency gets bigger in local terms."},
      {t:"Country A’s debt is riskier, because domestic lenders always demand higher rates", why:"Domestic lenders don’t always ask for higher rates, and the currency risk is mainly Country B’s."},
@@ -2089,9 +2089,9 @@ ICA.addUnit({
      {t:"Never: the ratio can only rise", why:"In many countries, growth and inflation have made the ratio fall."}]},
    {id:"e2u16-q56", lesson:"e2u16-l10", level:2, q:"Debt is 70% of GDP, the interest rate is 3%, nominal growth is 3%, and there is a primary deficit of 2% of GDP. About what is next year’s ratio?", options:[
      {t:"68%", why:"You subtracted the deficit, but a primary deficit raises the ratio."},
-     {t:"72%", ok:true, why:"r is equal to g, so the ratio would stay at 70. The primary deficit adds 2 points."},
-     {t:"70%", why:"r is equal to g, but the ratio would only stay at 70 if the primary balance were zero."},
-     {t:"76%", why:"You added r and g as well, but they’re equal, so they cancel each other out."}]},
+     {t:"72%", ok:true, why:"The interest rate equals growth, so the ratio would stay at 70. The primary deficit adds 2 points."},
+     {t:"70%", why:"The interest rate equals growth, but the ratio would only stay at 70 if the primary balance were zero."},
+     {t:"76%", why:"You added the interest rate and growth as well, but they’re equal, so they cancel each other out."}]},
    {id:"e2u16-q57", lesson:"e2u16-l10", level:2, q:"What did Herndon, Ash and Pollin (2013) find when they re-examined Reinhart and Rogoff’s 2010 debt study?", options:[
      {t:"That the 90% threshold was exactly right", why:"Herndon, Ash and Pollin found problems that weakened the result."},
      {t:"That high debt always causes faster growth", why:"They didn’t claim this. They found that average growth above 90% debt was 2.2%, not −0.1%."},
@@ -2102,7 +2102,7 @@ ICA.addUnit({
      {t:"Because high debt can slow growth, and slow growth can also raise debt", ok:true, why:"High debt and slow growth appear together, but the correlation can’t tell us which one causes the other."},
      {t:"Because only one country has ever had high debt", why:"Many countries have had high debt at different times."},
      {t:"Because government debt is always measured in a foreign currency such as dollars", why:"A debt ratio compares debt with GDP in the same currency."}]},
-   {id:"e2u16-q59", lesson:"e2u16-l10", level:3, q:"Country X has debt of 60% of GDP, mostly in US dollars and held by foreign investors, and a weak record of collecting taxes. Country Y has debt of 150% of GDP, mostly in its own currency and held by domestic pension funds. Which conclusion fits the lesson best?", options:[
+   {id:"e2u16-q59", lesson:"e2u16-l10", level:3, q:"Country X has debt of 60% of GDP, mostly in US dollars and held by foreign investors, and a weak record of collecting taxes. Country Y has debt of 150% of GDP, mostly in its own currency and held by domestic pension funds. Which conclusion fits best?", options:[
      {t:"X is safer, because its ratio is lower", why:"The ratio alone doesn’t decide how risky the debt is. X has debt in a foreign currency, lenders who can leave easily and a weak tax base."},
      {t:"Y is safer, because high debt never causes problems", why:"High debt can cause problems. Y’s currency and lenders only reduce some of the risks."},
      {t:"Both face exactly the same risk", why:"X and Y have different currencies, lenders and tax bases, so their risks are different too."},
@@ -2133,9 +2133,9 @@ ICA.addUnit({
      {t:"About 8.3 trillion dollars", why:"This number is ten times too large."},
      {t:"About 830 billion dollars", ok:true, why:"When the law was passed in February 2009, the estimate was 787 billion. The CBO later put the total at about 830 billion."},
      {t:"About 4 trillion dollars", why:"4 trillion was the size of China’s 2008 package, but in yuan, not in dollars."}]},
-   {id:"e2u16-q65", lesson:"e2u16-l11", level:3, q:"After a crisis, Country Z cuts spending sharply during a deep recession, with interest rates near zero. GDP falls more than forecast, and the debt ratio rises. Which explanation fits the evidence in this lesson?", options:[
+   {id:"e2u16-q65", lesson:"e2u16-l11", level:3, q:"After a crisis, Country Z cuts spending sharply during a deep recession, with interest rates near zero. GDP falls more than forecast, and the debt ratio rises. Which explanation fits the evidence?", options:[
      {t:"The cuts were too small to matter", why:"The cuts were sharp. They did harm because they reduced demand during a slump."},
-     {t:"The multiplier was larger than assumed in a deep slump, so cuts reduced GDP a lot, and the ratio rose because GDP fell", ok:true, why:"This explanation matches Blanchard and Leigh’s findings and the arithmetic of the debt ratio."},
+     {t:"The multiplier was larger than assumed in a deep slump, so cuts reduced GDP a lot, and the ratio rose because GDP fell", ok:true, why:"This explanation matches the findings of the IMF economists Blanchard and Leigh, and the arithmetic of the debt ratio."},
      {t:"Austerity always raises GDP, so the forecast must have been wrong for other reasons", why:"The evidence doesn’t show that austerity always raises GDP. In deep slumps, it often reduces it."},
      {t:"Debt ratios can’t rise when spending is cut", why:"The ratio can rise if GDP falls faster than the debt."}]},
    {id:"e2u16-q66", lesson:"e2u16-l11", level:3, q:"A columnist writes: “The deficit doubled in the recession, which proves the government lost control of spending.” What is the best reply?", options:[

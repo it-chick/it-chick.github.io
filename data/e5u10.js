@@ -454,7 +454,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    M("e5u10-l4-x1","Tomás wrote a report on the new bus route. Which sentence follows it best?",1,[
+    M("e5u10-l4-x1","“Tomás wrote a report on the new bus route.” Which sentence follows this one best?",1,[
       ["*A group of residents who live near the old station read it.*","This sentence is grammatical, but it starts with the long new phrase and leaves the known *it* for the end."],
       ["*It was read by a group of residents who live near the old station.*","The sentence starts with *it*, which we already know, and the long new information comes last."],
       ["*Read by a group of residents who live near the old station it was.*","This word order is not natural in standard prose."],
@@ -967,7 +967,7 @@ ICA.addUnit({
      ["Question order, as in *where did I live*","*Where did I live* has the word order of a direct question."],
      ["Order with a question mark at the end","A reported question doesn’t end with a question mark."],
      ["Any order","Only one word order is standard in a reported question."]]),
-   Q("e5u10-q21","e5u10-l3",1,"Which verb needs a person directly after it in *She ___ me that she was late*?",3,[
+   Q("e5u10-q21","e5u10-l3",1,"Which verb fits in *She ___ me that she was late*?",3,[
      ["*said*","*Say* can’t take a person directly after it."],
      ["*explained*","*Explain* needs *to* before the person."],
      ["*suggested*","*Suggest* can’t take a person directly before a *that*-clause."],

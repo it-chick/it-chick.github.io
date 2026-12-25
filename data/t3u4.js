@@ -153,7 +153,7 @@ ICA.addUnit({
       {t:"The bars should be sorted alphabetically by region", why:"In any order, the top parts still start at different heights, so they’re still hard to compare."},
       {t:"The 2025 parts are drawn with the wrong lengths", why:"The lengths are right. They’re hard to compare because they don’t start from the same line."}
     ]},
-    {id:"t3u4-l1-x11", after:3, type:"number", q:"In `bars.py`, a cake with `sold` equal to 37 gets how many `#` signs? (The code uses `\"#\" * (sold[cake] // 2)`.)", answer:18, tol:0, unit:"signs", why:"`37 // 2` divides 37 by 2 and drops the remainder: 18.5 becomes **18**. Each `#` stands for 2 cakes, so a bar of 18 signs means 36 or 37 cakes.", wrongs:[
+    {id:"t3u4-l1-x11", after:3, type:"number", q:"A Python program draws a text bar for each cake with `\"#\" * (sold[cake] // 2)`. How many `#` signs does a cake with 37 sold get?", answer:18, tol:0, unit:"signs", why:"`37 // 2` divides 37 by 2 and drops the remainder: 18.5 becomes **18**. Each `#` stands for 2 cakes, so a bar of 18 signs means 36 or 37 cakes.", wrongs:[
       {v:18.5, tol:0, why:"You worked out `37 / 2`. The `//` sign drops the part after the decimal point, so the answer is a whole number."},
       {v:37, tol:0, why:"You’d get this bar without `// 2`. The code halves the number first, so each sign stands for 2 cakes."},
       {v:19, tol:0, why:"`//` doesn’t round to the nearest whole number. It always drops the remainder, so 18.5 becomes 18."}
@@ -251,7 +251,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l1-x3", after:1, type:"number", q:"In the 30-seat council, Party A has 14 seats. How many degrees of the circle should its slice take?", answer:168, tol:0.5, unit:"degrees", why:"To get the angle, take the party’s share of 360°: 14 ÷ 30 = 0.4667, and 0.4667 × 360° = **168°**. That’s just under half the circle (180°).", wrongs:[
+    {id:"t3u4-l1-x3", after:1, type:"number", q:"A council has 30 seats, and Party A has 14 of them. In a pie chart of the seats, how many degrees should Party A’s slice take?", answer:168, tol:0.5, unit:"degrees", why:"To get the angle, take the party’s share of 360°: 14 ÷ 30 = 0.4667, and 0.4667 × 360° = **168°**. That’s just under half the circle (180°).", wrongs:[
       {v:46.7, tol:0.2, why:"46.7 is A’s share as a percentage (14 ÷ 30 × 100). Multiply the share by 360° instead of 100."},
       {v:140, tol:0.5, why:"You gave each seat 10°. With 30 seats, each seat gets 360 ÷ 30 = 12°, so 14 seats get 168°."},
       {v:0.4667, tol:0.01, why:"0.4667 is the share as a fraction. Multiply it by 360° to get the angle."}
@@ -263,7 +263,7 @@ ICA.addUnit({
     ]},
     {id:"t3u4-l1-x4", after:3, type:"sort", q:"For each dataset, would a pie chart work well, or would bars be better?", buckets:["A pie works well","Use bars instead"], items:[
       {t:"A club vote: 75% yes, 25% no", b:0, why:"The vote has only two parts, and they make one whole. Readers see three quarters at a glance."},
-      {t:"Seats of three parties, where two together hold a majority", b:0, why:"Wilke himself gives this example for a pie, because it’s easy to see that “these slices make more than half”."},
+      {t:"Seats of three parties, where two together hold a majority", b:0, why:"Claus Wilke, who wrote a book on data visualization, gives this example for a pie, because it’s easy to see that “these slices make more than half”."},
       {t:"Market shares of 11 phone brands", b:1, why:"It’s hard to compare 11 slices by angle. Sorted bars show the ranking clearly."},
       {t:"Five departments’ budget shares this year and last year", b:1, why:"It’s hard to compare two pies slice by slice. Side-by-side or stacked bars on a shared axis work better."},
       {t:"Five nearly equal shares: 21%, 20%, 20%, 20%, 19%", b:1, why:"When angles are nearly equal, it’s almost impossible to rank them. Bars (or a plain table) show the small differences."},
@@ -377,7 +377,7 @@ ICA.addUnit({
       {v:4, tol:0, why:"You left out 20. Each bin includes its own start, so 20 is in “20 to under 30”."},
       {v:3, tol:0, why:"Count again: 20, 21, 22, 25 and 29 are all at least 20 and under 30."}
     ]},
-    {id:"t3u4-l7-x2", after:3, type:"mcq", q:"In `bins.py`, `start` is 10 and `width` is 5. Which waiting time does `start <= w < start + width` count?", options:[
+    {id:"t3u4-l7-x2", after:3, type:"mcq", q:"A Python histogram program counts a waiting time `w` in a bin if `start <= w < start + width`. With `start` 10 and `width` 5, which time does it count?", options:[
       {t:"10", ok:true, why:"10 is at least 10 and less than 15, so it counts. Each bin includes its start."},
       {t:"15", why:"15 isn’t less than 15, so it doesn’t count here. It belongs to the next bin, which starts at 15."},
       {t:"9", why:"9 is less than the start, 10, so it belongs to the bin that starts at 5."},
@@ -492,7 +492,7 @@ ICA.addUnit({
       {t:"Sales of five cake types", why:"Cake types are categories without an order. Use bars, sorted by value."},
       {t:"The share of each answer to a single-choice question", why:"The answers are parts of one whole, and they have no order. Use bars, or a pie if there are only a few answers."}
     ]},
-    {id:"t3u4-l8-x2", after:2, type:"number", q:"In `panels.py`, how many `#` signs does `\"#\" * round(v / top * 20)` print for `v = 6.0` and `top = 8`?", answer:15, tol:0, unit:"signs", why:"6.0 ÷ 8 = 0.75, and 0.75 × 20 = **15**. The value is three quarters of the top value, so its bar is three quarters of 20 signs.", wrongs:[
+    {id:"t3u4-l8-x2", after:2, type:"number", q:"A Python program draws each bar of a chart with `\"#\" * round(v / top * 20)`. How many `#` signs does it print for `v = 6.0` and `top = 8`?", answer:15, tol:0, unit:"signs", why:"6.0 ÷ 8 = 0.75, and 0.75 × 20 = **15**. The value is three quarters of the top value, so its bar is three quarters of 20 signs.", wrongs:[
       {v:20, tol:0, why:"Only a value equal to `top` gets 20 signs. 6.0 is less than 8, so its bar is shorter."},
       {v:6, tol:0, why:"6 is the value itself. The code first divides it by `top` and multiplies by 20."},
       {v:0.75, tol:0, why:"0.75 is 6.0 ÷ 8. Multiply it by 20 to get the number of signs."}
@@ -514,7 +514,7 @@ ICA.addUnit({
       ". Chart 3: ", {t:"a histogram of loan lengths with 7-day bins, also checked with 3-day bins", flag:false, why:"Lucía tries more than one bin width, and that’s good practice."},
       "."
     ]},
-    {id:"t3u4-l1-x7", after:3, type:"order", q:"Put the question-first workflow in order.", items:[
+    {id:"t3u4-l1-x7", after:3, type:"order", q:"Put these steps for choosing and making a chart in a sensible order.", items:[
       {t:"Write the question as a sentence", why:"You can only make the other choices when you know what the chart must answer."},
       {t:"List the variables and their kinds", why:"When you know if your variables are quantitative, categorical or ordered, you know which encodings make sense."},
       {t:"Name the chart family (amounts, parts of a whole, distribution, relationship, change)", why:"Once you know the family, you only have a few chart types to choose from."},
@@ -962,7 +962,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l3-x3", after:0, type:"number", q:"Use the figures of about 8% of men and 0.5% of women. Roughly how many people in a group of 1,000 men and 1,000 women would have some color-vision deficiency?", answer:85, tol:1, unit:"people", why:"8% of 1,000 men is 80, and 0.5% of 1,000 women is 5. Together that’s **85** people, about 4% of the 2,000.", wrongs:[
+    {id:"t3u4-l3-x3", after:0, type:"number", q:"About 8% of men and 0.5% of women have a color-vision deficiency. Roughly how many people in a group of 1,000 men and 1,000 women would have one?", answer:85, tol:1, unit:"people", why:"8% of 1,000 men is 80, and 0.5% of 1,000 women is 5. Together that’s **85** people, about 4% of the 2,000.", wrongs:[
       {v:80, tol:0, why:"You counted only the men. Add 0.5% of the 1,000 women, which is 5 more people."},
       {v:170, tol:1, why:"You used 8.5% for all 2,000 people. The two percentages belong to two different groups of 1,000."},
       {v:160, tol:0, why:"You used the men’s 8% for everyone. The rate for women is much lower, 0.5%."}
@@ -1218,7 +1218,7 @@ ICA.addUnit({
       {t:"An apology for the uncertainty", why:"Uncertainty is normal, so nobody needs to apologize for it. Explain what the bars show."}
     ]},
     {id:"t3u4-l4-x5", after:3, type:"mcq", q:"Kaito compares two independent groups. Their 95% confidence intervals overlap slightly. He writes “no difference between the groups”. What’s the best response?", options:[
-      {t:"Overlap doesn’t settle it; check the difference’s interval", ok:true, why:"Kaito should work out a range for the difference and see if it includes 0. As Your turn 2 showed, two intervals can overlap while the range for the difference excludes 0. Wilke advises against overlap rules."},
+      {t:"Overlap doesn’t settle it; check the difference’s interval", ok:true, why:"Kaito should work out a range for the difference and see if it includes 0. Two intervals can overlap while the range for the difference excludes 0. Data visualization expert Claus Wilke advises against overlap rules."},
       {t:"He’s right: overlapping intervals always mean no difference", why:"Not always. Two intervals can overlap even when the difference is clear."},
       {t:"He should switch to SD bars, which overlap less", why:"SD bars are longer, not shorter, and they answer a different question."},
       {t:"He should remove the error bars so the difference is clearer", why:"Without the error bars, readers can’t see the uncertainty, so the chart would be less honest."}
@@ -1462,7 +1462,7 @@ ICA.addUnit({
       " ", {t:"The bars are purple and the background is cream.", flag:true, why:"Colors don’t help readers understand the data unless the colors mean something."},
       " ", {t:"See the chart for the other numbers.", flag:true, why:"The person who uses the alt text can’t see the chart. Point to a data table instead: “Full figures are in the table below.”"}
     ]},
-    {id:"t3u4-l5-x7", after:2, type:"mcq", q:"Dmitri is putting a small table of exact values under his chart. Which layout follows Wilke’s table rules?", options:[
+    {id:"t3u4-l5-x7", after:2, type:"mcq", q:"Dmitri is putting a small table of exact values under his chart. Which layout follows the table rules of data visualization expert Claus Wilke?", options:[
       {t:"No vertical lines, numbers right-aligned, caption above", ok:true, why:"Wilke wants few lines and aligned numbers. The numbers should also have the same decimal places, and text goes on the left. Table captions go above, and figure captions go below."},
       {t:"A grid of lines around every cell, with everything centered", why:"Lines around every cell make a table look crowded, and centered numbers are hard to compare digit by digit."},
       {t:"Numbers left-aligned so they line up with the text", why:"If numbers are right-aligned and have the same number of decimals, tens stand under tens and ones under ones."},
@@ -1885,7 +1885,7 @@ ICA.addUnit({
      {t:"Rescale the percentages so they add up to 100%, then use the pie", why:"This would change the meaning. Each figure is the share of people who use a tool, not a share of all checks."},
      {t:"Use a 3D pie so the slices fit", why:"3D distorts the slices, and the data still aren’t parts of one whole."}
    ]},
-   {id:"t3u4-q06", lesson:"t3u4-l6", level:2, q:"In which situation does Wilke argue that a pie chart is the best choice?", options:[
+   {id:"t3u4-q06", lesson:"t3u4-l6", level:2, q:"In which situation does data visualization expert Claus Wilke argue that a pie chart is the best choice?", options:[
      {t:"Showing that two smaller parties together hold over half the seats", ok:true, why:"In a pie, readers can see simple fractions such as “more than half” at a glance."},
      {t:"Comparing the market shares of 15 companies", why:"15 slices are too many for a pie. Side-by-side bars work better when there are many parts."},
      {t:"Showing how each party’s share of seats changed every year for 20 years", why:"Stacked bars work better for many sets of shares or for changes over time."},
@@ -2070,7 +2070,7 @@ ICA.addUnit({
      {t:"A rainbow palette", why:"A rainbow has uneven lightness and no clear middle."},
      {t:"A single color for every area", why:"If every area had the same color, readers couldn’t see the data at all."}
    ]},
-   {id:"t3u4-q19", lesson:"t3u4-l3", level:2, q:"Why does Wilke recommend against rainbow color scales for values?", options:[
+   {id:"t3u4-q19", lesson:"t3u4-l3", level:2, q:"Why does data visualization expert Claus Wilke recommend against rainbow color scales for values?", options:[
      {t:"Their lightness changes unevenly, creating false boundaries", ok:true, why:"The uneven lightness also hides real changes. In a good sequential scale, the lightness changes steadily, so differences in color match differences in value."},
      {t:"They use too few colors", why:"Rainbow scales use many colors. The problem is how the lightness changes from one to the next."},
      {t:"They can’t be printed", why:"You can print them, but in grayscale they make no sense."},
@@ -2101,7 +2101,7 @@ ICA.addUnit({
      {t:"A pie chart with 12 slices", why:"The rainfall of different towns isn’t part of one whole, and 12 slices are too many."}
    ]},
    /* ---- Lesson 8 · Color everyone can see ---- */
-   {id:"t3u4-q18", lesson:"t3u4-l10", level:1, q:"About what share of people have some form of color-vision deficiency, according to Wilke and UK government guidance?", options:[
+   {id:"t3u4-q18", lesson:"t3u4-l10", level:1, q:"About what share of people have some form of color-vision deficiency, according to data expert Claus Wilke and UK government guidance?", options:[
      {t:"About 8% of men and 0.5% of women", ok:true, why:"Both sources give these figures. They come mainly from people of Northern European ancestry (most other populations have lower rates). Red–green types are the most common."},
      {t:"About 50% of everyone", why:"50% is far too high."},
      {t:"About 0.01% of people", why:"This is far too low. Several percent of men have a color-vision deficiency."},
@@ -2125,7 +2125,7 @@ ICA.addUnit({
      {t:"Contrast doesn’t apply to lines", why:"The contrast rule for graphics covers lines, if readers need them to understand the chart."},
      {t:"Thin lines need less contrast than thick ones, so they pass anyway", why:"Thin lines look fainter, so they need at least as much contrast as thick ones."}
    ]},
-   {id:"t3u4-q23", lesson:"t3u4-l10", level:2, q:"Software listed the legend for four lines alphabetically, but the lines run top to bottom in a different order. What does Wilke recommend?", options:[
+   {id:"t3u4-q23", lesson:"t3u4-l10", level:2, q:"Software listed the legend for four lines alphabetically, but the lines run top to bottom in a different order. What does chart expert Claus Wilke recommend?", options:[
      {t:"Reorder the legend to match the lines, or use direct labels", ok:true, why:"If the legend has the same order as the lines, or if there’s no legend at all, it’s easier to match colors and names."},
      {t:"Keep alphabetical order, because it is the standard for legends", why:"Software uses alphabetical order by default, but readers see the lines in another order."},
      {t:"Add more colors to the legend", why:"More colors don’t help readers match the names to the lines."},
@@ -2181,7 +2181,7 @@ ICA.addUnit({
      {t:"0.15 hours", why:"You divided by n (16). Divide by √n (4) instead."},
      {t:"9.6 hours", why:"You multiplied by √n, but you need to divide by it."}
    ]},
-   {id:"t3u4-q29", lesson:"t3u4-l11", level:1, q:"According to Wilke, what must you always do when a chart has error bars?", options:[
+   {id:"t3u4-q29", lesson:"t3u4-l11", level:1, q:"According to data visualization expert Claus Wilke, what must you always do when a chart has error bars?", options:[
      {t:"Say what they show", ok:true, why:"For example, they may show 95% confidence intervals or ± 1 SD. For the same data, the bars look very different depending on what they show."},
      {t:"Make them the same color as the bars", why:"You can choose the color, but you always have to say what the error bars show."},
      {t:"Add caps to the ends", why:"Wilke says that caps are a matter of taste."},
@@ -2224,7 +2224,7 @@ ICA.addUnit({
      {t:"“Figure 2”", why:"“Figure 2” tells readers nothing. A statement that the data support is better."},
      {t:"“This chart shows attendance”", why:"Wilke advises against titles like “This figure shows…”."}
    ]},
-   {id:"t3u4-q40", lesson:"t3u4-l5", level:2, q:"How many annotations does this unit suggest for a typical chart?", options:[
+   {id:"t3u4-q40", lesson:"t3u4-l5", level:2, q:"How many annotations are about right for a typical chart?", options:[
      {t:"One to three, each next to what it explains", ok:true, why:"A few notes in the right places guide the eye. If there are many, readers don’t know where to look."},
      {t:"One for every data point", why:"With a note at every point, the chart gets crowded, and readers can’t find the main message."},
      {t:"None: annotations are biased", why:"Accurate annotations help readers, and they’re part of honest communication."},
@@ -2261,7 +2261,7 @@ ICA.addUnit({
      {t:"Titles inside images break the chart’s colors", why:"The guidance doesn’t suggest this because of the colors."},
      {t:"It makes the image file smaller and faster to load", why:"The guidance gives another reason, not the size of the file."}
    ]},
-   {id:"t3u4-q37", lesson:"t3u4-l12", level:1, q:"According to Wilke’s table rules, how should a column of numbers be aligned?", options:[
+   {id:"t3u4-q37", lesson:"t3u4-l12", level:1, q:"According to the table rules of data visualization expert Claus Wilke, how should a column of numbers be aligned?", options:[
      {t:"Right-aligned, with the same number of decimal places", ok:true, why:"Ones stand under ones and tens under tens, so the numbers are easy to compare."},
      {t:"Centered", why:"When numbers are centered, ones and tens don’t line up."},
      {t:"Left-aligned like text, so every number starts in the same column", why:"Left alignment is good for columns of text, but not for numbers."},

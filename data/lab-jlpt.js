@@ -18,7 +18,7 @@ sections: [
     why: "給料 (pay, salary) is **きゅうりょう**: 給 has a long vowel (きゅう) and so does 料 (りょう). 「きゅりょう」 and 「きゅうりょ」 each drop one of the long vowels, and 「きょうりょう」 changes きゅう to きょう. Long vowels are a favorite trap in this question type."},
    {id: "n3a-v02", q: "祖父は入院していたが、昨日やっと__退院__した。",
     options: ["たいにん", "たいいん", "だいいん", "たいえん"], ok: 1,
-    why: "退院 (leaving hospital) is **たいいん**, the opposite of 入院 (にゅういん) earlier in the sentence. 退 is たい, not voiced だい, and 院 is いん, as in 病院 (びょういん). 「たいにん」 and 「たいえん」 are not readings of 退院: 院 is いん."},
+    why: "退院 (leaving the hospital) is **たいいん**, the opposite of 入院 (にゅういん) earlier in the sentence. 退 is たい, not voiced だい, and 院 is いん, as in 病院 (びょういん). 「たいにん」 and 「たいえん」 are not readings of 退院: 院 is いん."},
    {id: "n3a-v03", q: "夕方、駅まで母を__迎え__に行った。",
     options: ["こたえ", "ささえ", "そなえ", "むかえ"], ok: 3,
     why: "迎える (to meet, pick someone up) gives 迎え, read **むかえ**: 「むかえに行く」 = to go and pick someone up. 「こたえ」 is 答え (answer), 「ささえ」 is 支え (support) and 「そなえ」 is 備え (preparation): all real words ending in え, but none is written 迎え."},
@@ -34,7 +34,7 @@ sections: [
     why: "けいけん (experience) is **経験**: 経 (けい, pass through) + 験 (けん, test). 験 (with 馬, horse) and 険 (with 阝, as in 危険) look alike and are both けん, and 計 is also けい (as in 時計), so the other three mix up those look-alikes and sound-alikes."},
    {id: "n3a-v06", q: "弟は毎晩、__ねっしん__にピアノをひいている。",
     options: ["熱信", "熱身", "熱真", "熱心"], ok: 3,
-    why: "ねっしん (eager, keen) is **熱心**: 熱 (heat) + 心 (heart), a hot heart. 信, 身 and 真 can all be read しん, so they are tempting, but 「熱信」, 「熱身」 and 「熱真」 are not words."},
+    why: "ねっしん (eager, enthusiastic) is **熱心**: 熱 (heat) + 心 (heart), a hot heart. 信, 身 and 真 can all be read しん, so they are tempting, but 「熱信」, 「熱身」 and 「熱真」 are not words."},
    {id: "n3a-v07", q: "かさを電車の中に__わすれて__しまった。",
     options: ["忘れて", "忙れて", "亡れて", "望れて"], ok: 0,
     why: "わすれる (to forget, leave behind) is **忘れる**: 亡 on top of 心. 忙 (いそがしい, busy) has the same two parts side by side, so it is the look-alike trap. 亡 alone (な・い) and 望 (のぞ・む) contain 亡 too, but none of them is read わすれる."}
@@ -44,16 +44,16 @@ sections: [
   items: [
    {id: "n3a-v08", q: "最近あまり寝ていないので、一日中頭が（　　）している。",
     options: ["すっきり", "ぼんやり", "にっこり", "そっくり"], ok: 1,
-    why: "**ぼんやり** is hazy, foggy: 「頭がぼんやりする」 is how a short night feels. 「すっきり」 is the opposite (clear, refreshed). 「にっこり」 is a smile and 「そっくり」 means looking exactly alike: neither describes a head after too little sleep."},
+    why: "**ぼんやり** is hazy, foggy: 「頭がぼんやりする」 is how you feel after too little sleep. 「すっきり」 is the opposite (clear, refreshed). 「にっこり」 is a smile and 「そっくり」 means looking exactly alike: neither describes a head after too little sleep."},
    {id: "n3a-v09", q: "この電車は次の駅で、特急の（　　）を待ちます。",
     options: ["通勤", "通信", "通過", "通行"], ok: 2,
     why: "**通過** is passing through without stopping: a local train waits for the express to pass (「特急の通過を待つ」). 「通勤」 is commuting, 「通信」 is communication and 「通行」 is people or cars going along a road (as in 通行止め): all 通 words, but only 通過 fits a train passing a station."},
    {id: "n3a-v10", q: "旅行の（　　）が決まったら、早めに教えてね。",
     options: ["スケジュール", "スタイル", "サービス", "スイッチ"], ok: 0,
-    why: "A trip’s plan of days and times is its **スケジュール** (schedule), something you decide and tell people. 「スタイル」 is a style or figure, 「サービス」 is service (or something free from a store) and 「スイッチ」 is a switch: none of them is “decided” for a trip."},
+    why: "A trip’s plan of days and times is its **スケジュール** (schedule), something you decide and tell people. 「スタイル」 is a style or figure, 「サービス」 is service (or something free from a shop) and 「スイッチ」 is a switch: none of them is “decided” for a trip."},
    {id: "n3a-v11", q: "部屋がむしあつかったので、窓を開けて空気を（　　）。",
     options: ["取りかえた", "取り出した", "出し入れした", "入れかえた"], ok: 3,
-    why: "「空気を**入れかえる**」 is the set phrase for airing a room: letting fresh air in for the old. 「取りかえる」 is exchanging an object (a broken cup for a new one), 「取り出す」 is taking something out of a bag or box, and 「出し入れする」 is putting things in and out of storage."},
+    why: "「空気を**入れかえる**」 is the set phrase for airing a room: letting fresh air in and old air out. 「取りかえる」 is exchanging an object (a broken cup for a new one), 「取り出す」 is taking something out of a bag or box, and 「出し入れする」 is putting things in and out of storage."},
    {id: "n3a-v12", q: "駅の前の新しい建物は、来年の春に（　　）する予定だ。",
     options: ["完全", "成長", "完成", "生産"], ok: 2,
     why: "A building that is finished is **完成**する (completed). 「完全」 (perfect, complete) is a な-adjective and does not take する. 「成長する」 is for people, plants or companies growing, and 「生産する」 is producing goods in a factory."},
@@ -66,7 +66,7 @@ sections: [
   items: [
    {id: "n3a-v14", q: "このかばんは__じょうぶだ__。",
     options: ["かるい", "やすい", "つかいやすい", "こわれにくい"], ok: 3,
-    why: "じょうぶ (丈夫) of a thing means strong, hard-wearing: it **does not break easily** (こわれにくい). A bag can also be light (「かるい」), cheap (「やすい」) or easy to use (「つかいやすい」), but those are different qualities."},
+    why: "じょうぶ (丈夫) of a thing means strong and durable: it **does not break easily** (こわれにくい). A bag can also be light (「かるい」), cheap (「やすい」) or easy to use (「つかいやすい」), but those are different qualities."},
    {id: "n3a-v15", q: "会議は__突然__始まった。",
     options: ["急に", "静かに", "予定どおりに", "おくれて"], ok: 0,
     why: "突然 (とつぜん) is suddenly, without warning: **急に**. 「静かに」 (quietly) describes the sound, not the timing. 「予定どおりに」 (as planned) is almost the opposite of 突然, and 「おくれて」 means it started late."},
@@ -97,7 +97,7 @@ sections: [
     why: "わかる (be able to understand) is not something you do on purpose, so the goal takes **ように**, not ために: 「わかるように」 = so that I can understand. ために needs a verb you control (「ニュースを聞くために」). 「わかるほど」 (to the point of understanding) and 「わかるまま」 do not give a reason for listening."},
    {id: "n3a-g02", q: "家を出た（　　）、急に雨が降ってきた。",
     options: ["とたん", "うちに", "あいだ", "たびに"], ok: 0,
-    why: "～た**とたん** is “the moment I…”, for something unexpected that happens right after: 「家を出たとたん、雨が降ってきた」. うちに and あいだ need a state that lasts (「家にいるうちに」), not a one-off past action, and たびに (every time) takes the dictionary form: 「家を出るたびに」."},
+    why: "～た**とたん** is “the moment I…”, for something unexpected that happens right after: 「家を出たとたん、雨が降ってきた」. うちに and あいだ need a state that lasts (「家にいるうちに」), not a one-time past action, and たびに (every time) takes the dictionary form: 「家を出るたびに」."},
    {id: "n3a-g03", q: "くつを（　　）まま、部屋に入らないでください。",
     options: ["はいて", "はく", "はき", "はいた"], ok: 3,
     why: "～**たまま** is “with something left as it is”: 「くつをはいたまま」 = with your shoes still on. まま takes the た-form here (or ない-form, or a noun + の); 「はいてまま」, 「はくまま」 and 「はきまま」 are not possible."},
@@ -157,7 +157,7 @@ sections: [
   items: [
    {id: "n3a-r02", q: "この人が、大事なことをノートに書くようになったのは、なぜか。",
     options: ["スマホに入力するのは、時間がかかるから", "スマホを使うのを、やめたかったから", "スマホに入力したことを、忘れることが多かったから", "紙のノートのほうが、調べものに便利だから"], ok: 2,
-    why: "The reason is given with から: 「入力したことをすぐに忘れてしまうことが多かったからだ」 (answer 3). Typing is called fast (「速くて便利」), so 1 is the reverse. The writer says 「やめたわけではない」 (I haven’t stopped using it), so 2 is wrong, and the phone, not the notebook, is used for looking things up (4)."}
+    why: "The reason is given with から: 「入力したことをすぐに忘れてしまうことが多かったからだ」 (answer 3). Typing is called fast (「速くて便利」), so 1 says the opposite. The writer says 「やめたわけではない」 (I haven’t stopped using it), so 2 is wrong, and the phone, not the notebook, is used for looking things up (4)."}
   ]},
  {instr: "問題５　つぎの文章を読んで、質問に答えなさい。答えは、１・２・３・４から最もよいものを一つえらびなさい。",
   en: "Mid-length text. Read the text and answer the questions.",
@@ -165,7 +165,7 @@ sections: [
   items: [
    {id: "n3a-r03", q: "①__くやしかった__とあるが、なぜか。",
     options: ["外国人の家族に、日本語で話しかけられたから", "外国人の家族を、駅まであんないできなかったから", "外国人の家族が、お礼を言ってくれなかったから", "思っていたほど、外国人の家族を助けられなかったから"], ok: 3,
-    why: "The writer felt they 「もっときちんと手伝えたはずだ」 (should have been able to help better), because even simple English didn’t come out: answer 4. The family did say ありがとう (so 3 is wrong), and the writer did guide them (2 is wrong). Being spoken to in Japanese (1) is not what hurt."},
+    why: "The writer felt they 「もっときちんと手伝えたはずだ」 (should have been able to help better), because even simple English didn’t come out: answer 4. The family did say ありがとう (so 3 is wrong), and the writer did guide them (2 is wrong). Being spoken to in Japanese (1) is not what upset the writer."},
    {id: "n3a-r04", q: "ボランティアを始めてから、この人がするようになったことは何か。",
     options: ["教える前に、文法を本で調べておく。", "毎日、英語で説明する勉強をする。", "「あげる」と「くれる」の違いを、学生に質問する。", "教室で、いろいろな国の料理を作る。"], ok: 0,
     why: "After failing to explain あげる and くれる, the writer says 「教える前に文法の本で調べてから、教室に行くようにしている」: answer 1. English practice (2) is never mentioned. It was a learner who asked about あげる/くれる (3), and the writer hears about other countries’ food but doesn’t cook it (4)."},
@@ -182,7 +182,7 @@ sections: [
     why: "The reason is in the second paragraph: 「画面ばかり見ていて、目の前の景色をきちんと見ていないような気がするからだ」: answer 4. The writer says 「写真をとるのはきらいではない」, so 1 is wrong. The friend’s many photos (2) are not given as the reason, and the screen size (3) is never mentioned."},
    {id: "n3a-r07", q: "この人が最も言いたいことは何か。",
     options: ["旅行では、写真をできるだけたくさんとっておいたほうがいい。", "写真があれば、旅行のことを忘れてしまっても困らない。", "写真をとる前に、まず自分でその場所を感じることが大切だ。", "写真をとる人は、旅行のことをほとんど覚えていない。"], ok: 2,
-    why: "The writer’s point comes at the end: 「まず自分の目と耳で、その場所を感じたい。写真をとるのは、そのあとでいい」: answer 3. The writer admits photos help you remember, but says they are 「代わりにはならない」 (no substitute), so 1 and 2 go against the point. 4 turns one friend into a rule about everyone."}
+    why: "The writer’s point comes at the end: 「まず自分の目と耳で、その場所を感じたい。写真をとるのは、そのあとでいい」: answer 3. The writer admits photos help you remember, but says they are 「代わりにはならない」 (no substitute), so 1 and 2 go against the point. 4 takes what one friend does and makes it a rule about everyone."}
   ]},
  {instr: "問題７　つぎのページは、市民センターの秋の教室のお知らせである。これを読んで、下の質問に答えなさい。答えは、１・２・３・４から最もよいものを一つえらびなさい。",
   en: "Information search. Read the notice and answer the questions.",
@@ -190,7 +190,7 @@ sections: [
   items: [
    {id: "n3a-r08", q: "石川さんは市内の会社で働いていて、月曜日から金曜日まで、毎日19時まで仕事がある。子どもはいない。石川さんが参加できる教室はどれか。",
     options: ["①はじめてのパン作り", "②親子で作るおやつ", "③夜のヨガ", "④スマホで写真をとろう"], ok: 0,
-    why: "On weekdays 石川さん works until 19:00, so the Wednesday 19:00 yoga (③) and the Friday afternoon photo class (④) are out. ② is on Sunday but is for a primary-school child with a parent, and 石川さん has no children. That leaves the Saturday bread class: **①**."},
+    why: "On weekdays 石川さん works until 19:00, so the Wednesday 19:00 yoga (③) and the Friday afternoon photo class (④) don’t work. ② is on Sunday but is for a primary-school child with a parent, and 石川さん has no children. That leaves the Saturday bread class: **①**."},
    {id: "n3a-r09", q: "石川さんは市内に住んでいない。石川さんがその教室に申し込むと、料金はいくらになるか。",
     options: ["3,000円", "3,500円", "4,000円", "6,500円"], ok: 1,
     why: "Course ① costs 3,000円, and people who don’t live in the city pay 500円 more, even if they work there (「市内で働いている人も同じです」): **3,500円**. 3,000円 forgets the extra charge, 4,000円 is the yoga price, and 6,500円 wrongly doubles the fee for two sessions (the 3,000円 already covers both)."}
@@ -301,7 +301,7 @@ sections: [
     why: "～**わりに** is “for (what you’d expect from)…”: cheap food is expected to be so-so, but it’s very good. 「かわりに」 (to make up for it) needs a minus balanced by a plus, as in 「安いかわりに、量が少ない」; here both facts are good. 「せいで」 blames a cause for something bad, and 「とおり」 means “as”."},
    {id: "n3b-g06", q: "コンビニへ行く（　　）、この手紙を出してきてくれない？",
     options: ["たびに", "ついでに", "うちに", "とおりに"], ok: 1,
-    why: "～**ついでに** is “while you’re at it”: since you’re going to the store anyway, mail this letter too. 「たびに」 (every time) makes a one-off request odd, 「うちに」 needs a lasting state (行っているうちに), and 「とおりに」 (just as) doesn’t fit."},
+    why: "～**ついでに** is “while you’re at it”: since you’re going to the shop anyway, post this letter too. 「たびに」 (every time) makes a one-time request odd, 「うちに」 needs a lasting state (行っているうちに), and 「とおりに」 (just as) doesn’t fit."},
    {id: "n3b-g07", q: "新しい計画（　　）質問がある方は、メールでお送りください。",
     options: ["に関して", "にとって", "として", "によって"], ok: 0,
     why: "～**に関して** (about, concerning) is a more formal について: questions about the new plan. 「にとって」 (for, from the point of view of) needs a judgment such as 大切だ; 「として」 (as) gives a role; 「によって」 (by, depending on) gives a means or a cause."}
@@ -394,7 +394,7 @@ JLAB.mocks.push({
  "id": "n4-a",
  "level": "N4",
  "title": "N4 practice test A",
- "note": "About half the length of the real N4 test, without the listening section. Take it in one sitting with the timer if you can.",
+ "note": "About half the length of the real N4 test, without the listening section. If you can, do the whole test at once, with the timer.",
  "sections": [
   {
    "id": "moji",
@@ -486,7 +486,7 @@ JLAB.mocks.push({
     },
     {
      "instr": "もんだい３　（　　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
-     "en": "Problem 3: What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
+     "en": "Problem 3: What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
      "items": [
       {
        "id": "n4a-v11",
@@ -528,7 +528,7 @@ JLAB.mocks.push({
        "q": "パソコンの （　　）を 入れましたが、動きません。",
        "options": ["スイッチ", "ガソリン", "テキスト", "ハンドル"],
        "ok": 0,
-       "why": "スイッチを 入れる means \"switch on\": \"I switched on the computer, but it doesn't work.\" ガソリン (gasoline) goes in a car, テキスト is a textbook or text, and ハンドル is a steering wheel or handle."
+       "why": "スイッチを 入れる means \"switch on\": \"I switched on the computer, but it doesn't work.\" ガソリン (gas) goes in a car, テキスト is a textbook or text, and ハンドル is a steering wheel or handle."
       }
      ]
     },
@@ -562,7 +562,7 @@ JLAB.mocks.push({
        "q": "__中川さんは 山下さんに かさを 貸しました。__",
        "options": ["中川さんは 山下さんに かさを 借りました。", "山下さんは 中川さんに かさを 貸しました。", "山下さんは 中川さんに かさを 借りました。", "山下さんは 中川さんに かさを あげました。"],
        "ok": 2,
-       "why": "If 中川さん lent (貸しました) the umbrella to 山下さん, then 山下さん borrowed (借りました) it from 中川さん: 山下さんは 中川さんに かさを 借りました. 中川さんは…借りました and 山下さんは…貸しました turn the direction round. あげました means \"gave\", so the umbrella would not come back."
+       "why": "If 中川さん lent (貸しました) the umbrella to 山下さん, then 山下さん borrowed (借りました) it from 中川さん: 山下さんは 中川さんに かさを 借りました. 中川さんは…借りました and 山下さんは…貸しました reverse the direction. あげました means \"gave\", so the umbrella would not come back."
       }
      ]
     },
@@ -589,7 +589,7 @@ JLAB.mocks.push({
        "q": "ひっこす",
        "options": ["つくえを となりの へやに ひっこしました。", "毎朝 8時に 家を ひっこします。", "駅で 電車を ひっこして 会社へ 行きます。", "来月、駅の 近くに ひっこします。"],
        "ok": 3,
-       "why": "ひっこす (引っ越す) means \"to move house\": 来月、駅の 近くに ひっこします. Moving a desk is つくえを はこぶ or うごかす. Leaving home every morning is 家を 出ます, and changing trains is 電車を のりかえる."
+       "why": "ひっこす (引っ越す) means \"to move\" (to a new home): 来月、駅の 近くに ひっこします. Moving a desk is つくえを はこぶ or うごかす. Leaving home every morning is 家を 出ます, and changing trains is 電車を のりかえる."
       }
      ]
     }
@@ -603,7 +603,7 @@ JLAB.mocks.push({
    "parts": [
     {
      "instr": "もんだい１　（　　）に 何を 入れますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。",
-     "en": "Problem 1: What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
+     "en": "Problem 1: What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
      "items": [
       {
        "id": "n4a-g01",
@@ -728,7 +728,7 @@ JLAB.mocks.push({
        "q": "ホセさんは、あした何をしなければなりませんか。",
        "options": ["２かいの教室に、エプロンを持って行く。", "１かいの食堂に、料理に使うものを持って行く。", "１かいの食堂に、エプロンを持って行く。", "２かいの教室で、山本先生に電話をする。"],
        "ok": 2,
-       "why": "The note says the class moves from the 2nd-floor classroom to the 1st-floor dining hall (１かいの食堂にかわる), and Jose must bring his own apron (エプロンは自分で持ってきてください). The teacher prepares what is used for cooking (先生が用意する), so Jose doesn't need to bring it. The 2nd-floor classroom is the old place, and the phone call was from the teacher, not to her."
+       "why": "The note says the class moves from the 2nd-floor classroom to the 1st-floor dining hall (１かいの食堂にかわる), and Jose must bring his own apron (エプロンは自分で持ってきてください). The teacher prepares what is used for cooking (先生が用意する), so Jose doesn't need to bring it. The 2nd-floor classroom is the old place, and it was the teacher who phoned, so Jose doesn't need to call the teacher."
       }
      ]
     },
@@ -763,7 +763,7 @@ JLAB.mocks.push({
        "q": "「わたし」は今、どうしていますか。",
        "options": ["毎週、あの男の子にパンをえらんであげている。", "月曜日から金曜日も、アルバイトをしている。", "毎週、店のパンを一つ買って食べている。", "今も、おきゃくさんの日本語がよくわからない。"],
        "ok": 2,
-       "why": "その日から、わたしは毎週一つずつ、店のパンを買って食べています: one bread a week. The writer chose a cheese bread for the boy only once, last week. The job is on Saturdays and Sundays only, and now the writer enjoys talking with customers (話すのが楽しくなりました), so they don't still fail to understand them."
+       "why": "その日から、わたしは毎週一つずつ、店のパンを買って食べています: one of the store's breads each week. The writer chose a cheese bread for the boy only once, last week. The job is on Saturdays and Sundays only, and now the writer enjoys talking with customers (話すのが楽しくなりました), so they don't still fail to understand them."
       }
      ]
     },
@@ -835,7 +835,7 @@ JLAB.mocks.push({
        "q": "じゅぎょうは 9時に __始まります__。",
        "options": ["しまります", "はじまります", "はしまります", "はじめます"],
        "ok": 1,
-       "why": "始まる is はじまる (to begin, intransitive), so 始まります is はじまります: \"Class begins at nine.\" しまります is 閉まります (to close), a different verb. はしまります has no voicing on じ. はじめます is 始めます (to begin something, transitive), which is written with め, not まり."
+       "why": "始まる is はじまる (to begin, intransitive), so 始まります is はじまります: \"Class begins at nine.\" しまります is 閉まります (to close), a different verb. はしまります has し instead of じ. はじめます is 始めます (to begin something, transitive), which is written with め, not まり."
       },
       {
        "id": "n4b-v05",
@@ -889,21 +889,21 @@ JLAB.mocks.push({
     },
     {
      "instr": "もんだい３　（　　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
-     "en": "Problem 3: What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
+     "en": "Problem 3: What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
      "items": [
       {
        "id": "n4b-v11",
        "q": "この シャツは 小さいので、もう 少し 大きい サイズと （　　） ください。",
        "options": ["のりかえて", "まちがえて", "つたえて", "とりかえて"],
        "ok": 3,
-       "why": "You exchange something in a store: 大きい サイズと とりかえて ください (\"please exchange it for a bigger size\"). のりかえる is to change trains or buses, まちがえる is to make a mistake, and つたえる is to pass on a message."
+       "why": "You exchange something in a shop: 大きい サイズと とりかえて ください (\"please exchange it for a bigger size\"). のりかえる is to change trains or buses, まちがえる is to make a mistake, and つたえる is to pass on a message."
       },
       {
        "id": "n4b-v12",
        "q": "サッカーを して いて、足に （　　）を しました。",
        "options": ["けが", "びょうき", "ねつ", "かぜ"],
        "ok": 0,
-       "why": "An injury is けが, and the expression is けがを する: \"I hurt my leg playing soccer.\" びょうき (illness), ねつ (fever) and かぜ (a cold) don't happen to a leg, and びょうきを する is not used like this."
+       "why": "An injury is けが, and the expression is けがを する: \"I hurt my leg playing football.\" びょうき (illness), ねつ (fever) and かぜ (a cold) don't happen to a leg, and びょうきを する is not used like this."
       },
       {
        "id": "n4b-v13",
@@ -931,7 +931,7 @@ JLAB.mocks.push({
        "q": "ホテルの （　　）で へやの かぎを もらいました。",
        "options": ["カーテン", "エレベーター", "フロント", "テーブル"],
        "ok": 2,
-       "why": "At a hotel you get your room key at the front desk: フロント. カーテン (curtain) and テーブル (table) are things, not places where someone gives you a key, and you don't get a key in the エレベーター (lift)."
+       "why": "At a hotel you get your room key at the front desk: フロント. カーテン (curtain) and テーブル (table) are things, not places where someone gives you a key, and you don't get a key in the エレベーター (elevator)."
       }
      ]
     },
@@ -978,14 +978,14 @@ JLAB.mocks.push({
        "q": "こしょう",
        "options": ["かぜで こしょうして、学校を 休みました。", "テストで 名前を こしょうしました。", "古い くつが こしょうして、足が いたいです。", "パソコンが こしょうして、動かなく なりました。"],
        "ok": 3,
-       "why": "こしょう (故障) is a breakdown of a machine: パソコンが こしょうして、動かなく なりました. When you catch a cold you are びょうき, a wrong name on a test is まちがえる, and old shoes get やぶれる or こわれる. こしょう is for machines such as computers, cars and lifts."
+       "why": "こしょう (故障) is a breakdown of a machine: パソコンが こしょうして、動かなく なりました. When you catch a cold you are びょうき, a wrong name on a test is まちがえる, and old shoes get やぶれる or こわれる. こしょう is for machines such as computers, cars and elevators."
       },
       {
        "id": "n4b-v22",
        "q": "ねっしん",
        "options": ["この スープは ねっしんで おいしいです。", "かぜを ひいて、ねっしんが あります。", "今日は ねっしんな 天気ですね。", "妹は 毎日 ねっしんに 日本語を 勉強して います。"],
        "ok": 3,
-       "why": "ねっしん (熱心) means \"keen, hard-working\" and describes how someone does something: ねっしんに 勉強する. The wrong sentences mix it up with words that use 熱 (heat): hot soup is あつい, a fever is ねつが ある, and hot weather is あつい 天気."
+       "why": "ねっしん (熱心) means \"eager, hard-working\" and describes how someone does something: ねっしんに 勉強する. The wrong sentences mix it up with words that use 熱 (heat): hot soup is あつい, a fever is ねつが ある, and hot weather is あつい 天気."
       },
       {
        "id": "n4b-v23",
@@ -1006,7 +1006,7 @@ JLAB.mocks.push({
    "parts": [
     {
      "instr": "もんだい１　（　　）に 何を 入れますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。",
-     "en": "Problem 1: What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
+     "en": "Problem 1: What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
      "items": [
       {
        "id": "n4b-g01",
@@ -1082,14 +1082,14 @@ JLAB.mocks.push({
        "q": "日本へ ＿＿ ★ ＿＿ ＿＿ この かばんを 買いました。",
        "options": ["来る", "国の", "店で", "とき"],
        "ok": 3,
-       "why": "The sentence is 日本へ 来る とき 国の 店で この かばんを 買いました (\"When I was coming to Japan, I bought this bag at a store in my country\"). 来る とき (dictionary form) means the bag was bought before the trip. The ★ is the second slot: とき."
+       "why": "The sentence is 日本へ 来る とき 国の 店で この かばんを 買いました (\"When I was coming to Japan, I bought this bag at a shop in my country\"). 来る とき (dictionary form) means the bag was bought before the trip. The ★ is the second slot: とき."
       },
       {
        "id": "n4b-g11",
        "q": "子どもの とき、母に ＿＿ ＿＿ ★ ＿＿ いました。",
        "options": ["毎日", "れんしゅう", "ピアノを", "させられて"],
        "ok": 1,
-       "why": "The sentence is 子どもの とき、母に 毎日 ピアノを れんしゅう させられて いました (\"As a child, my mother made me practice the piano every day\"). The causative-passive れんしゅう させられる shows I had to do it. 毎日 and ピアノを can change places, but れんしゅう is always in the third slot, the ★."
+       "why": "The sentence is 子どもの とき、母に 毎日 ピアノを れんしゅう させられて いました (\"When I was a child, my mother made me practice the piano every day\"). The causative-passive れんしゅう させられる shows I had to do it. 毎日 and ピアノを can change places, but れんしゅう is always in the third slot, the ★."
       }
      ]
     },
@@ -1145,7 +1145,7 @@ JLAB.mocks.push({
        "q": "雨がふらなかったら、パーティーに行く人は何をしますか。",
        "options": ["１２時に、こうえんへ飲み物を持って行く。", "１２時に、レストランへ食べ物を持って行く。", "来週、こうえんへ食べ物を一つ持って行く。", "１２時に、こうえんへ食べ物を一つ持って行く。"],
        "ok": 3,
-       "why": "Park couldn't book the restaurant, so the party moves to the park near school at the same time, 12:00. Park brings the drinks (飲み物はわたしが持って行きます), and everyone brings one kind of food (食べ物を一つずつ). The party moves to next week only if it rains (雨がふったら)."
+       "why": "Park (パク) couldn't book the restaurant, so the party moves to the park near school at the same time, 12:00. Park brings the drinks (飲み物はわたしが持って行きます), and everyone brings one kind of food (食べ物を一つずつ). The party moves to next week only if it rains (雨がふったら)."
       }
      ]
     },
@@ -1228,7 +1228,7 @@ sections:[
    why:"はなしました (talked) is 話しました: the verb 話す is written 話 + す. 「語」 (language, as in 日本語) and 「読」 (read) share the 言 side and look alike, but they aren’t read はな. 「話りました」 has the wrong okurigana: the kana after 話 is し, not り."}
  ]},
  {instr:"もんだい３　（　　）に なにが はいりますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
-  en:"What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
+  en:"What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
   items:[
   {id:"n5a-v11", q:"さむいですから、（　　）を きて 出かけます。", options:["スプーン","ノート","テープ","セーター"], ok:3,
    why:"It’s cold, so you put on (きて) a セーター (sweater). You can’t wear 「スプーン」 (a spoon), 「ノート」 (a notebook) or 「テープ」 (tape), and きる is the verb for clothes on the upper body."},
@@ -1258,7 +1258,7 @@ sections:[
 ]},
 {id:"bunpo-dokkai", title:"言語知識（文法）・読解", en:"Grammar and reading", minutes:25, parts:[
  {instr:"もんだい１　（　　）に [何]{なに}を [入]{い}れますか。１・２・３・４から いちばん いい ものを [一]{ひと}つ えらんで ください。",
-  en:"What do you put in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
+  en:"What do you put in the brackets? Choose the best answer from 1, 2, 3 and 4.",
   items:[
   {id:"n5a-g01", q:"わたしは まいにち としょかん（　）べんきょうします。", options:["に","を","で","へ"], ok:2,
    why:"で marks the place where an action happens: としょかんで べんきょうします (study at the library). 「に」 is for where something is (あります/います) or where you go, 「へ」 is for direction (としょかんへ 行きます), and 「を」 marks the object."},
@@ -1310,7 +1310,7 @@ sections:[
   passage:"（２）\n（ソフィアさんが リンさんに メールを [書]{か}きました。）\nリンさん\nきょう、いっしょに えいがを [見]{み}に [行]{い}きませんか。えいがは ６[時]{じ}からです。その [前]{まえ}に、いっしょに ばんごはんを [食]{た}べましょう。５[時]{じ}に えきの [前]{まえ}で まって います。えいがの チケットは きのう わたしが ２まい かいました。\nソフィア",
   items:[
   {id:"n5a-r02", q:"ソフィアさんは [何時]{なんじ}に どこで リンさんを まちますか。", options:["５[時]{じ}に えいがかんの [前]{まえ}で まちます。","６[時]{じ}に えきの [前]{まえ}で まちます。","５[時]{じ}に えきの [前]{まえ}で まちます。","６[時]{じ}に えいがかんの [前]{まえ}で まちます。"], ok:2,
-   why:"「５時に えきの 前で まって います」: Sophia waits at the station at 5:00, because they will eat dinner before the film. 6:00 is when the film starts, so the options with ６時 are traps, and the cinema (えいがかん) is never named as the meeting place."}
+   why:"「５時に えきの 前で まって います」: Sophia waits at the station at 5:00, because they will eat dinner before the film. 6:00 is when the film starts, so the options with ６時 are traps, and the movie theater (えいがかん) is never named as the meeting place."}
  ]},
  {instr:"もんだい５　つぎの ぶんしょうを よんで、しつもんに こたえて ください。こたえは、１・２・３・４から いちばん いい ものを [一]{ひと}つ えらんで ください。",
   en:"Read the text and answer the questions. Choose the best answer from 1, 2, 3 and 4.",
@@ -1340,7 +1340,7 @@ sections:[
   {id:"n5b-v01", q:"きょうは __天気__が いいですね。", options:["でんき","てんぎ","てんき","でんぎ"], ok:2,
    why:"天気 (weather) is てんき, with no dakuten on either kana. 「でんき」 is a different word, 電気 (electricity, a light), and 「てんぎ」 and 「でんぎ」 put a dakuten where there isn’t one."},
   {id:"n5b-v02", q:"この シャツは __千円__でした。", options:["せんえん","ぜんえん","せんねん","ぜんねん"], ok:0,
-   why:"千円 (1,000 yen) is せんえん. 千 is せん (ぜん only after さん: 三千 さんぜん). 「せんねん」 runs ん and え together into ね; it is how 千年 (a thousand years) is read, not 千円."},
+   why:"千円 (1,000 yen) is せんえん. 千 is せん (ぜん only after さん: 三千 さんぜん). 「せんねん」 joins ん and え into one sound, ね; it is how 千年 (a thousand years) is read, not 千円."},
   {id:"n5b-v03", q:"ゆうびんきょくは ぎんこうの __前__に あります。", options:["うしろ","よこ","となり","まえ"], ok:3,
    why:"前 is まえ (in front of). 「うしろ」 (behind, 後ろ), 「よこ」 (beside) and 「となり」 (next door) are other position words, but none is written 前."},
   {id:"n5b-v04", q:"かぜを ひいて、きのう かいしゃを __休みました__。", options:["すみました","やすみました","のみました","よみました"], ok:1,
@@ -1363,7 +1363,7 @@ sections:[
    why:"まいにち (every day) is 毎日. 毎 (every) has a short stroke and a line on top of the shape that 母 (mother) has, so 「母日」 is a common slip. 日 (day) and 白 (white) differ by the small stroke on top of 白."}
  ]},
  {instr:"もんだい３　（　　）に なにが はいりますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
-  en:"What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
+  en:"What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
   items:[
   {id:"n5b-v11", q:"くらいですから、でんきを （　　） ください。", options:["けして","しめて","つけて","あけて"], ok:2,
    why:"It’s dark, so please turn the light on: でんきを つけて ください. 「けして」 (turn off) is the opposite, and 「しめて」 (close) and 「あけて」 (open) are for doors and windows, not lights."},
@@ -1388,12 +1388,12 @@ sections:[
   {id:"n5b-v19", q:"__けさ シャワーを あびました。__", options:["きのうの あさ シャワーを あびました。","きょうの よる シャワーを あびました。","きょうの あさ シャワーを あびました。","きのうの よる シャワーを あびました。"], ok:2,
    why:"けさ (今朝) means this morning: きょうの あさ. The other options change the day (きのう, yesterday) or the time (よる, evening)."},
   {id:"n5b-v20", q:"__わたしは 木下さんに ペンを かしました。__", options:["木下さんは わたしに ペンを かしました。","木下さんは わたしに ペンを かりました。","わたしは 木下さんに ペンを かりました。","わたしは 木下さんに ペンを かえしました。"], ok:1,
-   why:"If I lend (かす) Ms Kinoshita a pen, she borrows (かりる) it from me: 木下さんは わたしに ペンを かりました. 「木下さんは わたしに ペンを かしました」 and 「わたしは 木下さんに ペンを かりました」 both turn the direction round, and 「かえしました」 means I gave it back."}
+   why:"If I lend (かす) Ms Kinoshita a pen, she borrows (かりる) it from me: 木下さんは わたしに ペンを かりました. 「木下さんは わたしに ペンを かしました」 and 「わたしは 木下さんに ペンを かりました」 both reverse the direction, and 「かえしました」 means I gave it back."}
  ]}
 ]},
 {id:"bunpo-dokkai", title:"言語知識（文法）・読解", en:"Grammar and reading", minutes:25, parts:[
  {instr:"もんだい１　（　　）に [何]{なに}を [入]{い}れますか。１・２・３・４から いちばん いい ものを [一]{ひと}つ えらんで ください。",
-  en:"What do you put in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
+  en:"What do you put in the brackets? Choose the best answer from 1, 2, 3 and 4.",
   items:[
   {id:"n5b-g01", q:"わたしは まいあさ ６[時]{じ}（　）おきます。", options:["に","で","を","が"], ok:0,
    why:"A clock time takes に: ６時に おきます (I get up at six). 「で」 marks a place or a means, 「を」 an object and 「が」 a subject; none of them marks a point in time."},

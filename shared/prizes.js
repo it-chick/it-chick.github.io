@@ -621,7 +621,7 @@ P.outHTML = function(o){
   var learn = (o.learn || []).map(function(x){ return x.href ? '<a class="btn" href="' + esc(x.href) + '">' + esc(x.label) + '</a>' : '<button type="button" class="btn" id="' + esc(x.id) + '">' + esc(x.label) + '</button>'; }).join("");
   return '<section class="tk-out" aria-labelledby="tk-out-h" data-tk-out>' + P.TOKEN_SVG.replace('class="tk-coin"', 'class="tk-coin tk-big"') +
     '<h2 id="tk-out-h" tabindex="-1">Out of tokens</h2>' +
-    '<p class="tk-lead">' + esc(o.lead || (o.game || "Just for fun") + " costs 1 token a run.") + '</p>' +
+    '<p class="tk-lead">' + esc(o.lead || (o.game || "Just for fun") + " costs 1 token a game.") + '</p>' +
     '<ul>' +
       '<li><span aria-hidden="true">' + TOK.free + '</span><span><b>' + TOK.free + ' free tokens</b> refill tomorrow.</span></li>' +
       '<li><span aria-hidden="true">+' + TOK.lesson + '</span><span><b>Finish a lesson to earn a token.</b> Finish a whole unit for ' + TOK.unit + ' more.</span></li>' +

@@ -148,7 +148,7 @@ ICA.addUnit({
     {id:"t2u6-l1-x1", type:"sort", after:0, q:"Which are reasons people use a shell, and which are myths?", buckets:["A real reason","A myth"], items:[
       {t:"Running the same exact steps again next month", b:0, why:"Commands are text, so you can save them, repeat them and share them. This is one of the main strengths of a shell."},
       {t:"Controlling a web server that has no screen", b:0, why:"People usually manage servers by typing commands over the network. A server may not have a desktop to click on at all."},
-      {t:"Joining small tools, such as “find these lines, then count them”", b:0, why:"With a pipe, one program’s output goes straight into the next program (Lesson 9)."},
+      {t:"Joining small tools, such as “find these lines, then count them”", b:0, why:"With a pipe, one program’s output goes straight into the next program."},
       {t:"It’s mainly used for breaking into computers", b:1, why:"In films it often looks that way, but shells are ordinary work tools for researchers, analysts and administrators."},
       {t:"You must be a programmer to use one", b:1, why:"You need a handful of commands and some care. You don’t need to know how to program."},
       {t:"Renaming hundreds of files in one go", b:0, why:"When you have to do the same thing to many files, a shell can save you hours."}
@@ -1017,9 +1017,9 @@ ICA.addUnit({
       ["See the first 3 lines","`head -n 3 harvest.txt`","`head` shows the start of a file."]
     ]},
     {id:"t2u6-l4-x2", type:"mcq", after:4, q:"Amara runs `grep tomatoes harvest.txt` and gets 2 lines, but she knows 3 people picked tomatoes. What’s the most likely reason?", options:[
-      {t:"One line has “Tomatoes”, with a capital T", ok:true, why:"Hana wrote “Tomatoes”, and grep is case-sensitive. With `grep -i`, capitals don’t matter, and Amara gets all 3 lines."},
+      {t:"One line has “Tomatoes”, with a capital T", ok:true, why:"grep is case-sensitive, so it skips a line that says “Tomatoes”. With `grep -i`, capitals don’t matter, and Amara gets all 3 lines."},
       {t:"grep only shows the first two matches it finds", why:"grep shows every line that matches, however many there are."},
-      {t:"The file is too big for grep", why:"grep can handle files with millions of lines, and this one has only seven."},
+      {t:"The file is too big for grep", why:"grep can handle files with millions of lines, so the size isn’t the problem."},
       {t:"She needs `-n` to see all the lines", why:"`-n` adds line numbers. It doesn’t find any more lines."}
     ]},
     {id:"t2u6-l4-x8", type:"number", after:4, q:"A file `visits.txt` has these four lines:\n\n`Mon Ana library`\n`Tue Ben park`\n`Wed ana pool`\n`Thu Cai library`\n\nWhat number does `grep -ic ana visits.txt` print?", answer:2, tol:0, unit:"", why:"`-i` ignores case and `-c` counts the lines that match. “Ana” (Mon) and “ana” (Wed) both match, so the answer is **2**.", wrongs:[
@@ -1767,7 +1767,7 @@ ICA.addUnit({
      {t:"It is waiting for him to press Enter again", why:"The prompt came back, so the command has finished. It’s normal for a command to print nothing when it works."}
    ]},
    {id:"t2u6-q09", lesson:"t2u6-l1", level:3, q:"Fatima uses a Chromebook from her school. She can’t find the Linux development environment in Settings. What’s the most likely reason?", options:[
-     {t:"Her school has turned Linux off", ok:true, why:"A school’s administrator can turn Linux off on the Chromebooks it manages. Google’s help notes that work and school Chromebooks may not allow it. Fatima can still learn from the lessons and exercises."},
+     {t:"Her school has turned Linux off", ok:true, why:"A school’s administrator can turn Linux off on the Chromebooks it manages. Google’s help notes that work and school Chromebooks may not allow it."},
      {t:"Chromebooks can’t run a shell at all", why:"You can turn on Linux on most personal Chromebooks and use a bash terminal."},
      {t:"She must install Windows first", why:"Linux runs inside ChromeOS, so Fatima doesn’t need another system."},
      {t:"Linux is in the Chrome Web Store", why:"You don’t install Linux from the store. You turn it on in Settings → About ChromeOS → Developers."}
@@ -2094,7 +2094,7 @@ ICA.addUnit({
      {t:"`grep beans harvest.txt > beans.txt`", ok:true, why:"`>` sends grep’s output into the new file. The command only reads `harvest.txt`, so that file doesn’t change."},
      {t:"`grep beans harvest.txt | beans.txt`", why:"There must be a command after a pipe. The shell would look for a program called `beans.txt`."},
      {t:"`grep beans beans.txt > harvest.txt`", why:"The two names are swapped. This empties `harvest.txt` and searches a file that doesn’t exist."},
-     {t:"`grep beans harvest.txt >> harvest.txt`", why:"This adds the bean lines to the end of the log itself, so they’d be in there twice."}
+     {t:"`grep beans harvest.txt >> harvest.txt`", why:"This tries to add the bean lines to the end of `harvest.txt` itself, and it never makes a new file."}
    ]},
    {id:"t2u6-q64", lesson:"t2u6-l5", level:1, q:"You opened a manual page with `man grep`. How do you search it for `-v`?", options:[
      {t:"Type `/-v` and press Enter", ok:true, why:"In `man` and `less`, you start a search with `/`. Press Q to quit."},

@@ -115,7 +115,7 @@ ICA.addUnit({
       {t:"Russia’s general mobilization", b:1, why:"Russia took this decision on July 30, 1914, when the crisis had already started."},
       {t:"Fast-growing armies and attack plans", b:0, why:"Militarism grew over decades, as countries built up their armies and made plans."},
       {t:"Germany’s promise of support in early July", b:1, why:"Germany made this promise during the crisis itself, a few weeks before the war."}]},
-    {id:"e2u12-l1-x3", after:3, type:"mcq", q:"How do the historians Fritz Fischer and Christopher Clark differ?", options:[
+    {id:"e2u12-l1-x3", after:3, type:"mcq", q:"How do the historians Fritz Fischer and Christopher Clark differ on who caused the First World War?", options:[
       {t:"Fischer mainly blames Germany; Clark spreads the blame.", ok:true, why:"Both historians name governments and their decisions, but they weigh them differently."},
       {t:"Fischer says nobody was responsible; Clark blames Serbia alone.", why:"Neither of them says this. Fischer stresses Germany’s aims, and Clark looks at many governments."},
       {t:"Fischer studies long-term causes only; Clark studies only the assassination.", why:"Both historians study the July Crisis and what led up to it."},
@@ -345,7 +345,7 @@ ICA.addUnit({
       {t:"Because bank failures and falling prices fed on each other", ok:true, why:"When banks failed, prices fell further, and falling prices made more banks fail. Each step made the next one worse."},
       {t:"Because the Second World War had already begun", why:"The war began years later, in 1937 in China and in 1939 in Europe."},
       {t:"Because every country left the gold standard at once in 1929, which caused panic everywhere", why:"Countries left the gold standard at different times, and it usually helped them recover."}]},
-    {id:"e2u12-l3-x2", after:2, type:"match", q:"Match each link to how it carried the crisis to other countries.", pairs:[
+    {id:"e2u12-l3-x2", after:2, type:"match", q:"The Great Depression started in 1929 and spread around the world. Match each link to how it carried the crisis to other countries.", pairs:[
       ["US loans","US banks stopped lending abroad and called loans back","Germany relied on US loans, so it was badly hit when the money stopped."],
       ["The gold standard","Countries kept interest rates high to keep their gold","High interest rates made money hard to borrow, and this spread from one country to another."],
       ["Tariffs","Countries taxed each other’s imports, and trade shrank","Between 1929 and 1932, world trade fell by nearly a third in volume."],
@@ -355,7 +355,7 @@ ICA.addUnit({
       {t:"She lost her savings in the New York stock market crash", why:"Few farmers in the colonies owned US shares. The crisis reached Ama through prices."},
       {t:"Her government left the gold standard", why:"When countries left the gold standard, it usually helped them recover. Ama’s main problem was the price of her exports."},
       {t:"The New Deal banned cocoa imports", why:"The New Deal didn’t ban cocoa imports."}]},
-    {id:"e2u12-l3-x4", after:3, type:"sort", q:"Which country does each response belong to?", buckets:["Japan","United States","Latin America (many countries)"], items:[
+    {id:"e2u12-l3-x4", after:3, type:"sort", q:"These are responses to the Great Depression of the 1930s. Which country or region does each one belong to?", buckets:["Japan","United States","Latin America (many countries)"], items:[
       {t:"Left the gold standard in December 1931 and raised government spending", b:0, why:"This was the policy of Japan’s finance minister, Takahashi Korekiyo."},
       {t:"Social Security from 1935", b:1, why:"Social Security was part of Roosevelt’s New Deal."},
       {t:"Began making goods at home instead of importing them", b:2, why:"Economists call this import substitution, and many Latin American countries did it."},
@@ -563,7 +563,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u12-l5-x1", after:1, type:"mcq", q:"Which statement matches the USHMM’s definition of the Holocaust?", options:[
+    {id:"e2u12-l5-x1", after:1, type:"mcq", q:"Which statement matches how the US Holocaust Memorial Museum defines the Holocaust?", options:[
       {t:"Nazi Germany’s planned, state-run murder of six million European Jews", ok:true, why:"Each word of the definition matters. The murder was planned and run by the state, with help from allies and collaborators."},
       {t:"All deaths in Europe during the Second World War", why:"The Holocaust was a specific program to persecute and murder Jews. Other wartime deaths aren’t part of it."},
       {t:"Violence by a few individuals that the German government did not know about", why:"The German state organized the Holocaust through its government, police, SS and army."},
@@ -770,7 +770,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u12-l7-x1", after:1, type:"sort", q:"Is each one a cause that comes mainly from colonized peoples, or from outside them?", buckets:["From colonized peoples","From outside (empires or world)"], items:[
+    {id:"e2u12-l7-x1", after:1, type:"sort", q:"After 1945, many colonies became independent. Did each cause come mainly from colonized peoples, or from outside them?", buckets:["From colonized peoples","From outside (empires or world)"], items:[
       {t:"Mass independence parties and protests", b:0, why:"Colonized peoples built these movements themselves, for example India’s Congress and Ghana’s Convention People’s Party."},
       {t:"Britain and France weakened and in debt after the war", b:1, why:"The war had changed the empires themselves, so this cause came from outside the colonies."},
       {t:"Returning soldiers demanding freedom at home", b:0, why:"Soldiers from the colonies came home from the war with new expectations."},
@@ -780,7 +780,7 @@ ICA.addUnit({
       {t:"“Partition killed exactly one million people.”", why:"Nobody knows the exact figure, so historians give a range."},
       {t:"“Deaths: about 200,000 to 2 million (Talbot and Singh, 2009).”", ok:true, why:"This sentence gives a range and names its source."},
       {t:"“Nobody died in partition, because independence was peaceful.”", why:"Partition brought mass violence, and huge numbers of people had to leave their homes."},
-      {t:"“Partition killed 2 million people, so it was the worst event of the century.”", why:"2 million is only the top of a range. The lesson also warns against ranking suffering."}]},
+      {t:"“Partition killed 2 million people, so it was the worst event of the century.”", why:"2 million is only the top of a range. Calling it the worst event of the century also ranks one kind of suffering above others, which the number can’t show."}]},
     {id:"e2u12-l7-x3", after:3, type:"match", q:"Match each place to its path to independence.", pairs:[
       ["Ghana, 1957","Mass politics and elections led to a negotiated handover","Nkrumah’s party won elections while Ghana was still under British rule."],
       ["Algeria, 1962","An eight-year war against France","France treated Algeria as part of France, and many settlers lived there."],
@@ -1028,7 +1028,7 @@ ICA.addUnit({
     {id:"e2u12-l9-x5", after:5, type:"mcq", q:"Thandi writes: “At Sharpeville in 1960, 69 people died during a protest.” How could she make the sentence more accurate?", options:[
       {t:"Say that police opened fire and killed 69 people", ok:true, why:"The record shows that the police killed these people, so Thandi’s sentence should say so."},
       {t:"Remove the number, because the death toll is not known", why:"The figure of 69 is well documented (South African History Online)."},
-      {t:"Say that the protesters attacked first", why:"The lesson doesn’t say this, and Thandi shouldn’t add a claim without evidence."},
+      {t:"Say that the protesters attacked first", why:"There’s no good evidence for this claim, and Thandi shouldn’t add it to the sentence."},
       {t:"Change the year to 1976", why:"The killings at Sharpeville were in 1960. The Soweto protests were in 1976."}]},
     {id:"e2u12-l9-x6", after:5, type:"explain", q:"Compare the US civil rights movement and the anti-apartheid movement. Give one similarity and one difference.", size:"3–5 sentences", model:"Both movements fought laws that kept people apart by race and denied them the vote. Both used mass peaceful protest, such as boycotts and marches. In both, the authorities and their supporters used violence against protesters. One difference is that the US movement could use federal courts and Congress, which ruled against segregation in 1954 and passed the Civil Rights Act in 1964. In South Africa the government banned the main movements in 1960, so the ANC turned to armed struggle, and international boycotts became more important.", points:["Gives a real similarity","Gives a real difference","Uses at least one dated example","Names who enforced the discrimination"]}
    ],
@@ -1128,7 +1128,7 @@ ICA.addUnit({
       {v:60, tol:0.5, why:"You divided the increase by the new bill. Divide it by the starting value instead."},
       {v:30, tol:0.5, why:"30 is the increase in billions of dollars, not a percentage."}], hint2:"Subtract the old bill from the new bill, then divide by the old bill."},
     {id:"e2u12-l10-x3", after:3, type:"match", q:"Match each event to its cause or trigger.", pairs:[
-      ["The first oil shock, 1973","Arab oil producers cut production and stopped some sales during the October war","The price of oil rose to about four times what it had been."],
+      ["The first oil shock, 1973","Arab oil producers cut production and stopped some sales during a war with Israel","The price of oil rose to about four times what it had been."],
       ["The debt crisis, 1982","Sharply higher US interest rates made loans far more expensive","Mexico was the first country to say that it couldn’t pay."],
       ["The end of fixed exchange rates","The US ended the dollar’s link to gold in 1971","Without the link to gold, the major currencies began to float."],
       ["The second oil shock, 1979","The Iranian revolution","Oil prices rose again after the revolution in Iran."]]},
@@ -1136,7 +1136,7 @@ ICA.addUnit({
       {t:"Governments guided bank loans to chosen industries", b:1, why:"In a developmental state, the government actively steers the economy, as with these bank loans."},
       {t:"Open trade and stable prices", b:0, why:"People who explain the growth with markets stress open trade and stable prices."},
       {t:"Fast growth in schooling", b:2, why:"Education is part of the view that looks at people and history."},
-      {t:"Firms pushed to compete in export markets", b:1, why:"The governments set export targets for firms, so this supports the idea of the developmental state."},
+      {t:"Governments pushed firms to compete in export markets", b:1, why:"The governments set export targets for firms, so this supports the idea of the developmental state."},
       {t:"Land reform after 1945", b:2, why:"Land reform after 1945 is part of the countries’ history."},
       {t:"High saving rates", b:0, why:"The World Bank stressed saving and investment in its 1993 report."}]},
     {id:"e2u12-l10-x5", after:5, type:"number", q:"Using the rule of 70, how many years does it take an economy growing at 10% a year to double in size?", answer:7, tol:0.05, unit:"years", why:"Divide 70 by the growth rate: 70 ÷ 10 = **7 years**. After 28 years, an economy like this has doubled four times and is about 16 times as large.", wrongs:[
@@ -2318,7 +2318,7 @@ ICA.addUnit({
    "id": "e2u12-l14-x5",
    "after": 7,
    "type": "mcq",
-   "q": "Which sentence reports the NATO debate most fairly?",
+   "q": "Which sentence most fairly reports the debate about NATO taking in new members after the Cold War?",
    "options": [
     {
      "t": "“NATO took over Eastern Europe, and that explains every war since then.”",
@@ -3158,7 +3158,7 @@ ICA.addUnit({
  "id": "e2u12-q82",
  "lesson": "e2u12-l14",
  "level": 2,
- "q": "Dmitri reads that a region “has its own government and police, but no UN member recognizes it as a state”. Which place in the lesson fits this description?",
+ "q": "Dmitri reads that a region “has its own government and police, but no UN member recognizes it as a state”. Which place fits this description?",
  "options": [
   {
    "t": "Chechnya",
@@ -3333,7 +3333,7 @@ ICA.addUnit({
  "id": "e2u12-q77",
  "lesson": "e2u12-l13",
  "level": 3,
- "q": "In 1976 the Soviet Union reported 198 cases of diphtheria. In the 1990s, the former Soviet states reported over 140,000. Which explanation fits the evidence in the lesson best?",
+ "q": "In 1976 the Soviet Union reported 198 cases of diphtheria. In the 1990s, the former Soviet states reported over 140,000. Which explanation fits the evidence best?",
  "options": [
   {
    "t": "The vaccine had never worked, and the low figures of the 1970s were false",
@@ -3399,14 +3399,14 @@ ICA.addUnit({
       {t:"Because the fighting states ruled colonies around the world", ok:true, why:"The empires attacked each other’s colonies. They also took people and resources from their own."},
       {t:"Because Africa and Asia declared war on Europe in 1914", why:"The colonies didn’t choose to enter the war. Their rulers took them into it."},
       {t:"Because the influenza pandemic began the fighting", why:"The pandemic came in 1918–19 and didn’t start any fighting."}]},
-    {id:"e2u12-q05", lesson:"e2u12-l1", level:3, q:"A museum display says: “Many carriers died in East Africa.” Using the lesson, what would make this sentence more accurate?", options:[
+    {id:"e2u12-q05", lesson:"e2u12-l1", level:3, q:"A museum display about the First World War says: “Many carriers died in East Africa.” What would make this sentence more accurate?", options:[
       {t:"Removing it, since carriers were not part of the war", why:"The campaign couldn’t have been fought without the carriers, and many of them died."},
       {t:"Saying exactly 105,000 carriers died, since that figure is certain", why:"No figure is certain, because records were poor. For British forces alone, historians’ estimates range from about 88,000 to more than 110,000 deaths, mostly carriers."},
       {t:"Saying the carriers chose freely and knew the risks", why:"Many carriers were forced to serve, so this would hide who was responsible."},
       {t:"Naming who forced them to serve and giving a sourced estimate", ok:true, why:"Colonial armies recruited many carriers by force. On the British side alone, historians estimate that about 88,000 (Hay and Burke) to more than 110,000 (Hodges) soldiers and carriers died, mostly carriers."}]},
-    {id:"e2u12-q06", lesson:"e2u12-l1", level:3, q:"In 1919, protests broke out in Korea, China and Egypt. Which link to the war does the lesson give?", options:[
+    {id:"e2u12-q06", lesson:"e2u12-l1", level:3, q:"In 1919, protests broke out in Korea, China and Egypt. How were they linked to the First World War?", options:[
       {t:"Wilson spoke of self-determination, but the peace mostly applied it to Europe", ok:true, why:"Many people in the colonies felt that this promise had been broken, and protest movements followed."},
-      {t:"These countries had lost the war and had to pay reparations", why:"The lesson doesn’t say this. People protested because others ruled their countries."},
+      {t:"These countries had lost the war and had to pay reparations", why:"These countries weren’t paying war reparations. People protested against foreign rule and foreign demands."},
       {t:"The League of Nations had ordered new elections there", why:"The League didn’t order elections in any of these places."},
       {t:"The influenza pandemic had ended colonial rule there", why:"The pandemic didn’t end colonial rule anywhere."}]},
     {id:"e2u12-q07", lesson:"e2u12-l2", level:1, q:"Which party, led by Lenin, took power in Russia in October 1917?", options:[
@@ -3434,7 +3434,7 @@ ICA.addUnit({
       {t:"Hitler only came to power after the Second World War began in Europe in 1939", why:"Hitler became chancellor in January 1933, more than six years before the war."},
       {t:"Hitler shared power with other parties until 1945", why:"Hitler’s government banned the other parties within months of taking office."},
       {t:"Hitler was made chancellor by legal means, then used the job to end democracy", ok:true, why:"Hitler was appointed on January 30, 1933. His government soon banned other parties and opened camps for its opponents."}]},
-    {id:"e2u12-q12", lesson:"e2u12-l2", level:3, q:"A news article says: “Historians agree the Holodomor was a genocide.” Based on the lesson, what is more accurate?", options:[
+    {id:"e2u12-q12", lesson:"e2u12-l2", level:3, q:"A news article says: “Historians agree the Holodomor was a genocide.” What is more accurate?", options:[
       {t:"Historians agree the famine never happened", why:"The famine is well documented, and denying it isn’t a scholarly position."},
       {t:"Stalin’s policies caused it; some debate if it was legally genocide", ok:true, why:"Ukraine and other states recognize the famine as genocide. Russia’s government rejects that view."},
       {t:"Historians agree it was caused mainly by bad weather and poor harvests, not by any government policy", why:"Historians agree that government policy was the main cause."},
@@ -3450,7 +3450,7 @@ ICA.addUnit({
       {t:"It banned all trade between countries", why:"The gold standard was about currencies, and it didn’t ban trade."},
       {t:"It only applied to the United States", why:"Many countries tied their currencies to gold, not only the United States."}]},
     {id:"e2u12-q15", lesson:"e2u12-l3", level:2, q:"Which group was hit hardest by falling export prices in the early 1930s?", options:[
-      {t:"Stockbrokers in New York", why:"The crash did hit them. But when the lesson talks about export prices, it means people who produced crops and raw materials."},
+      {t:"Stockbrokers in New York", why:"The crash did hit them. But they lost money on shares, not because export prices fell."},
       {t:"Producers of crops and raw materials", ok:true, why:"The prices for what they sold collapsed, although they had no link to the stock market."},
       {t:"Governments that had left the gold standard", why:"When governments left the gold standard, it usually helped their countries recover."},
       {t:"Nobody, because export prices rose", why:"The export prices for crops and raw materials fell sharply."}]},
@@ -3464,7 +3464,7 @@ ICA.addUnit({
       {t:"It rose by 15%, which is correct as written, because the two numbers are both percentages", why:"The share rose by 15 percentage points. As a percent change, that’s 150%."},
       {t:"It rose by 35 percentage points", why:"You added the two shares: 10 + 25 = 35. Subtract them instead."},
       {t:"It rose by 2.5 percentage points", why:"You divided: 25 ÷ 10 = 2.5. That tells you how many times larger the new share is, not the change in points."}]},
-    {id:"e2u12-q18", lesson:"e2u12-l3", level:3, q:"Which statement about the Depression and the rise of dictatorships fits the evidence in the lesson best?", options:[
+    {id:"e2u12-q18", lesson:"e2u12-l3", level:3, q:"Which statement about the Depression and the rise of dictatorships fits the evidence best?", options:[
       {t:"The Depression made dictatorship unavoidable in every country", why:"Britain, the United States, Sweden and Norway stayed democracies."},
       {t:"The Depression had no effect on politics", why:"Many more people voted for extremists, for example in Germany."},
       {t:"Dictatorships appeared only in countries that avoided the Depression", why:"The Nazis rose to power in Germany, and the Depression hit Germany very hard."},
@@ -3479,12 +3479,12 @@ ICA.addUnit({
       {t:"It ended the war between Japan and China", why:"The war between Japan and China continued until 1945."},
       {t:"It created the United Nations", why:"The UN was founded in 1945, long after this pact."},
       {t:"It made Britain and France allies of Germany against Japan", why:"Britain and France weren’t Germany’s allies. They declared war on Germany in September 1939."}]},
-    {id:"e2u12-q21", lesson:"e2u12-l4", level:2, q:"Which front saw the largest land war in history, according to the lesson?", options:[
+    {id:"e2u12-q21", lesson:"e2u12-l4", level:2, q:"Which front saw the largest land war in history?", options:[
       {t:"The war in North Africa", why:"The war in North Africa was important, but it was much smaller."},
       {t:"The fighting in France in 1940", why:"The fighting in France in 1940 was over after about six weeks."},
       {t:"The war between Germany and the Soviet Union from June 1941", ok:true, why:"Millions of soldiers fought in this war, and it cost tens of millions of lives."},
       {t:"The air war over Britain", why:"The fight over Britain took place in the air, and the question asks about a land war."}]},
-    {id:"e2u12-q22", lesson:"e2u12-l4", level:2, q:"Japan’s government said it was freeing Asia from Western rule. What does the lesson say about this claim?", options:[
+    {id:"e2u12-q22", lesson:"e2u12-l4", level:2, q:"In the Second World War, Japan’s government said it was freeing Asia from Western rule. How accurate was this claim?", options:[
       {t:"It was true, and Japanese rule was welcomed in every occupied country", why:"Some nationalists did work with Japan at first. But Japanese rule brought forced labor, food seizures and mass killings."},
       {t:"It was the stated aim, but rule brought forced labor and killings", ok:true, why:"A fair account says what Japan claimed and also what it did, according to the records."},
       {t:"Japan never made such a claim", why:"Japan did make this claim. It called its empire a “Greater East Asia Co-Prosperity Sphere”."},
@@ -3524,7 +3524,7 @@ ICA.addUnit({
       {t:"They disagree about whether the government intended to destroy a group as such", ok:true, why:"A killing is legally genocide only if someone intended to destroy a national, ethnic, racial or religious group."},
       {t:"Genocide only applies to killings of more than a million people", why:"The Convention doesn’t set a number."},
       {t:"Crimes against humanity are always less serious than war crimes", why:"The two terms describe different things, but this isn’t the reason why the historians disagree."}]},
-    {id:"e2u12-q30", lesson:"e2u12-l5", level:3, q:"Which sentence follows the lesson’s rules for writing about the genocide in Rwanda?", options:[
+    {id:"e2u12-q30", lesson:"e2u12-l5", level:3, q:"Which sentence about the genocide in Rwanda is the most accurate and careful?", options:[
       {t:"“In 1994 the Hutu people killed the Tutsi people.”", why:"This blames a whole people. Many Hutu were killed because they opposed the genocide, and some hid Tutsi."},
       {t:"“In 1994, violence broke out and many people died.”", why:"This sentence hides who organized the killing."},
       {t:"“In 1994, Hutu extremist leaders organized the killing of at least 500,000 (Human Rights Watch) to more than one million (UN) people, mostly Tutsi.”", ok:true, why:"The sentence names who was responsible and gives a range with its sources."},
@@ -3549,12 +3549,12 @@ ICA.addUnit({
       {t:"It was written only by lawyers from Western Europe", why:"The people who drafted it came from many regions, including China, Lebanon, India, France and the United States."},
       {t:"It was adopted in Paris in 1948 by the UN General Assembly", ok:true, why:"The General Assembly adopted it in Paris on December 10, 1948."},
       {t:"It was part of the Treaty of Versailles", why:"The Treaty of Versailles was signed in 1919, long before the UDHR of 1948."}]},
-    {id:"e2u12-q35", lesson:"e2u12-l6", level:3, q:"Amira says: “The UN was founded by all the world’s nations together.” Which fact from the lesson best corrects her?", options:[
+    {id:"e2u12-q35", lesson:"e2u12-l6", level:3, q:"Amira says: “The UN was founded by all the world’s nations together.” Which fact best corrects her?", options:[
       {t:"The UN was founded in Geneva by European states only, and other regions joined it in the 1990s", why:"The UN was founded in San Francisco, and its first members came from several continents."},
       {t:"In 1945 about 750 million people lived under colonial rule", ok:true, why:"Only four African states were founding members. Most of today’s members were still colonies then."},
       {t:"Every member had a veto in 1945", why:"Only the five permanent members had a veto."},
       {t:"The UN had 193 members from the start", why:"The UN had 51 members in 1945."}]},
-    {id:"e2u12-q36", lesson:"e2u12-l6", level:3, q:"A writer says the postwar order “has completely failed” and another says it “has worked perfectly”. Which reply best fits the lesson?", options:[
+    {id:"e2u12-q36", lesson:"e2u12-l6", level:3, q:"A writer says the postwar order “has completely failed” and another says it “has worked perfectly”. Which reply is best?", options:[
       {t:"The first writer is right, because the Security Council has never acted", why:"The Council has acted many times. It has sent peacekeeping missions, for example."},
       {t:"The second writer is right, because no wars have happened since 1945", why:"There have been many wars since 1945, though the great powers haven’t fought each other directly."},
       {t:"Neither claim is supported; supporters and critics each point to real evidence", ok:true, why:"Supporters point to the UN agencies and to the fact that the great powers haven’t gone to war. Critics point to the veto and a power structure from 1945."},
@@ -3569,7 +3569,7 @@ ICA.addUnit({
       {t:"Ghana and Nigeria", why:"Ghana became independent in 1957 and Nigeria in 1960."},
       {t:"Pakistan and India", ok:true, why:"Pakistan became independent on August 14, 1947, and India on August 15."},
       {t:"Burma and Sri Lanka", why:"Burma and Sri Lanka both became independent in 1948."}]},
-    {id:"e2u12-q39", lesson:"e2u12-l7", level:2, q:"In which kind of colony was independence most likely to come through war, according to the lesson?", options:[
+    {id:"e2u12-q39", lesson:"e2u12-l7", level:2, q:"In which kind of colony was independence most likely to come through war?", options:[
       {t:"Colonies with few European residents and active elections", why:"Colonies like this often reached independence through talks, as Ghana did."},
       {t:"Colonies where many European settlers held land and power", ok:true, why:"This happened in Algeria, Kenya and Rhodesia, for example."},
       {t:"Colonies that had already joined the UN", why:"Colonies only joined the UN after independence. India and the Philippines were rare exceptions."},
@@ -3584,7 +3584,7 @@ ICA.addUnit({
       {t:"“India took independence in 1947 by defeating the British army in a series of large battles.”", why:"Independence came through mass protest and talks. The British army wasn’t beaten in battle."},
       {t:"“Britain gave independence because Indians never asked for it.”", why:"Indians organized for decades because they wanted to rule themselves."},
       {t:"“India became independent in 1960, the Year of Africa.”", why:"India became independent in 1947."}]},
-    {id:"e2u12-q42", lesson:"e2u12-l7", level:3, q:"A regional association had 80 member states, and 20 new states joined. Using the lesson’s method, what share of the final membership are the new members?", options:[
+    {id:"e2u12-q42", lesson:"e2u12-l7", level:3, q:"A regional association had 80 member states, and 20 new states joined. What share of the final membership are the new members?", options:[
       {t:"25%", why:"You calculated 20 ÷ 80. That compares the new members with the old ones, not with the final total."},
       {t:"20%", ok:true, why:"The final membership is 80 + 20 = 100 states, and 20 ÷ 100 × 100 = 20%."},
       {t:"80%", why:"80% is the share of the original members."},
@@ -3600,16 +3600,16 @@ ICA.addUnit({
       {t:"Cuba left the Soviet bloc", why:"Cuba stayed an ally of the Soviet Union."},
       {t:"The USSR removed its missiles; the US promised not to invade", ok:true, why:"The US also agreed in secret to remove its missiles from Turkey."}]},
     {id:"e2u12-q45", lesson:"e2u12-l8", level:2, q:"What does “mutually assured destruction” mean?", options:[
-      {t:"Both superpowers agreed to destroy their weapons", why:"If both sides destroyed their weapons, that would be disarmament. MAD is about deterrence."},
+      {t:"Both superpowers agreed to destroy their weapons", why:"If both sides destroyed their weapons, that would be disarmament. Mutually assured destruction is about deterrence."},
       {t:"If either side attacked with nuclear weapons, both would be destroyed", ok:true, why:"This threat was meant to stop either side from attacking."},
       {t:"Every country could destroy every other country", why:"Only the superpowers had enough weapons for this."},
       {t:"The UN promised to destroy any country that used nuclear weapons first", why:"The UN never made a promise like this."}]},
-    {id:"e2u12-q46", lesson:"e2u12-l8", level:2, q:"Why does the lesson say the blocs were “never neat”?", options:[
+    {id:"e2u12-q46", lesson:"e2u12-l8", level:2, q:"Why were the two Cold War blocs never as simple and united as they looked?", options:[
       {t:"Because China split from the Soviet Union and many states were non-aligned", ok:true, why:"The groups were looser than they looked, and they changed over time."},
       {t:"Because NATO and the Warsaw Pact had the same members", why:"NATO and the Warsaw Pact were rival alliances with different members."},
       {t:"Because there were no communist states outside Europe", why:"China, Vietnam, North Korea and Cuba were all communist states."},
       {t:"Because the United States joined the Warsaw Pact", why:"The Soviet Union led the Warsaw Pact, and the United States never joined it."}]},
-    {id:"e2u12-q47", lesson:"e2u12-l8", level:3, q:"Isabel reads: “The Cold War was a peaceful standoff.” She lives in Guatemala. Which response fits the lesson best?", options:[
+    {id:"e2u12-q47", lesson:"e2u12-l8", level:3, q:"Isabel reads: “The Cold War was a peaceful standoff.” She lives in Guatemala. Which response is best?", options:[
       {t:"It is accurate everywhere, because the superpowers never fought", why:"It’s true that the superpowers never fought each other directly. But many countries suffered wars and coups."},
       {t:"It fits Europe, not Guatemala, where the CIA organized a coup in 1954", ok:true, why:"The Cold War looked very different in different regions."},
       {t:"It is wrong because the superpowers fought a short nuclear war during the crisis of 1962", why:"There was no nuclear war. The crisis of 1962 ended without one."},
@@ -3629,17 +3629,17 @@ ICA.addUnit({
       {t:"Nairobi, 1985", why:"The conference in Nairobi was the third one."},
       {t:"Copenhagen, 1980", why:"The conference in Copenhagen was the second one."},
       {t:"Beijing, 1995", ok:true, why:"In Beijing, 189 countries adopted the Platform for Action."}]},
-    {id:"e2u12-q51", lesson:"e2u12-l9", level:2, q:"US women won the vote in 1920. Why does the lesson say many Black women could not use it until after 1965?", options:[
+    {id:"e2u12-q51", lesson:"e2u12-l9", level:2, q:"US women won the vote in 1920. Why could many Black women not use it until after 1965?", options:[
       {t:"The 1920 law excluded them by name", why:"The law covered all women. What stopped them were local rules and violence."},
       {t:"Local tests, taxes and violence blocked them", ok:true, why:"The Voting Rights Act of 1965 was aimed at barriers like these."},
-      {t:"They lived in states that had not yet joined the United States in 1920", why:"The lesson doesn’t give this as the reason."},
+      {t:"They lived in states that had not yet joined the United States in 1920", why:"By 1920 there were already 48 states, including all the Southern states where many Black women lived."},
       {t:"They chose not to vote", why:"Many Black women tried to vote, but rules and intimidation stopped them."}]},
     {id:"e2u12-q52", lesson:"e2u12-l9", level:2, q:"After the Sharpeville killings in 1960, what did South Africa’s government do?", options:[
       {t:"It released Nelson Mandela", why:"Mandela was released in 1990, thirty years later."},
       {t:"It banned the ANC and the Pan Africanist Congress", ok:true, why:"Both movements then turned to armed struggle."},
       {t:"It held the first democratic election", why:"The first democratic election was in 1994."},
       {t:"It ended the pass laws at once", why:"The pass laws stayed for many more years."}]},
-    {id:"e2u12-q53", lesson:"e2u12-l9", level:3, q:"A classmate says: “Rights movements only succeed if they get a new law.” Which example from the lesson best challenges this?", options:[
+    {id:"e2u12-q53", lesson:"e2u12-l9", level:3, q:"A classmate says: “Rights movements only succeed if they get a new law.” Which example best challenges this?", options:[
       {t:"The Civil Rights Act of 1964", why:"This is a new law, so it supports what your classmate says."},
       {t:"New Zealand’s Electoral Act of 1893", why:"This is a law too, so it doesn’t challenge what your classmate says."},
       {t:"US women’s vote in 1920, which many Black women could not use until after 1965", ok:true, why:"These women had the right on paper, but in practice they had to go on fighting for it."},
@@ -3659,7 +3659,7 @@ ICA.addUnit({
       {t:"Rising prices together with slow growth and rising unemployment", ok:true, why:"The oil shocks helped to cause it in many countries that imported oil."},
       {t:"A fixed exchange rate system", why:"The system of fixed exchange rates was called Bretton Woods."},
       {t:"A ban on oil exports", why:"A ban like that is called an embargo, and it helped to cause stagflation."}]},
-    {id:"e2u12-q57", lesson:"e2u12-l10", level:2, q:"Why did the debt crisis begin in 1982, according to the lesson?", options:[
+    {id:"e2u12-q57", lesson:"e2u12-l10", level:2, q:"Why did a debt crisis begin in many developing countries in 1982?", options:[
       {t:"Oil prices fell to zero", why:"Oil prices never fell to zero."},
       {t:"The World Trade Organization banned new loans", why:"The WTO was only founded in 1995, and it doesn’t make loans."},
       {t:"Higher US interest rates made loans costlier", ok:true, why:"Many countries had borrowed in the 1970s, and now they couldn’t pay."},
@@ -3674,10 +3674,10 @@ ICA.addUnit({
       {t:"The increase is 300%, not 400%", ok:true, why:"With a 400% increase, the price would go from 2 to 10."},
       {t:"The increase is 600%", why:"The price rose by 6, but that’s an amount, not a percentage."},
       {t:"The increase is 75%", why:"You divided the rise by the new price. Divide it by the starting price instead."}]},
-    {id:"e2u12-q60", lesson:"e2u12-l10", level:3, q:"Two economists argue. One says East Asia grew because of free markets; the other says because of active governments. What does the lesson suggest?", options:[
-      {t:"The first is right, because the World Bank said so in its 1993 report on East Asia", why:"The World Bank stressed markets, but other economists disagree. The lesson presents both views."},
-      {t:"The second is right, because markets never help growth", why:"The lesson doesn’t say this. Exports and trade mattered too."},
-      {t:"Both views have evidence, and many economists think several causes played a part", ok:true, why:"The lesson also mentions schooling and land reform."},
+    {id:"e2u12-q60", lesson:"e2u12-l10", level:3, q:"Two economists argue. One says East Asia grew because of free markets; the other says because of active governments. What is the most careful conclusion?", options:[
+      {t:"The first is right, because the World Bank said so in its 1993 report on East Asia", why:"The World Bank stressed markets, but other economists disagree, so one report can’t settle the question."},
+      {t:"The second is right, because markets never help growth", why:"Markets can help growth, and in East Asia exports and trade mattered."},
+      {t:"Both views have evidence, and many economists think several causes played a part", ok:true, why:"Each view can point to evidence, and schooling and land reform are also part of the story."},
       {t:"Neither matters, because East Asia did not grow fast", why:"East Asia did grow very fast from the 1960s."}]},
     {id:"e2u12-q61", lesson:"e2u12-l11", level:1, q:"On which date was the Berlin Wall opened?", options:[
       {t:"August 13, 1961", why:"On that day, East Germany began to build the Wall."},
@@ -3737,7 +3737,7 @@ ICA.addUnit({
     {id:"e2u12-q72", lesson:"e2u12-l12", level:3, q:"Two textbooks from different countries describe the same war differently. What should a careful reader do first?", options:[
       {t:"Choose the textbook from their own country, since a country always knows its own history best", why:"Every account has a point of view, and that includes the one from your own country."},
       {t:"Reject both, because history is only opinion", why:"Many facts are well documented. The accounts mostly differ in meaning and emphasis."},
-      {t:"Separate agreed facts from meanings, and check sources", ok:true, why:"You practiced these habits all through the History primer."},
+      {t:"Separate agreed facts from meanings, and check sources", ok:true, why:"These habits show you where the two books really disagree, and which claims have good evidence behind them."},
       {t:"Average the two accounts", why:"You can’t take the average of two accounts. Compare their evidence instead."}]}
   ]
 });

@@ -61,7 +61,7 @@ window.PLAB = [
         {code:"total = 47.80\npeople = 3\n\neach = f\"{total / people:.2f}\"\nprint(\"Each person pays \" + each)", expect:"should hold the number"}],
  tests:[{t:"each is the share, rounded to 2 decimals", var:"each", expect:15.93, msg:"each should be total divided by people, rounded to 2 decimal places with round(…, 2)."},
         {t:"Prints the sentence", out:"Each person pays 15.93"},
-        {t:"Works it out from total and people", sub:[["^(\\s*total\\s*=\\s*)47\\.80?\\b", "\\g<1>20.00"]], var:"each", expect:6.67, out:"Each person pays 6.67", msg:"Calculate it from total and people rather than typing the answer: with a bill of 20.00, each person should pay 6.67.", submsg:"Keep the starting line total = 47.80: this test changes the bill to check your code works the share out."}],
+        {t:"Works it out from total and people", sub:[["^(\\s*total\\s*=\\s*)47\\.80?\\b", "\\g<1>20.00"]], var:"each", expect:6.67, out:"Each person pays 6.67", msg:"Calculate it from total and people rather than typing the answer: with a bill of 20.00, each person should pay 6.67.", submsg:"Keep the starting line total = 47.80: this test changes the bill to check that your code calculates the share."}],
  hints:["Division is /. So total / people gives the share (with lots of decimals).", "round(number, 2) rounds to 2 decimal places: round(3.14159, 2) is 3.14."],
  explain:"`/` always gives a decimal number (a **float**). `//` divides and throws away the remainder, which is wrong for money. `round(x, 2)` keeps 2 decimal places. One small surprise: computers store decimals in binary, so sums like 0.1 + 0.2 give 0.30000000000000004. That’s why rounding before you show money matters."},
 
@@ -97,7 +97,7 @@ window.PLAB = [
         {t:"Exactly 30: free delivery, then thanks", inputs:["30"], out:"Free delivery!\nThanks for your order.", msg:"At exactly 30 (30 counts as “30 or more”, so use >=):"},
         {t:"12: only thanks", inputs:["12"], out:"Thanks for your order.", msg:"For an order of 12, only the thank-you line should print. It starts at the left edge, outside the if, so it runs every time."},
         {t:"29.99: only thanks", inputs:["29.99"], out:"Thanks for your order.", msg:"For an order of 29.99:"},
-        {t:"Uses an if", src:"^\\s*if\\b", msg:"Use an if line to decide whether to print Free delivery!."}],
+        {t:"Uses an if", src:"^\\s*if\\b", msg:"Use an if line to decide whether to print Free delivery!"}],
  hints:["“30 or more” is total >= 30. The if line ends with a colon, and the line under it needs 4 spaces in front.", "Leave the thank-you line at the left edge: it’s outside the if, so it runs whether the condition was true or not."],
  explain:"An `if` with no `else` runs its indented lines only when the condition is True, and skips them otherwise. Lines back at the left edge run every time. `>=` means “greater than or equal to”, so an order of exactly 30 gets free delivery."},
 
@@ -354,7 +354,7 @@ window.PLAB = [
         {code:"price = float(input(\"Price of one ticket? \"))\ncount = int(input(\"How many tickets? \"))\nprint(\"Total: \" + str(price * count))", expect:".0"}],
  tests:[{t:"12 and 3 tickets: Total: 36", inputs:["12", "3"], out:"Total: 36"},
         {t:"8 and 5 tickets: Total: 40", inputs:["8", "5"], out:"Total: 40", msg:"For a price of 8 and 5 tickets, it should print Total: 40."}],
- hints:["input() always gives text. \"12\" * \"3\" doesn’t make sense, so convert both with int(…).", "Then \"Total: \" + 36 fails too: you can’t + text and a number. Use str(total), or an f-string."],
+ hints:["input() always gives text. \"12\" * \"3\" doesn’t make sense, so convert both with int(…).", "Then \"Total: \" + 36 fails too: you can’t use + to join text and a number. Use str(total), or an f-string."],
  explain:"This is the most common beginner bug: `input()` gives **text**, even when someone types digits. Convert with `int()` (whole numbers) or `float()` (decimals) before math, and convert back with `str()` (or use an f-string) when building a sentence. Fun fact: `\"12\" * 3` is allowed, and gives `\"121212\"`."},
 
 /* ---------------- Unit 9 (Thinking in algorithms, t2u11) ---------------- */
@@ -372,7 +372,7 @@ window.PLAB = [
         {t:"Works when every day is below zero", call:"highest_so_far", args:[[-5, -2, -8]], expect:[-5, -2, -2], msg:"With every day below zero it should still work. Start from the first temperature (temps[0]), not 0: 0 would be higher than all of them."},
         {t:"An empty list gives an empty list", call:"highest_so_far", args:[[]], expect:[]},
         {t:"One day", call:"highest_so_far", args:[[7]], expect:[7]},
-        {t:"Ties and a drop", call:"highest_so_far", args:[[3, 3, 1]], expect:[3, 3, 3]}],
+        {t:"Equal values, then a lower one", call:"highest_so_far", args:[[3, 3, 1]], expect:[3, 3, 3]}],
  hints:["Keep one variable, highest, that starts as the first temperature. For each t, if t > highest, update highest. Then append highest to result, on every round.", "The empty list has no first item: check if len(temps) == 0: return result before you read temps[0]. (Or start highest at None and treat None as “nothing yet”.)"],
  explain:"This is a **running maximum**: one pass through the list, remembering the best so far, like the `largest` function in the lesson. Starting from the first item (not 0) makes no guess about the values. Each day is looked at once. Calling `max(temps[:i + 1])` for every day also works, but it looks at the earlier days again each time."},
 
@@ -411,7 +411,7 @@ window.PLAB = [
         {t:"Finds the first item", call:"binary_search", args:[[3, 8, 12, 15, 21, 27, 34, 40, 46, 52, 58, 63, 70, 77, 85, 91], 3], expect:[0, 4]},
         {t:"A one-item list takes 1 check", call:"binary_search", args:[[5], 5], expect:[0, 1]},
         {t:"An empty list takes 0 checks", call:"binary_search", args:[[], 3], expect:[null, 0], msg:"With an empty list the loop never runs, so return None, 0."}],
- hints:["Put checks = 0 before the while loop, and checks += 1 as the first line inside it, straight after mid is worked out.", "A function can return two values separated by a comma: return mid, checks. The caller unpacks them with position, checks = binary_search(…)."],
+ hints:["Put checks = 0 before the while loop, and checks += 1 as the first line inside it, right after mid is worked out.", "A function can return two values separated by a comma: return mid, checks. The caller unpacks them with position, checks = binary_search(…)."],
  explain:"Each check halves what’s left, so 100 items need at most 7 checks (2⁷ = 128 ≥ 100), and a million need only 20. That is **O(log n)** growth. The catch: the list must already be sorted, or the halving goes the wrong way. Python’s `bisect` module has a ready-made binary search."},
 
 {id:"pl-selection", group:"algo", title:"Selection sort, pass by pass", lesson:"t2u11-l3",
@@ -606,7 +606,7 @@ window.PLAB = [
  tests:[{t:"Numbers Mon to Fri from 1 to 5", out:"1 Mon\n2 Tue\n3 Wed\n4 Thu\n5 Fri"},
         {t:"Works for any list of days", sub:[["^(\\s*days\\s*=\\s*)\\[[^\\]]*\\]", "\\g<1>[\"Sat\", \"Sun\"]"]], out:"1 Sat\n2 Sun", msg:"With days = [\"Sat\", \"Sun\"] it should print 1 Sat and 2 Sun. Use len(days) or enumerate rather than a fixed number like 5.", errmsg:"With days = [\"Sat\", \"Sun\"] the program crashes. Use len(days) or enumerate rather than a fixed number like 5, so it works for any list.", submsg:"Keep the line days = [\"Mon\", …]: this test changes the list to check the loop works for any length."}],
  hints:["List positions start at 0: days[0] is \"Mon\" and days[4] is \"Fri\". days[5] doesn’t exist.", "Loop over range(len(days)) (0 to 4) and print i + 1, or use enumerate(days, start=1)."],
- explain:"An **off-by-one** error is being one step too far or too short, here because people count from 1 but list positions start at 0. `enumerate(days, start=1)` hands you both the friendly number and the item, so there’s no index arithmetic to get wrong."},
+ explain:"An **off-by-one** error is being one step too far or too short, here because people count from 1 but list positions start at 0. `enumerate(days, start=1)` gives you both the number, counting from 1, and the item, so there’s no index arithmetic to get wrong."},
 
 /* ---------------- Unit 11 (Code quality and AI coding tools, t2u10) ---------------- */
 {id:"pl-names", group:"fix", title:"Rename unclear names", lesson:"t2u10-l1",
@@ -679,7 +679,7 @@ window.PLAB = [
         {t:"2024 is, 2023 isn’t", py:"ns['is_leap_year'](2024) is True and ns['is_leap_year'](2023) is False", msg:"is_leap_year(2024) should still be True and is_leap_year(2023) False."},
         {t:"2100 isn’t, 1600 is", py:"ns['is_leap_year'](2100) is False and ns['is_leap_year'](1600) is True", msg:"Check the special cases first: divides by 400 → True; otherwise divides by 100 → False; otherwise divides by 4."}],
  hints:["The new tests: assert not is_leap_year(1900) and assert is_leap_year(2000). Run: the 1900 one fails, which proves the bug.", "Check the special cases first: if year % 400 == 0: return True. Then if year % 100 == 0: return False. Last: return year % 4 == 0."],
- explain:"Tests only check the questions they ask. The first two passed because neither asked about a century year, the **edge cases** of this rule. Good tests cover the normal case, each exception, and the exception to the exception (1900 and 2000). Then any later change that breaks the rule is caught right away."},
+ explain:"Tests only check the cases you give them. The first two passed because neither asked about a century year, the **edge cases** of this rule. Good tests cover the normal case, each exception, and the exception to the exception (1900 and 2000). Then any later change that breaks the rule is caught right away."},
 
 {id:"pl-ai-average", group:"fix", title:"Check AI-written code", lesson:"t2u10-l11",
  task:"Mei asked an AI assistant for a function that averages quiz scores. `None` means a student missed the quiz and should be **skipped**, but `0` is a real score. If there are no real scores, the function should return `None`.\n\nThe suggestion runs, but it’s wrong. Write `assert` tests for what Mei wants, then fix `average` so they pass:\n\n- `average([8, None, 6])` is `7`\n- `average([0, 10])` is `5`\n- `average([])` is `None` (test it with `is None`)",

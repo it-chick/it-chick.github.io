@@ -348,7 +348,7 @@ ICA.addUnit({
      id:"t7u8-l1-x1",
      after:1,
      type:"mcq",
-     q:"A farmer’s daughter shows her father one weather video in September, on her phone. In October, a survey asks the father the ITU question. What is his answer?",
+     q:"In September, a farmer’s daughter shows him one online weather video on her phone. In October, a survey that uses the ITU’s definition asks about him. Does he count as an internet user?",
      options:[
       {t:"No, because the phone isn’t his", why:"The ITU counts any device, even one that you borrow."},
       {t:"No, because one video isn’t enough", why:"The ITU doesn’t set a lowest amount of use, so one video is enough."},
@@ -701,7 +701,7 @@ ICA.addUnit({
      id:"t7u8-l2-x4",
      after:4,
      type:"sort",
-     q:"The Kenya debate: who would say this, the **authors** of the study or their **critics**?",
+     q:"A well-known study found that mobile money reduced poverty in Kenya. Who would say this, the **authors** of the study or their **critics**?",
      buckets:["The authors", "The critics"],
      items:[
       {t:"“We followed families for years while agents spread.”", b:0, why:"The authors followed many families over a long time, and this is the main strength of their study."},
@@ -981,7 +981,7 @@ ICA.addUnit({
      id:"t7u8-l3-x3",
      after:2,
      type:"sort",
-     q:"Which door is closed? Sort the situations.",
+     q:"What keeps each person out: price, skills, language or design?",
      buckets:["Price", "Skills", "Language", "Design"],
      items:[
       {t:"A student borrows a neighbor’s phone, because a new one costs two months’ pay", b:0, why:"The student can’t pay for a phone. The price is the problem here, even if data is cheap."},
@@ -1030,9 +1030,9 @@ ICA.addUnit({
      q:"“About half of websites use English, so half of everything people do online is in English.” What is the best answer?",
      options:[
       {t:"Websites aren’t everything: chats, calls and videos aren’t counted", ok:true, why:"The figure only counts websites. People do many other things online, and they do them in many languages."},
-      {t:"It’s correct, because websites are the main part of the internet", why:"People spend a lot of time in chats, videos and calls, and the survey doesn’t count these."},
-      {t:"It’s wrong, because English is used on almost all websites", why:"According to the survey, about half of websites use English."},
-      {t:"Nobody can know anything about the languages used on websites", why:"The survey does tell us something useful about websites. The mistake is to use it for everything people do online."}
+      {t:"It’s correct, because websites are the main part of the internet", why:"People spend a lot of time in chats, videos and calls, and a count of websites doesn’t include these."},
+      {t:"It’s wrong, because English is used on almost all websites", why:"About half of websites really do use English."},
+      {t:"Nobody can know anything about the languages used on websites", why:"The figure does tell us something useful about websites. The mistake is to use it for everything people do online."}
      ]
     },
     {
@@ -1569,7 +1569,7 @@ ICA.addUnit({
      id:"t7u8-l5-x2",
      after:2,
      type:"mcq",
-     q:"What does “no significant effect on school performance” mean in the study from Peru?",
+     q:"A large study in Peru gave schools laptops and found “no significant effect on school performance”. What does this mean?",
      options:[
       {t:"No child learned anything from having a laptop", why:"Some children may have learned something. Their computer skills clearly improved."},
       {t:"On average, schools with and without laptops had similar results", ok:true, why:"The study compared groups of schools, not single children. On average, the two groups had similar results."},
@@ -1581,7 +1581,7 @@ ICA.addUnit({
      id:"t7u8-l5-x3",
      after:8,
      type:"sort",
-     q:"UNICEF’s report on the PlayPump had good and bad news. Sort the findings.",
+     q:"The PlayPump was a water pump that children turned by playing. UNICEF’s report on it had good and bad news. Sort the findings.",
      buckets:["Spoke for the pump", "Spoke against it"],
      items:[
       {t:"It broke down less often than many handpumps", b:0, why:"If a village is far from a mechanic, it matters a lot that a pump doesn’t break often."},
@@ -1928,17 +1928,17 @@ ICA.addUnit({
      type:"match",
      q:"Match each claim with the size it is about.",
      pairs:[
-      ["“My five questions today hardly matter.”", "One person", "For short text questions, this is about right."],
+      ["“My five AI questions today hardly matter.”", "One person", "For short AI text questions, this is about right."],
       ["“If all web searches became simple AI questions, it would be under 1% of today’s total.”", "All simple questions", "The IEA made this comparison in 2026."],
-      ["“The total may double by 2030.”", "All data centers", "The total includes heavy AI tasks and everything in data centers that isn’t AI."],
-      ["“Our valley’s river can’t take another one.”", "One place", "This is about one river. World averages can’t tell you if it has enough water."]
+      ["“World electricity use by data centers may double by 2030.”", "All data centers", "The total includes heavy AI tasks and everything in data centers that isn’t AI."],
+      ["“Our valley’s river can’t cool another data center.”", "One place", "This is about one river. World averages can’t tell you if it has enough water."]
      ]
     },
     {
      id:"t7u8-l6-x6",
      after:7,
      type:"mcq",
-     q:"At a town meeting, a speaker says, “Anyone against this project wants to go back to candles.” What is the best reply?",
+     q:"At a town meeting, a speaker says, “Anyone against this data center wants to go back to candles.” What is the best reply?",
      options:[
       {t:"“And anyone in favor of it was paid by the company!”", why:"This reply makes the same mistake as the speaker. It attacks people instead of answering the question."},
       {t:"“You’re right, so let’s finish this meeting and vote.”", why:"If they vote now, nobody has answered the questions about water, power and taxes."},
@@ -2236,7 +2236,7 @@ ICA.addUnit({
      id:"t7u8-l7-x4",
      after:4,
      type:"mcq",
-     q:"What does the story of Agbogbloshie show best?",
+     q:"Agbogbloshie in Ghana was a scrapyard where old cables were burned. Around it, people also tested, fixed and sold used devices. What does its story show best?",
      options:[
       {t:"That used devices should never be sent to other countries", why:"Many of the devices worked or could be repaired, and families bought them."},
       {t:"That the smoke in the photos wasn’t a real problem", why:"The smoke was real, and it was dangerous for the workers and the neighbors."},
@@ -2543,7 +2543,7 @@ ICA.addUnit({
      id:"t7u8-l8-x1",
      after:1,
      type:"match",
-     q:"Match each problem with the measure that opens the right door.",
+     q:"Match each problem with the best solution.",
      pairs:[
       ["A valley has no signal at all", "A new network, perhaps run by the community", "People in the valley need a signal before anything else can help them."],
       ["Teenagers share one old phone and need to write job applications", "Computers and a helper in the library", "It’s easier to write an application on a big screen, with a person nearby who can help."],
@@ -2563,7 +2563,7 @@ ICA.addUnit({
      id:"t7u8-l8-x2",
      after:3,
      type:"number",
-     q:"In a program like the one in Tanzania, imagine that 500 women receive a phone. After a year, 34% still have it. How many phones are **no longer** with them?",
+     q:"A program gives 500 women a phone. After a year, 34% still have it. How many phones are **no longer** with them?",
      answer:330,
      tol:0,
      unit:"phones",
@@ -2604,7 +2604,7 @@ ICA.addUnit({
      id:"t7u8-l8-x5",
      after:7,
      type:"sort",
-     q:"“The last places” or “the nearest people”? Sort the arguments.",
+     q:"Where should money go first: to places without a signal, or to people who have one but aren’t online? Sort the arguments.",
      buckets:["First places without a signal", "First people already covered"],
      items:[
       {t:"“A storm warning can’t reach a valley without a network.”", b:0, why:"This side worries about the safety of people in remote places."},
@@ -2789,7 +2789,7 @@ ICA.addUnit({
    id:"t7u8-q10",
    lesson:"t7u8-l2",
    level:2,
-   q:"A video site adds automatic captions with many mistakes in names and numbers. What does the 2015 review on captions tell you about them?",
+   q:"A 2015 review found that captions help people understand and remember videos. A video site adds automatic captions with many mistakes in names and numbers. What does the review tell you about these?",
    options:[
     {t:"They will help everyone, because all captions help", why:"Wrong names and numbers can mislead people. The review doesn’t say that all captions help."},
     {t:"Not much, because captions full of mistakes are another case", ok:true, why:"The review’s results are about good captions. You can’t just use them for captions full of mistakes."},
@@ -2825,7 +2825,7 @@ ICA.addUnit({
    id:"t7u8-q13",
    lesson:"t7u8-l3",
    level:1,
-   q:"What does the affordability target compare the price of a basic plan with?",
+   q:"A UN target says that basic internet should be affordable. What does it compare the price of a basic plan with?",
    options:[
     {t:"Average monthly income per person", ok:true, why:"The plan should cost less than 2% of what people earn on average in a month."},
     {t:"The price of the same plan in rich countries", why:"If you only compare prices, you don’t see how much people earn."},
@@ -2849,7 +2849,7 @@ ICA.addUnit({
    id:"t7u8-q15",
    lesson:"t7u8-l3",
    level:2,
-   q:"A plan costs 5 a month. The average income is 400, and a farm worker earns 100. Which statement is right?",
+   q:"A UN target says basic internet should cost less than 2% of average monthly income. A plan costs 5 a month. The average income is 400, and a farm worker earns 100. Which statement is right?",
    options:[
     {t:"The plan is under the 2% line for both of them", why:"The worker earns 100, and 5 ÷ 100 = 5%. This is over the line."},
     {t:"It meets the target on average, but costs the worker 5%", ok:true, why:"For the average person, 5 ÷ 400 = 1.25%, which is under the line. The worker pays 5%, and this is well above it."},
@@ -2873,10 +2873,10 @@ ICA.addUnit({
    id:"t7u8-q17",
    lesson:"t7u8-l3",
    level:3,
-   q:"A government cuts the price of data by half. A year later, internet use has hardly changed. Which explanation fits best with this lesson?",
+   q:"A government cuts the price of data by half. A year later, internet use has hardly changed. Which explanation is best?",
    options:[
-    {t:"People don’t like cheap things, because they expect low quality", why:"The lesson doesn’t say this, and the government’s numbers don’t show it."},
-    {t:"Another door was closed, such as phone prices or skills", ok:true, why:"If something else is stopping people, cheaper data doesn’t change much."},
+    {t:"People don’t like cheap things, because they expect low quality", why:"Nothing in this case shows that people avoid data because it is cheap."},
+    {t:"Something else still kept people offline, such as phone prices or skills", ok:true, why:"If something else is stopping people, cheaper data doesn’t change much."},
     {t:"The signal must have become weaker in the same year", why:"The signal could be weaker, but the question doesn’t mention it."},
     {t:"A year is always too short to see any change in use", why:"A year can be enough. In 2026, the poorest countries gained users quickly."}
    ]
@@ -2909,10 +2909,10 @@ ICA.addUnit({
    id:"t7u8-q20",
    lesson:"t7u8-l4",
    level:1,
-   q:"What is NVDA, the program in the opening story?",
+   q:"What is NVDA?",
    options:[
     {t:"A game that teaches children to write programs", why:"NVDA isn’t a game. It reads aloud what is on a computer’s screen."},
-    {t:"A test that finds errors on web pages", why:"WebAIM does a test like this. NVDA is a tool for people who use a computer."},
+    {t:"A test that finds errors on web pages", why:"WebAIM, an accessibility group, runs a test like this. NVDA is a tool for people who use a computer."},
     {t:"A law about accessible shops in Europe", why:"The law about accessible shops is the European Accessibility Act."},
     {t:"A free screen reader started by two blind programmers", ok:true, why:"The two programmers made it because the common screen readers were too expensive."}
    ]
@@ -2969,7 +2969,7 @@ ICA.addUnit({
    id:"t7u8-q25",
    lesson:"t7u8-l5",
    level:1,
-   q:"What was UNICEF’s main advice about the PlayPump in 2007?",
+   q:"The PlayPump was a water pump that children turned by playing. What was UNICEF’s main advice about it in 2007?",
    options:[
     {t:"Ask communities first, and offer it as one choice", ok:true, why:"UNICEF didn’t say that the pump was useless. It said that communities should be able to choose."},
     {t:"Stop all water projects in southern Africa", why:"People really needed water, and the report didn’t say that projects should stop."},
@@ -3041,7 +3041,7 @@ ICA.addUnit({
    id:"t7u8-q31",
    lesson:"t7u8-l6",
    level:1,
-   q:"What is **indirect** water in this lesson?",
+   q:"When we count the water a data center uses, what is **indirect** water?",
    options:[
     {t:"Water that a data center takes from a river without a permit", why:"A missing permit is a question of law. It doesn’t make the water indirect."},
     {t:"Water that flows through the pipes and is used again", why:"This water goes around inside the site, so it’s direct."},
@@ -3077,7 +3077,7 @@ ICA.addUnit({
    id:"t7u8-q34",
    lesson:"t7u8-l6",
    level:2,
-   q:"A company moves from cooling with water to cooling with air. What should a careful reader ask next?",
+   q:"A company moves its data center from cooling with water to cooling with air. What should a careful reader ask next?",
    options:[
     {t:"Is air cheaper to buy than water in this region?", why:"Air is free, but the machines that move it cost money."},
     {t:"Will the site need more electricity now, and from where?", ok:true, why:"Cooling with air can need more power, and the power stations may use water."},
@@ -3089,7 +3089,7 @@ ICA.addUnit({
    id:"t7u8-q35",
    lesson:"t7u8-l6",
    level:3,
-   q:"Speaker A: “Data centers use under 2% of the world’s electricity.” Speaker B: “In our region they use a fifth, and the network is full.” Which reply is best?",
+   q:"A town is deciding on a data center. Speaker A: “Data centers use under 2% of the world’s electricity.” Speaker B: “In our region they use a fifth, and the power network is full.” Which reply is best?",
    options:[
     {t:"“A is right, because the world is bigger than one region.”", why:"The figure for the world can’t tell you if one region’s network is full."},
     {t:"“Both can be right. For this decision, the local figure matters more.”", ok:true, why:"A talks about the world, and B talks about the region. The new site would use the region’s network, so that figure matters more here."},
@@ -3221,7 +3221,7 @@ ICA.addUnit({
    id:"t7u8-q46",
    lesson:"t7u8-l8",
    level:2,
-   q:"A program gives refurbished laptops to students. Which plan learned most from the study in Tanzania?",
+   q:"In a study in Tanzania, women got phones, but most of the phones were later gone. A program now gives students used laptops. Which plan learns most from that study?",
    options:[
     {t:"Give out all laptops on one day, and take a photo", why:"The photo shows that the laptops arrived. It doesn’t show what happens after a year."},
     {t:"Check after a year who still has and uses them", ok:true, why:"In Tanzania, most phones were gone after about a year. A program should expect this and check."},

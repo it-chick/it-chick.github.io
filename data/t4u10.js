@@ -152,7 +152,7 @@ ICA.addUnit({
       {t:"Notably, owing to the online nature of the survey methodology, 12 older residents did not participate.", why:"The writer has only replaced one set of wordy phrases with another (“owing to the online nature of the survey methodology”)."},
       {t:"Older people don’t use the internet, so they didn’t take part.", why:"The writer now makes a claim about all older people, which the data don’t support. The register is also informal."}
     ]},
-    {id:"t4u10-l1-x7", type:"mcq", q:"Lucía, writing in her second language, copies the phrase “There is some evidence to suggest that…” from the Academic Phrasebank into her discussion section. Is that plagiarism?", options:[
+    {id:"t4u10-l1-x7", type:"mcq", q:"Lucía, writing in her second language, copies “There is some evidence to suggest that…” from the Academic Phrasebank, an online collection of phrases, into her discussion section. Is that plagiarism?", options:[
       {t:"No. It is a general phrase that carries no one’s ideas.", ok:true, why:"The Phrasebank itself says that reusing its phrases is not plagiarism. You plagiarize when you present someone else’s ideas or words as your own. Everyone who writes academic texts shares stock phrases like this one, and the Phrasebank collects them for that reason."},
       {t:"Yes. Any phrase taken from a website must be quoted and cited.", why:"You do need to cite someone’s idea, finding or distinctive wording. But a general phrase like this one belongs to everyone who writes in the language."},
       {t:"Yes, unless she changes every word to avoid matching software.", why:"Similarity software flags lots of common phrases in every paper. Tutors and editors check whether ideas and content were copied, and stock phrases don’t matter to them."},
@@ -771,16 +771,16 @@ ICA.addUnit({
     {id:"t4u10-l5-x2", type:"sort", q:"Sort each feature: is it typical of the **research-first** model or the **coursework-first** model? (Real programs can mix them.)", buckets:["Research first","Coursework first"], items:[
       {t:"Applying with a specific project, often to a named supervisor", b:0, why:"In research-first systems, you usually apply for a particular project with particular supervisors."},
       {t:"A comprehensive or qualifying exam after one or two years of courses", b:1, why:"The US Council of Graduate Schools describes this exam as the step that leads to candidacy in North American programs."},
-      {t:"Confirmation of doctoral status at the first annual review", b:0, why:"QAA describes this early review in UK doctorates. Other research-first systems have a similar step."},
+      {t:"Confirmation of doctoral status at the first annual review", b:0, why:"The UK’s Quality Assurance Agency for Higher Education (QAA) describes this early review in UK doctorates. Other research-first systems have a similar step."},
       {t:"Admission to candidacy, often around the end of the second year", b:1, why:"In the North American model, you become a candidate after the coursework and the qualifying exam."},
-      {t:"A dissertation committee of three to five faculty", b:1, why:"The CGS describes committees of this size, and the main advisor chairs them."},
-      {t:"A closed viva with an internal and an external examiner", b:0, why:"QAA describes this as the usual format in the UK: a closed oral exam with one examiner from the university and one from outside."}
+      {t:"A dissertation committee of three to five faculty", b:1, why:"The US Council of Graduate Schools describes committees of this size, and the main advisor chairs them."},
+      {t:"A closed viva with an internal and an external examiner", b:0, why:"The UK’s Quality Assurance Agency (QAA) describes this as the usual format there: a closed oral exam with one examiner from the university and one from outside."}
     ]},
     {id:"t4u10-l5-x3", type:"match", q:"Match each degree or term to what it usually means.", pairs:[
       ["Taught master’s","Modules plus, often, a research project and a research paper","In a taught master’s, you mostly take courses, and there’s often a large project too."],
-      ["Research master’s (for example, MRes or MPhil)","Mostly an individual research project assessed by a thesis","QAA counts the MPhil, MLitt and MRes as research master’s degrees."],
-      ["Professional doctorate","Taught elements plus a research project, often for mid-career professionals","QAA describes professional doctorates like this."],
-      ["PhD by publication","Published peer-reviewed papers plus a linking commentary","QAA describes this route, and there’s usually an oral exam afterwards."]
+      ["Research master’s (for example, MRes or MPhil)","Mostly an individual research project assessed by a thesis","QAA, the UK’s quality agency, counts these as research master’s degrees."],
+      ["Professional doctorate","Taught elements plus a research project, often for mid-career professionals","The UK’s quality agency, QAA, describes them like this."],
+      ["PhD by publication","Published peer-reviewed papers plus a linking commentary","The UK’s quality agency, QAA, says an oral exam usually follows."]
     ]},
     {id:"t4u10-l5-x4", type:"order", q:"Put these milestones of a typical research-first doctorate in order. (Names and timing vary; ethics approval, where needed, fits in wherever data collection starts.)", items:[
       {t:"Write and agree a research proposal", why:"The proposal comes first, because it sets out the question, the methods and the plan."},
@@ -790,7 +790,7 @@ ICA.addUnit({
       {t:"Oral examination, then any corrections", why:"The exam comes last. You often have to make minor or major corrections before you get the degree."}
     ]},
     {id:"t4u10-l5-x5", type:"mcq", q:"Mei passes her UK viva “with minor amendments”. What does that usually mean?", options:[
-      {t:"She will be awarded the doctorate once she makes small corrections, usually within a few months.", ok:true, why:"QAA lists minor amendments as a common result. Candidates typically get three to six months to make them."},
+      {t:"She will be awarded the doctorate once she makes small corrections, usually within a few months.", ok:true, why:"The UK’s Quality Assurance Agency (QAA) lists minor amendments as a common result. Candidates typically get three to six months to make them."},
       {t:"She has failed and must start again.", why:"Mei has passed, and she only has to fix small things. Failing outright is a different result, and it’s rare."},
       {t:"She receives a grade of B instead of A.", why:"UK doctorates don’t get grades. You either pass or fail."},
       {t:"She must take a year of extra coursework.", why:"Amendments are corrections to the thesis, so Mei doesn’t have to take any courses."}
@@ -1369,7 +1369,7 @@ ICA.addUnit({
      {t:"Medication errors are bad.", why:"Everyone agrees that medication errors are bad, so the writer has nothing to argue."},
      {t:"This report is about handovers.", why:"The writer only announces the topic here and doesn’t make a claim about it."},
      {t:"Hospitals have day and night shifts.", why:"It’s simply a fact that hospitals have day and night shifts, so there’s no argument here."}]},
-   {id:"t4u10-q03", lesson:"t4u10-l1", level:1, q:"In the four-move paragraph pattern, what does the **analysis** sentence do?", options:[
+   {id:"t4u10-q03", lesson:"t4u10-l1", level:1, q:"A paragraph often has four parts: topic sentence, evidence, analysis and link. What does the **analysis** sentence do?", options:[
      {t:"Explains what the evidence means for the point", ok:true, why:"The analysis connects the evidence to the claim. Without it, a paragraph is just a summary."},
      {t:"States the paragraph’s main point in the writer’s own words", why:"The main point of a paragraph goes in the topic sentence."},
      {t:"Gives the data or quotation", why:"Data and quotations are the evidence. The analysis comes after them."},
@@ -1410,7 +1410,7 @@ ICA.addUnit({
      {t:"An outline written backwards, starting with the conclusion and ending with the introduction", why:"A reverse outline doesn’t go backwards. You make it from the finished draft."},
      {t:"The reference list sorted in reverse order", why:"A reverse outline has nothing to do with the reference list."},
      {t:"A plan made before any research", why:"If you plan before the research, you make an ordinary outline or a proposal."}]},
-   {id:"t4u10-q11", lesson:"t4u10-l2", level:1, q:"Which is the best order for later passes on a draft?", options:[
+   {id:"t4u10-q11", lesson:"t4u10-l2", level:1, q:"You have finished a first draft. What is the best order for the later rounds of work on it?", options:[
      {t:"Revise, then edit, then proofread", ok:true, why:"Start with the argument and the structure, then edit the sentences, and look for typos last. If you make the big changes first, you don’t polish text that you’ll cut later."},
      {t:"Proofread, then edit, then revise", why:"If you proofread first, you waste effort on text that may disappear."},
      {t:"Edit, then proofread, then revise", why:"When you revise, you may change whole sections. Then you’d lose some of the editing you’ve already done."},
@@ -1514,7 +1514,7 @@ ICA.addUnit({
      {t:"Forward it to colleagues as a good opportunity", why:"His colleagues would then get an invitation that’s probably predatory."}]},
    {id:"t4u10-q31", lesson:"t4u10-l4", level:2, q:"Which belongs in a journal cover letter?", options:[
      {t:"A statement that the paper isn’t under consideration elsewhere", ok:true, why:"The statement means that the paper isn’t published or under review anywhere else. It’s on the list in Taylor & Francis’s guidance, because a journal wants to be the only one that has your paper."},
-     {t:"The full abstract pasted in", why:"The guidance tells you not to copy the abstract. Explain in your own words why the paper matters and why it fits the journal."},
+     {t:"The full abstract pasted in", why:"Taylor & Francis’s guidance says not to copy the abstract. Explain in your own words why the paper matters and why it fits the journal."},
      {t:"Three pages of extra methods detail that didn’t fit in the paper", why:"A cover letter should be one page at most."},
      {t:"A request for guaranteed acceptance", why:"No genuine journal can guarantee that it will accept your paper."}]},
    {id:"t4u10-q32", lesson:"t4u10-l4", level:2, q:"A reviewer asks Ana to add a control variable she didn’t collect. What should her response letter say?", options:[
@@ -1543,27 +1543,27 @@ ICA.addUnit({
      {t:"It is only available to professors", why:"Anyone can register for free, and you don’t need to work at an institution."},
      {t:"It guarantees the quality of your research", why:"An ORCID iD tells people who you are. It doesn’t say how good your work is."}]},
    /* ---- Lesson 5 ---- */
-   {id:"t4u10-q37", lesson:"t4u10-l5", level:1, q:"Which is an example of a research master’s degree, according to the UK’s QAA?", options:[
+   {id:"t4u10-q37", lesson:"t4u10-l5", level:1, q:"Which is an example of a research master’s degree, according to the UK’s Quality Assurance Agency for Higher Education (QAA)?", options:[
      {t:"MPhil", ok:true, why:"QAA lists the MPhil, MLitt and MRes as examples of research master’s degrees."},
      {t:"A bachelor’s degree with honors", why:"A bachelor’s degree with honors is an undergraduate degree."},
      {t:"A professional doctorate", why:"A professional doctorate is one level higher than a master’s."},
      {t:"A high school diploma", why:"You get a high school diploma before you go to university."}]},
    {id:"t4u10-q38", lesson:"t4u10-l5", level:2, q:"Tomás starts a coursework-first doctorate in North America. What usually comes before admission to candidacy?", options:[
-     {t:"Coursework, a qualifying exam and an approved proposal", ok:true, why:"The qualifying exam is also called a comprehensive exam. The Council of Graduate Schools and UBC both describe these steps before candidacy."},
+     {t:"Coursework, a qualifying exam and an approved proposal", ok:true, why:"The qualifying exam is also called a comprehensive exam. The Council of Graduate Schools and the University of British Columbia both describe these steps before candidacy."},
      {t:"The final dissertation defense", why:"The defense comes at the very end, after Tomás has become a candidate and done his research."},
      {t:"Publication of three journal articles in high-ranking journals", why:"There’s no general rule that you need published articles to become a candidate."},
      {t:"A UK-style viva", why:"A viva is usually the final exam in the UK. It isn’t a step to candidacy in North America."}]},
    {id:"t4u10-q39", lesson:"t4u10-l5", level:1, q:"How do the UK and the US typically use “thesis” and “dissertation”?", options:[
-     {t:"The other way round: a UK doctorate has a thesis, a US one a dissertation", ok:true, why:"Oxford’s guidance says that the two countries use the words the opposite way around. Some universities do it differently."},
+     {t:"In opposite ways: a UK doctorate has a thesis, a US one a dissertation", ok:true, why:"Oxford’s guidance says that the two countries use the words the opposite way around. Some universities do it differently."},
      {t:"Exactly the same way in both", why:"The two countries typically use the words the opposite way around."},
      {t:"Neither country uses the word “thesis”", why:"Both countries use both words, but for different levels."},
      {t:"“Dissertation” always means a short undergraduate essay, in every country", why:"The meaning depends on the country and the university."}]},
-   {id:"t4u10-q40", lesson:"t4u10-l5", level:2, q:"In a UK viva, who is usually present, according to QAA?", options:[
+   {id:"t4u10-q40", lesson:"t4u10-l5", level:2, q:"In a UK viva (the oral exam for a doctorate), who is usually present, according to the Quality Assurance Agency (QAA)?", options:[
      {t:"At least two examiners, usually one internal and one external", ok:true, why:"The candidate is there too, of course. According to QAA, an independent chair may also attend, or the supervisor as an observer."},
      {t:"A public audience of family, friends and other doctoral students", why:"Some other European countries have public defenses with an audience like this. A UK viva is normally closed."},
      {t:"Only the supervisor", why:"Supervisors don’t examine their own students."},
      {t:"A committee of ten professors", why:"Ten professors would be very unusual in the UK."}]},
-   {id:"t4u10-q41", lesson:"t4u10-l5", level:1, q:"Which outcome does QAA describe as happening for only a minority of UK doctoral candidates?", options:[
+   {id:"t4u10-q41", lesson:"t4u10-l5", level:1, q:"Which outcome does the UK’s Quality Assurance Agency (QAA) describe as happening for only a minority of UK doctoral candidates?", options:[
      {t:"Failing the doctoral assessment outright", ok:true, why:"Most candidates pass, and they often have to make some amendments."},
      {t:"Passing with minor amendments", why:"Many candidates pass with minor amendments, so this is common."},
      {t:"Passing with major amendments", why:"Passing with major amendments is also a recognized result, and it’s fairly common."},

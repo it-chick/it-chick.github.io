@@ -146,7 +146,7 @@ ICA.addUnit({
       {t:"Shows whether each part really says something", b:1, why:"If you can’t write a full sentence for a part, you don’t know yet what that part will say."},
       {t:"“Costs: staff, heating”", b:0, why:"This line uses short phrases, so it belongs to a scratch outline."},
       {t:"Each point can become a topic sentence", b:1, why:"In a sentence outline, each line is already a full sentence that states a point."}]},
-    {id:"w1u5-l1-x5", after:9, type:"mcq", q:"Bilal’s reverse outline shows background in paragraphs 1 and 2, and his request in paragraph 4. What is the best fix?", options:[
+    {id:"w1u5-l1-x5", after:9, type:"mcq", q:"Bilal emails the team about a new expense form. A reverse outline shows background in paragraphs 1 and 2, and the request in paragraph 4. What is the best fix?", options:[
       {t:"Move the request to the start, and shorten the background to a sentence or two", ok:true, why:"The request is the main point, so it goes first. The two background paragraphs do the same job, so they can become one short part."},
       {t:"Keep the order, and make all four paragraphs shorter", why:"Shorter paragraphs help, but Bilal’s request would still come last."},
       {t:"Add more background so readers understand why the form changed", why:"More background pushes the request even further down."},
@@ -447,7 +447,7 @@ ICA.addUnit({
       {t:"Tap the meeting link.", why:"The link opens the meeting app or page."},
       {t:"Type your name and tap Join.", why:"You can join once the meeting page is open."},
       {t:"Wait for the host to let you in.", why:"The host can only let you in after you’ve tapped Join."}]},
-    {id:"w1u5-l3-x4", after:6, type:"mcq", q:"Priya’s email uses the problem–solution pattern. Why does her request still go in the first line?", options:[
+    {id:"w1u5-l3-x4", after:6, type:"mcq", q:"Priya emails the residents’ group in her building about missing packages, using the problem–solution pattern. Why does her request still go in the first line?", options:[
       {t:"Because the pattern always starts with the solution", why:"The pattern starts with the problem. Priya’s request comes before the pattern begins."},
       {t:"Because the opening gives the point, and the pattern shapes the middle", ok:true, why:"Busy readers see right away what Priya wants, and the middle of the email then explains why."},
       {t:"Because a request is too long to put at the end", why:"The length doesn’t matter here. The request goes where readers need it."},
@@ -915,7 +915,7 @@ ICA.addUnit({
       {t:"Cut the example, because examples make proposals too long", why:"Examples often help. The order is the bigger problem here."},
       {t:"Rewrite every sentence to be shorter", why:"Shorter sentences help, but the parts would still be in the wrong order."},
       {t:"Move the request to the start and merge the two background paragraphs", ok:true, why:"The request is the main point, so it goes first. The two background paragraphs do one job, so they can become one."}]},
-    {id:"w1u5-q05", lesson:"w1u5-l1", level:2, q:"Which outline step comes right after writing a purpose statement, in the method from this lesson?", options:[
+    {id:"w1u5-q05", lesson:"w1u5-l1", level:2, q:"You have just written a purpose statement. What is the best next step before you outline?", options:[
       {t:"Write the title", why:"It’s easier to write the title last, when you know your point."},
       {t:"Note all your ideas, in any order", ok:true, why:"First you collect everything. After that, you group your ideas and put them in order."},
       {t:"Check the grammar", why:"You check the grammar much later, when the structure is ready."},

@@ -59,7 +59,7 @@ window.WLAB = [
   {t:"“students” is both bold and italic", fn:function(d){ var e = d.querySelector("strong em, em strong"); return !!(e && /students/.test(e.textContent)) || "Keep “students” inside both <strong> and <em>."; }},
   {t:"Tags close in the right order", fn:function(){ return true; }}],
  hints:["Last opened, first closed: <strong>…<em>…</em></strong>.", "Close the first paragraph with </p> before the second one starts."],
- explain:"Elements nest like boxes inside boxes: the inner box must close before the outer one. Browsers repair tangles with fixed rules, and the repaired page is often not what you meant: a browser may close an element early, or start a copy of it later, without telling you, to carry its style on. Then styles and scripts behave strangely. (The lab’s line checker caught the order for you.)"},
+ explain:"Elements nest like boxes inside boxes: the inner box must close before the outer one. Browsers repair tangles with fixed rules, and the repaired page is often not what you meant: a browser may close an element early, or start a copy of it later, without telling you, so that its style continues. Then styles and scripts behave strangely. (The lab’s line checker finds this kind of mistake for you.)"},
 {id:"wl-skeleton", group:"html", title:"A whole page: the skeleton", lesson:"t2u2-l2", edit:["html"],
  task:"These two lines need a complete page around them. Add the skeleton every page needs: the **doctype** first, an **html** element with `lang=\"en\"`, a **head** with `<meta charset=\"utf-8\">` and a **title** that says **Opening hours**, and a **body** that holds the heading and the paragraph.",
  start:{html:"<!-- Build the page skeleton around these two lines -->\n<h1>Opening hours</h1>\n<p>Monday to Saturday, 8 am to 4 pm.</p>\n"},
@@ -93,7 +93,7 @@ window.WLAB = [
   {t:"The h1 says Banana Bread", el:"h1", text:/^banana bread[.!]?$/i, msg:"The <h1> should say “Banana Bread”."},
   {t:"Two h2 section headings", el:"h2", count:2, msg:"“Ingredients” and “Method” are sections of the recipe, so each is an <h2> (one level below the h1). Don’t skip from h1 to h3."},
   {t:"The h2s say Ingredients and Method", fn:function(d){ var t = [].map.call(d.querySelectorAll("h2"), function(e){ return e.textContent.trim().toLowerCase().replace(/[\s:.]+$/, ""); }); return (t[0] === "ingredients" && t[1] === "method") || "The two <h2> headings should say “Ingredients” then “Method”."; }},
-  {t:"No headings faked with bold", fn:function(d){ var fake = [].some.call(d.querySelectorAll("p"), function(p){ var b = p.querySelector("b, strong"), t = p.textContent.trim(); return b && b.textContent.trim() === t && /^(banana bread|ingredients|method)$/i.test(t); }); return !fake || "Some bold text in a paragraph is still standing in for a heading. Replace the whole <p><b>…</b></p> with a real heading."; }}],
+  {t:"No headings faked with bold", fn:function(d){ var fake = [].some.call(d.querySelectorAll("p"), function(p){ var b = p.querySelector("b, strong"), t = p.textContent.trim(); return b && b.textContent.trim() === t && /^(banana bread|ingredients|method)$/i.test(t); }); return !fake || "Some bold text in a paragraph is still being used as a heading. Replace the whole <p><b>…</b></p> with a real heading."; }}],
  hints:["Replace the whole <p><b>Banana Bread</b></p> with <h1>Banana Bread</h1>.", "Sections one level down use <h2>."],
  explain:"Headings make an outline: one `<h1>` for the page, `<h2>` for its sections, `<h3>` inside those. Screen-reader users jump between headings to skim a page, and search engines read them too. Bold text only *looks* like a heading; it doesn’t tell anyone it is one."},
 {id:"wl-list", group:"html", title:"A bulleted list", lesson:"t2u2-l3", edit:["html"],
@@ -229,7 +229,7 @@ window.WLAB = [
          {t:"The note has 8px padding", el:".note", style:{"padding-top":"8px"}, msg:"The note’s padding still isn’t applied."},
          {t:"Menu items are bold", el:".menu li", style:{"font-weight":["700","bold"]}, msg:"The menu items aren’t bold yet."}],
  hints:["Read the line checker’s messages: each one points at a line.", "Look for a British spelling, a missing semicolon and a missing closing brace."],
- explain:"When CSS has a mistake, the browser skips that part, so nothing tells you why it isn’t working. The usual suspects: a misspelled property, a missing `;` (which swallows the next line too) and a missing `}` (forgiven at the very end of the file, but anywhere else it swallows the rules after it)."},
+ explain:"When CSS has a mistake, the browser skips that part, so nothing tells you why it isn’t working. The usual causes: a misspelled property, a missing `;` (which swallows the next line too) and a missing `}` (forgiven at the very end of the file, but anywhere else it swallows the rules after it)."},
 {id:"wl-cascade", group:"css", title:"Which rule wins?", lesson:"t2u3-l2", edit:["css"], fixed:{html:"<ul id=\"menu\">\n  <li><p>Flat white</p><p class=\"price\">$4.50</p></li>\n  <li><p>Cardamom bun</p><p class=\"price\">$3.75</p></li>\n</ul>"},
  task:"The `.price` rule should make the prices brick red (`#a33b2b`), but the prices stay gray: another rule wins. Change the **selector** of the price rule so that it wins. Keep the gray rule for the other menu text, and don’t use `!important`.",
  start:{css:"#menu p {\n  color: #666666;\n}\n\n.price {\n  color: #a33b2b;\n  font-weight: bold;\n}\n"},
@@ -245,7 +245,7 @@ window.WLAB = [
   {t:"The other menu text stays gray", el:"#menu p:not(.price)", all:true, style:{color:"#666666"}, msg:"The item names should stay gray (#666666). Keep the #menu p rule as it is and change only the price rule."},
   {t:"The gray rule still uses #menu p", fn:function(d, w, code){ return /#menu\s+p\s*\{/.test(cssOnly(code.css)) || "Keep the #menu p { … } rule as it is: the task is to make the price rule win against it."; }},
   {t:"No !important", fn:function(d, w, code){ return !/!\s*important/i.test(cssOnly(code.css)) || "Win with a more specific selector instead of !important. !important wins this fight, but the next rule that needs to win then needs !important too."; }}],
- hints:["Count the selectors: #menu p has 1 id and 1 type; .price has 1 class. The id column is compared first.", "Put #menu in front of .price as well: #menu .price has 1 id and 1 class, so it beats 1 id and 1 type."],
+ hints:["Count the selectors: #menu p has 1 id and 1 type; .price has 1 class. The number of ids is compared first.", "Put #menu in front of .price as well: #menu .price has 1 id and 1 class, so it beats 1 id and 1 type."],
  explain:"When two rules set the same property, the browser compares **specificity** first: ids, then classes, then element types. `#menu p` (1 id, 1 type) beats `.price` (1 class) wherever the rules are, so moving `.price` lower doesn’t help. `#menu .price` (1 id, 1 class) wins. Source order only settles a tie between equally specific selectors."},
 {id:"wl-font", group:"css", title:"Fonts and sizes", lesson:"t2u3-l9", edit:["css"], fixed:{html:CAFE},
  task:"Make the whole page use the font stack `Georgia, serif`, and make the **h1** `2.5rem` tall.",
@@ -355,7 +355,7 @@ window.WLAB = [
   {t:"Three equal columns at 700px", width:700, fn:function(d, w){ var cols = w.getComputedStyle(d.querySelector(".cards")).gridTemplateColumns.split(" ").filter(Boolean); if (cols.length !== 3) return "At 700px wide there should be three columns; there "+(cols.length === 1 ? "is 1" : "are "+cols.length)+". Use @media (min-width: 700px) { .cards { grid-template-columns: repeat(3, 1fr); } }"; var v = cols.map(parseFloat); return Math.max.apply(null, v) - Math.min.apply(null, v) < 1.5 || "The three columns should be equal: repeat(3, 1fr)."; }},
   {t:"The query uses min-width", fn:function(d, w, code){ var s = cssOnly(code.css); return /@media[^{]*(min-width|width\s*>=?)/i.test(s) || "This task is mobile first: the phone layout is the plain CSS, and a min-width query adds columns from 700px up, like @media (min-width: 700px) { … }."; }}],
  hints:["@media (min-width: 700px) { … } applies the rules inside on screens 700px wide or wider.", "Inside it: .cards { grid-template-columns: repeat(3, 1fr); }"],
- explain:"This is **mobile first**: the plain CSS is the phone layout, and `min-width` queries add to it as the screen gets wider. `min-width: 700px` means “700px or wider”, so the columns appear at 700px and stay on every bigger screen. The `max-width` version (from the previous challenge) works the other way round."},
+ explain:"This is **mobile first**: the plain CSS is the phone layout, and `min-width` queries add to it as the screen gets wider. `min-width: 700px` means “700px or wider”, so the columns appear at 700px and stay on every bigger screen. The `max-width` version (from the previous challenge) works the other way around."},
 /* ---------------- JavaScript (in the order the lessons teach it) ---------------- */
 {id:"wl-js-total", group:"js", title:"Add up an order", lesson:"t2u4-l2", edit:["js"], console:true,
  task:"Three prices are stored in variables. Make a variable called `total` that adds them up, then print it with `console.log`. The console should show **10.5**. Work it out from the variables; don’t type the answer.",
@@ -451,6 +451,6 @@ window.WLAB = [
  traps:[{code:{js:"let likes = 0;\nconst button = document.querySelector(\"#like\");\n\nbutton.addEventListener(\"click\", () => {\n  likes = likes + 1;\n  document.querySelector(\"#likes\").textcontent = likes;\n});"}, expect:"case-sensitive"}],
  checks:[{t:"Two clicks show 2 likes", act:[{click:"#like"},{click:"#like"}], el:"#likes", text:"2", msg:"After two clicks, #likes should show 2."}],
  hints:["The first error says something is null: which querySelector found nothing? Compare the id letter by letter.", "JavaScript property names are case-sensitive."],
- explain:"Two classics. Selectors and ids must match exactly, capitals included (`#Like` isn’t `#like`), and when `querySelector` finds nothing it returns `null`, so the next line fails. `textcontent` (lower case c) silently creates a new, useless property instead of changing the text."}
+ explain:"Two classic mistakes. Selectors and ids must match exactly, capitals included (`#Like` isn’t `#like`), and when `querySelector` finds nothing it returns `null`, so the next line fails. `textcontent` (lower case c) silently creates a new, useless property instead of changing the text."}
 ];
 })();

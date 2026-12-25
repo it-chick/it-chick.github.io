@@ -211,7 +211,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e5u8-l2-x1", type:"sort", q:"Sort each sentence by how strong it is.", buckets:["Soft suggestion","Advice","Warning inside","Duty"], items:[
+    {id:"e5u8-l2-x1", type:"sort", q:"Sort each sentence by how strong it is.", buckets:["Soft suggestion","Advice","Warning","Duty"], items:[
       {t:"“You might want to book early.”", b:0, why:"*Might want to* is a very soft suggestion, and the listener can easily say no."},
       {t:"“You could ask Mei about it.”", b:0, why:"*Could* offers an option without pushing the listener."},
       {t:"“You should rest today.”", b:1, why:"*Should* is mild advice."},
@@ -942,8 +942,8 @@ ICA.addUnit({
      ["It always means permission, as in *Might I come in?*","*Might* isn’t always about permission. People usually ask for permission with *may* or *can*."],
      ["It marks possibility, often a little weaker than *may*.","*Might* can also make a suggestion softer. The difference between *might*, *may* and *could* is small."]]),
    Q("e5u8-q08","e5u8-l1",3,"Hana says: “My teacher told me *Can I sit here?* is wrong, because *can* means ability.” What is the best reply?",2,[
-     ["She is right, because *may* is the only modal for permission in English.","In everyday English, people use *can* for permission too."],
-     ["She is right in formal writing and speech.","Many speakers use *can* even in formal situations. *May* only sounds more formal."],
+     ["The teacher is right, because *may* is the only modal for permission in English.","In everyday English, people use *can* for permission too."],
+     ["The teacher is right in formal writing and speech.","Many speakers use *can* even in formal situations. *May* only sounds more formal."],
      ["*Can* is normal for permission; *may* is more formal. Neither is wrong.","People use both words to ask for permission. The teacher’s “rule” is a preference about style, not a fact about what *can* means."],
      ["Both are wrong. The correct form is *Do I sit here?*","*Do I sit here?* doesn’t ask for permission."]]),
    Q("e5u8-q09","e5u8-l1",2,"Which sentence uses the right form for one completed event in the past?",1,[
@@ -993,9 +993,9 @@ ICA.addUnit({
      ["A duty that was not met, with mild criticism","The speaker looks back and says that a call was the right thing to do, but it didn’t happen."],
      ["Permission for the listener to call","To give permission, you’d use *may* or *can*."]]),
    Q("e5u8-q18","e5u8-l2",3,"A factory sign says *Employees must not use this door*. A new worker says, “That only means it is better not to.” What is the best reply?",1,[
-     ["She is right, because *must* is weak in American English.","*Must* isn’t weak. In a rule, *must not* is a prohibition."],
+     ["Yes, because *must* is weak in American English.","*Must* isn’t weak. In a rule, *must not* is a prohibition."],
      ["No. In a rule, *must not* forbids the action; it is not just advice.","The new worker takes the sign as advice, but *must not* is a prohibition."],
-     ["She is right, because the sign has no *shall*.","A sign can forbid something without the word *shall*."],
+     ["Yes, because the sign has no *shall*.","A sign can forbid something without the word *shall*."],
      ["No. The sign is only a suggestion, because signs at work are always polite.","Signs at work aren’t always polite, and this one states a rule."]]),
    /* ---- Lesson 3: conditionals ---- */
    Q("e5u8-q19","e5u8-l3",1,"Which pattern is the real future conditional (the “first conditional”)?",0,[

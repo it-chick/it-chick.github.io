@@ -146,7 +146,7 @@ ICA.addUnit({
    try:[
     {id:"t2u8-l1-x1", type:"sort", q:"Lucía is deciding whether Python fits each job. Sort them.", buckets:["A good job for Python","Not really Python’s job"], items:[
       {t:"Rename 300 photos so the date comes first", b:0, why:"Many people start with a small file chore like this one, because Python is good at repeating a task (*Automate the Boring Stuff* has a whole chapter on it)."},
-      {t:"Total the fees across 40 separate spreadsheet files", b:0, why:"Opening 40 files by hand is slow. Python can read them all and add up the fees in one run, and you’ll see how in Unit 10."},
+      {t:"Total the fees across 40 separate spreadsheet files", b:0, why:"Opening 40 files by hand is slow. Python can read them all and add up the fees in one run."},
       {t:"Choose the colors and fonts of a web page", b:1, why:"You choose colors and fonts with CSS. Python can run a website’s server, but it doesn’t decide how the page looks in the browser."},
       {t:"Analyze survey answers and count the most common words", b:0, why:"People use Python a lot for counting and analyzing data."},
       {t:"Show a menu when someone taps a button on a web page", b:1, why:"The menu opens in the visitor’s browser, and that’s where JavaScript runs. Python normally runs on a computer or a server."}
@@ -492,7 +492,7 @@ ICA.addUnit({
       {t:"`input()` gave back strings, and `+` joins strings", ok:true, why:"`input()` always gives back text, and `\"3\" + \"4\"` is `\"34\"`. Kaito should convert both answers with `int()` first: `int(a) + int(b)` gives 7."},
       {t:"`+` is the wrong operator; addition in Python is `add()`", why:"`+` does add numbers, but Kaito’s two values aren’t numbers yet."},
       {t:"He needs `float()` instead of `int()`", why:"Kaito hasn’t converted anything yet. Either `int()` or `float()` would fix it, and `int()` suits whole numbers."},
-      {t:"The Lab’s input box joins all the answers into one line", why:"Each line in the box is a separate answer. Kaito gets `34` because `+` joined two pieces of text."}
+      {t:"The Python Lab’s input box joins all the answers into one line", why:"Each line in the box is a separate answer. Kaito gets `34` because `+` joined two pieces of text."}
     ]},
       {id:"t2u8-l2-x8", type:"explain", q:"A program runs `price = 4`, then `old_price = price`, then `price = price + 1`. Explain why `old_price` is still 4, using the idea of a variable as a label.", hint:"Does `=` copy a box, or tie a name to a value? Which side does Python work out first?", model:"A variable is a label tied to a value, not a box that holds it, and `=` means “make this name refer to this value”. `price = 4` ties the label `price` to 4. `old_price = price` ties a second label to that same value, 4. In `price = price + 1`, Python first works out the right-hand side, 4 + 1 = 5, then moves the `price` label to 5. Only that label moves; `old_price` is still tied to 4.", points:["Describes a variable as a name (label) tied to a value", "Says `=` makes the name refer to a value", "Says the right-hand side is worked out first", "Says moving one label doesn’t move the other"]}
    ],
@@ -1864,7 +1864,7 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t2u8-q01", lesson:"t2u8-l1", level:1, q:"What is the Python interpreter?", options:[
-     {t:"The program that runs Python code", ok:true, why:"The interpreter reads Python code and carries it out. When you install Python, you install the interpreter (plus its standard library). Editors and the Lab hand your code to it."},
+     {t:"The program that runs Python code", ok:true, why:"The interpreter reads Python code and carries it out. When you install Python, you install the interpreter (plus its standard library). Editors and the Python Lab hand your code to it."},
      {t:"The window where you type commands, such as Terminal", why:"That window is called a terminal. The interpreter is the program that starts when you type `python3` (or `py`) there."},
      {t:"The editor you type code into", why:"You write code in an editor such as IDLE or VS Code, and then the interpreter runs it."},
      {t:"A paid add-on needed for scripts", why:"Python and its interpreter are free from python.org."}
@@ -2234,17 +2234,17 @@ ICA.addUnit({
      {t:"The problem must be on line 1", why:"The lines before line 4 ran without trouble. Amara should start with the line that Python names."},
      {t:"The three lines that printed are probably wrong too", why:"The first three lines ran without errors. Amara can fix the first error and then run the program again."}
    ]},
-   {id:"t2u8-q62", lesson:"t2u8-l10", level:2, q:"With `abc` in the input box, what does this print?\n\n`try:`\n`    n = int(input(\"Number? \"))`\n`    print(\"Got\", n)`\n`except ValueError:`\n`    print(\"Not a number\")`", options:[
+   {id:"t2u8-q62", lesson:"t2u8-l10", level:2, q:"This program asks for a number, and the user types `abc`. What does it print next?\n\n`try:`\n`    n = int(input(\"Number? \"))`\n`    print(\"Got\", n)`\n`except ValueError:`\n`    print(\"Not a number\")`", options:[
      {t:"`Not a number`", ok:true, why:"`int(\"abc\")` gives a ValueError, so Python jumps to the `except` block and skips the line `print(\"Got\", n)`."},
      {t:"`Got abc`", why:"`int()` can’t turn \"abc\" into a number, so Python never reaches this line."},
      {t:"A ValueError report", why:"The `except ValueError:` block catches the error, so the program doesn’t stop with a report."},
      {t:"`Got abc`, then `Not a number`", why:"The error happens before the first `print()`, so you see only the message from the `except` block."}
    ]},
-   {id:"t2u8-q63", lesson:"t2u8-l10", level:3, q:"The Lab reports `ZeroDivisionError` on line 3, `return total / len(numbers)`, inside a function. Where did the problem most likely come from?", options:[
+   {id:"t2u8-q63", lesson:"t2u8-l10", level:3, q:"The Python Lab reports `ZeroDivisionError` on line 3, `return total / len(numbers)`, inside a function. Where did the problem most likely come from?", options:[
      {t:"The code that called the function passed in an empty list", ok:true, why:"`len()` of an empty list is 0. The line that failed is inside the function, but the empty list came from the code that called it, higher up in the report."},
      {t:"The `/` sign is wrong and should be `//`", why:"`//` by zero gives a ZeroDivisionError too. The zero is the problem here, not the sign."},
      {t:"`sum()` doesn’t work inside functions", why:"`sum()` works inside functions too. This line failed when it divided by `len()`."},
-     {t:"The Lab’s 4-second limit", why:"You’d see a different message for that limit, about a program that’s still running. This error is about dividing by zero."}
+     {t:"The Python Lab’s 4-second limit", why:"You’d see a different message for that limit, about a program that’s still running. This error is about dividing by zero."}
    ]}
   ]
 });

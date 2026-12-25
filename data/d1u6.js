@@ -237,7 +237,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u6-l1-x5", after:0, type:"number", q:"Your body text is 16 px and your ratio is 1.25. What size is the section heading, **two** steps up?", answer:25, tol:0.5, unit:"px", why:"One step up is 16 × 1.25 = 20. The second step is 20 × 1.25 = 25 px.", wrongs:[{v:20, tol:0.1, why:"You went up one step. Multiply by 1.25 once more."},{v:24, tol:0.1, why:"You added 4 px twice. In a scale you multiply each time: 16 × 1.25 × 1.25 = 25."},{v:40, tol:0.1, why:"You multiplied 16 by 2.5. For two steps, multiply by 1.25 twice: 1.25 × 1.25 = 1.5625."}]},
+    {id:"d1u6-l1-x5", after:0, type:"number", q:"In your type scale, the body text is 16 px and the ratio is 1.25. What size is the section heading, **two** steps up?", answer:25, tol:0.5, unit:"px", why:"One step up is 16 × 1.25 = 20. The second step is 20 × 1.25 = 25 px.", wrongs:[{v:20, tol:0.1, why:"You went up one step. Multiply by 1.25 once more."},{v:24, tol:0.1, why:"You added 4 px twice. In a scale you multiply each time: 16 × 1.25 × 1.25 = 25."},{v:40, tol:0.1, why:"You multiplied 16 by 2.5. For two steps, multiply by 1.25 twice: 1.25 × 1.25 = 1.5625."}]},
     {id:"d1u6-l1-x6", after:0, type:"mcq", q:"A friend says: “Always use the golden ratio, 1.618, for your type scale, because it is everywhere in nature and people prefer it.” What is the most accurate reply?", options:[
       {t:"It’s one option, good for dramatic pages; the claims about nature and preference go too far", ok:true, why:"Choose the ratio that fits the job. A big ratio works well on a poster, but not for an article on a phone."},
       {t:"Yes: studies show that people always prefer it to every other ratio, so it is the safest choice", why:"Studies of this preference have had mixed results, so “always” is too strong."},
@@ -260,7 +260,7 @@ ICA.addUnit({
       {t:"2, so each level is twice the one below", why:"The title would be so big that it pushes the recipe off the screen."},
       {t:"1, so every text is the same size", why:"If every text has the same size, size can’t show readers what’s most important."}
     ]},
-    {id:"d1u6-l13-x3", after:6, type:"mcq", q:"Your scale gives 14.4 pt for subheadings. What should you do?", options:[
+    {id:"d1u6-l13-x3", after:6, type:"mcq", q:"Your type scale gives 14.4 pt for subheadings. What should you do?", options:[
       {t:"Round it to 14 or 14.5 pt; nobody can see the difference", ok:true, why:"A scale is only a guide. If you round the sizes, the steps still work and the numbers are easier to use."},
       {t:"Use exactly 14.4 pt, or the scale stops working", why:"Nobody can see a tenth of a point, so the scale still works after you round it."},
       {t:"Choose a new ratio and keep trying until every size is a whole number", why:"Choose a ratio because it suits the job. Whole numbers aren’t a good reason."},
@@ -2053,7 +2053,7 @@ ICA.addUnit({
       {t:"Check the small marks and numbers", why:"Look at small details at the end, just before the final check."}
     ]},
     {id:"d1u6-l11-x3", after:1, type:"number", q:"A type plan uses a body of 10 pt and a ratio of 1.5. The headline is two steps up. What size is it?", answer:22.5, tol:0.1, unit:"pt", why:"One step up is 10 × 1.5 = 15. The second step is 15 × 1.5 = 22.5 pt.", wrongs:[{v:15, tol:0.1, why:"You went up only one step."},{v:30, tol:0.1, why:"You multiplied by 3. For two steps, multiply by 1.5 twice."},{v:20, tol:0.1, why:"You added 5 pt twice. In a scale, you multiply each time."}]},
-    {id:"d1u6-l11-x4", after:3, type:"mcq", q:"Your plan uses EB Garamond for the body. Why might it need a slightly bigger size than Open Sans to look comfortable?", options:[
+    {id:"d1u6-l11-x4", after:3, type:"mcq", q:"You use EB Garamond for the body text. Why might it need a slightly bigger size than Open Sans to look comfortable?", options:[
       {t:"Its small letters are shorter, so it looks smaller", ok:true, why:"Each typeface fills the size box in its own way, and EB Garamond’s small letters fill less of it."},
       {t:"Serif typefaces must always be set at 14 pt or more in printed documents", why:"There’s no rule like this. The right size depends on the typeface."},
       {t:"EB Garamond has no lowercase letters", why:"EB Garamond has all the lowercase letters."},
@@ -2154,14 +2154,14 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u6-l11-x5", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="110" y="8" width="120" height="120" stroke-width="2"/><rect class="d-inkf" x="122" y="18" width="80" height="9"/><rect class="d-softf" x="122" y="36" width="96" height="3"/><rect class="d-softf" x="122" y="42" width="96" height="3"/><rect class="d-softf" x="122" y="48" width="96" height="3"/><rect class="d-softf" x="122" y="54" width="96" height="3"/><rect class="d-softf" x="122" y="60" width="96" height="3"/><rect class="d-softf" x="122" y="66" width="96" height="3"/><rect class="d-softf" x="122" y="72" width="96" height="3"/><rect class="d-softf" x="122" y="78" width="96" height="3"/><rect class="d-softf" x="122" y="84" width="70" height="3"/><text class="s" x="170" y="146" text-anchor="middle">one column across the whole page</text></svg>', alt:"A sketch of an A4 page with a headline and then one block of small body text whose lines run across the whole width of the page.", q:"In a final article, the body is in one column across the whole A4 page at 10 pt. What does the checklist say?", options:[
+    {id:"d1u6-l11-x5", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="110" y="8" width="120" height="120" stroke-width="2"/><rect class="d-inkf" x="122" y="18" width="80" height="9"/><rect class="d-softf" x="122" y="36" width="96" height="3"/><rect class="d-softf" x="122" y="42" width="96" height="3"/><rect class="d-softf" x="122" y="48" width="96" height="3"/><rect class="d-softf" x="122" y="54" width="96" height="3"/><rect class="d-softf" x="122" y="60" width="96" height="3"/><rect class="d-softf" x="122" y="66" width="96" height="3"/><rect class="d-softf" x="122" y="72" width="96" height="3"/><rect class="d-softf" x="122" y="78" width="96" height="3"/><rect class="d-softf" x="122" y="84" width="70" height="3"/><text class="s" x="170" y="146" text-anchor="middle">one column across the whole page</text></svg>', alt:"A sketch of an A4 page with a headline and then one block of small body text whose lines run across the whole width of the page.", q:"An article’s body text is in one column across a whole A4 page at 10 pt. What’s the best advice?", options:[
       {t:"Lines are too long; use two columns or a narrower one", ok:true, why:"Each line has about 100 characters or more, which is too many."},
       {t:"It is fine, because type that small is quick to read across even a very wide page", why:"With small type, even more characters fit on each line, so the lines are too long."},
       {t:"Center the text so that it looks tidier", why:"A long text is harder to read when it’s centered."},
       {t:"Justify it to fill the page", why:"If you justify the text, the lines are still too long."}
     ]},
     {id:"d1u6-l11-x7", after:1, type:"spot", q:"Tap the details that are set wrongly in this information box.", ask:"set wrongly", parts:["Open ", {t:"Tuesday-Saturday", flag:true, why:"The days are a range, so you need an en dash: Tuesday–Saturday."}, ", ", {t:"10 a.m.", flag:false, why:"The time “10 a.m.” is set correctly."}, " to 6 p.m. · Membership ", {t:"$0–$20", flag:false, why:"The prices are a range, so the en dash is right."}, " a year · Ask about our ", {t:"kids'", flag:true, why:"The apostrophe is straight, and printed text needs a curly one: kids’."}, " classes"]},
-    {id:"d1u6-l11-x6", after:3, type:"mcq", q:"Which sentence from a before-and-after comparison is a judgment linked to the job?", options:[
+    {id:"d1u6-l11-x6", after:3, type:"mcq", q:"You compare your old and new page design. Which comment judges a change by what it does for the reader?", options:[
       {t:"“In the final version, a neighbor can read to the end without losing her place.”", ok:true, why:"The sentence says how the change helps the person who reads the page."},
       {t:"“I like the serif more, because serifs have always been my favorite kind of type.”", why:"The writer likes serifs, but doesn’t say how they help the reader."},
       {t:"“The final version uses two columns.”", why:"The sentence describes the page, but it doesn’t say if two columns are better."},
@@ -2787,7 +2787,7 @@ ICA.addUnit({
      {t:"Make every heading the same as the body", why:"If the headings look like the body text, readers can’t find them."}
    ]},
    {id:"d1u6-q33", lesson:"d1u6-l6", level:2, q:"Which tool usually separates a subheading from the text above it most effectively?", options:[
-     {t:"Space above and below it", ok:true, why:"In lesson 7, space is one of the strongest hierarchy tools. More space above a subheading than below it shows that it belongs to its own text."},
+     {t:"Space above and below it", ok:true, why:"Space is one of the strongest hierarchy tools. More space above a subheading than below it shows that it belongs to its own text."},
      {t:"Underlining", why:"On a screen, underlined text looks like a link, and underlines add noise to a heading."},
      {t:"A much bigger size", why:"A small step is usually enough. If the subheading is much bigger, it competes with the headline."},
      {t:"Using all capitals with a bright color, a line above and a line below", why:"This is too much at once, and it makes the page noisy."}
@@ -2872,11 +2872,11 @@ ICA.addUnit({
      {t:"Keep it: five lines is normal for a headline", why:"A headline with five lines pushes the article off the first screen."},
      {t:"Turn the headline into an image", why:"Text in an image can’t be resized or read aloud by a screen reader."}
    ]},
-   {id:"d1u6-q47", lesson:"d1u6-l8", level:2, q:"Which statement about dark mode fits the research in lesson 9?", options:[
+   {id:"d1u6-q47", lesson:"d1u6-l8", level:2, q:"Which statement about dark mode fits the research best?", options:[
      {t:"Dark on light did better in lit rooms; design dark mode with care too", ok:true, why:"Many readers prefer dark mode or need it, so it should be easy to read too."},
-     {t:"Dark mode is always better for everyone", why:"The study found that dark text on a light background had an advantage."},
+     {t:"Dark mode is always better for everyone", why:"In a 2013 study, people did better at proofreading with dark text on a light background."},
      {t:"Dark mode should be removed from all apps", why:"Some readers need dark mode, so keep it and design it well."},
-     {t:"Polarity has no effect on reading at all", why:"The study did find an effect."}
+     {t:"Polarity has no effect on reading at all", why:"In a 2013 study, polarity did have an effect: people did better at proofreading with dark text on a light background."}
    ]},
    {id:"d1u6-q48", lesson:"d1u6-l8", level:2, fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="10" y="10" width="150" height="80" rx="10" stroke-width="2"/><rect class="d-softf" x="22" y="26" width="126" height="8"/><rect class="d-softf" x="22" y="42" width="126" height="8"/><rect class="d-softf" x="22" y="58" width="126" height="8"/><rect class="d-softf" x="22" y="74" width="60" height="8"/><rect class="d-panel" x="180" y="10" width="150" height="80" rx="10" stroke-width="2"/><rect class="d-softf" x="192" y="26" width="160" height="8"/><rect class="d-softf" x="192" y="42" width="160" height="8"/><rect class="d-softf" x="192" y="58" width="160" height="8"/><text x="85" y="114" text-anchor="middle" font-weight="bold">A</text><text x="255" y="114" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two phone screens after the reader made text bigger. In A, the lines wrap inside the screen. In B, the lines run past the right edge of the screen.", q:"A reader zoomed text to 200%. Which screen meets the WCAG reflow idea?", options:[
      {t:"A", ok:true, why:"The lines wrap in A, so you don’t have to scroll sideways."},
@@ -2988,16 +2988,16 @@ ICA.addUnit({
      {t:"They harm every reader who uses them, so they should be banned", why:"The evidence doesn’t support a ban, and it matters what readers like."},
      {t:"They work only for adults", why:"The reviews looked mainly at children, and they found no consistent gain."}
    ]},
-   {id:"d1u6-q60", lesson:"d1u6-l10", level:2, fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="74" rx="4" stroke-width="2"/><text x="20" y="34" font-weight="bold">IMPORTANT: ALL</text><text x="20" y="52" font-weight="bold">VISITORS MUST SIGN</text><text x="20" y="70" font-weight="bold">IN AT RECEPTION</text><rect class="d-panel" x="180" y="10" width="150" height="74" rx="4" stroke-width="2"/><text x="190" y="34" font-weight="bold">Important:</text><text x="190" y="52">All visitors must</text><text x="190" y="70">sign in at reception</text><text x="85" y="106" text-anchor="middle" font-weight="bold">A</text><text x="255" y="106" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two versions of a notice. A is entirely in bold capitals: IMPORTANT: ALL VISITORS MUST SIGN IN AT RECEPTION. B has the word Important in bold, followed by the sentence in normal sentence case.", q:"Which notice follows the advice in lesson 12?", options:[
+   {id:"d1u6-q60", lesson:"d1u6-l10", level:2, fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="74" rx="4" stroke-width="2"/><text x="20" y="34" font-weight="bold">IMPORTANT: ALL</text><text x="20" y="52" font-weight="bold">VISITORS MUST SIGN</text><text x="20" y="70" font-weight="bold">IN AT RECEPTION</text><rect class="d-panel" x="180" y="10" width="150" height="74" rx="4" stroke-width="2"/><text x="190" y="34" font-weight="bold">Important:</text><text x="190" y="52">All visitors must</text><text x="190" y="70">sign in at reception</text><text x="85" y="106" text-anchor="middle" font-weight="bold">A</text><text x="255" y="106" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two versions of a notice. A is entirely in bold capitals: IMPORTANT: ALL VISITORS MUST SIGN IN AT RECEPTION. B has the word Important in bold, followed by the sentence in normal sentence case.", q:"Which notice is easier to read?", options:[
      {t:"A", why:"People read a whole sentence in capitals more slowly."},
      {t:"B", ok:true, why:"B has one key word in bold, and the rest is in normal sentence case."},
      {t:"Both", why:"A has the whole sentence in capitals."},
-     {t:"Neither", why:"B does follow the advice."}
+     {t:"Neither", why:"B does this well: one key word is bold, and the rest is in normal sentence case."}
    ]},
    /* ---- Lesson 11 ---- */
    {id:"d1u6-q61", lesson:"d1u6-l11", level:1, q:"What is a type plan (type spec)?", options:[
      {t:"A written list of the text styles and settings for a design", ok:true, why:"The plan lists the sizes, the leading, the line length, the alignment and the details."},
-     {t:"A license to use a font", why:"A license lets you use a font. You learned about licenses in Unit 5."},
+     {t:"A license to use a font", why:"A license lets you use a font. It doesn’t list the sizes or settings for a design."},
      {t:"A drawing of a new typeface", why:"Drawing a new typeface is called type design."},
      {t:"A printed proof that the printer sends back for approval", why:"A proof shows the finished design. You write a type plan before you start."}
    ]},
@@ -3020,7 +3020,7 @@ ICA.addUnit({
      {t:"A note on which version he made first", why:"It doesn’t matter which one he made first. That doesn’t show why one is better."}
    ]},
    {id:"d1u6-q65", lesson:"d1u6-l11", level:3, q:"Which type plan for a printed A4 article is strongest?", options:[
-     {t:"Body 11/15.5, two columns of about 50 characters, flush left, 1.25 scale", ok:true, why:"Every setting in this plan follows the guidelines from the unit."},
+     {t:"Body 11/15.5, two columns of about 50 characters, flush left, 1.25 scale", ok:true, why:"Every setting in this plan follows the usual guidelines for a printed article."},
      {t:"Body 9 pt, line height 1.0, one column across the page, justified", why:"The text is small and crowded, and its long justified lines are hard to read."},
      {t:"Body 11 pt, line height 1.4, one column across the page, centered", why:"Long lines are hard to read when they’re centered."},
      {t:"Body 11 pt in capitals with tracking +100", why:"People read a long text in capitals more slowly."}

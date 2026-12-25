@@ -733,7 +733,7 @@ ICA.addUnit({
       {t:"Decide how much weight the paper can carry in her brief", why:"Fatima can only judge how far to rely on the paper when she has checked its status and the newer evidence."}
     ]},
     {id:"t4u1-l5-x6", type:"mcq", q:"A research team discovers a coding error that reverses the main finding of their own published paper. They ask the journal to retract it. What does this tell you?", options:[
-      {t:"The team is acting with integrity by correcting the record", ok:true, why:"Researchers who find an error in their own work should say so. COPE’s guidelines include honest error as a reason to retract, because that’s how the published record is corrected."},
+      {t:"The team is acting with integrity by correcting the record", ok:true, why:"Researchers who find an error in their own work should say so. The guidelines of COPE, the Committee on Publication Ethics, include honest error as a reason to retract, because that’s how the published record is corrected."},
       {t:"The team committed misconduct", why:"The team made an honest error. Misconduct means fabrication, falsification or plagiarism."},
       {t:"All their other papers are unreliable", why:"One error doesn’t make all their work unreliable. In fact, their willingness to correct it is a good sign."},
       {t:"The journal should secretly delete the paper so nobody is misled", why:"Retracted papers stay visible and clearly marked, with a notice that explains why. This way, the record stays complete."}
@@ -1183,7 +1183,7 @@ ICA.addUnit({
      {t:"Not research, because a company is doing it", why:"Companies do research too, if they work systematically. It doesn’t matter who does it."},
      {t:"Tertiary research", why:"Sources that summarize other sources are called “tertiary”. The word doesn’t describe a kind of study."}
    ]},
-   {id:"t4u1-q04", lesson:"t4u1-l1", level:1, q:"What does the ACRL idea of “Scholarship as Conversation” mean for a reader?", options:[
+   {id:"t4u1-q04", lesson:"t4u1-l1", level:1, q:"The ACRL, a US association of academic libraries, has an idea called “Scholarship as Conversation”. What does it mean for a reader?", options:[
      {t:"Each paper is one turn in an ongoing discussion, so read it alongside related work", ok:true, why:"Scholars respond to each other’s work and build on it over time. A single paper is rarely the last word."},
      {t:"Researchers should write in a friendly, chatty style so more readers join in", why:"The ACRL idea is about how knowledge develops, not about writing style."},
      {t:"Only spoken conference talks count as scholarship", why:"Articles, books and reports are all part of the conversation."},
@@ -1293,7 +1293,7 @@ ICA.addUnit({
      {t:"A method that can’t answer the question", why:"One of the reviewers’ main tasks is to judge the design of the study."},
      {t:"Ignoring the most important earlier study", why:"Experts in the field usually notice when an important study is missing."}
    ]},
-   {id:"t4u1-q22", lesson:"t4u1-l3", level:3, q:"A university promotion committee plans to score staff by the impact factors of the journals they published in. Which statement reflects DORA?", options:[
+   {id:"t4u1-q22", lesson:"t4u1-l3", level:3, q:"A university promotion committee plans to score staff by the impact factors of the journals they published in. Which statement reflects DORA, a declaration on how to assess research?", options:[
      {t:"Assess the work itself, not the journals it appeared in", ok:true, why:"DORA generally recommends that you don’t use journal-based metrics, such as impact factors, to judge single articles or researchers."},
      {t:"Impact factors are fine for individuals if averaged over many papers", why:"If you average the impact factors, you’re still measuring the journals and not the person’s work."},
      {t:"DORA requires all journals to stop calculating impact factors", why:"DORA is about how people use metrics in assessment. It doesn’t ban journals from calculating them."},
@@ -1361,7 +1361,7 @@ ICA.addUnit({
      {t:"Nobody: subscriptions are free", why:"Journals charge money for subscriptions, and that’s why there are paywalls."}
    ]},
    /* ---- Lesson 5 ---- */
-   {id:"t4u1-q33", lesson:"t4u1-l5", level:1, q:"What does “Authority Is Constructed and Contextual” mean?", options:[
+   {id:"t4u1-q33", lesson:"t4u1-l5", level:1, q:"US academic librarians (ACRL) have an idea called “Authority Is Constructed and Contextual”. What does it mean?", options:[
      {t:"Kinds of authority differ, and the question decides how much you need", ok:true, why:"Communities recognize different kinds of authority. It depends on who has expertise that’s relevant to the question, and on how you want to use the information."},
      {t:"Only people with doctorates in the field have real authority on any question", why:"For the right question, people can also have authority through lived experience or an official position."},
      {t:"An expert’s authority is the same for every question and in every setting", why:"A specialist in one field isn’t an authority in another, so it depends on the question."},
@@ -1385,7 +1385,7 @@ ICA.addUnit({
      {t:"It is removed, and all its authors are automatically banned from publishing again", why:"A retraction isn’t a punishment, and it can be the result of an honest error."},
      {t:"It is moved to a preprint server", why:"Retracted articles aren’t turned into preprints."}
    ]},
-   {id:"t4u1-q37", lesson:"t4u1-l5", level:2, q:"According to COPE’s guidelines, which can be a reason to retract a paper?", options:[
+   {id:"t4u1-q37", lesson:"t4u1-l5", level:2, q:"According to the guidelines of COPE, the Committee on Publication Ethics, which can be a reason to retract a paper?", options:[
      {t:"An honest error, such as a miscalculation, that makes the findings unreliable", ok:true, why:"COPE lists both honest error and misconduct as reasons, when they make the findings unreliable."},
      {t:"The authors changed jobs", why:"The findings are just as reliable after the authors change jobs."},
      {t:"A later study found a slightly different result", why:"In normal science, later studies often get different results. This isn’t a reason to retract a paper."},
@@ -1395,7 +1395,7 @@ ICA.addUnit({
      {t:"Check the publisher’s page via the DOI and the Retraction Watch Database", ok:true, why:"The publisher’s page shows current notices. The database gives Fatima a second, independent check."},
      {t:"Check the PDF she downloaded in 2015", why:"An old PDF doesn’t update, so it won’t show a retraction that came later."},
      {t:"Count its citations, because highly cited papers can’t be retracted later on", why:"Highly cited papers can be retracted, and some have been."},
-     {t:"Assume a paper in a good journal is safe", why:"Famous journals have retracted papers too, as the Lancet case shows."}
+     {t:"Assume a paper in a good journal is safe", why:"Famous journals have retracted papers too. For example, The Lancet retracted a 1998 study about vaccines and autism in 2010."}
    ]},
    {id:"t4u1-q39", lesson:"t4u1-l5", level:2, q:"What is an expression of concern?", options:[
      {t:"A notice that editors have serious doubts about a paper", ok:true, why:"The notice warns readers about a possible problem. Editors often publish it during an investigation, when they don’t know the outcome yet."},

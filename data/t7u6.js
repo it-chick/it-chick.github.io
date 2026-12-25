@@ -227,11 +227,11 @@ ICA.addUnit({
           id:"t7u6-l1-x1",
           after:0,
           type:"mcq",
-          q:"What does Amsterdam’s trial show?",
+          q:"Amsterdam removed most of a bias from its welfare-check model on old data. In a trial with real applications, the bias turned around. What does this show?",
           options:[
             {
               t:"Leaving out nationality and gender is enough to prevent bias",
-              why:"None of the details named nationality or gender, and there were still gaps between groups."
+              why:"None of the details that the model used named nationality or gender, and there were still gaps between groups."
             },
             {
               t:"A correction on old data may not hold with new cases",
@@ -277,7 +277,7 @@ ICA.addUnit({
           id:"t7u6-l1-x3",
           after:3,
           type:"number",
-          q:"In another year, 150 students from schools on the coast applied. 60 were strong. The system chose 45, and 36 of these were strong. What share of the strong students did it choose?",
+          q:"A system picks students for scholarships. 150 students from coast schools applied, and 60 were strong. It chose 45, and 36 of these were strong. What share of the strong students did it choose?",
           answer:60,
           tol:0.5,
           unit:"%",
@@ -635,7 +635,7 @@ ICA.addUnit({
           id:"t7u6-l2-x1",
           after:0,
           type:"mcq",
-          q:"What did the EU’s court say about trade secrets in the Austrian case?",
+          q:"A woman in Austria asked how an automatic credit check had judged her. What did the EU’s court say about the firm’s trade secrets?",
           options:[
             {t:"A firm can refuse to answer any question whenever it says it has a trade secret", why:"The court said that a firm can’t refuse automatically like this."},
             {t:"A firm must publish its secrets for everyone", why:"The court didn’t ask firms to publish their secrets."},
@@ -710,7 +710,7 @@ ICA.addUnit({
           id:"t7u6-l2-x4",
           after:3,
           type:"mcq",
-          q:"What did New York’s regulator conclude about the Apple Card in 2021?",
+          q:"People complained that the Apple Card gave women lower credit limits than men. What did New York’s regulator conclude about it in 2021?",
           options:[
             {t:"The bank had broken the law by discriminating against women", why:"The regulator found no unlawful discrimination."},
             {t:"The complaints were made up by a competitor", why:"The report doesn’t say anything about a competitor."},
@@ -726,7 +726,7 @@ ICA.addUnit({
           id:"t7u6-l2-x5",
           after:5,
           type:"spot",
-          q:"Practice text: a gym refuses a monthly contract. Tap the parts that explain nothing.",
+          q:"A gym refuses to give someone a monthly contract. Tap the parts of its message that explain nothing.",
           ask:"explains nothing",
           parts:[
             {t:"Our system returned a negative outcome.", flag:true, why:"The gym only repeats its refusal in other words."},
@@ -1056,7 +1056,7 @@ ICA.addUnit({
           id:"t7u6-l3-x3",
           after:3,
           type:"number",
-          q:"The jury in Florida set the damages for the losses at $129 million and gave Tesla 33% of the responsibility. How much is Tesla’s share of these damages, in millions of dollars? Round to a whole number.",
+          q:"After a deadly Tesla Autopilot crash, a Florida jury set damages for the losses at $129 million and gave Tesla 33% of the responsibility. How many million dollars is Tesla’s share? Round to a whole number.",
           answer:43,
           tol:1,
           unit:"million dollars",
@@ -1429,7 +1429,7 @@ ICA.addUnit({
           id:"t7u6-l4-x1",
           after:1,
           type:"sort",
-          q:"Which moment is each complaint about?",
+          q:"These are complaints about an AI model. Which moment is each one about?",
           buckets:["Collecting", "Training", "Producing"],
           items:[
             {
@@ -1452,7 +1452,7 @@ ICA.addUnit({
           id:"t7u6-l4-x2",
           after:2,
           type:"match",
-          q:"Match each approach with an example.",
+          q:"Match each approach to AI training on other people’s works with an example.",
           pairs:[
             [
               "Free for analysis",
@@ -1480,7 +1480,7 @@ ICA.addUnit({
           id:"t7u6-l4-x3",
           after:1,
           type:"number",
-          q:"The settlement in the US book case was $1.5 billion, and each book on the list received about $3,000. About how many books does that mean?",
+          q:"An AI company agreed to pay $1.5 billion to authors, about $3,000 for each book on a list. About how many books does that mean?",
           answer:500000,
           tol:20000,
           unit:"books",
@@ -1496,7 +1496,7 @@ ICA.addUnit({
           id:"t7u6-l4-x4",
           after:0,
           type:"mcq",
-          q:"What did the Court of Appeal in London decide in December 2026?",
+          q:"In December 2026, the Court of Appeal in London ruled on Getty Images against Stability AI. What did it decide?",
           options:[
             {
               t:"That training an AI model on photos is always legal in the United Kingdom",
@@ -1515,10 +1515,10 @@ ICA.addUnit({
           id:"t7u6-l4-x5",
           after:3,
           type:"spot",
-          q:"Practice text: a summary for a school newsletter. Tap the parts that say more than the rulings do.",
+          q:"A school newsletter sums up court cases about AI and copyright. Tap the parts that claim more than the cases show.",
           ask:"says more than the ruling",
           parts:[
-            {t:"In June 2025, a US judge decided for Meta in a case about books.", flag:false, why:"The date, the country and the result are the same as in the table."},
+            {t:"In June 2025, a US judge decided for Meta in a case about books.", flag:false, why:"The date, the country and the result are all correct."},
             " ",
             {
               t:"So authors can never win such a case.",
@@ -1547,7 +1547,7 @@ ICA.addUnit({
           id:"t7u6-l4-x6",
           after:6,
           type:"mcq",
-          q:"Which finding would most strengthen the creators’ argument about the market?",
+          q:"Creators say that AI trained on their work harms their market. Which finding would most strengthen this argument?",
           options:[
             {t:"Many people enjoy using AI image tools in their free time", why:"People may enjoy the tools, but you don’t learn how the tools affect creators."},
             {t:"AI companies employ more people than they did five years ago", why:"The number of employees tells you how big the companies are, not what happens to creators."},
@@ -1827,7 +1827,7 @@ ICA.addUnit({
           id:"t7u6-l5-x1",
           after:0,
           type:"mcq",
-          q:"What does the Detroit settlement require before an arrest?",
+          q:"Detroit police arrested an innocent man after a face recognition search. What did the city’s settlement then require before an arrest?",
           options:[
             {t:"A face search with a better camera", why:"A better picture helps, but the rule asks for other evidence."},
             {t:"Permission from the person in the photo", why:"Police don’t need a suspect’s permission. The rule is about evidence."},
@@ -2259,7 +2259,7 @@ ICA.addUnit({
           id:"t7u6-l6-x3",
           after:1,
           type:"sort",
-          q:"Which tool does each rule use?",
+          q:"What kind of policy tool does each rule use?",
           buckets:["A ban", "Duties by risk", "Labels and openness", "Promotion and guidance"],
           items:[
             {t:"“No school may use AI to read students’ emotions.”", b:0, why:"The rule forbids this use completely."},
@@ -2287,7 +2287,7 @@ ICA.addUnit({
           id:"t7u6-l6-x5",
           after:3,
           type:"spot",
-          q:"Practice text: a company newsletter from December 2026. Tap the sentences that are wrong or too vague to be useful.",
+          q:"This is from a company newsletter in December 2026. Tap the sentences that are wrong or too vague to be useful.",
           ask:"wrong or too vague",
           parts:[
             {t:"South Korea’s AI Basic Act has applied since January 2026.", flag:false, why:"The act has applied since January 2026, and the sentence says so clearly."},
@@ -2627,7 +2627,7 @@ ICA.addUnit({
           id:"t7u6-l7-x2",
           after:1,
           type:"sort",
-          q:"Which part of a policy is each sentence?",
+          q:"Which part of an AI policy is each sentence?",
           buckets:["Uses", "Human check", "Fairness", "Review"],
           items:[
             {t:"“AI may not be used to read employees’ private messages.”", b:0, why:"The sentence names a use that’s never allowed, so it’s a red line."},
@@ -2670,7 +2670,7 @@ ICA.addUnit({
           id:"t7u6-l7-x5",
           after:3,
           type:"spot",
-          q:"Practice text: part of a school’s draft AI policy. Tap the sentences that a reader couldn’t check or follow.",
+          q:"This is part of a school’s draft AI policy. Tap the sentences that a reader couldn’t check or follow.",
           ask:"can’t be checked or followed",
           parts:[
             {t:"Students may use the approved assistant to plan essays.", flag:false, why:"The sentence says clearly who may use which tool, and for which task."},
@@ -3249,7 +3249,7 @@ ICA.addUnit({
       level:3,
       q:"An audit finds a gap between two groups in one year of data. Which conclusion is the most careful?",
       options:[
-        {t:"The designers planned the gap from the beginning", why:"The table shows results. You can’t see from it what the designers planned."},
+        {t:"The designers planned the gap from the beginning", why:"One year of results can’t show what the designers planned."},
         {
           t:"There is a gap by this measure, and its cause is still open",
           ok:true,
@@ -3580,9 +3580,9 @@ ICA.addUnit({
       id:"t7u6-q25",
       lesson:"t7u6-l5",
       level:1,
-      q:"According to this lesson, what is a face recognition match?",
+      q:"What is a face recognition match?",
       options:[
-        {t:"Proof that this person committed the crime", why:"A match can be wrong, as it was in the Detroit case."},
+        {t:"Proof that this person committed the crime", why:"A match can be wrong. In Detroit, police arrested an innocent man after a wrong match."},
         {t:"An order from a judge that allows the police to arrest", why:"An order from a judge is a separate legal step."},
         {t:"A photo that the suspect agreed to share", why:"In most searches, nobody asks the person in the photo."},
         {t:"A lead that must be checked with other evidence", ok:true, why:"The search only suggests a name, and then people must check it."}
@@ -3592,7 +3592,7 @@ ICA.addUnit({
       id:"t7u6-q26",
       lesson:"t7u6-l5",
       level:1,
-      q:"What did RAND’s study of Chicago’s list of people at risk find?",
+      q:"What did RAND’s study of Chicago’s list of people at risk of gun violence find?",
       options:[
         {t:"People on the list became victims far less often", why:"The study found no difference in how often people became victims."},
         {t:"The list predicted places, not people", why:"The list named people, not places."},
@@ -3628,7 +3628,7 @@ ICA.addUnit({
       id:"t7u6-q29",
       lesson:"t7u6-l5",
       level:3,
-      q:"In the UN talks, a state says, “The laws of war already apply to every weapon, so a new treaty isn’t needed.” Which evidence would most weaken this argument?",
+      q:"In UN talks on autonomous weapons, a state says, “The laws of war already apply to every weapon, so a new treaty isn’t needed.” Which evidence would most weaken this argument?",
       options:[
         {t:"A survey showing that many people dislike the idea of machines in war", why:"Many people may dislike the idea, but that doesn’t show that the existing law fails."},
         {t:"Reports that weapons with autonomy are cheaper than older weapons", why:"The price of a weapon doesn’t tell you whether the law is good enough."},
@@ -3644,7 +3644,7 @@ ICA.addUnit({
       options:[
         {t:"The UN agreed on a ban, but only for its smaller member states", why:"The UN didn’t agree on a ban for any state, large or small."},
         {t:"No talks on these weapons have ever taken place at the UN", why:"States have talked about these weapons under the CCW since 2014."},
-        {t:"The experts got until 2028, and the legal status is open", ok:true, why:"The Review Conference didn’t decide whether the agreement will bind states."},
+        {t:"No ban yet: experts have until 2028 to draft an agreement", ok:true, why:"The Review Conference didn’t decide whether the agreement will bind states."},
         {t:"The ban was agreed in 2014 and renewed in November 2026", why:"The talks began in 2014, but there has never been a ban."}
       ]
     },
@@ -3715,7 +3715,7 @@ ICA.addUnit({
       q:"Law A lists many duties, but names no office to check them and no start date. Law B has fewer duties, a regulator, fines and a start date. What is the most careful conclusion?",
       options:[
         {t:"Law A is stricter, because it lists more duties", why:"If nobody checks the duties, they may not change much."},
-        {t:"Law B may change more in practice, because it can be enforced", ok:true, why:"A regulator checks Law B, and it has a start date. Questions 4 and 5 from the lesson ask about this, and they decide whether a law works."},
+        {t:"Law B may change more in practice, because it can be enforced", ok:true, why:"A regulator checks Law B, and it has a start date. Things like these decide whether a law works in practice."},
         {t:"Both laws will have the same effect, since both regulate AI", why:"Both laws regulate AI, but they do it very differently, and those differences matter."},
         {t:"Neither law matters until the UN agrees on a treaty", why:"A country’s own laws apply even if there’s no treaty."}
       ]
@@ -3760,7 +3760,7 @@ ICA.addUnit({
       id:"t7u6-q40",
       lesson:"t7u6-l7",
       level:2,
-      q:"In the scholarship project, the company says its tool is equally accurate for every group. Which numbers support this?",
+      q:"A company says its scholarship tool is equally accurate for town and village students. Which numbers support this?",
       options:[
         {t:"The selection rates: 25% and 10%", why:"The selection rates show a large gap between the groups."},
         {t:"The chances for strong candidates: 50% and 20%", why:"The chances for strong candidates show the largest gap of all."},

@@ -316,7 +316,7 @@ ICA.addUnit({
       ["“I will stop speaking English.”","Mariya would be giving up, and the lesson gives her no reason to do that."]
     ]),
     M("e6u9-l3-x7","A friend says, “Because Singapore has a Speak Good English Movement, Singaporeans all dislike Singlish.” Which reply is the most accurate?",3,[
-      ["“Yes. Surveys show that everyone agrees.”","The lesson doesn’t mention a survey like this, and people have different attitudes."],
+      ["“Yes. Surveys show that everyone agrees.”","The movement alone doesn’t show what everyone thinks, and people have different attitudes."],
       ["“No. Singaporeans all love Singlish.”","This reply is too broad as well, because it also speaks for all Singaporeans."],
       ["“The movement began in 2000, and it has been criticized.”","This is true, but it isn’t a complete answer. It doesn’t deal with the claim about all Singaporeans."],
       ["“Supporters and critics both have reasons, and many Singaporeans use both varieties.”","People in the same community can have different attitudes, so a claim about everyone is too broad."]
@@ -844,8 +844,8 @@ ICA.addUnit({
      ["Language subordination","Lippi-Green uses this term for a process that treats some speakers as inferior."],
      ["Covert prestige","Covert prestige is the hidden value of a local form."],
      ["The complaint tradition","People have made these complaints in letters, articles and speeches over many years."]]),
-   Q("e6u9-q08","e6u9-l1",3,"Aiko reads about standard language ideology and says, “So linguists want to remove the standard.” Which reply fits Lesson 1 best?",2,[
-     ["“Yes. A standard is always harmful.”","The lesson says that a standard is useful."],
+   Q("e6u9-q08","e6u9-l1",3,"Aiko reads about standard language ideology and says, “So linguists want to remove the standard.” Which reply is best?",2,[
+     ["“Yes. A standard is always harmful.”","A standard is useful, so it isn’t always harmful."],
      ["“No. Linguists never study standards.”","Linguists do study standards and what people believe about them."],
      ["“Not exactly. The problem is the belief that a standard is better.”","A standard is a useful tool. It becomes a problem when people believe that it’s better and that other speakers are less able."],
      ["“Yes, and everyone must use a local variety in school and at work instead.”","This reply only replaces one rule with another."]]),
@@ -865,12 +865,12 @@ ICA.addUnit({
      ["Intelligibility","Intelligibility is how much the listener actually understood."],
      ["Comprehensibility","Comprehensibility is how hard the speech felt to follow."],
      ["Audience design","Audience design is a way that speakers shape their speech for their listeners."]]),
-   Q("e6u9-q12","e6u9-l2",2,"What was the main finding of Munro and Derwing (1995) described in this lesson?",3,[
+   Q("e6u9-q12","e6u9-l2",2,"What was the main finding of Munro and Derwing (1995) about accent, comprehensibility and intelligibility?",3,[
      ["Strongly accented speech is always hard to understand","The study reports the opposite."],
      ["Accent, comprehensibility and intelligibility are the same thing","The three are related, but they aren’t the same."],
      ["Native listeners cannot rate accent","Native listeners did rate accents in this study."],
      ["The three measures were linked but partly independent.","Listeners could still understand some strongly accented speech very well. A strong accent didn’t always make it harder to understand."]]),
-   Q("e6u9-q13","e6u9-l2",2,"In the photo design that this lesson describes for Rubin (1992), what stayed the same for the two groups?",1,[
+   Q("e6u9-q13","e6u9-l2",2,"In Rubin’s study (1992), two groups of students saw photos of different lecturers. What stayed the same for the two groups?",1,[
      ["The photo of the instructor","The two groups saw different photos."],
      ["The recorded lecture","Both groups heard the same recording, so a difference in the results points to what the listeners expected."],
      ["The test scores","The researcher compared the scores of the two groups, so they were the result of the study."],
@@ -885,9 +885,9 @@ ICA.addUnit({
      ["Tell the teacher that Tomás has a bad accent and should practice","Priya would be blaming his accent without checking what the cause is."],
      ["Guess what he meant and move on","If Priya guesses wrong, there will be a second misunderstanding."],
      ["Ask where he is from","This question is about Tomás himself. It doesn’t help Priya to understand what he said."]]),
-   Q("e6u9-q16","e6u9-l2",3,"Which description of Lindemann’s (2002) study fits this lesson?",2,[
-     ["Attitudes had no link with how the listeners felt about the conversation","The lesson says that attitudes were linked with how successful the listeners felt the conversation was."],
-     ["The Korean speakers always failed the task","The lesson says that all the pairs completed the task fairly well, except where the English speaker avoided the difficult parts."],
+   Q("e6u9-q16","e6u9-l2",3,"Which description of Lindemann’s study (2002) of attitudes and listening is accurate?",2,[
+     ["Attitudes had no link with how the listeners felt about the conversation","Attitudes were linked with how successful the listeners felt the conversation was."],
+     ["The Korean speakers always failed the task","The pairs completed the task fairly well, except where the English speaker avoided the difficult parts."],
      ["Attitudes were linked with how well listeners felt the task went","Some listeners with negative attitudes also avoided the hard parts. Lindemann’s point is that attitudes can become part of the problem."],
      ["Every listener with negative attitudes failed the task","Most pairs completed the task fairly well. Only some of the listeners with negative attitudes used unhelpful strategies."]]),
    Q("e6u9-q17","e6u9-l2",2,"Which request names a problem without blaming the speaker?",1,[
@@ -898,7 +898,7 @@ ICA.addUnit({
    Q("e6u9-q18","e6u9-l2",3,"A student says, “Rubin’s study proves that all undergraduates are biased.” Which reply is the most careful?",2,[
      ["“Yes. It proves it for everyone.”","One experiment can’t show this for everyone."],
      ["“No. The study found nothing, because the recording was the same.”","The study did test something. The abstract says that Study 1 looked at the instructor’s ethnicity, and the recording was the same on purpose."],
-     ["“It was one experiment, so it does not describe every listener.”","The experiment took place at one university. It shows that expectations can change what people perceive, but not that everyone is biased, and the lesson warns about this too."],
+     ["“It was one experiment, so it does not describe every listener.”","The experiment took place at one university. It shows that expectations can change what people perceive, but not that everyone is biased."],
      ["“We should not read the study.”","The study is worth reading. You just have to read it carefully."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u9-q19","e6u9-l3",1,"Who studied vowels on Martha’s Vineyard in 1963?",0,[
@@ -910,29 +910,29 @@ ICA.addUnit({
      ["A way of drawing a room","Audience design is an idea about language, not about rooms."],
      ["A rule that every speaker must follow","Audience design describes what speakers do. Nobody has to follow it as a rule."],
      ["Speakers shape their speech for the people they are talking to","Bell described this idea in 1984."],
-     ["A plan for a television studio","The lesson uses this term for something that speakers do, not for a studio."]]),
+     ["A plan for a television studio","This term is about something that speakers do, not about a studio."]]),
    Q("e6u9-q21","e6u9-l3",2,"What did McKenzie (2008) find when Japanese university students rated recordings of six varieties of English?",1,[
      ["They rated the Japanese-accented speaker highest on every trait","For status, the students gave the UK and US speakers the highest ratings."],
      ["Status ratings favored UK and US speakers, and solidarity favored the Japanese speaker","The students felt more solidarity with a speaker who had a strong Japanese accent. The two scales gave different results."],
      ["They could not tell the varieties apart, so they gave every speaker the very same rating","The students gave different ratings to the varieties, and the two scales gave different results too."],
      ["They rated the Japanese-accented speaker lowest on every trait","For solidarity, the students felt closer to the Japanese-accented speaker."]]),
-   Q("e6u9-q22","e6u9-l3",2,"Which statement about Singlish fits the lesson best?",3,[
+   Q("e6u9-q22","e6u9-l3",2,"Which statement about Singlish is the most accurate?",3,[
      ["All Singaporeans dislike it","Singaporeans have different attitudes to Singlish, so *all* is too broad."],
      ["All Singaporeans love it","Not every Singaporean feels this way, because attitudes to Singlish differ."],
      ["It is not a regular system, so it has no grammar","Researchers describe Singlish as a regular system."],
-     ["Many use both, and views about Singlish differ","Many Singaporeans use both Singlish and standard English. Supporters and critics of the Speak Good English Movement both have their reasons."]]),
-   Q("e6u9-q23","e6u9-l3",2,"What does the lesson say about “pride” in local Englishes?",0,[
+     ["Many people also use standard English, and views about Singlish differ","Many Singaporeans use both Singlish and standard English. Supporters and critics of the Speak Good English Movement both have their reasons."]]),
+   Q("e6u9-q23","e6u9-l3",2,"People may feel “pride” in their local English. What should you remember about this?",0,[
      ["It does not mean that every speaker feels the same, and each person decides","People in one community can have different attitudes."],
-     ["Every speaker must feel it","The lesson says that no speaker has to feel pride."],
-     ["It is a mistake","The lesson doesn’t say that pride is a mistake."],
-     ["It applies only to Singapore","The lesson also talks about Jamaica and the Philippines."]]),
-   Q("e6u9-q24","e6u9-l3",3,"Hana speaks one way at home and another way at her workplace. A colleague calls her “two-faced” (not honest). Which reply fits Lesson 3 best?",2,[
-     ["“Yes. She should use one way everywhere, so people can trust her.”","The lesson says that style shifting is a normal skill."],
-     ["“Yes. Home speech is wrong at work.”","The lesson doesn’t say this. No variety is wrong."],
+     ["Every speaker must feel it","No speaker has to feel pride."],
+     ["It is a mistake","Feeling proud of a local English isn’t a mistake."],
+     ["It applies only to Singapore","People also speak of pride in local English elsewhere, for example in Jamaica and the Philippines."]]),
+   Q("e6u9-q24","e6u9-l3",3,"Hana speaks one way at home and another way at her workplace. A colleague calls her “two-faced” (not honest). Which reply is best?",2,[
+     ["“Yes. She should use one way everywhere, so people can trust her.”","Changing your style for different listeners is a normal skill."],
+     ["“Yes. Home speech is wrong at work.”","Home speech isn’t wrong at work. No variety is wrong in itself."],
      ["“No. Shaping speech for an audience is a skill.”","Hana adapts to the people she’s talking to. This is called audience design or code-switching."],
-     ["“Nobody changes how they speak.”","The lesson describes the opposite. People do change how they speak."]]),
-   Q("e6u9-q25","e6u9-l3",3,"Kenji, an engineer in Japan, is understood well in meetings, though one sound sometimes confuses a listener. Someone tells him to “fix his accent”. What plan fits the lesson best?",1,[
-     ["Change everything to match a chosen accent before the next meeting","The lesson says that nobody is required to aim for a particular accent."],
+     ["“Nobody changes how they speak.”","The opposite is true. People do change how they speak."]]),
+   Q("e6u9-q25","e6u9-l3",3,"Kenji, an engineer in Japan, is understood well in meetings, though one sound sometimes confuses a listener. Someone tells him to “fix his accent”. What plan is best?",1,[
+     ["Change everything to match a chosen accent before the next meeting","Nobody is required to aim for a particular accent."],
      ["Keep his accent, and work on that one sound if he chooses","Kenji can keep speaking with confidence. He doesn’t have to choose between his identity and being clear."],
      ["Stop speaking in meetings","Kenji would be giving up, and there’s no reason for that, because people understand him well."],
      ["Ask the listener to change","Speakers and listeners share the work of understanding. Working on one sound can be a small, fair goal for Kenji."]]),
@@ -960,45 +960,45 @@ ICA.addUnit({
    Q("e6u9-q30","e6u9-l4",2,"What three things does Rampton (1990) argue that “native speaker” mixes up?",0,[
      ["Inheritance, expertise and affiliation","*Inheritance* is about family and birth, *expertise* is about skill, and *affiliation* is about how you feel about the language."],
      ["Grammar, vocabulary and spelling","These are parts of a language, not the three things that Rampton names."],
-     ["Status, solidarity and prestige","These terms come from Lesson 1, and they’re about attitudes."],
-     ["Accent, dialect and variety","These terms come from earlier units."]]),
+     ["Status, solidarity and prestige","These terms are about attitudes, not about what “native speaker” mixes up."],
+     ["Accent, dialect and variety","These words are about kinds of speech, not about what “native speaker” mixes up."]]),
    Q("e6u9-q31","e6u9-l4",2,"What can an analysis of job advertisements show?",2,[
      ["Why one person was hired","An ad doesn’t tell you why the employer chose one person."],
      ["How well every teacher teaches","An ad says nothing about how well people teach."],
-     ["What ads ask for and how they describe the ideal applicant","You can read the ads and see this directly. The table in the lesson says so too."],
+     ["What ads ask for and how they describe the ideal applicant","You can read the ads and see this directly."],
      ["What every employer in the world thinks","An analysis only covers the ads in its sample."]]),
    Q("e6u9-q32","e6u9-l4",2,"Why must a reader be careful with a survey of employers?",1,[
      ["Surveys never show anything","Surveys do show something. They show what employers say."],
      ["It shows what employers say, not why one person was hired","This is a limit of the method. An answer in a survey doesn’t explain one real decision."],
-     ["Employers always tell the truth, so the survey shows every decision","The lesson doesn’t claim this, and no survey can show every decision."],
+     ["Employers always tell the truth, so the survey shows every decision","An employer’s answers don’t explain each decision, and no survey can show every decision."],
      ["A survey has no sample","Every survey has a sample."]]),
    Q("e6u9-q33","e6u9-l4",3,"An ad says, “Native speaker of English required.” Which rewrite is the fairest?",3,[
      ["“Native speaker, and polite”","The label *native speaker* is still there, and now there’s another one."],
      ["“Native speaker required, and from a named country with a good school system”","The label is still there, and now the ad also asks where people come from."],
      ["“Must sound like a native speaker”","The ad now requires one kind of accent, and that isn’t fair either."],
      ["“English at level C1, a teaching certificate and a sample lesson”","The employer can check all of these skills."]]),
-   Q("e6u9-q34","e6u9-l4",3,"A director says, “Research proves that native-speaker teachers are better.” Which reply is the most accurate, given Lesson 4?",2,[
-     ["“Yes. The research is clear.”","The lesson says that research doesn’t show this."],
+   Q("e6u9-q34","e6u9-l4",3,"A director says, “Research proves that native-speaker teachers are better.” Which reply is the most accurate?",2,[
+     ["“Yes. The research is clear.”","The research doesn’t prove this."],
      ["“Research proves that non-native teachers are better.”","This claim is too strong as well."],
      ["“Reviews describe mixed findings.”","Good teaching depends on training, experience and care for learners. This reply doesn’t claim more than the evidence shows."],
-     ["“Research is never useful.”","Research can be useful, and the lesson uses it carefully."]]),
+     ["“Research is never useful.”","Research can be useful, if we read it carefully."]]),
    Q("e6u9-q35","e6u9-l4",2,"What did Medgyes (1992) argue about native and non-native English teachers?",0,[
      ["They have different strengths","Medgyes asked who is worth more. He answered by describing the differences, and he didn’t rank the teachers."],
      ["Only native teachers can teach well","Medgyes didn’t argue this."],
      ["Only non-native teachers can teach well","Medgyes didn’t argue this, because he didn’t rank one group above the other."],
      ["Teachers do not matter","Medgyes never said that teachers don’t matter."]]),
    Q("e6u9-q36","e6u9-l4",3,"Which statement fits the idea that native-speakerism is an ideology?",1,[
-     ["Only unkind people hold it, so it is easy to see in a person","The lesson says that a person can hold this belief without meaning any harm, so it isn’t always easy to see."],
+     ["Only unkind people hold it, so it is easy to see in a person","A person can hold this belief without meaning any harm, so it isn’t always easy to see."],
      ["A person can hold the belief without meaning harm","An ideology is widely held, and people often don’t notice it. The belief can still shape hiring."],
      ["It is a law","Native-speakerism is a belief, not a law."],
      ["It is a test for teachers","Native-speakerism is a belief. Nobody takes it as a test."]]),
    /* ---- Lesson 5 ---- */
    Q("e6u9-q37","e6u9-l5",1,"Which sentence describes English as a door?",0,[
      ["English gives access to study, work and information","A door lets you in, so this image is about the opportunities that English gives people."],
-     ["English keeps some people out of jobs","When English keeps people out, the lesson calls it a gate."],
+     ["English keeps some people out of jobs","Keeping people out of jobs is the picture of a gate, not of a door."],
      ["English is hard to learn","The image of the door isn’t about how hard English is."],
      ["English belongs only to some countries","The image of the door isn’t about which countries English belongs to."]]),
-   Q("e6u9-q38","e6u9-l5",1,"How did Phillipson (1992) define English linguistic imperialism, in the lesson’s words?",2,[
+   Q("e6u9-q38","e6u9-l5",1,"How did Phillipson (1992) define English linguistic imperialism?",2,[
      ["A plan to teach English to everyone","Phillipson’s definition is about inequality, not about a teaching plan."],
      ["The spread of English because people like it and choose it","Some of his critics say something closer to this."],
      ["Unequal institutions and beliefs keep English dominant","Phillipson is making a claim about power."],
@@ -1013,29 +1013,29 @@ ICA.addUnit({
      ["Bisong","Bisong gave the example of parents who choose English-medium schools so that their children grow up multilingual."],
      ["Lippi-Green","Lippi-Green wrote about accent and discrimination in the United States."],
      ["Holliday","Holliday is the scholar who named native-speakerism."]]),
-   Q("e6u9-q41","e6u9-l5",2,"According to the lesson, what is the 1996 Barcelona declaration on linguistic rights?",2,[
-     ["A treaty that binds every country","The lesson says that the declaration isn’t a treaty."],
-     ["A law of Spain","The lesson doesn’t say that the declaration is a law of Spain."],
+   Q("e6u9-q41","e6u9-l5",2,"What is the 1996 Barcelona declaration on linguistic rights?",2,[
+     ["A treaty that binds every country","The declaration isn’t a treaty, so it doesn’t bind countries."],
+     ["A law of Spain","It isn’t a law of Spain. It was only proclaimed in Barcelona."],
      ["A statement by PEN International and others, not a treaty","PEN International and nongovernmental organizations signed it. If you want to quote it, read the exact text first."],
      ["A declaration adopted by UNESCO and signed by every member state","The declaration was presented to UNESCO, but UNESCO didn’t adopt it."]]),
-   Q("e6u9-q42","e6u9-l5",3,"A neighbor tells Ana that she is “betraying her language” because she chose an English-medium school for her child. Which reply fits Lesson 5 best?",1,[
-     ["“You are right. English is the enemy of our home language and every other one.”","The lesson doesn’t treat English as an enemy."],
+   Q("e6u9-q42","e6u9-l5",3,"A neighbor tells Ana that she is “betraying her language” because she chose an English-medium school for her child. Which reply is best?",1,[
+     ["“You are right. English is the enemy of our home language and every other one.”","English isn’t an enemy. A family can use both languages."],
      ["“It is a personal choice, and the community can keep its language.”","This reply respects both Ana’s family and the community."],
-     ["“Home languages are a problem.”","The lesson doesn’t treat home languages as a problem."],
+     ["“Home languages are a problem.”","Home languages aren’t a problem. They are part of a family’s and a community’s life."],
      ["“Nobody should choose.”","Families have to make real decisions about schools, and this reply ignores that."]]),
    Q("e6u9-q43","e6u9-l5",3,"Which habit belongs to an employer or school that wants to reduce gatekeeping?",0,[
-     ["Name the language skill that the task needs and check it directly","The lesson lists this in its table of fair habits."],
-     ["Require one accent for every job","The lesson says that the goal is to be clear. Nobody has to have one particular accent."],
-     ["Use only one variety in listening practice","The lesson suggests using many varieties."],
-     ["Avoid describing the skill","The lesson says the opposite: employers and schools should name the skills they need."]]),
+     ["Name the language skill that the task needs and check it directly","Checking the real skill is fairer than judging an accent or a label."],
+     ["Require one accent for every job","The goal is to be clear. Nobody has to have one particular accent."],
+     ["Use only one variety in listening practice","Listening practice with many varieties prepares people better."],
+     ["Avoid describing the skill","It’s the other way around: employers and schools should name the skills they need."]]),
    Q("e6u9-q44","e6u9-l5",3,"A student says, “The debate on linguistic imperialism is simple: Phillipson was either completely right or completely wrong.” What is the best reply?",2,[
-     ["“Yes. There is nothing in between.”","The lesson describes positions in the middle."],
+     ["“Yes. There is nothing in between.”","There are positions in the middle."],
      ["“He was completely wrong, so ignore him and read only his critics.”","Some scholars agree with parts of his argument and add to it, and this reply ignores them."],
      ["“Scholars agree that power matters and disagree about the rest.”","Scholars disagree about how to describe power, so a fair view gives each side."],
-     ["“Only English teachers can judge.”","The lesson doesn’t say that only teachers can judge this."]]),
-   Q("e6u9-q45","e6u9-l5",2,"Which habit fits fair listening for a teacher, according to the lesson?",3,[
-     ["Use only one accent in listening practice","The lesson says that teachers should use many varieties."],
-     ["Correct each learner’s accent in every sentence","The lesson doesn’t recommend correcting accents all the time."],
+     ["“Only English teachers can judge.”","You don’t need to be a teacher to judge an argument."]]),
+   Q("e6u9-q45","e6u9-l5",2,"Which habit fits fair listening for a teacher?",3,[
+     ["Use only one accent in listening practice","Using only one accent doesn’t prepare learners to listen to many kinds of speakers."],
+     ["Correct each learner’s accent in every sentence","Correcting accents all the time doesn’t help learners to listen fairly."],
      ["Grade learners by how closely they imitate one speaker","This grade would reward imitation. It wouldn’t show how well learners understand."],
      ["Use many varieties in listening practice","Teachers can include outer-circle and expanding-circle speakers. Their learners then get used to listening fairly."]])
   ]

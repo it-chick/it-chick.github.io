@@ -354,11 +354,11 @@ ICA.addUnit({
         ["“It shows my client’s staff phone list.”","Privacy","You can’t put private details in a public portfolio."],
         ["“I’d need software I can’t get.”","Tools","Choose something you can make with the lab or a free app."]]},
       {id:"d1u15-l2-x5", after:2, type:"mcq", q:"A local store owner says: “Design me a logo for free, and if I like it, I’ll pay you next time.” What is this called?", options:[
-        {t:"Spec work", ok:true, why:"The owner wants free work now and only talks about paying later. Unit 14 explained the risks of this."},
+        {t:"Spec work", ok:true, why:"The owner wants free work now and only talks about paying later. That is risky for a designer."},
         {t:"A concept project", why:"In a concept project, the brief is invented or your own. Here a real business wants unpaid work."},
         {t:"A design agreement", why:"A design agreement says in writing what you’ll do and what you’ll be paid, before you start."},
         {t:"Curation", why:"Curation means choosing what to show in a portfolio."}]},
-      {id:"d1u15-l2-x6", after:9, type:"mcq", q:"Tomás wants to show his sister’s bakery logo. It is real work. What does the six-question test say he should do first?", options:[
+      {id:"d1u15-l2-x6", after:9, type:"mcq", q:"Tomás wants to show his sister’s bakery logo. It is real work. What should he do first?", options:[
         {t:"Ask her in writing if he may show it", ok:true, why:"This is the privacy question. A real client has to agree before you show the work in public."},
         {t:"Nothing: family projects are always private", why:"You can show many family projects if you have permission."},
         {t:"Change the logo so it looks like a concept", why:"It would be dishonest to pretend that it’s a concept. Tomás can ask, or leave it out."},
@@ -491,7 +491,7 @@ ICA.addUnit({
         {t:"Because it is the shortest line on the poster", why:"A short line isn’t more important because it’s short."},
         {t:"Because the client wrote it first", why:"This line comes near the end of the brief. The designer moved it up."},
         {t:"Because the second group should always hold the most important fact, on every poster", why:"There’s no rule like this, because the order depends on the brief."}]},
-      {id:"d1u15-l3-x3", after:1, type:"mcq", q:"The library’s printer can’t print to the edge of the paper. What does that mean for the design?", options:[
+      {id:"d1u15-l3-x3", after:1, type:"mcq", q:"A library’s printer can’t print to the edge of the paper. What does that mean for the design?", options:[
         {t:"Keep everything inside a white border, at least 5 mm from the edge", ok:true, why:"The printer leaves a white border around the page, so nothing important can go there."},
         {t:"Use a full-color background to hide the border", why:"The color would stop before the edge and leave an uneven white frame."},
         {t:"Make the text smaller so it fits", why:"Small text can still be too close to the edge, so the position is what matters."},
@@ -508,11 +508,11 @@ ICA.addUnit({
         {t:"Fine-tune the accent color", b:1, why:"Work on the structure first and the color after that."},
         {t:"Group the key facts", b:0, why:"The groups are part of the hierarchy, so you need them early."},
         {t:"Check spelling and contrast", b:1, why:"These checks come at the end of each round."}]},
-      {id:"d1u15-l3-x6", after:8, type:"mcq", q:"Which version names will help you most later?", options:[
+      {id:"d1u15-l3-x6", after:8, type:"mcq", q:"You’re trying two design ideas, A and B. Which version names will help you most later?", options:[
         {t:"A rough, B rough, A after review", ok:true, why:"Each name tells you which direction it was and how far you were."},
         {t:"final, final2, final-final", why:"You can’t tell from these names what changed."},
         {t:"poster, poster, poster", why:"If all the names are the same, you can’t tell the versions apart."},
-        {t:"No names: the lab keeps the time", why:"The time tells you when you saved a version, but it doesn’t tell you what it was for."}]},
+        {t:"No names: the app keeps the time", why:"The time tells you when you saved a version, but it doesn’t tell you what it was for."}]},
       {id:"d1u15-l3-x7", after:10, type:"mcq", fig:'<svg viewBox="0 0 340 180"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="150" stroke-width="1.5"/><rect class="d-sage" x="22" y="34" width="50" height="50" rx="8" stroke-width="1.5"/><circle class="d-rose" cx="112" cy="62" r="30" stroke-width="1.5"/><path class="d-gold" d="M60 140 L90 96 L120 140 Z" stroke-width="1.5"/><text class="s" x="83" y="162" text-anchor="middle">Board Game Night</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="150" stroke-width="1.5"/><text transform="translate(194 56) scale(1.6)" font-weight="bold">Board</text><text transform="translate(194 82) scale(1.6)" font-weight="bold">Game Night</text><rect class="d-gold" x="182" y="96" width="150" height="24" stroke-width="0"/><text x="194" y="113" font-weight="bold">Free · no experience</text><circle class="d-sage" cx="306" cy="150" r="12" stroke-width="1.5"/><text class="s" x="194" y="150">Fri, March 13</text></svg>', alt:"Two posters. A: three large colorful shapes fill the page, and Board Game Night is small text at the bottom. B: Board Game Night is very large at the top, a yellow band says Free, no experience, the date is below, and one small round shape is at the bottom right.", q:"The brief says the event name and “no experience needed” matter most. Which rough follows the plan better?", options:[
         {t:"A", why:"The shapes stand out most, and the name is the smallest thing on the page."},
         {t:"B", ok:true, why:"You see the name first, and the band with “no experience” is second."}]},
@@ -773,15 +773,15 @@ ICA.addUnit({
       ]}
     ],
     try:[
-      {id:"d1u15-l4-x1", after:2, type:"mcq", q:"Which concept is most specific to Late Page Books?", options:[
+      {id:"d1u15-l4-x1", after:2, type:"mcq", q:"Late Page is a bookstore that stays open late. Which idea for its logo is most specific to this store?", options:[
         {t:"A light left on for readers", ok:true, why:"The store is open late, and that’s what makes it special. The idea comes from there."},
         {t:"Books", why:"Every bookstore has books, so this idea doesn’t say anything special about Late Page."},
         {t:"Knowledge is power", why:"This is a general saying, and it isn’t about this store."},
         {t:"A modern, professional and trustworthy store", why:"You could use these words for almost any business."}]},
-      {id:"d1u15-l4-x2", after:1, type:"mcq", q:"Why are a one-color paper bag stamp and a round profile picture “hard tests” for the mark?", options:[
+      {id:"d1u15-l4-x2", after:1, type:"mcq", q:"A bookstore’s new mark has to work as a one-color paper bag stamp and as a round profile picture. Why are these “hard tests”?", options:[
         {t:"They remove color or detail, so only a strong shape survives", ok:true, why:"A stamp has only one ink, and a profile picture is tiny and round. Thin details and color differences get lost."},
         {t:"They cost the most to make", why:"The cost isn’t what makes them hard for a mark."},
-        {t:"They are the uses the client cares about least", why:"Priya put them on her list, so they do matter to her."},
+        {t:"They are the uses the client cares about least", why:"The client asked for these uses, so they do matter."},
         {t:"Stamps and profile pictures must always be printed in black ink only", why:"A profile picture can be in color. It’s hard because it’s so small."}]},
       {id:"d1u15-l4-x3", after:6, type:"match", q:"Match each sketch with its kind of mark.", pairs:[
         ["“Late Page Books” in custom letters","Wordmark","The name itself is the mark, so it’s a wordmark."],
@@ -914,12 +914,12 @@ ICA.addUnit({
       ]}
     ],
     try:[
-      {id:"d1u15-l11-x1", after:1, type:"mcq", q:"Lamp amber on cream is 1.99 : 1. How can Late Page still use amber?", options:[
-        {t:"As shapes and bands, with dark text on top", ok:true, why:"Shapes don’t need 4.5 : 1. And night blue on amber reaches 6.61 : 1, so that text is easy to read."},
+      {id:"d1u15-l11-x1", after:1, type:"mcq", q:"A bookstore’s amber color on cream has a contrast of only 1.99 : 1. How can the store still use amber?", options:[
+        {t:"As shapes and bands, with dark text on top", ok:true, why:"Shapes don’t need 4.5 : 1. And night blue, the store’s dark color, reaches 6.61 : 1 on amber, so text in it is easy to read."},
         {t:"For small text, if it is bold", why:"Bold text doesn’t help here. 1.99 : 1 isn’t even enough for large text, which needs 3 : 1."},
         {t:"For all headings, because large text has no contrast rule", why:"There’s a rule for large text too: it needs 3 : 1."},
         {t:"It can’t be used anywhere in the identity, because it fails the contrast check", why:"Amber only fails as text on cream, so there are other ways to use it."}]},
-      {id:"d1u15-l11-x2", after:1, type:"match", q:"Match each Late Page color with its role.", pairs:[
+      {id:"d1u15-l11-x2", after:1, type:"match", q:"A bookstore uses these four colors. Match each color with a good role for it.", pairs:[
         ["Night blue #1F2A44","Text and the mark","Night blue is dark enough for text of every size."],
         ["Paper cream #FBF5E9","Backgrounds","Cream is a light color, so it works well behind text."],
         ["Lamp amber #E8A33D","Accent shapes and bands","Amber is too light for text on cream, but it works well for shapes."],
@@ -929,8 +929,8 @@ ICA.addUnit({
         {t:"Because 8 pt is the standard size for all body text", why:"Body text is usually larger than 8 pt."},
         {t:"Because the lab can’t show larger print sizes", why:"The lab can show print sizes from 6 to 54 pt."},
         {t:"To make the name look bigger and stronger when the two are side by side", why:"You’re testing whether people can read the small text. It isn’t about making the name look bigger."}]},
-      {id:"d1u15-l11-x4", after:5, type:"mcq", q:"Hannah wants italic for one line on her card. In the Design Lab, which choice gives her real italic letters?", options:[
-        {t:"Inter, with the Italic box checked", ok:true, why:"The lab has a real italic file for Inter."},
+      {id:"d1u15-l11-x4", after:5, type:"mcq", q:"Hannah wants real italic letters for one line on her card. Which choice gives them?", options:[
+        {t:"Inter, with the Italic box checked", ok:true, why:"Inter comes with a real italic font file."},
         {t:"Bebas Neue, with the Italic box checked", why:"Bebas Neue has no italic, and it has only capitals."},
         {t:"Pacifico, because script looks slanted", why:"Pacifico is a script typeface, and a script isn’t an italic."},
         {t:"Any typeface, turned a few degrees", why:"If you turn a block, the whole line tilts, but the letters don’t become italic."}]},
@@ -941,11 +941,11 @@ ICA.addUnit({
         {t:"Amber text on cream for the address", b:1, why:"These two colors fail the contrast check, and the guide doesn’t allow them for text."},
         {t:"Night-blue text on cream", b:0, why:"The guide allows this pair, and its contrast is 13.13 : 1."},
         {t:"The mark stretched wider to fill space", b:1, why:"You should never stretch a mark."}]},
-      {id:"d1u15-l11-x6", after:10, type:"mcq", q:"Why write a mini guide at the end of Project 2?", options:[
+      {id:"d1u15-l11-x6", after:10, type:"mcq", q:"You’ve made a mark, colors and type for a small business. Why finish with a mini guide?", options:[
         {t:"So later items use the same mark, colors and type", ok:true, why:"Your choices become rules, so everything you make later looks consistent."},
         {t:"Because a client won’t pay without a guide of at least 40 pages", why:"For a small identity, a few lines are enough."},
         {t:"To replace the rubric", why:"You use the rubric to judge a result. A guide tells you how to make the next item."},
-        {t:"Because the lab requires a written guide before it will export any file", why:"You can export files from the lab without a guide."}]},
+        {t:"Because design apps require a written guide before they will export any file", why:"You can export files from a design app without a guide."}]},
       {id:"d1u15-l11-x7", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="90" rx="4" stroke-width="1.5"/><circle class="d-gold" cx="32" cy="46" r="10" stroke-width="0"/><text class="s" x="40" y="52" font-weight="bold">Late Page Books</text><text class="s" x="16" y="78">Priya Raman</text><text class="s" x="16" y="98">7 Wharf Lane</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="90" rx="4" stroke-width="1.5"/><circle class="d-gold" cx="204" cy="46" r="10" stroke-width="0"/><text class="s" x="224" y="52" font-weight="bold">Late Page Books</text><text class="s" x="194" y="78">Priya Raman</text><text class="s" x="194" y="98">7 Wharf Lane</text></svg>', alt:"Two business cards. A: the name text starts right on top of the round mark, overlapping it. B: there is a clear gap between the round mark and the name, and the other lines share one left edge.", q:"Which card respects the mark’s clear space?", options:[
         {t:"A", why:"The name touches the mark, so you can’t read either of them clearly."},
         {t:"B", ok:true, why:"There’s empty space between the mark and the name."}]},
@@ -1077,7 +1077,7 @@ ICA.addUnit({
         {t:"Where the mark goes", b:0, why:"People recognize the set more easily when the mark is always in the same place."},
         {t:"The format", b:1, why:"A set can have a square, a 4:5 post and a story."},
         {t:"The picture or shape", b:1, why:"The pictures can be different, because they’re part of the content."}]},
-      {id:"d1u15-l5-x2", after:4, type:"mcq", q:"Why write set rules before building the first piece?", options:[
+      {id:"d1u15-l5-x2", after:4, type:"mcq", q:"Why write the shared design rules for a set of posts before you build the first one?", options:[
         {t:"So every piece shares one structure and looks related", ok:true, why:"If you decide on the rules early, the pieces stay consistent."},
         {t:"Because social media apps reject posts without rules", why:"Social media apps don’t check your design rules."},
         {t:"So the first piece can be skipped", why:"You need the first piece, because that’s where you test the rules."},
@@ -1097,11 +1097,11 @@ ICA.addUnit({
         {t:"24 px, the smallest size WCAG allows", why:"24 × 24 is the minimum for any target, and the main action should be bigger than that."},
         {t:"12 px, so it doesn’t distract from the title", why:"A button of 12 px is far too small to tap reliably."},
         {t:"It doesn’t matter if the text is bold", why:"Bold text doesn’t make a button easier to tap. Its size and position do."}]},
-      {id:"d1u15-l5-x6", after:9, type:"mcq", q:"In route A, the amber band behind the date has night-blue text. The lab shows 6.61 : 1. Is that enough?", options:[
+      {id:"d1u15-l5-x6", after:9, type:"mcq", q:"A poster has night-blue text on an amber band behind the date. The contrast is 6.61 : 1. Is that enough?", options:[
         {t:"Yes: it is above 4.5 : 1", ok:true, why:"6.61 is enough for AA at any text size."},
         {t:"No: text on a colored band needs 7 : 1", why:"7 : 1 is for level AAA. For AA, text needs 4.5 : 1."},
         {t:"Only if the text is bold", why:"The text doesn’t have to be bold, because the pair passes at any weight."},
-        {t:"Only on screens, because printed posters follow a different contrast rule", why:"The ratio is the same on paper, and this set is for screens anyway."}]},
+        {t:"Only on screens, because printed posters follow a different contrast rule", why:"The ratio is the same on paper, and it applies on screens too."}]},
       {id:"d1u15-l5-x7", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><g stroke-width="1.5"><rect class="d-panel" x="8" y="26" width="46" height="46"/><rect class="d-panel" x="60" y="22" width="44" height="54"/><rect class="d-panel" x="110" y="8" width="44" height="78"/></g><g class="d-gold" stroke-width="0"><circle cx="16" cy="34" r="4"/><circle cx="68" cy="30" r="4"/><circle cx="118" cy="16" r="4"/></g><g class="d-ink" stroke-width="4"><path d="M14 50H44"/><path d="M66 50H96"/><path d="M116 50H146"/></g><text x="182" y="16" font-weight="bold">B</text><g stroke-width="1.5"><rect class="d-panel" x="182" y="26" width="46" height="46"/><rect class="d-panel" x="234" y="22" width="44" height="54"/><rect class="d-panel" x="284" y="8" width="44" height="78"/></g><circle class="d-gold" cx="220" cy="64" r="4" stroke-width="0"/><circle class="d-rose" cx="256" cy="30" r="4" stroke-width="0"/><circle class="d-sage" cx="320" cy="76" r="4" stroke-width="0"/><path class="d-ink" d="M190 40H214" stroke-width="4"/><path class="d-ink" d="M250 62H272" stroke-width="4"/><path class="d-ink" d="M290 30H310" stroke-width="4"/></svg>', alt:"Two sets of three frames: square, 4:5 and story. A: in every frame, a small yellow mark at the top left and a title line at the same height from the left margin. B: the mark is a different color and in a different corner in each frame, and the title moves around.", q:"Which set will look like one family?", options:[
         {t:"A", ok:true, why:"The mark and the title keep their places and colors in every format."},
         {t:"B", why:"The mark changes its color and corner, and the title moves, so the posts have nothing in common."}]},
@@ -1416,10 +1416,10 @@ ICA.addUnit({
         {t:"“Concept project for an imaginary bookstore.”", b:0, why:"The label says clearly that it’s a concept."},
         {t:"“The photos are by the client.”", b:0, why:"The line gives credit to the person who took the photos."},
         {t:"A real company’s logo shown as if they hired you", b:1, why:"It’s misleading, and it may break trademark law."}]},
-      {id:"d1u15-l6-x4", after:5, type:"mcq", q:"In the swim club model, Lucía says fewer parents asked about times. How does the case study report it?", options:[
-        {t:"As her view, and says that nobody counted", ok:true, why:"Lucía really said this, and the case study doesn’t add an invented number."},
+      {id:"d1u15-l6-x4", after:5, type:"mcq", q:"After a new swim club poster, Lucía says that fewer parents ask about times. How should a case study report this?", options:[
+        {t:"As her view, and say that nobody counted", ok:true, why:"Lucía really said this, and this way nobody adds an invented number."},
         {t:"As a 50% drop in questions", why:"Nobody counted the questions, so any number would be invented."},
-        {t:"It leaves it out, because comments are never evidence", why:"A comment is useful if you label it clearly. It’s just weaker than a count."},
+        {t:"Leave it out, because comments are never evidence", why:"A comment is useful if you label it clearly. It’s just weaker than a count."},
         {t:"As proof that the design is the best possible", why:"One comment can’t prove that a design is the best possible."}]},
       {id:"d1u15-l6-x5", after:2, type:"match", q:"Match each process image with what it shows a reader.", pairs:[
         ["A photo of eight thumbnails","You explored many ideas","The reader sees how many ideas you had before you chose one."],
@@ -1723,12 +1723,12 @@ ICA.addUnit({
       ]}
     ],
     try:[
-      {id:"d1u15-l8-x1", after:2, type:"sort", q:"Which conditions keep the before-and-after fair?", buckets:["Keeps it fair","Makes it unfair"], items:[
+      {id:"d1u15-l8-x1", after:2, type:"sort", q:"You made a flyer at the start of a course, and now you make it again. Which conditions keep the comparison fair?", buckets:["Keeps it fair","Makes it unfair"], items:[
         {t:"The same plain flyer and facts", b:0, why:"The task has to stay the same, so that only you have changed."},
-        {t:"About 20 minutes, with a timer", b:0, why:"You had about the same time in Unit 1."},
+        {t:"About 20 minutes, with a timer", b:0, why:"You had about the same time the first time."},
         {t:"Three hours, with your notes open", b:1, why:"With extra time and notes, you can’t tell how much comes from your skill."},
-        {t:"Looking at your Unit 1 flyer before you start", b:1, why:"If you look at it first, it changes what you make."},
-        {t:"Unit 1’s five rubric points", b:0, why:"You use the same checklist as the first time."}]},
+        {t:"Looking at your old flyer before you start", b:1, why:"If you look at it first, it changes what you make."},
+        {t:"The same five-point checklist as the first time", b:0, why:"You use the same checklist as the first time."}]},
       {id:"d1u15-l8-x2", after:2, type:"mcq", q:"Why should you not open your Unit 1 flyer before you redo the task?", options:[
         {t:"Seeing it first would change what you make", ok:true, why:"You might fix the old problems on purpose instead of working naturally."},
         {t:"The lab deletes it if you open it twice", why:"The lab doesn’t delete a saved version when you open it."},
@@ -1744,14 +1744,14 @@ ICA.addUnit({
         {t:"Because the rubric only works in date order", why:"The rubric works in any order, so this isn’t the reason."},
         {t:"Because the old flyer is shorter and quicker to score", why:"Both flyers have the same facts, so neither is quicker to score."},
         {t:"To finish with the more pleasant task", why:"The order is there to keep the scores fair. It has nothing to do with your mood."}]},
-      {id:"d1u15-l8-x5", after:6, type:"mcq", q:"In a blind comparison, what does the tester NOT know?", options:[
+      {id:"d1u15-l8-x5", after:6, type:"mcq", q:"In a blind comparison of an old flyer and a new one, what does the tester NOT know?", options:[
         {t:"Which flyer is newer", ok:true, why:"If testers knew which flyer was newer, they might expect it to be better."},
         {t:"What the event is", why:"Testers can read on the flyers what the event is."},
         {t:"That there are two flyers", why:"Testers see both flyers next to each other."},
         {t:"What question you will ask", why:"You ask the question openly: “Which one would make you stop?”"}]},
-      {id:"d1u15-l8-x6", after:9, type:"mcq", q:"Ama’s two flyers score almost the same. What is the most useful conclusion?", options:[
-        {t:"The parts that didn’t move are where to focus her practice", ok:true, why:"The parts with a small difference show Ama what to work on next."},
-        {t:"She learned nothing in the track", why:"20 minutes is a short time. Ama’s projects may show much more of what she learned."},
+      {id:"d1u15-l8-x6", after:9, type:"mcq", q:"Ama compares a flyer from the start of a course with one made at the end. They score almost the same. What is the most useful conclusion?", options:[
+        {t:"The parts that stayed the same are where to focus her practice", ok:true, why:"The parts with a small difference show Ama what to work on next."},
+        {t:"She learned nothing in the course", why:"20 minutes is a short time. Ama’s projects may show much more of what she learned."},
         {t:"The rubric must be wrong", why:"The rubric only describes the flyers, so it isn’t to blame."},
         {t:"She should redo the same task again and again until the scores improve", why:"If Ama repeats the task again and again, it’s practice and no longer a fair test."}]},
       {id:"d1u15-l8-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="140" stroke-width="1.5"/><text class="s" x="83" y="50" text-anchor="middle" font-weight="bold">GARDEN OPEN DAY!!!</text><text class="s" x="83" y="76" text-anchor="middle">Sat, May 16</text><text class="s" x="83" y="96" text-anchor="middle">42 Mill Lane</text><circle class="d-rose" cx="30" cy="124" r="7" stroke-width="0"/><circle class="d-gold" cx="136" cy="124" r="7" stroke-width="0"/><text class="s" x="83" y="150" text-anchor="middle">Sign up at the tent</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="140" stroke-width="1.5"/><text transform="translate(194 58) scale(1.4)" font-weight="bold">Garden</text><text transform="translate(194 80) scale(1.4)" font-weight="bold">Open Day</text><rect class="d-gold" x="182" y="92" width="150" height="26" stroke-width="0"/><text x="194" y="110" font-weight="bold">Sat, May 16</text><text class="s" x="194" y="134">42 Mill Lane</text><text class="s" x="194" y="152" font-weight="bold">Sign up at the tent</text></svg>', alt:"Two flyers. A: centered, the title in capitals with three exclamation marks, two decorative colored dots. B: Garden Open Day large on the left, the date in a yellow band, the place, and Sign up at the tent in bold, all on one left edge.", q:"Which flyer shows the habits of the whole track?", options:[
@@ -1900,7 +1900,7 @@ ICA.addUnit({
         {t:"Post it online with credit to the designer", why:"Yusuf can give credit, but the poster still isn’t his to publish."},
         {t:"Put it in his portfolio as his own work", why:"The design is someone else’s, so Yusuf would be presenting it as his own."},
         {t:"Sell prints, if he changes the colors", why:"A copy in other colors is still a copy."}]},
-      {id:"d1u15-l9-x5", after:5, type:"mcq", q:"Franklin’s method of learning to write and a museum copyist program share one idea. Which?", options:[
+      {id:"d1u15-l9-x5", after:5, type:"mcq", q:"Benjamin Franklin learned to write by rebuilding good essays from short notes. Museums let artists copy paintings. What idea do both share?", options:[
         {t:"Rebuild good work, then compare to find what you missed", ok:true, why:"When you copy something, you notice decisions that you’d miss if you only looked at it."},
         {t:"Copies are as valuable as the originals", why:"Neither of them says this. The value is in what you learn."},
         {t:"Copying is the only way to learn", why:"Copying is one useful method, but there are others."},
@@ -1908,7 +1908,7 @@ ICA.addUnit({
       {id:"d1u15-l9-x6", after:8, type:"mcq", q:"Which habit makes following design communities more useful?", options:[
         {t:"Save examples with their source and the designer’s name", ok:true, why:"You can find the examples again, credit them, and learn who made them."},
         {t:"Follow as many accounts as possible and scroll every evening", why:"You rarely learn much from more accounts if you scroll without a question."},
-        {t:"Only follow designers from your own country", why:"In Unit 2, you saw how much you can learn from other traditions."},
+        {t:"Only follow designers from your own country", why:"You can learn a lot from other traditions."},
         {t:"Never give feedback, only take it", why:"When you give feedback, you train your own eye and help the community."}]},
       {id:"d1u15-l9-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="140" stroke-width="1.5"/><text class="s" x="16" y="42" font-weight="bold">My portfolio</text><rect class="d-gold" x="16" y="52" width="60" height="80" stroke-width="1"/><text class="s" x="84" y="72">A copy of</text><text class="s" x="84" y="88">a famous</text><text class="s" x="84" y="104">poster, with</text><text class="s" x="84" y="120">credit</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="140" stroke-width="1.5"/><text class="s" x="190" y="42" font-weight="bold">My private notes</text><rect class="d-gold" x="190" y="52" width="60" height="80" stroke-width="1"/><text class="s" x="258" y="72">Copy study:</text><text class="s" x="258" y="88">3 things I</text><text class="s" x="258" y="104">discovered</text></svg>', alt:"Two places for a copy study. A: a page titled My portfolio showing a copy of a famous poster, with credit. B: a page titled My private notes showing the copy study and three things discovered.", q:"Where does a copy study belong?", options:[
         {t:"A", why:"A portfolio shows your own work. A copy isn’t your own, even with credit."},
@@ -2065,7 +2065,7 @@ ICA.addUnit({
       {t:"Two: pass or fail", why:"Pass or fail would be a checklist, and this rubric tells you more."},
       {t:"Five, from 0 to 4", why:"Some rubrics in teaching use five levels, but this one doesn’t."},
       {t:"Ten, one for each unit", why:"The levels have nothing to do with the number of units."}]},
-    {id:"d1u15-q02", lesson:"d1u15-l1", level:2, q:"Kalinda’s poster: in a five-second test, her tester says “It’s a market… I don’t know when.” Every fact is on the poster. Which level fits purpose and audience?", options:[
+    {id:"d1u15-q02", lesson:"d1u15-l1", level:2, q:"Kalinda’s poster: every fact is on it, but a tester says, “It’s a market… I don’t know when.” On a scale from 1 (Not yet) to 3 (Strong), what fits purpose and audience?", options:[
       {t:"2: the tester gets what it is, but not when", ok:true, why:"The tester got what it is but not when, and the rubric describes level 2 like that."},
       {t:"3, Strong: every fact is on the poster", why:"Every fact is on the poster, but for level 3, the tester also has to get what it is and what to do."},
       {t:"1, Not yet: the tester missed something", why:"At level 1, the tester can’t say what it is at all."},
@@ -2085,9 +2085,9 @@ ICA.addUnit({
       {t:"“It feels a bit off.”", why:"“A bit off” is a feeling, and nobody can check it."},
       {t:"“I like the colors.”", why:"The note is about taste and color, and it doesn’t say anything about layout."},
       {t:"“It looks professional enough to use.”", why:"The note judges the design but doesn’t point to anything in it."}]},
-    {id:"d1u15-q06", lesson:"d1u15-l1", level:2, q:"Why does the lesson advise taking a break before reviewing your own design?", options:[
+    {id:"d1u15-q06", lesson:"d1u15-l1", level:2, q:"Why should you take a break before reviewing your own design?", options:[
       {t:"Right after making it, you see what you meant, not what is there", ok:true, why:"After a break, you see the page more like a stranger would."},
-      {t:"The lab needs time to save the design", why:"The lab saves a design in a moment."},
+      {t:"The app needs time to save the design", why:"A design app saves your work in a moment."},
       {t:"Rubrics only give correct results on designs that are older than one day", why:"The rubric works at any time. The break helps you, not the rubric."},
       {t:"Contrast ratios change after a day", why:"The ratio comes from the two colors, so it doesn’t change over time."}]},
     {id:"d1u15-q07", lesson:"d1u15-l2", level:1, q:"What is a concept project?", options:[
@@ -2114,8 +2114,8 @@ ICA.addUnit({
       {t:"Invent a coffee business instead, and label the project as a concept", ok:true, why:"Fatma can show the same skills without using a real brand or misleading anyone."},
       {t:"Go ahead with the real name, as long as she adds a small note at the very end", why:"Even with a note at the end, people could think the chain was her client, and there may be trademark problems."},
       {t:"Go ahead, because famous brands like free ideas", why:"The chain didn’t ask for this work, and the brand isn’t hers to use."},
-      {t:"Do it as spec work and send it to the chain", why:"Unit 14 explained the risks of spec work."}]},
-    {id:"d1u15-q12", lesson:"d1u15-l2", level:2, q:"Your project keeps growing: first a poster, now a poster, three posts and a banner. What does the lesson suggest?", options:[
+      {t:"Do it as spec work and send it to the chain", why:"Spec work means working for free in the hope of being paid, and that’s risky."}]},
+    {id:"d1u15-q12", lesson:"d1u15-l2", level:2, q:"Your project keeps growing: first a poster, now a poster, three posts and a banner. What should you do?", options:[
       {t:"Finish the poster; put the extra pieces on a “later” list", ok:true, why:"A small project that you finish is better than a big one that you don’t."},
       {t:"Do everything at once, so the project looks bigger", why:"This is called scope creep, and you might not finish anything."},
       {t:"Stop the project and choose a smaller one", why:"You don’t have to stop. Keep the project at its original size, and leave the extra pieces for later."},
@@ -2128,9 +2128,9 @@ ICA.addUnit({
     {id:"d1u15-q14", lesson:"d1u15-l3", level:2, q:"Lerato draws two thumbnails: the same layout, once in red and once in blue. What is the problem?", options:[
       {t:"They are one idea in two colors, not two directions", ok:true, why:"Two directions should get attention in different ways. A different color isn’t enough."},
       {t:"Thumbnails must always be in black and white", why:"Thumbnails can have color. The problem is something else."},
-      {t:"Two thumbnails are too many", why:"Two aren’t too many, because the lesson asks for six."},
+      {t:"Two thumbnails are too many", why:"Two thumbnails aren’t too many. The problem is that both show the same idea."},
       {t:"Red and blue never work together", why:"The problem isn’t whether red and blue look good together."}]},
-    {id:"d1u15-q15", lesson:"d1u15-l3", level:1, q:"Which is the right order for building a poster in the lab?", options:[
+    {id:"d1u15-q15", lesson:"d1u15-l3", level:1, q:"Which is the right order for building a poster?", options:[
       {t:"Page and grid, main message, groups, color and pictures, checks", ok:true, why:"You make the biggest decisions first and the smallest ones last."},
       {t:"Color, pictures, then the words", why:"The structure comes before color and pictures."},
       {t:"Checks first, then everything else", why:"You can’t check something before you’ve built it."},
@@ -2140,7 +2140,7 @@ ICA.addUnit({
       {t:"To find the best one and copy its layout as closely as possible", why:"In an audit, you look for patterns. You don’t look for a design to copy."},
       {t:"Because the client requires it", why:"Clients don’t ask for this. You do it for your own work."},
       {t:"To find a typeface to download", why:"You aren’t looking for typefaces in this step."}]},
-    {id:"d1u15-q17", lesson:"d1u15-l3", level:2, q:"The library’s printer can’t print to the edge. Where should Mehmet keep the poster’s text?", options:[
+    {id:"d1u15-q17", lesson:"d1u15-l3", level:2, q:"A library’s printer can’t print to the edge. Where should Mehmet keep the poster’s text?", options:[
       {t:"Inside the margins, at least about 5 mm from the edge", ok:true, why:"The printer leaves a border around the page where it can’t print."},
       {t:"Right up to the edge, for a bold look", why:"The text near the edge would be cut off or missing."},
       {t:"Only in the center third of the page", why:"There’s no rule about the center third. The text only has to stay inside the margins."},
@@ -2202,11 +2202,11 @@ ICA.addUnit({
       {t:"A combination mark", why:"A combination mark puts a picture and the name together."}]},
     {id:"d1u15-q29", lesson:"d1u15-l4", level:3, q:"Joon’s mark looks fine in color, but in one flat color the moon and the book merge into one blob. What should he do?", options:[
       {t:"Change the shapes so they stay apart in one color", ok:true, why:"A mark has to work in one ink before you add color."},
-      {t:"Keep it, and make sure it is always printed in full color", why:"The brief also asks for a stamp in one color, so full color isn’t always possible."},
+      {t:"Keep it, and make sure it is always printed in full color", why:"A business often needs a one-color stamp too, so full color isn’t always possible."},
       {t:"Add a thin outline around the moon", why:"A thin outline disappears when the mark is small."},
       {t:"Add a shadow so the shapes separate", why:"A stamp with one color can’t print a shadow."}]},
     {id:"d1u15-q30", lesson:"d1u15-l4", level:2, q:"Why sketch twelve marks before building any?", options:[
-      {t:"First ideas are often common; more sketches find rarer ones", ok:true, why:"Unit 14 showed that you should have many different ideas before you choose one."},
+      {t:"First ideas are often common; more sketches find rarer ones", ok:true, why:"It helps to have many different ideas before you choose one."},
       {t:"Because a client always pays per sketch", why:"Payment has nothing to do with the number of sketches."},
       {t:"So the Design Lab has more versions to save and compare later", why:"You make the sketches on paper, so you don’t save them in the lab."},
       {t:"Because twelve is a rule for logos", why:"Twelve is a target for practice, and there’s no rule about it."}]},
@@ -2255,12 +2255,12 @@ ICA.addUnit({
       {t:"In the top corner, small", why:"It’s hard to reach the top corner with one hand."},
       {t:"Anywhere, as long as it is red", why:"A red button is still hard to tap if people can’t reach it."},
       {t:"Hidden in a menu", why:"People should see the main action without searching for it."}]},
-    {id:"d1u15-q40", lesson:"d1u15-l5", level:1, q:"What are the shaded bands in the lab’s story Safe zones?", options:[
+    {id:"d1u15-q40", lesson:"d1u15-l5", level:1, q:"In a design tool, what do the shaded “safe zone” bands on a story template show?", options:[
       {t:"Areas where apps put names and buttons over the post", ok:true, why:"Keep your words out of these bands, because the app covers them."},
       {t:"Areas that will be printed later in a different, lighter color", why:"Stories are for screens, so nobody prints them."},
       {t:"Places for the brand logo", why:"The logo should also stay out of these bands."},
-      {t:"Areas the lab cannot export", why:"The lab does export these areas. The app covers them later."}]},
-    {id:"d1u15-q41", lesson:"d1u15-l5", level:3, q:"In route B, the designer gives screen 1 two equal buttons: Sign up and Add to calendar, same size and color. What is the problem?", options:[
+      {t:"Areas the tool cannot export", why:"The tool does export these areas. The app covers them later."}]},
+    {id:"d1u15-q41", lesson:"d1u15-l5", level:3, q:"A designer gives an event screen two equal buttons, Sign up and Add to calendar, in the same size and color. What is the problem?", options:[
       {t:"No clear main action: make Sign up primary", ok:true, why:"Each screen should have only one primary button."},
       {t:"Calendars should never be offered", why:"It’s useful to offer a calendar, but it isn’t the main action on this screen."},
       {t:"Two buttons are always too many", why:"Two buttons are fine if one of them is clearly primary."},
@@ -2275,7 +2275,7 @@ ICA.addUnit({
       {t:"Shrinking the whole design to fit", why:"If you only shrink the design, you get empty bands and tiny text."},
       {t:"Starting from a blank page", why:"If you start from a blank page, you lose the set rules."},
       {t:"Changing every color so that the new format feels fresh and different", why:"The colors are part of the system, so they stay the same."}]},
-    {id:"d1u15-q44", lesson:"d1u15-l12", level:2, q:"Nadia’s three posts each look good alone, but in the set check the story’s mark is in a different corner. What should she do?", options:[
+    {id:"d1u15-q44", lesson:"d1u15-l12", level:2, q:"Nadia’s three posts each look good alone, but side by side, the story’s mark is in a different corner. What should she do?", options:[
       {t:"Move the story’s mark to the same place as in the others", ok:true, why:"Only the story breaks the set rule, so that’s the one to fix."},
       {t:"Move the mark in the other two posts so that they match the story", why:"Nadia would have to change two pieces to fix one."},
       {t:"Leave it: each piece is good alone", why:"Each piece can look good alone and still not match the others. The set check finds that."},
@@ -2380,16 +2380,16 @@ ICA.addUnit({
       {t:"On the site’s server", why:"The lab doesn’t upload your work."},
       {t:"In your email", why:"The lab doesn’t send anything by email."},
       {t:"On every device you use", why:"Your work is only on the device you used, not on all of them."}]},
-    {id:"d1u15-q65", lesson:"d1u15-l8", level:2, q:"Which change between the two flyers would most likely show the biggest jump in hierarchy?", options:[
+    {id:"d1u15-q65", lesson:"d1u15-l8", level:2, q:"Which change from an old flyer to a new one would most likely show the biggest jump in hierarchy?", options:[
       {t:"From several shouting elements to one clear focal point", ok:true, why:"With one clear focal point, people know where to look first, and that’s what hierarchy is about."},
       {t:"From blue to green", why:"A new color rarely changes the hierarchy."},
-      {t:"From 20 to 21 minutes", why:"One more minute doesn’t change anything in the design."},
+      {t:"From 20 to 21 minutes of work", why:"One more minute doesn’t change anything in the design."},
       {t:"From one exclamation mark in the title to two or three of them", why:"More exclamation marks don’t tell people where to look first."}]},
-    {id:"d1u15-q66", lesson:"d1u15-l8", level:3, q:"Precious’s two flyers score almost the same, but her capstone projects are strong. What is the most likely explanation?", options:[
+    {id:"d1u15-q66", lesson:"d1u15-l8", level:3, q:"Precious’s 20-minute flyers from the start and end of a course score almost the same, but her longer projects are strong. What is the most likely explanation?", options:[
       {t:"A timed task shows habits; projects show skill with time", ok:true, why:"The flyers and the projects show different things. The parts that stayed the same tell her which habits to build."},
       {t:"The projects must have been made with a lot of help from someone else", why:"Nothing in the question suggests that someone helped her."},
       {t:"The rubric doesn’t work on flyers", why:"The rubric works for any design, and that includes flyers."},
-      {t:"She learned nothing in the track", why:"Precious’s projects are strong, so she did learn something."}]},
+      {t:"She learned nothing in the course", why:"Precious’s projects are strong, so she did learn something."}]},
     {id:"d1u15-q67", lesson:"d1u15-l9", level:1, q:"What is a practice brief?", options:[
       {t:"A tiny self-set task with a goal, time limit and check", ok:true, why:"A practice brief takes about 15 to 30 minutes."},
       {t:"A client’s brief that you practice on without telling them", why:"You set a practice brief for yourself, without a client."},

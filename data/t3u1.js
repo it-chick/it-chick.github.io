@@ -495,7 +495,7 @@ ICA.addUnit({
       {v:4, tol:0, why:"You used the relative reduction (1 ÷ 0.25 = 4). The NNT uses the absolute difference, which is 2 in 1,000, so 1,000 ÷ 2 = 500."},
       {v:2, tol:0, why:"You found the absolute difference, 2 per 1,000 people. The NNT is its reciprocal: 1,000 ÷ 2 = 500."}
     ]},
-    {id:"t3u1-l2-x3", after:2, type:"match", q:"Using the same trial (8 in 1,000 untreated, 6 in 1,000 treated), match each measure to its value.", pairs:[
+    {id:"t3u1-l2-x3", after:2, type:"match", q:"In a trial, 8 in 1,000 untreated people and 6 in 1,000 treated people had a fracture. Match each measure to its value.", pairs:[
       ["Absolute risk difference","0.2 percentage points","The risk is 0.8% without treatment and 0.6% with it. The difference is 0.2 percentage points, or 2 in 1,000 people."],
       ["Risk ratio","0.75","Divide the treated risk by the untreated risk: 6 ÷ 8 = 0.75. The treated group’s risk is three-quarters of the untreated group’s."],
       ["Relative risk reduction","25%","The risk fell by 2 from a starting risk of 8, and 2 ÷ 8 = 0.25. You can also work out 1 − 0.75. Either way, it fell by a quarter."],
@@ -705,7 +705,7 @@ ICA.addUnit({
     ]},
     {id:"t3u1-l3-x4", after:2, type:"mcq", q:"Imagine a study in which Hospital X has a lower survival rate than Hospital Y overall. But Hospital X has a higher survival rate for patients admitted in a mild condition, and also for patients admitted in a severe condition. What is the most likely explanation?", options:[
       {t:"Hospital X treats a much larger share of severe patients", ok:true, why:"Severe patients are less likely to survive in any hospital. Severity affects both which hospital patients go to and their chances, so the combined rate mostly reflects the mix of patients. Within each group, X does better. This is Simpson’s paradox."},
-      {t:"The figures must contain an error, because this is mathematically impossible", why:"This really can happen, as the kidney stone study shows. It’s possible whenever two hospitals treat very different mixes of patients and the mix also affects survival."},
+      {t:"The figures must contain an error, because this is mathematically impossible", why:"This really can happen. It’s possible whenever two hospitals treat very different mixes of patients and the mix also affects survival."},
       {t:"Hospital Y is better, because the overall figure is the one that counts", why:"The two hospitals treat different kinds of patients, and the overall figure mixes that in. If you compare patients with the same condition, X does better."},
       {t:"The two hospitals must have exactly the same quality of care", why:"The survival rates within each group are different, and X’s are higher in both. The figures don’t suggest equal care."}
     ]},
@@ -801,7 +801,7 @@ ICA.addUnit({
       {v:119, tol:0, why:"You took 10% of all 1,000 people (100), but only the 980 without the condition can be false positives. 10% of 980 is 98, and with the 19 true positives that makes 117."},
       {v:118, tol:0, why:"You counted all 20 people with the condition as positives. The test catches 95% of them, so 19 test positive, and 19 + 98 = 117."}
     ]},
-    {id:"t3u1-l4-x4", after:3, type:"number", q:"Same test and group as before (19 true positives, 98 false positives). If someone in this group tests positive, what is the chance they have the condition? Give a percentage to one decimal place.", answer:16.2, tol:0.15, unit:"%", hint2:"Divide the true positives by all positives.", why:"Divide the true positives by all positives: 19 ÷ 117 ≈ 0.162, or about 16.2%. Only about 1 positive in 6 is a real case, because the large healthy group produces about five times as many false positives as there are true ones.", wrongs:[
+    {id:"t3u1-l4-x4", after:3, type:"number", q:"A test catches 95% of cases and wrongly flags 10% of healthy people. In one group, that gives 19 true and 98 false positives. What is the chance that someone who tests positive has the condition? (Percentage, one decimal place.)", answer:16.2, tol:0.15, unit:"%", hint2:"Divide the true positives by all positives.", why:"Divide the true positives by all positives: 19 ÷ 117 ≈ 0.162, or about 16.2%. Only about 1 positive in 6 is a real case, because the large healthy group produces about five times as many false positives as there are true ones.", wrongs:[
       {v:95, tol:0.5, why:"95% is the sensitivity, the chance of a positive test **given** the condition. The question asks the reverse, the chance of the condition **given** a positive test: 19 ÷ 117."},
       {v:19.4, tol:0.15, why:"You divided 19 by the 98 false positives. Divide it by all the positives instead: 19 + 98 = 117."},
       {v:90, tol:0.5, why:"90% is the specificity, the share of healthy people the test correctly clears. Without the base rate, it can’t tell you what a positive result means."}
@@ -1624,7 +1624,7 @@ ICA.addUnit({
      {t:"9%", why:"9% is the rate for Town B alone. Town A has 10,000 of the 50,000 people, and its lower rate counts too."}
    ]},
    {id:"t3u1-q56", lesson:"t3u1-l8", level:1, q:"In Simpson’s paradox, what is the confounder?", options:[
-     {t:"A third factor that affects both which group a case is in and the outcome", ok:true, why:"In the kidney stone study, stone size affected both which surgery patients got and how likely success was."},
+     {t:"A third factor that affects both which group a case is in and the outcome", ok:true, why:"For example, in a study of kidney stone surgery, stone size affected both which operation patients got and how likely success was."},
      {t:"An arithmetic mistake in the combined figures", why:"Simpson’s paradox happens even when all the arithmetic is correct. A hidden third factor causes the reversal."},
      {t:"The group with the most cases", why:"The size of the groups matters, but a confounder is a factor that’s linked to both the grouping and the outcome."},
      {t:"The overall average of all the groups", why:"You notice the paradox when you look at the overall figure, but the confounder is what causes it."}
@@ -1674,7 +1674,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 8 · The base rate ---- */
    {id:"t3u1-q31", lesson:"t3u1-l10", level:2, q:"The same test is used in two groups: one where a condition is rare and one where it is common. In which group is a positive result more likely to be correct?", options:[
-     {t:"The group where the condition is common", ok:true, why:"When there are more real cases, more of the positives are true ones. With a 20% base rate, the lesson’s test is right about 82% of the time. At 1%, it’s about 15%."},
+     {t:"The group where the condition is common", ok:true, why:"When there are more real cases, more of the positives are true ones. Take a test that catches 90% of cases and wrongly flags 5% of healthy people. With a 20% base rate, about 82% of its positives are right. At 1%, it’s about 15%."},
      {t:"The group where it is rare", why:"When the condition is rare, most people are healthy, and the false alarms from this large group outnumber the true positives."},
      {t:"It’s the same in both, because the test is the same", why:"The sensitivity and specificity are the same in both groups, but what a positive means depends on the base rate."},
      {t:"It can’t be known without testing everyone twice", why:"You don’t have to test anyone twice. If you know the base rate, you can work it out with natural frequencies."}

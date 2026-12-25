@@ -837,7 +837,7 @@ ICA.addUnit({
     ]},
     {id:"t1u11-l8-x1", after:2, type:"number", q:"Wanjiru is in Nairobi (UTC+3). She sets a call for 16:00 her time. Her colleague is in São Paulo (UTC−3). Neither place uses daylight saving. What time is the call in São Paulo? (Give the hour on the 24-hour clock.)", answer:10, tol:0, unit:"(hour)", why:"Step 1: Nairobi is 3 hours ahead, so take 3 away: 16:00 − 3 = 13:00 UTC. Step 2: São Paulo is 3 hours behind, so take 3 away: 13:00 − 3 = 10:00.", wrongs:[
       {v:16, tol:0, why:"16:00 is the time in Nairobi. Change it to UTC first, and then to São Paulo time."},
-      {v:13, tol:0, why:"13:00 is the time in UTC, so step 1 is right. São Paulo is 3 hours behind UTC, so subtract 3 more hours."},
+      {v:13, tol:0, why:"13:00 is the time in UTC, so the first half is right. São Paulo is 3 hours behind UTC, so subtract 3 more hours."},
       {v:22, tol:0, why:"You went in the wrong direction. São Paulo is behind Nairobi, so it must be earlier there."}
     ]},
     {id:"t1u11-l8-x2", after:2, type:"number", q:"Priya in Mumbai (UTC+5:30) starts a class at 18:00. What time is it in Berlin (UTC+1 in winter)? Type the time as four digits with no colon (for 09:45, type 0945).", answer:1330, tol:0, unit:"(time in Berlin)", why:"Step 1: Mumbai is 5 hours 30 minutes ahead, so take that away: 18:00 − 5:30 = 12:30 UTC. Step 2: Berlin is 1 hour ahead, so add 1: 12:30 + 1:00 = 13:30. Type 1330.", wrongs:[
@@ -2296,7 +2296,7 @@ ICA.addUnit({
    ]},
    {id:"t1u11-q52", lesson:"t1u11-l8", level:3, q:"Mele is in Honolulu (UTC−10, no daylight saving). She calls her brother in London (UTC+0 in December) at 18:00 on Monday, her time. What time and day is it in London?", options:[
      {t:"04:00 on Tuesday", ok:true, why:"Honolulu is 10 hours behind UTC, so add 10: 18:00 + 10 = 28:00. A day has only 24 hours, so take away 24, and you get 04:00 on the next day, Tuesday. London is at UTC+0, so it’s 04:00 on Tuesday there."},
-     {t:"08:00 on Monday", why:"You took 10 hours away. Honolulu is behind UTC, so you need to add the hours in step 1."},
+     {t:"08:00 on Monday", why:"You took 10 hours away. Honolulu is behind UTC, so you need to add 10 hours to get the time in UTC."},
      {t:"28:00 on Monday", why:"No clock shows 28:00. Take away 24 and move to the next day."},
      {t:"04:00 on Monday", why:"You have the right time, but the date changes. 28:00 is past midnight, so it’s already Tuesday in London."}
    ]},

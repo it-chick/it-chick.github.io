@@ -208,7 +208,7 @@ ICA.addUnit({
       {t:"ticket", b:0, why:"*Ticket* is a noun. Nouns carry meaning, so they’re stressed."},
       {t:"the", b:1, why:"*The* is an article. It’s there for the grammar, and it’s normally very weak."},
       {t:"finish", b:0, why:"*Finish* is a main verb. It carries meaning, so it’s stressed."},
-      {t:"of", b:1, why:"*Of* is a preposition, and it’s weak in normal speech (see Lesson 3)."},
+      {t:"of", b:1, why:"*Of* is a preposition, and it’s weak in normal speech."},
       {t:"never", b:0, why:"*Never* is a negative adverb. It changes the meaning of the sentence, so speakers stress it."},
       {t:"can", b:1, why:"*Can* is an auxiliary verb that comes before a main verb. It’s weak, as in “I can swim.”"},
       {t:"where", b:0, why:"*Where* is a question word. It tells the listener what you want to know, so it’s stressed."},
@@ -866,7 +866,7 @@ ICA.addUnit({
      ["ˈ placed before the stressed syllable","In /bəˈnænə/, for example, the mark comes before the stressed syllable *næ*."],
      ["ː placed after a vowel","The mark ː shows a long vowel, such as /iː/."],
      ["ˌ placed before the first syllable of every word","The low mark ˌ shows secondary stress, and only some words have it."],
-     ["Capital letters","IPA doesn’t use capital letters for stress. You only see them in this course’s teaching examples."]]),
+     ["Capital letters","IPA doesn’t use capital letters for stress. Some teaching materials use them to show stress."]]),
    Q("e5u3-q03","e5u3-l1",1,"Which word pair is spelled the same but has **noun stress first, verb stress second**?",3,[
      ["table and chair","*Table* and *chair* are two different words, not one word used as a noun and a verb."],
      ["happy and happily","The stress stays on *hap-* in both words, and they aren’t spelled the same."],
@@ -939,7 +939,7 @@ ICA.addUnit({
      ["The sentence gets much longer, because each syllable keeps its own time.","If each syllable kept its own time, that would be closer to syllable timing. English squeezes its weak syllables."],
      ["The speaker adds a pause before each stressed word.","English speakers don’t add pauses for this. They shorten the weak syllables instead."],
      ["The stressed words lose their stress to save time.","The stressed words keep their stress, and the weak syllables get shorter."]]),
-   Q("e5u3-q17","e5u3-l2",3,"Lucía says: “I can read English fast, but my own speech sounds slow and heavy.” According to this lesson, what could help?",3,[
+   Q("e5u3-q17","e5u3-l2",3,"Lucía says: “I can read English fast, but my own speech sounds slow and heavy.” What could help?",3,[
      ["Speaking louder, so each word is clear","Lucía would be louder, but her rhythm would stay the same."],
      ["Pausing briefly between every word","Pauses between all the words would make Lucía’s rhythm even less natural."],
      ["Speaking at double speed to sound fluent and natural","Speaking faster won’t fix Lucía’s rhythm. She needs short weak syllables."],
@@ -991,7 +991,7 @@ ICA.addUnit({
      ["The tutor is wrong. Strong forms are always incorrect in normal, everyday speech.","Strong forms are correct when you need them. The problem starts when every word has one."],
      ["Weak forms should only be shown in writing, as in *gonna*.","Weak forms are something you say and hear, so this reply mixes up speech and writing."],
      ["Strong forms suit careful speech, but using only them makes rhythm stiff.","You need both kinds of forms. A good balance helps you with speaking and with listening."]]),
-   Q("e5u3-q27","e5u3-l3",3,"A learner wants to improve listening to weak forms. Which plan fits the lesson best?",2,[
+   Q("e5u3-q27","e5u3-l3",3,"A learner wants to improve listening to weak forms. Which plan is best?",2,[
      ["Listen to slow, careful speech only, so every word is clear.","Slow, careful speech uses strong forms, so it doesn’t train your ear for real speech."],
      ["Read the spelling of the small words many times.","The spelling of a word doesn’t show you its weak form."],
      ["Find the weak forms in a short clip’s transcript, then listen again.","When you see where the weak forms are and then hear them again, you train your ear to notice them."],
@@ -1080,8 +1080,8 @@ ICA.addUnit({
      ["Because the learner cannot say /s/, /t/ or /r/ alone.","Most learners can say each of these consonants alone. It’s hard to say all three together."],
      ["Because *strike* is a loanword that keeps its foreign vowels in speech.","*Strike* is an English word, so it has no foreign vowels to keep."],
      ["Their first language may not allow three consonants together.","A vowel between the consonants makes each one easier to say, but it also adds syllables to the word."]]),
-   Q("e5u3-q44","e5u3-l5",3,"A learner’s English sounds flat even though all the sounds are right. Which three changes are most likely to help, according to this lesson?",0,[
-     ["Fewer added vowels, shorter weak syllables, a pitch move on the nucleus","In this lesson, English sounds flat for three reasons: added vowels, even timing, and pitch in the wrong place. Each of these changes helps with one of them."],
+   Q("e5u3-q44","e5u3-l5",3,"A learner’s English sounds flat even though all the sounds are right. Which three changes are most likely to help?",0,[
+     ["Fewer added vowels, shorter weak syllables, a pitch move on the nucleus","English often sounds flat for three reasons: added vowels, even timing, and pitch in the wrong place. Each of these changes helps with one of them."],
      ["Speaking more loudly, speaking faster, and using more rising tunes","If the learner speaks louder and faster, the timing and the tune will still be wrong."],
      ["Equal length for every syllable, and clear full vowels in all small words","Equal length for every syllable is the even timing that makes English sound flat. Weak syllables should be short, often with a schwa."],
      ["Stress on every word, and a pitch move at the end of each word","If every word is stressed, no word stands out. In English, the pitch moves on one nucleus per chunk."]]),

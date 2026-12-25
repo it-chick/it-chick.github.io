@@ -387,14 +387,14 @@ ICA.addUnit({
           id:"t5u2-l1-x4",
           after:3,
           type:"mcq",
-          q:"In the second draft for the bike shop, “the supplier expects Thursday, but that isn’t certain” became “will arrive on Thursday.” Why does this matter?",
+          q:"A bike shop tells a tool, “the supplier expects Thursday, but that isn’t certain.” The draft says the part “will arrive on Thursday.” Why does this matter?",
           options:[
-            {t:"It turns a possibility into a promise the shop may break.", ok:true, why:"The customer may plan the trip around Thursday, and the part may not be there yet."},
-            {t:"It makes the message longer than 80 words.", why:"The new wording is shorter, and the draft is under the limit."},
+            {t:"It turns a possibility into a promise the shop may break.", ok:true, why:"The customer may make plans around Thursday, and the part may not be there yet."},
+            {t:"It makes the message longer than 80 words.", why:"The new wording is actually shorter."},
             {t:"It shows that the request forgot to give the delivery day.", why:"The request gave the day and said that it wasn’t certain. The draft left out the doubt."},
             {
               t:"It shows that the tool contacted the supplier for news.",
-              why:"The tool only wrote a text. The lesson doesn’t suggest that it checked with anyone."
+              why:"The tool only wrote a text. Nothing shows that it checked with anyone."
             }
           ]
         },
@@ -634,7 +634,7 @@ ICA.addUnit({
           id:"t5u2-l2-x1",
           after:0,
           type:"mcq",
-          q:"What did the 2022 study with random answers suggest about examples?",
+          q:"In a 2022 study, the correct answers in a model’s examples were swapped for random ones, and results hardly fell. What did this suggest about examples?",
           options:[
             {
               t:"They work only if every answer in them is correct.",
@@ -652,7 +652,7 @@ ICA.addUnit({
           id:"t5u2-l2-x2",
           after:3,
           type:"spot",
-          q:"A bike shop asked for a quote for a new saddle, 35 in total, ready tomorrow. Its example was: “Thanks for the photo of your brakes! Brake repair: 40 in total. Ready on Friday. Please bring your lock key. The bike shop.” Tap what was copied from the example by mistake.",
+          q:"A bike shop asks a tool to write a quote: new saddle, 35 in total, ready tomorrow. The shop’s example was: “Thanks for the photo of your brakes! Brake repair: 40 in total. Ready on Friday. Please bring your lock key. The bike shop.” Tap what was copied by mistake.",
           ask:"was copied by mistake",
           parts:[
             {t:"Thanks for the photo of your brakes!", flag:true, why:"The customer in the old quote sent a photo of their brakes. This job is about a saddle."},
@@ -939,7 +939,7 @@ ICA.addUnit({
           id:"t5u2-l3-x1",
           after:0,
           type:"mcq",
-          q:"What is a fair summary of the “AI Chains” study?",
+          q:"The “AI Chains” study compared one request with working in steps. What is a fair summary of it?",
           options:[
             {t:"Working in steps always saves a lot of time with every AI tool.", why:"Both ways took about the same time, and the study used only one model."},
             {
@@ -1229,7 +1229,7 @@ ICA.addUnit({
           id:"t5u2-l4-x1",
           after:0,
           type:"mcq",
-          q:"What can we safely say about the New York City chatbot’s $15 answer?",
+          q:"New York City’s official business chatbot said the minimum wage was $15 an hour when it was already $16. What can we safely say about this answer?",
           options:[
             {t:"It came from an old city page that nobody had updated.", why:"That’s possible, but no one confirmed it. Even a likely story is still a guess."},
             {t:"It shows that official documents are usually wrong.", why:"The city’s pages may have been right. The chatbot’s answer was wrong."},
@@ -2089,7 +2089,7 @@ ICA.addUnit({
       id:"t5u2-q09",
       lesson:"t5u2-l2",
       level:2,
-      q:"A library’s request has three examples, and all of them describe free events. A group’s message says that its concert costs 8. What might go wrong?",
+      q:"A library’s request has three example lines for events, all of them free. Then a group says that its concert costs 8. What might go wrong?",
       options:[
         {t:"The new line may say that the concert is free.", ok:true, why:"All three examples describe free events, so the tool may copy “free” into the new line too."},
         {t:"The concert may be put on two lines.", why:"The examples don’t suggest that a concert should go on two lines."},
@@ -2125,7 +2125,7 @@ ICA.addUnit({
       id:"t5u2-q12",
       lesson:"t5u2-l2",
       level:3,
-      q:"A tool returns 40 lines in exactly the format you showed. You decide that the content must be right too. What is the problem with this?",
+      q:"A tool returns 40 lines in exactly the format you showed. You decide that the content must be right too. What is wrong with this thinking?",
       options:[
         {t:"Forty lines is too many for any tool to format.", why:"The tool formatted all 40 lines well, so the number of lines isn’t the problem."},
         {t:"Examples should never be used when there are more than ten lines.", why:"There’s no such rule. Examples are useful when you need the same format many times."},
@@ -2277,7 +2277,7 @@ ICA.addUnit({
       id:"t5u2-q24",
       lesson:"t5u2-l4",
       level:3,
-      q:"The study of legal research tools found errors even though the tools searched real documents. What is the best lesson for an ordinary office?",
+      q:"A study found errors from AI tools for legal research, even though the tools searched real documents. What is the best lesson for an ordinary office?",
       options:[
         {t:"Searching documents is useless, so an ordinary chatbot is just as good", why:"The tools that searched documents did better than the general chatbot."},
         {t:"Searching real documents reduces errors, and people still need to open the source", ok:true, why:"Searching did reduce the errors, but some were left, so people still have to look at the source."},
@@ -2425,7 +2425,7 @@ ICA.addUnit({
       id:"t5u2-q36",
       lesson:"t5u2-l6",
       level:3,
-      q:"Volunteers leave a food bank’s evening shift because the last bus now goes earlier. The organizer doesn’t know this. A tool gets the organizer’s own list and returns useful questions, but it can’t name the cause. Why not?",
+      q:"Volunteers leave a food bank’s evening shift because the last bus now goes earlier. The organizer doesn’t know this and gives a tool a list of possible reasons. It asks useful questions but can’t name the cause. Why not?",
       options:[
         {t:"It is a local fact that the organizer hasn’t given and doesn’t know", ok:true, why:"The former volunteers know about the bus, so someone has to ask them."},
         {t:"The organizer asked for questions, and tools are weak at questions", why:"The tool’s questions were useful. A good question can lead you to call people."},

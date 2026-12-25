@@ -161,7 +161,7 @@ ICA.addUnit({
           id:"c1u3-l1-x1",
           after:1,
           type:"match",
-          q:"Match each sentence to the job that it does.",
+          q:"Match each sentence from the start of a lesson to the job that it does.",
           pairs:[
             [
               "“Hello, Mrs. Rahman. There’s a seat by the window.”",
@@ -177,7 +177,7 @@ ICA.addUnit({
           id:"c1u3-l1-x2",
           after:3,
           type:"spot",
-          q:"The language volunteer has written a starter task. Tap the parts that will **stop people from beginning alone**.",
+          q:"A volunteer language teacher has written a starter task for people to do as they come in. Tap the parts that will **stop them from beginning alone**.",
           ask:"stops people from starting",
           parts:[
             {t:"Write the date of your last trip.", flag:false, why:"This is clear and short, and everybody can answer it."},
@@ -203,7 +203,7 @@ ICA.addUnit({
           id:"c1u3-l1-x3",
           after:4,
           type:"mcq",
-          q:"The nurse asks a prequestion about cleaning phones. Which result fits the research best?",
+          q:"Before teaching how to clean phones, a nurse asks a question about it, and people guess. Which result fits the research best?",
           options:[
             {
               t:"People will remember everything from the lesson better",
@@ -262,14 +262,14 @@ ICA.addUnit({
           wrongs:[
             {v:108, tol:0.5, why:"You calculated 9 × 12, which is all the lost time. The new opening still needs 2 minutes a week."},
             {v:24, tol:0.5, why:"You calculated 2 × 12. That’s the time that the starter task still needs."},
-            {v:7, tol:0.5, why:"The group wins 7 minutes in one evening, but the course has 12."}
+            {v:7, tol:0.5, why:"That’s what the group gains in one evening, but the course has 12."}
           ]
         },
         {
           id:"c1u3-l1-x6",
           after:6,
           type:"order",
-          q:"Put this opening in an order that works, from before the lesson to the main part.",
+          q:"Put the start of a lesson in an order that works, from before people arrive to the main part.",
           items:[
             {t:"Write the starter task on the board", why:"The task has to be there before the first person comes in."},
             {t:"Greet people at the door and point to the task", why:"Now you can welcome people while the others are already working."},
@@ -552,7 +552,7 @@ ICA.addUnit({
           id:"c1u3-l2-x4",
           after:5,
           type:"sort",
-          q:"Let people try first, or show first?",
+          q:"For each task, should you let people try first, or show them first?",
           buckets:["Try first", "Show first"],
           items:[
             {
@@ -616,7 +616,7 @@ ICA.addUnit({
           id:"c1u3-l2-x6",
           after:3,
           type:"mcq",
-          q:"An experienced cook writes down a recipe for a trainee. Which way is the best to find the steps that are missing?",
+          q:"An experienced cook writes down a recipe for a trainee. What’s the best way to find steps that are missing from it?",
           options:[
             {
               t:"The cook reads the recipe again very carefully",
@@ -865,7 +865,7 @@ ICA.addUnit({
           id:"c1u3-l3-x1",
           after:1,
           type:"mcq",
-          q:"Which version makes the most people think?",
+          q:"A teacher asks a class about bread dough. Which way of asking makes the most people think?",
           options:[
             {t:"“Pedro, why is the dough sticky?”", why:"The teacher says the name first, so the others can stop thinking."},
             {
@@ -948,7 +948,7 @@ ICA.addUnit({
           id:"c1u3-l3-x5",
           after:5,
           type:"spot",
-          q:"A learner says, “You always add more flour when the dough is wet.” Tap the parts of the baker’s reply that **keep the group thinking**.",
+          q:"In a baking class, a learner says, “You always add more flour when the dough is wet.” Tap the parts of the baker’s reply that **keep the group thinking**.",
           ask:"keeps people thinking",
           parts:[
             {t:"“No.", flag:false, why:"The baker is honest, but if this were the whole answer, the talk would be over."},
@@ -974,7 +974,7 @@ ICA.addUnit({
           id:"c1u3-l3-x6",
           after:3,
           type:"mcq",
-          q:"All thirty people show fingers. Fourteen choose 1, which is wrong, and sixteen choose 3. What’s the best next step?",
+          q:"Thirty people answer a question by showing 1, 2 or 3 fingers. Fourteen choose 1, which is wrong, and sixteen choose 3, which is right. What’s the best next step?",
           options:[
             {
               t:"Tell the fourteen that they should have listened",
@@ -1222,7 +1222,7 @@ ICA.addUnit({
             {t:"“Look at the two labels. Say nothing yet.”", why:"Everybody needs a first look."},
             {t:"“Write down which one you’d buy, and why.”", why:"Now both people have something to say to each other."},
             {t:"“Compare with your neighbor. Find one difference.”", why:"The two people know what they’re looking for when they talk."},
-            {t:"“Three pairs: what did your *neighbor* say?”", why:"People can only answer if they listened to their neighbor."}
+            {t:"“Three pairs, please tell us: what did your *neighbor* say?”", why:"People can only answer if they listened to their neighbor."}
           ]
         },
         {
@@ -1256,13 +1256,13 @@ ICA.addUnit({
           id:"c1u3-l4-x3",
           after:3,
           type:"spot",
-          q:"The engineer writes a group task. Tap the parts that make sure that **nobody can hide and nobody can do it all**.",
+          q:"An engineer writes a group task. Tap the parts that make sure that **nobody can hide and nobody can do it all**.",
           ask:"gives everybody a part",
           parts:[
             {t:"Work in groups of three.", flag:false, why:"The size helps, but nobody has their own part yet."},
             " ",
             {
-              t:"Each of you gets one of the three photos. Describe yours; don’t show it.",
+              t:"Each of you gets one of the three photos. Describe yours, but don’t show it.",
               flag:true,
               why:"The others can’t go on without this person’s photo."
             },
@@ -1282,16 +1282,16 @@ ICA.addUnit({
           id:"c1u3-l4-x4",
           after:4,
           type:"mcq",
-          q:"A colleague says, “The jigsaw method always works.” What’s a fair reply?",
+          q:"In the jigsaw method, each group member becomes the “expert” on one part and teaches it. A colleague says it “always works.” What’s a fair reply?",
           options:[
             {
               t:"It’s been shown to be harmful, so nobody should use it",
               why:"The results of the studies differ, and some found the method helpful."
             },
             {
-              t:"Results differ a lot, so check the “experts” first",
+              t:"Results differ a lot, so check the “experts” before they teach",
               ok:true,
-              why:"This fits the experiments and the review, and it’s practical."
+              why:"This fits what the research shows, and it gives you something practical to do."
             },
             {
               t:"It works for children, but never for adults",
@@ -1552,7 +1552,7 @@ ICA.addUnit({
           id:"c1u3-l5-x1",
           after:1,
           type:"sort",
-          q:"You have one live hour a week with a language group. What belongs in the call?",
+          q:"You teach a language group online, with one live call of an hour a week. What belongs in the call?",
           buckets:["In the live call", "Before or after, alone"],
           items:[
             {
@@ -1595,7 +1595,7 @@ ICA.addUnit({
           id:"c1u3-l5-x3",
           after:3,
           type:"mcq",
-          q:"Nine of twelve cameras are off, and you want to know whether people can follow. What’s the best first move?",
+          q:"In your online class, nine of twelve cameras are off, and you want to know whether people can follow. What’s the best first move?",
           options:[
             {
               t:"Say that people without a camera will be marked absent",
@@ -1614,7 +1614,7 @@ ICA.addUnit({
           id:"c1u3-l5-x4",
           after:5,
           type:"spot",
-          q:"This message goes out before a live lesson. Tap the parts that help people with a **weak connection**.",
+          q:"A teacher sends this message before a live online lesson. Tap the parts that help people with a **weak connection**.",
           ask:"helps with a weak connection",
           parts:[
             {
@@ -1650,7 +1650,7 @@ ICA.addUnit({
           id:"c1u3-l5-x5",
           after:2,
           type:"match",
-          q:"In a room you see signs for free. Match each one to something that you can build into a call.",
+          q:"In a real room, you notice things just by looking and listening. Match each one to something that tells you the same on a call.",
           pairs:[
             [
               "You see that all pens have stopped",
@@ -1678,7 +1678,7 @@ ICA.addUnit({
           id:"c1u3-l5-x6",
           after:3,
           type:"mcq",
-          q:"A manager writes, “The study with 103 employees proves that cameras must always be off.” What’s the most accurate correction?",
+          q:"A manager writes, “A study of 103 employees proves that cameras must always be off in online meetings.” What’s the most accurate correction?",
           options:[
             {
               t:"It shows that cameras tired the people in this study",
@@ -1939,7 +1939,7 @@ ICA.addUnit({
           id:"c1u3-l6-x1",
           after:2,
           type:"match",
-          q:"One quick task has shown you where the group is. Match the picture to the move.",
+          q:"You teach a group of twelve and give one quick task. Match each result to your next move.",
           pairs:[
             ["Eleven of twelve have it right", "Go on, and shorten the practice", "Almost everybody can do it, so they don’t need more of the same."],
             [
@@ -1963,7 +1963,7 @@ ICA.addUnit({
           id:"c1u3-l6-x2",
           after:1,
           type:"sort",
-          q:"Is it something you **saw**, or a **guess** about the person?",
+          q:"After a lesson, you write down your thoughts. Is each one something you **saw**, or a **guess**?",
           buckets:["I saw it", "I’m guessing"],
           items:[
             {t:"Five people didn’t open the book", b:0, why:"Anybody in the room could have seen this."},
@@ -1978,7 +1978,7 @@ ICA.addUnit({
           id:"c1u3-l6-x3",
           after:3,
           type:"mcq",
-          q:"The baker has given a wrong temperature, and notices it ten minutes later. What’s the best thing to say?",
+          q:"A baker who is teaching a class gave a wrong temperature, and notices it ten minutes later. What’s the best thing to say?",
           options:[
             {t:"Nothing. It would only make people nervous", why:"People’s bread would go wrong, and so would their notes."},
             {t:"“Who wrote down 320 °C? Please listen better.”", why:"The baker made the mistake, not the group."},
@@ -1997,7 +1997,7 @@ ICA.addUnit({
           id:"c1u3-l6-x4",
           after:7,
           type:"order",
-          q:"Order these steps, from the first strange feeling to the next lesson.",
+          q:"You’re teaching, and something feels wrong. Put these steps in order, up to the next lesson.",
           items:[
             {t:"Notice that something is wrong", why:"A feeling tells you that something is wrong, but it doesn’t explain it well."},
             {t:"Give everybody one quick task", why:"Now you can see where the group is."},
@@ -2010,7 +2010,7 @@ ICA.addUnit({
           id:"c1u3-l6-x5",
           after:7,
           type:"spot",
-          q:"A teacher wrote this after a hard evening. Tap the parts that are **useful for the next lesson**.",
+          q:"A teacher wrote this after a hard evening class. Tap the parts that are **useful for the next lesson**.",
           ask:"helps the next lesson",
           parts:[
             {
@@ -2022,7 +2022,7 @@ ICA.addUnit({
             {t:"Four of ten mixed up the two forms.", flag:true, why:"The teacher saw this, and the number is exact."},
             " ",
             {
-              t:"They have the same color, so that may be the reason.",
+              t:"The two forms are the same color, so that may be the reason.",
               flag:true,
               why:"This is a guess about the cause, and the teacher can test it."
             },
@@ -2600,7 +2600,7 @@ ICA.addUnit({
       id:"c1u3-q03",
       lesson:"c1u3-l1",
       level:2,
-      q:"The nurse has one very important safety rule to announce. When is the best time?",
+      q:"A nurse is teaching a class and has one very important safety rule to announce. When is the best time?",
       options:[
         {
           t:"In the first minute, while people are still coming in",
@@ -2622,7 +2622,7 @@ ICA.addUnit({
       id:"c1u3-q04",
       lesson:"c1u3-l1",
       level:2,
-      q:"In the door-greeting study, students worked more and disturbed the lesson less. What did the study **not** show?",
+      q:"In a study, some teachers learned to greet students at the door. Their students then worked more and disturbed less. What did the study **not** show?",
       options:[
         {t:"That the students learned more", ok:true, why:"The researchers counted behavior. They didn’t test learning."},
         {t:"That the teachers could learn the routine", why:"The teachers did learn the routine, and they used it in class."},
@@ -2634,7 +2634,7 @@ ICA.addUnit({
       id:"c1u3-q05",
       lesson:"c1u3-l1",
       level:3,
-      q:"The engineer has two openings for a lesson about chains. One is a very funny film about a bicycle race. The other is a dirty chain and a clean one: “Which bicycle would you rather ride, and why?” Which argument is the strongest?",
+      q:"An engineer can open a lesson on bicycle chains with a very funny film of a bike race, or with a dirty and a clean chain: “Which bike would you rather ride, and why?” Which argument is strongest?",
       options:[
         {
           t:"The film, because people learn more when they laugh first",
@@ -2731,9 +2731,9 @@ ICA.addUnit({
       id:"c1u3-q10",
       lesson:"c1u3-l2",
       level:2,
-      q:"In week 3, the engineer takes away the picture guide, and most people fail. What’s the best next move?",
+      q:"In week 3 of a course, an engineer takes away the picture guide, and most people fail. What’s the best next move?",
       options:[
-        {t:"Leave it out, because fading must go on", why:"The plan is there to help the learners, so it can wait."},
+        {t:"Keep it away, because fading must go on", why:"The plan is there to help the learners, so it can wait."},
         {
           t:"Bring it back, and hide only one part of it",
           ok:true,
@@ -2797,7 +2797,7 @@ ICA.addUnit({
       id:"c1u3-q13",
       lesson:"c1u3-l3",
       level:1,
-      q:"In what order should a teacher ask a question to one person in a group?",
+      q:"A teacher wants everybody to think, and then one person to answer. Which order works best?",
       options:[
         {t:"Name, question, pause", why:"The others stop thinking as soon as they hear the name."},
         {t:"Question, name, pause", why:"The pause comes after the name, so it only helps one person."},
@@ -2863,7 +2863,7 @@ ICA.addUnit({
       id:"c1u3-q17",
       lesson:"c1u3-l3",
       level:3,
-      q:"What do the studies in this lesson say together about calling on people?",
+      q:"What does research say about cold calls (calling on people who haven’t raised a hand)?",
       options:[
         {
           t:"Cold calls harm everyone, so good teachers use only volunteers",
@@ -2874,13 +2874,13 @@ ICA.addUnit({
           why:"In interviews, students described a real fear of being judged in public."
         },
         {
-          t:"It can raise participation, and it can frighten people",
+          t:"They can raise participation, and they can frighten people",
           ok:true,
           why:"That’s why it matters how you call on people and how you treat mistakes."
         },
         {
           t:"The studies cancel each other out, so nothing can be learned",
-          why:"The studies looked at different things, and both help you decide."
+          why:"The studies looked at different things, and each one helps you decide."
         }
       ]
     },
@@ -2953,7 +2953,7 @@ ICA.addUnit({
       id:"c1u3-q22",
       lesson:"c1u3-l4",
       level:2,
-      q:"“Talk about healthy food in groups of five.” What’s the best repair?",
+      q:"A teacher’s task says, “Talk about healthy food in groups of five.” What’s the best way to fix it?",
       options:[
         {
           t:"Give the groups more time, so that everybody will get a turn in the end",
@@ -2972,7 +2972,7 @@ ICA.addUnit({
       id:"c1u3-q23",
       lesson:"c1u3-l4",
       level:3,
-      q:"A quiet learner has just solved a problem that stopped the whole group. What fits the idea of working against unequal status best?",
+      q:"A quiet person, whom others rarely listen to, has just solved a problem that stopped the whole group. What helps most to give this learner a fairer standing?",
       options:[
         {
           t:"Say nothing, because attention would embarrass a quiet person",
@@ -3002,7 +3002,7 @@ ICA.addUnit({
         {
           t:"Groups help on average, but the design of the task matters",
           ok:true,
-          why:"This fits Kyndt’s review, Slavin’s two conditions and the mixed results for jigsaw."
+          why:"This fits research reviews: groups gained on average, but some designs worked much better than others."
         },
         {
           t:"Any group work is better than any work alone, in every subject",
@@ -3010,11 +3010,11 @@ ICA.addUnit({
         },
         {
           t:"Group work is a fashion, and it has no effect on results",
-          why:"The review of 65 studies found a benefit on average."
+          why:"A review of 65 studies found a benefit on average."
         },
         {
           t:"Groups help only when the teacher puts a strong student in each",
-          why:"The two conditions were a shared goal and an own part. A strong student in each group wasn’t one of them."
+          why:"Research points to two conditions, a shared goal and an own part for each person. A strong student isn’t one of them."
         }
       ]
     },
@@ -3081,7 +3081,7 @@ ICA.addUnit({
       id:"c1u3-q29",
       lesson:"c1u3-l5",
       level:3,
-      q:"What does the math program in Spain show about live online teaching?",
+      q:"In Spain, students got extra math lessons by live video. What did a study of this program show about live online teaching?",
       options:[
         {
           t:"Any video call helps students as much as a school does",
@@ -3147,7 +3147,7 @@ ICA.addUnit({
       id:"c1u3-q33",
       lesson:"c1u3-l6",
       level:2,
-      q:"The nurse sees that all ten trainees make the same mistake. What’s the most likely explanation?",
+      q:"A nurse who is teaching sees that all ten trainees make the same mistake. What’s the most likely explanation?",
       options:[
         {
           t:"All ten were careless today",
@@ -3169,7 +3169,7 @@ ICA.addUnit({
       id:"c1u3-q34",
       lesson:"c1u3-l6",
       level:2,
-      q:"Only three of twenty people can do the quick task. What’s the best move?",
+      q:"You give a quick task to check the group. Only three of twenty people can do it. What’s the best move?",
       options:[
         {
           t:"Return to what most can do, and take a smaller step",

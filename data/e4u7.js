@@ -224,7 +224,7 @@ ICA.addUnit({
       {t:"The CNN effect", why:"The CNN effect is about coverage that changes government policy, not about how voters judge a leader."},
       {t:"Indexing", why:"Indexing means that the news follows the range of official debate. It doesn’t explain how voters judge leaders."}
     ]},
-    {id:"e4u7-l2-x2", type:"match", q:"Match each sentence from a news story to Entman’s framing function it performs.", pairs:[
+    {id:"e4u7-l2-x2", type:"match", q:"Entman says that a frame can do four jobs. Match each sentence from a news story to the job it performs.", pairs:[
       ["“The capital has suffered its third blackout this month.”","Problem definition","This sentence says what the problem is."],
       ["“Engineers say years of underinvestment by the state utility are to blame.”","Causal interpretation","The engineers say what caused the blackouts, so this sentence names a cause."],
       ["“Officials have shown contempt for families left in the dark.”","Moral evaluation","This sentence says who has behaved badly, so it makes a moral judgment."],
@@ -614,14 +614,14 @@ ICA.addUnit({
       {t:"Place names don’t matter in framing analysis", why:"Place names often carry claims and frames, so they matter a lot when you choose your sample."},
       {t:"Only television should be studied for border clashes", why:"You can study any medium. The problem here is the search strategy."}
     ]},
-    {id:"e4u7-l5-x2", type:"sort", q:"Deductive or inductive framing analysis?", buckets:["Deductive","Inductive"], items:[
+    {id:"e4u7-l5-x2", type:"sort", q:"Is each one an example of deductive or inductive framing analysis?", buckets:["Deductive","Inductive"], items:[
       {t:"Coding every article for Semetko and Valkenburg’s five generic frames", b:0, why:"Semetko and Valkenburg’s frames were defined before the coding started, so this is deductive."},
       {t:"Reading 50 articles first and grouping recurring storylines into frames", b:1, why:"The researcher finds the frames while reading the texts, so this is inductive."},
       {t:"Testing whether Entman’s four functions appear in each story", b:0, why:"The scheme was defined in advance, and the researcher applies it to the texts."},
       {t:"Building categories from interviews with local journalists before coding", b:1, why:"The categories come from the interviews in the field and not from an existing list."},
       {t:"Using a published codebook from an earlier study to compare results", b:0, why:"When you reuse an existing scheme, you work deductively, and it helps you compare results."}
     ]},
-    {id:"e4u7-l5-x3", type:"number", q:"Two coders independently code 80 articles for the conflict frame. They agree on 68. What is their simple percentage agreement?", answer:85, tol:0.5, unit:"%", why:"Divide the agreements by the total: 68 ÷ 80 = 0.85, so 85%. As you saw in the methods unit, some agreement happens by chance, so simple agreement flatters coders. Report a chance-corrected measure such as Krippendorff’s alpha too.", wrongs:[
+    {id:"e4u7-l5-x3", type:"number", q:"Two coders independently code 80 articles for the conflict frame. They agree on 68. What is their simple percentage agreement?", answer:85, tol:0.5, unit:"%", why:"Divide the agreements by the total: 68 ÷ 80 = 0.85, so 85%. Some agreement happens by chance, so simple agreement flatters coders. Report a chance-corrected measure such as Krippendorff’s alpha too.", wrongs:[
       {v:15, tol:0.5, why:"You found the disagreement rate: the coders disagreed on 12 of 80 articles."},
       {v:68, tol:0.5, why:"You gave the number of agreements, not a percentage. Divide it by 80."},
       {v:117.6, tol:1, why:"You divided 80 by 68. Put the agreements on top: 68 ÷ 80."}
@@ -649,7 +649,7 @@ ICA.addUnit({
     ]},
     {id:"e4u7-l5-x7", type:"mcq", q:"A researcher wants to quote word for word from posts by activists in a country where criticizing the government can lead to prison. The posts are public. What should she do?", options:[
       {t:"Paraphrase or aggregate, and remove identifying details", ok:true, why:"People can find exact quotes with a search, so she should also get ethics approval. The posts are public, but the activists could still be harmed. Contextual integrity and the do-no-harm principle guide this choice."},
-      {t:"Quote them exactly, since public posts carry no ethical duties", why:"Many people think that anything public is free to use, but that’s a mistake. The AoIR guidelines ask researchers to weigh context and harm."},
+      {t:"Quote them exactly, since public posts carry no ethical duties", why:"Many people think that anything public is free to use, but that’s a mistake. The guidelines of the Association of Internet Researchers (AoIR) ask researchers to weigh context and harm."},
       {t:"Quote them but replace the usernames with “Activist A”", why:"Anyone can still search for the exact text and trace it back to the person."},
       {t:"Ask the government’s permission first", why:"Asking the government could put the activists in danger. She needs an ethics review and should anonymize the posts."}
     ]},
@@ -1290,7 +1290,7 @@ ICA.addUnit({
      {t:"The operation automatically reaches category 6", why:"An operation only reaches category 6 with a policy response or a call for violence."},
      {t:"It proves the operation changed public opinion", why:"A story about an operation doesn’t show that the operation had an effect on opinion."}]},
    {id:"e4u7-q30", lesson:"e4u7-l4", level:1, q:"Which statement about documented influence operations is accurate?", options:[
-     {t:"They have been run by democracies too", ok:true, why:"Authoritarian states, parties and commercial firms run them as well. The cases in this lesson include Russia, China-linked networks, the US military, and PR firms in the Philippines."},
+     {t:"They have been run by democracies too", ok:true, why:"Authoritarian states, parties and commercial firms run them as well. Documented cases include Russia, China-linked networks, the US military, and PR firms in the Philippines."},
      {t:"Only authoritarian states run them", why:"The documented cases include democracies, such as the US with its campaign in the Philippines."},
      {t:"They are always run by individuals acting alone", why:"These operations are coordinated by definition, so a person acting alone doesn’t count."},
      {t:"They only use text, never images or video", why:"Influence operations use every format, including images and video."}]},
@@ -1299,7 +1299,7 @@ ICA.addUnit({
      {t:"Corrections usually strengthen false beliefs", why:"In large studies, the backfire effect turned out to be rare."},
      {t:"Corrections permanently remove false beliefs", why:"Corrections have modest effects, and these can fade."},
      {t:"Corrections have no effect at all", why:"Studies find that corrections have modest positive effects."}]},
-   {id:"e4u7-q32", lesson:"e4u7-l4", level:3, q:"A government report says “state X ran this campaign” but gives no evidence, and state X denies it. How should a seminar paper describe it?", options:[
+   {id:"e4u7-q32", lesson:"e4u7-l4", level:3, q:"A report by the government of state Y says “State X ran this campaign” but gives no evidence, and X denies it. How should a seminar paper describe it?", options:[
      {t:"“Y attributed it to X without published evidence; X denied it.”", ok:true, why:"In full, you’d write: “The government of Y attributed the campaign to X, without publishing its evidence; X denied involvement.” The reader learns who made the claim, that the evidence is missing and that X denied it."},
      {t:"“X ran the campaign.”", why:"This sentence states an attribution as a fact, although it’s contested."},
      {t:"“The campaign was obviously fake news invented by Y’s government.”", why:"This sentence takes the opposite side, and it doesn’t have evidence either."},

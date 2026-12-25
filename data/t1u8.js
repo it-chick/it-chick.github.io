@@ -111,7 +111,7 @@ ICA.addUnit({
    try:[
     {id:"t1u8-l1-x1", after:1, type:"sort", q:"Sort each action: does it use a style, or is it done by hand?", buckets:["Uses a style","Done by hand"], items:[
       {t:"Choosing **Heading 2** for “Fees”", b:0, why:"Heading 2 is a style. It tells the app that “Fees” is a second-level heading, so it appears in the outline."},
-      {t:"Selecting a section title and making it 16 pt, bold and green", b:1, why:"She only changes how the title looks. For the app, it’s still a normal paragraph."},
+      {t:"Selecting a section title and making it 16 pt, bold and green", b:1, why:"This only changes how the title looks. For the app, it’s still a normal paragraph."},
       {t:"Changing the **Heading 2** style to blue so every Heading 2 updates", b:0, why:"When you change a style, every text with this style changes, too. That’s what styles are for."},
       {t:"Making one important word bold inside a sentence", b:1, why:"You format this one word yourself, without a style. That’s fine for a single word."},
       {t:"Applying the **Title** style to the document’s name", b:0, why:"Title is one of the app’s own styles, so you can change how the title looks in one step."},
@@ -520,7 +520,7 @@ ICA.addUnit({
       {t:"Each chapter of a novel should start on a new page", b:0, why:"All chapters have the same page settings, so a new page is enough. (It’s even easier if you set Heading 1 to start on a new page.)"},
       {t:"One page with a wide table must be landscape in a portrait report", b:1, why:"Portrait and landscape are section settings, so the landscape page needs its own section."},
       {t:"The appendix should start on a new page", b:0, why:"The page settings stay the same, so a page break is enough."},
-      {t:"The introduction is numbered i, ii, iii and the main text 1, 2, 3", b:1, why:"If the page numbers start again in a different style, you need a new section."},
+      {t:"The introduction has page numbers i, ii, iii, and the main text has 1, 2, 3", b:1, why:"If the page numbers start again in a different style, you need a new section."},
       {t:"Halfway down page 2, the text switches from one column to two", b:1, why:"The number of columns is a section setting. With a continuous section break, the new section starts on the same page."},
       {t:"A cover letter and the form that follows should be on separate pages", b:0, why:"Both pages have the same settings, so a page break is enough."}
     ]},
@@ -1315,7 +1315,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u8-l5-x4", after:0, type:"sort", q:"Which format should each go out as?", buckets:["Editable (.docx or .odt, or a shared link)","PDF","PDF/A"], items:[
+    {id:"t1u8-l5-x4", after:0, type:"sort", q:"Which format should you use to send each of these?", buckets:["Editable (.docx or .odt, or a shared link)","PDF","PDF/A"], items:[
       {t:"A draft policy that three committee members will edit", b:0, why:"The committee members have to change the text, so send a file that they can edit. It’s even better if they all work in one shared file."},
       {t:"The final event program for people to read and print", b:1, why:"Readers only read or print the program, and it should look the same everywhere."},
       {t:"Signed minutes that the association must keep for many years", b:2, why:"PDF/A is made for storing documents for many years. Everything that’s needed to show them is inside the file."},
@@ -1443,7 +1443,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u8-l11-x1", after:1, type:"mcq", q:"Lucía’s grant application allows 250 words for the summary section, but her whole document is 1,900 words. How does she check the summary alone?", options:[
+    {id:"t1u8-l11-x1", after:1, type:"mcq", q:"Lucía’s grant application allows 250 words for the summary section, but her whole document is 1,900 words. How can she find out how many words are in the summary?", options:[
       {t:"Select just the summary, then open the word count", ok:true, why:"If Lucía selects some text first, the app shows the word count for that part (and usually for the whole document too)."},
       {t:"Divide 1,900 by the number of sections", why:"Sections have different lengths, so dividing only gives her a guess."},
       {t:"Count the lines and multiply by ten", why:"Some lines have more words than others, so this would only be a guess. The app can give her the exact count."},
@@ -1880,9 +1880,9 @@ ICA.addUnit({
    ]},
    {id:"t1u8-q05", lesson:"t1u8-l6", level:3, q:"Priya added two new sections to her report after inserting the table of contents. She’s about to export a PDF. What should she do first?", options:[
      {t:"Update the table of contents and check the entries", ok:true, why:"Google Docs, Word and LibreOffice don’t update the table of contents by themselves. When Priya updates it, the new sections appear and the page numbers are right again."},
-     {t:"Nothing: the TOC always updates by itself", why:"Only Pages updates it by itself. In Google Docs, Word and LibreOffice, the table of contents changes when you update it."},
-     {t:"Delete the TOC and type a new one by hand", why:"A typed table of contents is out of date as soon as something changes. Priya should update the automatic one."},
-     {t:"Type the two new sections into the TOC herself, with their page numbers", why:"The next update would delete her typed entries, and they wouldn’t have any links. She should update the table instead."}
+     {t:"Nothing: the table of contents always updates by itself", why:"Only Pages updates it by itself. In Google Docs, Word and LibreOffice, the table of contents changes when you update it."},
+     {t:"Delete the table of contents and type a new one by hand", why:"A typed table of contents is out of date as soon as something changes. Priya should update the automatic one."},
+     {t:"Type the two new sections into the table of contents herself, with their page numbers", why:"The next update would delete her typed entries, and they wouldn’t have any links. She should update the table instead."}
    ]},
    {id:"t1u8-q06", lesson:"t1u8-l6", level:2, q:"Kenji can’t see why a heading keeps sliding down the page whenever he edits above it. What should he turn on to see the hidden cause?", options:[
      {t:"Formatting marks (non-printing characters)", ok:true, why:"Formatting marks show the ¶ marks, spaces and tabs that are usually hidden. Kenji will probably see a row of empty ¶ marks above the heading, because that’s the usual cause."},
@@ -1890,7 +1890,7 @@ ICA.addUnit({
      {t:"The word count", why:"The word count tells Kenji how long the text is, but not why the heading moves."},
      {t:"Landscape orientation", why:"Landscape turns the page sideways. It doesn’t show Kenji what’s pushing the heading down."}
    ]},
-   {id:"t1u8-q07", lesson:"t1u8-l6", level:3, q:"With formatting marks on, Kenji sees eight empty ¶ marks between a paragraph and a heading. What’s the problem and fix?", options:[
+   {id:"t1u8-q07", lesson:"t1u8-l6", level:3, q:"With formatting marks on, Kenji sees eight empty ¶ marks between a paragraph and a heading. What’s the problem, and how should he fix it?", options:[
      {t:"Empty paragraphs used for spacing; set spacing in the style", ok:true, why:"Empty paragraphs move with the text, and screen readers read them as blank lines. Kenji should delete them and set the spacing in the style (or use a page break if the heading should start a page)."},
      {t:"It’s fine: empty paragraphs are the standard way to add space", why:"Many people add space this way, but it goes wrong when the text changes."},
      {t:"The heading is corrupt and must be retyped", why:"The heading isn’t damaged. The trouble comes from the way the space above it was made."},
@@ -2053,7 +2053,7 @@ ICA.addUnit({
      {t:"Tracked changes are deleted automatically after 24 hours", why:"A tracked change stays in the document until someone accepts or rejects it."}
    ]},
    {id:"t1u8-q34", lesson:"t1u8-l4", level:3, q:"Ana gets 50 suggestions from three reviewers. Which approach is best?", options:[
-     {t:"Accept trusted typo fixes, then check the rest one by one", ok:true, why:"Ana can accept the proofreader’s typo fixes together, because she fully trusts them. Changes to numbers or wording can affect the meaning, so she should go through those one by one with Next."},
+     {t:"Accept trusted typo fixes, then check the rest one by one", ok:true, why:"Ana can accept typo fixes together if she fully trusts the person who made them. Changes to numbers or wording can affect the meaning, so she should check those one by one with the Next button."},
      {t:"Accept All immediately to save time", why:"If just one of the 50 changes is wrong, it can alter a figure or the meaning, and Ana may not notice."},
      {t:"Reject All and rewrite it herself", why:"Ana would lose all the useful work in the suggestions, and the reviewers would be annoyed."},
      {t:"Hide the markup and send it as it is, since it looks clean", why:"Hiding the markup doesn’t settle anything. All the changes are still in the file."}
@@ -2083,7 +2083,7 @@ ICA.addUnit({
      {t:"Change “here” to “click here”", why:"“Click here” still doesn’t say where the link goes."}
    ]},
    {id:"t1u8-q39", lesson:"t1u8-l5", level:2, q:"Hana’s app has no built-in accessibility checker. What should she do before sharing her report?", options:[
-     {t:"Check it by hand against the checklist", ok:true, why:"Hana can look at the outline, the alt text of each picture, the link text, the contrast and the header rows of tables. She should also check the title and the language, and that no information depends on color alone."},
+     {t:"Check it by hand, using an accessibility checklist", ok:true, why:"Hana can look at the outline, the alt text of each picture, the link text, the contrast and the header rows of tables. She should also check the title and the language, and that no information depends on color alone."},
      {t:"Nothing: without a checker, accessibility can’t be checked", why:"Hana can easily check most of the list by hand. A person has to look at the document anyway, even when there’s a checker."},
      {t:"Export it as a PDF, because PDFs are always accessible", why:"If the document has accessibility problems, the PDF will have them too."},
      {t:"Make all the text bigger", why:"Bigger text doesn’t fix the headings, alt text, links or tables."}
@@ -2173,7 +2173,7 @@ ICA.addUnit({
      {t:"Press Enter twice", why:"If you press Enter twice, you usually end the list."},
      {t:"Make it smaller", why:"Smaller text is still on the same level of the list."}
    ]},
-   {id:"t1u8-q54", lesson:"t1u8-l3", level:3, q:"Elena’s data table has an empty row between each month to make it look less crowded. What is the problem?", options:[
+   {id:"t1u8-q54", lesson:"t1u8-l3", level:3, q:"Elena’s data table has an empty row between the months to make it look less crowded. What is the problem?", options:[
      {t:"People moving cell by cell meet empty cells and lose their place", ok:true, why:"Blank rows confuse screen-reader users, and they also break sorting and copying. Elena should add space inside the cells instead."},
      {t:"Nothing: empty rows are the standard way to add space between groups", why:"Empty rows aren’t a good way to add space. Keep a data table simple, without any empty rows or columns."},
      {t:"Empty rows make the file much bigger", why:"The empty rows hardly matter for the file size, but they make the table harder to read."},

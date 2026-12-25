@@ -89,7 +89,7 @@ ICA.addUnit({
     {id:"e4u6-l1-x1", type:"mcq", q:"Kenji says: “National identity is socially constructed, so it’s basically an illusion and has no real effects.” What is the best reply?", options:[
       {t:"Constructed things, like borders, can have very real effects", ok:true, why:"People made these identities, but they still shape behavior, laws and life chances. Constructivists ask how an identity was made and what it does."},
       {t:"He is right: once you see it is constructed, it disappears", why:"An identity doesn’t vanish when you see how it was made. Borders stay in force too, even when we know who drew them."},
-      {t:"National identity is biological, so it is not constructed at all", why:"National identity has no biological basis. This reply is the essentialist view that the lesson challenges."},
+      {t:"National identity is biological, so it is not constructed at all", why:"National identity has no biological basis. This reply takes the essentialist view, which constructivists challenge."},
       {t:"Only individual identities are constructed; national ones are natural", why:"For constructivists, national identities are among the clearest examples of constructed ones, because schools, media and states help to make them."}
     ]},
     {id:"e4u6-l1-x2", type:"match", q:"Match each scholar to the argument.", pairs:[
@@ -596,7 +596,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u6-l5-x1", type:"mcq", q:"Which statement best fits the Pew 2025 findings on 2010–2020?", options:[
+    {id:"e4u6-l5-x1", type:"mcq", q:"Which statement best fits what Pew’s 2025 report found about world religions in 2010–2020?", options:[
       {t:"Christians and Buddhists fell as a share of the world, while Muslims and the unaffiliated rose", ok:true, why:"Christians fell from about 30.6% to 28.8%, and Muslims rose from about 23.8% to 25.6%. The unaffiliated rose to 24.2%. For Buddhists, even the number of people fell."},
       {t:"Religion is disappearing worldwide; most people now have no religion", why:"In 2020, about three-quarters of all people still belonged to a religion."},
       {t:"Every religious group grew at exactly the same rate", why:"The groups grew at very different rates, and that’s the main story of the report."},
@@ -1290,7 +1290,7 @@ ICA.addUnit({
      {t:"Banal nationalism", why:"Banal nationalism is about small everyday reminders of the nation."},
      {t:"Multiple modernities", why:"Multiple modernities is an idea about the different forms that modernity can take."},
      {t:"Deprivatization", why:"Deprivatization is about religion in public life."}]},
-   {id:"e4u6-q32", lesson:"e4u6-l4", level:3, q:"Varshney compared Indian cities. Which finding should Mei cite?", options:[
+   {id:"e4u6-q32", lesson:"e4u6-l4", level:3, q:"Mei is writing about religious riots. Which finding from Varshney’s comparison of Indian cities can she correctly cite?", options:[
      {t:"Hindu–Muslim civic ties went with much less riot violence", ok:true, why:"In some cities, business groups, unions and other associations brought Hindus and Muslims together. These cities saw much less violence."},
      {t:"More diverse cities always had more riots, whatever their civic life", why:"Varshney showed that civic ties made the difference, not diversity."},
      {t:"Riots were caused by weather", why:"Varshney’s study didn’t find anything like this."},
@@ -1341,22 +1341,22 @@ ICA.addUnit({
      {t:"The Japanese civilization", why:"Huntington treated Japan as a separate civilization."},
      {t:"The Hindu civilization", why:"The Hindu civilization kept its name."},
      {t:"The Slavic-Orthodox civilization", why:"The Slavic-Orthodox civilization is a different group."}]},
-   {id:"e4u6-q42", lesson:"e4u6-l5", level:2, q:"What policy advice did Huntington give the West in the 1996 book?", options:[
+   {id:"e4u6-q42", lesson:"e4u6-l5", level:2, q:"What policy advice did Huntington give the West in his 1996 book on the “clash of civilizations”?", options:[
      {t:"Strengthen Western unity and avoid intervention", ok:true, why:"He called Western universalism false, immoral and dangerous. So he advised the West to stay united and not to intervene in other civilizations."},
      {t:"Spread Western values worldwide, by force if necessary", why:"Huntington warned the West not to do this."},
      {t:"Merge all civilizations into one", why:"Huntington thought that civilizations would continue to exist."},
      {t:"Abandon all alliances", why:"Huntington wanted the West to stay united."}]},
-   {id:"e4u6-q43", lesson:"e4u6-l5", level:2, q:"What did Russett, Oneal and Cox (2000) find when they tested the clash argument?", options:[
+   {id:"e4u6-q43", lesson:"e4u6-l5", level:2, q:"What did Russett, Oneal and Cox (2000) find when they tested Huntington’s “clash of civilizations” argument?", options:[
      {t:"No extra conflict once other factors were included", ok:true, why:"States from different civilizations weren’t more likely to fight once realist and liberal factors were included. Those factors explained more."},
      {t:"Civilizational difference was the main cause of all wars", why:"They found the opposite."},
      {t:"They found no data to test it", why:"They did have data, on conflicts between pairs of states."},
      {t:"Only religious states went to war", why:"Their study didn’t find this."}]},
-   {id:"e4u6-q44", lesson:"e4u6-l5", level:3, q:"A defender of Huntington says: “The tests only looked at wars between states; he wrote about rising cultural identity.” What is the fair response?", options:[
+   {id:"e4u6-q44", lesson:"e4u6-l5", level:3, q:"A defender of Huntington’s “clash of civilizations” says: “The tests only looked at wars between states. He wrote about rising cultural identity.” What is the fair response?", options:[
      {t:"Fair, but it makes the argument hard to falsify", ok:true, why:"The tests really do have this limit. But critics reply that the defender’s point makes the argument harder to falsify. A balanced answer needs both points."},
      {t:"The tests prove Huntington right", why:"Most of the tests did not support the claim about wars between states."},
      {t:"Huntington never mentioned conflict", why:"Conflict was at the center of Huntington’s argument."},
      {t:"Cultural identity cannot be studied with any method", why:"You can study cultural identity with surveys, discourse analysis and other methods."}]},
-   {id:"e4u6-q45", lesson:"e4u6-l5", level:3, q:"Kwame is writing a seminar paper on the clash debate. Which plan is strongest?", options:[
+   {id:"e4u6-q45", lesson:"e4u6-l5", level:3, q:"Kwame is writing a seminar paper on the “clash of civilizations” debate. Which plan is strongest?", options:[
      {t:"Define terms and test each claim separately", ok:true, why:"Kwame should define “civilization”, separate the claim about states from the claim about identity, and look at tests and critiques for each. A claim has to be precise before you can test it fairly."},
      {t:"Quote the title and declare it wrong", why:"With this plan, Kwame would skip both the argument and the evidence."},
      {t:"Use only sources that agree with him", why:"A seminar paper should also deal with the strongest counter-arguments."},

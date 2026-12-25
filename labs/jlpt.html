@@ -13,9 +13,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
-<script src="../shared/engine.js?v=h5897aec318"></script>
+<script src="../shared/engine.js?v=h13639e62cb"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
-<script src="../data/lab-jlpt.js?v=h1dad70c121"></script>
+<script src="../data/lab-jlpt.js?v=h5352a8d4dd"></script>
 <style>
 [lang="ja"],.ja{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI","Yu Gothic","Meiryo",var(--body);font-feature-settings:normal}
 .mocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
@@ -120,7 +120,7 @@ function results(){
   var low = secs.map(function(x, i){ return [x.pct, m.sections[i]]; }).sort(function(a, b){ return a[0] - b[0]; })[0];
   var h = '<div class="stack"><a href="#" class="small">← All practice tests</a><div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">'+esc(m.title)+'</div><div style="font-family:var(--display);font-size:3em;line-height:1">'+pct+'%</div><p>'+r+' of '+n+' right'+(old && pct > old.pct ? ' · a new best!' : '')+'</p></div>'+
     '<div class="card bars">'+m.sections.map(function(s, i){ return '<div class="row2"><span class="ja small">'+esc(s.title)+'</span><span class="bar"><i style="width:'+secs[i].pct+'%"></i></span><span class="small">'+secs[i].r+'/'+secs[i].n+'</span></div>'; }).join("")+'</div>'+
-    '<p class="small muted">'+(pct >= 70 ? "That’s a solid result for this level. " : pct >= 50 ? "You’re getting there. " : "This level still needs work, and that’s fine: it shows you where to look. ")+'Your weakest section was <span class="ja">'+esc(low[1].title)+'</span> ('+esc(low[1].en)+'). The real JLPT also needs a minimum in every section, so don’t leave one behind.</p>'+
+    '<p class="small muted">'+(pct >= 70 ? "That’s a solid result for this level. " : pct >= 50 ? "You’re making progress. " : "This level still needs work, and that’s fine: it shows you what to study. ")+'Your weakest section was <span class="ja">'+esc(low[1].title)+'</span> ('+esc(low[1].en)+'). The real JLPT also needs a minimum in every section, so don’t neglect any section.</p>'+
     '<h2>Answers and explanations</h2>';
   var k = 0;
   m.sections.forEach(function(s){ h += '<h3 class="ja">'+esc(s.title)+'</h3>';

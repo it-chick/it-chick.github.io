@@ -157,11 +157,11 @@ ICA.addUnit({
       {t:"Should a town spend its last money on faster internet or on the bus?", b:1, why:"Figures help, but the town still has to choose what matters most to it."},
       {t:"How much electricity does a data center use in a year?", b:0, why:"Someone can measure the electricity, even if the company doesn’t publish the number."},
       {t:"Is it more important that a service is quick or that it is personal?", b:1, why:"You can’t measure which of the two is more important for everyone."}]},
-    {id:"t7u9-l1-x2", after:2, type:"mcq", q:"A student wants to ask: “Should schools stop wasting money on tablets?” Which test does this fail most clearly?", options:[
+    {id:"t7u9-l1-x2", after:2, type:"mcq", q:"A good debate question has to pass some tests. A student wants to ask: “Should schools stop wasting money on tablets?” Which test does this fail most clearly?", options:[
       {t:"Do informed people disagree about it?", why:"The question passes this test. Teachers, parents and researchers disagree about tablets in schools."},
       {t:"Can evidence help with part of it?", why:"The question passes this test, because studies and budgets would tell us something."},
       {t:"Would both sides accept the wording?", ok:true, why:"The word “wasting” has already decided the question. Someone who supports tablets would never use it."},
-      {t:"Is it about technology and society?", why:"The question is about technology and society, but that isn’t one of the four tests."}]},
+      {t:"Is it about technology and society?", why:"The question is about technology and society, but that alone doesn’t make it a good or a bad debate question."}]},
     {id:"t7u9-l1-x3", after:3, type:"order", q:"Put these versions of a question in order, from the biggest topic to the question that is ready to use.", items:[
       {t:"Robots", why:"“Robots” is only a topic. It doesn’t ask anything."},
       {t:"Are robots good for society?", why:"Now there’s a question, but it covers everything at once."},
@@ -299,12 +299,12 @@ ICA.addUnit({
       {t:"The effects on learning are small, and the studies disagree about them", ok:true, why:"The changes in the table go from slightly down to slightly up, and this sentence says so plainly."},
       {t:"Strict rules have no effect on anything, so the topic isn’t worth more research", why:"Phone use at school fell, and some studies found changes in scores, bullying or well-being."},
       {t:"The newest study is always the best one, so only the November result counts", why:"A new study isn’t always better. This is one more careful study to compare with the others."}]},
-    {id:"t7u9-l2-x4", after:4, type:"mcq", q:"In the English study, schools with strict rules and schools with loose rules had similar well-being scores. Why can’t we say, “Strict rules don’t change well-being”?", options:[
+    {id:"t7u9-l2-x4", after:4, type:"mcq", q:"A study visited 30 schools in England once each. Schools with strict phone rules and schools with loose ones had similar well-being scores. Why can’t we say, “Strict rules don’t change well-being”?", options:[
       {t:"The study had too many schools to give a clear answer", why:"More schools usually make an answer clearer, and this study had 30."},
       {t:"Well-being can’t be measured by researchers at all", why:"Researchers can measure well-being with tested questionnaires, though never perfectly."},
       {t:"It looked at one moment, so other differences may hide an effect", ok:true, why:"Perhaps schools with more problems choose stricter rules. We can’t find that out from one moment."},
-      {t:"The researchers wanted phones to be allowed in schools", why:"The table doesn’t say anything about what the researchers wanted. A guess about motives isn’t a reason."}]},
-    {id:"t7u9-l2-x5", after:4, type:"number", q:"In the English study, 20 of the 30 schools had strict phone rules. What percentage is that? Round to the nearest whole number.", answer:67, tol:0.7, unit:"%", why:"20 ÷ 30 × 100 = 66.7, so about **67%**. The two groups weren’t the same size, which is normal in a study that compares schools as they are.", wrongs:[{v:33, tol:0.7, why:"You found the share of schools with looser rules: 10 of 30."},{v:20, tol:0.1, why:"You gave the number of strict schools. Divide it by 30, and multiply by 100."},{v:1.5, tol:0.05, why:"You divided 30 by 20. You need to divide the part by the whole."}], hint2:"Divide the strict schools by all the schools, then multiply by 100."},
+      {t:"The researchers wanted phones to be allowed in schools", why:"Nothing here says what the researchers wanted. A guess about motives isn’t a reason."}]},
+    {id:"t7u9-l2-x5", after:4, type:"number", q:"In a study in England, 20 of the 30 schools had strict phone rules. What percentage is that? Round to the nearest whole number.", answer:67, tol:0.7, unit:"%", why:"20 ÷ 30 × 100 = 66.7, so about **67%**. The two groups weren’t the same size, which is normal in a study that compares schools as they are.", wrongs:[{v:33, tol:0.7, why:"You found the share of schools with looser rules: 10 of 30."},{v:20, tol:0.1, why:"You gave the number of strict schools. Divide it by 30, and multiply by 100."},{v:1.5, tol:0.05, why:"You divided 30 by 20. You need to divide the part by the whole."}], hint2:"Divide the strict schools by all the schools, then multiply by 100."},
     {id:"t7u9-l2-x6", after:5, type:"spot", q:"Practice text: someone wrote these notes. Tap the parts that claim more than the evidence table shows.", ask:"claims too much", parts:[
       {t:"In Florida, suspensions rose at first and later fell back", flag:false, why:"The table says the same about the suspensions, so this part is fine."},
       ". ",{t:"This happens wherever phones are taken away", flag:true, why:"The study covers only one district, so “wherever” claims far too much."},
@@ -541,7 +541,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["warrant","tas-mind-changer","counterargument","concession"]}]}
    ],
    try:[
-    {id:"t7u9-l4-x1", after:1, type:"sort", q:"Does each claim have edges, or not?", buckets:["Has edges","No edges"], items:[
+    {id:"t7u9-l4-x1", after:1, type:"sort", q:"Does each claim have clear **edges**, or is it too wide?", buckets:["Has edges","No edges"], items:[
       {t:"“Robots should never be used in hospitals.”", b:1, why:"“Never” covers cleaning, surgery and deliveries in one word."},
       {t:"“Hospitals should let robots carry supplies at night, if a person can stop them.”", b:0, why:"The claim names a place, a job, a time and a condition."},
       {t:"“Everyone must learn to code.”", b:1, why:"The claim covers every person, and it gives no reason or limit."},
@@ -553,8 +553,8 @@ ICA.addUnit({
       ["“In our repair café, a weak battery was the reason for 4 of 10 visits.”","Evidence","Someone counted these visits, and others can check the number. It comes from only one place, though."],
       ["“People shouldn’t have to throw away a thing that mostly works.”","Link","The sentence names a value, and the value explains why the count matters."],
       ["“If a better battery made phones much more expensive, I’d think again.”","Mind-changer","The sentence names a result that would count against the claim."]]},
-    {id:"t7u9-l4-x3", after:3, type:"mcq", q:"Case A and Case B use the same evidence table. Why do they reach different claims?", options:[
-      {t:"One of them must have read the table wrongly", why:"Both cases use the rows correctly, but the table doesn’t say what a school should do."},
+    {id:"t7u9-l4-x3", after:3, type:"mcq", q:"Two cases about phones at school, A and B, use the same studies. Why can they reach different claims?", options:[
+      {t:"One of them must have read the table wrongly", why:"Both cases read the studies correctly, but the studies don’t say what a school should do."},
       {t:"They give different weight to what the evidence shows", ok:true, why:"One case accepts a limit on freedom for a small gain. The other wants clearer evidence first."},
       {t:"One case is about lessons, and the other is about the internet at home", why:"Both cases are about phones at school, and neither is about the home."},
       {t:"Case B uses no evidence and argues only from personal feelings", why:"Case B uses three studies, and names each one."}]},
@@ -670,7 +670,7 @@ ICA.addUnit({
       ["The town council gives each speaker two minutes.","A short talk","You’ll stand in front of your audience, and you have a fixed time."],
       ["A school asks parents for written comments with sources.","An essay","The people who read the comments want the details and can check them."],
       ["You want people in a busy hallway to think about a question.","A poster","People walk past quickly, so you have room for only one message."]]},
-    {id:"t7u9-l5-x2", after:2, type:"sort", q:"Would the fairness rubric give or take away a point for each sentence?", buckets:["Gives a point","Takes a point away"], items:[
+    {id:"t7u9-l5-x2", after:2, type:"sort", q:"You score a text with a fairness rubric. Does each sentence gain a point or lose one?", buckets:["Gives a point","Takes a point away"], items:[
       {t:"“This study covers one city, so it may be different here.”", b:0, why:"The writer names a limit of the study."},
       {t:"“Only a fool would disagree.”", b:1, why:"The writer insults people who disagree and gives no reason."},
       {t:"“Studies show that it works.”", b:1, why:"The writer doesn’t say which studies, or from which year, so no reader can check them."},
@@ -724,7 +724,7 @@ ICA.addUnit({
   ],
   bank:[
     /* L1 */
-    {id:"t7u9-q01", lesson:"t7u9-l1", level:1, q:"What makes a question “contested”, as this unit uses the word?", options:[
+    {id:"t7u9-q01", lesson:"t7u9-l1", level:1, q:"What makes a question “contested”?", options:[
       {t:"People shout about it a lot on social media and on television", why:"People also shout about settled facts, so the noise doesn’t tell you anything."},
       {t:"Informed people still disagree about it", ok:true, why:"Informed people may disagree about the facts, about values or about both."},
       {t:"Nobody has ever collected any evidence about it", why:"Contested questions often have a lot of evidence, but it doesn’t settle everything."},
@@ -837,7 +837,7 @@ ICA.addUnit({
       {t:"“Universities should offer a room on campus to students whose internet is weak.”", ok:true, why:"The claim says who should do what, and for whom. It’s easy to say what evidence it needs."},
       {t:"“Nobody has ever learned anything from an online exam.”", why:"If one person has learned something from an online exam, the claim is wrong."},
       {t:"“Online exams are the future, whether people like it or not.”", why:"The sentence only predicts something and gives no reason."}]},
-    {id:"t7u9-q23", lesson:"t7u9-l4", level:3, q:"South Korea’s human rights commission changed its position on phone collection in 2024. Which criticism is a real argument?", options:[
+    {id:"t7u9-q23", lesson:"t7u9-l4", level:3, q:"In 2024, South Korea’s human rights commission changed its position on schools collecting students’ phones. Which criticism of this is a real argument?", options:[
       {t:"“They changed their position, so nobody can believe them any more.”", why:"People may change their position if they have reasons. This criticism doesn’t look at the reasons."},
       {t:"“They only wanted to please parents and teachers.”", why:"The sentence only guesses at the commission’s motives."},
       {t:"“They didn’t show that a whole-day rule was needed, when a lesson rule might do.”", ok:true, why:"The criticism questions the commission’s reasoning, and supporters could answer it."},
@@ -848,10 +848,10 @@ ICA.addUnit({
       {t:"No, because the writer is obviously right", why:"Other people disagree and have reasons, such as the safety of victims."},
       {t:"Yes: “if everyone stopped committing crimes”", why:"Crime will never stop completely, so this isn’t a real test."}]},
     /* L5 */
-    {id:"t7u9-q25", lesson:"t7u9-l5", level:1, q:"What does the fairness rubric **not** score?", options:[
-      {t:"Whether important facts have a source and a year", why:"The rubric does score this, in line 3."},
-      {t:"Whether the claim says for whom and when", why:"The rubric does score this, in line 2."},
-      {t:"Whether the other side gets real room", why:"The rubric does score this, in line 6."},
+    {id:"t7u9-q25", lesson:"t7u9-l5", level:1, q:"A fairness rubric scores an essay about an open question. What does it **not** score?", options:[
+      {t:"Whether important facts have a source and a year", why:"The rubric does score this, because readers need to be able to check the facts."},
+      {t:"Whether the claim says for whom and when", why:"The rubric does score this, because a claim needs clear limits."},
+      {t:"Whether the other side gets real room", why:"The rubric does score this, because a fair text shows the other side’s case too."},
       {t:"Whether your opinion is right", ok:true, why:"Two people with opposite opinions can both get full points."}]},
     {id:"t7u9-q26", lesson:"t7u9-l5", level:1, q:"Which phrase shows that you have listened to the other view?", options:[
       {t:"“I see why the noise worries you, and I’d still allow it until ten.”", ok:true, why:"The speaker names the other person’s worry and still keeps their own position."},
@@ -863,7 +863,7 @@ ICA.addUnit({
       {t:"Take out the sources, because they are the smallest text", why:"Without the sources, nobody can check your facts. Cut some facts and keep the sources."},
       {t:"Cut to two facts, and make the claim the largest text", ok:true, why:"People who pass by need one message that they can read from a distance."},
       {t:"Take out the box for the other side to save space", why:"The other side is part of a fair case, so cut other text."}]},
-    {id:"t7u9-q28", lesson:"t7u9-l5", level:2, q:"You score two essays. You agree with the first one, and it gets 10. The second gets 6. What is a good check?", options:[
+    {id:"t7u9-q28", lesson:"t7u9-l5", level:2, q:"You score two essays for fairness. You agree with the first one, and it gets 10. The second gets 6. What is a good check?", options:[
       {t:"Give both an 8, so that nobody is unhappy", why:"Each score should describe one text, and an average doesn’t describe either of them."},
       {t:"Imagine that the authors changed places, and score again", ok:true, why:"If the scores change, your own opinion was part of them."},
       {t:"Ask the first author to explain the topic to the second", why:"The authors could talk about the topic, but you still wouldn’t know whether your scores are fair."},

@@ -682,7 +682,7 @@ ICA.addUnit({
      "id": "m1u6-l1-x3",
      "after": 4,
      "type": "match",
-     "q": "Match each word with its place in music.",
+     "q": "Match each word with its meaning in music.",
      "pairs": [
       [
        "Gōng",
@@ -6690,7 +6690,7 @@ ICA.addUnit({
      "id": "m1u6-l6-x5",
      "after": 2,
      "type": "mcq",
-     "q": "An album names the village choir on its cover. But nobody asked the choir, and it earned nothing. Which question has a good answer?",
+     "q": "To use other people’s music fairly, you need credit, consent and money. An album names the village choir on its cover, but nobody asked the choir, and it earned nothing. Which of the three does this album have?",
      "options": [
       {
        "t": "Only credit",
@@ -7867,7 +7867,7 @@ ICA.addUnit({
    "id": "m1u6-q30",
    "lesson": "m1u6-l5",
    "level": 3,
-   "q": "Someone says, “Two gamelans have different numbers, so one is out of tune.” What’s the best reply?",
+   "q": "Someone measures two gamelans, gets different numbers for the same note and says, “One is out of tune.” What’s the best reply?",
    "options": [
     {
      "t": "The older one must be right",
@@ -7942,7 +7942,7 @@ ICA.addUnit({
    "id": "m1u6-q33",
    "lesson": "m1u6-l6",
    "level": 2,
-   "q": "What happened in 2006 in the story of “Mbube”?",
+   "q": "What happened in 2006 in the story of the song “Mbube”?",
    "options": [
     {
      "t": "Solomon Linda recorded the song",

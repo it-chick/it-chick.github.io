@@ -206,7 +206,7 @@ ICA.addUnit({
       {t:"The present perfect is for the recent past.", b:1, why:"In *I’ve lived here for ten years*, the time started long ago but reaches the present. So the present perfect isn’t only for the recent past."},
       {t:"Use *for* with a length of time and *since* with a starting point.", b:0, why:"This pattern helps with the present perfect and similar sentences."},
       {t:"Use *an* before vowel letters.", b:1, why:"The first sound decides, not the first letter. *University* starts with a vowel letter, but we say *a university*."},
-      {t:"Never start a sentence with *and* or *but*.", b:1, why:"This rule is a myth (Unit 1). Good writers start sentences with *and* and *but*."},
+      {t:"Never start a sentence with *and* or *but*.", b:1, why:"This rule is a myth. Good writers start sentences with *and* and *but*."},
       {t:"Use *some* in positive statements, offers and requests, and *any* in most negatives and questions.", b:0, why:"This pattern works in most cases. For example, *Would you like some coffee?* is an offer, so it has *some*."}
     ]},
     {id:"e5u12-l2-x3", type:"order", q:"A learner asks: “Why do we say *on the bus*?” Put the parts of a good short answer in order.", items:[
@@ -219,7 +219,7 @@ ICA.addUnit({
       ["Why do we say *on Monday* but *in July*?","A rule of thumb with exceptions","*On* with days and *in* with months is a clear tendency, so you can give a rule of thumb."],
       ["Why is *knight* spelled with a *k*?","History","People pronounced the *k* long ago, and the spelling stayed when the sound was lost."],
       ["Why do we say *make a decision* and not *do a decision*?","Usage: learn the chunk","No rule predicts *make* here. A dictionary or real examples show which verb people use."],
-      ["Why is *-ed* in *walked* pronounced /t/?","A rule about sounds","The sound of *-ed* depends on the voicing of the last consonant before it (Unit 2)."]
+      ["Why is *-ed* in *walked* pronounced /t/?","A rule about sounds","The sound of *-ed* depends on the voicing of the last consonant before it."]
     ]},
     {id:"e5u12-l2-x5", type:"spot", q:"A new tutor wrote this explanation sheet. Tap each statement that is **false or overclaimed**.", ask:"false or overclaimed", parts:[
       "“", {t:"We use *the* when something is important.", flag:true, why:"Importance doesn’t decide when we use *the*. What the listener already knows does."}, " ", {t:"Use *since* with a starting point.", flag:false, why:"This rule is correct, and it’s useful for learners."}, " ", {t:"Use *an* before vowel letters.", flag:true, why:"The first sound decides, not the first letter: *a university, an hour*."}, " ", {t:"Use *at* with clock times.", flag:false, why:"This rule is correct, as in *at 7:30*."}, " ", {t:"The present perfect is always about the recent past.", flag:true, why:"*I’ve known her for years* isn’t about the recent past. The word *always* also makes this rule false."}, " ", {t:"For *on the bus*, there is no neat rule, so learn the phrase.", flag:false, why:"This is a fair note. It would be better if it also gave the tendency, but it doesn’t claim anything false."}, "”"
@@ -312,13 +312,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    M("e5u12-l3-x1", "Which is a good CCQ for *I’m going to see a doctor tomorrow* (a plan)?", 0, [
+    M("e5u12-l3-x1", "Which is a good concept-checking question (CCQ) for *I’m going to see a doctor tomorrow* (a plan)?", 0, [
       ["“Have I already decided?”","The question asks about the meaning: it’s a plan that was decided before speaking. The learner can also answer it in a word or two."],
       ["“Is *going to* a future form?”","This question asks about a grammar label, so it doesn’t check the meaning."],
       ["“Do you understand *going to*?”","Many learners will say *yes* to be polite, so the answer shows you nothing."],
       ["“What does *going to* mean?”","Learners would find this hard to answer, and it tests how well they can explain things."]
     ]),
-    {id:"e5u12-l3-x2", type:"sort", q:"Is each question a good CCQ or not?", buckets:["Good CCQ","Not a good CCQ"], items:[
+    {id:"e5u12-l3-x2", type:"sort", q:"Is each one a good concept-checking question (CCQ) or not?", buckets:["Good CCQ","Not a good CCQ"], items:[
       {t:"“Do I live in Nara now?” (after *I used to live in Nara*)", b:0, why:"This short question checks whether the learner understands the situation in the sentence."},
       {t:"“Do you understand?”", b:1, why:"Most learners will politely say yes, even if they haven’t understood."},
       {t:"“Is *used to* followed by the base form?”", b:1, why:"This question asks about form. A CCQ should check the meaning."},
@@ -327,7 +327,7 @@ ICA.addUnit({
       {t:"“Is lunch finished?” (after *I’m having lunch*)", b:0, why:"The learner can answer yes or no, and the answer shows whether the situation is clear."},
       {t:"“Is the verb in the present perfect?”", b:1, why:"This question uses a grammar term and asks about form, not meaning."}
     ]},
-    {id:"e5u12-l3-x3", type:"match", q:"Match each sentence with a CCQ that checks its meaning.", pairs:[
+    {id:"e5u12-l3-x3", type:"match", q:"Match each sentence with a concept-checking question (CCQ) that checks its meaning.", pairs:[
       ["*I’ve lost my keys.*","Do I know where my keys are now?","I lost the keys in the past, but the result is true now: I don’t know where they are."],
       ["*You’d better go.*","Is something bad likely if you stay?","*Had better* is a warning, so this question asks whether something bad may happen."],
       ["*I used to walk to school.*","Do I walk to school now?","*Used to* shows that the habit has ended, and this question checks that."],
@@ -339,10 +339,10 @@ ICA.addUnit({
       ["*I will live in Nara next year.*","*Next year* puts the time in the future, so the box would be to the right of NOW."],
       ["*I had lived in Nara before 2020.*","*Before 2020* tells you that this period ended before 2020, so the box would be far to the left."]
     ]),
-    {id:"e5u12-l3-x5", type:"spot", q:"A tutor wrote these questions to check *You should see a doctor*. Tap each question that is **weak** as a CCQ.", ask:"is weak", parts:[
+    {id:"e5u12-l3-x5", type:"spot", q:"A tutor wrote these concept-checking questions (CCQs) for *You should see a doctor*. Tap each question that is **weak**.", ask:"is weak", parts:[
       "“", {t:"Is it a rule or advice?", flag:false, why:"This is a good CCQ, because it’s short and asks about the meaning."}, " ", {t:"Do you understand *should*?", flag:true, why:"The learner will politely say yes, whether they know the meaning or not."}, " ", {t:"Is *should* a modal verb followed by the base form?", flag:true, why:"This question asks about form and uses grammar terms."}, " ", {t:"Will I be in trouble if I don’t go?", flag:false, why:"This is a good CCQ. It’s short and checks how strong *should* is."}, " ", {t:"What is the difference between *should* and *must*?", flag:true, why:"This question is hard to answer, and the learner would need a long reply."}, "”"
     ]},
-    {id:"e5u12-l3-x6", type:"number", q:"A learner guesses the answers to three yes or no CCQs. What is the chance, as a percentage, that all three guesses are right?", answer:12.5, tol:0.1, unit:"%", why:"Each guess has a 1 in 2 chance. For three in a row, multiply: ½ × ½ × ½ = 1/8 = 12.5%. So two or three CCQs in a row tell you more than one.", wrongs:[{v:50, tol:0.1, why:"50% is the chance for one question. You need the chance for three in a row."},{v:25, tol:0.1, why:"25% is the chance for two questions in a row, but there are three."}], hint2:"Multiply the chance for one question by itself three times."},
+    {id:"e5u12-l3-x6", type:"number", q:"A learner guesses the answers to three yes or no concept-checking questions (CCQs). What is the chance, as a percentage, that all three guesses are right?", answer:12.5, tol:0.1, unit:"%", why:"Each guess has a 1 in 2 chance. For three in a row, multiply: ½ × ½ × ½ = 1/8 = 12.5%. So two or three CCQs in a row tell you more than one.", wrongs:[{v:50, tol:0.1, why:"50% is the chance for one question. You need the chance for three in a row."},{v:25, tol:0.1, why:"25% is the chance for two questions in a row, but there are three."}], hint2:"Multiply the chance for one question by itself three times."},
     {id:"e5u12-l3-x7", type:"explain", q:"A new tutor says: “I always ask *Do you understand?* and my learners say yes. But the next week they make the same error again. What should I do?” Explain what you would suggest.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say why the yes is not a good check and give a better check.", model:"People often say yes to be polite, or because they believe they understood something different. A learner can also repeat a sentence perfectly without knowing what it means. Try a short question about the meaning, such as *Do I play the piano now?* after *I used to play the piano*. Ask two or three of these, and then ask the learner to make a sentence about their own life.", points:["Explains why the yes is not reliable", "Suggests a short question about meaning", "Gives a concrete example of a CCQ", "Adds a production check or asks for more than one question"]},
     {id:"e5u12-l3-x8", type:"explain", q:"Write two or three concept-checking questions, with the expected answers, to check the meaning of *I used to play the piano*.", size:"3–5 lines", prompt:"My questions: …", hint:"Ask about now and about the past. Use short words.", model:"Did I play the piano in the past? (Yes.) Do I play the piano now? (No.) Did I play it often, or one time? (Often.) These questions check that *used to* talks about a past habit or state that has ended.", points:["Asks about the past", "Asks about now", "Uses short questions with short answers", "Does not ask about grammar terms"]}
    ],
@@ -446,7 +446,7 @@ ICA.addUnit({
       ["Why do we say *a university*?","Reason: the sound at the start","*University* starts with /j/, and that’s a consonant sound, so there’s a clear reason for *a*."],
       ["Why is the plural of *ox* *oxen*?","History: an old plural ending survived","*Oxen* still has an ending from an older way of making plurals."],
       ["Why *at night* but *in the morning*?","Usage: learn them as chunks","No rule predicts the difference, so it’s best to learn each phrase as a chunk."],
-      ["Why *Do you have* and *Have you got*?","Variety: both are used, with different frequency and register","People in the US and the UK have different habits here, and both forms are used."]
+      ["Why do people say both *Do you have* and *Have you got*?","Variety: both are used, with different frequency and register","People in the US and the UK have different habits here, and both forms are used."]
     ]},
     {id:"e5u12-l4-x6", type:"order", q:"A learner asks a question and you are not sure of the answer. Put the steps in order.", items:[
       {t:"Say what you are sure about, and that you will check the rest.", why:"The learner can trust you if you admit what you don’t know. This is better than inventing a reason."},
@@ -537,17 +537,17 @@ ICA.addUnit({
       {t:"Why *a university* and *an hour*?", b:0, why:"The first sound decides between *a* and *an*, so you can give a clear reason."},
       {t:"Why does *knight* start with *k*?", b:1, why:"People pronounced the *k* in Middle English, and the spelling stayed."},
       {t:"Why *make a decision* and not *do a decision*?", b:2, why:"No rule predicts *make* here, so learn the whole chunk."},
-      {t:"Why *in the hospital* in the US and *in hospital* in the UK?", b:3, why:"This is a difference between American and British English (Unit 9)."},
+      {t:"Why *in the hospital* in the US and *in hospital* in the UK?", b:3, why:"This is a difference between American and British English."},
       {t:"Why *in the morning* but *at night*?", b:2, why:"These are fixed phrases, so learn them as chunks."},
       {t:"Why *an herb* for many Americans and *a herb* for many British speakers?", b:3, why:"British speakers pronounce the *h* in *herb*, and American speakers often don’t."},
-      {t:"Why is *-ed* in *walked* pronounced /t/?", b:0, why:"This is a sound rule: *-ed* follows the voicing of the last consonant (Unit 2)."},
+      {t:"Why is *-ed* in *walked* pronounced /t/?", b:0, why:"This is a sound rule: *-ed* follows the voicing of the last consonant."},
       {t:"Why is the plural of *ox* *oxen*?", b:1, why:"*Oxen* has an old plural ending that survived."}
     ]},
     {id:"e5u12-l5-x2", type:"match", q:"Match each learner question with the best short answer.", pairs:[
-      ["“Is *advice* countable?”","No. Say *some advice* or *a piece of advice*.","*Advice* is a noncount noun (Unit 9), so you need *some* or *a piece of*."],
-      ["“Is *You’d better go* a rude thing to say?”","It can sound like a warning. For friendly advice, *you should* is softer.","Unit 8 explained how strong and how polite these forms sound. *You’d better* is stronger than *you should*."],
-      ["“Why do I hear *ship* and *sheep* the same?”","English separates /ɪ/ and /i/ by vowel quality and length. Practice with minimal pairs.","The contrast between /ɪ/ and /i/ is hard for many learners (Unit 2)."],
-      ["“Why do I say *I have visited Nara last year* and get corrected?”","*Last year* is a finished time, so use the past simple: *I visited Nara last year*.","The present perfect reaches now (Unit 7), so it doesn’t fit a finished time like *last year*."]
+      ["“Is *advice* countable?”","No. Say *some advice* or *a piece of advice*.","*Advice* is a noncount noun, so you need *some* or *a piece of*."],
+      ["“Is *You’d better go* a rude thing to say?”","It can sound like a warning. For friendly advice, *you should* is softer.","*You’d better* is stronger than *you should*, and it can sound like a warning."],
+      ["“Why do I hear *ship* and *sheep* the same?”","English separates /ɪ/ and /i/ by vowel quality and length. Practice with minimal pairs.","The contrast between /ɪ/ and /i/ is hard for many learners."],
+      ["“Why do I say *I have visited Nara last year* and get corrected?”","*Last year* is a finished time, so use the past simple: *I visited Nara last year*.","The present perfect reaches now, so it doesn’t fit a finished time like *last year*."]
     ]},
     M("e5u12-l5-x3", "Hana, whose first language does not mark the person on verbs, always writes *She don’t like coffee*, but she gets *-s* right on grammar tests. What is the best diagnosis?", 2, [
       ["She is careless and should concentrate more when writing.","Calling Hana careless ignores the pattern. She gets *-s* right on tests, so she knows the rule."],
@@ -555,8 +555,8 @@ ICA.addUnit({
       ["A late-learned feature: she knows the rule, but it is not yet automatic.","Third-person *-s* often goes missing in free writing and speech, even when a learner knows the rule. Short reminders and patient practice will help Hana."],
       ["Overgeneralization of the *-ed* rule to the present.","The *-ed* rule is about the past tense. Hana’s error is about *-s* and the negative."]
     ]),
-    {id:"e5u12-l5-x4", type:"spot", q:"A study sheet from the course has some statements. Tap each statement that is **false or misleading**.", ask:"false or misleading", parts:[
-      {t:"English has only two tenses marked on the verb: present and past.", flag:false, why:"This statement is correct as a description of English (Unit 7). We talk about the future with other forms."}, " ", {t:"A noun is a person, place or thing.", flag:true, why:"*Destruction* and *Tuesday* are nouns, but neither one is a person, place or thing (Unit 4)."}, " ", {t:"Singular *they* is a new invention.", flag:true, why:"People have used singular *they* for centuries, since at least the 1300s (Unit 1)."}, " ", {t:"Use *an* before vowel letters.", flag:true, why:"The first sound decides, not the first letter: *a university, an hour*."}, " ", {t:"*Information* is noncount, so we say *a piece of information*.", flag:false, why:"This statement is correct (Unit 9). *Information* has no plural, so we count pieces of it."}, " ", {t:"*I’m loving it* is informal and adds the idea of a new or developing feeling.", flag:false, why:"This statement is correct (Lesson 4)."}
+    {id:"e5u12-l5-x4", type:"spot", q:"Here are some statements from a study sheet about English. Tap each statement that is **false or misleading**.", ask:"false or misleading", parts:[
+      {t:"English has only two tenses marked on the verb: present and past.", flag:false, why:"This statement is correct as a description of English. We talk about the future with other forms."}, " ", {t:"A noun is a person, place or thing.", flag:true, why:"*Destruction* and *Tuesday* are nouns, but neither one is a person, place or thing."}, " ", {t:"Singular *they* is a new invention.", flag:true, why:"People have used singular *they* for centuries, since at least the 1300s."}, " ", {t:"Use *an* before vowel letters.", flag:true, why:"The first sound decides, not the first letter: *a university, an hour*."}, " ", {t:"*Information* is noncount, so we say *a piece of information*.", flag:false, why:"This statement is correct. *Information* has no plural, so we count pieces of it."}, " ", {t:"*I’m loving it* is informal and adds the idea of a new or developing feeling.", flag:false, why:"This statement is correct. In *I’m loving it*, the progressive is informal and suggests a feeling that is new or developing."}
     ]},
     {id:"e5u12-l5-x5", type:"order", q:"Put the explainer’s routine in order.", items:[
       {t:"Listen: what did the learner mean?", why:"You need to know what the learner meant before you can do anything else."},
@@ -666,7 +666,7 @@ ICA.addUnit({
   ],
   bank:[
    /* ---- Lesson 1: finding the cause ---- */
-   Q("e5u12-q01","e5u12-l1",1,"What is a slip, in the sense of this lesson?",1,[
+   Q("e5u12-q01","e5u12-l1",1,"When we talk about learners’ errors, what is a **slip**?",1,[
      ["A rule that the learner has built wrongly and uses every time.","If a learner builds a rule wrongly and uses it every time, Corder calls it an error."],
      ["A mistake in the moment, in a form the learner knows.","Speed, tiredness or nerves can cause a slip, and the learner can usually fix it."],
      ["A pattern from the learner’s first language.","A pattern that comes from the first language is called transfer."],
@@ -702,7 +702,7 @@ ICA.addUnit({
      ["The learner knows the rule, but the form is not automatic yet.","The test shows that the learner knows the rule, but the form isn’t automatic yet in conversation. Patience and short reminders help."],
      ["The learner is overgeneralizing a rule to an exception.","Overgeneralizing means using a rule too widely. This learner leaves a form out."]]),
    Q("e5u12-q08","e5u12-l1",3,"Why is one wrong sentence not enough to name the cause of an error?",1,[
-     ["Because all errors have the same cause anyway.","Errors have different causes, and the lesson shows you how to tell them apart."],
+     ["Because all errors have the same cause anyway.","Errors have different causes, and one sentence is usually not enough to tell them apart."],
      ["Because one sentence can have several causes; look for a pattern.","Several causes can lead to the same wrong sentence. Look at other sentences, and ask the learner to fix this one."],
      ["Because one sentence cannot contain a real error.","One sentence can contain a real error, but a single example can’t tell you the cause."],
      ["Because only a trained teacher can decide the cause of an error.","You don’t have to be a trained teacher. You can make a working guess and then test it."]]),
@@ -763,17 +763,17 @@ ICA.addUnit({
      ["A short question about meaning, with a short answer that shows understanding.","The question is about meaning, and the short answer shows you whether the learner understood."],
      ["A question that asks the learner to explain the rule.","Explaining a rule is hard, and it tests a different skill from understanding."],
      ["A question about how the learner feels about the lesson.","A concept-checking question is about the meaning of the language, not about feelings."]]),
-   Q("e5u12-q20","e5u12-l3",1,"Which is NOT a property of a good CCQ?",3,[
+   Q("e5u12-q20","e5u12-l3",1,"Which is NOT a property of a good concept-checking question (CCQ)?",3,[
      ["It is short and easy to answer.","Good CCQs are short and easy to answer, so this is one of their properties."],
      ["The answer is yes, no or a few words.","Learners can answer a good CCQ with yes, no or a few words, so this is one of its properties."],
      ["It asks about the situation, not the form.","Good CCQs do ask about the situation, so this is one of their properties."],
      ["It uses grammar terms such as *present perfect*.","A good CCQ asks about the meaning and avoids grammar terms like this one."]]),
-   Q("e5u12-q21","e5u12-l3",2,"Which CCQ checks the meaning of *I’ve been to Nara*? (The speaker means that the experience is part of life up to now.)",0,[
+   Q("e5u12-q21","e5u12-l3",2,"Which concept-checking question (CCQ) checks the meaning of *I’ve been to Nara*? (The speaker means that the experience is part of life up to now.)",0,[
      ["“Am I in Nara now?”","The answer is no. It shows that the sentence is about an experience, not about where the speaker is now."],
      ["“Is *been* the past participle?”","The past participle is a matter of form, so this question doesn’t check the meaning."],
      ["“Do you understand *been to*?”","The learner may say *yes* just to be polite, so the answer tells you nothing."],
      ["“What is the difference between *been to* and *gone to*?”","Explaining the difference between two phrases is too hard for a quick check."]]),
-   Q("e5u12-q22","e5u12-l3",2,"Which of these is the weakest CCQ for *You should see a doctor*?",2,[
+   Q("e5u12-q22","e5u12-l3",2,"Which of these is the weakest concept-checking question (CCQ) for *You should see a doctor*?",2,[
      ["“Is it a rule?”","“Is it a rule?” is a good CCQ. It checks how strong *should* is."],
      ["“Is it a good idea?”","“Is it a good idea?” is a good CCQ, because it checks the meaning of *should*."],
      ["“Is *should* a modal verb?”","“Is *should* a modal verb?” asks about a grammar label, so a learner could answer it without understanding the sentence."],
@@ -793,7 +793,7 @@ ICA.addUnit({
      ["Say that the learner is not paying attention.","This reply blames the learner and doesn’t explain anything."],
      ["Move on to the next topic and come back later.","The wrong answer shows that the learner hasn’t understood yet, so don’t leave the topic now."],
      ["Give a contrast, such as *…but now I live in Sendai*, and ask again.","The learner needs a new example with a contrast: *I used to live in Nara, but now I live in Sendai.* Then ask again."]]),
-   Q("e5u12-q26","e5u12-l3",2,"Why ask two or three CCQs and not one?",1,[
+   Q("e5u12-q26","e5u12-l3",2,"Why ask two or three concept-checking questions (CCQs) and not one?",1,[
      ["Because the learner needs more practice saying yes and no in English.","You ask CCQs to check understanding, not to practice *yes* and *no*."],
      ["Because one answer can be right by luck; a pattern is more reliable.","A learner can get one answer right by luck. A pattern of right answers is more reliable."],
      ["Because asking only one question is impolite.","One question is perfectly polite, so this isn’t the reason."],
@@ -850,17 +850,17 @@ ICA.addUnit({
      ["From the Old English word that became *one*.","*A* and *an* come from the Old English word that became *one*. The *n* stayed before vowel sounds."],
      ["From French, after the Norman Conquest.","*A* and *an* don’t come from French. They come from Old English."]]),
    /* ---- Lesson 5: putting it together ---- */
-   Q("e5u12-q37","e5u12-l5",1,"Which step comes after you diagnose the cause in the explainer’s routine?",1,[
+   Q("e5u12-q37","e5u12-l5",1,"A tutor explains a learner’s error step by step. The tutor has just diagnosed the likely cause. Which step comes next?",1,[
      ["Listening to what the learner meant","You listen to the learner first, before you diagnose the cause."],
      ["Choosing the kind of answer","Once you know the cause, you choose the kind of answer: reason, history, usage or variety."],
-     ["Following up on what you did not know","Following up is the last step of the routine."],
+     ["Following up on what you did not know","Following up is the last step, after you explain and check."],
      ["Checking with concept-checking questions","You check with concept-checking questions after you explain."]]),
    Q("e5u12-q38","e5u12-l5",2,"Which unit’s main idea is “time is not tense”?",2,[
      ["Unit 2, the sounds of English","Unit 2 is about sounds, so it doesn’t deal with time and tense."],
      ["Unit 5, vocabulary in use","Unit 5 is about words and how to use them."],
      ["Unit 7, tense and aspect","Unit 7 explains that time and tense are two different things."],
      ["Unit 10, joining ideas","Unit 10 is about linking ideas."]]),
-   Q("e5u12-q39","e5u12-l5",3,"Aya says: “Why do I say *a university* but my teacher says *an umbrella*? I thought both started with a vowel.” Which reply uses the routine well?",1,[
+   Q("e5u12-q39","e5u12-l5",3,"Aya says: “Why do I say *a university* but my teacher says *an umbrella*? I thought both started with a vowel.” Which reply explains this well?",1,[
      ["“Memorize the list of exceptions to the vowel-letter rule, and you will always be fine.”","Aya would have to memorize a list, and she still wouldn’t know the pattern."],
      ["“The first sound decides: *university* starts with /j/, *umbrella* with a vowel.”","Aya gets a rule of thumb, examples and a contrast in one short reply. You could also tell her to say the word and listen."],
      ["“It is just usage, so there is no reason to learn.”","There is a reason for *a university* and *an umbrella*, so this reply isn’t honest."],
@@ -870,7 +870,7 @@ ICA.addUnit({
      ["A sound rule","*Center* and *centre* sound the same, so a sound rule can’t explain the difference."],
      ["A variety answer: US and UK spelling sets differ","*Center* is the American spelling and *centre* is the British one. Choose one set for each text."],
      ["An answer about learners’ errors in spelling words","Neither spelling is an error. Each one is correct in its own variety."]]),
-   Q("e5u12-q41","e5u12-l5",3,"A new tutor asks: “I want to give my learners a list of all the English article rules.” Which advice fits the unit?",0,[
+   Q("e5u12-q41","e5u12-l5",3,"A new tutor asks: “I want to give my learners a list of all the English article rules.” Which advice is best?",0,[
      ["Answer questions as they come: rule, example, contrast, then check.","The learners get a short explanation when they need it, and you check that they understood."],
      ["Give the full list on the first day, so that nothing is ever missing.","A long list overloads the learners and hides the most useful rules."],
      ["Do not explain articles at all, because they are only usage.","Many article choices follow patterns, and you can explain them."],
@@ -880,17 +880,17 @@ ICA.addUnit({
      ["It lets you avoid the question.","You aren’t avoiding the question, because you come back with an answer."],
      ["It means you do not need to learn more about the topic later.","You learn something yourself when you check."],
      ["It models using evidence, and it keeps your answer true.","The learner sees how to look for evidence, and you don’t say anything that might be wrong."]]),
-   Q("e5u12-q43","e5u12-l5",3,"Sione, a learner, often says: “I live in Nara since 2020.” Which reply fits the unit?",1,[
+   Q("e5u12-q43","e5u12-l5",3,"Sione, a learner, often says: “I live in Nara since 2020.” Which reply is best?",1,[
      ["Say it is a slip, so ignore it and keep talking.","Sione says this often, so it’s more likely to be a pattern than a slip."],
-     ["Guess the cause, give a rule of thumb (*I’ve lived…*), and check meaning.","Many languages use a present form here, so transfer is possible. A CCQ such as *Do I still live there?* checks that Sione understands the meaning."],
+     ["Guess the cause, give a rule of thumb (*I’ve lived…*), and check meaning.","Many languages use a present form here, so transfer is possible. A question such as *Do I still live there?* checks that Sione understands the meaning."],
      ["List every English verb form, with an example sentence for each one of them.","A list of every verb form is too long an answer to one question."],
      ["Tell him it is wrong, and move on to the next point.","Sione hears that the sentence is wrong, but he doesn’t get any help with it."]]),
-   Q("e5u12-q44","e5u12-l5",2,"A learner asks why her Indian English teacher says *I am having two brothers*. Which reply fits the course?",0,[
-     ["“It is normal in Indian English; US and UK English say *I have*.”","This reply names the variety and explains the difference. In standard US and UK English, *have* for possession does not take *-ing* (Lesson 4)."],
+   Q("e5u12-q44","e5u12-l5",2,"A learner asks why her Indian English teacher says *I am having two brothers*. Which reply is best?",0,[
+     ["“It is normal in Indian English; US and UK English say *I have*.”","This reply names the variety and explains the difference. In standard US and UK English, *have* for possession does not take *-ing*."],
      ["“Your teacher is wrong. *Have* can never take *-ing* in English.”","*Have* does take *-ing* for actions, as in *I’m having lunch*. The teacher’s sentence is also normal in Indian English."],
      ["“It is a marked use that adds a new or developing feeling.”","A new or developing feeling fits *I’m loving it*. *I am having two brothers* is the usual form in a variety of English."],
      ["“It is a slip, so the teacher will fix it next time.”","The teacher uses a regular pattern of a variety, so this isn’t a slip."]]),
-   Q("e5u12-q45","e5u12-l5",1,"Which attitude to learners’ errors fits this unit?",2,[
+   Q("e5u12-q45","e5u12-l5",1,"Which attitude to learners’ errors is best?",2,[
      ["Errors show carelessness, so the learner should slow down.","Many errors have nothing to do with carelessness. They show a rule that the learner has found."],
      ["Errors should be corrected at once, all of them together.","If you correct every error at once, you overload the learner."],
      ["Errors are evidence of learning, and the cause decides the help.","Errors show you what a learner is working out. When you know the cause, you know what help to give."],

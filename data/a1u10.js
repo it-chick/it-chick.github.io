@@ -127,7 +127,7 @@ ICA.addUnit({
       {t:"Not necessarily: the feeling fits the facts", ok:true, why:"Viewers can still judge the message for themselves. The *Stanford Encyclopedia* gives graphic smoking warnings as an example that is not obviously manipulative."},
       {t:"No: anything shown on video is persuasion", why:"Videos can manipulate people too, for example with false facts."},
       {t:"Yes, because it is about safety", why:"The topic doesn’t tell you. Ask whether the message is true, whether it puts pressure on people, and whether the feeling fits."}]},
-    {id:"a1u10-l1-x4", after:6, type:"spot", q:"Tap the parts of this car seller’s pitch that cross the line into manipulation.", ask:"crosses the line", parts:[
+    {id:"a1u10-l1-x4", after:6, type:"spot", q:"Tap the parts of this car seller’s pitch that cross the line into manipulation. (In fact, no other buyers are coming.)", ask:"crosses the line", parts:[
       {t:"“It’s a 2018 model with 60,000 miles.", flag:false, why:"You can check the year and the mileage yourself."},
       " ",{t:"Here are the service records.", flag:false, why:"Service records are evidence, and you can read them before you decide."},
       " ",{t:"Three other buyers are coming this afternoon,", flag:true, why:"The seller invented these buyers to rush you. Nobody else is coming."},
@@ -151,8 +151,8 @@ ICA.addUnit({
     {id:"a1u10-l1-x8", after:12, type:"mcq", q:"A charity shows a real photo of a flooded village and says that $20 buys clean water for one family for a month. You can give or not. Is this manipulation?", options:[
       {t:"Yes, because the photo makes people sad", why:"A flooded village is sad, so the feeling fits the true facts. Sadness alone doesn’t make a message manipulative."},
       {t:"Yes, because it asks for money", why:"A charity can ask for money honestly, so the request alone isn’t manipulation."},
-      {t:"No: it passes the four questions", ok:true, why:"The photo and the number are true, the sad feeling fits the facts, and you’re free to say no."},
-      {t:"It can’t be judged without first knowing the charity’s name and its yearly report", why:"You can use the four questions to judge the message itself, even if you don’t know the charity."}]}
+      {t:"No: it’s true, and you’re free to say no", ok:true, why:"The photo and the number are true, the sad feeling fits the facts, and you’re free to say no."},
+      {t:"It can’t be judged without first knowing the charity’s name and its yearly report", why:"You can judge the message itself: is it true, does the feeling fit, and are you free to say no? You don’t need the charity’s name for that."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.",
     tasks:[
@@ -570,7 +570,7 @@ ICA.addUnit({
       {t:"Give the most emotional story she has about the cinema and the families who have loved it", why:"A story may help later in the talk, but her listeners need the definition first."},
       {t:"List every building in town", why:"A list of buildings doesn’t make her claim any clearer."},
       {t:"Ask for money to repair it", why:"Asking for money is a policy claim, so it belongs in a different talk."}]},
-    {id:"a1u10-l4-x4", after:2, type:"mcq", q:"Which reason passes the because test for “Our team should move the weekly meeting to Tuesday”?", options:[
+    {id:"a1u10-l4-x4", after:2, type:"mcq", q:"Which reason after “because” really supports “Our team should move the weekly meeting to Tuesday”?", options:[
       {t:"“…because a Tuesday meeting is what we need.”", why:"The “reason” only repeats the claim in other words."},
       {t:"“…because on Mondays half of us are still on weekend emails.”", ok:true, why:"The team gets a real reason, and they can check whether it’s true."},
       {t:"“…because I prefer Tuesdays, personally, and I always have.”", why:"The speaker has a reason to like Tuesdays, but the team doesn’t."},
@@ -580,7 +580,7 @@ ICA.addUnit({
       {t:"Quote both, to show he did a lot of research", why:"The anonymous blog doesn’t add anything, and it may make listeners trust him less."},
       {t:"Quote the statistics office, and say so", ok:true, why:"Doubtful listeners are more likely to trust the statistics office, so Dmitri should use that source and name it."},
       {t:"Leave the number out, because numbers bore people", why:"A number from a credible source can be strong evidence."}]},
-    {id:"a1u10-l4-x6", after:7, type:"mcq", q:"In Petty, Cacioppo and Goldman’s study, what persuaded students when the exam rule would start in ten years?", options:[
+    {id:"a1u10-l4-x6", after:7, type:"mcq", q:"Students heard a message for a new exam rule (Petty, Cacioppo and Goldman). If the rule would start only in ten years, what mainly persuaded them?", options:[
       {t:"Mainly the strength of the arguments in the message", why:"The arguments mattered most to the other group, whose exam rule would start next year."},
       {t:"Mainly whether the source seemed expert", ok:true, why:"The rule didn’t affect these students personally, so a quick cue, the expert source, mattered more to them."},
       {t:"Nothing: no one changed their view", why:"Some students in this group did change their attitudes, so something in the message persuaded them."},
@@ -592,7 +592,7 @@ ICA.addUnit({
       {t:"The speaker’s confident voice", b:1, why:"A speaker can sound confident and still be wrong."},
       {t:"“Nine out of ten people agree” with no source", b:1, why:"The line tells you that the idea is popular, but without a source you can’t check it."},
       {t:"Results of a trial, including what didn’t work", b:0, why:"A careful listener can weigh the results, including the ones that weren’t good."}]},
-    {id:"a1u10-l4-x8", after:12, type:"spot", q:"Tap the parts of this pitch that give no real evidence.", ask:"no real evidence", parts:[
+    {id:"a1u10-l4-x8", after:12, type:"spot", q:"Tap the parts of this pitch that sound like support but give no real evidence.", ask:"no real evidence", parts:[
       {t:"“Our café should stay open until 9 p.m.", flag:false, why:"The speaker makes the claim in this sentence. The evidence should come after it."},
       " ",{t:"Studies show that people love evening cafés.", flag:true, why:"Which studies does the speaker mean? There’s no source, and “love” is vague."},
       " ",{t:"Last month we counted about 25 people a night knocking on the door after 6.", flag:false, why:"The café counted these people itself last month, so the number is specific and local."},
@@ -848,7 +848,7 @@ ICA.addUnit({
       {t:"“Last winter, a nurse I know worked three double shifts in a week.”", b:0, why:"You hear a story about one nurse."},
       {t:"“The hospital has 40 fewer nurses than five years ago.”", b:1, why:"The hospital counted its nurses at two points in time and compared the numbers."},
       {t:"“A boy fell asleep in the waiting room in his school uniform.”", b:0, why:"You can picture one boy in one waiting room, so it’s part of a story."}]},
-    {id:"a1u10-l6-x2", after:1, type:"mcq", q:"In Small, Loewenstein and Slovic’s study, what happened when Rokia’s story came together with the statistics?", options:[
+    {id:"a1u10-l6-x2", after:1, type:"mcq", q:"In a study by Small, Loewenstein and Slovic, people could give money after reading about Rokia, a girl in need. What happened when statistics were added to her story?", options:[
       {t:"Gifts were the highest of all", why:"People gave the most when they read the story alone."},
       {t:"Gifts were lower than for the story alone", ok:true, why:"People gave $1.43 on average with the story and the statistics, compared with $2.38 for the story alone."},
       {t:"Gifts were exactly the same as for the story alone", why:"The average gifts were clearly different."},
@@ -863,7 +863,7 @@ ICA.addUnit({
       {t:"“He’s one of about 60 residents on the waiting list for a bike space.”", why:"Next, a number shows that many other residents have the same problem as Kofi."},
       {t:"“That’s one person on almost every floor of our building.”", why:"Then the speaker explains what the number means for the people in this building."},
       {t:"“So I’m asking the board to turn the old storage room into bike parking.”", why:"The speaker makes the request at the end, when listeners know the reasons for it."}]},
-    {id:"a1u10-l6-x5", after:4, type:"mcq", q:"Why does Bongani’s second version work better than his first?", options:[
+    {id:"a1u10-l6-x5", after:4, type:"mcq", q:"Bongani asks for paid time so that staff can read with children. His first try is a list of figures. His second tells about one boy, Sam, adds one number and asks for the time. Why does the second work better?", options:[
       {t:"It has more statistics than the first version", why:"Bongani uses fewer statistics in the second version."},
       {t:"A true story makes people care, and one number shows it is typical", ok:true, why:"Bongani tells a story, adds one number, and then says what it means for his listeners."},
       {t:"It is longer", why:"The second version doesn’t work better because of its length."},
@@ -1167,7 +1167,7 @@ ICA.addUnit({
       {t:"It attacks a straw man, not the real objection", ok:true, why:"The speaker ignores the worry about parking and insults the people who have it. Listeners will notice."},
       {t:"It is too long", why:"The sentence is short, and its length isn’t the problem."},
       {t:"It uses too much evidence about cyclists and parking", why:"The speaker gives no evidence at all."}]},
-    {id:"a1u10-l8-x8", after:9, type:"spot", q:"Tap the parts of this answer to an objection that follow the four steps well.", ask:"good steps", parts:[
+    {id:"a1u10-l8-x8", after:9, type:"spot", q:"Tap the parts of this answer to an objection that do a good job.", ask:"good steps", parts:[
       {t:"“Some of you worry the new cleaning schedule isn’t fair to part-time staff.", flag:true, why:"The speaker names the worry fairly, without judging it."},
       " ",{t:"That’s a reasonable worry: part-timers are here fewer hours.", flag:true, why:"The speaker admits that part-timers really are there fewer hours."},
       " ",{t:"Honestly, though, people always complain about change.", flag:false, why:"The speaker brushes people’s concerns aside here and doesn’t answer anything."},
@@ -1289,7 +1289,7 @@ ICA.addUnit({
       {t:"Pass the printed letter and a pen around the room during the meeting", ok:true, why:"Everyone can sign in a few seconds without leaving the room."},
       {t:"Ask them to write their own letters at home", why:"Writing a letter is a big task, and most people will put it off."},
       {t:"Ask them to email her first, and she will send them the letter to sign some time later", why:"Her colleagues would have to email her and then wait, which adds two steps before they can sign."}]},
-    {id:"a1u10-l9-x4", after:3, type:"mcq", q:"In Milkman and colleagues’ flu study, which letter worked best?", options:[
+    {id:"a1u10-l9-x4", after:3, type:"mcq", q:"In a study, Milkman and colleagues sent workers letters about free flu shots. Which letter worked best?", options:[
       {t:"A reminder only", why:"This letter was used for comparison. In that group, 33.1% got the shot."},
       {t:"A reminder that asked for a planned date", why:"This letter increased the rate a little, but the increase was too small to be sure of."},
       {t:"A reminder that asked for a date and a time", ok:true, why:"With this letter, the rate was about 4.2 percentage points higher than with the reminder only."},
@@ -1427,7 +1427,7 @@ ICA.addUnit({
       ["“Last day of the sale!”","Scarcity","The seller tells you that time is running out."],
       ["“You signed our petition last month. Would you volunteer for an hour?”","Commitment and consistency","The new request fits something you already did: you signed the petition."],
       ["“As fellow nurses, we stand together.”","Unity","The speaker talks to the listeners as members of the same group: nurses."]]},
-    {id:"a1u10-l10-x3", after:3, type:"mcq", q:"In the hotel towel study, which card led to the most towel reuse?", options:[
+    {id:"a1u10-l10-x3", after:3, type:"mcq", q:"A study tested cards that asked hotel guests to reuse their towels. Which card led to the most reuse?", options:[
       {t:"The standard card about helping the environment", why:"About 37% of guests reused their towels with this card, the lowest of the three."},
       {t:"The card about most guests at the hotel", why:"This card did better than the standard one, but another card did better still."},
       {t:"The card about guests who had stayed in the same room", ok:true, why:"About half of these guests reused their towels. They heard what people in the same situation did, which is social proof."},
@@ -1447,7 +1447,7 @@ ICA.addUnit({
       {t:"Late at night, tired, with a countdown clock on the screen", ok:true, why:"Sione is tired and rushed, so careful thinking is hard. That pushes people to the peripheral route."},
       {t:"When he has a whole week to decide and can ask friends for advice", why:"With time and advice, Sione can think carefully."},
       {t:"When the topic matters a lot to him", why:"When people care a lot about a topic, they tend to use the central route."}]},
-    {id:"a1u10-l10-x7", after:9, type:"mcq", q:"Which line uses social proof honestly in Comfort’s talk to her team?", options:[
+    {id:"a1u10-l10-x7", after:9, type:"mcq", q:"Comfort wants her team to try new software. Which line uses social proof honestly?", options:[
       {t:"“Everyone in the industry uses this software.”", why:"“Everyone in the industry” is vague, and the claim probably isn’t true."},
       {t:"“Both teams on our floor switched in spring; both say reports take half the time.”", ok:true, why:"The line is true and specific, and it’s about people in a similar situation to her team."},
       {t:"“Thousands of happy users can’t be wrong.”", why:"Nobody has checked the number, and the rest of the line is only a slogan."},
@@ -1574,7 +1574,7 @@ ICA.addUnit({
       {t:"After a small yes, people see themselves as supporters and want to stay consistent", ok:true, why:"The technique uses commitment and consistency, which you met in lesson 10."},
       {t:"The second request is always cheaper", why:"With this technique, the second request is bigger than the first."},
       {t:"People feel sorry for the person asking, especially if it is the same person both times", why:"In Freedman and Fraser’s study, a different person made the second request."}]},
-    {id:"a1u10-l11-x2", after:2, type:"mcq", q:"In Tversky and Kahneman’s wheel-of-fortune experiment, what did the number on the wheel change?", options:[
+    {id:"a1u10-l11-x2", after:2, type:"mcq", q:"In Tversky and Kahneman’s experiment, people saw a random number on a wheel of fortune and then estimated a percentage. What did the number change?", options:[
       {t:"Nothing, because people knew it was random", why:"The number did change people’s estimates, even though it was random."},
       {t:"Their estimates: higher numbers led to higher guesses", ok:true, why:"People guessed about 25% after they saw a 10, and about 45% after they saw a 65."},
       {t:"Only the estimates of people who were bad at math", why:"The study didn’t find a difference like this."},
@@ -1743,12 +1743,12 @@ ICA.addUnit({
       {t:"“Forty plots, $8,000 to set up, water paid by plot fees.”", why:"In the satisfaction step, the speaker explains the plan."},
       {t:"“Picture children from the school planting beans.”", why:"In the visualization step, listeners picture how the garden could look."},
       {t:"“Sign the letter at the library desk by the 18th.”", why:"In the action step, listeners hear what to do, where, and by when."}]},
-    {id:"a1u10-l12-x6", after:12, type:"mcq", q:"Reviewing his take, Yusuf hears himself say, “Everyone in town wants this garden.” His card says 45 people are on a waiting list. What should he change?", options:[
+    {id:"a1u10-l12-x6", after:12, type:"mcq", q:"Yusuf listens to a recording of his talk and hears, “Everyone in town wants this garden.” In fact, 45 people are on a waiting list. What should he change?", options:[
       {t:"Nothing, because it makes the talk stronger", why:"The sentence isn’t true, and a doubtful listener will notice."},
       {t:"Say “45 people are on the waiting list at Riverside” instead", ok:true, why:"The real number is honest, and 45 people waiting is still a strong point."},
       {t:"Say “Thousands of people want this garden” to be even more persuasive", why:"Yusuf would be making up a number, and that’s trickery."},
       {t:"Remove all numbers", why:"The real number is good evidence, so Yusuf should keep it."}]},
-    {id:"a1u10-l12-x7", after:14, type:"mcq", q:"What is the fairest way to compare your starting and final recordings?", options:[
+    {id:"a1u10-l12-x7", after:14, type:"mcq", q:"You record the same talk before and after practice. What is the fairest way to compare the two recordings?", options:[
       {t:"Check whether the second one is perfect", why:"The second recording only has to show progress. It doesn’t have to be perfect."},
       {t:"Use the same rubric for both, and note what changed", ok:true, why:"You did the same task twice, so the same rubric gives you a fair comparison."},
       {t:"Compare only which take sounded more confident", why:"Confidence is only one cue, so you’d miss everything else that changed."},
@@ -2056,11 +2056,11 @@ ICA.addUnit({
      {t:"Pressure: guilt instead of a reason", ok:true, why:"The manager makes Hana feel that she’s a bad colleague if she says no."},
      {t:"Honest persuasion", why:"The manager doesn’t give Hana any reason that she could weigh."},
      {t:"Coercion: a threat of force or punishment", why:"The manager doesn’t threaten Hana with force or punishment."}]},
-   {id:"a1u10-q05", lesson:"a1u10-l1", level:2, q:"Which question from lesson 1 checks for hidden methods?", options:[
+   {id:"a1u10-q05", lesson:"a1u10-l1", level:2, q:"Before you try to persuade someone, which question helps you check that you aren’t using hidden methods?", options:[
      {t:"“Is it true, and is it the whole picture, with nothing important left out?”", why:"With this question, you check whether you’re being honest."},
      {t:"“Would it still work if they knew exactly what I am doing and why?”", ok:true, why:"A trick stops working when people can see it, so this question helps you find hidden methods."},
      {t:"“Can they say no without a cost I created?”", why:"With this question, you check whether you’re putting pressure on people."},
-     {t:"“Is the talk short enough?”", why:"The four questions in lesson 1 don’t ask about length."}]},
+     {t:"“Is the talk short enough?”", why:"Length isn’t the point. A long message can hide its methods, and so can a short one."}]},
    {id:"a1u10-q06", lesson:"a1u10-l1", level:3, q:"Ngozi gets a message: “Your parcel is held. Pay $2 in the next hour, and don’t share this link.” Which warning signs does it show?", options:[
      {t:"None: small amounts are always safe", why:"Scammers can use a small payment to collect your card details."},
      {t:"Hurry and secrecy", ok:true, why:"“In the next hour” rushes her, and “don’t share this link” keeps her from asking others for help."},
@@ -2098,16 +2098,16 @@ ICA.addUnit({
      {t:"Leave out the money argument", why:"Saving money may still be a good reason, but it needs support."},
      {t:"Tell the comfort group they are wrong to care about comfort when the budget is so tight", why:"The speaker would brush aside what these listeners care about instead of answering them."}]},
    /* ---- Lesson 3 ---- */
-   {id:"a1u10-q13", lesson:"a1u10-l3", level:1, q:"On the persuasion scale, what does 0 mean?", options:[
+   {id:"a1u10-q13", lesson:"a1u10-l3", level:1, q:"You place your listeners on a scale from −3 to +3 to show what they think of your idea. What does 0 mean?", options:[
      {t:"Strongly against", why:"People who are strongly against the idea are at −3, the far end of the scale."},
      {t:"No opinion yet", ok:true, why:"Zero is the middle of the scale, between for and against."},
      {t:"Agrees and acts on it", why:"People who agree and act on it are at +3, the other end of the scale."},
      {t:"The speaker has failed", why:"The scale describes what a listener thinks, not how well the speaker did."}]},
-   {id:"a1u10-q14", lesson:"a1u10-l3", level:2, q:"Why does *Exploring Public Speaking* call moving an audience from −3 to +3 in one talk “just about impossible”?", options:[
+   {id:"a1u10-q14", lesson:"a1u10-l3", level:2, q:"Why does *Exploring Public Speaking* call it “just about impossible” to take listeners from strongly against to strongly for in one talk?", options:[
      {t:"Because talks are too short to include any evidence, examples or stories at all", why:"Even a short talk can include evidence."},
      {t:"Because people change their views step by step, and big jumps are resisted", ok:true, why:"People usually move one step at a time, so any move toward your side is a win."},
      {t:"Because audiences never change their minds", why:"Audiences do change their minds, but gradually."},
-     {t:"Because −3 listeners never come to talks", why:"These listeners may come to a talk, but they may not listen fairly."}]},
+     {t:"Because listeners who are strongly against never come to talks", why:"These listeners may come to a talk, but they may not listen fairly."}]},
    {id:"a1u10-q15", lesson:"a1u10-l3", level:2, q:"Which audience needs a “reinforce” goal?", options:[
      {t:"Neighbors who have never heard about the plan", why:"These neighbors don’t have an opinion yet, so they need a different goal."},
      {t:"Members who agree but haven’t done anything yet", ok:true, why:"The members already agree, so your goal is to get them to act."},
@@ -2149,16 +2149,16 @@ ICA.addUnit({
      {t:"Motivation and ability", ok:true, why:"The model asks whether listeners care about the topic and whether they’re able to follow the arguments."},
      {t:"The length and title of the talk", why:"The model doesn’t name length or title as factors."},
      {t:"The room and the time of day, along with the number of slides used", why:"These things can affect whether listeners are able to follow, but they aren’t the two factors that the model names."}]},
-   {id:"a1u10-q23", lesson:"a1u10-l4", level:3, q:"Fatima’s listeners are tired at the end of a long meeting, and her topic doesn’t affect them much. What does the model predict?", options:[
+   {id:"a1u10-q23", lesson:"a1u10-l4", level:3, q:"Fatima’s listeners are tired at the end of a long meeting, and her topic doesn’t affect them much. What does the elaboration likelihood model predict?", options:[
      {t:"They will weigh each of her arguments carefully and check every source she gives", why:"Listeners are less likely to do this when they’re tired and the topic doesn’t affect them much."},
      {t:"They will be swayed more by cues, such as her confidence or a famous name", ok:true, why:"Her listeners have little motivation and little energy to follow, so they’re likely to take the peripheral route."},
      {t:"They will not be affected by anything she says or does", why:"Even tired listeners can be affected by cues."},
      {t:"They will remember every number she gives", why:"Tired listeners probably won’t remember every number."}]},
-   {id:"a1u10-q24", lesson:"a1u10-l4", level:2, q:"Which reason fails the because test for “The café should offer smaller portions”?", options:[
-     {t:"“…because a third of our food is thrown away.”", why:"Wasted food is a real reason, so this sentence passes the test."},
+   {id:"a1u10-q24", lesson:"a1u10-l4", level:2, q:"Which reason after “because” doesn’t really support “The café should offer smaller portions”?", options:[
+     {t:"“…because a third of our food is thrown away.”", why:"Wasted food is a real reason to serve smaller portions."},
      {t:"“…because smaller portions are what we should offer.”", ok:true, why:"The “reason” only repeats the claim in other words."},
-     {t:"“…because many of our customers ask us for a half plate.”", why:"Customers’ wishes are a real reason, so this sentence passes the test."},
-     {t:"“…because it would lower our food costs.”", why:"Lower costs are a real reason, so this sentence passes the test."}]},
+     {t:"“…because many of our customers ask us for a half plate.”", why:"Customers’ wishes are a real reason to serve smaller portions."},
+     {t:"“…because it would lower our food costs.”", why:"Lower costs are a real reason to serve smaller portions."}]},
    /* ---- Lesson 5 ---- */
    {id:"a1u10-q25", lesson:"a1u10-l5", level:1, q:"Nadia’s short talk to her team: “Did you know we lost thirty hours to the printer last month? It jams about ten times a week. A new one costs $300 and would pay for itself within a year. Can we order it by Friday?” Which step of the motivated sequence is missing?", options:[
      {t:"Attention", why:"Nadia gets attention with her question about the thirty lost hours."},
@@ -2304,7 +2304,7 @@ ICA.addUnit({
      {t:"Make one specific ask, with a time, and a smaller option", ok:true, why:"It’s much easier to act on one clear request than on five."},
      {t:"Say the same five requests again, faster, at the next meeting", why:"The members would still have five requests, and they’d hear them faster."},
      {t:"Stop asking", why:"The members may still act if Ana asks in a better way."}]},
-   {id:"a1u10-q53", lesson:"a1u10-l9", level:2, q:"Which ending respects listeners’ freedom?", options:[
+   {id:"a1u10-q53", lesson:"a1u10-l9", level:2, q:"Which ending of a talk respects listeners’ freedom?", options:[
      {t:"“I’ll call each of you tomorrow evening to find out why you didn’t sign.”", why:"The speaker would keep putting pressure on people after the talk."},
      {t:"“The form is by the door. If it’s not for you, thanks for listening.”", ok:true, why:"People can easily say yes, and they can say no just as easily."},
      {t:"“Everyone in this room has to sign before leaving.”", why:"If people can’t leave without signing, the pressure is close to coercion."},
@@ -2340,7 +2340,7 @@ ICA.addUnit({
      {t:"“The city’s engineer inspected the bridge in March.”", ok:true, why:"The city’s engineer is a real expert on bridges, and listeners can check who inspected it and when."},
      {t:"“Experts agree.”", why:"The speaker doesn’t say which experts agree."},
      {t:"“I’ve read a lot about bridges online, so I know what I’m talking about.”", why:"Reading a lot online doesn’t make someone an expert source."}]},
-   {id:"a1u10-q60", lesson:"a1u10-l10", level:3, q:"Oluwaseun likes a friendly salesperson and feels bad saying no. What does the lesson suggest?", options:[
+   {id:"a1u10-q60", lesson:"a1u10-l10", level:3, q:"Oluwaseun likes a friendly salesperson and feels bad saying no. What is the best thing to do?", options:[
      {t:"Buy something small, to be polite", why:"You can like a person and still not want what they sell."},
      {t:"Ask, “Would I say yes to this offer from someone I didn’t like?”", ok:true, why:"The question helps her judge the offer without thinking about the person."},
      {t:"Be a little rude, so that the salesperson stops being so friendly to her", why:"She doesn’t need to be rude, because a polite no works."},
@@ -2387,12 +2387,12 @@ ICA.addUnit({
      {t:"Numbers, loaded words and pressure can slip in without your noticing", ok:true, why:"When you listen again, you catch things that you didn’t notice while you were speaking."},
      {t:"Because the first review is always wrong", why:"The first review isn’t wrong. The second one looks for different things."},
      {t:"To memorize it word for word before giving it again to a real audience", why:"You don’t need to know the talk by heart, so that isn’t the reason."}]},
-   {id:"a1u10-q69", lesson:"a1u10-l12", level:2, q:"Which line belongs on a planning card under “Listeners”?", options:[
+   {id:"a1u10-q69", lesson:"a1u10-l12", level:2, q:"You’re planning a persuasive talk. Which note belongs under “Listeners”?", options:[
      {t:"“Mostly unsure (0); main worry: cost.”", ok:true, why:"The line says what the listeners think and what worries them."},
-     {t:"“Plot 17 at Riverside.”", why:"The plot tells you something about the speaker, not about the listeners."},
+     {t:"“Plot 17 at Riverside.”", why:"This note is about a plot in a garden. It tells you something about the speaker, not about the listeners."},
      {t:"“Sign the letter by the 18th.”", why:"The line says what people should do, so it belongs under the action."},
-     {t:"“Not an empty lot. A shared garden.”", why:"The line is a contrast, so it belongs with the devices."}]},
-   {id:"a1u10-q70", lesson:"a1u10-l12", level:3, q:"Kwame’s topic is a national political debate, and he has five minutes. What does the lesson suggest?", options:[
+     {t:"“Not an empty lot. A shared garden.”", why:"The line is a contrast, so it belongs with the phrases that you want to use in the talk."}]},
+   {id:"a1u10-q70", lesson:"a1u10-l12", level:3, q:"Kwame’s topic is a national political debate, and he has five minutes. What is his best plan?", options:[
      {t:"Cover every argument on his side as quickly as possible", why:"There’s too much for five minutes, and Kwame would show only one side."},
      {t:"Pick a specific, local proposition and state the other side fairly", ok:true, why:"In a short talk, a small and fair proposition works best."},
      {t:"Use loaded words, because they save time and make the point stronger", why:"Loaded words put pressure on listeners instead of giving them reasons."},
@@ -2402,7 +2402,7 @@ ICA.addUnit({
      {t:"Because there was no time to write a new task for the last lesson", why:"The course repeats the task on purpose."},
      {t:"So you can memorize it", why:"You don’t need to memorize the talk."},
      {t:"Because the first one was wrong", why:"The first recording wasn’t a mistake. It shows where you started."}]},
-   {id:"a1u10-q72", lesson:"a1u10-l12", level:3, q:"In the model garden talk, the speaker ends, “If you’re not convinced yet, that’s fine. Come and visit Riverside.” Why?", options:[
+   {id:"a1u10-q72", lesson:"a1u10-l12", level:3, q:"A talk asking for a new community garden ends, “If you’re not convinced yet, that’s fine. Come and visit the Riverside garden.” Why end like this?", options:[
      {t:"To make the talk longer", why:"The speaker doesn’t say this to fill time."},
      {t:"It makes “no” easy and offers doubters a small next step", ok:true, why:"The speaker respects the listeners’ free choice and gives people who are still unsure something small to do."},
      {t:"Because the speaker has given up on persuading the doubters in the room", why:"The speaker hasn’t given up. The visit is a second option that was planned for people with doubts."},

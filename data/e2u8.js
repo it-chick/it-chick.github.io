@@ -94,7 +94,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u8-l1-x1", after:1, type:"mcq", q:"Bauxite was in the ground long before 1886. Why do geographers say it **became** a resource after that year?", options:[
-      {t:"A new process made it cheap to turn bauxite into aluminum", ok:true, why:"The rock didn’t change, but a new technology gave people a use for it. Zimmermann meant this when he said that resources “become”."},
+      {t:"A new process made it cheap to turn bauxite into aluminum", ok:true, why:"The rock didn’t change, but a new technology gave people a use for it. The economist Erich Zimmermann meant this when he said that resources “become”."},
       {t:"Bauxite formed in the ground around 1886", why:"Bauxite takes a very long time to form, so it was there long before 1886. What changed was how people could use it."},
       {t:"Governments declared it a resource by law", why:"Laws can control resources, but they can’t make a material useful. Technology and demand can."},
       {t:"Bauxite was discovered for the first time in 1886, so nobody knew of it before", why:"People knew about bauxite earlier. In 1886, they found a cheap way to make aluminum from it."}
@@ -113,11 +113,11 @@ ICA.addUnit({
       {v:13.33, tol:0.1, why:"You divided by 180 (130 + 50). Rain puts water back, so subtract the refill from the pumping."}
     ], hint2:"First find pumping minus refill. Then divide the store by that number."},
     {id:"e2u8-l1-x4", after:4, type:"number", q:"USGS estimates world cobalt reserves at 12,000,000 tonnes and world mine production in 2025 at 310,000 tonnes. What is the world reserves-to-production ratio, to the nearest whole year?", answer:39, tol:0.5, unit:"years", why:"12,000,000 ÷ 310,000 ≈ 38.7, so the ratio is about **39 years**. It only describes today’s numbers and isn’t a countdown.", wrongs:[
-      {v:26, tol:0.5, why:"26 is the ratio for the DRC from the example. This question uses the world totals."},
+      {v:26, tol:0.5, why:"26 is the ratio for the Democratic Republic of the Congo alone. This question uses the world totals."},
       {v:0.03, tol:0.01, why:"You divided production by reserves. The ratio is reserves ÷ production."},
       {v:3.87, tol:0.1, why:"Check the zeros, because 12,000,000 ÷ 310,000 is about 38.7, not 3.87."}
     ], hint2:"Divide reserves by one year’s production."},
-    {id:"e2u8-l1-x5", after:5, type:"match", q:"Match each question a geographer asks to what it means in Nauru’s case.", pairs:[
+    {id:"e2u8-l1-x5", after:5, type:"match", q:"Match each question a geographer asks about Nauru’s phosphate to its answer.", pairs:[
       ["Where is the resource?","Phosphate rock on a small Pacific island","Geographers start by asking about the location. Here, it’s a small island in the Pacific."],
       ["Who controlled it?","The British Phosphate Commissioners, from 1920","The Commissioners decided how much phosphate was mined and where it went."],
       ["Who benefited?","Farms in Australia and New Zealand that got cheap fertilizer","Most of the phosphate was shipped to Australia and New Zealand, so farms there gained from it."],
@@ -477,7 +477,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u8-l4-x1", after:1, type:"mcq", q:"Rain falls on a hillside. Which river basin is it part of?", options:[
+    {id:"e2u8-l4-x1", after:1, type:"mcq", q:"Rain falls on a hillside. Which river basin is that hillside part of?", options:[
       {t:"The basin of the river that the hillside drains into", ok:true, why:"A basin is all the land that drains into one river."},
       {t:"The basin of the country it is in", why:"A basin follows the shape of the land and can cross borders."},
       {t:"The basin of the nearest ocean", why:"Every river ends in a sea or a lake, but geographers name a basin after its river."},
@@ -631,7 +631,7 @@ ICA.addUnit({
       {v:2200, tol:0, why:"You took the price (10 × 300) and subtracted only transport. Subtract the production cost first."},
       {v:1920, tol:0, why:"You subtracted the transport cost for one tonne (10 × 8 = 80). The field yields 10 tonnes, so multiply by 10 too."}
     ], hint2:"First yield × (price − cost). Then subtract yield × transport rate × distance."},
-    {id:"e2u8-l5-x4", after:3, type:"mcq", q:"In von Thünen’s model, why is forest in the second ring, closer to town than grain?", options:[
+    {id:"e2u8-l5-x4", after:3, type:"mcq", q:"In von Thünen’s model of land use around a town, why is forest in the second ring, closer to town than grain?", options:[
       {t:"Wood was heavy and needed every day, so it was costly to carry far", ok:true, why:"Wood cost a lot to transport for what it was worth, so firewood and timber came from close to town."},
       {t:"Trees grow better near towns because the soil there is richer and darker", why:"The model assumes the same soil everywhere. Transport cost is the reason."},
       {t:"The law required forests near towns", why:"The model doesn’t include any laws. It’s based on transport cost alone."},
@@ -746,13 +746,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u8-l6-x1", after:1, type:"mcq", q:"Why did short-stemmed wheat and rice matter so much?", options:[
+    {id:"e2u8-l6-x1", after:1, type:"mcq", q:"Why did the new short-stemmed wheat and rice of the Green Revolution matter so much?", options:[
       {t:"They could take more fertilizer without falling over", ok:true, why:"Tall plants bent over when their grain got heavy. Short, strong stems could hold it up."},
-      {t:"They needed no water at all, so farmers could plant them in deserts and dry hills", why:"HYVs usually needed reliable water, so irrigation was part of the package."},
+      {t:"They needed no water at all, so farmers could plant them in deserts and dry hills", why:"These high-yielding plants usually needed reliable water, so irrigation came together with the new seeds."},
       {t:"They were cheaper to harvest by hand", why:"These plants mattered because of how they used fertilizer, not because of the cost of the harvest."},
       {t:"They could grow in winter only", why:"The season wasn’t the reason. These plants mattered because their stems were strong."}
     ]},
-    {id:"e2u8-l6-x2", after:2, type:"number", q:"Suppose a district grew 1.5 times as much land under rice, and its rice production rose to 3.6 times the starting amount. By how many times did the yield per hectare rise?", answer:2.4, tol:0.01, unit:"times", why:"Yield is production ÷ area, so it rose 3.6 ÷ 1.5 = **2.4 times**.", wrongs:[
+    {id:"e2u8-l6-x2", after:2, type:"number", q:"Suppose a district’s rice land grew to 1.5 times its starting area, and its rice production rose to 3.6 times the starting amount. By how many times did the yield per hectare rise?", answer:2.4, tol:0.01, unit:"times", why:"Yield is production ÷ area, so it rose 3.6 ÷ 1.5 = **2.4 times**.", wrongs:[
       {v:2.1, tol:0.01, why:"You subtracted (3.6 − 1.5). Production is area × yield, so divide."},
       {v:5.4, tol:0.01, why:"You multiplied (3.6 × 1.5). Divide production by area to find the yield."},
       {v:0.42, tol:0.01, why:"You divided the area by the production, which is the wrong way around."}
@@ -771,8 +771,8 @@ ICA.addUnit({
       {t:"A ban on fertilizer imports", why:"The lesson doesn’t mention a ban like this, and farmers used more fertilizer, not less."},
       {t:"A water treaty with a neighboring country that gave the state extra water every year", why:"The problem was the groundwater that farmers pumped inside the state."}
     ]},
-    {id:"e2u8-l6-x5", after:4, type:"match", q:"Match each reason to why the first Green Revolution did less in much of sub-Saharan Africa.", pairs:[
-      ["Rain-fed farming","Little irrigation, so the water part of the package was missing","HYVs needed reliable water, and rain alone often couldn’t give them that."],
+    {id:"e2u8-l6-x5", after:4, type:"match", q:"The first Green Revolution brought a package of new seeds, water and fertilizer. It did less in much of sub-Saharan Africa. Match each reason to its detail.", pairs:[
+      ["Rain-fed farming","Little irrigation, so the water part of the package was missing","The new high-yielding varieties needed reliable water, and rain alone often couldn’t give them that."],
       ["Different staple crops","Sorghum, millet, cassava and yams got less research","The early research focused on wheat and rice."],
       ["Weaker roads and credit","Farmers struggled to buy inputs and reach markets","The package only worked well with support such as roads and credit."],
       ["Varied growing conditions","One variety rarely fit a whole country","Soils and rain change over short distances there."]
@@ -1022,7 +1022,7 @@ ICA.addUnit({
       {t:"Vapor from the Amazon falls as rain further inland", b:1, why:"The trees return water to the air, and it falls again as rain."},
       {t:"A village builds homes from local timber", b:2, why:"The forest gives the village material for its homes."}
     ]},
-    {id:"e2u8-l8-x2", after:2, type:"number", q:"FRA 2025 reports that in the 1990s deforestation was 17.6 million ha a year and the net loss was 10.7 million ha a year. How much forest expansion per year does that imply?", answer:6.9, tol:0.05, unit:"million ha a year", why:"Net change = expansion − deforestation, so −10.7 = expansion − 17.6. That makes the expansion 17.6 − 10.7 = **6.9 million ha** a year.", wrongs:[
+    {id:"e2u8-l8-x2", after:2, type:"number", q:"FAO’s forest report FRA 2025 says that in the 1990s, deforestation was 17.6 million ha a year and the net loss was 10.7 million ha a year. How much forest expansion per year does that imply?", answer:6.9, tol:0.05, unit:"million ha a year", why:"Net change = expansion − deforestation, so −10.7 = expansion − 17.6. That makes the expansion 17.6 − 10.7 = **6.9 million ha** a year.", wrongs:[
       {v:28.3, tol:0.05, why:"You added the two numbers. Expansion is the difference between deforestation and net loss."},
       {v:-6.9, tol:0.05, why:"Expansion is a gain, so the number is positive. Only the net change is negative."},
       {v:10.7, tol:0, why:"10.7 is the net loss itself. The question asks for the expansion."}
@@ -1039,7 +1039,7 @@ ICA.addUnit({
       ["Côte d’Ivoire and Ghana","Cocoa farms and small-scale farming","Much of the world’s cocoa comes from this region."],
       ["Gran Chaco","Farms moving into dry forests","Rainforests aren’t the only forests that are cleared. The Gran Chaco has dry forests."]
     ]},
-    {id:"e2u8-l8-x5", after:4, type:"order", q:"Put the events in Brazil’s Amazon in order.", items:[
+    {id:"e2u8-l8-x5", after:4, type:"order", q:"Put these events about forest clearing in Brazil’s Amazon in order.", items:[
       {t:"Yearly clearing is near a peak in 2004", why:"Clearing was so high in 2004 that the government made an action plan."},
       {t:"Satellite alerts, inspections and fines are expanded", why:"The government’s plan began in 2004, so these measures came next."},
       {t:"Soy traders agree not to buy from newly cleared land (2006)", why:"Two years after the government’s plan began, buyers joined in."},
@@ -1928,7 +1928,7 @@ ICA.addUnit({
      {t:"They rise, because more deposits are now profitable to extract", ok:true, why:"Reserves are the part of the resource that’s profitable to extract, so a higher price can increase them."},
      {t:"They turn into flow resources", why:"Minerals stay non-renewable, whatever they cost."}]},
    {id:"e2u8-q05", lesson:"e2u8-l1", level:3, q:"A report says: “At today’s rate, this country has 15 years of copper left, so its mines will close in 15 years.” What is the best reply?", options:[
-     {t:"The ratio is a snapshot; finds, prices and technology change reserves", ok:true, why:"A reserves-to-production ratio compares today’s proven reserves with today’s production. It isn’t a countdown."},
+     {t:"The 15 years is only a snapshot, because new finds, prices and technology change reserves", ok:true, why:"A reserves-to-production ratio compares today’s proven reserves with today’s production. It isn’t a countdown."},
      {t:"The report is right, because reserves are a fixed amount of metal in the ground", why:"Reserves aren’t fixed. They grow or shrink with prices, technology and new discoveries."},
      {t:"The mines will close sooner, because reserves always fall faster than expected", why:"Reserves don’t always fall faster. In fact, the reserves of many minerals have grown over time."},
      {t:"Copper is renewable, so it can’t run out", why:"Copper ore is non-renewable, though copper can be recycled."}]},
@@ -1938,7 +1938,7 @@ ICA.addUnit({
      {t:"Whether phosphate is a flow resource", why:"Phosphate rock is non-renewable, and nobody in the case doubted that."},
      {t:"How to calculate the reserves-to-production ratio for phosphate", why:"The case was about compensation for the mined land, not about reserves."}]},
    /* ---- Lesson 2 (e2u8-l2) ---- */
-   {id:"e2u8-q07", lesson:"e2u8-l2", level:1, q:"Which three things does the lesson say mainly shape where resources are?", options:[
+   {id:"e2u8-q07", lesson:"e2u8-l2", level:1, q:"Which three things mainly shape where resources are?", options:[
      {t:"Population, language and religion of the people nearby", why:"These help explain where people are. They don’t explain where rocks, soil and rain are."},
      {t:"Geology, climate, and history and people", ok:true, why:"Rocks and weather decide where resources are. Exploration and borders decide where they’re found and used."},
      {t:"Prices, taxes and trade rules alone", why:"Prices affect which deposits are used, but they don’t put oil or ore in the ground."},
@@ -1958,12 +1958,12 @@ ICA.addUnit({
      {t:"Resources always help, so there is no such pattern", why:"Researchers did find a pattern. Many countries that depend on resources grew more slowly."},
      {t:"Only small countries suffer from it, because large countries always have many other industries", why:"Most researchers don’t explain it mainly by the size of the country."},
      {t:"Results depend a lot on institutions such as courts, budgets and honest officials", ok:true, why:"Good or bad institutions help to explain why some countries did well and others did badly."}]},
-   {id:"e2u8-q11", lesson:"e2u8-l2", level:3, q:"A newly independent country finds a large gold deposit. Its leaders ask how to avoid the resource curse. Which plan draws most directly on the lesson’s examples?", options:[
-     {t:"Spend all the income at once on new government buildings, so citizens see results quickly", why:"If a country spends everything during a boom, its budget goes up and down with prices. The countries in the examples saved part of the income."},
-     {t:"Save part of the income in a fund, publish payments, and keep a share of the mining business", ok:true, why:"This plan combines Norway’s fund, the open payments of the EITI and Botswana’s share in its mines."},
+   {id:"e2u8-q11", lesson:"e2u8-l2", level:3, q:"A newly independent country finds a large gold deposit. Its leaders ask how to avoid the resource curse. Which plan is best?", options:[
+     {t:"Spend all the income at once on new government buildings, so citizens see results quickly", why:"If a country spends everything during a boom, its budget goes up and down with prices. Countries such as Norway and Botswana have saved part of the income."},
+     {t:"Save part of the income in a fund, publish payments, and keep a share of the mining business", ok:true, why:"This plan combines Norway’s savings fund, open payments as in the EITI transparency standard, and Botswana’s share in its mines."},
      {t:"Ban all other exports so that gold gets all the investment", why:"The country would depend even more on one resource."},
      {t:"Keep the payments secret to avoid arguments", why:"When payments are secret, it’s hard to hold leaders accountable. Researchers name this as one of the causes."}]},
-   {id:"e2u8-q12", lesson:"e2u8-l2", level:3, q:"A report traces cobalt dug by hand, sometimes by children, into the batteries of well-known brands. What is the main purpose of naming the companies?", options:[
+   {id:"e2u8-q12", lesson:"e2u8-l2", level:3, q:"A report traces cobalt from the Democratic Republic of the Congo (DRC), dug by hand, sometimes by children, into the batteries of well-known brands. What is the main purpose of naming the companies?", options:[
      {t:"To show that all cobalt from the region is mined by children", why:"Much of the DRC’s cobalt comes from industrial mines. The report followed certain supply chains."},
      {t:"To prove that cobalt is a renewable resource", why:"Naming companies doesn’t tell you anything about whether cobalt is renewable."},
      {t:"To hold the companies responsible for checking where their minerals come from", ok:true, why:"When a report names the buyers, they’re under pressure to check their supply chains and reduce the harm."},
@@ -2015,10 +2015,10 @@ ICA.addUnit({
      {t:"Countries never disagree about water", why:"They found many arguments and diplomatic conflicts, just fewer than cooperative events."},
      {t:"Only rich countries make water treaties", why:"Every region has water agreements, for example West Africa and South Asia."},
      {t:"Cooperative events outnumbered conflictive ones", ok:true, why:"Countries made treaties, ran joint projects and shared data more often than they had conflicts."}]},
-   {id:"e2u8-q22", lesson:"e2u8-l4", level:2, q:"The 1986 Sandoz fire near Basel polluted the Rhine. What followed, according to the lesson?", options:[
+   {id:"e2u8-q22", lesson:"e2u8-l4", level:2, q:"The 1986 Sandoz fire near Basel polluted the Rhine. What followed?", options:[
      {t:"The countries agreed the Rhine Action Programme, and water quality improved", ok:true, why:"After the disaster, the countries on the Rhine agreed in 1987 to act together."},
      {t:"The river was closed to all shipping for good", why:"The countries started a cleanup program. They didn’t close the river for good."},
-     {t:"Switzerland left the Rhine commission", why:"The lesson doesn’t say this. The countries worked together more closely."},
+     {t:"Switzerland left the Rhine commission", why:"No. After the fire, the countries on the Rhine worked together more closely."},
      {t:"Nobody could ever find out where the pesticides that killed the fish came from", why:"The fire was in the warehouse of a known company, so the source was clear."}]},
    {id:"e2u8-q23", lesson:"e2u8-l4", level:3, q:"Two imaginary countries share a river. The upstream one plans a large dam, and there is no treaty or joint body. What does the research suggest is the best way to lower the risk of a serious dispute?", options:[
      {t:"The downstream country should build its own dam first", why:"A second dam, again without an agreement, changes the river even more."},
@@ -2041,10 +2041,10 @@ ICA.addUnit({
      {t:"Farming paid for by government subsidies, so that farmers can sell their crops more cheaply abroad", why:"The words look similar, but a subsidy is something else. Subsistence means that people grow food mainly to eat at home."},
      {t:"Farming on very large estates for export", why:"Very large estates that grow for export are plantations, a form of commercial farming."},
      {t:"Any farming without machines", why:"Subsistence depends on who eats the food. It doesn’t matter which tools the farmer uses."}]},
-   {id:"e2u8-q27", lesson:"e2u8-l5", level:2, q:"In the von Thünen example, why do vegetables lose to wheat at 30 km?", options:[
-     {t:"Vegetables sell for less per tonne than wheat does in the market town", why:"Vegetables sell for more per tonne than wheat (300 vs 200). The problem is transport."},
+   {id:"e2u8-q27", lesson:"e2u8-l5", level:2, q:"In von Thünen’s model, why can wheat beat vegetables on land 30 km from the market town?", options:[
+     {t:"Vegetables sell for less per tonne than wheat does in the market town", why:"Vegetables can sell for more per tonne than wheat. Their problem is transport."},
      {t:"Wheat grows better far from towns", why:"The model assumes the same soil everywhere."},
-     {t:"Transport costs per hectare for vegetables become larger than their profit", ok:true, why:"Transport costs 10 t × 10 × 30 = 3,000. That’s more than the profit of 2,000 before transport."},
+     {t:"Transport costs per hectare for vegetables become larger than their profit", ok:true, why:"For example, at 10 t a hectare and a cost of 10 per tonne per km, 30 km of transport costs 3,000. That’s more than a profit of 2,000 before transport."},
      {t:"The law bans vegetables far from towns", why:"The model doesn’t have any laws. Transport cost decides what grows where."}]},
    {id:"e2u8-q28", lesson:"e2u8-l5", level:2, q:"Which is a fair limit of the von Thünen model today?", options:[
      {t:"It assumes a flat, even plain with one market, so rivers, roads and trade change the pattern", ok:true, why:"Real land isn’t flat and even, and modern transport changes costs. So the rings are much less neat today."},
@@ -2069,7 +2069,7 @@ ICA.addUnit({
      {t:"AGRA", why:"AGRA was only founded in 2006, and it works in Africa."}]},
    {id:"e2u8-q32", lesson:"e2u8-l6", level:1, q:"What was the Green Revolution “package”?", options:[
      {t:"New seeds alone, given away free to every farmer in the world", why:"The seeds were only one part of the package, and they worked best with the other inputs."},
-     {t:"HYV seeds with fertilizer, irrigation, pesticides and state support", ok:true, why:"Where one part of the package was missing, yields rose much less."},
+     {t:"High-yielding seeds with fertilizer, irrigation, pesticides and state support", ok:true, why:"Where one part of the package was missing, yields rose much less."},
      {t:"A ban on traditional farming", why:"Nobody banned traditional farming. Farmers chose to use the new seeds."},
      {t:"Tractors and nothing else", why:"Machines did spread in some places, but the main thing was seeds together with inputs."}]},
    {id:"e2u8-q33", lesson:"e2u8-l6", level:2, q:"Rice production in an imaginary country doubled while the planted area grew by 25%. By how many times did yield rise?", options:[
@@ -2082,16 +2082,16 @@ ICA.addUnit({
      {t:"Higher yields reducing the need to clear new land for farms", ok:true, why:"If each hectare yields more, farmers need fewer new hectares."},
      {t:"Giving land back to its original owners", why:"Giving land back to its owners is called land restitution."},
      {t:"Building cities on poor farmland", why:"Where to build cities is a question for planners. Land sparing is something else."}]},
-   {id:"e2u8-q35", lesson:"e2u8-l6", level:3, q:"A state gives farmers free electricity for pumps, and groundwater falls by a meter a year. Which response from the lesson targets the cause most directly?", options:[
+   {id:"e2u8-q35", lesson:"e2u8-l6", level:3, q:"A state gives farmers free electricity for pumps, and groundwater falls by a meter a year. Which response targets the cause most directly?", options:[
      {t:"Plant more rice in the hottest, driest months", why:"More rice in the dry months would need even more pumping."},
      {t:"Ban all fertilizer use", why:"Fertilizer isn’t the reason why the groundwater is falling here."},
      {t:"Build more wells closer together, so that farmers can still reach the water as the water table falls each year", why:"More wells would take even more water from the same aquifer."},
      {t:"Change rules or prices so that pumping is no longer almost free, or delay planting until the rains", ok:true, why:"When power is free, farmers have no reason to save water. Punjab’s planting law from 2009 is one example of a rule that helps."}]},
-   {id:"e2u8-q36", lesson:"e2u8-l6", level:3, q:"A minister in a dry, rain-fed region asks why the first Green Revolution did little there. Which answer fits the lesson best?", options:[
-     {t:"The farmers there refused to change their habits", why:"This blames the farmers’ character. The lesson gives other reasons: water, crops, roads and research."},
-     {t:"The package needed irrigation, and research focused on wheat and rice rather than local staples", ok:true, why:"Many places had no irrigation, and there was less research on crops like sorghum and cassava. So the gains were smaller."},
+   {id:"e2u8-q36", lesson:"e2u8-l6", level:3, q:"A minister in a dry, rain-fed region asks why the first Green Revolution did little there. Which answer is best?", options:[
+     {t:"The farmers there refused to change their habits", why:"This blames the farmers’ character. The main reasons were others: water, crops, roads and research."},
+     {t:"Its package needed irrigation, and research focused on wheat and rice rather than local staples", ok:true, why:"Many places had no irrigation, and there was less research on crops like sorghum and cassava. So the gains were smaller."},
      {t:"High-yielding seeds can’t grow in Africa or in any other dry region of the world", why:"Improved varieties do grow there. What mattered was the conditions and the support around them."},
-     {t:"The region had too many people", why:"The lesson gives other reasons. It points to water, crops and infrastructure."}]},
+     {t:"The region had too many people", why:"The main reasons lie elsewhere, in water, crops and infrastructure."}]},
    /* ---- Lesson 7 (e2u8-l7) ---- */
    {id:"e2u8-q37", lesson:"e2u8-l7", level:1, q:"Which two kinds of cause does the UN definition of desertification name?", options:[
      {t:"Earthquakes and volcanoes", why:"The definition doesn’t mention earthquakes or volcanoes."},
@@ -2112,19 +2112,19 @@ ICA.addUnit({
      {t:"Built a single long wall of trees across the whole country", why:"That was the first plan for the Great Green Wall. The farmers in Niger did something else."},
      {t:"Moved all farming to the cities and stopped using the land completely for twenty years", why:"The farmers didn’t stop farming. They changed how they treated the trees in their fields."},
      {t:"Protected tree stumps and young shoots in their fields", ok:true, why:"This method is called farmer-managed natural regeneration, and it brought many trees back."},
-     {t:"Irrigated every field from deep aquifers", why:"The farmers in the lesson didn’t use irrigation to restore the land."}]},
+     {t:"Irrigated every field from deep aquifers", why:"These farmers didn’t use irrigation to restore the land."}]},
    {id:"e2u8-q41", lesson:"e2u8-l7", level:3, q:"A report on a degraded grazing area says: “The herders are careless people.” How would a geographer improve this explanation?", options:[
-     {t:"Look at drought, grazing rules, land rights, prices and policies that shape herders’ choices", ok:true, why:"The lesson explains degradation through climate and people’s decisions, not through a group’s character."},
+     {t:"Look at drought, grazing rules, land rights, prices and policies that shape herders’ choices", ok:true, why:"A geographer explains degradation through climate and people’s decisions, not through a group’s character."},
      {t:"Agree, because the herders’ behavior is the main cause of land degradation", why:"This blames the character of a group. The climate is also a cause, and policies and land rights shape what herders decide."},
      {t:"Say that climate is the only cause, so nothing can be done", why:"In some places, people have restored their land, so action does help."},
-     {t:"Recommend removing all herders from the area at once, by force if necessary, and banning grazing for good", why:"This blames one group and ignores the causes that the lesson describes."}]},
+     {t:"Recommend removing all herders from the area at once, by force if necessary, and banning grazing for good", why:"This blames one group and ignores the other causes, such as drought and policy."}]},
    {id:"e2u8-q42", lesson:"e2u8-l7", level:3, q:"A farmer in an imaginary dry region plows a hillside straight up and down, and the next rains cut deep gullies. Which change would most directly reduce the damage?", options:[
      {t:"Plow more often", why:"More plowing loosens more soil, and then the water carries it away."},
      {t:"Remove the remaining shrubs at the bottom of the slope so that water can run off faster", why:"Shrubs slow the water and hold the soil. Without them, the damage gets worse."},
      {t:"Plow along the contour or build terraces", ok:true, why:"Both of these slow the water that flows downhill and keep the soil in place."},
      {t:"Add more grazing animals", why:"More animals would eat the plants that cover the soil."}]},
    /* ---- Lesson 8 (e2u8-l8) ---- */
-   {id:"e2u8-q43", lesson:"e2u8-l8", level:1, q:"According to FRA 2025, about how much of the world’s land is forest?", options:[
+   {id:"e2u8-q43", lesson:"e2u8-l8", level:1, q:"According to FAO’s forest report FRA 2025, about how much of the world’s land is forest?", options:[
      {t:"About 8%", why:"Forest covers much more of the land, about 32%."},
      {t:"About 32%", ok:true, why:"The world has 4.14 billion hectares of forest, which is about one-third of the land."},
      {t:"About 60%", why:"60% is too high. Forest covers about a third of the land."},
@@ -2148,7 +2148,7 @@ ICA.addUnit({
      {t:"Country A has no link to deforestation at all, because its own forest is growing", why:"Even if its own forest grows, Country A’s imports can be linked to forest loss in other places."},
      {t:"Country A is the only cause of deforestation abroad", why:"Producers, traders and governments in the producing countries share the responsibility."},
      {t:"Forest gain at home and imported deforestation can both be true", ok:true, why:"Through trade, forest loss can move to other countries."},
-     {t:"Imports can’t be linked to forests, because trade data don’t show where goods were grown", why:"The lesson describes imported deforestation as a real link."}]},
+     {t:"Imports can’t be linked to forests, because trade data don’t show where goods were grown", why:"Trade can link imports to forest loss abroad. This is called imported deforestation."}]},
    {id:"e2u8-q48", lesson:"e2u8-l8", level:3, q:"Brazil’s Amazon clearing fell sharply after 2004, rose again in the late 2010s and fell again from 2023. What does this pattern suggest most strongly?", options:[
      {t:"Deforestation follows the weather only, and decisions make no difference", why:"Clearing rose and fell when enforcement and policy changed."},
      {t:"Enforcement, monitoring and buyers’ rules strongly affect the rate", ok:true, why:"Clearing went up and down with government decisions and market agreements."},
@@ -2180,7 +2180,7 @@ ICA.addUnit({
      {t:"The current-emissions view", why:"That view looks at the countries that emit the most today."},
      {t:"Historical responsibility", ok:true, why:"This view adds up everything that a country has emitted over time, which is called cumulative emissions."},
      {t:"Denial that climate change exists, which rejects the need for anyone to cut emissions at all", why:"The negotiator accepts that there’s a problem and argues about who should act."}]},
-   {id:"e2u8-q54", lesson:"e2u8-l9", level:3, q:"A rural district far from power lines has no electricity. Which approach does the lesson describe as often fastest?", options:[
+   {id:"e2u8-q54", lesson:"e2u8-l9", level:3, q:"A rural district far from power lines has no electricity. Which approach is often fastest?", options:[
      {t:"Waiting for a national grid line to be extended, however long that takes", why:"It’s often slow and expensive to extend the grid to remote areas."},
      {t:"Building a new coal power station in the district", why:"Even with a large power station, the district would still have no local lines to bring the power to people."},
      {t:"Small solar systems and local mini-grids", ok:true, why:"In remote places, these can bring power faster than new lines."},
@@ -2188,7 +2188,7 @@ ICA.addUnit({
    /* ---- Lesson 10 (e2u8-l10) ---- */
    {id:"e2u8-q55", lesson:"e2u8-l10", level:1, q:"Which are the three levels of biodiversity?", options:[
      {t:"Plants, animals and fungi, which together make up all the life on Earth", why:"Plants, animals and fungi are kinds of living things, not levels of biodiversity."},
-     {t:"Genetic, species and ecosystem diversity", ok:true, why:"The CBD uses these three levels."},
+     {t:"Genetic, species and ecosystem diversity", ok:true, why:"The UN Convention on Biological Diversity (CBD) uses these three levels."},
      {t:"Local, national and global", why:"Local, national and global are scales, not levels of biodiversity."},
      {t:"Land, sea and air", why:"Land, sea and air are places, not levels of biodiversity."}]},
    {id:"e2u8-q56", lesson:"e2u8-l10", level:1, q:"According to IPBES (2019), which direct driver of biodiversity loss ranked first?", options:[
@@ -2214,7 +2214,7 @@ ICA.addUnit({
    {id:"e2u8-q60", lesson:"e2u8-l10", level:3, q:"In 2017, the African Court on Human and Peoples’ Rights ruled on Kenya’s evictions of the Ogiek from the Mau Forest. What did the ruling find?", options:[
      {t:"The evictions were lawful because forests must always be kept free of people", why:"The court found the opposite."},
      {t:"The court had no power over land questions of any kind, in Kenya or in any other country", why:"The court did have the power to decide, and it ruled on this case."},
-     {t:"Kenya had violated the Ogiek’s rights, including to their ancestral land", ok:true, why:"The lesson names this case as an example of what fortress conservation can cost people."},
+     {t:"Kenya had violated the Ogiek’s rights, including to their ancestral land", ok:true, why:"This case is an example of what fortress conservation can cost people."},
      {t:"The Ogiek must leave the forest permanently", why:"The ruling supported the Ogiek’s rights to their land."}]},
    /* ---- Lesson 11 (e2u8-l11) ---- */
    {id:"e2u8-q61", lesson:"e2u8-l11", level:1, q:"What is **eutrophication**?", options:[
@@ -2256,8 +2256,8 @@ ICA.addUnit({
    {id:"e2u8-q68", lesson:"e2u8-l12", level:1, q:"Which geographer is most linked to possibilism?", options:[
      {t:"Ellsworth Huntington, the author of Civilization and Climate in 1915", why:"Huntington argued for environmental determinism."},
      {t:"Paul Vidal de la Blache", ok:true, why:"Vidal de la Blache studied how communities chose their ways of life within the limits of nature."},
-     {t:"Johann Heinrich von Thünen", why:"Von Thünen made the model with the land-use rings (Lesson 5)."},
-     {t:"Norman Borlaug", why:"Borlaug bred high-yielding wheat (Lesson 6)."}]},
+     {t:"Johann Heinrich von Thünen", why:"Von Thünen made the model with the land-use rings."},
+     {t:"Norman Borlaug", why:"Borlaug bred high-yielding wheat."}]},
    {id:"e2u8-q69", lesson:"e2u8-l12", level:2, q:"Geographers had several reasons to reject determinism. Which reason is about right and wrong, not about evidence?", options:[
      {t:"It could not explain why societies changed in the same climate", why:"This is a problem of evidence and logic."},
      {t:"It ranked peoples and was used to justify colonial rule", ok:true, why:"Its claims supported racism and colonial power, so this reason is about right and wrong."},

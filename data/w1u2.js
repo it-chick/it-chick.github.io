@@ -326,7 +326,7 @@ ICA.addUnit({
       {t:"“Equipment wiping after use is a member requirement.”", why:"This version doesn’t say who should do it, and the action isn’t a verb."},
       {t:"“The equipment must be wiped down.”", why:"This version is shorter, but it’s still passive, and it doesn’t say who must wipe the equipment."}
     ]},
-    {id:"w1u2-l2-x5", after:4, type:"match", q:"Match each passive sentence to the reason it fits.", pairs:[
+    {id:"w1u2-l2-x5", after:4, type:"match", q:"Match each passive sentence with the reason why the passive works there.", pairs:[
       ["“My bike was stolen last night.”","The doer is unknown","Nobody knows who took the bike."],
       ["“The road will be repaved in May.”","The doer is obvious","Readers know that the city does road work, so you don’t have to say it."],
       ["“The library opened in 1910. It was designed by a local architect.”","The receiver is the topic","The paragraph is about the library, so the library stays the subject."],
@@ -507,7 +507,7 @@ ICA.addUnit({
       {t:"“The **reduction** of noise is an aim of the new rules.”", b:1, why:"The verb *reduce* is hidden here. You can write “The new rules aim to reduce noise.”"},
       {t:"“Send your job **application** by May 3.”", b:0, why:"People call this document a job application, so keep the usual name."}
     ]},
-    {id:"w1u2-l3-x8", after:5, type:"mcq", q:"The Writing Lab’s Check tool marks *registration* as a heavy noun in “The registration desk is next to the main entrance.” What should you do?", options:[
+    {id:"w1u2-l3-x8", after:5, type:"mcq", q:"A writing tool looks for heavy nouns, which hide an action. It marks *registration* in “The registration desk is next to the main entrance.” What should you do?", options:[
       {t:"Change it to a verb, because the tool marked it", why:"The tool only finds words that may hide a verb. You decide whether to change them."},
       {t:"Delete the sentence, because it has a heavy noun", why:"The sentence is clear, so you don’t have to fix it."},
       {t:"Keep it: *the registration desk* is the name of a place", ok:true, why:"Nobody is registering in this sentence. The noun is the desk’s usual name, and no other word would be clearer."},
@@ -1094,13 +1094,13 @@ ICA.addUnit({
   ],
   bank:[
    /* ---- Lesson 1 ---- */
-   {id:"w1u2-q01", lesson:"w1u2-l1", level:1, q:"In this unit, what is a **character** in a sentence?", options:[
+   {id:"w1u2-q01", lesson:"w1u2-l1", level:1, q:"When we talk about clear sentences, what is a **character**?", options:[
      {t:"The object that receives the action", why:"A character does something. The object is what the action happens to."},
      {t:"Any noun that comes before the verb", why:"A noun before the verb may not act at all. In *The approval of the budget took place*, *approval* doesn’t do anything."},
      {t:"Only a person who appears in a story, a novel or a film", why:"Characters aren’t only people in stories. Groups, things and ideas can be characters too."},
      {t:"A person, group, thing or idea that acts", ok:true, why:"Think of a sentence as a small story. The characters are the ones who do something in it."}
    ]},
-   {id:"w1u2-q02", lesson:"w1u2-l1", level:1, q:"According to this lesson, where should the main action of a sentence usually go?", options:[
+   {id:"w1u2-q02", lesson:"w1u2-l1", level:1, q:"To write a clear sentence, where should the main action usually go?", options:[
      {t:"In the verb", ok:true, why:"Readers understand an action most easily when it’s a verb."},
      {t:"In a noun at the start", why:"When an action is in a noun, such as *approval*, readers can’t see it easily."},
      {t:"In a phrase at the end", why:"The end of the sentence is a good place for news, but the action belongs somewhere else."},
@@ -1118,9 +1118,9 @@ ICA.addUnit({
      {t:"The action is hidden in a noun", why:"The action is in the verb *are asking*, so it isn’t hidden."},
      {t:"It has no character", why:"*The tenants* are the character, because they’re asking for a meeting."}
    ]},
-   {id:"w1u2-q05", lesson:"w1u2-l1", level:2, q:"In the four-step method, what does step 2 often show?", options:[
-     {t:"A spelling mistake", why:"The method looks at characters and actions. It doesn’t check spelling."},
-     {t:"The number of syllables", why:"You don’t count syllables in this method."},
+   {id:"w1u2-q05", lesson:"w1u2-l1", level:2, q:"You’re fixing a heavy sentence and you ask, “Who acts here?” What does this step often show?", options:[
+     {t:"A spelling mistake", why:"Asking who acts doesn’t check your spelling."},
+     {t:"The number of syllables", why:"Asking who acts has nothing to do with counting syllables."},
      {t:"That the sentence is too short", why:"A heavy sentence is usually too long, and the method makes it shorter."},
      {t:"A missing character", ok:true, why:"Many heavy sentences don’t say who acts, and you notice that when you look for the characters."}
    ]},
@@ -1155,14 +1155,14 @@ ICA.addUnit({
      {t:"Every sentence with *was* is passive", why:"“She was tired” has *was* in it, but *tired* only describes her."},
      {t:"The passive can leave out the doer", ok:true, why:"“The road will be repaired” doesn’t say who repairs it."}
    ]},
-   {id:"w1u2-q11", lesson:"w1u2-l2", level:2, q:"Use the “by someone” test. Which sentence is **not** passive?", options:[
+   {id:"w1u2-q11", lesson:"w1u2-l2", level:2, q:"Add “by someone” after the verb to test each sentence. Which sentence is **not** passive?", options:[
      {t:"“The windows are cleaned every spring.”", why:"You can say “cleaned by someone,” so this sentence is passive."},
      {t:"“The room was quiet.”", ok:true, why:"You can’t say “The room was quiet by someone,” because *quiet* only describes the room."},
      {t:"“Your seat has been reserved.”", why:"You can say “reserved by someone,” so the sentence is passive."},
      {t:"“The match was canceled.”", why:"“The match was canceled by someone” makes sense, so this is a passive."}
    ]},
-   {id:"w1u2-q12", lesson:"w1u2-l2", level:2, q:"Which reason for preferring the active does this lesson give?", options:[
-     {t:"The active is more formal", why:"The active is often less formal, and the lesson doesn’t choose it for that reason."},
+   {id:"w1u2-q12", lesson:"w1u2-l2", level:2, q:"What is a good reason for preferring the active voice?", options:[
+     {t:"The active is more formal", why:"The active is often less formal, and that isn’t a reason to prefer it."},
      {t:"The active is always more polite", why:"The words you choose make a sentence polite. The active alone doesn’t."},
      {t:"The active shows who does what", ok:true, why:"Readers learn who is responsible or who must act."},
      {t:"The passive is grammatically wrong", why:"The passive is correct English."}
@@ -1296,7 +1296,7 @@ ICA.addUnit({
      {t:"Writing the ending of a story first", why:"Some writers plan like that, but end focus means something else."},
      {t:"Ending every sentence with a verb", why:"The last word doesn’t have to be a verb. Any kind of word can go there."}
    ]},
-   {id:"w1u2-q34", lesson:"w1u2-l5", level:2, q:"Which sentence starts with something the reader already knows? (The last sentence was: “Our club bought a new boat.”)", options:[
+   {id:"w1u2-q34", lesson:"w1u2-l5", level:2, q:"You’ve just written “Our club bought a new boat.” Which next sentence starts with something the reader already knows?", options:[
      {t:"“A local family donated half of the money for it.”", why:"The sentence starts with a local family, and the reader hasn’t heard about them yet."},
      {t:"“A grant from the city paid for half of it.”", why:"The reader hasn’t heard about *a grant from the city* before."},
      {t:"“Local families are generous.”", why:"This sentence changes the topic from the boat to local families."},

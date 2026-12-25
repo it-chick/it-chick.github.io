@@ -222,7 +222,7 @@ ICA.addUnit({
       {t:"Give each a quick first pass, then read the most relevant few in depth", ok:true, why:"In a first pass, Kenji looks at the title, abstract, headings and conclusion. That’s enough to decide which papers deserve more of his time."},
       {t:"Read all 40 in full, in the order he found them", why:"Kenji would spend as much effort on irrelevant papers as on key ones, and he’d run out of time before he reached the best."},
       {t:"Read only the abstracts, then cite the ones that agree with his own view", why:"An abstract alone can’t show whether a finding is trustworthy. Choosing only papers that agree with him is [[confirmation-bias|confirmation bias]]."},
-      {t:"Ask an AI tool to summarize all 40 and cite the summaries", why:"Summaries can help Kenji sort the papers, but they can be wrong. He can only cite what he’s checked in the paper itself (Lesson 6)."}
+      {t:"Ask an AI tool to summarize all 40 and cite the summaries", why:"Summaries can help Kenji sort the papers, but they can be wrong. He can only cite what he’s checked in the paper itself."}
     ]},
     {id:"t4u3-l2-x2", type:"match", q:"Keshav’s ‘five Cs’ are questions to answer after a first pass. Match each C to its question.", pairs:[
       ["Category","What kind of paper is this?","The paper might be a measurement study, a new system or a review, for example."],
@@ -462,7 +462,7 @@ ICA.addUnit({
       "."
     ]},
     {id:"t4u3-l4-x3", type:"number", q:"A researcher tests 40 different outcomes. Suppose none of them has any real effect and each test uses α = 0.05. On average, how many will come out ‘statistically significant’ by chance alone?", answer:2, tol:0, unit:"outcomes", why:"When the null is true, each test has a 5% false-alarm rate: 40 × 0.05 = 2. So ask how many tests were run before you get excited about a few significant ones.", wrongs:[{v:0, tol:0, why:"Even when there are no real effects, false alarms still happen at the rate α. With 40 tests, you’d expect about 2."},{v:1, tol:0, why:"You’d expect 1 from 20 tests (20 × 0.05), but this researcher ran 40."},{v:38, tol:0, why:"You found the expected number of results that are not significant (40 × 0.95). The question asks for the significant ones."}]},
-    {id:"t4u3-l4-x4", type:"sort", q:"Sort these statements into those the ASA’s 2016 statement supports and those it warns against.", buckets:["Consistent with the ASA statement","A misreading it warns against"], items:[
+    {id:"t4u3-l4-x4", type:"sort", q:"Sort these statements into those the ASA’s 2016 statement on p-values supports and those it warns against.", buckets:["Consistent with the ASA statement","A misreading it warns against"], items:[
       {t:"A small p-value suggests the data fit poorly with the null model.", b:0, why:"Principle 1 says that p-values can show how incompatible the data are with a specified model."},
       {t:"p = 0.04 means the hypothesis has a 96% chance of being true.", b:1, why:"According to principle 2, p-values don’t measure the probability that a hypothesis is true."},
       {t:"A policy should be adopted because its trial reached p < 0.05.", b:1, why:"Principle 3 warns that decisions shouldn’t rest only on whether a p-value crosses a threshold."},
@@ -471,7 +471,7 @@ ICA.addUnit({
       {t:"A p-value should be weighed together with the design, effect size and other evidence.", b:0, why:"According to principle 6, a p-value on its own isn’t a good measure of evidence."}
     ]},
     {id:"t4u3-l4-x5", type:"mcq", q:"Imagine that two studies test the same tutoring program. Study 1 (30 students) finds 5 points (95% CI −2 to 12), p = 0.16. Study 2 (3,000 students) finds 0.6 points (95% CI 0.1 to 1.1), p = 0.02. Which summary is fairest?", options:[
-      {t:"Study 2 shows a small but fairly certain benefit; Study 1 is inconclusive", ok:true, why:"This summary looks at both the size and the interval, as the ASA and Lesson 3 recommend. Study 1’s data fit anything from slight harm to a large benefit."},
+      {t:"Study 2 shows a small but fairly certain benefit; Study 1 is inconclusive", ok:true, why:"This summary looks at both the size and the interval, as the ASA recommends. Study 1’s data fit anything from slight harm to a large benefit."},
       {t:"Study 2 found a big effect because it’s significant; Study 1 shows the program doesn’t work", why:"This summary makes two mistakes. A significant effect isn’t necessarily big, and a non-significant result doesn’t prove that there’s no effect."},
       {t:"The studies contradict each other, so the program can’t be judged", why:"Study 1’s wide interval includes Study 2’s small effect, so the two results fit together. One is just much more precise than the other."},
       {t:"Study 1 is better because its effect is bigger", why:"Study 1’s estimate is bigger but very uncertain, and its interval even includes harm. How precise an estimate is matters as much as how big it is."}
@@ -617,7 +617,7 @@ ICA.addUnit({
       {v:-4.6, tol:0.1, why:"You worked out −8.0 + 3.4. That’s only one standard error, and it goes in the wrong direction. Subtract 1.96 × 3.4 = 6.664 instead."},
       {v:6.66, tol:0.1, why:"6.66 is 1.96 × 3.4, which is half the width of the interval. Now subtract it from the coefficient: −8.0 − 6.664."}
     ], hint2:"Multiply 3.4 by 1.96, then subtract the result from −8.0."},
-    {id:"t4u3-l6-x4", type:"mcq", q:"The table shows “Health (ref. = good): Poor `−21.0***` (4.6)”. Which reading is correct?", options:[
+    {id:"t4u3-l6-x4", type:"mcq", q:"An observational study models daily walking time in minutes, using dog ownership, age, sex and health. Its table shows “Health (ref. = good): Poor −21.0 (4.6)”, with three stars on the −21.0. Which reading is correct?", options:[
       {t:"People in poor health walked about 21 minutes a day less than similar people in good health", ok:true, why:"Each category is compared with the reference category, which is good health here. The other variables (age, sex and dog ownership) are held constant."},
       {t:"People in poor health walked about 21 minutes a day less than the average participant", why:"The table compares people in poor health with the reference category, good health. It doesn’t compare them with the average."},
       {t:"Poor health causes people to walk 21 minutes a day less than they otherwise would", why:"A coefficient from an observational study shows an association. Health is also a control variable here, so reading it as an effect risks the Table 2 fallacy: it may be confounded."},
@@ -634,8 +634,8 @@ ICA.addUnit({
       " ",
       {t:"Poor health is the strongest cause of walking less, since its coefficient is the biggest.", flag:true, why:"Fatima over-reads the table in two ways. She treats a control coefficient as an effect (the Table 2 fallacy), and this model wasn’t designed to estimate the causes of walking in general."}
     ]},
-    {id:"t4u3-l6-x6", type:"mcq", q:"The dog coefficient is 18.0 in Model 1 (dog ownership only) and 12.0 in Model 2 (adding age, sex and health). What does the change suggest?", options:[
-      {t:"Part of the raw gap went with owners being younger and healthier", ok:true, why:"Model 2 compares owners and non-owners of the same age, sex and health. About a third of the 18 minutes went with those differences, as Table 1 hinted."},
+    {id:"t4u3-l6-x6", type:"mcq", q:"A study models daily walking time in minutes. The coefficient for owning a dog is 18.0 in Model 1 (dog ownership only) and 12.0 in Model 2 (adding age, sex and health). What does the change suggest?", options:[
+      {t:"Part of the raw gap went with owners being younger and healthier", ok:true, why:"Model 2 compares owners and non-owners of the same age, sex and health. In this study, owners were younger and healthier on average, and about a third of the 18 minutes went with those differences."},
       {t:"Model 1 was calculated wrongly and should be ignored", why:"Both models are legitimate. The unadjusted estimate shows the raw difference, and the adjusted one compares similar people. STROBE asks authors to report both."},
       {t:"Owning a dog has a bigger effect on older people than younger ones", why:"To know that, you’d have to test whether the dog effect changes with age (an interaction). Neither model includes such a test."},
       {t:"The 12 minutes is now certain to be the causal effect of a dog", why:"A model can only adjust for confounders that were measured. Something unmeasured could still explain part of the 12 minutes."}

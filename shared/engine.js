@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v363";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v364";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -956,7 +956,7 @@ RENDER.explain = function(el, ex, api){
   if (ex.hint) el.querySelector("[data-hint]").addEventListener("click", function(){ fbw.innerHTML = fbBox("part", "Hint", "<div>"+ICA.md(ex.hint)+"</div>"); });
   function compare(){
     var words = (ta.value.match(/\S+/g) || []).length;
-    if (words < 8 && !el.querySelector("[data-skip]")){ fbw.innerHTML = fbBox("part", "Have a go first.", '<div>Writing it yourself is what makes it stick, even if it’s rough. Try a sentence or two.</div><div class="row"><button type="button" class="btn small" data-skip>Show me anyway</button></div>');
+    if (words < 8 && !el.querySelector("[data-skip]")){ fbw.innerHTML = fbBox("part", "Try it first.", '<div>Writing it yourself helps you remember it, even if it’s not perfect. Try a sentence or two.</div><div class="row"><button type="button" class="btn small" data-skip>Show me anyway</button></div>');
       el.querySelector("[data-skip]").addEventListener("click", function(){ show(); }); return; }
     show();
   }
@@ -1218,7 +1218,7 @@ RENDER.spot = function(el, ex, api){
     if (ok){ fbw.innerHTML = fbBox("ok", "You found them all.", lis(found.map(line))+(ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : "")); api.attempt(true); this.disabled = true; return; }
     api.attempt(false);
     var body = "";
-    if (found.length) body += "<div><b>Good catches:</b></div>"+lis(found.map(line));
+    if (found.length) body += "<div><b>You found these:</b></div>"+lis(found.map(line));
     if (falseAlarm.length) body += "<div><b>These are actually fine:</b></div>"+lis(falseAlarm.map(line));
     if (missed.length) body += "<div><b>"+(missed.length === 1 ? "There’s one more to find." : "There are "+missed.length+" more to find.")+"</b></div>";
     if (missed.length && api.state.tries >= 2) body += '<div class="row"><button type="button" class="btn small" data-show>Show what I missed</button></div>';
@@ -1248,7 +1248,7 @@ RENDER.number = function(el, ex, api){
     api.attempt(false);
     var hit = (ex.wrongs||[]).filter(function(w){ return near(v, w.v, w.tol); })[0];
     var msg = hit ? ICA.md(hit.why) : (v < ex.answer ? "That’s too small." : "That’s too large.")+(ex.hint2 ? " "+ICA.md(ex.hint2) : "");
-    fbw.innerHTML = fbBox("no", "Not quite.", "<div>"+msg+"</div>"+(api.state.tries >= 2 ? '<div class="row"><button type="button" class="btn small" data-show>Show the working</button></div>' : ""));
+    fbw.innerHTML = fbBox("no", "Not quite.", "<div>"+msg+"</div>"+(api.state.tries >= 2 ? '<div class="row"><button type="button" class="btn small" data-show>Show the steps</button></div>' : ""));
     var sb = fbw.querySelector("[data-show]");
     if (sb) sb.addEventListener("click", function(){ api.solved(false); inp.value = ex.answer; inp.disabled = true; fbw.innerHTML = fbBox("part", "The answer is "+ICA.esc(ex.answer)+" "+ICA.esc(ex.unit||"")+".", ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : ""); });
   }
@@ -1299,7 +1299,7 @@ ICA.codeAdvice = function(d, typed){
   if (d.extraLine) return "There’s an extra line at the end: <code>"+ICA.esc(d.gl)+"</code>. The code stops before it.";
   if (d.got != null && d.want != null && d.got !== d.want && d.got.toLowerCase() === d.want.toLowerCase()) return "Check capital letters: the code has "+charName(d.want)+" here, and you typed "+charName(d.got)+". Code treats capital and small letters as different.";
   if (d.want === " " && d.got != null) return "A space is missing here: the code has a space before "+charName(d.wl.charAt(d.col + 1))+".";
-  if (d.got === " " && d.want != null) return "There’s an extra space here. The code has "+charName(d.want)+" straight after "+(d.col ? charName(d.wl.charAt(d.col - 1)) : "the start of the line")+".";
+  if (d.got === " " && d.want != null) return "There’s an extra space here. The code has "+charName(d.want)+" right after "+(d.col ? charName(d.wl.charAt(d.col - 1)) : "the start of the line")+".";
   if (d.got == null) return "Your line stops early. Next comes "+charName(d.want)+".";
   if (d.want == null) return "There’s extra text at the end of the line: <code>"+ICA.esc(d.gl.slice(d.col))+"</code>.";
   return "The code has "+charName(d.want)+" here, and you typed "+charName(d.got)+".";

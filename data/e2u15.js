@@ -368,7 +368,7 @@ ICA.addUnit({
       " ",
       {t:"So the economy produced almost half as much again as the year before.", flag:true, why:"Most of the 47% comes from higher prices. Real growth was only about 1.47 ÷ 1.40 − 1 = 5%."},
       " ",
-      {t:"Using the shortcut, real growth was 47 − 40 = 7%, and that is exact.", flag:true, why:"The shortcut only gives a rough number, and with 40% inflation it’s far off. The exact figure is about 5%."},
+      {t:"With the quick rule of subtracting inflation, real growth was 47 − 40 = 7%, and that is exact.", flag:true, why:"The shortcut only gives a rough number, and with 40% inflation it’s far off. The exact figure is about 5%."},
       " ",
       {t:"To compare output across years, economists use real GDP at constant prices.", flag:false, why:"Economists do this because real GDP takes out the effect of price changes."}
     ]},
@@ -461,7 +461,7 @@ ICA.addUnit({
       {v:150000000, why:"You divided by 8 thousand instead of 8 million. Check the zeros, because 8 million is 8,000,000."},
       {v:9600, why:"You multiplied. To get GDP per person, divide GDP by the population."}
     ]},
-    {id:"e2u15-l4-x2", after:0, type:"number", q:"Suppose a country’s real GDP grows 2.5% in a year, while its population grows 3%. Using the quick shortcut, by about how much does real GDP per person change, in percent?", answer:-0.5, tol:0.05, unit:"%", why:"Growth per person ≈ GDP growth − population growth = 2.5 − 3 = **−0.5%**. The economy grew, but more slowly than the number of people, so the average person has a little less. (Exact: 1.025 ÷ 1.03 − 1 ≈ −0.49%.)", wrongs:[
+    {id:"e2u15-l4-x2", after:0, type:"number", q:"Suppose a country’s real GDP grows 2.5% in a year, while its population grows 3%. By about how much does real GDP per person change, in percent? A quick estimate is enough.", answer:-0.5, tol:0.05, unit:"%", why:"Growth per person ≈ GDP growth − population growth = 2.5 − 3 = **−0.5%**. The economy grew, but more slowly than the number of people, so the average person has a little less. (Exact: 1.025 ÷ 1.03 − 1 ≈ −0.49%.)", wrongs:[
       {v:0.5, tol:0.05, why:"Check the sign. The population grew faster than GDP, so GDP per person fell."},
       {v:5.5, tol:0.05, why:"You added population growth. When there are more people, the output is shared among more of them, so subtract."},
       {v:2.5, tol:0.05, why:"2.5% is the growth of total GDP. Subtract population growth to get the growth per person."}
@@ -589,8 +589,8 @@ ICA.addUnit({
       {v:2.8, tol:0.05, why:"Check the decimal point, because 70 ÷ 2.5 is 28, not 2.8."}
     ]},
     {id:"e2u15-l5-x2", after:1, type:"mcq", q:"Country A grows 1% a year and Country B grows 4% a year, both for 70 years. Using the rule of 70, which is closest?", options:[
-      {t:"A doubles once; B doubles about four times, so B ends up about 16 times larger", ok:true, why:"For A, 70 ÷ 1 = 70 years, so it doubles once. For B, 70 ÷ 4 = 17.5 years, so it doubles four times in 70 years: 2 × 2 × 2 × 2 = 16."},
-      {t:"B ends up four times larger than A’s growth, so about 8 times larger", why:"Compound growth works differently. If something doubles four times, it’s 16 times as large, not 8."},
+      {t:"A doubles once; B doubles about four times, so B ends up about 16 times its starting size", ok:true, why:"For A, 70 ÷ 1 = 70 years, so it doubles once. For B, 70 ÷ 4 = 17.5 years, so it doubles four times in 70 years: 2 × 2 × 2 × 2 = 16."},
+      {t:"B grows four times as fast as A, so B ends up about 4 times its starting size", why:"Compound growth works differently. At 4% a year, B doubles four times, so it ends up 16 times its starting size."},
       {t:"Both double, because 70 years is a long time", why:"B grows faster, so it doubles four times in the same period."},
       {t:"A doubles 70 times", why:"At 1% a year, it takes about 70 years to double, so A doubles only once."}
     ]},
@@ -1442,7 +1442,7 @@ ICA.addUnit({
       {t:"Unadjusted December sales compared with unadjusted November sales", b:1, why:"December usually has holiday shopping, so the jump may only come from the season."},
       {t:"Seasonally adjusted December sales compared with seasonally adjusted November sales", b:0, why:"The adjustment removes the usual seasonal pattern."},
       {t:"This July’s unemployment compared with last July’s", b:0, why:"If you compare a month with the same month last year, both are in the same season."},
-      {t:"Unadjusted jobless figures for July compared with May, where students finish school in June", b:1, why:"School leavers raise unemployment every July, so the change may be seasonal."},
+      {t:"Unadjusted July jobless figures compared with May’s, in a country where school ends in June", b:1, why:"School leavers raise unemployment every July, so the change may be seasonal."},
       {t:"Harvest-season farm jobs compared with the same season last year", b:0, why:"Both figures are from the harvest season, so both include its effect."}
     ]},
     {id:"e2u15-l12-x3", after:3, type:"number", q:"Real GDP grows 0.8% compared with the previous quarter. What is the annualized rate, in percent, to one decimal place?", answer:3.2, tol:0.05, unit:"%", why:"Annualized = 1.008⁴ − 1 = 1.0324 − 1 ≈ **3.2%**.", wrongs:[
@@ -1869,7 +1869,7 @@ ICA.addUnit({
    {id:"e2u15-q06", lesson:"e2u15-l1", level:3, q:"Tomás says: “Imports are a leakage from the circular flow, so a country should stop all imports.” What is the best reply?", options:[
      {t:"He is right: leakages are always harmful", why:"“Leakage” only means that money leaves the domestic circle. Saving is a leakage too, and it pays for investment."},
      {t:"He is right, because a country’s exports are not affected by its imports, so they will continue just as before even if imports stop", why:"Other countries can only buy our exports if they earn money too, and they often earn it by selling to us."},
-     {t:"“Leakage” only means money leaves the domestic circle; imports also bring goods people want, and trade partners buy exports", ok:true, why:"The word only tells you which way the money goes. It doesn’t say whether that’s good or bad. Lesson 11 and the trade lessons elsewhere show the gains and costs of trade."},
+     {t:"“Leakage” only means money leaves the domestic circle; imports also bring goods people want, and trade partners buy exports", ok:true, why:"The word only tells you which way the money goes. It doesn’t say whether that’s good or bad. Trade has both gains and costs."},
      {t:"Imports are not part of the circular flow at all", why:"Imports are one of the three leakages, because this money goes to producers abroad."}]},
    /* ---- Lesson 2 (e2u15-l2) ---- */
    {id:"e2u15-q07", lesson:"e2u15-l2", level:1, q:"Why does GDP count only **final** goods and services?", options:[
@@ -1990,7 +1990,7 @@ ICA.addUnit({
      {t:"S will be about 4 times richer than today, R about 1.8 times, so S will be roughly twice as rich as R", ok:true, why:"1.035 to the power 40 ≈ 3.96, and 1.015 to the power 40 ≈ 1.81. S ends up about 2.2 times as rich as R."},
      {t:"S will be about 80% richer than R, because the gap of 2 points a year × 40 years adds up to about 80%", why:"If you add up the yearly gaps, you ignore compounding. Worked out properly, S ends up about 2.2 times as rich as R, or about 120% richer."},
      {t:"R will catch up, because slower growth lasts longer", why:"The figures don’t give any reason why R would catch up. S grows faster, so the gap gets wider every year."}]},
-   {id:"e2u15-q30", lesson:"e2u15-l5", level:3, q:"A low-income country has received many new machines through aid, but growth stays slow. Investors say they fear their property could be taken and court cases take years. Which explanation from the lesson fits best?", options:[
+   {id:"e2u15-q30", lesson:"e2u15-l5", level:3, q:"A low-income country has received many new machines through aid, but growth stays slow. Investors say they fear their property could be taken and court cases take years. Which explanation fits best?", options:[
      {t:"Diminishing returns: the country already has too much capital", why:"A low-income country usually has little capital, so new machines should add a lot. Something else is holding growth back."},
      {t:"Geography: the climate stops machines from working", why:"The question doesn’t mention the climate. The investors talk about property and courts."},
      {t:"Weak institutions: insecure property rights and slow courts discourage investment", ok:true, why:"People invest more and use capital better when their property is safe and the courts are fair and working."},
@@ -2021,7 +2021,7 @@ ICA.addUnit({
      {t:"Workers worked much longer hours", why:"Longer hours raise total output, but not output per hour."},
      {t:"The statistics must be wrong, because average productivity can’t rise if no sector improves", why:"The average can rise anyway, because it also depends on how many people work in each activity."},
      {t:"Prices rose, which raised measured productivity", why:"Productivity is measured with real output, so it doesn’t rise just because prices do."}]},
-   {id:"e2u15-q36", lesson:"e2u15-l6", level:3, q:"Diego says: “AI will make workers more productive, so total employment is sure to fall.” Based on the lesson, what is the most balanced reply?", options:[
+   {id:"e2u15-q36", lesson:"e2u15-l6", level:3, q:"Diego says: “AI will make workers more productive, so total employment is sure to fall.” What is the most balanced reply?", options:[
      {t:"He is right: higher productivity always means fewer jobs", why:"In the past, it went differently. Farms needed far fewer workers, but new jobs appeared elsewhere, and total jobs grew."},
      {t:"In the past, some jobs ended and new ones grew elsewhere, though the change was hard for many; economists disagree about AI", ok:true, why:"This reply says what happened in the past, what it cost the workers, and that the debate about AI is still open."},
      {t:"Productivity has no link to jobs at all", why:"A machine can take over some tasks, so there is a link, even if total jobs have grown over time."},
@@ -2037,7 +2037,7 @@ ICA.addUnit({
      {t:"Any single month in which the unemployment rate rises by more than a very small amount", why:"The NBER looks for a significant, widespread and lasting decline. One month’s change in one measure isn’t enough."},
      {t:"A big fall in activity, spread across the economy, that lasts more than a few months", ok:true, why:"The NBER defines a recession in these words."},
      {t:"A year in which inflation is above 10%", why:"High inflation is a different problem. In a recession, activity falls."}]},
-   {id:"e2u15-q39", lesson:"e2u15-l7", level:2, q:"Quarterly real GDP growth in an imaginary country: +0.6%, −0.3%, −0.4%, −0.1%, +0.2%. Using the rule of thumb, when was the trough?", options:[
+   {id:"e2u15-q39", lesson:"e2u15-l7", level:2, q:"Quarterly real GDP growth in an imaginary country: +0.6%, −0.3%, −0.4%, −0.1%, +0.2%. In which quarter was the trough?", options:[
      {t:"The second quarter", why:"Output fell for the first time in the second quarter. The trough is the last quarter of falling output."},
      {t:"The fourth quarter", ok:true, why:"Output fell in the second, third and fourth quarters and then grew again. So it was lowest in the fourth quarter."},
      {t:"The first quarter", why:"The first quarter was the peak, because after it output started falling."},
@@ -2114,7 +2114,7 @@ ICA.addUnit({
      {t:"Retraining always fails, so it should never be used", why:"Studies of training have mixed results, not only bad ones. What matters is that the response fits the cause."},
      {t:"Unemployment in recessions is mostly frictional, so nothing needs to be done, as people will soon find new jobs again", why:"A recession mainly raises cyclical unemployment, not frictional unemployment."},
      {t:"Retraining raises the natural rate", why:"If anything, good training lowers structural unemployment. The problem is that it doesn’t help with cyclical unemployment."}]},
-   {id:"e2u15-q54", lesson:"e2u15-l9", level:3, q:"Two countries debate unemployment benefits. Country N gives long, generous benefits; Country P gives short, small ones. Which statement best reflects the evidence described in the lesson?", options:[
+   {id:"e2u15-q54", lesson:"e2u15-l9", level:3, q:"Two countries debate unemployment benefits. Country N gives long, generous benefits; Country P gives short, small ones. Which statement best reflects the evidence?", options:[
      {t:"Benefits have no effect at all on how long people stay unemployed", why:"Some studies do find that people stay unemployed a little longer when benefits are more generous or last longer."},
      {t:"Generous benefits always cause high unemployment, so they should be cut", why:"Other studies find that the effect is smaller in recessions, and benefits also support income and spending. So there are trade-offs."},
      {t:"Studies differ: some find longer job search with generous benefits, others small effects; countries weigh income support against search", ok:true, why:"This statement describes both sides of the evidence and the trade-off, and it doesn’t take a side."},
@@ -2152,7 +2152,7 @@ ICA.addUnit({
      {t:"All three lose equally", why:"Surprise inflation moves buying power from some people to others. Borrowers with fixed rates can gain."}]},
    /* ---- Lesson 11 (e2u15-l11) ---- */
    {id:"e2u15-q61", lesson:"e2u15-l11", level:1, q:"What is **aggregate demand**?", options:[
-     {t:"The demand for one product in one market", why:"That’s the demand in a single market (Unit 17). Aggregate demand covers the whole economy."},
+     {t:"The demand for one product in one market", why:"That’s the demand in a single market. Aggregate demand covers the whole economy."},
      {t:"Total spending on a country’s goods and services at each overall price level", ok:true, why:"To get aggregate demand, add consumption + investment + government purchases + net exports."},
      {t:"The total amount of goods and services that firms are willing to produce at each price level", why:"What firms are willing to produce in total is called aggregate supply."},
      {t:"The amount of money in the economy", why:"Money matters for spending, but aggregate demand is the total spending on output."}]},

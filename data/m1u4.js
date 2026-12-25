@@ -2507,7 +2507,7 @@ ICA.addUnit({
      "id": "m1u4-l3-x6",
      "after": 5,
      "type": "spot",
-     "q": "Imagine this post online. Tap the claims that go **too far**.",
+     "q": "Imagine a post online about major and minor. Tap the claims that go **too far**.",
      "ask": "wrong",
      "parts": [
       {
@@ -2525,7 +2525,7 @@ ICA.addUnit({
       {
        "t": "Speed and loudness change the mood, too.",
        "flag": false,
-       "why": "You heard this yourself when the same notes were played slow and fast."
+       "why": "This is true. The same notes can sound calm or lively, depending on speed and loudness."
       },
       " ",
       {
@@ -3759,7 +3759,7 @@ ICA.addUnit({
       {
        "t": "D to F",
        "b": 1,
-       "why": "From D to F, there are only 3 half steps, because E–F is a narrow place."
+       "why": "From D to F, there are only 3 half steps, because E to F is just a half step."
       },
       {
        "t": "F to A",
@@ -3769,7 +3769,7 @@ ICA.addUnit({
       {
        "t": "A to C",
        "b": 1,
-       "why": "From A to C, there are only 3 half steps, because B–C is a narrow place."
+       "why": "From A to C, there are only 3 half steps, because B to C is just a half step."
       },
       {
        "t": "G to B",
@@ -3779,7 +3779,7 @@ ICA.addUnit({
       {
        "t": "E to G",
        "b": 1,
-       "why": "From E to G, there are only 3 half steps, because E–F is a narrow place."
+       "why": "From E to G, there are only 3 half steps, because E to F is just a half step."
       }
      ]
     },
@@ -3845,7 +3845,7 @@ ICA.addUnit({
      "id": "m1u4-l5-x7",
      "after": 5,
      "type": "spot",
-     "q": "Look at these notes about intervals. Tap the ones that are **wrong**.",
+     "q": "Look at these sentences about intervals. Tap the ones that are **wrong**.",
      "ask": "wrong",
      "parts": [
       {
@@ -6762,7 +6762,7 @@ ICA.addUnit({
    "id": "m1u4-q34",
    "lesson": "m1u4-l6",
    "level": 2,
-   "q": "A pattern is too high for your voice. What can you do and still train your ear?",
+   "q": "You’re practicing a short pattern of notes, and it’s too high for your voice. What can you do and still train your ear?",
    "options": [
     {
      "t": "Sing it an octave lower",

@@ -79,7 +79,7 @@ ICA.addUnit({
       ["GA is the only correct American accent.","No accent is more correct than another."],
       ["GA is a form of American grammar.","GA is an accent, so it’s about pronunciation. Grammar is a separate matter."]
     ]),
-    {id:"e6u4-l1-x2", type:"sort", q:"In GA, is the /t/ or /d/ in each word usually a flap [ɾ]?", buckets:["Usually a flap","Not a flap"], items:[
+    {id:"e6u4-l1-x2", type:"sort", q:"In General American (GA), is the /t/ or /d/ in each word usually a flap [ɾ]?", buckets:["Usually a flap","Not a flap"], items:[
       {t:"water", b:0, why:"The /t/ is between two vowels, and the second is unstressed."},
       {t:"city", b:0, why:"The /t/ comes between /ɪ/ and an unstressed /i/."},
       {t:"attack", b:1, why:"The /t/ in *attack* comes before a stressed vowel, so it isn’t flapped."},
@@ -90,10 +90,10 @@ ICA.addUnit({
       {t:"writer", b:0, why:"The first syllable of *writer* is stressed and the second one isn’t, so the /t/ between them is usually a flap."}
     ]},
     {id:"e6u4-l1-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"Webster publishes a spelling book (1783)", why:"No other date in the lesson is earlier than 1783."},
-      {t:"Webster publishes *An American Dictionary of the English Language* (1828)", why:"The dictionary came 45 years after the spelling book."},
-      {t:"Labov publishes his New York department-store study (1966)", why:"Labov’s study came in the 1960s, long after Webster’s books."},
-      {t:"Labov, Ash and Boberg publish the *Atlas of North American English* (2006)", why:"The atlas came out in 2006, so it’s the latest of the four."}
+      {t:"Noah Webster publishes a spelling book", why:"Webster’s spelling book came out in 1783, and schools used it for generations."},
+      {t:"Webster publishes *An American Dictionary of the English Language*", why:"The dictionary came out in 1828, 45 years after the spelling book."},
+      {t:"Labov publishes his study of speech in New York department stores", why:"Labov’s study came out in 1966, long after Webster’s books."},
+      {t:"Labov, Ash and Boberg publish the *Atlas of North American English*", why:"The atlas came out in 2006, so it’s the latest of the four."}
     ]},
     {id:"e6u4-l1-x4", type:"match", q:"Match each term to its description.", pairs:[
       ["Rhotic","The *r* after a vowel is pronounced, as in *car* and *store*","GA speakers pronounce this *r*, so GA is rhotic."],
@@ -105,7 +105,7 @@ ICA.addUnit({
     {id:"e6u4-l1-x5", type:"spot", q:"A student wrote these notes after Lesson 1. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
       "“", {t:"Flapping is a sign of careless speech.", flag:true, why:"Flapping follows a rule, and many careful speakers do it too. The word *careless* judges people and doesn’t describe the sound."}, " ", {t:"GA is rhotic.", flag:false, why:"GA speakers pronounce the *r* after a vowel, so the note is right."}, " ", {t:"Every person in New York City drops the *r*.", flag:true, why:"This note goes too far. Traditional New York speech was non-rhotic, but younger speakers are more often rhotic."}, " ", {t:"Webster promoted many American spellings.", flag:false, why:"Webster did promote them. Some of these spellings weren’t new, but he made them more widely known."}, " ", {t:"The cot–caught merger is found everywhere in the US in the same way.", flag:true, why:"The merger is common in some regions and rare in others, so it isn’t found *everywhere*."}, "”"
     ]},
-    {id:"e6u4-l1-x6", type:"number", q:"How many flaps do you expect in GA in this sentence: “A city writer got better water.” Count only a /t/ or /d/ between two vowels, with the second vowel unstressed.", answer:4, tol:0, unit:"flaps", why:"The flaps are in *city*, *writer*, *better* and *water*. The /t/ in *got* comes before *b*, a consonant, so it isn’t between vowels.", wrongs:[{v:5, tol:0, why:"You probably counted *got*. Its /t/ comes before the consonant /b/, so it isn’t flapped here."},{v:3, tol:0, why:"You missed one word. Check *writer*, where the /t/ is between a stressed and an unstressed vowel."}], hint2:"Check each /t/: is it between two vowels, with the second unstressed?"},
+    {id:"e6u4-l1-x6", type:"number", q:"How many flaps do you expect in General American (GA) in this sentence: “A city writer got better water.” Count only a /t/ or /d/ between two vowels, with the second vowel unstressed.", answer:4, tol:0, unit:"flaps", why:"The flaps are in *city*, *writer*, *better* and *water*. The /t/ in *got* comes before *b*, a consonant, so it isn’t between vowels.", wrongs:[{v:5, tol:0, why:"You probably counted *got*. Its /t/ comes before the consonant /b/, so it isn’t flapped here."},{v:3, tol:0, why:"You missed one word. Check *writer*, where the /t/ is between a stressed and an unstressed vowel."}], hint2:"Check each /t/: is it between two vowels, with the second unstressed?"},
     M("e6u4-l1-x7","You will hear a speaker from Columbus, Ohio. As the lesson explains, GA and most accents of the Midwest are rhotic, so listen for the *r* in *store*, *her* and *brother*. Which description is the typical pattern for this region?",1,[
       ["The *r* after a vowel is usually not pronounced.","This is typical of non-rhotic accents, such as traditional Boston speech."],
       ["The *r* after a vowel is usually pronounced.","GA and the accents of the Midwest typically have this *r*. The answer comes from the typical pattern, not from this one recording, so notice if this speaker follows it."],
@@ -197,10 +197,10 @@ ICA.addUnit({
       {t:"That is what it is.", b:1, why:"The final *is* is stressed, so you can’t contract it. You can contract only the first *is*."}
     ]},
     {id:"e6u4-l2-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"Labov publishes his study of *r* in New York department stores (1966)", why:"Labov published this study in the mid-1960s."},
-      {t:"Labov writes about the logic of nonstandard English and the copula (1969)", why:"Labov’s two works from 1969 came three years after the 1966 study."},
-      {t:"The Oakland school board passes its resolution (December 1996)", why:"The 1990s have two events here, and the first resolution came before the revised one."},
-      {t:"The board revises the resolution, and the LSA issues a statement (January 1997)", why:"The board could only revise the resolution after it had passed the first one."}
+      {t:"Labov publishes his study of *r* in New York department stores", why:"Labov published this study in 1966."},
+      {t:"Labov writes about the logic of nonstandard English and the copula", why:"This work by Labov came out in 1969, three years after the department-store study."},
+      {t:"The Oakland school board passes a resolution on its Black students’ speech", why:"The board passed this first resolution in December 1996."},
+      {t:"The board revises the resolution, and the Linguistic Society of America issues a statement", why:"Both came in January 1997. The board could only revise the resolution after it had passed it."}
     ]},
     {id:"e6u4-l2-x4", type:"match", q:"Match each feature or term to its description.", pairs:[
       ["Habitual *be*","*She be working* means that she works regularly","*She be working* describes a habit. *She working* means that she’s working now."],
@@ -212,7 +212,7 @@ ICA.addUnit({
     {id:"e6u4-l2-x5", type:"spot", q:"A student wrote these notes after Lesson 2. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
       "“", {t:"AAE is lazy English with no rules.", flag:true, why:"AAE has regular rules. One example is the link between contraction and deletion."}, " ", {t:"Not every African American uses AAE.", flag:false, why:"The use of AAE varies by speaker and by situation, so the note is right."}, " ", {t:"Chicano English is the English of people who are learning the language.", flag:true, why:"Chicano English is a native variety, and many of its speakers learned English first."}, " ", {t:"Labov’s rule links deletion in AAE to contraction in standard English.", flag:false, why:"The note gives the rule correctly. AAE can delete the verb where standard English can contract it."}, " ", {t:"Switching between Spanish and English shows that a speaker does not know either language well.", flag:true, why:"Speakers who switch need skill in both languages, and code-switching follows grammatical rules."}, "”"
     ]},
-    {id:"e6u4-l2-x6", type:"number", q:"Read these four standard-English sentences: (1) She is tired. (2) Yes, she is. (3) They are ready. (4) I know where it is. In how many of them can *is* or *are* be contracted, so that Labov’s rule allows deletion in AAE?", answer:2, tol:0, unit:"sentences", why:"You can contract the verb in sentences 1 and 3 (*She’s tired*, *They’re ready*). In sentences 2 and 4, the verb is stressed at the end, so you can’t. The answer is 2.", wrongs:[{v:4, tol:0, why:"You counted all four. A verb at the end of a sentence or clause can’t be contracted."},{v:1, tol:0, why:"You found only one. Check sentence 3, because *They’re ready* is possible."}], hint2:"Ask: can the verb be written as ’s or ’re? Which verbs are at the end?"},
+    {id:"e6u4-l2-x6", type:"number", q:"In African American English (AAE), *is* or *are* can be left out where standard English can contract it. In how many of these can it be left out? (1) She is tired. (2) Yes, she is. (3) They are ready. (4) I know where it is.", answer:2, tol:0, unit:"sentences", why:"You can contract the verb in sentences 1 and 3 (*She’s tired*, *They’re ready*). In sentences 2 and 4, the verb is stressed at the end, so you can’t. The answer is 2.", wrongs:[{v:4, tol:0, why:"You counted all four. A verb at the end of a sentence or clause can’t be contracted."},{v:1, tol:0, why:"You found only one. Check sentence 3, because *They’re ready* is possible."}], hint2:"Ask: can the verb be written as ’s or ’re? Which verbs are at the end?"},
     M("e6u4-l2-x7","A classmate reads *He be at the store* and says, “That is wrong, because *be* does not agree with *he*.” Which reply is the best?",1,[
       ["“You are right. It is a mistake.”","This reply judges AAE by the rules of another variety."],
       ["“In AAE, *be* here marks a habit, and it follows its own rule.”","The sentence means something like *He is at the store regularly*. Agreement is a rule of standard English, but not of every variety. The reply describes the feature and names the variety that it belongs to."],
@@ -296,7 +296,7 @@ ICA.addUnit({
       ["It raises the start of /aɪ/ and /aʊ/ before voiceless consonants.","You can hear it in *write* and *house* (the noun). Before voiced consonants, the start of the vowel is lower."],
       ["It happens only in Canada, and in no other place where English is spoken.","Researchers also report raising in parts of the northern US."]
     ]),
-    {id:"e6u4-l3-x2", type:"sort", q:"In a typical Canadian accent, does the vowel in each word have a raised start?", buckets:["Raised start (before a voiceless sound)","Lower start (before a voiced sound or at the end)"], items:[
+    {id:"e6u4-l3-x2", type:"sort", q:"In a typical Canadian accent, some words have a vowel with a raised start, where the tongue begins higher. Does the vowel in each word have one?", buckets:["Raised start (before a voiceless sound)","Lower start (before a voiced sound or at the end)"], items:[
       {t:"write", b:0, why:"The next sound after the vowel is /t/, and /t/ is voiceless."},
       {t:"ride", b:1, why:"The next sound after the vowel is /d/, and /d/ is voiced."},
       {t:"life", b:0, why:"The vowel comes before /f/, which is voiceless."},
@@ -306,7 +306,7 @@ ICA.addUnit({
       {t:"how", b:1, why:"No sound follows the vowel in *how*, so its start is lower."},
       {t:"mouth", b:0, why:"The vowel comes before /θ/, which is voiceless."}
     ]},
-    {id:"e6u4-l3-x3", type:"order", q:"Put the steps in the best order for predicting the vowel in a word such as *outside*.", items:[
+    {id:"e6u4-l3-x3", type:"order", q:"In Canadian English, some vowels can have a raised start, where the tongue begins higher. Put the steps in the best order for predicting this in a word such as *outside*.", items:[
       {t:"Find the diphthong /aʊ/ or /aɪ/ in the word", why:"The rule applies only to these two vowels."},
       {t:"Look at the sound that comes right after it", why:"The rule depends on the next sound."},
       {t:"Decide whether that sound is voiceless or voiced", why:"The sound after the vowel in *outside* is /t/, which is voiceless."},
@@ -402,7 +402,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    M("e6u4-l4-x1","Which statement about the broad–general–cultivated scale is the most accurate?",2,[
+    M("e6u4-l4-x1","Which statement about the broad–general–cultivated scale of accents is the most accurate?",2,[
       ["It ranks speakers from the worst to the best.","The three labels are points on a scale. They don’t rank people."],
       ["It describes three separate languages.","These are three points on one scale, and there are no sharp lines between them."],
       ["It describes three points on one scale, and the general point is the form that most speakers use.","Mitchell and Delbridge (1965) used these three labels for the scale."],
@@ -419,10 +419,10 @@ ICA.addUnit({
       {t:"A flap in the middle of *water*", b:2, why:"Flapping is common in both countries."}
     ]},
     {id:"e6u4-l4-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"British colonization begins at Sydney (1788)", why:"No other date in the lesson is earlier than 1788."},
-      {t:"The Treaty of Waitangi (1840)", why:"The treaty was signed in 1840, when the colony at Sydney already existed."},
-      {t:"Mitchell and Delbridge publish their study of Australian speech (1965)", why:"This study appeared in the middle of the 20th century."},
-      {t:"Te reo Māori becomes an official language of New Zealand (1987)", why:"The law on te reo Māori dates from 1987, so it’s the latest of the four."}
+      {t:"British colonization begins at Sydney", why:"The British started their colony at Sydney in 1788."},
+      {t:"The Treaty of Waitangi is signed in New Zealand", why:"The treaty was signed in 1840, when the colony at Sydney already existed."},
+      {t:"Mitchell and Delbridge publish their study of Australian speech", why:"This study appeared in 1965."},
+      {t:"Te reo Māori becomes an official language of New Zealand", why:"The law on te reo Māori dates from 1987, so it’s the latest of the four."}
     ]},
     {id:"e6u4-l4-x4", type:"match", q:"Match each term to its description.", pairs:[
       ["High rising terminal","A rise in pitch at the end of a statement","This rise has several uses, and it doesn’t usually mean that the speaker is in doubt."],
@@ -519,7 +519,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    M("e6u4-l5-x1","Which of these is the most careful claim about a recording?",2,[
+    M("e6u4-l5-x1","You hear a recording of one speaker. Which of these is the most careful claim?",2,[
       ["“South Africans have the best accent.”","This claim ranks accents, and no accent can be “the best.”"],
       ["“Everyone from Cape Town is non-rhotic, because this Cape Town speaker is non-rhotic.”","One speaker can’t show how a whole city speaks, because speakers vary."],
       ["“This Sydney speaker had no *r* in *store*, as is typical. One speaker is one person.”","The listener says what they heard in *store* and compares it with the typical pattern in Australia. The claim also has a limit, because one speaker is only one person."],
@@ -529,9 +529,9 @@ ICA.addUnit({
       {t:"Toronto", b:0, why:"Toronto is in Canada, and Canadian English is typically rhotic."},
       {t:"Sydney", b:1, why:"Sydney is in Australia, and Australian English is typically non-rhotic."},
       {t:"White South African English", b:1, why:"Descriptions of White South African English say that it’s typically non-rhotic."},
-      {t:"Dublin (Unit 3)", b:0, why:"Most accents in Ireland are rhotic."},
+      {t:"Dublin", b:0, why:"Most accents in Ireland are rhotic."},
       {t:"Auckland", b:1, why:"Auckland is in New Zealand, where English is typically non-rhotic."},
-      {t:"London (Unit 3)", b:1, why:"London speech is usually non-rhotic."},
+      {t:"London", b:1, why:"London speech is usually non-rhotic."},
       {t:"Columbus, Ohio", b:0, why:"Columbus is in the Midwest, where English is typically rhotic."},
       {t:"Perth", b:1, why:"Perth is in Australia too, so its English is typically non-rhotic, as in Sydney."}
     ]},
@@ -844,14 +844,14 @@ ICA.addUnit({
      ["A vowel that is always shorter than in *rid*","The Southern pattern isn’t about a shorter vowel."],
      ["A vowel that starts higher before voiceless sounds, as in *write*","A higher start before voiceless sounds is typical of Canadian raising."],
      ["The same vowel as in *boot*","Southern speakers don’t use the *boot* vowel in *ride*."]]),
-   Q("e6u4-q08","e6u4-l1",2,"What did Labov (1966) find in the New York department stores?",1,[
+   Q("e6u4-q08","e6u4-l1",2,"What did Labov (1966) find about the *r* in New York department stores?",1,[
      ["Salespeople in every store pronounced the *r* in the same way.","The salespeople pronounced the *r* more often in some stores than in others."],
-     ["The *r* was pronounced more in higher-status stores, and more in a careful repeat.","Labov showed that speech varies in regular ways with social class and style."],
+     ["The *r* was pronounced more in higher-status stores, and more when people carefully repeated their answer.","Labov showed that speech varies in regular ways with social class and style."],
      ["Only young salespeople pronounced the *r*.","Labov compared different stores and styles of speech."],
      ["Nobody pronounced the *r*.","Many salespeople did pronounce the *r*, some more often than others."]]),
    Q("e6u4-q09","e6u4-l1",3,"Priya listens to one older speaker from Boston and says, “I heard an *r* in *store*, so Boston English is rhotic.” What is wrong with this claim?",2,[
      ["Nothing is wrong.","Priya heard only one speaker, so the claim goes too far."],
-     ["The speaker must be from New York.","The archive says where the speaker is from."],
+     ["The speaker must be from New York.","Priya knows that the speaker is from Boston, so that isn’t the problem."],
      ["One speaker cannot show a whole city, and Boston speech varies.","Traditional Boston speech was non-rhotic, but younger speakers are more often rhotic. A careful claim would name one speaker, a typical pattern and a limit."],
      ["Boston speakers never pronounce the *r*, so the speaker cannot be from Boston.","Boston speech varies more than this."]]),
    /* ---- Lesson 2 ---- */
@@ -865,7 +865,7 @@ ICA.addUnit({
      ["Noah Webster","Webster worked in the early 1800s, so this is much too late for him."],
      ["Peter Trudgill","Trudgill is a British sociolinguist, but this work is by somebody else."],
      ["Diana Eades","Eades writes about Aboriginal English."]]),
-   Q("e6u4-q12","e6u4-l2",2,"Which standard-English sentence has an *is* that AAE cannot leave out, according to Labov’s rule?",1,[
+   Q("e6u4-q12","e6u4-l2",2,"African American English (AAE) can leave out *is* only where standard English can contract it. Which standard-English sentence has an *is* that AAE can’t leave out?",1,[
      ["She is tired.","Standard English can shorten this to *She’s tired*, so AAE can leave out the *is*."],
      ["Yes, she is.","You can’t shorten this to *Yes, she’s* in standard English, so AAE can’t leave out the *is* either."],
      ["They are ready.","Standard English can shorten this to *They’re ready*, so AAE can leave out the verb."],
@@ -875,7 +875,7 @@ ICA.addUnit({
      ["The recordings were too long.","The length of the recordings isn’t the reason."],
      ["The archive gives no ethnicity, so any label would be a guess.","The course would have to guess before it could label a clip as one of these varieties. A label for a real person should be based on evidence."],
      ["The varieties are not spoken today.","Many people speak these varieties today."]]),
-   Q("e6u4-q14","e6u4-l2",2,"Which sentence describes the Oakland resolution (1996) in the most neutral way?",1,[
+   Q("e6u4-q14","e6u4-l2",2,"In 1996, the school board in Oakland, California, passed a resolution on its Black students’ speech. Which sentence describes it in the most neutral way?",1,[
      ["It was a plan to stop teaching English.","The resolution said that it wanted to help students learn Standard English."],
      ["It proposed using students’ home speech to help teach Standard English.","This sentence only says what was proposed. The resolution then led to a national debate."],
      ["It was supported by every linguist on every detail, and nobody at all objected.","The linguists’ society supported using home varieties in teaching, but it didn’t agree with every detail."],
@@ -924,7 +924,7 @@ ICA.addUnit({
    Q("e6u4-q23","e6u4-l3",2,"What does research say about the stereotype that Canadians say *about* with the vowel of *boot*?",1,[
      ["It is correct.","The vowel in *about* still glides, so it isn’t the vowel of *boot*."],
      ["Research does not support it, because the vowel still glides.","Because of Canadian raising, the vowel starts higher than in much of the US. It’s still a diphthong, though."],
-     ["It is correct, but only in Newfoundland and in other parts of the east.","The lesson says that Newfoundland English is different, but not in this way. Research doesn’t support the stereotype."],
+     ["It is correct, but only in Newfoundland and in other parts of the east.","Newfoundland English is different, but not in this way. Research doesn’t support the stereotype."],
      ["It is correct for older speakers only.","Research doesn’t show this for older speakers."]]),
    Q("e6u4-q24","e6u4-l3",2,"What does the Canadian Shift involve?",2,[
      ["A change in the spelling of Canadian words","The Canadian Shift is about sounds, not spelling."],
@@ -956,7 +956,7 @@ ICA.addUnit({
      ["Broad, general and cultivated","Mitchell and Delbridge (1965) used these three labels."],
      ["Old, middle and new","Mitchell and Delbridge didn’t use these labels."],
      ["North, central and south","The scale isn’t about the regions of Australia."],
-     ["Formal, informal and slang","These words describe how formal a situation is. The study used other labels for its scale."]]),
+     ["Formal, informal and slang","These words describe how formal a situation is. Mitchell and Delbridge used other labels for their scale."]]),
    Q("e6u4-q30","e6u4-l4",2,"Which statement about the high rising terminal is accurate?",2,[
      ["It is found only in Australia.","Researchers have found this rise in many varieties."],
      ["It always means that the speaker is unsure of what he or she says.","Studies show several uses, and doubt isn’t the usual one."],
@@ -1021,7 +1021,7 @@ ICA.addUnit({
    Q("e6u4-q42","e6u4-l5",2,"Which statement about the BATH vowel is the most accurate?",1,[
      ["It is long in all of the US.","In the US, the BATH vowel is short."],
      ["It is typically short in the US and Canada, and long in southern England.","Many White South African accents also have the long vowel. In Australia, *ask* and *bath* are long, but words such as *dance* vary by region."],
-     ["It is the same in every variety in this unit, because they all come from England.","The varieties in this unit don’t all have the same BATH vowel."],
+     ["It is the same in the US, Australia and South Africa, because their English came from England.","These countries don’t all have the same BATH vowel."],
      ["It is short in southern England.","Southern England has a long vowel in BATH words."]]),
    Q("e6u4-q43","e6u4-l5",2,"Why must the racial labels in research on South African English be used with care?",3,[
      ["They are new words.","The labels aren’t new. They come from the history of apartheid."],

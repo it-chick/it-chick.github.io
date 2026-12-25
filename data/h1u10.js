@@ -393,7 +393,7 @@ ICA.addUnit({
      "id": "h1u10-l1-x3",
      "after": 1,
      "type": "sort",
-     "q": "You’re packing the smallest kit for a trip. What do you need for almost every repair, and what is only nice to have?",
+     "q": "You’re packing the smallest sewing kit for a trip. What do you need for almost every repair, and what is only nice to have?",
      "buckets": [
       "Almost every repair",
       "Nice to have"
@@ -460,7 +460,7 @@ ICA.addUnit({
      "id": "h1u10-l1-x5",
      "after": 5,
      "type": "spot",
-     "q": "A friend describes the first try. Tap the parts that make sewing harder.",
+     "q": "A friend describes their first try at sewing by hand. Tap the parts that make sewing harder.",
      "ask": "makes sewing harder",
      "parts": [
       {
@@ -962,7 +962,7 @@ ICA.addUnit({
      "id": "h1u10-l2-x2",
      "after": 3,
      "type": "order",
-     "q": "Put one backstitch in order.",
+     "q": "Put the steps of one backstitch in order.",
      "items": [
       {
        "t": "Come up one stitch away from the end of the line",
@@ -1011,7 +1011,7 @@ ICA.addUnit({
      "id": "h1u10-l2-x4",
      "after": 3,
      "type": "sort",
-     "q": "Is it true for running stitch or for backstitch?",
+     "q": "Is each fact true for running stitch or for backstitch?",
      "buckets": [
       "Running stitch",
       "Backstitch"
@@ -1090,9 +1090,9 @@ ICA.addUnit({
       },
       " ",
       {
-       "t": "I never pulled the thread to close the ladder.",
+       "t": "I never pulled the thread to close the opening.",
        "flag": true,
-       "why": "If you don’t pull the thread gently, the steps of the ladder stay open and people can see them."
+       "why": "If you don’t pull the thread gently, the opening doesn’t close and people can see the stitches."
       }
      ]
     },
@@ -2102,7 +2102,7 @@ ICA.addUnit({
       {
        "t": "Boro is patched and mended cloth from Japan.",
        "flag": false,
-       "why": "This is how the lesson describes boro."
+       "why": "This part is right. Boro is cloth from Japan that was patched and mended again and again."
       },
       " ",
       {
@@ -2531,7 +2531,7 @@ ICA.addUnit({
      "id": "h1u10-l5-x1",
      "after": 1,
      "type": "match",
-     "q": "Match each part to its job.",
+     "q": "Match each part of a sewing machine to its job.",
      "pairs": [
       [
        "Feed dogs",
@@ -2559,7 +2559,7 @@ ICA.addUnit({
      "id": "h1u10-l5-x2",
      "after": 2,
      "type": "order",
-     "q": "Put the path of the upper thread in order.",
+     "q": "On a sewing machine, what path does the upper thread take? Put the parts in order.",
      "items": [
       {
        "t": "Spool",
@@ -2587,7 +2587,7 @@ ICA.addUnit({
      "id": "h1u10-l5-x3",
      "after": 3,
      "type": "sort",
-     "q": "Is this a safe habit, or should you change it?",
+     "q": "You’re using a sewing machine. Is this a safe habit, or should you change it?",
      "buckets": [
       "Safe habit",
       "Change it"
@@ -2624,7 +2624,7 @@ ICA.addUnit({
      "id": "h1u10-l5-x4",
      "after": 6,
      "type": "mcq",
-     "q": "There’s a nest of thread under the cloth. What do you check first?",
+     "q": "You’re sewing on a machine, and there’s a nest of thread under the cloth. What do you check first?",
      "options": [
       {
        "t": "Whether the cloth has the right color",
@@ -3058,7 +3058,7 @@ ICA.addUnit({
      "id": "h1u10-l6-x2",
      "after": 2,
      "type": "order",
-     "q": "Put the steps of the pincushion in order.",
+     "q": "You’re sewing a pincushion. Put the steps in order.",
      "items": [
       {
        "t": "Lay the squares together, pretty sides inside",
@@ -3114,7 +3114,7 @@ ICA.addUnit({
      "id": "h1u10-l6-x4",
      "after": 2,
      "type": "spot",
-     "q": "Somebody describes a first cushion. Tap the parts that will cause a problem.",
+     "q": "Somebody describes how they sewed their first cushion. Tap the parts that will cause a problem.",
      "ask": "will cause a problem",
      "parts": [
       {
@@ -4146,7 +4146,7 @@ ICA.addUnit({
    "id": "h1u10-q36",
    "lesson": "h1u10-l6",
    "level": 3,
-   "q": "You planned a big quilt, and you haven’t started for two months. You’d still love to sew. What fits the advice in this lesson best?",
+   "q": "You planned a big quilt, and you haven’t started for two months. You’d still love to sew. What is the best next step?",
    "options": [
     {
      "t": "Make one small thing that you can finish in an evening",

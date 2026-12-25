@@ -270,7 +270,7 @@ ICA.addUnit({
       {v:56, tol:0, why:"You calculated 4 × $14, but the first year costs only $2."},
       {v:16, tol:0, why:"You added one year at $2 and one at $14. The question asks for four years."}
     ]},
-    {id:"t2u5-l6-x2", type:"mcq", after:2, q:"Hana uses the function from Your turn 2:\n\n`function totalCost(first, renewal, years) {`\n`  return first + renewal * (years - 1);`\n`}`\n`console.log(totalCost(4, 15, 1));`\n\nWhat does Console output show?", options:[
+    {id:"t2u5-l6-x2", type:"mcq", after:2, q:"Hana writes a function for the total cost of a domain over several years:\n\n`function totalCost(first, renewal, years) {`\n`  return first + renewal * (years - 1);`\n`}`\n`console.log(totalCost(4, 15, 1));`\n\nWhat does the console show?", options:[
       {t:"`4`", ok:true, why:"With one year, `years - 1` is 0, so `renewal * 0` is 0. Only the first-year price is left: 4 + 0 = 4."},
       {t:"`19`", why:"You added one renewal. In one year there are no renewals, because `years - 1` is 0."},
       {t:"`15`", why:"15 is the renewal price. In the first year, you pay the first-year price, and that’s 4."},
@@ -2094,7 +2094,7 @@ ICA.addUnit({
      {t:"Create `images/notes.txt` to make the folder, then upload there", ok:true, why:"When Hana types a slash in a new file’s name, GitHub creates a folder. Then she opens the folder and uses Add file → Upload files, because uploads go into the folder she’s viewing."},
      {t:"Drag the whole folder from the phone’s home screen onto the page", why:"You can’t drag a folder into a browser page on a phone."},
      {t:"Rename each photo to start with `images-` before uploading it", why:"This only changes the name of each photo. The files still aren’t in a folder, so links to `images/…` would fail."},
-     {t:"It’s impossible without a computer", why:"Hana can do it on her phone with the folder trick from the lesson."}
+     {t:"It’s impossible without a computer", why:"Hana can do it on her phone: when she types a slash in a new file’s name, GitHub creates a folder."}
    ]},
    {id:"t2u5-q16", lesson:"t2u5-l7", level:2, q:"Where can you watch a GitHub Pages deploy and read its log?", options:[
      {t:"The repository’s Actions tab", ok:true, why:"Each deploy is a workflow run in this tab, and it has a status and a log."},

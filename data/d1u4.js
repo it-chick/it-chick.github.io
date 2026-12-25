@@ -129,7 +129,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u4-l1-x1", after:0, type:"order", q:"Put the color event in order, from start to finish.", items:[
+    {id:"d1u4-l1-x1", after:0, type:"order", q:"Put the steps of seeing a color in order, from start to finish.", items:[
       {t:"A light source gives off light of many wavelengths", why:"Everything starts with a light source, because there’s no color without light."},
       {t:"An object absorbs some wavelengths and sends others back", why:"When the light hits an object, the object changes it by absorbing some of the wavelengths."},
       {t:"Cone cells in the eye respond to the light", why:"The light that the object sends back reaches your eye, and the cone cells respond to it."},
@@ -454,15 +454,15 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u4-l3-x1", after:1, type:"mcq", q:"In the Color Studio, which color is opposite red on the wheel?", options:[
-      {t:"Cyan", ok:true, why:"The Color Studio uses the light wheel. On that wheel, cyan is opposite red."},
-      {t:"Green", why:"Green is opposite red on the traditional painter’s wheel, but the Color Studio uses the light wheel."},
+    {id:"d1u4-l3-x1", after:1, type:"mcq", q:"On the light (screen) color wheel, which color is opposite red?", options:[
+      {t:"Cyan", ok:true, why:"The opposite of red on the light wheel is cyan."},
+      {t:"Green", why:"Green is opposite red on the traditional painter’s wheel, but not on the light wheel."},
       {t:"Yellow", why:"Yellow is on the same side of the wheel as red, so it can’t be its opposite."},
       {t:"Black", why:"Black isn’t a hue, so you won’t find it on the wheel."}
     ]},
     {id:"d1u4-l3-x2", after:2, type:"match", q:"Match each palette to its harmony.", pairs:[
       ["Orange, red-orange and yellow-orange","Analogous","These three colors are neighbors on the wheel, so they’re analogous."],
-      ["Red and cyan","Complementary","Red and cyan are opposites on the light wheel, and that’s the wheel the Color Studio uses."],
+      ["Red and cyan","Complementary","Red and cyan are opposites on the light wheel, the one that screens use."],
       ["Red, green and blue, evenly spaced","Triadic","A triadic palette has three hues, and each one is a third of the circle away from the next."],
       ["Navy, mid blue and pale blue","Monochrome","All three colors are blue, so there’s one hue in different values."]
     ]},
@@ -815,7 +815,7 @@ ICA.addUnit({
       {t:"Both work equally", why:"A doesn’t work as well, because readers have to know which color convention it follows."}
     ]},
     {id:"d1u4-l5-x5", after:7, type:"mcq", q:"What did Winawer and colleagues (2007) find about Russian speakers and blues?", options:[
-      {t:"They were slightly faster at telling apart blues across their two-word boundary", ok:true, why:"Russian has two basic words for light and dark blue. The study found that this had a small effect on how fast people judged the colors."},
+      {t:"They were slightly faster with blues that have two different Russian names", ok:true, why:"Russian has two basic words for light and dark blue. The study found that this had a small effect on how fast people judged the colors."},
       {t:"They could not see light blue", why:"Everyone in the study could see the colors. Russian speakers only differed in how fast they told them apart."},
       {t:"They saw blue and green as the same color", why:"The study compared light and dark blues. It wasn’t about green."},
       {t:"English speakers showed exactly the same effect at the same boundary between the two blues", why:"The English speakers didn’t show this effect."}
@@ -1300,7 +1300,7 @@ ICA.addUnit({
       {t:"Women have four types of cone cells", why:"The number of cone types doesn’t explain the difference. Look at how CVD is inherited."},
       {t:"It is caused by working in bright light", why:"Inherited CVD is there from birth, so bright light at work can’t cause it."}
     ]},
-    {id:"d1u4-l8-x3", after:1, type:"match", q:"Match each type to what is different.", pairs:[
+    {id:"d1u4-l8-x3", after:1, type:"match", q:"Match each type of color vision deficiency to what is different.", pairs:[
       ["Protanopia","Red-sensitive cones missing","Protanopia is a red–green type of CVD, and reds also look darker."],
       ["Deuteranopia","Green-sensitive cones missing","Deuteranopia belongs to the deutan family, which is the most common kind of CVD."],
       ["Tritanopia","Blue-sensitive cones missing","Tritanopia is rare. People with it confuse blue with green, and yellow with pink."],
@@ -1324,7 +1324,7 @@ ICA.addUnit({
       {t:"B", ok:true, why:"In B, the line styles and the labels tell you which line is which."},
       {t:"Both", why:"A doesn’t work without color, because the two lines have no other difference."}
     ]},
-    {id:"d1u4-l8-x7", after:9, type:"mcq", q:"Hyun-woo’s palette passes every simulation in the Color Studio. What else should he still do?", options:[
+    {id:"d1u4-l8-x7", after:9, type:"mcq", q:"Hyun-woo’s palette passes every color vision simulation. What else should he still do?", options:[
       {t:"Check text contrast and ask people with CVD", ok:true, why:"A simulation is only approximate. It doesn’t check if text is readable or how real people use the design."},
       {t:"Nothing: passing simulations proves the design is accessible", why:"A simulation only shows the strongest form of CVD. It doesn’t check contrast or real use, so it can’t prove that."},
       {t:"Remove all color from the design to be completely safe", why:"Color helps many people, so Hyun-woo should keep it. He just shouldn’t use it as the only clue."},
@@ -1594,13 +1594,13 @@ ICA.addUnit({
       {t:"Because social media apps change all colors", why:"Apps don’t change the colors of your post. The problem is the size."},
       {t:"Because 3 : 1 is only for printed posters", why:"The 3 : 1 rule is for large text on screens too, not only for posters."}
     ]},
-    {id:"d1u4-l10-x2", after:1, type:"mcq", q:"Which set of three versions is the best color study?", options:[
+    {id:"d1u4-l10-x2", after:1, type:"mcq", q:"You’re comparing three color versions of one poster. Which set teaches you the most?", options:[
       {t:"Calm, bold, and one from a photo", ok:true, why:"You learn most when the three versions go in clearly different directions."},
       {t:"Three blues that are only slightly different", why:"These three blues are too similar, so you can’t learn much from comparing them."},
       {t:"Three versions with different words and layouts as well as different colors", why:"If the words and layouts change too, you can’t tell what the color changed."},
       {t:"Three random harmonies without roles or checks", why:"Random palettes without roles often have too little contrast."}
     ]},
-    {id:"d1u4-l10-x9", after:4, type:"mcq", q:"This is one version’s palette, first as most people see it, then simulated for deuteranopia. Which two colors become hard to tell apart?", fig:'<svg viewBox="0 0 340 136"><text class="s" x="10" y="16">Typical</text><rect x="10" y="22" width="76" height="36" fill="#fff7ec" stroke="#999999" stroke-width="1"/><rect x="92" y="22" width="76" height="36" fill="#1d3b3a"/><rect x="174" y="22" width="76" height="36" fill="#c62828"/><rect x="256" y="22" width="76" height="36" fill="#2e7d32"/><text class="s" x="10" y="80">Deuteranopia</text><rect x="10" y="86" width="76" height="36" fill="#fcf9ec" stroke="#999999" stroke-width="1"/><rect x="92" y="86" width="76" height="36" fill="#33343a"/><rect x="174" y="86" width="76" height="36" fill="#817420"/><rect x="256" y="86" width="76" height="36" fill="#756b38"/></svg>', alt:"Two rows of four swatches. Top row, typical: cream, dark teal, red, green. Bottom row, deuteranopia: cream, dark gray, olive brown, and another olive brown that looks almost the same.", cap:"Cream, dark teal, red and green, simulated.", options:[
+    {id:"d1u4-l10-x9", after:4, type:"mcq", q:"Here is a palette, first as most people see it, then simulated for deuteranopia. Which two colors become hard to tell apart?", fig:'<svg viewBox="0 0 340 136"><text class="s" x="10" y="16">Typical</text><rect x="10" y="22" width="76" height="36" fill="#fff7ec" stroke="#999999" stroke-width="1"/><rect x="92" y="22" width="76" height="36" fill="#1d3b3a"/><rect x="174" y="22" width="76" height="36" fill="#c62828"/><rect x="256" y="22" width="76" height="36" fill="#2e7d32"/><text class="s" x="10" y="80">Deuteranopia</text><rect x="10" y="86" width="76" height="36" fill="#fcf9ec" stroke="#999999" stroke-width="1"/><rect x="92" y="86" width="76" height="36" fill="#33343a"/><rect x="174" y="86" width="76" height="36" fill="#817420"/><rect x="256" y="86" width="76" height="36" fill="#756b38"/></svg>', alt:"Two rows of four swatches. Top row, typical: cream, dark teal, red, green. Bottom row, deuteranopia: cream, dark gray, olive brown, and another olive brown that looks almost the same.", cap:"Cream, dark teal, red and green, simulated.", options:[
       {t:"The red and the green", ok:true, why:"In the simulation, both colors turn olive brown, and their values are close too."},
       {t:"The cream and the dark teal", why:"The cream is very light and the teal is very dark, so people can still tell them apart."},
       {t:"The dark teal and the green", why:"In the simulation, the teal turns dark gray. That’s much darker than the olive of the green."},
@@ -1611,13 +1611,13 @@ ICA.addUnit({
       {t:"B", ok:true, why:"In B, the title is the darkest and largest text, so you still see it first without color."},
       {t:"Both equally", why:"The two versions aren’t equal. In A, the title is much paler than the date."}
     ]},
-    {id:"d1u4-l10-x3", after:6, type:"order", q:"Put the testing and choosing steps in order.", items:[
+    {id:"d1u4-l10-x3", after:6, type:"order", q:"You have a few color versions of a poster. Put the testing and choosing steps in order.", items:[
       {t:"Check every text line’s contrast", why:"Check the contrast first. If a version fails, you can fix it or drop it early."},
       {t:"Look at each version in grayscale and in the simulator", why:"Next, check the values and how the colors look to people with CVD."},
       {t:"Show the versions to a few people for five seconds", why:"Show the versions to real people after you’ve done the technical checks."},
       {t:"Choose one and write your reasons", why:"Choose at the end, when you have all the results."}
     ]},
-    {id:"d1u4-l10-x4", after:6, type:"mcq", q:"Version A passes every check but one tester missed the date. Version C passes every check and all testers found the date. Which choice is best supported?", options:[
+    {id:"d1u4-l10-x4", after:6, type:"mcq", q:"You test color versions of an event post. A and C pass every check, but one tester missed the date in A. Everyone found it in C. Which choice is best supported?", options:[
       {t:"C, because more testers found the date", ok:true, why:"The date is the key fact, and more testers found it in version C."},
       {t:"A, because it was made first", why:"It doesn’t matter which version you made first."},
       {t:"Neither, because one tester proves nothing", why:"A small test can’t prove much, but it still gives you useful evidence for your choice."},
@@ -1709,13 +1709,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u4-l11-x1", after:1, type:"mcq", q:"In your final post, you want the date to stand out more. Which change keeps it a fair color study?", options:[
+    {id:"d1u4-l11-x1", after:1, type:"mcq", q:"You’re testing only new colors on an event post, and you want the date to stand out more. Which change keeps the test fair?", options:[
       {t:"Use a darker date color", ok:true, why:"Only the color changes, so you still learn what color can do."},
-      {t:"Make the date bigger", why:"The size is part of the layout. The brief says that words, sizes and positions stay the same."},
+      {t:"Make the date bigger", why:"The size is part of the layout. In a color test, words, sizes and positions stay the same."},
       {t:"Make the date bold", why:"Bold is a change in the type, so it’s no longer a study of color only."},
       {t:"Move the date to the top of the post", why:"Moving the date changes the layout, so it’s no longer a study of color only."}
     ]},
-    {id:"d1u4-l10-x5", after:2, type:"mcq", q:"Why did the date in the original Repair Café post fail?", fig:'<svg viewBox="0 0 340 120"><rect x="10" y="6" width="320" height="100" fill="#fbf7f0" stroke="#999999" stroke-width="1"/><text x="26" y="44" font-weight="bold" style="fill:#1d3b3a">Repair Café</text><text x="26" y="80" font-weight="bold" style="fill:#e07a4d">Sunday, June 7 · 1 to 4 p.m.</text></svg>', alt:"On a cream background, Repair Café in dark teal, and the date in orange.", options:[
+    {id:"d1u4-l10-x5", after:2, type:"mcq", q:"Why does the date on this Repair Café post fail the contrast check?", fig:'<svg viewBox="0 0 340 120"><rect x="10" y="6" width="320" height="100" fill="#fbf7f0" stroke="#999999" stroke-width="1"/><text x="26" y="44" font-weight="bold" style="fill:#1d3b3a">Repair Café</text><text x="26" y="80" font-weight="bold" style="fill:#e07a4d">Sunday, June 7 · 1 to 4 p.m.</text></svg>', alt:"On a cream background, Repair Café in dark teal, and the date in orange.", options:[
       {t:"Its contrast is only 2.79 : 1", ok:true, why:"The orange and the cream are too close in value, so the date is hard to see."},
       {t:"Orange is a bad color for dates", why:"Orange can work as a background, or as text if you make it darker. The problem here is the value contrast."},
       {t:"The date is too long", why:"The length of the date isn’t the problem."},
@@ -1732,7 +1732,7 @@ ICA.addUnit({
       {t:"“The final version does the job better for people scrolling on a phone.”", b:2, why:"The sentence says how well the design does its job for its audience."},
       {t:"“Every color has a role, and the accent marks the date.”", b:1, why:"The sentence explains how the parts work together."}
     ]},
-    {id:"d1u4-l11-x2", after:7, type:"mcq", q:"Dara’s post again. Which change should come first?", fig:'<svg viewBox="0 0 340 212"><rect x="70" y="6" width="200" height="200" fill="#c62828"/><text x="86" y="52" font-weight="bold" style="fill:#ffffff;font-size:24px">Repair</text><text x="86" y="80" font-weight="bold" style="fill:#ffffff;font-size:24px">Café</text><path d="M206 30 H236 L250 72 H192 Z" fill="#7b1fa2"/><rect x="217" y="72" width="8" height="40" fill="#fdd835"/><rect x="199" y="112" width="44" height="8" fill="#fdd835"/><text x="86" y="146" style="fill:#f4a6a6;font-size:13px">Bring something broken.</text><text x="86" y="163" style="fill:#f4a6a6;font-size:13px">We fix it together.</text><text x="86" y="190" font-weight="bold" style="fill:#43a047;font-size:13px">Sun, June 7 · 1–4 p.m.</text></svg>', alt:"A square post on a strong red background. Top left: Repair Café in large white letters. Top right: a lamp with a purple shade and a yellow stand. Below: two lines in pale pink, Bring something broken. We fix it together. At the bottom: the date in bold green, which is hard to see on the red.", cap:"Dara’s recolor.", options:[
+    {id:"d1u4-l11-x2", after:7, type:"mcq", q:"Dara gave this event post new colors. Which change should come first?", fig:'<svg viewBox="0 0 340 212"><rect x="70" y="6" width="200" height="200" fill="#c62828"/><text x="86" y="52" font-weight="bold" style="fill:#ffffff;font-size:24px">Repair</text><text x="86" y="80" font-weight="bold" style="fill:#ffffff;font-size:24px">Café</text><path d="M206 30 H236 L250 72 H192 Z" fill="#7b1fa2"/><rect x="217" y="72" width="8" height="40" fill="#fdd835"/><rect x="199" y="112" width="44" height="8" fill="#fdd835"/><text x="86" y="146" style="fill:#f4a6a6;font-size:13px">Bring something broken.</text><text x="86" y="163" style="fill:#f4a6a6;font-size:13px">We fix it together.</text><text x="86" y="190" font-weight="bold" style="fill:#43a047;font-size:13px">Sun, June 7 · 1–4 p.m.</text></svg>', alt:"A square post on a strong red background. Top left: Repair Café in large white letters. Top right: a lamp with a purple shade and a yellow stand. Below: two lines in pale pink, Bring something broken. We fix it together. At the bottom: the date in bold green, which is hard to see on the red.", cap:"Dara’s recolor.", options:[
       {t:"Fix the date’s contrast", ok:true, why:"People need the date, and they can’t read it at 1.70 : 1. Fix what people can’t read first."},
       {t:"Recolor the lamp in the palette’s colors", why:"A lamp in the palette’s colors would look better, but people still couldn’t read the date."},
       {t:"Swap the red background for blue", why:"A red background can work. The problem is the date on it."},
@@ -2108,9 +2108,9 @@ ICA.addUnit({
   ],
   bank:[
    /* ---- Lesson 1 ---- */
-   {id:"d1u4-q01", lesson:"d1u4-l1", level:1, q:"What three things does a color event need?", options:[
+   {id:"d1u4-q01", lesson:"d1u4-l1", level:1, q:"What three things are needed for a color to be seen?", options:[
      {t:"A light source, an object and an observer", ok:true, why:"If you change any one of the three, the color you see changes too."},
-     {t:"Paint, a brush and paper", why:"You need these things to make a picture. A color event is about light, objects and the person who sees them."},
+     {t:"Paint, a brush and paper", why:"You need these things to make a picture. Seeing a color takes light, something the light falls on, and someone who sees it."},
      {t:"Red, green and blue paint mixed together on a white surface", why:"Red, green and blue are the primaries of light. Mixing paint is a different topic."},
      {t:"A screen, a printer and a camera", why:"These are devices. You can see color without any of them."}
    ]},
@@ -2182,7 +2182,7 @@ ICA.addUnit({
      {t:"Its name in English and its price in paint stores", why:"Munsell didn’t use names or prices. His system gives numbers for three dimensions."}
    ]},
    /* ---- Lesson 3 ---- */
-   {id:"d1u4-q13", lesson:"d1u4-l3", level:1, q:"Which pair is complementary on the light (RGB) wheel used by the Color Studio?", options:[
+   {id:"d1u4-q13", lesson:"d1u4-l3", level:1, q:"Which pair is complementary on the light (RGB) color wheel?", options:[
      {t:"Blue and yellow", ok:true, why:"On the light wheel, yellow is opposite blue."},
      {t:"Blue and green", why:"Blue and green are fairly close to each other on the wheel, so they aren’t opposites."},
      {t:"Red and orange", why:"Red and orange are neighbors on the wheel."},
@@ -2268,7 +2268,7 @@ ICA.addUnit({
      {t:"Hong Kong", why:"In Hong Kong, rising prices are usually green too."},
      {t:"Everywhere in the world, because red is a universal color for gains", why:"Red isn’t the color for gains everywhere. The convention differs between markets."}
    ]},
-   {id:"d1u4-q27", lesson:"d1u4-l5", level:2, q:"In the 30-country study, which finding shows that associations can differ?", options:[
+   {id:"d1u4-q27", lesson:"d1u4-l5", level:2, q:"A study asked people in 30 countries to link colors with emotions. Which finding shows that these links can differ?", options:[
      {t:"Chinese participants also linked white with sadness", ok:true, why:"People in most other countries linked white mainly with relief."},
      {t:"Everyone linked black with sadness", why:"This would show that people share an association, not that associations differ."},
      {t:"All 30 countries gave the same answers for every color", why:"The answers weren’t the same in all 30 countries. The study found differences."},
@@ -2385,7 +2385,7 @@ ICA.addUnit({
      {t:"Pink and light gray", why:"People with red–green CVD often confuse pink with light gray."},
      {t:"Blue and purple of the same lightness", why:"People often confuse blue and purple when their eyes don’t respond well to red."}
    ]},
-   {id:"d1u4-q46", lesson:"d1u4-l8", level:3, q:"Mei’s map passes all four simulations in the Color Studio. Her manager says it is now “fully accessible”. What is the most accurate reply?", options:[
+   {id:"d1u4-q46", lesson:"d1u4-l8", level:3, q:"Mei’s map passes all four color vision simulations. Her manager says it is now “fully accessible”. What is the most accurate reply?", options:[
      {t:"A good sign, but not proof", ok:true, why:"Simulations are only approximate. They don’t test if text is readable or how real people use the map."},
      {t:"Yes, simulations prove accessibility", why:"Simulations only show the strongest forms of CVD, and they don’t check contrast."},
      {t:"No, maps can never be accessible", why:"A map can be accessible if it’s designed well."},
@@ -2441,7 +2441,7 @@ ICA.addUnit({
      {t:"Showing it to a few people from the audience", why:"Showing the design to people from the audience is one of the five tests."}
    ]},
    /* ---- Lesson 10 ---- */
-   {id:"d1u4-q55", lesson:"d1u4-l10", level:1, q:"In a color study, what should change between versions?", options:[
+   {id:"d1u4-q55", lesson:"d1u4-l10", level:1, q:"You make color versions of one poster to compare them. What should change between versions?", options:[
      {t:"Only the colors", ok:true, why:"If only the colors change, you can see what difference they make."},
      {t:"Colors, words and layout", why:"If everything changes, you can’t tell what made the difference."},
      {t:"Only the words", why:"If only the words change, you’re studying the writing, not the color."},
@@ -2453,37 +2453,37 @@ ICA.addUnit({
      {t:"Large text always needs 4.5 : 1", why:"WCAG only asks for 3 : 1 on large text. The reason here is that phones show the post much smaller."},
      {t:"Square posts have no large text at all", why:"Square posts can have large text, but it looks smaller on a phone."}
    ]},
-   {id:"d1u4-q57", lesson:"d1u4-l10", level:2, q:"Which is the best order for a color study?", options:[
+   {id:"d1u4-q57", lesson:"d1u4-l10", level:2, q:"You’re trying new colors for a poster. Which is the best order?", options:[
      {t:"Recolor, test, choose, compare", ok:true, why:"First you explore different colors. Then you test the versions, choose one and compare it with the start."},
      {t:"Choose first, then make versions to support the choice", why:"If you choose first, your test isn’t fair anymore, because you’ve already decided."},
      {t:"Test first, then recolor", why:"You need the recolored versions before you can test anything."},
      {t:"Compare with the start, then stop", why:"You also need to explore different colors and test them."}
    ]},
-   {id:"d1u4-q58", lesson:"d1u4-l10", level:3, q:"Version A won the five-second test, but one line is 4.2 : 1. Version B passes everything but testers found it dull. What is the best next step?", options:[
+   {id:"d1u4-q58", lesson:"d1u4-l10", level:3, q:"Of two color versions of a poster, A did best in a five-second test, but the contrast of one line is only 4.2 : 1. B passes everything but seems dull. What is the best next step?", options:[
      {t:"Fix A’s weak line so it passes, then check it again", ok:true, why:"Keep what works in A and fix only the line that fails."},
      {t:"Choose A as it is, because people liked it", why:"Some people can’t read a line that fails, even if others like the version."},
      {t:"Choose B, because passing is all that matters", why:"B passes, but it also has to do its job. You may be able to fix A."},
      {t:"Start again with random colors", why:"If you start again, you lose what you learned from the test."}
    ]},
-   {id:"d1u4-q59", lesson:"d1u4-l11", level:2, q:"In the before-and-after critique, which sentence is a judgment?", options:[
+   {id:"d1u4-q59", lesson:"d1u4-l11", level:2, q:"You compare a poster before and after giving it new colors. Which sentence is a judgment?", options:[
      {t:"“The final version works better for people scrolling past on a phone.”", ok:true, why:"The sentence says how well the design does its job."},
      {t:"“The background is cream.”", why:"The sentence describes the background and doesn’t judge anything."},
      {t:"“The date is the accent, so it stands out after the title.”", why:"The sentence analyzes how the date and the title work together."},
      {t:"“The lowest ratio is 5.03 : 1.”", why:"The sentence describes a number and doesn’t judge anything."}
    ]},
-   {id:"d1u4-q60", lesson:"d1u4-l11", level:1, q:"Which habit from this unit should you use every time you choose colors?", options:[
+   {id:"d1u4-q60", lesson:"d1u4-l11", level:1, q:"Which habit should you use every time you choose colors?", options:[
      {t:"Check text contrast with a tool", ok:true, why:"You can’t see by eye that a ratio is only 4.48 : 1, but a tool can tell you."},
      {t:"Copy a color meaning chart", why:"Color meaning charts can mislead you. Ask your audience instead."},
      {t:"Use as many colors as possible", why:"A few colors with clear roles work better than many."},
      {t:"Always use complementary colors", why:"Complementary colors don’t suit every design. Choose the harmony that fits the job."}
    ]},
-   {id:"d1u4-q61", lesson:"d1u4-l10", level:2, q:"In the grayscale check of a recolored post, what are you looking for?", options:[
+   {id:"d1u4-q61", lesson:"d1u4-l10", level:2, q:"You give a post new colors and then view it in grayscale. What are you looking for?", options:[
      {t:"Whether the title and the key fact still stand out", ok:true, why:"Grayscale only shows value. If the title and the key fact still stand out, their importance doesn’t depend on hue."},
      {t:"Whether the colors still look pretty", why:"In grayscale you can’t judge the colors anymore. You want to know what stands out."},
      {t:"Whether every color turned the same gray", why:"If every color turned the same gray, you’d have a problem."},
      {t:"Whether the file got smaller", why:"The size of the file doesn’t matter for this check."}
    ]},
-   {id:"d1u4-q62", lesson:"d1u4-l10", level:3, q:"Version B has the highest contrast of your three versions, but two of three people missed the date in the five-second test. What does this tell you?", options:[
+   {id:"d1u4-q62", lesson:"d1u4-l10", level:3, q:"Version B has the highest contrast of your three color versions, but two of three people missed the date in a five-second test. What does this tell you?", options:[
      {t:"Passing contrast doesn’t guarantee people find the key fact", ok:true, why:"Good contrast is only the minimum. If colors compete or their roles aren’t clear, people can still miss the date."},
      {t:"The contrast checker must have made an error", why:"The ratio can be right, and people can still miss the date."},
      {t:"Small tests mean nothing, so ignore the result", why:"A small test can’t prove much, but it still gives you useful evidence."},
@@ -2505,10 +2505,10 @@ ICA.addUnit({
      {t:"“The date is 1.70 : 1 on the red, so it’s hard to read. White would give 5.62 : 1.”", ok:true, why:"The comment names the problem, gives numbers as evidence and suggests a fix."},
      {t:"“I don’t like red.”", why:"The comment only tells your friend about your taste. It gives no reason and no fix."},
      {t:"“It’s great, don’t change anything.”", why:"The comment is kind, but your friend doesn’t learn about a real problem."},
-     {t:"“Use blue, because blue is the color of trust.”", why:"Research doesn’t support such a strong claim about blue (lesson 4), and the comment ignores the brief."}
+     {t:"“Use blue, because blue is the color of trust.”", why:"Research doesn’t support such a strong claim about blue, and the comment ignores what the poster is for."}
    ]},
-   {id:"d1u4-q66", lesson:"d1u4-l11", level:3, q:"Your final post passes every check, but to you it looks less exciting than your starting one. What is the best response?", options:[
-     {t:"Check it against the brief and ask a few people", ok:true, why:"The brief asks for a post that’s friendly, welcoming and readable. Other people can tell you if it feels that way."},
+   {id:"d1u4-q66", lesson:"d1u4-l11", level:3, q:"You give a friendly event post new colors, because the date was hard to read. Now it passes every check, but to you it looks less exciting than before. What is the best response?", options:[
+     {t:"Check it against the brief and ask a few people", ok:true, why:"The post needs to be friendly, welcoming and readable. Other people can tell you if it feels that way."},
      {t:"Go back to the starting colors", why:"The date failed the contrast check in the starting colors."},
      {t:"Add more bright colors until it feels exciting", why:"More bright colors usually compete with each other and make the roles less clear."},
      {t:"Lower the contrast to make it softer", why:"With lower contrast, some lines may fail. Every line should stay at 4.5 : 1 or more."}

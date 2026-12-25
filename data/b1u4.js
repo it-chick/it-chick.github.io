@@ -536,7 +536,7 @@ ICA.addUnit({
      "id": "b1u4-l1-x1",
      "after": 1,
      "type": "sort",
-     "q": "Use the lost-suitcase test. Where does each thing travel?",
+     "q": "Imagine that your suitcase gets lost on the way. What must stay with you, and what can go in the suitcase?",
      "buckets": [
       "Stays with you",
       "Can go in the suitcase"
@@ -1021,7 +1021,7 @@ ICA.addUnit({
      "id": "b1u4-l2-x1",
      "after": 1,
      "type": "match",
-     "q": "Match each registration with what it mainly opens.",
+     "q": "A newcomer registers in several places. Match each one with the main thing it gives you.",
      "pairs": [
       [
        "Address",
@@ -1171,7 +1171,7 @@ ICA.addUnit({
      "id": "b1u4-l2-x6",
      "after": 3,
      "type": "mcq",
-     "q": "In December 2026, a person had lived in South Korea for a year and moved to another flat. What did the rule ask for?",
+     "q": "In December 2026, a person had lived in South Korea for a year and then moved to another flat. What did the country’s rules ask for?",
      "options": [
       {
        "t": "Reporting the new address within 14 days",
@@ -1486,7 +1486,7 @@ ICA.addUnit({
      "id": "b1u4-l3-x1",
      "after": 1,
      "type": "mcq",
-     "q": "The online worker has found a lovely flat online, and the owner wants one year, signed now. The worker arrives in two weeks and has never seen the city. Which plan loses the least if something is wrong?",
+     "q": "An online worker arrives in a new city in two weeks. An owner offers a lovely flat online: one year, signed now. Which plan loses the least if something is wrong?",
      "options": [
       {
        "t": "Sign now, and visit the flat after the move",
@@ -1511,7 +1511,7 @@ ICA.addUnit({
      "id": "b1u4-l3-x2",
      "after": 3,
      "type": "sort",
-     "q": "Does this confirm something from outside, or does it come only from the person who writes to you?",
+     "q": "Someone online offers you a flat. Does each thing confirm their story from outside, or does it come only from them?",
      "buckets": [
       "Confirms from outside",
       "Comes only from them"
@@ -1971,7 +1971,7 @@ ICA.addUnit({
       [
        "“Where do you pay tax?”",
        "“Here since May, and before that in country A”",
-       "The bank learns which countries they are and since when."
+       "The bank learns in which countries you pay tax, and since when."
       ]
      ]
     },
@@ -2058,7 +2058,7 @@ ICA.addUnit({
       {
        "t": "The rules against money laundering aren’t met",
        "ok": true,
-       "why": "The EU page names this as one of the reasons."
+       "why": "EU rules name this as one of the reasons for saying no."
       }
      ]
     },
@@ -2439,7 +2439,7 @@ ICA.addUnit({
      "id": "b1u4-l5-x1",
      "after": 2,
      "type": "number",
-     "q": "A practice rule: “Cover starts after the rest of the month in which you arrive, plus two more months.” Someone arrives on July 20. In which month does cover start? Write the number of the month (January = 1).",
+     "q": "A practice rule for health insurance: “Cover starts after the rest of the month in which you arrive, plus two more months.” Someone arrives on July 20. In which month does cover start? Write the number of the month (January = 1).",
      "answer": 10,
      "tol": 0,
      "unit": "(month number)",
@@ -2506,7 +2506,7 @@ ICA.addUnit({
      "id": "b1u4-l5-x3",
      "after": 3,
      "type": "mcq",
-     "q": "The page of the new country doesn’t mention your medicine by its brand name. What should you do next?",
+     "q": "The official website of your new country doesn’t mention your medicine by its brand name. What should you do next?",
      "options": [
       {
        "t": "Pack it, because it isn’t on the list",
@@ -2559,7 +2559,7 @@ ICA.addUnit({
      "id": "b1u4-l5-x5",
      "after": 1,
      "type": "mcq",
-     "q": "The cook’s employer in country B insures workers from the first working day. The partner and the child arrive on the same flight. What does the family need to find out first?",
+     "q": "A cook moves abroad with a partner and a child. The cook’s employer insures workers from the first working day. What does the family need to find out first?",
      "options": [
       {
        "t": "Which hospital has the nicest rooms and the best food",
@@ -2997,7 +2997,7 @@ ICA.addUnit({
      "id": "b1u4-l6-x2",
      "after": 3,
      "type": "number",
-     "q": "An employer needs an account number by day 25. The bank needs 8 days after the visit. What is the last day for the bank visit?",
+     "q": "A bank gives you an account number 8 days after your visit. Your employer needs the number by day 25. What is the last day for the bank visit?",
      "answer": 17,
      "tol": 0,
      "unit": "(day)",
@@ -3050,7 +3050,7 @@ ICA.addUnit({
      "id": "b1u4-l6-x4",
      "after": 4,
      "type": "mcq",
-     "q": "In the cook’s calendar, the bank visit moves from day 12 to day 16. What happens?",
+     "q": "A cook registers an address on day 11. The bank visit moves from day 12 to day 16. The bank needs 5 days, and the employer needs the account number by day 20. What happens?",
      "options": [
       {
        "t": "Nothing changes, because day 16 is still before day 20",
@@ -3075,7 +3075,7 @@ ICA.addUnit({
      "id": "b1u4-l6-x5",
      "after": 5,
      "type": "mcq",
-     "q": "On day 9, the cook learns that the flat will be ready six days late. When is the best time to tell the employer?",
+     "q": "A cook’s employer needs an account number by day 20. On day 9, the cook learns that the flat will be ready six days late, so the number may be late too. When is the best time to tell the employer?",
      "options": [
       {
        "t": "On day 9",
@@ -3275,7 +3275,7 @@ ICA.addUnit({
    "id": "b1u4-q04",
    "lesson": "b1u4-l1",
    "level": 2,
-   "q": "Two bank cards: where should they travel?",
+   "q": "You have two bank cards. Where should they travel on your trip?",
    "options": [
     {
      "t": "Together in the wallet, so that you can compare them",
@@ -3325,7 +3325,7 @@ ICA.addUnit({
    "id": "b1u4-q06",
    "lesson": "b1u4-l1",
    "level": 3,
-   "q": "The online worker plans to stay three months and work for a client at home. Which step comes before the flight?",
+   "q": "An online worker plans to stay three months in another country and work for a client back home. Which step comes before the flight?",
    "options": [
     {
      "t": "Learning to say “I’m a tourist” at the border",
@@ -3525,7 +3525,7 @@ ICA.addUnit({
    "id": "b1u4-q14",
    "lesson": "b1u4-l3",
    "level": 1,
-   "q": "In a “stolen ad”, what has the scammer usually changed?",
+   "q": "A scammer copies a real ad for a home and posts it again. What has the scammer usually changed?",
    "options": [
     {
      "t": "The number of rooms in the photos",
@@ -3600,7 +3600,7 @@ ICA.addUnit({
    "id": "b1u4-q17",
    "lesson": "b1u4-l3",
    "level": 3,
-   "q": "Two flats. A: 700 a month, and a friend can visit on Friday. B: 450 a month in the same street, owner abroad, “pay today”. What does the lower price of B most likely tell you?",
+   "q": "Flat A costs 700 a month, and a friend can view it on Friday. Flat B, in the same street, costs 450, the owner is abroad and says “pay today”. What does B’s low price most likely tell you?",
    "options": [
     {
      "t": "That you should be more careful",
@@ -3633,7 +3633,7 @@ ICA.addUnit({
     },
     {
      "t": "It’s fine, because you come from abroad",
-     "why": "The lesson doesn’t name an exception like this."
+     "why": "The rule has no exception for people from abroad."
     },
     {
      "t": "Only the first of the two months can be paid now",
@@ -3850,7 +3850,7 @@ ICA.addUnit({
    "id": "b1u4-q27",
    "lesson": "b1u4-l5",
    "level": 2,
-   "q": "In British Columbia (December 2026), someone became a resident on April 5. From when did the public plan cover them under the usual rule?",
+   "q": "In British Columbia (December 2026), public health cover usually started after the rest of the month in which you became a resident, plus two months. Someone became a resident on April 5. From when were they covered?",
    "options": [
     {
      "t": "June 1",
@@ -3900,7 +3900,7 @@ ICA.addUnit({
    "id": "b1u4-q29",
    "lesson": "b1u4-l5",
    "level": 3,
-   "q": "A worker’s job insurance ends on the last working day. The next job starts five weeks later. What’s the best step before resigning?",
+   "q": "A worker’s health insurance through the job ends on the last working day. The next job starts five weeks later. What’s the best step before resigning?",
    "options": [
     {
      "t": "Finding cover for the five weeks",
@@ -3950,7 +3950,7 @@ ICA.addUnit({
    "id": "b1u4-q31",
    "lesson": "b1u4-l6",
    "level": 1,
-   "q": "What is a **real deadline** in this lesson?",
+   "q": "When you plan a move, what is a **real deadline**?",
    "options": [
     {
      "t": "The last day that’s printed in the law",
@@ -3975,7 +3975,7 @@ ICA.addUnit({
    "id": "b1u4-q32",
    "lesson": "b1u4-l6",
    "level": 1,
-   "q": "In country B, five tasks wait for the same paper. Which one?",
+   "q": "A family is new in a country. The bank, the tax office, the school and the residence card office all ask for the same paper first. Which one is it most likely to be?",
    "options": [
     {
      "t": "The vaccination record",
@@ -4050,7 +4050,7 @@ ICA.addUnit({
    "id": "b1u4-q35",
    "lesson": "b1u4-l6",
    "level": 3,
-   "q": "Legal last day for the address: day 20. The school needs the certificate by day 9 for the next starting date. What should the family write in the calendar?",
+   "q": "By law, a family has until day 20 to register their address. But the school needs the address certificate by day 9 for its next starting date. What should the family write in the calendar?",
    "options": [
     {
      "t": "Only day 20, because the law is stronger",

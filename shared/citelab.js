@@ -96,7 +96,7 @@ function tryAt(P, pos, seg){
   }
   return null;
 }
-// a part may start at the beginning, after a space or closing punctuation (or straight after the part before, for join:"")
+// a part may start at the beginning, after a space or closing punctuation (or right after the part before, for join:"")
 function startOk(P, i, seg){
   if (i === 0) return true;
   var a = P.p[i - 1], b = P.p[i];
@@ -262,11 +262,11 @@ CL.checkField = function(field, text){
     else if (r.kind === "case"){ part.ok = false; part.msg = (seg.capMsg || "Check the capital letters here.") + " Expected " + show(seg.t != null ? expText(seg) : P.p.slice(nd.c.s, nd.c.e)) + "."; }
     var prevEnd = ci ? chain[ci - 1].c.e : 0, gapRaw = P.p.slice(prevEnd, nd.c.s);
     if (nd.c.s > 0 && gapRaw === "" && seg.join !== "" && part.ok){ part.ok = false; part.msg = "Put a space between this part and the one before it."; }
-    if (seg.join === "" && gapRaw && !gapRaw.trim() && ci && chain[ci - 1].k === nd.k - 1 && part.ok){ part.ok = false; part.msg = seg.joinMsg || "Take out the space before this part: it goes straight after " + lab(segs[nd.k - 1]) + "."; }
+    if (seg.join === "" && gapRaw && !gapRaw.trim() && ci && chain[ci - 1].k === nd.k - 1 && part.ok){ part.ok = false; part.msg = seg.joinMsg || "Take out the space before this part: it goes right after " + lab(segs[nd.k - 1]) + "."; }
   });
   function wrongPlace(j){
     var mv = moved[j], seg = segs[j], prev = j > 0 ? segs[j - 1] : null;
-    var msg = "This is in the wrong place: it should come " + (prev ? "straight after " + lab(prev) : "first") + ". ";
+    var msg = "This is in the wrong place: it should come " + (prev ? "right after " + lab(prev) : "first") + ". ";
     msg += mv.gap.B != null ? "You have it just before " + lab(segs[mv.gap.B]) + "." : "You have it at the end.";
     if (mv.c.r.kind === "case") msg += " Also check its capital letters: " + show(expText(seg)) + ".";
     if (mv.c.r.kind === "italic") msg += mv.c.r.it.want ? " Also, it should be in italics." : " Also, it shouldn’t be in italics.";
@@ -314,7 +314,7 @@ CL.checkField = function(field, text){
     }
     if (!gp.text) return;
     if (!gp.rest && !dup.length && movedHere.length) return;   // only a part that belongs elsewhere: that part says so
-    var jm = gp.text, idMsg = movedHere.map(function(o){ return "“" + P.p.slice(o.c.s, o.c.e) + "” looks like " + lab(segs[o.j]) + ", which goes " + (o.j > 0 ? "straight after " + lab(segs[o.j - 1]) : "first") + "."; }).join(" ");
+    var jm = gp.text, idMsg = movedHere.map(function(o){ return "“" + P.p.slice(o.c.s, o.c.e) + "” looks like " + lab(segs[o.j]) + ", which goes " + (o.j > 0 ? "right after " + lab(segs[o.j - 1]) : "first") + "."; }).join(" ");
     if (gp.B == null){ extra = jm; extraMsg = badFor({bad:field.tail}, jm) || badFor(field, jm) || [dupMsg, idMsg].filter(Boolean).join(" "); return; }
     gp.junk = jm;
     var part = parts[gp.B];
@@ -327,7 +327,7 @@ CL.checkField = function(field, text){
     segs.forEach(function(seg, k){
       var part = parts[k], exp = expText(seg);
       if (part.ok || part.msg.indexOf("Missing.") !== 0 || !exp || dice(gp.junk, exp) < 0.55) return;
-      part.msg = "This seems to be in the wrong place: " + show(gp.junk) + " (just before " + lab(segs[gp.B]) + ") looks like " + lab(seg) + ", which should come " + (k > 0 ? "straight after " + lab(segs[k - 1]) : "first") + ". " + (seg.why || "") + " Expected " + show(exp) + ".";
+      part.msg = "This seems to be in the wrong place: " + show(gp.junk) + " (just before " + lab(segs[gp.B]) + ") looks like " + lab(seg) + ", which should come " + (k > 0 ? "right after " + lab(segs[k - 1]) : "first") + ". " + (seg.why || "") + " Expected " + show(exp) + ".";
       parts[gp.B].msg = parts[gp.B].msg.replace("Is it in the wrong place, or extra?", "It looks like " + lab(seg) + ", in the wrong place.");
       gp.junk = "";
     });
@@ -345,7 +345,7 @@ CL.checkField = function(field, text){
       var d = letters(exp) < 6 ? (core(P.p.slice(s0, e0)) === core(exp) ? 1 : 0) : dice(P.p.slice(s0, e0), exp);
       if (!best || d > best.d) best = {d:d, s:s0, e:e0};
     }
-    if (best && best.d >= 0.75) part.msg = "Not found in the right place. " + (seg.why || "") + " Expected " + show(exp) + ". It looks like you have it somewhere else (" + show(P.p.slice(best.s, best.e)) + "): it should come " + (k > 0 ? "straight after " + lab(segs[k - 1]) : "first") + ".";
+    if (best && best.d >= 0.75) part.msg = "Not found in the right place. " + (seg.why || "") + " Expected " + show(exp) + ". It looks like you have it somewhere else (" + show(P.p.slice(best.s, best.e)) + "): it should come " + (k > 0 ? "right after " + lab(segs[k - 1]) : "first") + ".";
   });
   var problems = parts.filter(function(p){ return !p.ok; }).length + (extra ? 1 : 0);
   var tipList = [];

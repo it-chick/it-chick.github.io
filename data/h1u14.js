@@ -1086,7 +1086,7 @@ ICA.addUnit({
      "id": "h1u14-l2-x2",
      "after": 2,
      "type": "spot",
-     "q": "A kind guest should be fair to both sides. Tap the parts where this guest **takes a side**.",
+     "q": "A guest describes a couple’s quarrel and wants to be kind to both. Tap the parts where the guest **takes a side**.",
      "ask": "takes a side",
      "parts": [
       {
@@ -1158,7 +1158,7 @@ ICA.addUnit({
      "id": "h1u14-l2-x4",
      "after": 4,
      "type": "match",
-     "q": "Match each cracked sentence with a version that keeps things whole.",
+     "q": "Match each hurtful sentence with a kinder version.",
      "pairs": [
       [
        "“You never listen!”",
@@ -1228,7 +1228,7 @@ ICA.addUnit({
       {
        "t": "No. This is about safety, so look for support first",
        "ok": true,
-       "why": "This person is scared, so start at the first box in the chart, not with better sentences."
+       "why": "This person is scared, so safety comes first, not better sentences."
       }
      ]
     },
@@ -1565,11 +1565,11 @@ ICA.addUnit({
      "id": "h1u14-l3-x2",
      "after": 2,
      "type": "mcq",
-     "q": "What do the ILO’s averages from 2018 show?",
+     "q": "What do the ILO’s 2018 averages show about paid and unpaid work?",
      "options": [
       {
        "t": "Men worked more hours than women in every way",
-       "why": "Look at the totals again. In these averages, women worked longer."
+       "why": "Look at paid and unpaid work together. In these averages, women worked longer."
       },
       {
        "t": "Women did no paid work in most countries",
@@ -1648,7 +1648,7 @@ ICA.addUnit({
      "id": "h1u14-l3-x5",
      "after": 5,
      "type": "order",
-     "q": "Put the steps of a calm sharing talk in order.",
+     "q": "Put the steps of a calm talk about sharing the housework in order.",
      "items": [
       {
        "t": "Choose a good hour, with snacks",
@@ -1676,7 +1676,7 @@ ICA.addUnit({
      "id": "h1u14-l3-x6",
      "after": 4,
      "type": "spot",
-     "q": "A couple tries a new plan. Tap the parts that **bring the mental load back** to the first person.",
+     "q": "A woman hands two dinners a week to her husband. Tap the things she says that **bring the mental load back** to her.",
      "ask": "brings the mental load back",
      "parts": [
       {
@@ -3086,7 +3086,7 @@ ICA.addUnit({
      "id": "h1u14-l6-x1",
      "after": 2,
      "type": "number",
-     "q": "In another home, a bus driver works and travels 44 hours a week. At home, the driver cooks for 5 hours, does 3 hours of laundry, and spends 2 hours on forms. What is the total load?",
+     "q": "A bus driver works and travels 44 hours a week. At home, the driver cooks for 5 hours, does 3 hours of laundry, and spends 2 hours on forms. What is the total load?",
      "answer": 54,
      "tol": 0,
      "unit": "hours",
@@ -3111,7 +3111,7 @@ ICA.addUnit({
      "id": "h1u14-l6-x2",
      "after": 3,
      "type": "sort",
-     "q": "The grandfather in the flat has bad knees and a sharp mind, and he likes to be useful. Which jobs fit him?",
+     "q": "A grandfather lives with his family. He has bad knees and a sharp mind, and he likes to be useful. Which jobs fit him?",
      "buckets": [
       "Fits him",
       "Needs somebody else"
@@ -3178,7 +3178,7 @@ ICA.addUnit({
      "id": "h1u14-l6-x4",
      "after": 3,
      "type": "order",
-     "q": "Put the steps for a busy household in order.",
+     "q": "A busy household wants to share its work more fairly. Put the steps in order.",
      "items": [
       {
        "t": "Write down every job in one week, with the hidden ones",
@@ -3250,7 +3250,7 @@ ICA.addUnit({
      "id": "h1u14-l6-x6",
      "after": 6,
      "type": "match",
-     "q": "Two weeks later, the family meets. Match each problem with a small change.",
+     "q": "A family tries a new housework plan. Two weeks later, they meet. Match each problem with a small change.",
      "pairs": [
       [
        "Dinner on the nurse’s day off is always late",
@@ -3511,7 +3511,7 @@ ICA.addUnit({
    "id": "h1u14-q08",
    "lesson": "h1u14-l2",
    "level": 1,
-   "q": "Which sentence would the kind guest write?",
+   "q": "A guest describes a couple’s quarrel and wants to be kind to both. Which sentence would this guest write?",
    "options": [
     {
      "t": "“She made a scene about nothing, as she always does.”",
@@ -3561,7 +3561,7 @@ ICA.addUnit({
    "id": "h1u14-q10",
    "lesson": "h1u14-l2",
    "level": 2,
-   "q": "In the 2013 study, what changed for the couples who did the writing task?",
+   "q": "In a 2013 study, some married couples did a short writing task: they described a quarrel as a kind outsider would. What changed for them?",
    "options": [
     {
      "t": "Their arguments upset them less",
@@ -3686,7 +3686,7 @@ ICA.addUnit({
    "id": "h1u14-q15",
    "lesson": "h1u14-l3",
    "level": 2,
-   "q": "Person G: 40 hours of paid work and travel, 10 at home. Person H: 20 hours of paid work and travel, 38 at home. What is fair, by total load?",
+   "q": "Person G has 40 hours a week of paid work and travel, and 10 hours of work at home. Person H has 20 and 38. What is fair, by total load?",
    "options": [
     {
      "t": "Nothing moves, because G earns more",
@@ -3761,7 +3761,7 @@ ICA.addUnit({
    "id": "h1u14-q18",
    "lesson": "h1u14-l3",
    "level": 3,
-   "q": "She gave him the laundry. Now she refolds it every week. What will probably happen?",
+   "q": "A wife handed the laundry job to her husband. Now she refolds everything every week. What will probably happen?",
    "options": [
     {
      "t": "He’ll learn to fold faster",
@@ -4186,7 +4186,7 @@ ICA.addUnit({
    "id": "h1u14-q35",
    "lesson": "h1u14-l6",
    "level": 3,
-   "q": "After the change, the four people in the flat have 54, 51, 43 and 9 hours. Is the plan unfair to the nurse?",
+   "q": "A new family plan gives these weekly totals: a nurse 54 hours, a translator 51, a teenager 43 and a grandfather with bad knees 9. Is this unfair to the nurse?",
    "options": [
     {
      "t": "Yes, because fair always means four equal numbers",
@@ -4201,9 +4201,9 @@ ICA.addUnit({
      "why": "He can’t do that many hours, because his health sets a limit."
     },
     {
-     "t": "Not by itself. The two adults have similar totals, and the others have limits",
+     "t": "Not by itself. The translator’s total is similar, and the others have limits",
      "ok": true,
-     "why": "The two adults have 54 and 51 hours, and that’s close. The family can still talk about it."
+     "why": "The nurse and the translator have 54 and 51 hours, and that’s close. The family can still talk about it."
     }
    ]
   },
@@ -4211,7 +4211,7 @@ ICA.addUnit({
    "id": "h1u14-q36",
    "lesson": "h1u14-l6",
    "level": 3,
-   "q": "A mother makes a perfect new plan at night, and tapes it to the fridge. By Thursday, nobody follows it. What is the most likely reason?",
+   "q": "A mother makes a perfect new housework plan at night, and tapes it to the fridge. By Thursday, nobody follows it. What is the most likely reason?",
    "options": [
     {
      "t": "The others had no part in making it",

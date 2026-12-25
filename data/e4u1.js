@@ -269,7 +269,7 @@ ICA.addUnit({
       ["Unequal treaty","The Treaty of Nanjing (1842) fixing China’s tariffs and opening treaty ports","This treaty was forced on China after a defeat, and it limited China’s control of its own trade."],
       ["Extraterritoriality","Foreigners tried only by their own consuls’ courts","Foreigners didn’t have to answer to local courts. This was the clearest sign that the two sides weren’t equal."],
       ["Protectorate","Korea after 1905, its foreign affairs run by Japan","A protectorate still has its own local ruler, but the protecting state holds key powers."],
-      ["Informal empire","Influence through loans, trade privileges and warships, without annexation","Gallagher and Robinson used this term for control without formal rule (Lesson 1)."],
+      ["Informal empire","Influence through loans, trade privileges and warships, without annexation","Gallagher and Robinson used this term for control without formal rule."],
       ["Alliance","Britain and Japan’s 1902 promise of neutrality or help in war","In an alliance, states formally promise each other military support."]
     ]},
     {id:"e4u1-l1-x7", after:5, type:"mcq", q:"In the early 20th century Siam’s government issued new legal codes, reformed its courts and asked the powers to give up their special legal privileges. Which idea from this lesson best explains the strategy?", options:[
@@ -292,7 +292,7 @@ ICA.addUnit({
       " ",
       {t:"Theodore Roosevelt mediated the 1905 Treaty of Portsmouth.", flag:false, why:"Roosevelt did mediate the treaty, and he won the 1906 Nobel Peace Prize for it."},
       " ",
-      {t:"By 1914 most of Africa was still independent.", flag:true, why:"By 1914 most of Africa was under European rule. Only Ethiopia and Liberia were free of it (Lesson 1)."},
+      {t:"By 1914 most of Africa was still independent.", flag:true, why:"By 1914 most of Africa was under European rule. Only Ethiopia and Liberia were free of it."},
       " ",
       {t:"The Boxer Protocol of 1901 required China to pay a large indemnity.", flag:false, why:"The protocol did make China pay a large indemnity."},
       " ",
@@ -408,9 +408,9 @@ ICA.addUnit({
    try:[
     {id:"e4u1-l2-x1", after:1, type:"mcq", q:"Suppose that in 1916 a government rations bread, sends women to work in shell factories, censors newspapers and blockades its enemy’s ports to cut off food. Which idea do these measures show?", options:[
       {t:"Total war", ok:true, why:"In a total war, a government mobilizes the whole society and economy. The line between soldiers and civilians gets blurred."},
-      {t:"Informal empire", why:"With informal empire, a country controls another one through money and pressure (Lesson 1). Here, a government mobilizes its own society for war."},
-      {t:"An unequal treaty", why:"An unequal treaty is an agreement that is forced on a weaker state (Lesson 2). These measures aren’t part of any treaty."},
-      {t:"A protectorate", why:"A protectorate is a state whose foreign affairs are run by another power (Lesson 2). This government is taking wartime measures at home."}
+      {t:"Informal empire", why:"With informal empire, a country controls another one through money and pressure. Here, a government mobilizes its own society for war."},
+      {t:"An unequal treaty", why:"An unequal treaty is an agreement that is forced on a weaker state. These measures aren’t part of any treaty."},
+      {t:"A protectorate", why:"A protectorate is a state whose foreign affairs are run by another power. This government is taking wartime measures at home."}
     ]},
     {id:"e4u1-l2-x10", after:3, type:"order", q:"Put these events in time order, earliest first.", items:[
       {t:"Archduke Franz Ferdinand is shot in Sarajevo", why:"The archduke was shot on June 28, 1914."},
@@ -945,13 +945,13 @@ ICA.addUnit({
     {id:"e4u1-l9-x1", after:1, type:"mcq", q:"In June 1950 the UN Security Council recommended that members help South Korea. Why did the Soviet Union not block this with its veto?", options:[
       {t:"Its delegate was boycotting the Council at the time", ok:true, why:"The Soviet delegate wasn’t there, so nobody used the Soviet veto and the Council could act."},
       {t:"The Soviet Union supported the US-led UN Command", why:"The Soviet Union was on North Korea’s side. Stalin had approved Kim Il-sung’s plan."},
-      {t:"The Soviet Union had no veto in 1950", why:"The Soviet Union did have one. The five great powers had permanent seats and a veto from 1945 (Lesson 5)."},
+      {t:"The Soviet Union had no veto in 1950", why:"The Soviet Union did have one. The five great powers had permanent seats and a veto from 1945."},
       {t:"China used its own veto to cancel the Soviet one", why:"One veto can’t cancel another. If any permanent member votes no, the decision is blocked."}
     ]},
     {id:"e4u1-l9-x2", after:2, type:"mcq", q:"Imagine a US official in 1965 who argues: “If South Vietnam falls, Laos, Cambodia and Thailand will soon follow.” Which idea is he using?", options:[
       {t:"The domino theory", ok:true, why:"Eisenhower described this “falling domino” principle in 1954. He said that if one country fell to communism, it would bring down its neighbors."},
-      {t:"Mutually assured destruction", why:"MAD is about nuclear forces that could destroy each other (Lesson 6). The official is talking about countries that fall one by one."},
-      {t:"Collective security", why:"In collective security, all members promise to act against any aggressor (Lesson 4). The official is predicting that one country after another will fall."},
+      {t:"Mutually assured destruction", why:"MAD is about nuclear forces that could destroy each other. The official is talking about countries that fall one by one."},
+      {t:"Collective security", why:"In collective security, all members promise to act against any aggressor. The official is predicting that one country after another will fall."},
       {t:"Historiography", why:"Historiography is the study of how historians’ interpretations change. The official is arguing about policy."}
     ]},
     {id:"e4u1-l3-x8", after:3, type:"explain", q:"The example tested the “proxy war” label on Angola. Apply the same test to the Korean War: how far was it a proxy war, and what do Bruce Cumings and the Soviet documents each add?", size:"3–5 sentences", hint:"Whose aims started the war, who approved it, and who ended up fighting?", model:"In a proxy war, outside powers back local sides instead of fighting each other directly, so the real test is who took the key decisions. Korea fits only partly. Bruce Cumings stressed the war’s roots in a Korean civil conflict after colonial rule: Koreans on both sides had their own aim of unifying the country. Soviet documents studied by Kathryn Weathersby and others show that Stalin approved Kim Il-sung’s invasion plan in 1950 and that Mao agreed. And it didn’t stay a proxy war: US-led UN forces and Chinese troops fought each other directly. Most scholars now call it a civil war that outside powers turned into an international one.", points:["Uses the test of who took the key decisions","Gives Cumings’ point about a Korean civil conflict after colonial rule","Uses the Soviet documents: Stalin approved Kim Il-sung’s plan and Mao agreed","Notes that US-led and Chinese forces fought directly, which goes beyond a proxy war","Concludes that it was a civil war that outside powers turned into an international one"]},
@@ -963,7 +963,7 @@ ICA.addUnit({
       ["SEATO (1954)","A Southeast Asian treaty organization that was dissolved in 1977","Thailand and the Philippines were among its members."]
     ]},
     {id:"e4u1-l3-x6", after:4, type:"mcq", q:"Why do US alliances in East Asia after 1951 look like a “hub and spokes” rather than one NATO-style alliance?", options:[
-      {t:"The US wanted control, and many neighbors distrusted Japan.", ok:true, why:"The United States signed a separate treaty with each ally, partly to keep control over them. Many Asian states also didn’t want to ally with Japan. Both Cha’s argument and the region’s memories of Japan’s empire help to explain this design."},
+      {t:"The US wanted control, and many neighbors distrusted Japan.", ok:true, why:"The United States signed a separate treaty with each ally, partly to keep control over them. Many Asian states also didn’t want to ally with Japan. Both the scholar Victor Cha’s argument and memories of Japan’s empire help to explain this design."},
       {t:"Asian states signed no security treaties at all with the United States.", why:"Several countries in the region signed treaties with the United States: Japan, South Korea, the Philippines, Australia, New Zealand and Thailand."},
       {t:"Japan was still occupied and could sign no treaties.", why:"Japan could sign treaties. In 1951, it signed the peace treaty and the security treaty on the same day."},
       {t:"NATO already covered East Asia.", why:"NATO’s treaty covers the North Atlantic, Europe and North America, but not East Asia."}
@@ -1080,7 +1080,7 @@ ICA.addUnit({
       {t:"Dissidents in Eastern Europe used its human rights promises against their own governments", ok:true, why:"The Soviet bloc signed mainly because it wanted Europe’s borders to be accepted. But the Act also promised human rights, and dissidents could now point to that promise."},
       {t:"It reunified Germany", why:"Germany wasn’t reunified until 1990. In 1975, the Act accepted the borders that Europe already had."},
       {t:"It ended the war in Vietnam", why:"US forces left Vietnam after the Paris Peace Accords of 1973. The Helsinki Act was a European agreement."},
-      {t:"It created NATO", why:"NATO is much older. It was founded in 1949 (Lesson 6)."}
+      {t:"It created NATO", why:"NATO is much older. It was founded in 1949."}
     ]},
     {id:"e4u1-l3-x2", after:2, type:"sort", q:"Sort each event by its effect on superpower tension at the time.", buckets:["Raised tension","Lowered tension or limited arms"], items:[
       {t:"The Soviet blockade of West Berlin (1948–49)", b:0, why:"This was the first major Cold War crisis in Europe, and the West answered it with an airlift."},
@@ -1213,7 +1213,7 @@ ICA.addUnit({
       " ",
       {t:"Bangladesh, formerly East Pakistan, became independent in 1971.", flag:false, why:"Priya’s notes have the right year and the right old name."}
     ]},
-    {id:"e4u1-l4-x10", after:4, type:"mcq", q:"In December 1948 the United States suspended Marshall Plan aid meant for Indonesia. In the “who forced the pace?” habit, which group does this action belong to, and why did it matter?", options:[
+    {id:"e4u1-l4-x10", after:4, type:"mcq", q:"In December 1948 the United States suspended Marshall Plan aid meant for Indonesia. Who pushed decolonization forward here (the colonized, the colonizer or outsiders), and why did it matter?", options:[
       {t:"Outsiders: it raised the cost of the war for the Dutch", ok:true, why:"The Dutch government needed US aid for its own recovery. Pressure from outside, from the UN and the United States, helped push the Netherlands to transfer sovereignty in December 1949."},
       {t:"The colonized: Indonesians controlled Marshall Plan money", why:"The aid came from the United States, and it was the United States that suspended it."},
       {t:"The colonizer: the Netherlands chose to stop its own aid", why:"The Netherlands didn’t stop this aid. The United States did."},
@@ -1349,7 +1349,7 @@ ICA.addUnit({
     {id:"e4u1-l4-x7", after:3, type:"mcq", q:"Imagine that in 1974 a minister from a copper-exporting country tells the UN: “We must own our mines, and the price of copper must stop falling against the price of the machines we import.” Which program is she speaking for?", options:[
       {t:"The New International Economic Order", ok:true, why:"Two central demands of the NIEO were permanent sovereignty over natural resources and fairer prices for raw materials."},
       {t:"Structural adjustment", why:"Structural adjustment (1980s–90s) pushed countries to privatize and open their markets, which is close to the opposite."},
-      {t:"The Marshall Plan", why:"The Marshall Plan was US aid that helped Europe recover after 1948 (Lesson 6)."},
+      {t:"The Marshall Plan", why:"The Marshall Plan was US aid that helped Europe recover after 1948."},
       {t:"Containment", why:"Containment was the US strategy against Soviet expansion. It wasn’t a program for development."}
     ]},
     {id:"e4u1-l4-x3", after:3, type:"order", q:"Put these events in time order, earliest first.", items:[
@@ -1492,7 +1492,7 @@ ICA.addUnit({
       {t:"China joined the WTO in 1995, as a founding member.", flag:true, why:"China wasn’t a founding member. It joined in December 2001."}
     ]},
     {id:"e4u1-l5-x11", after:6, type:"mcq", q:"A post says: “The elephant curve proves that Western factory workers got poorer because of globalization.” What is the best response?", options:[
-      {t:"It compares income groups in two snapshots, and its dip partly reflects sampling", ok:true, why:"Corlett found that much of the dip near the 80th percentile has two causes: which countries were surveyed, and changes in population. The curve doesn’t follow the same people, and it doesn’t show only Western workers."},
+      {t:"It compares income groups in two snapshots, and its dip partly reflects sampling", ok:true, why:"The researcher Adam Corlett found that much of the dip near the 80th percentile has two causes: which countries were surveyed, and changes in population. The curve doesn’t follow the same people, and it doesn’t show only Western workers."},
       {t:"The post is right: the curve follows the same Western factory workers from 1988 to 2008", why:"The curve ranks the world’s people in two separate years, so it doesn’t follow the same people."},
       {t:"The curve shows that everyone’s income grew by the same amount", why:"The curve has this shape because income grew at different rates in different groups."},
       {t:"The curve is about wealth in 1900", why:"The curve shows how real incomes grew from 1988 to 2008."}
@@ -1604,7 +1604,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u1-l5-x6", after:2, type:"spot", q:"Fatima is reviewing a paragraph on 2008 and after. Tap each claim that is **wrong**.", ask:"wrong", parts:[
+    {id:"e4u1-l5-x6", after:2, type:"spot", q:"Fatima is reviewing a paragraph on the 2008 financial crisis and what came after. Tap each claim that is **wrong**.", ask:"wrong", parts:[
       {t:"The crisis spread worldwide after Lehman Brothers collapsed in September 2008.", flag:false, why:"The paragraph is right about this event and its date."},
       " ",
       {t:"G20 leaders held their first summit in November 2008.", flag:false, why:"The first summit was held in Washington in that month."},
@@ -1630,7 +1630,7 @@ ICA.addUnit({
       {t:"China launches the Belt and Road Initiative", why:"China launched it in 2013."},
       {t:"India becomes the world’s most populous country, by UN estimates", why:"According to the UN’s estimates, this happened in 2023."}
     ]},
-    {id:"e4u1-l5-x4", after:4, type:"sort", q:"Sort each reading of the post-1991 world by the lens it uses.", buckets:["Realist","Liberal","Critical"], items:[
+    {id:"e4u1-l5-x4", after:4, type:"sort", q:"Each sentence is one view of the world after 1991. Is the view realist, liberal or critical?", buckets:["Realist","Liberal","Critical"], items:[
       {t:"With no rival, the United States could act with few checks, and others would in time balance against it.", b:0, why:"Realists look at power that nobody checks, and at how other states balance against it."},
       {t:"China’s WTO entry tied it into shared rules that made cooperation more likely.", b:1, why:"This reading says that institutions shape how states behave, which is the liberal argument."},
       {t:"The 1997 IMF programs showed who wrote the rules and who had to follow them.", b:2, why:"A critical reading asks whose interests the rules served."},
@@ -1639,7 +1639,7 @@ ICA.addUnit({
       {t:"For many in the Global South, the “liberal order” meant intervention and unequal rules.", b:2, why:"This reading questions the order’s claims from the view of the less powerful, so it’s critical."}
     ]},
     {id:"e4u1-l5-x2", after:5, type:"match", q:"Match each author to their claim.", pairs:[
-      ["Charles Krauthammer","The 1990s were a “unipolar moment” of US predominance","Krauthammer wrote this in *Foreign Affairs* in 1990/91 (Lesson 11)."],
+      ["Charles Krauthammer","The 1990s were a “unipolar moment” of US predominance","Krauthammer wrote this in *Foreign Affairs* in 1990/91."],
       ["Samuel Huntington","Future conflicts would run along the borders of civilizations","Huntington wrote this in *Foreign Affairs* in 1993, and his book followed in 1996."],
       ["Dani Rodrik","Countries can’t have hyperglobalization, democracy and national sovereignty all at once","Rodrik makes this argument in *The Globalization Paradox* (2011)."],
       ["G. John Ikenberry","The liberal order is easy to join and hard to overturn","Ikenberry makes this argument in *Liberal Leviathan* (2011)."],
@@ -2260,7 +2260,7 @@ ICA.addUnit({
       {t:"The armistice of November 1918", why:"The protests came later, in May 1919, after the decision about Shandong in Paris."}
     ]},
     {id:"e4u1-q54", lesson:"e4u1-l2", level:3, q:"Tariq argues: “The Paris peace applied self-determination everywhere.” Which evidence best challenges him?", options:[
-      {t:"Shandong went to Japan rather than China, and Korea’s March First Movement was crushed", ok:true, why:"Manela shows that self-determination was applied in parts of Europe but not in Asia."},
+      {t:"Shandong went to Japan rather than China, and Korea’s March First Movement was crushed", ok:true, why:"The historian Erez Manela shows that self-determination was applied in parts of Europe but not in Asia."},
       {t:"Poland and Czechoslovakia became independent states", why:"This supports Tariq’s claim for Europe, so it doesn’t challenge it."},
       {t:"The armistice was signed on November 11, 1918", why:"This date doesn’t tell you anything about how self-determination was applied."},
       {t:"Germany’s army was capped at 100,000 men", why:"This is a military term of the Treaty of Versailles. It isn’t evidence about self-determination."}
@@ -2278,8 +2278,8 @@ ICA.addUnit({
       {t:"A trade agreement between Japan and Australia covering all the Pacific islands", why:"A mandate was a territory, not a trade deal."},
       {t:"Islands Japan bought from Spain in 1898", why:"Japan didn’t buy the islands. It took them from Germany and then received them as a League mandate."}
     ]},
-    {id:"e4u1-q14", lesson:"e4u1-l7", level:3, q:"Dmitri says: “The League of Nations failed completely, so it teaches us nothing.” Which reply is best supported by the lesson?", options:[
-      {t:"It failed against great powers but had real successes elsewhere.", ok:true, why:"The League settled smaller disputes, helped refugees and fought disease. Pedersen also shows that the mandates exposed empire to scrutiny. A balanced answer looks at the failures and at these lasting effects."},
+    {id:"e4u1-q14", lesson:"e4u1-l7", level:3, q:"Dmitri says: “The League of Nations failed completely, so it teaches us nothing.” Which reply is best supported by the evidence?", options:[
+      {t:"It failed against great powers but had real successes elsewhere.", ok:true, why:"The League settled smaller disputes, helped refugees and fought disease. The historian Susan Pedersen also shows that the mandates exposed empire to scrutiny. A balanced answer looks at the failures and at these lasting effects."},
       {t:"Agreed: it never did anything.", why:"The League did have successes, such as the settlement of the Åland Islands dispute and the Nansen passports."},
       {t:"It was a complete success, because it prevented a second world war.", why:"The League didn’t prevent the war, and it failed over Manchuria and Ethiopia."},
       {t:"The United States led it successfully until 1946.", why:"The United States never joined the League, so it couldn’t lead it."}
@@ -2481,7 +2481,7 @@ ICA.addUnit({
       {t:"Kenya became independent in 1957, before Ghana", why:"Ghana (1957) was one of the first countries in sub-Saharan Africa to become independent. Kenya followed in 1963."},
       {t:"Kenya was ruled by Portugal until 1975", why:"Kenya was a British colony. Portugal’s colonies included Angola and Mozambique."}
     ]},
-    {id:"e4u1-q72", lesson:"e4u1-l4", level:3, q:"Wei asks why Algeria’s independence came through war while the Gold Coast’s (Ghana’s) was negotiated. Which hypothesis does the lesson’s comparison suggest?", options:[
+    {id:"e4u1-q72", lesson:"e4u1-l4", level:3, q:"Wei asks why Algeria’s independence came through war while the Gold Coast’s (Ghana’s) was negotiated. Which hypothesis fits best?", options:[
       {t:"Where the colonial power had many settlers and treated the colony as home territory, independence came through war", ok:true, why:"France treated Algeria as part of France, and many settlers lived there. Two cases only suggest this idea, and you’d need more cases to test it."},
       {t:"Ghana had no nationalist movement, so Britain simply left", why:"Nkrumah’s mass party won 34 of the 38 elected seats in 1951. Britain negotiated because it was under pressure."},
       {t:"Algeria was too small for France to care about", why:"France cared a great deal about Algeria and treated it as part of France itself."},
@@ -2580,7 +2580,7 @@ ICA.addUnit({
       {t:"The WTO was founded", why:"The WTO is older than that. It opened in 1995."},
       {t:"The Bretton Woods conference was held", why:"The Bretton Woods conference was much earlier, in 1944."}
     ]},
-    {id:"e4u1-q43", lesson:"e4u1-l12", level:3, q:"Priya wants to test Ikenberry’s view that the order is resilient, after the US left the WHO in January 2026. Which evidence would help most?", options:[
+    {id:"e4u1-q43", lesson:"e4u1-l12", level:3, q:"Priya wants to test Ikenberry’s view that the liberal international order is resilient, after the US left the WHO in January 2026. Which evidence would help most?", options:[
       {t:"Whether other members raise their funding and reform the WHO, so it keeps working", ok:true, why:"Ikenberry expects institutions to adapt, because the other members still gain from them. With this evidence, Priya can test that."},
       {t:"Whether newspapers call the order “dead”", why:"A headline is an opinion. It doesn’t show how the institution works."},
       {t:"Whether the US government gave a reason for leaving", why:"Even if the US gave a reason, that wouldn’t show whether the WHO adapts after a member leaves."},

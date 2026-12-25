@@ -476,7 +476,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e5u6-l4-x1", type:"sort", q:"Is the verb in capitals an **auxiliary** or a **main verb**? Use the NICE tests.", buckets:["Auxiliary","Main verb"], items:[
+    {id:"e5u6-l4-x1", type:"sort", q:"Is the verb in capitals an **auxiliary** or a **main verb**? Use the NICE tests (negation, inversion, code, emphasis).", buckets:["Auxiliary","Main verb"], items:[
       {t:"“She CAN swim.”", b:0, why:"*Can* passes all four tests: *can’t*, *Can she?*, *so can he*, *She CAN swim*."},
       {t:"“She LIKES tea.”", b:1, why:"*Likes* needs *do* for the tests: *doesn’t like*, *Does she like?*."},
       {t:"“She IS waiting.”", b:0, why:"*Is* here is an auxiliary: *isn’t*, *Is she waiting?*."},
@@ -510,7 +510,7 @@ ICA.addUnit({
       {t:"Add *do* in the same tense and person: *does*.", why:"The helper takes the present tense and the *-s*."},
       {t:"Return the main verb to its base form: *like*.", why:"You mark the tense only once, on the helper."},
       {t:"Move *does* before the subject: *Does she like tea?*", why:"Putting the helper before the subject (inversion) makes the sentence a question."},
-      {t:"Say it with a rising tune.", why:"A yes/no question usually rises at the end (Unit 3)."}
+      {t:"Say it with a rising tune.", why:"A yes/no question usually rises at the end."}
     ]},
     {id:"e5u6-l4-x7", type:"match", q:"Match each statement to its tag.", pairs:[
       ["She likes tea,","doesn’t she?","There is no auxiliary, so the tag uses *do*. A positive statement takes a negative tag."],
@@ -982,7 +982,7 @@ ICA.addUnit({
      ["*Mei hired a doctor.* and *Mei became a doctor.*","The first sentence is SVO, and the second is SVC."],
      ["*Ana put the cake in the fridge.* and *The cake is in the fridge.*","The first sentence is SVOA, and the second is SVA."],
      ["*She got a gift.* and *She got me a gift.*","The first sentence is SVO, and the second is SVOO."]]),
-   Q("e5u6-q17","e5u6-l2",3,"A teacher says: “English has exactly seven kinds of clauses.” What is the best response?",2,[
+   Q("e5u6-q17","e5u6-l2",3,"A teacher says: “English has exactly seven clause patterns.” What is the best response?",2,[
      ["That is right: every English clause fits one of the seven patterns.","The seven patterns are a simplified set for teaching. Real clauses also have optional adverbials and other clauses."],
      ["The claim is wrong, because English really has only three patterns.","English has more than three common patterns."],
      ["They are a useful teaching tool, not a full description of English.","Real clauses also have optional adverbials and other clauses, and descriptive grammars use different terms."],

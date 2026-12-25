@@ -456,7 +456,7 @@ ICA.addUnit({
       {t:"The cost", why:"The flyer says “Free”, so people know the cost."},
       {t:"How to take part: turn up, or sign up first?", ok:true, why:"People may not know if they can just turn up or have to register first. The flyer needs a call to action that tells them."}
     ]},
-    {id:"d1u1-l3-x6", after:4, type:"mcq", q:"Why did Rosa put “step-free entrance” on her concert flyer?", options:[
+    {id:"d1u1-l3-x6", after:4, type:"mcq", q:"Rosa made a flyer for a free concert and added the words “step-free entrance”. Why?", options:[
       {t:"Some of her audience need to know about access before they come", ok:true, why:"Some people need to know if they can get in before they decide to come. The words “step-free entrance” answer their question."},
       {t:"Because every flyer must list every fact about the building it is in", why:"A flyer can’t list everything. Rosa chose this fact because her audience needs it."},
       {t:"To fill empty space on the flyer", why:"Rosa didn’t add the fact to fill space. She included it because it matters to some people."},
@@ -572,7 +572,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u1-l4-x1", after:1, type:"match", q:"Match each brief line to its part.", pairs:[
+    {id:"d1u1-l4-x1", after:1, type:"match", q:"Match each line of a design brief to the part it belongs to.", pairs:[
       ["“One A4 poster and one square image, as PNG files”","Deliverables","This line lists what the designer has to hand over."],
       ["“Must be ready by June 2; printed in black and white”","Constraints","The date limits your time, and black and white limits how you can print."],
       ["“At least 40 people register”","Success","If you count the people who register, you’ll know whether the design worked."],
@@ -584,7 +584,7 @@ ICA.addUnit({
       {t:"The main message of the design", why:"The main message belongs to the message part of the brief."},
       {t:"The deadline", why:"A deadline limits your time, so it’s a constraint."}
     ]},
-    {id:"d1u1-l4-x3", after:2, type:"mcq", q:"The seed swap flyer will be printed on a black-and-white printer. Which design choice does this constraint lead to?", options:[
+    {id:"d1u1-l4-x3", after:2, type:"mcq", q:"A flyer for a seed swap will be printed on a black-and-white printer. Which design choice does this constraint lead to?", options:[
       {t:"Use red for the date so it stands out", why:"Red prints as gray on this printer, so the date might disappear."},
       {t:"Plan strong dark-and-light contrast; don’t let color carry meaning", ok:true, why:"A black-and-white printer turns every color into a shade of gray, so people can only see differences in lightness."},
       {t:"Use a photo with many soft colors as the background behind all the text", why:"The photo turns into a busy gray background in black and white, and that makes the text hard to read."},
@@ -962,11 +962,11 @@ ICA.addUnit({
       {t:"The paper size of the canvas you choose when you start", why:"The size you choose at the start is the canvas size."},
       {t:"A brush that draws thick lines", why:"A brush is a tool that you draw with. A layer holds what you’ve drawn."}
     ]},
-    {id:"d1u1-l6-x8", after:12, type:"mcq", q:"Wei’s digital rough looks different from his sketch: the real headline is longer and pushes everything down. What should he do?", options:[
+    {id:"d1u1-l6-x8", after:12, type:"mcq", q:"Wei’s digital rough looks different from the sketch: the event’s real name is longer and pushes everything down. What should Wei do?", options:[
       {t:"Start again with new thumbnails, because the sketch was wrong", why:"Wei’s sketch wasn’t wrong. It’s normal to adjust things when the real text goes in."},
       {t:"Adjust sizes so the order still matches the sketch", ok:true, why:"Roughs help you find problems like this one. Wei can fix it now and keep the order he planned."},
       {t:"Cut words from the event name so it fits the shape he drew", why:"The event name is a fact that people need. Wei should change the layout to fit the name."},
-      {t:"Ignore it and add color and fonts now, because they will fix the problem", why:"The headline needs more room, and colors and fonts won’t change that."}
+      {t:"Ignore it and add color and fonts now, because they will fix the problem", why:"The event name needs more room, and colors and fonts won’t change that."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1107,7 +1107,7 @@ ICA.addUnit({
       {t:"The headline should be in a different color, ideally a darker shade of blue", why:"The critique didn’t say anything about the color of the headline."},
       {t:"The poster has too much empty space", why:"The critique didn’t say that the empty space was a problem."}
     ]},
-    {id:"d1u1-l7-x6", after:3, type:"match", q:"Match each sentence starter to its step.", pairs:[
+    {id:"d1u1-l7-x6", after:3, type:"match", q:"Match each sentence starter to its step in a design critique.", pairs:[
       ["“At the top, I see…”","Describe","With these words, you say what you can see."],
       ["“My eye goes first to… because…”","Analyze","With these words, you explain how the design works and why."],
       ["“For new members, this works because…”","Judge","With these words, you say whether the design works for its audience and purpose."],
@@ -1256,7 +1256,7 @@ ICA.addUnit({
       {t:"Because most people have a disability", why:"The WHO estimate is about 1 in 6 people, so it isn’t most people. But the benefits reach others too."},
       {t:"Because clear text also helps in sun, at a distance or when tired", ok:true, why:"Many people have a limit only for a while or only in some situations. Accessible design helps them too."},
       {t:"Because accessible designs are always cheaper to print", why:"Accessible designs aren’t always cheaper, and cost isn’t the reason they help everyone."},
-      {t:"Because laws in every country say that each design, printed or digital, must be accessible", why:"Laws are different in each country and for each type of design. The lesson is about who benefits."}
+      {t:"Because laws in every country say that each design, printed or digital, must be accessible", why:"Laws are different in each country, and they aren’t the reason why accessible design helps everyone."}
     ]},
     {id:"d1u1-l8-x3", after:3, type:"mcq", q:"What minimum contrast ratio does WCAG 2.2 ask for normal-size text?", options:[
       {t:"2:1", why:"A ratio of 2:1 is too low. Even large text needs at least 3:1."},
@@ -1428,10 +1428,10 @@ ICA.addUnit({
       ["NC","No uses mainly aimed at money","NC stands for NonCommercial, so you can’t use the work commercially."],
       ["ND","No changes or adaptations","ND stands for NoDerivatives. You can share the work, but only as it is."]
     ]},
-    {id:"d1u1-l9-x3", after:2, type:"mcq", q:"You find an image on a blog. You can’t tell who made it or what license it has. What does the flowchart say?", options:[
-      {t:"Use it, but write “source unknown” under it", why:"Writing “source unknown” doesn’t give you permission. If you don’t know the source, you can’t answer yes to any question in the flowchart."},
+    {id:"d1u1-l9-x3", after:2, type:"mcq", q:"You find an image on a blog. You can’t tell who made it or what license it has. What should you do?", options:[
+      {t:"Use it, but write “source unknown” under it", why:"Writing “source unknown” doesn’t give you permission to use the image."},
       {t:"Use it if your flyer is for a free event", why:"You need permission to use someone else’s work, even if your event is free."},
-      {t:"Don’t use it; find another image or make your own", ok:true, why:"If you don’t know the owner or the license, you can’t answer yes to any question in the flowchart."},
+      {t:"Don’t use it; find another image or make your own", ok:true, why:"If you don’t know the owner or the license, you can’t be sure that you’re allowed to use it."},
       {t:"Use it after changing its colors, so it is different enough to count as a new image", why:"If you change the image, you make a derivative work, and you still need permission for that."}
     ]},
     {id:"d1u1-l9-x4", after:3, type:"order", q:"Put the four parts of a TASL credit line in order.", items:[
@@ -1602,11 +1602,11 @@ ICA.addUnit({
       {t:"“In the second, passers-by see the name and date first, as the purpose needs.”", ok:true, why:"The sentence links what people see to the purpose of the flyer."},
       {t:"“The first one is bad, and the second one is much, much better in every single way.”", why:"The sentence is a judgment, but it doesn’t give a reason, so you can’t learn from it."}
     ]},
-    {id:"d1u1-l10-x7", after:8, type:"mcq", q:"Your starting and final flyers look quite similar. What is the most useful way to see this?", options:[
+    {id:"d1u1-l10-x7", after:8, type:"mcq", q:"You redesign a flyer after some practice, and the new one looks quite similar to the first. What is the most useful way to see this?", options:[
       {t:"Design is not for you, so stop", why:"You’ll rarely see a big change after one project. Your skills grow over many projects."},
       {t:"It is useful: compare them and choose one habit to practice", ok:true, why:"When you compare the flyers, you can see what to work on next."},
-      {t:"The lab must have saved the wrong version of the first flyer, so check the settings", why:"The lab probably saved the right version. It’s normal that the flyers look similar after one unit."},
-      {t:"You should redo every lesson in this unit before going on to Unit 2", why:"You don’t need to redo the lessons. Choose one habit and keep going."}
+      {t:"The design tool must have saved the wrong version of the first flyer, so check the settings", why:"The tool probably saved the right version. It’s normal that the flyers look similar after a short time."},
+      {t:"You should redo all your earlier exercises before making anything new", why:"You don’t need to redo everything. Choose one habit and keep going."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1903,7 +1903,7 @@ ICA.addUnit({
   ],
   bank:[
    /* ---- Lesson 1 ---- */
-   {id:"d1u1-q01", lesson:"d1u1-l1", level:1, q:"What is the main aim of design, as this unit uses the word?", options:[
+   {id:"d1u1-q01", lesson:"d1u1-l1", level:1, q:"What is the main aim of design?", options:[
      {t:"To express the designer’s personal feelings", why:"Expressing feelings is closer to the main aim of art."},
      {t:"To do a job for particular people", ok:true, why:"A designer plans something for a purpose and an audience."},
      {t:"To make any surface look more pleasant", why:"Making a surface more pleasant is the aim of decoration."},
@@ -1912,7 +1912,7 @@ ICA.addUnit({
    {id:"d1u1-q02", lesson:"d1u1-l1", level:1, q:"How is decoration usually judged?", options:[
      {t:"By whether people can act on its message quickly", why:"Decoration has no message that people should act on. This test fits design."},
      {t:"By whether it looks good and suits its place", ok:true, why:"Decoration should make a surface pleasant, so you ask whether it looks good in its place."},
-     {t:"By how much it sells for at an auction", why:"The lesson doesn’t judge decoration by its price."},
+     {t:"By how much it sells for at an auction", why:"Price isn’t how decoration is judged. What matters is whether it looks good in its place."},
      {t:"By how many people can read it from far away", why:"Being readable from far away is a test for design, such as signs and posters."}
    ]},
    {id:"d1u1-q03", lesson:"d1u1-l1", level:2, q:"Hana paints a bright mural on a café wall. It includes the café’s opening hours in small letters inside the pattern. Customers keep asking when the café opens. What is the problem?", options:[
@@ -1933,11 +1933,11 @@ ICA.addUnit({
      {t:"They are equal, because both notices give exactly the same facts", why:"Both notices give the same facts, but they won’t work equally well. It matters how the facts look."},
      {t:"Neither works, because notices should only have words", why:"A photo helps people recognize a lost animal, so it belongs on the notice."}
    ]},
-   {id:"d1u1-q06", lesson:"d1u1-l1", level:1, q:"What does this unit say about drawing talent?", options:[
-     {t:"It is needed before you can start learning design", why:"The unit says that you can start without any drawing talent."},
+   {id:"d1u1-q06", lesson:"d1u1-l1", level:1, q:"What is true about drawing talent and design?", options:[
+     {t:"It is needed before you can start learning design", why:"You can start learning design without any drawing talent."},
      {t:"It is not needed; design is mostly looking, choosing, arranging and testing", ok:true, why:"You can learn all of these skills step by step."},
      {t:"Only people who already draw well can make good flyers and posters", why:"You can make a good flyer with simple shapes and clear choices."},
-     {t:"It can only be learned as a child, so adults should start with drawing classes", why:"Adults can learn to sketch for design too, as lesson 6 shows."}
+     {t:"It can only be learned as a child, so adults should start with drawing classes", why:"Adults can learn to sketch for design too."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u1-q07", lesson:"d1u1-l2", level:1, q:"What is visual communication?", options:[
@@ -1977,7 +1977,7 @@ ICA.addUnit({
      {t:"The icon must be made bigger and brighter", why:"A bigger icon still means the same thing to the people who see it."}
    ]},
    /* ---- Lesson 3 ---- */
-   {id:"d1u1-q13", lesson:"d1u1-l3", level:1, q:"Which sentence pattern does the lesson suggest for a purpose?", options:[
+   {id:"d1u1-q13", lesson:"d1u1-l3", level:1, q:"Which sentence pattern is a good way to write a design’s purpose?", options:[
      {t:"“This design is about [topic], and it will be shown at [place] in [month].”", why:"This pattern gives a topic, but it doesn’t give a purpose."},
      {t:"“After seeing this, [these people] will [know / feel / do] [one thing].”", ok:true, why:"This pattern names the people and the result you want."},
      {t:"“I want this design to look [style] and feel [mood].”", why:"You think about style later. This pattern doesn’t say what the design should achieve."},
@@ -2042,7 +2042,7 @@ ICA.addUnit({
      {t:"They remove some choices, which makes the remaining choices clearer", ok:true, why:"If you can only print in black and white, for example, you know that you need strong contrast."},
      {t:"They let the designer ignore the brief", why:"The constraints are part of the brief, so the designer can’t ignore it."},
      {t:"They always make the design more colorful and more exciting to look at", why:"Some constraints even limit color, such as black-and-white printing."},
-     {t:"They aren’t helpful; they only slow the work", why:"The lesson shows how constraints help you make decisions early."}
+     {t:"They aren’t helpful; they only slow the work", why:"Constraints help you make decisions early, so they can save time."}
    ]},
    {id:"d1u1-q24", lesson:"d1u1-l4", level:2, q:"A friend sends: “Can you make a poster for my garage sale on Saturday?” Which question is most urgent?", options:[
      {t:"“What is the address, and what time does it start?”", ok:true, why:"People need the address and the time, or they can’t come."},
@@ -2060,7 +2060,7 @@ ICA.addUnit({
    {id:"d1u1-q26", lesson:"d1u1-l5", level:1, q:"What are the four stages of the Double Diamond?", options:[
      {t:"Define, Design, Develop, Distribute", why:"Two of these are right, but the first stage is Discover and the last is Deliver."},
      {t:"Discover, Define, Develop, Deliver", ok:true, why:"These are the four stages that the Design Council named."},
-     {t:"Research, sketch, make, test", why:"These are four of the five steps in this track’s design loop."},
+     {t:"Research, sketch, make, test", why:"These are four of the five steps of a design loop. The Double Diamond uses other names."},
      {t:"Explore, Choose, Build, Launch", why:"These words could describe a process, but the Design Council uses other names."}
    ]},
    {id:"d1u1-q27", lesson:"d1u1-l5", level:2, q:"How do you run a five-second test?", options:[
@@ -2071,7 +2071,7 @@ ICA.addUnit({
    ]},
    {id:"d1u1-q28", lesson:"d1u1-l5", level:2, q:"Why should you save version 1 before revising?", options:[
      {t:"So you can compare versions and go back if a change makes things worse", ok:true, why:"When you have both versions, you can see which changes helped."},
-     {t:"Because the lab deletes unsaved work every hour", why:"The lesson doesn’t give this as the reason."},
+     {t:"Because the design tool deletes unsaved work every hour", why:"You save version 1 so that you can compare, not because a tool deletes work every hour."},
      {t:"Because clients always want to see version 1 first", why:"Clients don’t always ask for version 1. You save it so that you can compare."},
      {t:"Because version 1 is always the best one in the end, as research has shown", why:"Version 1 isn’t always the best. Later versions are usually better."}
    ]},
@@ -2091,7 +2091,7 @@ ICA.addUnit({
    {id:"d1u1-q31", lesson:"d1u1-l6", level:1, q:"What is a thumbnail sketch?", options:[
      {t:"A small, quick, simple sketch made to explore an idea", ok:true, why:"You make many thumbnails, and they can be fast and rough."},
      {t:"A detailed, finished drawing shown to clients for their approval", why:"A detailed drawing for a client is closer to a comp."},
-     {t:"A small preview photo of a file or video in an app", why:"People do use the word for small preview photos too. In this lesson, it means a design sketch."},
+     {t:"A small preview photo of a file or video in an app", why:"People do use the word for small preview photos too. In design, it means a quick sketch of an idea."},
      {t:"A sketch drawn with your thumb on a phone screen", why:"A thumbnail is called that because it’s small. It doesn’t matter how you draw it."}
    ]},
    {id:"d1u1-q32", lesson:"d1u1-l6", level:2, q:"In a sketch, what does a box with an X through it usually mean?", options:[
@@ -2118,8 +2118,8 @@ ICA.addUnit({
      {t:"Waiting until you feel inspired", why:"Set a timer and start. That works better than waiting."},
      {t:"Drawing every object realistically so that no one can misread what each part is", why:"You don’t need realistic drawings. A label in words is faster and clearer."}
    ]},
-   {id:"d1u1-q36", lesson:"d1u1-l6", level:3, q:"Kenji builds his thumbnail in the Design Lab. The real event name is much longer than the zigzag he drew, and the layout breaks. What does this show?", options:[
-     {t:"Sketching was a waste of time, and he should have started in the lab", why:"The sketch gave Kenji a plan, and the rough helped him find the problem early."},
+   {id:"d1u1-q36", lesson:"d1u1-l6", level:3, q:"Kenji turns a thumbnail into a digital layout. The real event name is much longer than the zigzag in the sketch, and the layout breaks. What does this show?", options:[
+     {t:"Sketching was a waste of time, and he should have started on the computer", why:"The sketch gave Kenji a plan, and the rough helped him find the problem early."},
      {t:"Roughs help find problems with real text while changes are still cheap", ok:true, why:"Finding problems like this one is one reason to make a rough."},
      {t:"He should shorten the event’s real name", why:"The event’s name is a fact, so Kenji should change the layout to fit it."},
      {t:"He should always draw the full text in every thumbnail", why:"Thumbnails should stay quick. Kenji can put in the real text when he makes the rough."}
@@ -2155,11 +2155,11 @@ ICA.addUnit({
      {t:"Ignore it, because the information is there", why:"The price is there, but it doesn’t help people if they can’t find it."},
      {t:"Remove the price completely so no one asks about it again", why:"Without the price, people would miss a fact that they need."}
    ]},
-   {id:"d1u1-q42", lesson:"d1u1-l7", level:1, q:"Who proposed the four stages that this track’s critique steps are based on?", options:[
-     {t:"Edmund Feldman, an art educator", ok:true, why:"Feldman’s stages are description, analysis, interpretation and evaluation."},
-     {t:"Ken Garland, a graphic designer", why:"Garland wrote *First Things First*, which you met in lesson 8."},
-     {t:"W. A. Dwiggins, a book designer", why:"In lesson 2, you met Dwiggins in connection with the term “graphic design”."},
-     {t:"The Design Council", why:"The Design Council created the Double Diamond, which you met in lesson 5."}
+   {id:"d1u1-q42", lesson:"d1u1-l7", level:1, q:"Who proposed four stages of critique called description, analysis, interpretation and evaluation?", options:[
+     {t:"Edmund Feldman, an art educator", ok:true, why:"Feldman proposed these four stages for looking at works of art."},
+     {t:"Ken Garland, a graphic designer", why:"Garland wrote *First Things First*, a manifesto about the work of designers."},
+     {t:"W. A. Dwiggins, a book designer", why:"Dwiggins was a book designer who is known in connection with the term “graphic design”."},
+     {t:"The Design Council", why:"The Design Council created the Double Diamond, a model of the design process."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u1-q43", lesson:"d1u1-l8", level:1, q:"What is a dark pattern?", options:[
@@ -2236,7 +2236,7 @@ ICA.addUnit({
      {t:"“Thanks to everyone who helped with this flyer and to all of our photographers”", why:"The line is friendly, but it doesn’t give credit for a specific work."}
    ]},
    /* ---- Lesson 10 ---- */
-   {id:"d1u1-q55", lesson:"d1u1-l10", level:1, q:"Which is one of the five starter habits for a clearer flyer?", options:[
+   {id:"d1u1-q55", lesson:"d1u1-l10", level:1, q:"Which habit helps to make a flyer clearer?", options:[
      {t:"Use a different font for each line", why:"A different font for each line is too much. One or two fonts are enough."},
      {t:"Group the date, time and place together", ok:true, why:"People find the facts more easily when they’re in one group."},
      {t:"Fill every empty space", why:"Leave some space empty. It helps the main message stand out."},
@@ -2248,29 +2248,29 @@ ICA.addUnit({
      {t:"So the lab can grade you", why:"The lab doesn’t grade you. You judge your own work with the rubric and critique."},
      {t:"Because the first flyer must always be deleted after the unit has finished", why:"Don’t delete your first flyer. You’ll use it again later in the track."}
    ]},
-   {id:"d1u1-q57", lesson:"d1u1-l10", level:2, q:"In the comparison step, which sentence is analysis?", options:[
+   {id:"d1u1-q57", lesson:"d1u1-l10", level:2, q:"You compare two versions of a flyer. Which sentence is analysis?", options:[
      {t:"“The final version uses two fonts.”", why:"The sentence describes the fonts, but it doesn’t say how they work."},
      {t:"“Because the name is three times larger, my eye goes there first.”", ok:true, why:"The sentence explains how the size of the name guides the eye."},
      {t:"“The final version is better.”", why:"The sentence is a judgment, and it doesn’t give a reason."},
      {t:"“I spent longer on the final version, about forty minutes in total, compared with twenty.”", why:"The sentence is about your time. It doesn’t say how the design works."}
    ]},
-   {id:"d1u1-q58", lesson:"d1u1-l10", level:3, q:"Mei’s final flyer passes the five-second test, but in the gray test the date band and its text become the same gray. What should she do?", options:[
-     {t:"Nothing, since the five-second test passed", why:"The five-second test doesn’t check contrast. People with low vision, and anyone reading in poor light, need the difference in lightness that the gray test shows."},
+   {id:"d1u1-q58", lesson:"d1u1-l10", level:3, q:"Mei’s flyer passes the five-second test. But when you view it in gray, the date band and its text become the same gray. What should Mei do?", options:[
+     {t:"Nothing, since the five-second test passed", why:"The five-second test doesn’t check contrast. People with low vision, and anyone reading in poor light, need a clear difference in lightness."},
      {t:"Change the text or band color so they differ more in lightness", ok:true, why:"Contrast depends on lightness. When the text and the band differ more in lightness, people can read the date again."},
      {t:"Remove the date band and the date", why:"People need the date to come to the event, so Mei should keep it."},
      {t:"Add a second color band below it to make the date stand out", why:"Another band wouldn’t change the contrast between the date and its background."}
    ]},
-   {id:"d1u1-q59", lesson:"d1u1-l10", level:1, q:"What should come first when you redesign the plain flyer?", options:[
+   {id:"d1u1-q59", lesson:"d1u1-l10", level:1, q:"What should come first when you redesign a plain flyer?", options:[
      {t:"Choosing colors", why:"You choose colors after you’ve written the brief and made some sketches."},
      {t:"Writing a short brief with purpose, audience and main message", ok:true, why:"The brief helps you with every choice that comes later."},
      {t:"Adding decoration", why:"Decoration comes last, and your flyer may not need any."},
      {t:"Exporting the PNG file first, so you have a copy ready to send to people", why:"You export the file at the end, when the flyer is finished."}
    ]},
-   {id:"d1u1-q60", lesson:"d1u1-l10", level:2, q:"Your two flyers look similar. Which is the most useful conclusion?", options:[
-     {t:"The unit didn’t work for you", why:"You’ll rarely see a big change after one project."},
-     {t:"Choose one habit to practice in the next unit", ok:true, why:"When you compare your flyers, you can see what to work on next."},
-     {t:"Design isn’t a skill that adults can learn", why:"The unit shows that adults can learn design skills."},
-     {t:"Copy the model answer exactly next time so that your flyer looks the way it should", why:"The model answer is one example. Your flyer can look different and still work."}
+   {id:"d1u1-q60", lesson:"d1u1-l10", level:2, q:"You compare your old and new flyers, and they look similar. Which is the most useful conclusion?", options:[
+     {t:"Your practice didn’t work at all", why:"You’ll rarely see a big change after one project."},
+     {t:"Choose one habit to practice next", ok:true, why:"When you compare your flyers, you can see what to work on next."},
+     {t:"Design isn’t a skill that adults can learn", why:"Adults can learn design skills with practice."},
+     {t:"Copy an example flyer exactly next time so that yours looks the way it should", why:"An example shows only one way. Your flyer can look different and still work."}
    ]}
   ]
 });

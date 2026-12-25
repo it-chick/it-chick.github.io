@@ -702,7 +702,7 @@ ICA.addUnit({
           wrongs:[
             {v:"さえば", why:"さえ needs a verb in the ば-form after it, so you get さえすれば."},
             {v:"すればさえ", why:"さえ comes before the ば-form and not after it, so you get さえすれば."},
-            {v:"さえしたら", why:"さえ～たら is heard in speech, but the pattern taught here, and the usual one, is さえ～ば: さえすれば."}
+            {v:"さえしたら", why:"さえ～たら is heard in speech, but the usual pattern is さえ～ば: さえすれば."}
           ],
           why:"[予約]{よやく} is a する-noun. さえ goes after the noun and すれば follows, so [予約]{よやく}さえすれば means “as long as you book”.",
           book:"Write さえ + the ば-form of する: 予約（よやく）（　）、だれでも参加（さんか）できます。(As long as you book, anyone can take part.)"
@@ -2163,8 +2163,8 @@ ICA.addUnit({
           q:"Kaito is the best cook in the house. Rodrigo says: 「ぼくはかいとさん（　）料理が[上手]{じょうず}じゃありません。」 (“I’m not as good a cook as Kaito.”) Type the missing word.",
           answer:"ほど",
           wrongs:[
-            {v:"くらい", why:"You may hear くらい～ない in speech, but the standard pattern for “not as … as” is ほど with a negative, and that’s the one in this lesson."},
-            {v:"ぐらい", why:"You may hear ぐらい～ない in speech, but the standard pattern for “not as … as” is ほど with a negative, and that’s the one in this lesson."},
+            {v:"くらい", why:"You may hear くらい～ない in speech, but the standard pattern for “not as … as” is ほど with a negative."},
+            {v:"ぐらい", why:"You may hear ぐらい～ない in speech, but the standard pattern for “not as … as” is ほど with a negative."},
             {v:"より", why:"より compares in a positive sentence (A is more … than B). For “not as … as”, Japanese uses ほど with a negative."}
           ],
           why:"A は B ほど～ない means “A is not as … as B”. You use ほど with a negative.",
@@ -3584,7 +3584,7 @@ ICA.addUnit({
           type:"type",
           q:"A waiter brings the menu. Type the very polite word a store uses instead of です: 「こちらがメニュー（　）。」",
           answer:"でございます",
-          hint:"The very polite です, from the restaurant model.",
+          hint:"Use the very polite form of です.",
           wrongs:[
             {
               v:"になります",
@@ -4357,7 +4357,7 @@ ICA.addUnit({
             {t:"しか", ok:true, why:"しか with a negative verb means “only”, and it suggests that the amount isn’t much."},
             {t:"だけ", why:"だけ also means “only”, but it takes a positive verb: 千円だけある. With ない it doesn’t work here."},
             {t:"が", why:"千円がない would mean “I don’t have the thousand yen”. It doesn’t mean “only a thousand”."},
-            {t:"ほど", why:"ほど～ない means “not as … as” (Lesson 6). It doesn’t mean “only”."}
+            {t:"ほど", why:"ほど～ない means “not as … as”. It doesn’t mean “only”."}
           ]
         },
         {
@@ -4369,7 +4369,7 @@ ICA.addUnit({
             {t:"ホテルに[泊]{と}まるしかない。", ok:true, why:"The dictionary form + しかない means that no other way is left."},
             {t:"ホテルに[泊]{と}まるはずだ。", why:"はず is an expectation from facts (“we are expected to stay”). It doesn’t say every other option is closed."},
             {t:"ホテルに[泊]{と}まらないしかない。", why:"しかない follows the dictionary form, so it should be [泊]{と}まるしかない."},
-            {t:"ホテルに[泊]{と}まりそうだ。", why:"～そう means “looks like”, a guess from appearance (Unit 7). It doesn’t mean “no choice”."}
+            {t:"ホテルに[泊]{と}まりそうだ。", why:"～そう means “looks like”, a guess from appearance. It doesn’t mean “no choice”."}
           ]
         },
         {
@@ -4668,8 +4668,8 @@ ICA.addUnit({
               t:"To go to the convenience store just to buy milk for her",
               why:"If he went just for the milk, she would say [牛乳]{ぎゅうにゅう}を買いにコンビニに行ってくれる？ ついでに means that he’s going anyway."
             },
-            {t:"To buy milk somewhere else instead of at the convenience store", why:"“Instead of” is ～かわりに (Lesson 5)."},
-            {t:"To drink milk while he walks to the store", why:"For two things at the same moment, she would use ～ながら (Unit 7, Lesson 13)."}
+            {t:"To buy milk somewhere else instead of at the convenience store", why:"“Instead of” is ～かわりに."},
+            {t:"To drink milk while he walks to the store", why:"For two things at the same moment, she would use ～ながら."}
           ]
         },
         {
@@ -6680,7 +6680,7 @@ ICA.addUnit({
       options:[
         {t:"The cat came in the instant the door opened.", ok:true, why:"～たとたん means that the second thing happens immediately after the first, often by surprise."},
         {t:"The cat was already inside when I opened the door.", why:"When you find something, use ～たら: ドアを開けたら、ねこがいた."},
-        {t:"I opened the door so that the cat could come in.", why:"“So that the cat could come in” would need ～ように (Unit 9): ねこが入れるように."},
+        {t:"I opened the door so that the cat could come in.", why:"“So that the cat could come in” would need ～ように: ねこが入れるように."},
         {t:"The cat came in some time after I opened the door.", why:"とたん means “at that very moment”, so no time passed."}
       ]
     },

@@ -119,9 +119,9 @@ ICA.addUnit({
     {id:"w1u8-l1-x2", after:2, type:"mcq", q:"Kofi must write a notice about new recycling rules for his apartment building. What should he decide first?", options:[
       {t:"Which font and colors to use", why:"Design helps, but first Kofi has to know what the notice must say."},
       {t:"How to explain the history of the recycling program and why the rules are changing now", why:"The history is only background. Kofi first needs to know what residents must do."},
-      {t:"Who will read the notice and what they must do after reading it", ok:true, why:"The guidelines start with this step: find out who your audience is, and write for them."},
+      {t:"Who will read the notice and what they must do after reading it", ok:true, why:"Plain language guidelines start with this step: find out who your audience is, and write for them."},
       {t:"How many words the notice should have", why:"Kofi can’t know the right length yet. It depends on who reads the notice and what they have to do."}]},
-    {id:"w1u8-l1-x3", after:2, type:"spot", q:"Tap the parts of this letter that are written for the records, not for the reader.", ask:"written for the records", parts:[
+    {id:"w1u8-l1-x3", after:2, type:"spot", q:"Tap the parts of this library letter that are written to sound official, not to help the reader.", ask:"sounds official", parts:[
       {t:"Your book was due back on May 3.", flag:false, why:"This part tells the reader about their own book, and it gives the date."},
       " ",
       {t:"Pursuant to the terms and conditions of membership,", flag:true, why:"These words sound official, but the reader can’t do anything with them."},
@@ -129,7 +129,7 @@ ICA.addUnit({
       {t:"failure to remit payment may result in the suspension of borrowing privileges.", flag:true, why:"This part has hidden verbs and official words. A plain version is “Until you pay, you can’t borrow other books.”"},
       " ",
       {t:"You can pay at any branch or online.", flag:false, why:"This part speaks to the reader and gives them a clear choice."}]},
-    {id:"w1u8-l1-x4", after:6, type:"match", q:"Match each word with what it tells the reader, as in the GOV.UK guidance.", pairs:[
+    {id:"w1u8-l1-x4", after:6, type:"match", q:"Match each sentence with what it tells the reader.", pairs:[
       ["You must show photo ID.","It is a firm requirement","Writers use *must* for rules, so the reader has to do it."],
       ["You need to fill out a form.","It is a step in a process","Writers use *need to* for the steps of a process."],
       ["You can pay online or at the desk.","The reader has a choice","Writers use *can* for options, so the reader may choose."]]},
@@ -296,7 +296,7 @@ ICA.addUnit({
       "."]},
     {id:"w1u8-l2-x6", after:6, type:"mcq", q:"A sign says: “Staff/visitors must sign in.” What is the problem with the slash?", options:[
       {t:"Slashes are always grammatically wrong, so they should never appear in any kind of writing", why:"Slashes have their uses, such as in web addresses. Here the problem is that the meaning isn’t clear."},
-      {t:"It could mean staff and visitors, staff or visitors, or people who are both", ok:true, why:"The guidelines advise against slashes because readers can’t tell which of these meanings you want."},
+      {t:"It could mean staff and visitors, staff or visitors, or people who are both", ok:true, why:"Plain language guidelines advise against slashes because readers can’t tell which of these meanings you want."},
       {t:"It makes the sign too long", why:"The slash makes it shorter, but less clear."},
       {t:"Translation apps can’t read slashes", why:"Translation apps can read a slash. They just don’t know what you meant by it, like any other reader."}]},
     {id:"w1u8-l2-x7", after:6, type:"mcq", q:"Which sentence says the same thing as “Refunds will not be given unless the item is not damaged”?", options:[
@@ -752,7 +752,7 @@ ICA.addUnit({
       ["Usability test","Whether a reader can do the task with the text","In a usability test, you watch people while they try to do the task."],
       ["Controlled comparison","Which of two versions works better across many readers","Two groups each read a different version, and you measure the results."],
       ["Readability formula","How long the sentences and words are","A formula only counts, and no reader takes part."]]},
-    {id:"w1u8-l5-x8", after:6, type:"match", q:"Match what a tester did with a likely fix.", pairs:[
+    {id:"w1u8-l5-x8", after:6, type:"match", q:"Someone tests your instructions. Match what the tester did or asked with a likely fix.", pairs:[
       ["Did the step, then read the warning","Move the warning before the step","The tester saw the warning too late, after doing the step."],
       ["Asked, “Where is the switch?”","Add the place first: “On the back, …”","The tester didn’t know where to look, so the step should say where the switch is."],
       ["Finished, then asked, “Is that it?”","Add what success looks like","The text didn’t say how the tester could tell that the task was finished."],
@@ -935,7 +935,7 @@ ICA.addUnit({
       {t:"if you have questions", why:"This phrase is plain, and it speaks directly to the reader."},
       {t:"instead of", why:"*Instead of* is an everyday phrase."},
       {t:"pursuant to", ok:true, why:"*Pursuant to* is old legal style. In plain language, you’d write *under* or *following*."}]},
-    {id:"w1u8-q06", lesson:"w1u8-l1", level:2, q:"Kemal says plain language is “dumbing down.” Which reply fits this lesson?", options:[
+    {id:"w1u8-q06", lesson:"w1u8-l1", level:2, q:"Kemal says plain language is “dumbing down.” Which reply is best?", options:[
       {t:"It keeps every fact and needed term, and removes extra work", ok:true, why:"The information stays the same, and only the wording gets easier."},
       {t:"He’s right, but simple texts are still useful for people who find reading hard", why:"“Dumbing down” would mean that ideas or facts get lost, and plain language keeps them."},
       {t:"Plain language is only for children’s books", why:"People also use plain language in laws, letters, forms and instructions for adults."},
@@ -1006,7 +1006,7 @@ ICA.addUnit({
       {t:"Split the list into parts with headings, each ending where readers can check", ok:true, why:"Short parts are easier to follow, and readers notice mistakes earlier."},
       {t:"Use smaller text so the whole list fits on one screen and readers never need to scroll", why:"The whole list would fit, but smaller text is harder to read."},
       {t:"Remove the numbers", why:"The numbers help readers keep their place, so they should stay."},
-      {t:"Add “see step 3” notes to many steps", why:"Readers would have to jump back and forth. The guidelines say to use as few cross-references as possible."}]},
+      {t:"Add “see step 3” notes to many steps", why:"Readers would have to jump back and forth. Plain language guidelines say to use as few cross-references as possible."}]},
     {id:"w1u8-q20", lesson:"w1u8-l3", level:2, q:"Which troubleshooting line uses the reader’s words?", options:[
       {t:"Paper feed malfunction", why:"“Malfunction” and “paper feed” are technical words that the reader may not use."},
       {t:"Error state E4", why:"E4 is a code. Only use it if the reader sees the same code on the screen."},
@@ -1033,7 +1033,7 @@ ICA.addUnit({
       {t:"No waiting.", why:"This sign only tells people what they can’t do, and it isn’t clear what counts as waiting."},
       {t:"Entry is forbidden to all persons at all times.", why:"This sign uses more words, but it still only says what people can’t do."},
       {t:"Please wait here until your name is called.", ok:true, why:"The sign tells people where to wait and how long."}]},
-    {id:"w1u8-q25", lesson:"w1u8-l4", level:3, q:"Sione writes a letter refusing a request for a refund. Which order fits the lesson best?", options:[
+    {id:"w1u8-q25", lesson:"w1u8-l4", level:3, q:"Sione writes a letter refusing a request for a refund. Which order is best?", options:[
       {t:"The rules for refunds, the history of the store, then the decision, and the phone number at the end", why:"The reader has to get through a lot of background before they find the decision."},
       {t:"The phone number, the decision, the options, the reason", why:"The reason should come right after the decision."},
       {t:"The decision, the reason, what the reader can do and by when, where to get help", ok:true, why:"The reader learns what was decided and why, and then what they can do next."},

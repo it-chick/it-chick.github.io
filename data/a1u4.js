@@ -189,7 +189,7 @@ ICA.addUnit({
       ["Intelligibility","How many words the listener really gets right","Researchers test this by asking listeners to write down what they heard."]]},
     {id:"a1u4-l1-x2", after:3, type:"mcq", q:"What did Munro and Derwing’s 1995 study show about accent?", options:[
       {t:"Strongly accented speech was always hard to understand", why:"The study found the opposite: listeners understood many strongly accented recordings almost perfectly."},
-      {t:"Accent and intelligibility are different things", ok:true, why:"The three measures were related but partly separate. An accent by itself didn’t have to make speech hard to understand."},
+      {t:"Accent and intelligibility are different things", ok:true, why:"Accent and intelligibility were related but partly separate. An accent by itself didn’t have to make speech hard to understand."},
       {t:"Listeners could not hear accents in short recordings", why:"Listeners did hear accents. Their ratings covered the whole scale, from none to very strong."},
       {t:"Only first-language speakers were easy to write down", why:"The recordings were of second-language speakers, and listeners wrote down most of them almost perfectly."}]},
     {id:"a1u4-l1-x3", after:7, type:"sort", q:"Accent feature or clarity problem? Use the test from Your turn 1.", buckets:["Accent feature (usually fine)","Clarity problem (worth practicing)"], items:[
@@ -217,7 +217,7 @@ ICA.addUnit({
     {id:"a1u4-l1-x7", after:12, type:"sort", q:"Accurate or a myth?", buckets:["Accurate","Myth"], items:[
       {t:"Everyone has an accent.", b:0, why:"You can hear where and how each person learned the language, so everyone has an accent."},
       {t:"First-language speakers are always easy to follow.", b:1, why:"Many first-language speakers talk fast, mumble or drop endings."},
-      {t:"Listeners get used to a new accent as they keep listening.", b:0, why:"In Unit 2, you saw that listeners get used to accents quickly."},
+      {t:"Listeners get used to a new accent as they keep listening.", b:0, why:"Listeners adapt to a new accent, often quickly, as they hear more of it."},
       {t:"A strong accent always makes speech hard to understand.", b:1, why:"Munro and Derwing found that many strongly accented recordings were easy to understand."},
       {t:"Some sound differences change meaning more than others.", b:0, why:"If many common words differ only in two sounds, it matters more to keep those sounds apart."}]}
    ],
@@ -485,7 +485,7 @@ ICA.addUnit({
       ["cats","s","The t in “cat” is voiceless, so the ending sounds like s."],
       ["days","z","“Day” ends in a vowel, and vowels are voiced, so the ending sounds like z."],
       ["buses","iz","“Bus” ends in an s sound, so the ending adds a syllable."]]},
-    {id:"a1u4-l3-x4", after:4, type:"order", q:"Put the steps of back-chaining for “comments” in order.", items:[
+    {id:"a1u4-l3-x4", after:4, type:"order", q:"Back-chaining is a way to practice a difficult word. Put the steps for “comments” in order.", items:[
       {t:"s", why:"In back-chaining, you start with the last sound."},
       {t:"ts", why:"Next, add the sound before it."},
       {t:"nts", why:"Add one more sound, and keep moving toward the start of the word."},
@@ -732,7 +732,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u4-l5-x1", after:0, type:"mcq", q:"What did Field (2005) find about moved word stress?", options:[
+    {id:"a1u4-l5-x1", after:0, type:"mcq", q:"What did Field (2005) find about word stress that moves to the wrong syllable?", options:[
       {t:"It only confused listeners who spoke English as a second language", why:"First-language listeners had trouble too. The words were harder for both groups."},
       {t:"It had no effect when the rest of the word was correct", why:"Listeners understood fewer words when the stress moved, even though the sounds were the same."},
       {t:"It confused only very young listeners", why:"The study didn’t find an effect that was limited to young listeners."},
@@ -892,7 +892,7 @@ ICA.addUnit({
       {t:"Please give it to the / manager", b:1, why:"“The” belongs with its noun, “manager”."},
       {t:"We need milk, / eggs, / and bread", b:0, why:"Breaks between the items help listeners to follow a list."},
       {t:"Can you send / it to me?", b:1, why:"The verb “send” belongs with its short object, “it”."}]},
-    {id:"a1u4-l6-x3", after:2, type:"spot", q:"In this thought group, tap the word that is most likely the focus word when everything is new.", ask:"the focus word", parts:[{t:"Please",flag:false,why:"“Please” is a polite word, and it’s usually light."}," ",{t:"bring",flag:false,why:"“Bring” is a content word, but it isn’t the last one in the group."}," ",{t:"your",flag:false,why:"“Your” is a function word, so it’s usually light."}," ",{t:"passport",flag:true,why:"By default, the focus is on the last content word in the group."}]},
+    {id:"a1u4-l6-x3", after:2, type:"spot", q:"All the information in this sentence is new to the listener. Tap the word that most likely gets the focus.", ask:"the focus word", parts:[{t:"Please",flag:false,why:"“Please” is a polite word, and it’s usually light."}," ",{t:"bring",flag:false,why:"“Bring” is a content word, but it isn’t the last one in the group."}," ",{t:"your",flag:false,why:"“Your” is a function word, so it’s usually light."}," ",{t:"passport",flag:true,why:"By default, the focus is on the last content word in the group."}]},
     {id:"a1u4-l6-x4", after:3, type:"mcq", q:"Someone asks: “Is the party at Leila’s house on Friday?” It’s at Leila’s house, but on Saturday. Where does the focus go in the answer “It’s at Leila’s house on Saturday”?", options:[
       {t:"On “Leila’s”", why:"Leila’s house was already in the question, so it isn’t new."},
       {t:"On “Saturday”", ok:true, why:"Only “Saturday” is new information, so it carries the focus."},
@@ -1030,12 +1030,12 @@ ICA.addUnit({
       {t:"Because the important words don’t stand out", ok:true, why:"When every word is equally strong, listeners can’t hear which words carry the meaning."},
       {t:"Because listeners don’t know the full forms", why:"Listeners do know the full forms. The problem is that no word is stronger than the others."},
       {t:"Because it changes the grammar", why:"The grammar stays the same when you say every word fully."}]},
-    {id:"a1u4-l7-x2", after:0, type:"match", q:"Match each example to its process.", pairs:[
+    {id:"a1u4-l7-x2", after:0, type:"match", q:"Match each example of fast, connected speech to its name.", pairs:[
       ["turn_it_off","Linking","The final sound of each word joins the next word."],
       ["“tuh” for “to”","Weak form","The small word “to” gets a weak vowel here."],
       ["“nex week”","Elision","The t disappears from “next” here."],
       ["“tem boys” for “ten boys”","Assimilation","The n changes to an m, because it fits better with the b that follows."]]},
-    {id:"a1u4-l7-x3", after:2, type:"sort", q:"Careful speech, or relaxed is fine?", buckets:["Careful","Relaxed is fine"], items:[
+    {id:"a1u4-l7-x3", after:2, type:"sort", q:"When should you speak carefully, and when is relaxed speech fine?", buckets:["Careful","Relaxed is fine"], items:[
       {t:"“How’s it going?” to a colleague", b:1, why:"Your colleague expects a greeting like this one."},
       {t:"Your new phone number on a call", b:0, why:"A new number is key information, and the listener can’t guess it."},
       {t:"“Don’t press the red button”", b:0, why:"If the listener misses “don’t”, the sentence means the opposite."},
@@ -1204,7 +1204,7 @@ ICA.addUnit({
       {t:"“The bus leaves at noon.”", b:1, why:"The statement is finished, so the voice usually falls."},
       {t:"“When you get off the bus…” (more to come)", b:0, why:"With a rise, listeners know that the sentence isn’t finished."},
       {t:"“Please have your ticket ready.”", b:1, why:"The voice usually falls at the end of an instruction."}]},
-    {id:"a1u4-l8-x6", after:5, type:"mcq", q:"In Lucía’s briefing, why does “If a runner looks unwell” rise?", options:[
+    {id:"a1u4-l8-x6", after:5, type:"mcq", q:"Lucía is briefing a team. Why does her voice rise on “If a runner looks unwell”?", options:[
       {t:"Because it is a question", why:"These words are the first part of a statement, so Lucía isn’t asking anything."},
       {t:"Because she is unsure", why:"Lucía isn’t unsure. The rise shows how the sentence is built."},
       {t:"Because it is the last item in a list", why:"In a closed list, the voice usually falls on the last item."},
@@ -1337,7 +1337,7 @@ ICA.addUnit({
       {t:"Five minutes of drills on most days", ok:true, why:"If you spread your practice over many days, it usually works better than one long session."},
       {t:"Drills only on the day before a talk", why:"One day is too short for new movements to become easy."},
       {t:"No drills: only real conversations", why:"Real conversations matter, but in a drill you can give one movement your full attention."}]},
-    {id:"a1u4-l9-x2", after:2, type:"order", q:"Put the speed ladder in order.", items:[
+    {id:"a1u4-l9-x2", after:2, type:"order", q:"You practice a hard line by building up speed. Put the steps in order.", items:[
       {t:"Say the line slowly, with every sound correct", why:"First, learn to say every sound correctly."},
       {t:"Say it at normal speaking speed", why:"Once the sounds are right, say the line at a real-life speed."},
       {t:"Say it a little faster than normal", why:"After you’ve said it faster, normal speed feels easier."},
@@ -1618,10 +1618,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u4-l11-x1", after:1, type:"match", q:"Match each mark to what it reminds you to do.", pairs:[
-      ["/","Break between thought groups","In lesson 6, you learned to break your speech into thought groups."],
-      ["CAPITALS","The stressed syllable of the focus word","In lesson 6, you learned that each group has one focus."],
-      ["Bold letters, as in “thank**ed**”","Keep the ending","In lesson 3, you learned that endings carry grammar."],
-      ["↘ after “listening”","Let the pitch fall, keeping the volume up","In lesson 8, you learned that a fall tells listeners you’ve finished."]]},
+      ["/","Break between thought groups","A slash shows where one thought group ends and the next one begins."],
+      ["CAPITALS","The stressed syllable of the focus word","Capitals show the focus, and each thought group has one main focus."],
+      ["Bold letters, as in “thank**ed**”","Keep the ending","Endings carry grammar, so the bold letters remind you not to lose them."],
+      ["↘ after “listening”","Let the pitch fall, keeping the volume up","A fall in pitch tells listeners that you’ve finished."]]},
     {id:"a1u4-l11-x2", after:1, type:"mcq", q:"In a news script, where should a break **not** go?", options:[
       {t:"After a long subject: “The city library on Elm Street /”", why:"A break after a long subject helps the listener."},
       {t:"Inside a number: “fifteen / thousand”", ok:true, why:"If you break inside a number, the listener thinks that the number has ended."},
@@ -1637,12 +1637,12 @@ ICA.addUnit({
       {t:"Ten or more, to be perfect", why:"After too many rehearsals, your recording sounds tired."},
       {t:"Two or three, then record while it is fresh", ok:true, why:"Two or three rehearsals are enough to fix the hard spots, and your reading still sounds fresh."},
       {t:"Exactly one, read silently", why:"Your mouth doesn’t get any practice when you read silently."}]},
-    {id:"a1u4-l11-x5", after:7, type:"mcq", q:"Leila’s final take is 10 seconds longer than her starting take. What does that most likely mean?", options:[
+    {id:"a1u4-l11-x5", after:7, type:"mcq", q:"Leila records the same text before and after practice. The later recording is 10 seconds longer. What does that most likely mean?", options:[
       {t:"She got worse: shorter is always better", why:"A longer take isn’t worse. Extra time on names, numbers and breaks usually makes speech clearer."},
       {t:"She spent more time on details and breaks", ok:true, why:"Leila probably used the extra time for the parts that listeners need most."},
-      {t:"The Speaking Lab timed it wrong", why:"The timer probably works well. A longer take can have a good reason."},
+      {t:"The timer was wrong", why:"The timer probably works well. A longer take can have a good reason."},
       {t:"She read the text twice", why:"Ten seconds is far too short to read the whole text again."}]},
-    {id:"a1u4-l11-x6", after:7, type:"sort", q:"Which of these are good signs in a final take?", buckets:["Good sign","Not the goal"], items:[
+    {id:"a1u4-l11-x6", after:7, type:"sort", q:"You compare recordings from before and after your practice. Which are good signs in the later one?", buckets:["Good sign","Not the goal"], items:[
       {t:"Endings that were lost at the start are now there", b:0, why:"Endings carry meaning, so it’s good that listeners can hear them now."},
       {t:"The accent is completely different", b:1, why:"You want to be clear in your own accent, so it doesn’t have to change."},
       {t:"The phone number now has clear groups", b:0, why:"Groups help listeners to remember the digits."},
@@ -1851,7 +1851,7 @@ ICA.addUnit({
    /* ---- Lesson 2 ---- */
    {id:"a1u4-q07", lesson:"a1u4-l2", level:1, q:"Which feature is part of clear speech?", options:[
      {t:"Shouting", why:"A blurred sound is still blurred when you shout it."},
-     {t:"Complete consonants at the ends of words", ok:true, why:"The studies found that people finish their word endings in clear speech."},
+     {t:"Complete consonants at the ends of words", ok:true, why:"Studies found that people finish their word endings in clear speech."},
      {t:"A higher pitch", why:"Pitch wasn’t one of the main features of clear speech."},
      {t:"Using fewer and shorter words, so the message is simpler", why:"In clear speech, you say the words differently, but you don’t use fewer of them."}]},
    {id:"a1u4-q08", lesson:"a1u4-l2", level:2, q:"Olu speaks very slowly in meetings to be clear, but colleagues say he is hard to follow. What explains this?", options:[
@@ -1895,7 +1895,7 @@ ICA.addUnit({
      {t:"Building a word from the last sound toward the start", ok:true, why:"For example, you build “asks” as s, ks, sks, asks, so you practice the ending the most."},
      {t:"Repeating after a model", why:"Repeating after a model is called shadowing."},
      {t:"Linking a consonant to the next vowel", why:"Joining a consonant to the next vowel is called linking."}]},
-   {id:"a1u4-q16", lesson:"a1u4-l3", level:2, q:"Haruka says “desk” as “desuku”. Which tip from the lesson helps most?", options:[
+   {id:"a1u4-q16", lesson:"a1u4-l3", level:2, q:"Haruka says “desk” as “desuku”. Which tip helps most?", options:[
      {t:"Say the word louder", why:"If Haruka says it louder, the extra vowel is still there."},
      {t:"Stop cleanly, or link to the next vowel", ok:true, why:"With both tips, Haruka keeps the k and loses the extra vowel."},
      {t:"Drop the final consonants completely, so no vowel can follow", why:"Without the final consonants, listeners can’t hear the ending anymore."},
@@ -1921,7 +1921,7 @@ ICA.addUnit({
      {t:"Her accent has suddenly become stronger", why:"When you’re tired, you move your mouth less, but your accent doesn’t change."},
      {t:"She is stressing every syllable", why:"If Nadia stressed every syllable, she would sound like a robot, but her vowels wouldn’t be blurred."},
      {t:"She is using too many weak forms", why:"It’s normal to use weak forms in small words."}]},
-   {id:"a1u4-q21", lesson:"a1u4-l4", level:1, q:"Which pair is one of the long and short vowel pairs from the lesson?", options:[
+   {id:"a1u4-q21", lesson:"a1u4-l4", level:1, q:"Which pair of words has a long and a short vowel, like “seat” and “sit”?", options:[
      {t:"cat and cut", why:"Both words have a short vowel, but the two vowels sound different."},
      {t:"bag and back", why:"“Bag” and “back” differ in the final consonant."},
      {t:"full and fool", ok:true, why:"“Fool” has a long vowel, and “full” has a short one. The two vowels also sound different, but it helps to hold the long one."},
@@ -2064,9 +2064,9 @@ ICA.addUnit({
      {t:"Yes: every yes/no question must rise", why:"A yes/no question can also fall."},
      {t:"No: they are tendencies that vary", ok:true, why:"People use these patterns in different ways. Focus on the cases where the pattern changes the meaning."},
      {t:"Yes, but only in British English", why:"The patterns vary in all varieties of English."},
-     {t:"No: pitch never changes meaning", why:"Pitch can change the meaning. You’ve seen this in choice questions and lists."}]},
+     {t:"No: pitch never changes meaning", why:"Pitch can change the meaning. You can hear this in choice questions and lists."}]},
    /* ---- Lesson 9 ---- */
-   {id:"a1u4-q49", lesson:"a1u4-l9", level:1, q:"What is the first step of the speed ladder?", options:[
+   {id:"a1u4-q49", lesson:"a1u4-l9", level:1, q:"What is the first step of the “speed ladder”, a way to practice a hard line?", options:[
      {t:"Say the line as fast as possible", why:"You only go fast at the end of the ladder."},
      {t:"Say the line slowly, with every sound correct", ok:true, why:"First you learn to say the sounds correctly, and then you get faster."},
      {t:"Whisper the line", why:"You don’t whisper on any step of the ladder."},
@@ -2122,10 +2122,10 @@ ICA.addUnit({
      {t:"“Fifteen guests, Saturday the twelfth.” said with equal stress", why:"The caller has to compare everything to find out what changed."},
      {t:"“Almost: fif-TEEN guests. One five.”", ok:true, why:"The focus is on the part that changed, and the digits give the caller a second check."},
      {t:"“Never mind, fifty is fine.”", why:"You’d accept a wrong number, and the caller would plan for too many guests."}]},
-   {id:"a1u4-q60", lesson:"a1u4-l10", level:2, q:"Why does the lesson suggest saying “Kim is my family name”?", options:[
+   {id:"a1u4-q60", lesson:"a1u4-l10", level:2, q:"You introduce yourself to an international group. Why is it useful to add, “Kim is my family name”?", options:[
      {t:"Because family names are always first", why:"The order is different from language to language."},
      {t:"Because listeners may not know which part is the family name", ok:true, why:"In some languages, the family name comes first, so this sentence avoids confusion."},
-     {t:"Because given names are private", why:"The lesson gives another reason."},
+     {t:"Because given names are private", why:"You say your given name anyway, so privacy isn’t the reason."},
      {t:"Because it is shorter and easier to say than the full name", why:"The introduction gets longer with this sentence, not shorter."}]},
    /* ---- Lesson 11 ---- */
    {id:"a1u4-q61", lesson:"a1u4-l11", level:1, q:"In the script marking used in this unit, what does the bold “ed” in “thank**ed**” mean?", options:[
@@ -2133,18 +2133,18 @@ ICA.addUnit({
      {t:"Pause here", why:"The marks show breaks with a slash (/)."},
      {t:"Keep the ending, which sounds like t", ok:true, why:"The bold letters remind you to say the ending."},
      {t:"Say it with rising pitch, as if asking a question", why:"The marks show pitch with arrows."}]},
-   {id:"a1u4-q62", lesson:"a1u4-l11", level:2, q:"Before the final take, Kenji rehearses the news brief eight times and sounds flat. What would have helped?", options:[
+   {id:"a1u4-q62", lesson:"a1u4-l11", level:2, q:"Kenji reads a short news text aloud eight times before recording it, and the recording sounds flat. What would have helped?", options:[
      {t:"Two or three rehearsals, then the take", ok:true, why:"With two or three rehearsals, Kenji can fix the problems and still sound fresh."},
      {t:"More rehearsals, until every word is perfect", why:"Eight rehearsals were already too many."},
      {t:"No warm-up", why:"A warm-up helps, so Kenji should keep it."},
      {t:"Reading it silently a few more times", why:"Kenji’s mouth doesn’t get any practice when he reads silently."}]},
-   {id:"a1u4-q63", lesson:"a1u4-l11", level:2, q:"How should you compare your starting and final takes?", options:[
+   {id:"a1u4-q63", lesson:"a1u4-l11", level:2, q:"You record yourself before and after practice. How should you compare the two recordings?", options:[
      {t:"By which one you like more after listening to both of them once", why:"It’s more reliable to look at specific points than to trust your feelings."},
      {t:"By asking whether the accent changed", why:"Your accent can stay the same. You want to be clearer."},
      {t:"Point by point, using the same rubric, the times and your notes", ok:true, why:"When you compare specific points, you can see what has really changed."},
      {t:"Only by the time each take took", why:"The time is one of the points to compare, but it doesn’t show everything."}]},
-   {id:"a1u4-q64", lesson:"a1u4-l11", level:3, q:"Zainab’s final take shows clear endings and numbers, but the name Ngozi Adeyemi is still rushed. What should she do next?", options:[
-     {t:"Decide the unit didn’t work", why:"Two things are clearly better, so Zainab has made real progress."},
+   {id:"a1u4-q64", lesson:"a1u4-l11", level:3, q:"Zainab’s recording after practice has clear endings and numbers, but the name Ngozi Adeyemi is still rushed. What should she do next?", options:[
+     {t:"Decide the practice didn’t work", why:"Two things are clearly better, so Zainab has made real progress."},
      {t:"Add names to her error log and routine", ok:true, why:"Names are still difficult for Zainab, so she should practice them next."},
      {t:"Change her accent", why:"Zainab only rushes one name. Her accent isn’t the problem."},
      {t:"Avoid reading names aloud in future, and describe the person instead", why:"If Zainab avoids names, she never learns to say them clearly."}]},
@@ -2153,10 +2153,10 @@ ICA.addUnit({
      {t:"Between “will” and “reopen”", why:"“Will” and “reopen” belong together, so a break here splits the verb."},
      {t:"Between “the” and “library”", why:"“The” belongs with its noun, “library”."},
      {t:"Before “In sports”", ok:true, why:"A new news item starts here, so it’s a natural place for a break."}]},
-   {id:"a1u4-q66", lesson:"a1u4-l11", level:2, q:"Both takes clearly sound like the same accent, but the final one is easier to follow. What does this show?", options:[
-     {t:"The unit failed, because the accent didn’t change", why:"The unit never asked the speaker to change their accent."},
-     {t:"Clarity improved in the speaker’s own accent", ok:true, why:"The unit wants you to speak more clearly and keep your own accent, and this speaker did both."},
+   {id:"a1u4-q66", lesson:"a1u4-l11", level:2, q:"Recordings from before and after practice have the same accent, but the later one is easier to follow. What does this show?", options:[
+     {t:"The practice failed, because the accent didn’t change", why:"The goal was never to change the speaker’s accent."},
+     {t:"Clarity improved in the speaker’s own accent", ok:true, why:"The goal is to speak more clearly in your own accent, and this speaker did both."},
      {t:"The recordings are faulty", why:"The recordings are probably fine. The speaker is easier to follow for a good reason."},
-     {t:"Clarity can’t be practiced", why:"The final take is easier to follow, so practice does help."}]}
+     {t:"Clarity can’t be practiced", why:"The later recording is easier to follow, so practice does help."}]}
   ]
 });

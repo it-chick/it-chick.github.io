@@ -111,12 +111,12 @@ ICA.addUnit({
       ["A real photo is edited to add smoke rising from a building.","Manipulated content","The photo is real, but someone changed it to deceive people."],
       ["A website invents a scientific study, complete with fake authors, that never happened.","Fabricated content","The study is completely made up. The website didn’t start from anything real."]
     ]},
-    {id:"t1u6-l1-x6", after:2, type:"order", q:"Put this satirical post’s journey in order, from joke to misinformation.", items:[
+    {id:"t1u6-l1-x6", after:2, type:"order", q:"A joke spreads online until many people take it for news. Put the steps in order, from first to last.", items:[
       {t:"A humor site publishes an obviously made-up story for its readers.", why:"The story starts as a joke, and the readers of the humor site know that."},
       {t:"Someone screenshots it and crops off the site’s name.", why:"Without the name of the site, nobody can see anymore that it was a joke."},
       {t:"The screenshot is posted in a large group without comment.", why:"Many people in the group never saw the original, so the story looks like real news to them."},
       {t:"People who believe it share it, worried and angry.", why:"These people really believe the false story, so it has become misinformation."},
-      {t:"A fact-checker traces it back to the humor site and publishes the origin.", why:"The fact-checker finds the original, and that’s how people learn the truth. (Lesson 3 calls this step “Trace”.)"}
+      {t:"A fact-checker traces it back to the humor site and publishes the origin.", why:"The fact-checker finds the original, and that’s how people learn the truth. This is called tracing a story to its source."}
     ]}
    ],
    apply:{intro:"Look at what reaches you with fresh eyes. You don’t need to change anything yet; just notice. Don’t share or comment while you do this.", tasks:[
@@ -203,7 +203,7 @@ ICA.addUnit({
       " ", {t:"Source: my cousin, who is a nurse.", flag:true, why:"A second-hand story isn’t evidence of a cure. The post doesn’t name a study or a researcher, so you can’t check it."},
       "\n", {t:"Posted 2 h ago", flag:false, why:"Every post shows a time. It doesn’t tell you whether the post is accurate."},
       " · ", {t:"12K shares", flag:false, why:"True posts go viral too, so a lot of shares doesn’t mean that a post is false. It doesn’t mean that it’s true either. It only shows how much attention the post got."}
-    ], why:"Stop first, and then look for better coverage. Has a reliable health source reported this? (You’ll learn how in Lesson 3.)"},
+    ], why:"Stop first, and then look for better coverage. Has a reliable health source reported this?"},
     {id:"t1u6-l1-x7", after:2, type:"mcq", q:"Hana notices she checks claims carefully when they disagree with her views, but rarely when they agree. What is this, and what’s a good habit to fight it?", options:[
       {t:"Confirmation bias; check it as if it said the opposite", ok:true, why:"Because of confirmation bias, we’re less careful with claims we like. It helps to imagine that the claim says the opposite, and to check both sides in the same way."},
       {t:"A filter bubble; delete her social media accounts", why:"A filter bubble is about what an app shows Hana. Her habit is about how she treats what she sees, and deleting her accounts wouldn’t change that."},
@@ -302,7 +302,7 @@ ICA.addUnit({
    try:[
     {id:"t1u6-l2-x2", after:0, type:"mcq", q:"Imagine Priya arrives on a website for the “Global Council on Healthy Childhood”. It looks professional, has a `.org` address and mentions research. What’s the best first move to judge it?", options:[
       {t:"Search for the organization’s name in a new tab", ok:true, why:"This is called lateral reading. Priya finds out what independent sources say about the organization, and that’s much harder to fake than a website."},
-      {t:"Read its About page carefully", why:"On the About page, the organization describes itself. If Priya reads only that, she’s doing vertical reading, the habit that misled experts in the Stanford study."},
+      {t:"Read its About page carefully", why:"On the About page, the organization describes itself. If Priya reads only that, she’s doing vertical reading (staying on the site), a habit that misled even experts in a Stanford study."},
       {t:"Check that the site has no spelling mistakes", why:"Many unreliable sites are well written. Good spelling doesn’t tell Priya much about who is behind the site."},
       {t:"Trust it, because `.org` sites are always non-profits", why:"Anyone can buy a `.org` address, so it could belong to any kind of organization, reliable or not."}
     ]},
@@ -314,7 +314,7 @@ ICA.addUnit({
       {t:"Counting how many studies the site mentions", b:0, why:"You’re still only looking at the page itself. A site can choose only the studies that it likes, or describe them wrongly."},
       {t:"Checking whether news organizations have reported on the group’s funding", b:1, why:"You leave the site and look for independent reports about who pays for the group."}
     ]},
-    {id:"t1u6-l2-x3", after:2, type:"spot", q:"Imagine Lucía searches “Northwind Health Foundation” to find out who’s behind it. Tap the results that are good first taps for that purpose.", ask:"is a good first tap for checking who’s behind it", parts:[
+    {id:"t1u6-l2-x3", after:2, type:"spot", q:"Imagine Lucía searches “Northwind Health Foundation” to find out who’s behind it. Tap the results that are good ones to open first for that purpose.", ask:"is a good first tap for checking who’s behind it", parts:[
       {t:"Sponsored · northwindhealth.example: Join the movement for natural health!", flag:false, why:"The organization paid for this ad, so Lucía will only read what it wants her to hear."},
       "\n", {t:"Northwind Health Foundation – Wikipedia", flag:true, why:"An encyclopedia gives Lucía a quick, independent overview. The entry often covers funding and disputes, and it has references that she can follow."},
       "\n", {t:"About us | northwindhealth.example", flag:false, why:"On this page, the organization describes itself. Lucía can read it later, but she won’t get an independent view there."},
@@ -673,9 +673,9 @@ ICA.addUnit({
       {t:"They can’t be removed from a file", why:"This hidden information can be removed completely, and a screenshot often loses it."}
     ]},
     {id:"t1u6-l3-x5", after:3, type:"match", q:"Match each task to the best tool or move.", pairs:[
-      ["Finding the oldest copy TinEye knows of","TinEye, sorted by Oldest","TinEye can show the oldest copy that it knows at the top."],
+      ["Finding the oldest known copy of a picture online","TinEye, sorted by Oldest","TinEye can show the oldest copy that it knows at the top."],
       ["Checking a video clip’s origin","Screenshot a clear frame and search it","A video is made of many pictures, so you can search for one of them."],
-      ["Seeing whether a supported photo records AI edits","Content Credentials, such as Google Photos’ “How this was made”","If a photo has Content Credentials, they show where it comes from and how it was edited."],
+      ["Seeing whether a photo has a record of AI edits","Content Credentials, such as Google Photos’ “How this was made”","If a photo has Content Credentials, they show where it comes from and how it was edited."],
       ["Checking a voice message from a relative asking for money","Call them back on a number you already have","AI can copy a voice. If you call a number that you already know, the scammer can’t answer."]
     ]},
     {id:"t1u6-l3-x8", after:4, type:"explain", q:"A friend says she can always spot AI pictures by looking for extra fingers or messy text. Explain why that isn’t reliable, and what works better.", hint:"What happens as the tools improve? What does finding no glitch prove?", model:"Early AI pictures often had obvious mistakes, but the tools keep improving, and those glitches are now much rarer. A glitch can suggest a picture was made or edited, but finding no glitch proves nothing, and real photos have odd details too. Online AI detectors aren’t a fix either: a 2024 NIST review found they can make many mistakes. It works better to treat the picture like any other claim: search with it to find the earliest source and its original caption, look for independent coverage, and trace it to the original.", points:["Says AI tools improve, so glitches are becoming rarer", "Says finding no glitch proves nothing", "Says AI detectors are unreliable", "Suggests finding the source, other coverage or the original instead"]}
@@ -1117,7 +1117,7 @@ ICA.addUnit({
    try:[
     {id:"t1u6-l5-x6", after:1, type:"mcq", q:"Mei asks a chatbot for sources on a topic for her course. It lists three journal articles with authors, titles and years. What should she do before using them?", options:[
       {t:"Search each title in quotation marks and read the real article", ok:true, why:"Mei can use a search engine, a library catalog or a scholarly search. Chatbots can make up believable references. She has to find and read the real article to know that it exists and says what the chatbot claims."},
-      {t:"Ask the chatbot whether the articles are real", why:"The chatbot may say yes with confidence, even when it made the articles up. This happened in the 2023 court case."},
+      {t:"Ask the chatbot whether the articles are real", why:"The chatbot may say yes with confidence, even when it made the articles up. In a 2023 court case, a chatbot said that legal cases it had made up were real."},
       {t:"Use them; the details are far too specific to have been made up", why:"Made-up references often have realistic authors, journals and years, so the details don’t prove that an article exists."},
       {t:"Use them only if the chatbot added page numbers", why:"A chatbot can make up page numbers too. Mei needs to check outside the chatbot."}
     ]},
@@ -1929,7 +1929,7 @@ ICA.addUnit({
      {t:"Disinformation", why:"Disinformation is false, but this message is real. The problem is that it’s used to hurt someone."},
      {t:"Satire", why:"The post isn’t a joke or an exaggeration. It’s a real private message that’s used to hurt someone."}
    ]},
-   {id:"t1u6-q03", lesson:"t1u6-l1", level:1, q:"Which of Wardle’s seven types describes a real photo shared with the wrong date and place?", options:[
+   {id:"t1u6-q03", lesson:"t1u6-l1", level:1, q:"Which of Wardle’s seven types of false or misleading content describes a real photo shared with the wrong date and place?", options:[
      {t:"False context", ok:true, why:"The content is real, but the information about when, where or why is wrong."},
      {t:"Fabricated content", why:"Fabricated content is completely made up, but this photo is real."},
      {t:"Imposter content", why:"Imposter content pretends to come from a real source, for example with a copied logo."},
@@ -1941,7 +1941,7 @@ ICA.addUnit({
      {t:"They spread at the same speed as true stories", why:"The study did find a clear difference: false stories spread faster."},
      {t:"They spread only because bots shared them", why:"The researchers found that bots spread true and false stories at similar rates. The difference came from people."}
    ]},
-   {id:"t1u6-q05", lesson:"t1u6-l6", level:3, q:"Kenji sees a shocking post about his town and immediately wants to forward it to his family. What does this lesson suggest he do first?", options:[
+   {id:"t1u6-q05", lesson:"t1u6-l6", level:3, q:"Kenji sees a shocking post about his town and immediately wants to forward it to his family. What should he do first?", options:[
      {t:"Pause, and check it before sharing", ok:true, why:"When we feel strong emotions, we check least carefully, and surprising, emotional posts spread fast. That’s why a short pause helps so much."},
      {t:"Forward it quickly in case it’s true and urgent", why:"False posts spread because people forward them quickly. If the story is true and urgent, reliable sources will confirm it within minutes."},
      {t:"Share it only if it has thousands of shares", why:"The number of shares shows how much attention a post gets, not whether it’s accurate."},
@@ -1971,13 +1971,13 @@ ICA.addUnit({
      {t:"It doesn’t matter, because the story is local", why:"A false story about a local school can cause real worry and harm. A kind correction helps."},
      {t:"It’s malinformation, because it’s about a school", why:"Malinformation is true information that people use to do harm. This story is false."}
    ]},
-   {id:"t1u6-q09", lesson:"t1u6-l1", level:2, q:"A parody account copies a famous singer’s name and photo and posts joke “announcements”. Its profile says “parody”, but people share its posts as real news. Which two types does this mix?", options:[
+   {id:"t1u6-q09", lesson:"t1u6-l1", level:2, q:"A parody account copies a famous singer’s name and photo and posts joke “announcements”. Its profile says “parody”, but people share its posts as real news. Which two types of misleading content does this mix?", options:[
      {t:"Satire and imposter content", ok:true, why:"The account is meant as a joke, so it’s satire. But it uses a real person’s name and photo. When people share a post without the profile, it looks like the real singer, and that makes it imposter content too."},
      {t:"Malinformation and fabricated content", why:"Malinformation is true information that people use to do harm. These posts are made-up jokes, not true private information."},
      {t:"False context and manipulated content", why:"Nobody edited real content or gave it a wrong date. These posts are jokes under someone else’s name."},
      {t:"Only satire, so it can’t mislead anyone", why:"Satire can mislead people when it loses its context, and that’s what happened here."}
    ]},
-   {id:"t1u6-q46", lesson:"t1u6-l1", level:2, q:"A real video of a crowded train station from 2019 is shared as “panic at the station today”. Which type is this?", options:[
+   {id:"t1u6-q46", lesson:"t1u6-l1", level:2, q:"A real video of a crowded train station from 2019 is shared as “panic at the station today”. Which type of misleading content is this?", options:[
      {t:"False context", ok:true, why:"The video is real, but the date and the story that go with it are wrong."},
      {t:"Fabricated content", why:"Fabricated content is completely made up, but this video is real."},
      {t:"Manipulated content", why:"Manipulated content has been edited. Nobody changed this video, and only the caption is wrong."},
@@ -1992,7 +1992,7 @@ ICA.addUnit({
    /* ---- Lesson 2 ---- */
    {id:"t1u6-q10", lesson:"t1u6-l2", level:1, q:"What is lateral reading?", options:[
      {t:"Leaving a page to see what other sources say about it", ok:true, why:"Fact-checkers open new tabs to find out what independent sources say about a page. They don’t only study the page itself."},
-     {t:"Reading a page carefully from top to bottom", why:"This is vertical reading. The Stanford study found that people who read this way are easy to fool."},
+     {t:"Reading a page carefully from top to bottom", why:"This is vertical reading. A Stanford study found that even experts who read this way can be easy to fool."},
      {t:"Reading only the headline and the first paragraph of a page", why:"This is called skimming. In lateral reading, you check the source somewhere else."},
      {t:"Reading the comments under an article", why:"The people who comment aren’t independent, reliable sources about who is behind a site."}
    ]},
@@ -2184,7 +2184,7 @@ ICA.addUnit({
      {t:"Quotation marks around the word", why:"With quotation marks, you search for an exact phrase. They don’t exclude anything."},
      {t:"`site:car`", why:"With `site:`, you only get results from one website or domain."}
    ]},
-   {id:"t1u6-q55", lesson:"t1u6-l4", level:2, q:"Oluwaseun wants to know whether a phone model has battery problems. Which search is likely to find the most useful pages?", options:[
+   {id:"t1u6-q55", lesson:"t1u6-l4", level:2, q:"Oluwaseun’s phone battery runs down fast. Which search is likely to find the most useful pages about checking the battery on this phone?", options:[
      {t:"The phone model plus `battery health settings`", ok:true, why:"A page with the answer would probably contain these words. Together with the model name, they lead to the maker’s help pages and detailed reviews."},
      {t:"`my phone battery is terrible why`", why:"Oluwaseun would mostly find complaints and forum chats, with few clear answers."},
      {t:"`phone`", why:"This search is far too general."},
@@ -2215,7 +2215,7 @@ ICA.addUnit({
      {t:"Only the newspaper", why:"The ad is right too. The rate started at 2%, and a rise of 1 is 50% of that."},
      {t:"Neither: it rose by 33%", why:"You divided by the new value (1 ÷ 3). For the percent change, divide by the starting value."}
    ]},
-   {id:"t1u6-q58", lesson:"t1u6-l5", level:2, q:"In the Python Lab, what does `print((130 - 100) / 100 * 100)` show?", options:[
+   {id:"t1u6-q58", lesson:"t1u6-l5", level:2, q:"In Python, what does `print((130 - 100) / 100 * 100)` show?", options:[
      {t:"`30.0`", ok:true, why:"(130 − 100) = 30, then 30 ÷ 100 = 0.3, and 0.3 × 100 = 30.0. So a rise from 100 to 130 is a 30% increase. Python shows 30.0 because dividing gives a number with a decimal point."},
      {t:"`30`", why:"The value is right, but in Python, dividing with `/` always gives a number with a decimal point. So it shows 30.0."},
      {t:"`130.0`", why:"You’d get this from 130 ÷ 100 × 100. The code first subtracts 100, inside the parentheses."},
@@ -2253,7 +2253,7 @@ ICA.addUnit({
    ]},
    {id:"t1u6-q42", lesson:"t1u6-l10", level:3, q:"Ana’s chatbot gives her a quote from a historian, with a book title and page number. What’s the best check?", options:[
      {t:"Search part of the quote in quotation marks, and find the book", ok:true, why:"Chatbots can make up quotes and references with realistic details, so Ana needs to check outside the chatbot."},
-     {t:"Ask the chatbot if the quote is genuine", why:"The chatbot may confirm its own mistake with confidence, as it did in the 2023 court case."},
+     {t:"Ask the chatbot if the quote is genuine", why:"The chatbot may confirm its own mistake with confidence. In a 2023 court case, a chatbot said that legal cases it had made up were real."},
      {t:"Trust it, because the book title and page number are so specific", why:"A chatbot can make up specific details too."},
      {t:"Ask a second chatbot", why:"A second chatbot may repeat the mistake or make up new ones. Ana should check the source itself."}
    ]},
@@ -2275,7 +2275,7 @@ ICA.addUnit({
      {t:"Leaving the group without a word", why:"If Fatima leaves, the other people in the group still believe the false post."},
      {t:"Sharing the post further with “Is this true??”", why:"This would show the false post to even more people."}
    ]},
-   {id:"t1u6-q60", lesson:"t1u6-l10", level:3, q:"A chatbot tells Dmitri a museum opened in 1987 and gives a link. The link opens the museum’s real website, but the history page says 1989. What should he use?", options:[
+   {id:"t1u6-q60", lesson:"t1u6-l10", level:3, q:"A chatbot tells Dmitri a museum opened in 1987 and gives a link. The link opens the museum’s real website, but the history page says 1989. Which year should he use?", options:[
      {t:"1989, from the museum’s own page, which he checked", ok:true, why:"Dmitri opened the source, and it doesn’t agree with the chatbot. He should use what the source says."},
      {t:"1987, because the chatbot gave a link", why:"A link only helps if the page supports the claim, and this one doesn’t."},
      {t:"An average, 1988", why:"If you take the average of a checked fact and a mistake, you get a wrong answer."},

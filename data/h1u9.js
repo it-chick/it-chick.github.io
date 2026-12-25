@@ -2222,7 +2222,7 @@ ICA.addUnit({
      "id": "h1u9-l4-x1",
      "after": 1,
      "type": "match",
-     "q": "Match each shape with its job.",
+     "q": "On a care label, match each shape with what it’s about.",
      "pairs": [
       [
        "A washtub",
@@ -2250,7 +2250,7 @@ ICA.addUnit({
      "id": "h1u9-l4-x2",
      "after": 1,
      "type": "order",
-     "q": "Put the five groups of signs in their usual order on a label.",
+     "q": "Care labels have five groups of signs. Put the groups in their usual order.",
      "items": [
       {
        "t": "Washing",
@@ -3291,7 +3291,7 @@ ICA.addUnit({
      "id": "h1u9-l6-x2",
      "after": 0,
      "type": "order",
-     "q": "Follow the trail of a shirt. Put the moments in order.",
+     "q": "A sauce stain on a shirt ends up permanent. Put the moments in order.",
      "items": [
       {
        "t": "Wear: sauce drips on the sleeve",
@@ -3344,7 +3344,7 @@ ICA.addUnit({
      "id": "h1u9-l6-x4",
      "after": 4,
      "type": "spot",
-     "q": "Someone describes a rescue of pink pillowcases. Tap the steps that you’d **change**.",
+     "q": "A red T-shirt turned some pillowcases pink in the wash. Someone describes the rescue. Tap the steps that you’d **change**.",
      "ask": "should be changed",
      "parts": [
       {
@@ -3877,7 +3877,7 @@ ICA.addUnit({
    "id": "h1u9-q16",
    "lesson": "h1u9-l3",
    "level": 2,
-   "q": "Pants from two brands have the same number, but only one pair fits. Why?",
+   "q": "Pants from two brands have the same size number, but only one pair fits. Why?",
    "options": [
     {
      "t": "One of the brands made a mistake on its labels",
@@ -4002,7 +4002,7 @@ ICA.addUnit({
    "id": "h1u9-q21",
    "lesson": "h1u9-l4",
    "level": 2,
-   "q": "A square has a circle inside, and there’s a cross over it. What do you do with the wet shirt?",
+   "q": "On a care label, a square has a circle inside, and there’s a cross over it. What do you do with the wet shirt?",
    "options": [
     {
      "t": "Take it to a dry cleaner",
@@ -4227,7 +4227,7 @@ ICA.addUnit({
    "id": "h1u9-q30",
    "lesson": "h1u9-l5",
    "level": 3,
-   "q": "The 2020 study of sea water found mostly natural fibers. What follows from it?",
+   "q": "In 2020, scientists found that most tiny fibers in sea water were natural ones, such as cotton. What follows from this?",
    "options": [
     {
      "t": "Fibers of every kind leave our clothes",

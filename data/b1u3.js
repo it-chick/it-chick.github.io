@@ -592,7 +592,7 @@ ICA.addUnit({
     {
      "after": 0,
      "type": "mcq",
-     "q": "The nurse needs a permit for country B and finds a hospital job there. Which question should come before a long application?",
+     "q": "A nurse needs a permit to work in country B and finds a hospital job there. Which question should come before a long application?",
      "options": [
       {
        "t": "May this hospital hire people from abroad?",
@@ -617,7 +617,7 @@ ICA.addUnit({
     {
      "after": 1,
      "type": "match",
-     "q": "Match each place to look with what it does best.",
+     "q": "Match each place to look for work with what it does best.",
      "pairs": [
       [
        "Public employment service",
@@ -645,14 +645,14 @@ ICA.addUnit({
     {
      "after": 3,
      "type": "order",
-     "q": "Put the steps for checking an employer in a sensible order.",
+     "q": "You need a work permit, and a job ad looks interesting. Put the steps for checking the employer in a sensible order.",
      "items": [
       {
        "t": "Copy the employer’s exact name from the ad",
        "why": "You’ll need the exact name for every step after this one."
       },
       {
-       "t": "Open the official list from the immigration office’s page",
+       "t": "Open the list of approved employers from the immigration office’s page",
        "why": "Go there from the office’s own page, because a link in a message could lead to a false copy."
       },
       {
@@ -673,7 +673,7 @@ ICA.addUnit({
     {
      "after": 3,
      "type": "mcq",
-     "q": "A company is on the official list. What do you know for sure?",
+     "q": "You find a company on the immigration office’s list of approved employers. What do you know for sure?",
      "options": [
       {
        "t": "The job in the ad is real.",
@@ -741,7 +741,7 @@ ICA.addUnit({
     {
      "after": 5,
      "type": "spot",
-     "q": "The online worker writes to a friend. Tap the sentences that rest on a wrong idea.",
+     "q": "Someone plans to work online from country B for a client at home, and writes to a friend. Tap the sentences that rest on a wrong idea.",
      "ask": "rests on a wrong idea",
      "parts": [
       {
@@ -1166,7 +1166,7 @@ ICA.addUnit({
     {
      "after": 3,
      "type": "order",
-     "q": "Put the nurse’s steps in the order that saves the most money and worry.",
+     "q": "A nurse wants to work in another country. Put the steps in the order that saves the most money and worry.",
      "items": [
       {
        "t": "Find the regulator for the profession and the region",
@@ -1194,7 +1194,7 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "mcq",
-     "q": "The nurse gets the result “partly”. Which answer to the office helps most?",
+     "q": "A nurse asks an office to recognize their training, and the answer is “partly”. Which reply to the office helps most?",
      "options": [
       {
        "t": "“I’ve worked for ten years. Please believe me.”",
@@ -1219,7 +1219,7 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "sort",
-     "q": "The nurse is waiting for recognition. What’s fine, and what isn’t?",
+     "q": "A nurse is waiting for country B to recognize their training. What’s fine, and what isn’t?",
      "buckets": [
       "Fine",
       "Not fine"
@@ -1261,7 +1261,7 @@ ICA.addUnit({
     {
      "after": 2,
      "type": "spot",
-     "q": "A friend explains recognition. Tap the sentences that are wrong.",
+     "q": "A friend explains how training is recognized for jobs abroad. Tap the sentences that are wrong.",
      "ask": "is wrong",
      "parts": [
       {
@@ -1658,7 +1658,7 @@ ICA.addUnit({
     {
      "after": 2,
      "type": "sort",
-     "q": "Three sources tell you something about résumés in country B. How far would you trust each one for a job there?",
+     "q": "You’re writing a résumé for a job in country B, which is new to you. How far would you trust each of these?",
      "buckets": [
       "Follow it",
       "Use it as a hint",
@@ -1701,7 +1701,7 @@ ICA.addUnit({
     {
      "after": 3,
      "type": "match",
-     "q": "Match each old line with the version that a reader abroad understands.",
+     "q": "Match each résumé line with the version that a reader abroad understands.",
      "pairs": [
       [
        "Course “HK-2”",
@@ -1716,7 +1716,7 @@ ICA.addUnit({
       [
        "Second chef",
        "Second chef, led two cooks when the head chef was away",
-       "The new version shows how much responsibility the cook had."
+       "The new version shows how much responsibility this person had."
       ],
       [
        "05/06/2024",
@@ -1729,7 +1729,7 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "spot",
-     "q": "The cook wants to send this first email. Tap what should be removed.",
+     "q": "A cook wants to send this first email to an employer abroad. Tap what should be removed.",
      "ask": "should be removed",
      "parts": [
       {
@@ -1767,7 +1767,7 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "mcq",
-     "q": "There’s a gap of one year, because the cook cared for a parent. Which line fits best?",
+     "q": "A cook’s résumé has a gap of one year, because the cook cared for a parent. Which line fits best?",
      "options": [
       {
        "t": "Nothing, and dates that hide the gap",
@@ -2137,7 +2137,7 @@ ICA.addUnit({
     {
      "after": 1,
      "type": "sort",
-     "q": "An agency asks for these payments. Sort them the way the ILO’s definition does.",
+     "q": "A worker has these costs before a new job. Sort them the way the ILO’s definition of recruitment costs does.",
      "buckets": [
       "The worker shouldn’t pay",
       "Not a recruitment cost"
@@ -2179,7 +2179,7 @@ ICA.addUnit({
     {
      "after": 2,
      "type": "number",
-     "q": "Suppose a job in Singapore has a fixed salary of 1,000 dollars a month and a contract for one year. What’s the most an agency there may take from the worker, by the rule in this lesson?",
+     "q": "In Singapore, an agency may take one month’s salary from a worker for each year of the contract, two months at most. A job pays 1,000 dollars a month for one year. What’s the most the agency may take?",
      "answer": 1000,
      "tol": 0.5,
      "unit": "dollars",
@@ -2232,7 +2232,7 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "mcq",
-     "q": "At the airport, a driver gives the cook a new contract with a lower wage. The cook feels safe, but tired. What’s the best first answer?",
+     "q": "At the airport, a driver gives a newly arrived cook a new contract with a lower wage. The cook feels safe, but tired. What’s the best first answer?",
      "options": [
       {
        "t": "“Fine, I’ll sign. The first contract is probably old.”",
@@ -2652,7 +2652,7 @@ ICA.addUnit({
     {
      "after": 0,
      "type": "match",
-     "q": "Match each question with the line of the offer that should answer it.",
+     "q": "Match each question with the part of a job offer that should answer it.",
      "pairs": [
       [
        "Who pays when I fly home?",
@@ -2705,7 +2705,7 @@ ICA.addUnit({
     {
      "after": 2,
      "type": "mcq",
-     "q": "Offer X leaves 1,300 units for 200 hours. Offer Y leaves 1,200 for 160 hours. Which sentence is true?",
+     "q": "Offer X leaves you 1,300 units a month for 200 hours of work. Offer Y leaves 1,200 for 160 hours. Which sentence is true?",
      "options": [
       {
        "t": "X leaves more for each hour of work",
@@ -2730,7 +2730,7 @@ ICA.addUnit({
     {
      "after": 3,
      "type": "mcq",
-     "q": "A worker plans to send most of the wage to parents in country A. Which number matters most for the parents?",
+     "q": "A worker in country B plans to send most of the wage to parents in country A. Which number matters most for the parents?",
      "options": [
       {
        "t": "The price of rice in country B",
@@ -3255,10 +3255,10 @@ ICA.addUnit({
     {
      "after": 1,
      "type": "sort",
-     "q": "Mark each sentence from an offer.",
+     "q": "You’re checking job offers. Is each sentence clear, something to ask about, or a reason to stop?",
      "buckets": [
-      "Yes",
-      "Ask",
+      "Clear",
+      "Ask more",
       "Stop"
      ],
      "items": [
@@ -3298,12 +3298,12 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "mcq",
-     "q": "Why is offer A less dangerous than offer B, although it has so many mistakes?",
+     "q": "A family restaurant’s job offer is full of mistakes. It names the address and pay, and says they’ve never hired from abroad. Another offer promises far more, but wants money and your passport. Why is the first one less dangerous?",
      "options": [
       {
        "t": "It asks for no money and hides nothing",
        "ok": true,
-       "why": "Offer A tells you the place, the wage and what it doesn’t know yet. You can check all of it."
+       "why": "The family tells you the place, the wage and what it doesn’t know yet. You can check all of it."
       },
       {
        "t": "It’s from a family, and families are always honest",
@@ -3315,7 +3315,7 @@ ICA.addUnit({
       },
       {
        "t": "Its restaurant is already approved to hire from abroad",
-       "why": "Offer A says the opposite. They’ve never hired anyone from abroad."
+       "why": "The offer says the opposite: they’ve never hired anyone from abroad."
       }
      ],
      "id": "b1u3-l6-x2"
@@ -3323,8 +3323,8 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "spot",
-     "q": "Here’s another offer. Tap every “stop”.",
-     "ask": "is a stop",
+     "q": "Here’s a job offer. Tap every “stop”: each sentence that is a serious warning sign.",
+     "ask": "is a serious warning sign",
      "parts": [
       {
        "t": "We offer work in a fruit packing hall from June to September.",
@@ -3373,7 +3373,7 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "number",
-     "q": "Offer A pays 1,950 before tax. Suppose tax and insurance take 12%, and the cook takes the room for 300. How much is left each month?",
+     "q": "A job offer pays 1,950 before tax. Suppose tax and insurance take 12%, and you take the employer’s room for 300. How much is left each month?",
      "answer": 1416,
      "tol": 0.5,
      "unit": "units",
@@ -3398,7 +3398,7 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "mcq",
-     "q": "Offer C has no “stop”. What should the nurse do first?",
+     "q": "A clinic offers a nurse a job, and nothing in the offer is a warning sign. What should the nurse do first?",
      "options": [
       {
        "t": "Resign, because the offer is clearly real",
@@ -3414,8 +3414,8 @@ ICA.addUnit({
        "why": "The nurse should first find out who’s asking for the passport."
       },
       {
-       "t": "Wait until offer B raises its pay",
-       "why": "Offer B has several stops, and more pay wouldn’t make it safe."
+       "t": "Wait until a riskier offer raises its pay",
+       "why": "A risky offer stays risky, and more pay wouldn’t make it safe."
       }
      ],
      "id": "b1u3-l6-x5"
@@ -3423,18 +3423,18 @@ ICA.addUnit({
     {
      "after": 5,
      "type": "order",
-     "q": "A friend shows you a new offer. Put your help in a good order.",
+     "q": "A friend shows you a job offer from abroad. Put your help in a good order.",
      "items": [
       {
        "t": "“How exciting! Tell me about it.”",
        "why": "If you’re happy for your friends, they’ll want to show you everything."
       },
       {
-       "t": "Go through the ten points together",
-       "why": "With the ten points, you talk about facts, and your friend doesn’t feel judged."
+       "t": "Go through a checklist together",
+       "why": "With a checklist, you talk about facts, and your friend doesn’t feel judged."
       },
       {
-       "t": "Turn each “ask” into a question for the employer",
+       "t": "Turn each unclear point into a question for the employer",
        "why": "Your friend can send these questions to the employer."
       },
       {
@@ -3494,7 +3494,7 @@ ICA.addUnit({
    "id": "b1u3-q01",
    "lesson": "b1u3-l1",
    "level": 1,
-   "q": "What is an approved employer, in this lesson?",
+   "q": "What is an approved employer?",
    "options": [
     {
      "t": "One with many good reviews from its workers",
@@ -3544,7 +3544,7 @@ ICA.addUnit({
    "id": "b1u3-q03",
    "lesson": "b1u3-l1",
    "level": 2,
-   "q": "You want to check an employer on the official list. Which way is safest?",
+   "q": "You want to check that an employer is on the official list of approved employers. Which way is safest?",
    "options": [
     {
      "t": "Tap the link in the recruiter’s message",
@@ -3594,7 +3594,7 @@ ICA.addUnit({
    "id": "b1u3-q05",
    "lesson": "b1u3-l1",
    "level": 3,
-   "q": "A real hotel is on the list. A recruiter with a private email address offers you a job there and wants your documents today. What’s the best next step?",
+   "q": "A real hotel is on the official list of approved employers. A recruiter with a private email address offers you a job there and wants your documents today. What’s the best next step?",
    "options": [
     {
      "t": "Send the documents, because the hotel is on the list",
@@ -3619,7 +3619,7 @@ ICA.addUnit({
    "id": "b1u3-q06",
    "lesson": "b1u3-l1",
    "level": 3,
-   "q": "The online worker reads that visitors to Canada may work online for foreign clients, and plans the same trip to a different country. What’s missing?",
+   "q": "Someone reads that visitors to Canada may work online for foreign clients, and plans to do the same in a different country. What’s missing?",
    "options": [
     {
      "t": "A faster laptop for the time abroad",
@@ -3644,7 +3644,7 @@ ICA.addUnit({
    "id": "b1u3-q07",
    "lesson": "b1u3-l2",
    "level": 1,
-   "q": "What does recognition mean?",
+   "q": "If you want to work abroad, what does “recognition” mean?",
    "options": [
     {
      "t": "A prize for people who worked abroad",
@@ -3719,7 +3719,7 @@ ICA.addUnit({
    "id": "b1u3-q10",
    "lesson": "b1u3-l2",
    "level": 2,
-   "q": "The cook’s job isn’t regulated in country B, but the cook needs a visa. What should the cook check?",
+   "q": "A cook needs a visa for country B, where the job of cook isn’t regulated. What should the cook check?",
    "options": [
     {
      "t": "Nothing, because the job is open to everyone",
@@ -3744,7 +3744,7 @@ ICA.addUnit({
    "id": "b1u3-q11",
    "lesson": "b1u3-l2",
    "level": 3,
-   "q": "A regulator asks for a fee you can’t get back. The nurse isn’t sure whether two papers fit the list. What’s the wisest step?",
+   "q": "A nurse isn’t sure that two papers fit the regulator’s list. The application fee can’t be paid back. What’s the wisest step?",
    "options": [
     {
      "t": "Pay today, and see what the office says about the papers",
@@ -3769,7 +3769,7 @@ ICA.addUnit({
    "id": "b1u3-q12",
    "lesson": "b1u3-l2",
    "level": 3,
-   "q": "A manager says: “Your registration will come. Just start as a nurse on Monday.” What’s the best answer?",
+   "q": "A nurse is waiting for registration. A manager says: “It will come. Just start as a nurse on Monday.” What’s the best answer?",
    "options": [
     {
      "t": "“Gladly, because the ward really needs me.”",
@@ -3919,7 +3919,7 @@ ICA.addUnit({
    "id": "b1u3-q18",
    "lesson": "b1u3-l3",
    "level": 3,
-   "q": "An old manager would be a good reference but speaks only the language of country A. What should the cook do?",
+   "q": "A cook’s old manager would be a good reference but speaks only the language of country A. What should the cook do?",
    "options": [
     {
      "t": "Write a reference in the manager’s name",
@@ -4069,7 +4069,7 @@ ICA.addUnit({
    "id": "b1u3-q24",
    "lesson": "b1u3-l4",
    "level": 3,
-   "q": "A worker’s passport is in the boss’s safe “for security”. Which question tells you the most?",
+   "q": "A boss keeps a worker’s passport in a safe “for security”. Which question best shows whether this is a problem?",
    "options": [
     {
      "t": "Is the safe modern, strong and always locked at night?",
@@ -4244,7 +4244,7 @@ ICA.addUnit({
    "id": "b1u3-q31",
    "lesson": "b1u3-l6",
    "level": 1,
-   "q": "In the ten-point check, what does “ask” mean?",
+   "q": "You check a job offer point by point and mark each one “yes”, “ask” or “stop”. What does “ask” mean?",
    "options": [
     {
      "t": "The offer is false",
@@ -4269,7 +4269,7 @@ ICA.addUnit({
    "id": "b1u3-q32",
    "lesson": "b1u3-l6",
    "level": 1,
-   "q": "Which sentence is a “stop”?",
+   "q": "Which sentence in a job offer should make you stop?",
    "options": [
     {
      "t": "“We can’t offer housing.”",
@@ -4294,16 +4294,16 @@ ICA.addUnit({
    "id": "b1u3-q33",
    "lesson": "b1u3-l6",
    "level": 2,
-   "q": "An offer has seven “yes” points, a wonderful wage, and one “stop”: a payment of 100. What now?",
+   "q": "A job offer looks great on seven points, with a wonderful wage. But there is one warning sign: you must pay 100 first. What now?",
    "options": [
     {
      "t": "Pause, and check it from outside before anything else",
      "ok": true,
-     "why": "One stop is enough, even if everything else looks great."
+     "why": "One warning sign is enough, even if everything else looks great."
     },
     {
      "t": "Accept, because seven is much more than one",
-     "why": "Don’t count the points like votes. One stop means that you should wait."
+     "why": "Don’t count the points like votes. One warning sign means that you should wait."
     },
     {
      "t": "Pay the 100, because it’s small next to the wage",

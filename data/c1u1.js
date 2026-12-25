@@ -914,7 +914,7 @@ ICA.addUnit({
    "id": "c1u1-q01",
    "lesson": "c1u1-l1",
    "level": 1,
-   "q": "How does this track use the word *teaching*?",
+   "q": "Which of these is the best description of *teaching*?",
    "options": [
     {
      "t": "Arranging things so that somebody else can learn",
@@ -939,7 +939,7 @@ ICA.addUnit({
    "id": "c1u1-q02",
    "lesson": "c1u1-l1",
    "level": 1,
-   "q": "What did the large 2021 review of courses for health workers find?",
+   "q": "What did a large 2021 review of courses for health workers find?",
    "options": [
     {
      "t": "Courses changed the daily work of nearly everyone who took part",
@@ -964,7 +964,7 @@ ICA.addUnit({
    "id": "c1u1-q03",
    "lesson": "c1u1-l1",
    "level": 2,
-   "q": "The retired engineer’s online lesson about flat tires has many viewers, and few of them can fix a tire afterward. Which step uses the job called “give tries”?",
+   "q": "A retired engineer’s online lesson about flat tires has many viewers, but few of them can fix a tire afterward. Which change would help them most?",
    "options": [
     {
      "t": "Record the same explanation again with a better microphone",
@@ -976,7 +976,7 @@ ICA.addUnit({
     },
     {
      "t": "Thank the viewers at the end",
-     "why": "It’s kind to thank people. That helps to keep them going, which is a different job."
+     "why": "It’s kind to thank people and helps to keep them going, but it doesn’t teach them to fix a tire."
     },
     {
      "t": "Ask viewers to stop the video and take off a wheel themselves",
@@ -1006,7 +1006,7 @@ ICA.addUnit({
     },
     {
      "t": "Decide that some people don’t want to learn",
-     "why": "The story doesn’t say anything about people who don’t want to learn."
+     "why": "Nothing here suggests that anyone doesn’t want to learn."
     }
    ]
   },
@@ -1039,7 +1039,7 @@ ICA.addUnit({
    "id": "c1u1-q06",
    "lesson": "c1u1-l1",
    "level": 3,
-   "q": "A teacher with 70 pupils and few books reads that “a good teacher reaches every child, every day”. What fits this lesson best?",
+   "q": "A teacher with 70 pupils and few books reads that “a good teacher reaches every child, every day”. What’s the fairest response?",
    "options": [
     {
      "t": "The room limits what one person can do, and some choices remain",
@@ -1048,7 +1048,7 @@ ICA.addUnit({
     },
     {
      "t": "The sentence is right, and the teacher should work longer hours",
-     "why": "The teacher can work harder, but that doesn’t turn twelve books into seventy."
+     "why": "The teacher can work harder, but that doesn’t put a book in every pupil’s hands."
     },
     {
      "t": "Nothing can be done in such a class, so the choices don’t matter",
@@ -1089,7 +1089,7 @@ ICA.addUnit({
    "id": "c1u1-q08",
    "lesson": "c1u1-l2",
    "level": 1,
-   "q": "What did Freire mean by his comparison with a bank?",
+   "q": "The Brazilian educator Paulo Freire used a bank as a picture for something in education. What did he mean?",
    "options": [
     {
      "t": "Lessons about money for adults",
@@ -1114,11 +1114,11 @@ ICA.addUnit({
    "id": "c1u1-q09",
    "lesson": "c1u1-l2",
    "level": 2,
-   "q": "The retired engineer wants beginners to find out why a chain comes off. Which plan is guided discovery?",
+   "q": "A retired engineer wants beginners to find out why a bicycle chain comes off. Which plan is guided discovery?",
    "options": [
     {
      "t": "Give them a bicycle and an hour, and leave the room",
-     "why": "The beginners would get no help at all. In the 2011 review, discovery without help did worse."
+     "why": "The beginners would get no help at all. A 2011 review of studies found that discovery without help did worse."
     },
     {
      "t": "Give them a bicycle, and three questions to look for",
@@ -1180,8 +1180,8 @@ ICA.addUnit({
      "why": "Even 32 studies have limits, and “every child” goes too far."
     },
     {
-     "t": "Studies can’t test ideas like hers",
-     "why": "Studies can test parts of her ideas. They compare schools that use them with schools that don’t."
+     "t": "Studies can’t test ideas like Montessori’s",
+     "why": "Studies can test parts of Montessori’s ideas. They compare schools that use them with schools that don’t."
     }
    ]
   },
@@ -1239,11 +1239,11 @@ ICA.addUnit({
    "id": "c1u1-q14",
    "lesson": "c1u1-l3",
    "level": 1,
-   "q": "What did the 2014 review say about how people rate their own abilities?",
+   "q": "What did a 2014 review of research say about how people rate their own abilities?",
    "options": [
     {
      "t": "People nearly always know exactly how good they are",
-     "why": "If people knew this so well, a sign-up form would be enough."
+     "why": "If people knew this so well, a teacher could just ask them, and nobody would need a test."
     },
     {
      "t": "People always rate themselves too low",
@@ -1389,7 +1389,7 @@ ICA.addUnit({
    "id": "c1u1-q20",
    "lesson": "c1u1-l4",
    "level": 1,
-   "q": "What does *extension* mean in this lesson?",
+   "q": "In a class where people are at different levels, what does *extension* mean?",
    "options": [
     {
      "t": "More exercises of the same kind for people who are quick",
@@ -1464,7 +1464,7 @@ ICA.addUnit({
    "id": "c1u1-q23",
    "lesson": "c1u1-l4",
    "level": 3,
-   "q": "A school divides its pupils into three groups in the first week, and the groups stay the same for four years. All three use the same book at the same speed. What do the studies in this lesson suggest?",
+   "q": "A school puts pupils into three groups in the first week, and the groups stay the same for four years. All three use the same book at the same speed. What do studies of grouping by level suggest?",
    "options": [
     {
      "t": "Little gain, and a risk of lasting labels",
@@ -1477,7 +1477,7 @@ ICA.addUnit({
     },
     {
      "t": "Gains for the lowest group, since they’re among people like themselves",
-     "why": "The 2018 review looked at grouping by itself, and found the opposite."
+     "why": "A 2018 review of grouping by itself found that those who’d started low did slightly worse."
     },
     {
      "t": "No effect of any kind",
@@ -1489,7 +1489,7 @@ ICA.addUnit({
    "id": "c1u1-q24",
    "lesson": "c1u1-l4",
    "level": 3,
-   "q": "After the Indian trials, a ministry sends a booklet about the method to all schools. Nothing else changes. What does the research in this lesson lead you to expect?",
+   "q": "In trials in India, a way of teaching children at their own level worked well. A ministry then sends a booklet about it to all schools, and nothing else changes. What does the research lead you to expect?",
    "options": [
     {
      "t": "The same gains as in the trials, since the method is the same",
@@ -1497,7 +1497,7 @@ ICA.addUnit({
     },
     {
      "t": "Worse results than before",
-     "why": "A change can make things worse, but the lesson doesn’t suggest that results fall here."
+     "why": "A change can make things worse, but nothing suggests that results would fall here."
     },
     {
      "t": "Not much, without set time and support",
@@ -1648,7 +1648,7 @@ ICA.addUnit({
     {
      "t": "Nobody has asked what the method needs to work",
      "ok": true,
-     "why": "What a method needs is the second of the four questions, and people often forget to ask it."
+     "why": "People often forget to ask what a method needs, and without that, it may fail."
     },
     {
      "t": "Some parents went to schools where nobody talked in pairs",
@@ -1858,7 +1858,7 @@ ICA.addUnit({
      "id": "c1u1-l1-x1",
      "after": 0,
      "type": "mcq",
-     "q": "What does the glasses study show?",
+     "q": "In a study in western China, some near-sighted children got free glasses, and their math scores then rose slightly. What does this show?",
      "options": [
       {
        "t": "Glasses matter more than good teaching",
@@ -1883,7 +1883,7 @@ ICA.addUnit({
      "id": "c1u1-l1-x2",
      "after": 1,
      "type": "mcq",
-     "q": "Which sentence is fair to the review of school closures?",
+     "q": "A review looked at what children learned when schools closed during the COVID-19 pandemic. Which sentence is fair to what it found?",
      "options": [
       {
        "t": "Children fell behind by a third of a year, only because they had no teacher",
@@ -1908,7 +1908,7 @@ ICA.addUnit({
      "id": "c1u1-l1-x3",
      "after": 1,
      "type": "number",
-     "q": "A hospital group has 300 new staff. Suppose that without a course, half of them would use the new routine. With a course, the group gets the average result from the 2021 review: 7 more in every 100. **How many more of the 300** use the routine because of the course?",
+     "q": "A hospital group has 300 new staff. Suppose that without a course, half of them would use the new routine. A course adds the average result from a 2021 review: 7 more in every 100. **How many more of the 300** use the routine because of the course?",
      "answer": 21,
      "tol": 0,
      "unit": "people",
@@ -1969,7 +1969,7 @@ ICA.addUnit({
      "id": "c1u1-l1-x5",
      "after": 3,
      "type": "sort",
-     "q": "The language volunteer’s evening group is smaller each week. Where does each reason belong?",
+     "q": "A volunteer’s evening language class gets smaller each week. Where does each reason belong?",
      "buckets": [
       "In the volunteer’s hands",
       "Outside the volunteer’s hands"
@@ -2346,7 +2346,7 @@ ICA.addUnit({
      "id": "c1u1-l2-x2",
      "after": 1,
      "type": "mcq",
-     "q": "Two people ask the baker, “Should I add more flour?” The baker says yes to one and no to the other. What does this have in common with the scene from the *Analects*?",
+     "q": "In the *Analects*, two students ask Confucius the same question and get opposite answers. Two people ask a baker, “Should I add more flour?” and get a yes and a no. What do the two scenes have in common?",
      "options": [
       {
        "t": "The baker isn’t sure, and hides it behind two different answers",
@@ -2371,7 +2371,7 @@ ICA.addUnit({
      "id": "c1u1-l2-x3",
      "after": 4,
      "type": "match",
-     "q": "Match each small scene with the tradition that it borrows from.",
+     "q": "Match each small scene with the person or tradition that it borrows from.",
      "pairs": [
       [
        "A shape puzzle where the last piece won’t fit if you’ve made a mistake",
@@ -2404,11 +2404,11 @@ ICA.addUnit({
      "id": "c1u1-l2-x4",
      "after": 3,
      "type": "order",
-     "q": "Put the steps of a culture circle in order, as the lesson describes them.",
+     "q": "Paulo Freire taught adults to read in “culture circles”. Put the steps in order.",
      "items": [
       {
        "t": "Listen to people, and collect words that matter to them",
-       "why": "The team listened to people first, before there was any lesson."
+       "why": "Freire’s team listened to people first, before there was any lesson."
       },
       {
        "t": "Show a picture of a scene from daily life",
@@ -2432,7 +2432,7 @@ ICA.addUnit({
      "id": "c1u1-l2-x5",
      "after": 5,
      "type": "mcq",
-     "q": "“Let learners discover everything alone. That’s how it really stays.” What does the 2011 review say about this?",
+     "q": "“Let learners discover everything alone. That’s how it really stays.” What does a 2011 review of research on discovery learning say about this?",
      "options": [
       {
        "t": "It agrees: discovery alone worked best",
@@ -2481,7 +2481,7 @@ ICA.addUnit({
       {
        "t": "The teacher explains each toy to the whole group for half an hour.",
        "flag": false,
-       "why": "In this tradition, the adult says little and watches a lot."
+       "why": "In Montessori’s approach, the adult says little and watches a lot."
       },
       " ",
       {
@@ -2764,7 +2764,7 @@ ICA.addUnit({
      "id": "c1u1-l3-x1",
      "after": 0,
      "type": "mcq",
-     "q": "The baker wants to know who has already worked with yeast. Which start shows the most?",
+     "q": "A baker who teaches a bread course wants to know who has already worked with yeast. Which start shows the most?",
      "options": [
       {
        "t": "The baker asks, “Who here is good at baking bread?”, and counts the hands",
@@ -2789,7 +2789,7 @@ ICA.addUnit({
      "id": "c1u1-l3-x2",
      "after": 3,
      "type": "sort",
-     "q": "The language volunteer has collected these notes. Do they show what people **know**, what they **need** or what they **want**?",
+     "q": "A volunteer language teacher has collected these notes. Do they show what people **know**, what they **need** or what they **want**?",
      "buckets": [
       "Know",
       "Need",
@@ -2832,7 +2832,7 @@ ICA.addUnit({
      "id": "c1u1-l3-x3",
      "after": 1,
      "type": "mcq",
-     "q": "The retired engineer plans a lesson on tire pressure. Which piece of preparation is closest to what the 2013 study found useful?",
+     "q": "A retired engineer, who knows the subject well, plans a lesson on tire pressure. Going by a 2013 study of science teachers, which extra preparation would help learners most?",
      "options": [
       {
        "t": "Study the physics of rubber for another month before recording",
@@ -2857,8 +2857,8 @@ ICA.addUnit({
      "id": "c1u1-l3-x4",
      "after": 5,
      "type": "spot",
-     "q": "This is a sign-up form for a sewing evening in a community center. Tap the questions that should **go**.",
-     "ask": "should go from the form",
+     "q": "This is a sign-up form for a sewing evening in a community center. Tap the questions that should be **removed**.",
+     "ask": "should be removed from the form",
      "parts": [
       {
        "t": "What shall we call you?",
@@ -2911,7 +2911,7 @@ ICA.addUnit({
      "options": [
       {
        "t": "A is more talented than B and will always learn faster",
-       "why": "The review found that the start says little about how much people gain."
+       "why": "A review found that where people start says little about how much they will gain."
       },
       {
        "t": "B won’t reach the goal",
@@ -2932,7 +2932,7 @@ ICA.addUnit({
      "id": "c1u1-l3-x6",
      "after": 6,
      "type": "order",
-     "q": "The baker has half an hour before a new course. Put the steps in an order that makes sense.",
+     "q": "A baker has half an hour before a new course and wants to run a starting check. Put the steps in an order that makes sense.",
      "items": [
       {
        "t": "Decide what you need to find out",
@@ -3200,7 +3200,7 @@ ICA.addUnit({
      "id": "c1u1-l4-x1",
      "after": 0,
      "type": "mcq",
-     "q": "Why did the free textbooks in Kenya help so few pupils?",
+     "q": "In a study in rural Kenya, free textbooks helped only the pupils who were already doing well. What was the likely reason?",
      "options": [
       {
        "t": "The children weren’t interested in reading books at school",
@@ -3225,7 +3225,7 @@ ICA.addUnit({
      "id": "c1u1-l4-x2",
      "after": 3,
      "type": "sort",
-     "q": "The task is to write a short complaint about a broken heater. Which door does each version open?",
+     "q": "The task is to write a short complaint about a broken heater. Is each version support, an extension, or a change of goal?",
      "buckets": [
       "Support",
       "Extension",
@@ -3276,8 +3276,8 @@ ICA.addUnit({
        "why": "If all groups get the same page, little changes. If the work fits each group, it can help."
       },
       {
-       "t": "The teacher is right, because the 2018 review has settled the question",
-       "why": "The 2018 review found no gain from grouping by itself, but the Kenyan trial did find one."
+       "t": "The teacher is right, because a 2018 review has settled the question",
+       "why": "That review found no gain from grouping by itself, but a trial in Kenya did find one."
       },
       {
        "t": "Grouping always works if the groups stay together for years",
@@ -3293,7 +3293,7 @@ ICA.addUnit({
      "id": "c1u1-l4-x4",
      "after": 1,
      "type": "order",
-     "q": "Put the steps of an hour at the right level in order.",
+     "q": "Put the steps of teaching children at the right level in order.",
      "items": [
       {
        "t": "Ask each child to read a few letters, words or a short story",
@@ -3653,7 +3653,7 @@ ICA.addUnit({
      "id": "c1u1-l5-x1",
      "after": 1,
      "type": "mcq",
-     "q": "What’s a fair summary of the film study?",
+     "q": "A study filmed math lessons in several countries, including Japan, Hong Kong and the Netherlands. What’s a fair summary of what it found?",
      "options": [
       {
        "t": "Teaching has no effect, since all methods led to the same results",
@@ -3722,7 +3722,7 @@ ICA.addUnit({
      "id": "c1u1-l5-x3",
      "after": 2,
      "type": "match",
-     "q": "Match what a teacher sees with a second possible meaning.",
+     "q": "Match what a teacher sees with another possible explanation.",
      "pairs": [
       [
        "A new student never says that something is too hard",

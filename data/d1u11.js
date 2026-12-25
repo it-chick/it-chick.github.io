@@ -109,7 +109,7 @@ ICA.addUnit({
    try:[
     {id:"d1u11-l1-x1", after:0, type:"mcq", q:"Which difference between a screen design and a printed design is the biggest reason to check a print file very carefully?", options:[
       {t:"A printed mistake can’t be fixed without printing again", ok:true, why:"You can change a file on a screen at any time. On paper, every copy has the mistake in it."},
-      {t:"Printed designs must always use serif typefaces for their body text", why:"You can print any typeface. Unit 5 explained how to choose one for the job."},
+      {t:"Printed designs must always use serif typefaces for their body text", why:"You can print any typeface. The right choice depends on the job and the readers."},
       {t:"Paper can’t show photos", why:"Paper shows photos well when the file is prepared for print."},
       {t:"Printers don’t accept files made on phones", why:"Many print shops accept a good PDF from any device."}
     ]},
@@ -262,9 +262,9 @@ ICA.addUnit({
     ]},
     {id:"d1u11-l2-x6", after:6, type:"mcq", q:"A stapled booklet has 48 pages on thick paper. After trimming, the inner pages are a little narrower than the outer ones. What is this called, and what helps?", options:[
       {t:"Creep; keep words well away from the outer edges", ok:true, why:"The inner sheets stick out before trimming, so they lose more paper. Wide margins protect the text."},
-      {t:"Bleed; add more pictures to the inner pages", why:"Bleed is something else (lesson 5), and more pictures wouldn’t make the pages the same width."},
+      {t:"Bleed; add more pictures to the inner pages", why:"Bleed is color that goes past the cut line, and more pictures wouldn’t make the pages the same width."},
       {t:"Imposition; send the pages in printer spreads yourself", why:"Imposition is the order of the pages on the sheet. Here, the pages have different sizes, and printers adjust for that."},
-      {t:"Misregistration; ask for a slower press run", why:"Misregistration happens when the inks don’t line up (lesson 4)."}
+      {t:"Misregistration; ask for a slower press run", why:"Misregistration happens when the inks don’t line up. It doesn’t change the width of the pages."}
     ]},
     {id:"d1u11-l2-x7", after:10, type:"order", q:"Put the steps for a folded brochure in a sensible order.", items:[
       {t:"Choose the fold and the finished size with the printer", why:"You need to know the fold and the size before you can plan anything else."},
@@ -275,7 +275,7 @@ ICA.addUnit({
     ]},
     {id:"d1u11-l2-x8", after:10, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="20" y="14" width="150" height="110" stroke-width="2"/><rect class="d-panel" x="170" y="14" width="150" height="110" stroke-width="2"/><path class="d-ink" d="M170 14 V124" stroke-width="1.5" stroke-dasharray="5 3"/><rect class="d-inkf" x="110" y="36" width="120" height="14"/><rect class="d-softf" x="190" y="66" width="110" height="6"/><rect class="d-softf" x="190" y="78" width="96" height="6"/><rect class="d-softf" x="36" y="66" width="110" height="6"/><rect class="d-softf" x="36" y="78" width="90" height="6"/><text class="s" x="170" y="144" text-anchor="middle">The dashed line is the fold</text></svg>', alt:"A two-page spread with a dashed fold line in the middle. A heavy headline bar runs across the fold from the left page to the right page. Lines of text are inside each page.", q:"What is the main problem with this spread for a stapled booklet?", options:[
       {t:"The headline runs across the fold, into the binding", ok:true, why:"Words that run across a fold are hard to read. Also, unless this is the center spread, the two halves are printed on different sheets."},
-      {t:"The text lines are not justified", why:"Lines with ragged ends are fine (Unit 6). Look at what happens at the fold."},
+      {t:"The text lines are not justified", why:"Lines with ragged ends are fine. Look at what happens at the fold."},
       {t:"There should be no text on a left page", why:"Books and magazines have text on their left pages all the time."},
       {t:"The dashed fold line will be printed on every copy and spoil the spread", why:"The fold line is only a guide, so it won’t be printed."}
     ]}
@@ -669,7 +669,7 @@ ICA.addUnit({
       {t:"The outer edge of the bleed", why:"The design ends here. Beyond this line, there’s only plain paper (and crop marks)."},
       {t:"The trim line", why:"The print shop cuts the paper here."},
       {t:"The safe area line", why:"Keep words and other important parts inside this line."},
-      {t:"The margins where the layout starts", why:"The margins from Unit 7 are inside the safe area, and they give the page room."}
+      {t:"The margins where the layout starts", why:"The page margins are inside the safe area, and they give the page room."}
     ]},
     {id:"d1u11-l5-x6", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="20" y="10" width="130" height="130" stroke-width="2"/><rect class="d-sage" x="32" y="22" width="106" height="106" stroke-width="1.5" stroke-dasharray="4 3"/><rect class="d-inkf" x="44" y="40" width="80" height="12"/><rect class="d-softf" x="44" y="62" width="70" height="6"/><text x="85" y="162" text-anchor="middle">A</text><rect class="d-panel" x="190" y="10" width="130" height="130" stroke-width="2"/><rect class="d-sage" x="202" y="22" width="106" height="106" stroke-width="1.5" stroke-dasharray="4 3"/><rect class="d-inkf" x="194" y="14" width="80" height="12"/><rect class="d-softf" x="200" y="130" width="90" height="6"/><text x="255" y="162" text-anchor="middle">B</text></svg>', alt:"Two square cards with a green dashed safe area. In A, the heading and a line of text are inside the safe area. In B, the heading touches the top-left corner outside the safe area, and a text line is at the bottom edge outside it.", q:"The green dashed box is the safe area. Which card is set up safely?", options:[
       {t:"A", ok:true, why:"All the text is inside the safe area, so it won’t be cut off if the cut shifts a little."},
@@ -1085,7 +1085,7 @@ ICA.addUnit({
       {t:"A contract proof", ok:true, why:"A contract proof is made to a color standard, so it comes close to the color you want."},
       {t:"A soft proof on a phone", why:"A phone screen makes color with light, and phones differ a lot from each other."},
       {t:"A printout from an office printer", why:"The colors from an office printer don’t match the colors from a press."},
-      {t:"No proof; the photos looked fine on screen", why:"Colors on paper often look different from colors on a screen (lesson 4)."}
+      {t:"No proof; the photos looked fine on screen", why:"Colors on paper often look different from colors on a screen."}
     ]},
     {id:"d1u11-l8-x4", after:2, type:"mcq", q:"Which correction note is the clearest for a printer?", options:[
       {t:"“Back page, phone number: change 555 0173 to 555 0137”", ok:true, why:"The printer knows where the mistake is and what the number should be."},
@@ -1125,7 +1125,7 @@ ICA.addUnit({
       {t:"Ask both shops to quote the same spec", ok:true, why:"The quotes are for different paper, and one is printed on one side and the other on both. Ines can’t compare the prices fairly."},
       {t:"Choose Shop A because it is cheaper", why:"Shop A quoted for thinner paper that’s printed on one side only, so it’s a different job."},
       {t:"Choose Shop B because it is more expensive and so must be better", why:"A higher price doesn’t prove better quality, and the two specs are different."},
-      {t:"Ask for 1,000 copies to get a lower price per copy", why:"Ines should print only as many as she needs. You’ll read more about this in lesson 9."}
+      {t:"Ask for 1,000 copies to get a lower price per copy", why:"A bigger run lowers the price of each copy, but Ines should print only as many as she needs."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1455,18 +1455,18 @@ ICA.addUnit({
       {t:"A", ok:true, why:"The dark background runs into the bleed, so you won’t see a white edge if the cut shifts a little."},
       {t:"B", why:"The background stops at the trim. If the cut is a little outside it, you’ll see a thin white edge."}
     ]},
-    {id:"d1u11-l11-x2", after:1, type:"mcq", q:"The model poster uses a deep navy background, not black. Why does that make the job simpler?", options:[
+    {id:"d1u11-l11-x2", after:1, type:"mcq", q:"A poster uses a deep navy background instead of black. Why does that make the print job simpler?", options:[
       {t:"No rich black recipe is needed", ok:true, why:"You have to choose between plain and rich black only for large black areas, and navy isn’t black."},
       {t:"Navy needs no bleed, because only black backgrounds that touch the edge need it", why:"Any color that touches the edge needs bleed, and that includes navy."},
       {t:"Navy uses less ink than a white background", why:"A white background uses no ink at all, because it’s the paper itself."},
       {t:"Copy shops can’t print large black areas evenly on a digital press", why:"Copy shops can print large black areas, but you have to choose the right black."}
     ]},
     {id:"d1u11-l11-x3", after:1, type:"number", q:"An A4 poster is 595 pt wide. Every word must stay at least 36 pt from the trim on both sides. How wide, in points, is the space left for words?", answer:523, tol:0, unit:"pt", why:"Take 36 pt away on both sides: 595 − 36 − 36 = 523 pt.", wrongs:[{v:559, tol:0, why:"You subtracted 36 pt only once. Take it from both the left and the right side."}, {v:631, tol:0, why:"You added 36 pt. The safe area is inside the page, so subtract."}]},
-    {id:"d1u11-l11-x4", after:3, type:"sort", q:"You preflight the final poster. Is each finding yours to fix in the file, or a question for the committee?", buckets:["Fix in the file","Ask the committee"], items:[
+    {id:"d1u11-l11-x4", after:3, type:"sort", q:"You preflight a poster that you made for a committee. Is each finding yours to fix in the file, or a question for the committee?", buckets:["Fix in the file","Ask the committee"], items:[
       {t:"A word 2 mm from the trim", b:0, why:"You can move the word inside the safe area yourself."},
       {t:"A line of details at 7 pt", b:0, why:"You can make the text bigger yourself, to 8 pt or more."},
       {t:"A 0.1 pt line under the headline", b:0, why:"You can make the line at least 0.25 pt thick yourself, or remove it."},
-      {t:"August 21 isn’t a Friday in the market’s year", b:1, why:"Only the committee knows whether the day or the date is right."},
+      {t:"August 21 isn’t a Friday in the year of the event", b:1, why:"Only the committee knows whether the day or the date is right."},
       {t:"The park’s name is spelled two different ways in their text", b:1, why:"You can’t know which spelling is correct, so ask."}
     ]},
     {id:"d1u11-l11-x5", after:3, type:"match", q:"Match each check to the way you did it in this lesson.", pairs:[
@@ -1721,7 +1721,7 @@ ICA.addUnit({
      {t:"Both sides exactly the same, in case people only ever look at one side", why:"The clinic would lose half of the space for its details."}
    ]},
    {id:"d1u11-q07", lesson:"d1u11-l1", level:2, q:"Why do the bright colors of a screen design often look duller in print?", options:[
-     {t:"Ink can’t reach some colors a screen makes with light", ok:true, why:"These colors are outside the gamut of printing inks (Unit 4)."},
+     {t:"Ink can’t reach some colors a screen makes with light", ok:true, why:"These colors are outside the gamut of printing inks, which means that the inks can’t make them."},
      {t:"Print shops lower the color on purpose to save ink on every job", why:"The colors look different because of the ink and the paper. The shop isn’t trying to save ink."},
      {t:"Paper fades colors within an hour of printing", why:"Colors on a fresh print don’t fade that quickly."},
      {t:"Printers always print in black and white first", why:"If a job is in color, the shop prints it in color right away."}
@@ -2056,7 +2056,7 @@ ICA.addUnit({
      {t:"In the bleed area", why:"The bleed is cut off, but a note still doesn’t belong in the artwork."},
      {t:"In the file name only", why:"People easily miss a file name, so send a clear spec."}
    ]},
-   {id:"d1u11-q63", lesson:"d1u11-l11", level:2, q:"How can you test whether your final poster works at a distance, without a print shop?", options:[
+   {id:"d1u11-q63", lesson:"d1u11-l11", level:2, q:"How can you test whether a poster works at a distance, without a print shop?", options:[
      {t:"Show it at real size, or print it at home, and step back", ok:true, why:"You need to see the poster at its real size and from the real distance."},
      {t:"Look at it as a small thumbnail on your phone, held at arm’s length", why:"A thumbnail is much smaller than the real poster, so you can’t judge it like this."},
      {t:"Count the words", why:"You can count the words and still not know if people can read them."},
@@ -2074,11 +2074,11 @@ ICA.addUnit({
      {t:"Nothing; the lab has no bleed", why:"The lab does have a bleed. Bleed and trim shows it as a band around the page."},
      {t:"Every shape on the page, stretched to the edge", why:"The lab leaves your shapes where you put them."}
    ]},
-   {id:"d1u11-q66", lesson:"d1u11-l11", level:3, q:"While preflighting, you find that August 21 is a Thursday in the market’s year, but the poster says Friday. What should you do?", options:[
-     {t:"Ask the committee which is right, the day or the date", ok:true, why:"Only the client can say which one is right, so ask before anything is printed."},
-     {t:"Change it to Thursday yourself", why:"Maybe the day is right and the date is wrong. Only the committee knows."},
+   {id:"d1u11-q66", lesson:"d1u11-l11", level:3, q:"You check a poster before printing. It says Friday, August 21, but that date is a Thursday in the year of the event. What should you do?", options:[
+     {t:"Ask the people who plan the event which is right, the day or the date", ok:true, why:"Only the people who plan the event can say which one is right, so ask before anything is printed."},
+     {t:"Change it to Thursday yourself", why:"Maybe the day is right and the date is wrong. Only the people who plan the event know."},
      {t:"Leave it; readers will work it out", why:"If 100 posters have the wrong date, you may have to print them all again. That’s the most expensive kind of mistake."},
-     {t:"Remove the day and keep only the date", why:"The date may still be wrong, so the committee needs to know about it."}
+     {t:"Remove the day and keep only the date", why:"The date may still be wrong, so the people who plan the event need to know about it."}
    ]},
    {id:"d1u11-q67", lesson:"d1u11-l11", level:2, q:"What is the best way to compare your starting poster with your final one in the Design Lab?", options:[
      {t:"Open the comparison and drag the wipe slider", ok:true, why:"With the slider, you see both versions in the same place, so you can easily spot every change."},
@@ -2098,9 +2098,9 @@ ICA.addUnit({
      {t:"Printers can’t print near the edge at all", why:"If there’s bleed, color can go right to the edge."},
      {t:"It makes the poster use less ink", why:"The safe area protects words from the cut. It doesn’t change how much ink you use."}
    ]},
-   {id:"d1u11-q70", lesson:"d1u11-l10", level:2, q:"Why test the plan’s background and text colors in the lab before building the poster?", options:[
+   {id:"d1u11-q70", lesson:"d1u11-l10", level:2, q:"Why check the contrast of a poster’s background and text colors before you build the whole poster?", options:[
      {t:"A failing color is cheap to change before the whole poster depends on it", ok:true, why:"If you test the colors first, you don’t have to change a finished poster. Printers also test before a long run."},
-     {t:"The lab can’t check contrast on a finished poster", why:"The lab can check a finished poster too, but you save work if you test early."},
+     {t:"Contrast can’t be checked on a finished poster", why:"You can check a finished poster too, but you save work if you test early."},
      {t:"Copy shops require a color test file", why:"Copy shops don’t ask for a test file. You do this test for yourself."},
      {t:"Colors look the same on screen and paper, so one test is enough", why:"A screen and paper show colors differently. The test checks only the contrast, not the final color in print."}
    ]}

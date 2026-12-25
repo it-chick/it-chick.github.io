@@ -591,7 +591,7 @@ ICA.addUnit({
     M("e5u7-l5-x3","A teacher draws a grid with three columns (past, present, future) and four rows (simple, progressive, perfect, perfect progressive). What is the main risk of teaching this grid first?",1,[
       ["It has too few forms, so learners will miss some of them.","The grid has too many forms, not too few. Its list of 12 is a common teaching tool."],
       ["Learners may think tense is time, and miss *The train leaves tomorrow*.","The grid is easy to remember, but it hides mismatches between tense and time, such as present forms that talk about the future."],
-      ["It can be used only with learners who already know English well.","You can use the grid at any level, but learners also need examples like the ones in this unit."],
+      ["It can be used only with learners who already know English well.","You can use the grid at any level, but learners also need examples where the tense and the time don’t match."],
       ["The grid has errors in its traditional labels.","These are the traditional labels, so they aren’t errors. The problem is the idea that they all name times."]
     ]),
     {id:"e5u7-l5-x4", type:"spot", q:"Takumi introduces himself. Tap each sentence part that has a tense or aspect error.", ask:"has an error", parts:[
@@ -1048,7 +1048,7 @@ ICA.addUnit({
      ["Choosing between the past simple and the present perfect","English uses two forms where this learner’s language uses only one. (Japanese *-ta* is an example.)"],
      ["Forming the progressive with *be* + *-ing*","The question doesn’t say anything about the progressive."],
      ["Putting *-s* on present verbs after *he* and *she*","The question doesn’t say anything about present verbs with *he* and *she*."]]),
-   Q("e5u7-q40","e5u7-l5",2,"Which timeline habit is most likely to teach a false rule?",3,[
+   Q("e5u7-q40","e5u7-l5",2,"When you draw timelines to explain tenses, which habit is most likely to teach a false rule?",3,[
      ["Marking *now* and the time the speaker is talking about","Marking both times is a good habit, because learners can see the time frame."],
      ["Adding an example sentence under the drawing","Adding a sentence is a good habit, because it connects the picture to the form."],
      ["Asking learners to help draw the timeline","Asking learners to help is a good habit. They notice the time frame as they draw."],

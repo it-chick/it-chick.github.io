@@ -480,7 +480,7 @@ ICA.addUnit({
       " ",
       {t:"I’ll keep the recordings on my personal phone, which backs up to my cloud account, indefinitely.", flag:true, why:"Most data plans don’t allow unplanned cloud backups or storage with no end date. Kenji should store the recordings securely in an approved place and delete them when the plan says."}
     ]},
-    {id:"t4u7-l4-x3", type:"sort", q:"Here are codes from the practice excerpt and others like it. What kind of code is each?", buckets:["Descriptive","In vivo","Process"], items:[
+    {id:"t4u7-l4-x3", type:"sort", q:"A researcher gave these codes to passages in interview transcripts. What kind of code is each?", buckets:["Descriptive","In vivo","Process"], items:[
       {t:"CHILDCARE", b:0, why:"This code is a noun that names the topic, so it’s descriptive."},
       {t:"“IT’S MY TIME”", b:1, why:"The quotation marks show that these are the participant’s own words, so it’s an in vivo code."},
       {t:"NEGOTIATING WITH A PARTNER", b:2, why:"This code uses an “-ing” word for an action, so it’s a process code."},

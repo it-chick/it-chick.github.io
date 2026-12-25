@@ -1131,7 +1131,7 @@ ICA.addUnit({
      "id": "h1u4-l2-x1",
      "after": 0,
      "type": "match",
-     "q": "Match each ingredient with the main lever that it pulls.",
+     "q": "Match each ingredient with the main thing it adds to a dish.",
      "pairs": [
       [
        "Soy sauce",
@@ -1187,7 +1187,7 @@ ICA.addUnit({
      "q": "Put the steps for spiced oil in order.",
      "items": [
       {
-       "t": "Put the cooked lentils beside the stove",
+       "t": "Before you start, put the cooked lentils beside the stove",
        "why": "The oil is ready in seconds, so you need the lentils right next to you."
       },
       {
@@ -1682,7 +1682,7 @@ ICA.addUnit({
      "id": "h1u4-l3-x1",
      "after": 2,
      "type": "spot",
-     "q": "Someone describes their guiding hand. Tap the parts that they should change.",
+     "q": "Someone describes their guiding hand, the one that holds the food while they cut. Tap the parts that they should change.",
      "ask": "should change",
      "parts": [
       {
@@ -2350,16 +2350,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Fry it on high heat, because heat kills germs",
-       "why": "The germ may have made a poison by now, and you can’t count on heat to remove it."
+       "why": "Germs in the rice may have made a poison by now, and you can’t count on heat to remove it."
       },
       {
        "t": "Throw it away, and cool the next batch fast",
        "ok": true,
-       "why": "The rice was warm for seven hours, so the germ had time to grow."
+       "why": "The rice was warm for seven hours, so germs had time to grow."
       },
       {
        "t": "Rinse it with cold water, and then use it",
-       "why": "You can’t rinse the poison off the rice."
+       "why": "Germs in the rice may have made a poison by now, and you can’t rinse that off."
       },
       {
        "t": "Put it in the fridge now, and eat it tomorrow",
@@ -2371,7 +2371,7 @@ ICA.addUnit({
      "id": "h1u4-l4-x6",
      "after": 2,
      "type": "number",
-     "q": "The soup pattern uses 1 liter of water for 4 bowls. You want 6 bowls. How many **milliliters** of water do you need?",
+     "q": "A soup recipe uses 1 liter of water for 4 bowls. You want 6 bowls. How many **milliliters** of water do you need?",
      "answer": 1500,
      "tol": 0,
      "unit": "ml",
@@ -3384,7 +3384,7 @@ ICA.addUnit({
      "id": "h1u4-l6-x4",
      "after": 1,
      "type": "sort",
-     "q": "Keep it for the plan, or throw it away? Use the 48-hour rule.",
+     "q": "Keep it or throw it away? Use this rule: eat chilled leftovers within 48 hours, and cooked rice within 24 hours.",
      "buckets": [
       "Keep it",
       "Throw it away"
@@ -3699,7 +3699,7 @@ ICA.addUnit({
    "id": "h1u4-q07",
    "lesson": "h1u4-l2",
    "level": 1,
-   "q": "Which of these is an **acid** lever?",
+   "q": "Which of these mainly adds **acid** to a dish?",
    "options": [
     {
      "t": "Sesame oil",
@@ -3824,7 +3824,7 @@ ICA.addUnit({
    "id": "h1u4-q12",
    "lesson": "h1u4-l2",
    "level": 3,
-   "q": "At dinner, a guest’s mouth is burning from chili. Water hasn’t helped. What does the Penn State study support?",
+   "q": "At dinner, a guest’s mouth is burning from chili. Water hasn’t helped. Researchers at Penn State tested drinks for this. What does their study support?",
    "options": [
     {
      "t": "A glass of milk or soy milk",
@@ -4299,7 +4299,7 @@ ICA.addUnit({
    "id": "h1u4-q31",
    "lesson": "h1u4-l6",
    "level": 1,
-   "q": "What’s the **first** step in a leftover plan?",
+   "q": "You have some leftovers and want to plan your next dinners. What’s the **first** step?",
    "options": [
     {
      "t": "Check how long each food still has",
@@ -4349,7 +4349,7 @@ ICA.addUnit({
    "id": "h1u4-q33",
    "lesson": "h1u4-l6",
    "level": 2,
-   "q": "You have dry flatbread, ripe tomatoes, a cucumber and a lemon. Which plan gives the bread its best new job?",
+   "q": "You have dry flatbread, ripe tomatoes, a cucumber and a lemon. What’s the best way to use the old bread?",
    "options": [
     {
      "t": "Soak it in water, and serve it plain",

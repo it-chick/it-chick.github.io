@@ -341,7 +341,7 @@ ICA.addUnit({
       {t:"Any state that feels very afraid", why:"Schweller wanted to show that states often bandwagon because they hope to gain something, not because they’re afraid."},
       {t:"Only great powers far from the region", why:"Schweller looks at the goals of states, not at how far away or how big they are."}
     ]},
-    {id:"e4u2-l7-x3", after:2, type:"mcq", q:"Why can neoclassical realism explain one government’s slow response to a threat, when Waltz’s theory says it can’t?", options:[
+    {id:"e4u2-l7-x3", after:2, type:"mcq", q:"Neoclassical realism can explain why one government responds slowly to a threat. Waltz’s structural theory does not try to. What makes the difference?", options:[
       {t:"It adds factors inside the state, such as divided elites", ok:true, why:"Neoclassical realists keep Waltz’s system but add transmission belts at home. With these, they can explain particular foreign policies, such as underbalancing."},
       {t:"It drops anarchy and the international system altogether", why:"Neoclassical realism still sees the system as the main source of pressure. It adds politics at home without removing the system."},
       {t:"It says human nature alone decides foreign policy", why:"Classical realism is closer to that view. Neoclassical realism looks at institutions, elites and leaders’ images inside a state."},
@@ -796,7 +796,7 @@ ICA.addUnit({
    try:[
     {id:"e4u2-l3-x3", after:0, type:"order", q:"Put Finnemore and Sikkink’s norm life cycle in order, with the mechanism at each step.", items:[
       {t:"Norm entrepreneurs persuade others that a new standard is right", why:"A new norm first has to emerge, and this happens when norm entrepreneurs persuade others."},
-      {t:"A critical mass of states adopts the norm (they suggested rarely before about a third)", why:"This is the tipping point. Before it the norm is emerging, and after it the cascade begins."},
+      {t:"A critical mass of states adopts the norm (rarely before about a third of states have done so)", why:"This is the tipping point. Before it the norm is emerging, and after it the cascade begins."},
       {t:"Other states follow for legitimacy, to fit in and to be respected", why:"In the cascade, states adopt the norm through socialization."},
       {t:"The norm becomes taken for granted through law, professions and habit", why:"Internalization is the last stage. By then, states can hardly imagine breaking the norm."}
     ]},
@@ -1949,9 +1949,9 @@ ICA.addUnit({
      {t:"Oceans make expansion easy", why:"Mearsheimer argued the opposite, because he says that water stops land armies."},
      {t:"Great powers never overexpand", why:"Snyder starts his book from the fact that they often do overexpand."}
    ]},
-   {id:"e4u2-q52", lesson:"e4u2-l6", level:3, q:"After the 1998 nuclear tests in South Asia, scholars returned to the Sagan–Waltz debate. What did each side argue?", options:[
+   {id:"e4u2-q52", lesson:"e4u2-l6", level:3, q:"After the 1998 nuclear tests in South Asia, scholars returned to Sagan and Waltz’s debate on the spread of nuclear weapons. What did each side argue?", options:[
      {t:"Waltz: they make rivals careful. Sagan: they add risks of accidents", ok:true, why:"Waltz and Sagan set out this debate in *The Spread of Nuclear Weapons: A Debate* (1995)."},
-     {t:"Waltz: nuclear weapons cause more wars. Sagan: they guarantee peace", why:"You have their positions the wrong way round."},
+     {t:"Waltz: nuclear weapons cause more wars. Sagan: they guarantee peace", why:"You have their positions the wrong way around."},
      {t:"Both argued that nuclear weapons have no effect on rivals", why:"Both thought that nuclear weapons matter a great deal. They disagreed about whether the weapons make rivals safer."},
      {t:"Both argued that the tests were an example of buck-passing", why:"Buck-passing means letting another state carry the cost of balancing. Neither scholar described the tests in that way."}
    ]},
@@ -2289,7 +2289,7 @@ ICA.addUnit({
      {t:"It was founded to balance Japan", why:"Jones and Smith don’t argue this. Their article is about what ASEAN’s many meetings achieve."}
    ]},
    /* ---- l12 ---- */
-   {id:"e4u2-q42", lesson:"e4u2-l12", level:3, q:"Analyzing the 1997–98 crisis, Dmitri argues: “The IMF’s spending cuts made workers pay for the crisis, while foreign lenders got their money back.” Which reading is this?", options:[
+   {id:"e4u2-q42", lesson:"e4u2-l12", level:3, q:"Analyzing the 1997–98 Asian financial crisis, Dmitri argues: “The IMF’s spending cuts made workers pay for the crisis, while foreign lenders got their money back.” Which reading is this?", options:[
      {t:"A critical or Marxist reading about who paid and who gained", ok:true, why:"Dmitri asks which class paid and whose interests the rules protected. Critical and Marxist scholars ask the same questions."},
      {t:"A constructivist reading about the labels and identities in the crisis", why:"Dmitri talks about who paid and who gained, not about meanings or identity."},
      {t:"An English School reading about diplomacy", why:"Dmitri doesn’t mention diplomacy or the other shared institutions of a society of states."},
@@ -2307,15 +2307,15 @@ ICA.addUnit({
      {t:"A framework should never mention more than one theory", why:"Rival theories make a test fair. The problem is that Oluwaseun describes these theories but doesn’t use them."},
      {t:"Expectations would bias the research, so leaving them out is good practice", why:"The test is fair only if you state your expectations and say what would count against them."}
    ]},
-   {id:"e4u2-q70", lesson:"e4u2-l12", level:2, q:"In the lesson’s comparison of lenses on the 1997–98 crisis, what is the main thing the realist lens misses?", options:[
+   {id:"e4u2-q70", lesson:"e4u2-l12", level:2, q:"Think of the Asian financial crisis of 1997–98. What does a realist explanation of it struggle most to explain?", options:[
      {t:"Why the region then built new cooperation", ok:true, why:"Realism explains the power behind the IMF and the blocked Asian Monetary Fund. It struggles to explain the new regional cooperation that followed."},
      {t:"US influence through the IMF", why:"Realism is best at seeing influence like this, so it doesn’t miss it."},
      {t:"Japan’s proposal being blocked", why:"Realism doesn’t miss this, because it reads the blocked Asian Monetary Fund as power politics."},
      {t:"The role of power among states in the crisis", why:"Realism focuses on power among states, so it wouldn’t miss this."}
    ]},
-   {id:"e4u2-q71", lesson:"e4u2-l12", level:3, q:"Mearsheimer and Walt (2013) and David Lake (2011) gave opposite warnings about theory. Which pair is right?", options:[
+   {id:"e4u2-q71", lesson:"e4u2-l12", level:3, q:"Mearsheimer and Walt (2013) and David Lake (2011) gave opposite warnings about theory in IR. What did they warn about?", options:[
      {t:"Mearsheimer and Walt wanted more theory; Lake wanted less loyalty to “isms”", ok:true, why:"In “Leaving Theory Behind”, Mearsheimer and Walt asked for more theory. In “Why ‘isms’ Are Evil”, Lake asked for less loyalty to big families of theory."},
-     {t:"Mearsheimer and Walt called the “isms” evil; Lake wanted more grand theory", why:"You have the two warnings the wrong way round."},
+     {t:"Mearsheimer and Walt called the “isms” evil; Lake wanted more grand theory", why:"You have the two warnings the wrong way around."},
      {t:"Both argued that theory should be dropped from research", why:"None of them argued this. They disagreed about what kind of theory helps."},
      {t:"Both argued that every study must use all theories at once", why:"None of them said this. If a study used every theory at once, nobody could test its framework."}
    ]},

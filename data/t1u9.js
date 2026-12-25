@@ -397,7 +397,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       ],
       try:[
         {id:"t1u9-l2-x9", after:1, type:"number",
-          q:"In the garden sheet, B2 = 12, B3 = 30 and B4 = 18, and B5 holds `=B2+B3+B4`. Sione changes B4 to 25. What does B5 show now?",
+          q:"In a garden sheet, B2 = 12, B3 = 30 and B4 = 18, and B5 holds `=B2+B3+B4`. Sione changes B4 to 25. What does B5 show now?",
           answer:67,
           tol:0,
           unit:"",
@@ -607,7 +607,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       ],
       try:[
         {id:"t1u9-l2-x3", after:2, type:"number",
-          q:"In Mei’s bakery sheet, B3 holds the price `2.00` and D2 holds the rise `15%`. D3 is empty. C2 contains `=B2*(1+D2)` **without** dollar signs, and she fills it down to C3. What does C3 show?",
+          q:"In Mei’s bakery sheet, B3 holds the price `2.00` and D2 holds the price rise, `15%`. D3 is empty. C2 contains `=B2*(1+D2)` **without** dollar signs, and she fills it down to C3. What does C3 show?",
           answer:2,
           tol:0.001,
           unit:"",
@@ -879,7 +879,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           ]
         },
         {id:"t1u9-l3-x2", after:1, type:"number",
-          q:"Same hours: 7, (blank), 2, “sick”, 5, 6 and 3 in B2:B8. What does `=AVERAGE(B2:B8)` return?",
+          q:"The cells B2:B8 hold these hours: 7, (blank), 2, “sick”, 5, 6 and 3. What does `=AVERAGE(B2:B8)` return?",
           answer:4.6,
           tol:0.001,
           unit:"hours",
@@ -1775,14 +1775,14 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           ]
         },
         {id:"t1u9-l10-x3", after:4, type:"mcq",
-          q:"Using the reunion table (Category in B2:B6, Amount in C2:C6), which formula counts the Food rows with an amount over 100?",
+          q:"A sheet for a family reunion has the category in B2:B6 and the amount in C2:C6. Which formula counts the Food rows with an amount over 100?",
           options:[
             {t:'`=COUNTIFS(B2:B6, "Food", C2:C6, ">100")`', ok:true,
-              why:"This formula has two pairs of a range and a criterion. COUNTIFS counts a row only if both criteria are true, and that’s the case for 1 row here."
+              why:"This formula has two pairs of a range and a criterion. COUNTIFS counts a row only if both criteria are true for it."
             },
             {t:'`=COUNTIF(B2:B6, "Food", C2:C6, ">100")`', why:"COUNTIF takes only one range and one criterion. If you have two conditions, use COUNTIFS."},
             {t:"`=COUNTIFS(B2:B6, Food, C2:C6, >100)`", why:"Both criteria need quotes: `\"Food\"` and `\">100\"`."},
-            {t:'`=SUMIFS(C2:C6, B2:B6, "Food", C2:C6, ">100")`', why:"SUMIFS adds up the amounts and gives 120. The question asks how many rows there are."}
+            {t:'`=SUMIFS(C2:C6, B2:B6, "Food", C2:C6, ">100")`', why:"SUMIFS adds up the amounts in the matching rows. The question asks how many rows there are."}
           ]
         }
       ],
@@ -4520,7 +4520,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       q:"Mei’s VLOOKUP, =VLOOKUP(F2, A2:C50, 3), sometimes returns a price for the wrong product, with no error. Why?",
       options:[
         {t:"Without FALSE, it does an approximate match", ok:true,
-          why:"An approximate match needs a sorted first column, and in all four apps VLOOKUP does an approximate match by default. Add FALSE to get an exact match, or use XLOOKUP, which is exact by default."
+          why:"An approximate match needs a sorted first column, and VLOOKUP does an approximate match by default in the common spreadsheet apps. Add FALSE to get an exact match, or use XLOOKUP, which is exact by default."
         },
         {t:"VLOOKUP can only search 10 rows", why:"VLOOKUP can search thousands of rows. The problem is the missing last argument."},
         {t:"Column 3 should be column 2",
@@ -4664,7 +4664,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
     },
     {id:"t1u9-q38", lesson:"t1u9-l5", level:1, q:"Where should the value axis of a bar chart start?",
       options:[
-        {t:"At zero", ok:true, why:"We compare bars by their length. The ONS guidance says that the axis of a bar chart should always start at zero."},
+        {t:"At zero", ok:true, why:"We compare bars by their length. Guidance from the ONS, the UK’s statistics office, says that the axis of a bar chart should always start at zero."},
         {t:"Just below the smallest value", why:"If the axis starts there, small differences look huge."},
         {t:"Wherever makes the chart look most dramatic", why:"A dramatic chart that isn’t accurate misleads its readers."},
         {t:"At the average value", why:"The bars would then grow from the average, and readers don’t expect that."}
@@ -4851,7 +4851,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       ]
     },
     {id:"t1u9-q57", lesson:"t1u9-l3", level:3,
-      q:"A club records fees in B2:B30. Members who haven’t paid have a blank cell. Lin wants to know **how many** members have paid. Which formula should she use?",
+      q:"A club sheet has members’ names in A2:A30 and the fees they paid in B2:B30. Unpaid fees are left blank. Lin wants to know **how many** members have paid. Which formula should she use?",
       options:[
         {t:"`=COUNT(B2:B30)`", ok:true, why:"COUNT counts the cells that hold numbers, and those belong to the members who have paid. It skips the blanks."},
         {t:"`=SUM(B2:B30)`", why:"SUM adds up the money, but Lin wants to know how many people have paid."},
@@ -4926,7 +4926,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       q:"Ana types `=IF(B2>=50,“Pass”,“Retake”)` on her phone, and the app refuses it. The test and the words are right. What is the most likely cause?",
       options:[
         {t:"Her keyboard typed curly quotes; formulas need straight quotes", ok:true,
-          why:"Many phone keyboards change \" into “ ”. Ana can retype the quotes or use a key for straight quotes, such as the one in the Formula Lab."
+          why:"Many phone keyboards change \" into “ ”. Ana can retype the formula with straight quotes, using a key that types them."
         },
         {t:"IF doesn’t work on phones", why:"IF works the same way in phone apps. The problem is the quote marks."},
         {t:"The words Pass and Retake are too long", why:"A text result can be long. The app can’t read the curly quotes."},
@@ -5043,7 +5043,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
     {id:"t1u9-q77", lesson:"t1u9-l12", level:3,
       q:"Codes pasted from an email make every lookup show `#N/A`, though the codes look right. Which change is most likely to help?",
       options:[
-        {t:"Look up `TRIM(` of the code `)`, or clean the codes with TRIM first", ok:true,
+        {t:"Look up the code inside `TRIM()`, or clean the codes with TRIM first", ok:true,
           why:"Pasted text often has spaces at the start or end. TRIM removes them, and then the codes match."
         },
         {t:"Use IFERROR to show 0 instead", why:"IFERROR would hide the message, but the lookups would still find nothing."},

@@ -102,7 +102,7 @@ ICA.addUnit({
     ]},
     {id:"t3u10-l1-x1", after:1, type:"sort", q:"Under the Open Definition, is each practice dataset **open** or **not open**?", buckets:["Open","Not open"], items:[
       {t:"Air quality readings as a CSV file, under CC BY 4.0, free to download", b:0, why:"This dataset has an open license, you can get all of it, and CSV is an open format that machines can read. CC BY’s only condition is credit, and that’s allowed."},
-      {t:"School locations as a CSV file; the publisher gives up all rights, with no conditions at all", b:0, why:"Having no conditions at all is even more open than CC BY. With a CSV file and a free download, the dataset passes all four tests."},
+      {t:"School locations as a CSV file; the publisher gives up all rights, with no conditions at all", b:0, why:"Having no conditions at all is even more open than CC BY. With a CSV file and a free download, the dataset passes every test for open data."},
       {t:"Crop yields as a free CSV file, “for non-commercial use only”", b:1, why:"The file is free and easy to use, but the non-commercial condition limits what you may use it for. Open data must allow any purpose."},
       {t:"Election results under CC BY 4.0, but only as photos of printed tables", b:1, why:"The license is open, but a computer can’t read the numbers in a photo of a table as data, so the dataset fails a technical test."},
       {t:"Public statistics as a CSV file; the license allows any use, including selling, if you include a credit line", b:0, why:"An open license may ask for credit as long as it allows any use, and this one does. CSV passes the technical tests too."},
@@ -946,7 +946,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u10-l9-x1", after:1, type:"number", q:"A table has eight people. For each person, a COUNTIFS check by age band and district gives: 2, 4, 4, 1, 2, 4, 1 and 4. How many people are unique in the file?", answer:2, tol:0, unit:"people", why:"A person is unique when their count is 1. Two people have a count of **1**, so **2** people stand out.", wrongs:[
+    {id:"t3u10-l9-x1", after:1, type:"number", q:"A table lists eight people. A spreadsheet counts, for each one, how many rows share their age band and district: 2, 4, 4, 1, 2, 4, 1 and 4. How many people are unique in the file?", answer:2, tol:0, unit:"people", why:"A person is unique when their count is 1. Two people have a count of **1**, so **2** people stand out.", wrongs:[
       {v:6, tol:0, why:"You counted the 6 people who are **not** unique. Count only the people whose count is 1."},
       {v:1, tol:0, why:"There are two 1s in the list, one for each unique person."}
     ], hint2:"Count how many times the number 1 appears in the list."},
@@ -1158,13 +1158,13 @@ ICA.addUnit({
       {v:84, tol:0.05, why:"84 is the plain average of 98 and 70. The groups have different sizes, so weight each one by its number of photos."},
       {v:70, tol:0.05, why:"70% is group B’s accuracy. The question asks for all 1,000 photos together."}
     ], hint2:"Work out the number correct in each group, add them, then divide by 1,000."},
-    {id:"t3u10-l5-x5", after:1, type:"mcq", q:"A company reports that its face analysis system is “97% accurate”. What does *Gender Shades* suggest asking?", options:[
+    {id:"t3u10-l5-x5", after:1, type:"mcq", q:"A company reports that its face analysis system is “97% accurate”. What does the study *Gender Shades* suggest asking?", options:[
       {t:"How accurate is it for each group, especially combinations such as darker-skinned women?", ok:true, why:"An overall average can hide very large differences between groups. The study found such differences."},
       {t:"Nothing: 97% is high enough for any use.", why:"An average doesn’t tell you who the other 3% are, and most of the errors may fall on one group."},
       {t:"Whether the system was built by a large company.", why:"The study tested systems from major companies, and they had these gaps too."},
       {t:"Whether it uses the newest kind of model.", why:"Newer models can still be biased. To find out, you have to test the system for each group."}
     ]},
-    {id:"t3u10-l5-x2", after:4, type:"mcq", q:"In the Obermeyer et al. (2019) study, race was not an input to the algorithm. How did racial bias still arise?", options:[
+    {id:"t3u10-l5-x2", after:4, type:"mcq", q:"Obermeyer et al. (2019) found racial bias in an algorithm that chose patients for extra health care, although race was not an input. How did the bias arise?", options:[
       {t:"The algorithm predicted health spending as a proxy for need, and less had been spent on equally sick Black patients.", ok:true, why:"Black patients had less access to care, so less was spent on them. Because the algorithm used spending as a proxy for need, this inequality ended up in the scores."},
       {t:"The training data contained no Black patients, so the model knew nothing about them.", why:"The data did include Black patients. The bias came from what the algorithm measured."},
       {t:"Hospital staff entered the spending data for Black patients incorrectly.", why:"Nothing suggests that staff made mistakes, and the spending data were accurate. The bias came from the choice of what to predict."},
@@ -1771,7 +1771,7 @@ ICA.addUnit({
      {t:"Maximize sample size", why:"Sample size isn’t one of the seven principles."},
      {t:"Remove all emotion from data", why:"The book says the opposite: elevate emotion and embodiment."},
      {t:"Trust official statistics", why:"The book encourages you to examine power, and that includes official sources."}]},
-   {id:"t3u10-q38", lesson:"t3u10-l10", level:2, q:"In the Obermeyer et al. (2019) health algorithm, which change would most directly reduce the bias?", options:[
+   {id:"t3u10-q38", lesson:"t3u10-l10", level:2, q:"Obermeyer et al. (2019) found racial bias in an algorithm that chose patients for extra health care. Which change would most directly reduce the bias?", options:[
      {t:"Predicting a direct measure of health, instead of past spending", ok:true, why:"Spending was a proxy that depended on unequal access to care. If the algorithm predicts health itself, bias can’t get in that way."},
      {t:"Removing race from the inputs", why:"Race wasn’t one of the inputs. The bias came in through spending, which was used as a proxy."},
      {t:"Adding many more patients, with the same kind of spending data, to the training set", why:"If you add more data with the same proxy, you get the same bias again."},
@@ -1798,7 +1798,7 @@ ICA.addUnit({
      {t:"Use a non-commercial license instead", why:"A license controls how people may reuse the recordings. It doesn’t give the community a say."}]},
    {id:"t3u10-q43", lesson:"t3u10-l10", level:3, q:"An insurance model doesn’t use ethnicity, but it uses the neighborhood people live in. In that city, neighborhood closely tracks ethnicity. What is the risk?", options:[
      {t:"Neighborhood can act as a proxy and bring in ethnic bias", ok:true, why:"The model doesn’t need ethnicity as an input for this to happen. When a proxy is linked to membership of a group, it can carry bias into the model."},
-     {t:"None: a model that doesn’t use ethnicity can’t be biased by ethnicity", why:"The Obermeyer study shows that bias can get in through proxies."},
+     {t:"None: a model that doesn’t use ethnicity can’t be biased by ethnicity", why:"A 2019 study of a health-care algorithm showed that bias can get in through proxies."},
      {t:"Neighborhood data make the model run slowly", why:"The speed of the model isn’t an ethical concern."},
      {t:"Neighborhood data are always illegal to use", why:"Laws vary from place to place. The risk here is that a proxy leads to unfair results."}]},
    {id:"t3u10-q44", lesson:"t3u10-l5", level:2, q:"*Data Feminism* describes María Salguero mapping femicides in Mexico from news reports. What does this example show?", options:[
@@ -1823,7 +1823,7 @@ ICA.addUnit({
      {t:"It was produced by a machine, such as a sensor or a weather station", why:"It doesn’t matter who or what produced the data. A program must be able to read each value."},
      {t:"It is protected by a password", why:"A password controls who gets access. It doesn’t make the data easier or harder for a program to read."}]},
    {id:"t3u10-q48", lesson:"t3u10-l1", level:3, q:"Fatima’s charity wants anyone, including businesses, to reuse its volunteer-hours data with credit. Which way of publishing fits?", options:[
-     {t:"A CSV file under CC BY 4.0, free to download", ok:true, why:"This version passes all four tests. The license asks only for credit, people get the whole dataset, and CSV is an open format that machines can read."},
+     {t:"A CSV file under CC BY 4.0, free to download", ok:true, why:"This version passes every test for open data. The license asks only for credit, people get the whole dataset, and CSV is an open format that machines can read."},
      {t:"A PDF file under CC BY 4.0", why:"The license is right, but a PDF table isn’t easily machine readable."},
      {t:"A CSV file “free for other charities”", why:"These terms leave out businesses and everyone else who isn’t a charity, so the data aren’t open."},
      {t:"A CSV file under CC BY-NC 4.0", why:"NC forbids business use, but Fatima’s charity wants to allow it."}]},

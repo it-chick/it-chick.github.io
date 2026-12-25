@@ -651,7 +651,7 @@ ICA.addUnit({
      "id": "s1u1-l1-x4",
      "after": 2,
      "type": "order",
-     "q": "Put the story of a new skill in a sensible order.",
+     "q": "Someone learns a new skill. Put the story in a sensible order.",
      "items": [
       {
        "t": "She can’t fold a paper crane.",
@@ -1042,11 +1042,11 @@ ICA.addUnit({
      "id": "s1u1-l2-x1",
      "after": 2,
      "type": "number",
-     "q": "You need to remember this for a moment: **2 4 6 8 10 12**. Someone who knows even numbers sees one rule. How many *chunks* does the line need on that person’s desk?",
+     "q": "You need to remember this for a moment: **2 4 6 8 10 12**. Someone who knows even numbers sees one rule. How many *chunks* does the line take up in that person’s working memory?",
      "answer": 1,
      "tol": 0,
      "unit": "chunk",
-     "why": "“Even numbers from two to twelve” is a single idea, so it takes up only one place on the desk.",
+     "why": "“Even numbers from two to twelve” is a single idea, so it takes up only one place in working memory.",
      "wrongs": [
       {
        "v": 6,
@@ -1058,7 +1058,7 @@ ICA.addUnit({
       },
       {
        "v": 4,
-       "why": "About four chunks fit on the desk, but this line doesn’t need that many."
+       "why": "About four chunks fit in working memory, but this line doesn’t need that many."
       }
      ]
     },
@@ -1094,7 +1094,7 @@ ICA.addUnit({
      "id": "s1u1-l2-x3",
      "after": 3,
      "type": "sort",
-     "q": "Someone is learning a new computer program at work. Does each change **make room** on the desk, or **fill it up**?",
+     "q": "Someone is learning a new computer program at work. Does each change leave **more room** in their working memory, or **fill it up**?",
      "buckets": [
       "Makes room",
       "Fills it up"
@@ -1186,8 +1186,8 @@ ICA.addUnit({
      "id": "s1u1-l2-x6",
      "after": 4,
      "type": "spot",
-     "q": "A coworker explains how she studies. Tap the parts that probably **crowd her desk**.",
-     "ask": "crowds the desk",
+     "q": "A coworker explains how she studies. Tap the parts that probably **overload her working memory**.",
+     "ask": "overloads working memory",
      "parts": [
       {
        "t": "I read the new chapter while I answer messages from my team.",
@@ -1517,7 +1517,7 @@ ICA.addUnit({
      "id": "s1u1-l3-x2",
      "after": 2,
      "type": "sort",
-     "q": "Which step went wrong: **making**, **keeping** or **finding**?",
+     "q": "Which step of memory went wrong: **making**, **keeping** or **finding**?",
      "buckets": [
       "Make",
       "Keep",
@@ -1555,7 +1555,7 @@ ICA.addUnit({
      "id": "s1u1-l3-x3",
      "after": 3,
      "type": "mcq",
-     "q": "What did the 2015 repeat of the forgetting experiment show?",
+     "q": "In 2015, researchers repeated Ebbinghaus’s famous forgetting experiment. What did it show?",
      "options": [
       {
        "t": "Everybody forgets the same percent of everything within one day",
@@ -1636,7 +1636,7 @@ ICA.addUnit({
      "id": "s1u1-l3-x6",
      "after": 5,
      "type": "spot",
-     "q": "A website gives advice about memory. Tap the sentences that this lesson would **question**.",
+     "q": "A website gives advice about memory. Tap the sentences that you should **question**.",
      "ask": "should be questioned",
      "parts": [
       {
@@ -2043,7 +2043,7 @@ ICA.addUnit({
      "id": "s1u1-l4-x3",
      "after": 2,
      "type": "mcq",
-     "q": "In the physics study, students in the active class felt that they’d learned **less**. What was probably behind that feeling?",
+     "q": "In a physics study, students in an active class did better on a test than students at a lecture, but felt that they’d learned **less**. Why, most likely?",
      "options": [
       {
        "t": "Their class really taught them less than the lecture did",
@@ -2056,11 +2056,11 @@ ICA.addUnit({
       },
       {
        "t": "They didn’t like physics, and the other students did",
-       "why": "The lesson doesn’t say that they didn’t like physics."
+       "why": "Nothing suggests that they liked physics less than the other students did."
       },
       {
        "t": "They had been told by the researchers what they were expected to answer on the test",
-       "why": "The lesson doesn’t say that the researchers told them anything like this."
+       "why": "Nothing suggests that the researchers told them anything like this."
       }
      ]
     },
@@ -2131,7 +2131,7 @@ ICA.addUnit({
      "id": "s1u1-l4-x6",
      "after": 4,
      "type": "match",
-     "q": "Match each goal with a cold check that really fits it.",
+     "q": "How can you check later, without help, that you’ve really learned something? Match each goal with a check that fits it.",
      "pairs": [
       [
        "Learn to fold a fitted sheet",
@@ -2139,7 +2139,7 @@ ICA.addUnit({
        "Folding is a skill, so you have to do it with your own hands."
       ],
       [
-       "Know why the boat floats",
+       "Know why a boat floats",
        "Explain it to someone in your own words",
        "You want to understand something, so you should be able to give the reasons."
       ],
@@ -2428,7 +2428,7 @@ ICA.addUnit({
      "id": "s1u1-l5-x2",
      "after": 1,
      "type": "sort",
-     "q": "Which statements are **supported**, and which are **not supported**?",
+     "q": "Which statements about learning does research support, and which not?",
      "buckets": [
       "Supported",
       "Not supported"
@@ -2493,7 +2493,7 @@ ICA.addUnit({
      "id": "s1u1-l5-x4",
      "after": 2,
      "type": "mcq",
-     "q": "What did the scans of 1,011 people show?",
+     "q": "What did brain scans of 1,011 people show about the left and right sides of the brain?",
      "options": [
       {
        "t": "Each person mainly uses the left or the right side of the brain",
@@ -2518,7 +2518,7 @@ ICA.addUnit({
      "id": "s1u1-l5-x5",
      "after": 3,
      "type": "spot",
-     "q": "Someone writes about the quilting and photography study. Tap the parts that **say too much**.",
+     "q": "Someone writes about a study of quilting, photography and memory. Tap the parts that **say too much**.",
      "ask": "says too much",
      "parts": [
       {
@@ -2956,7 +2956,7 @@ ICA.addUnit({
      "id": "s1u1-l6-x3",
      "after": 4,
      "type": "mcq",
-     "q": "Which sentence is the best **one change** for tomorrow?",
+     "q": "You want to change one thing about how you learn. Which plan is best?",
      "options": [
       {
        "t": "“From now on, I’ll study properly.”",
@@ -2973,7 +2973,7 @@ ICA.addUnit({
       },
       {
        "t": "“I’ll read the whole booklet again every single evening after dinner.”",
-       "why": "This is a big plan, and reading is only *in*."
+       "why": "This is a big plan, and reading only takes something *in*."
       }
      ]
     },
@@ -3009,17 +3009,17 @@ ICA.addUnit({
      "id": "s1u1-l6-x5",
      "after": 4,
      "type": "match",
-     "q": "Match what the page shows with a small change that fits.",
+     "q": "Somebody has noted how they study. Match each problem with a small change that fits.",
      "pairs": [
       [
        "Only reading, no trying",
        "Close it and say three things",
-       "At the end, you bring something out yourself, so you add an O."
+       "At the end, you bring something out yourself, from memory."
       ],
       [
        "Forty new words in one evening",
        "Take three today",
-       "Three words fit on the small desk, but forty don’t."
+       "Three new words fit in working memory, but forty don’t."
       ],
       [
        "Everything on Sunday night",
@@ -3029,7 +3029,7 @@ ICA.addUnit({
       [
        "Always at midnight, half asleep",
        "Move ten minutes to a better hour",
-       "When you’re rested, more fits on the desk."
+       "When you’re rested, it’s easier to take in new things."
       ]
      ]
     },
@@ -3037,13 +3037,13 @@ ICA.addUnit({
      "id": "s1u1-l6-x6",
      "after": 5,
      "type": "spot",
-     "q": "Here’s somebody’s page. Tap the parts that could be **smaller or clearer**.",
+     "q": "Here are somebody’s notes about their learning. Tap the parts that could be **smaller or clearer**.",
      "ask": "could be smaller or clearer",
      "parts": [
       {
        "t": "I read and mark, and I never check.",
        "flag": false,
-       "why": "This person has noticed a clear problem, so nothing has to change here."
+       "why": "This sentence already names a problem clearly, so it doesn’t need to be smaller or clearer."
       },
       " ",
       {
@@ -3132,7 +3132,7 @@ ICA.addUnit({
    "id": "s1u1-q01",
    "lesson": "s1u1-l1",
    "level": 1,
-   "q": "Which sentence describes learning, as this unit uses the word?",
+   "q": "Which sentence describes learning best?",
    "options": [
     {
      "t": "Spending many hours with a good book",
@@ -3157,12 +3157,12 @@ ICA.addUnit({
    "id": "s1u1-q02",
    "lesson": "s1u1-l1",
    "level": 1,
-   "q": "What does the word *performance* mean in this lesson?",
+   "q": "When we talk about learning, what does the word *performance* mean?",
    "options": [
     {
      "t": "What you can do right now, during or just after practice",
      "ok": true,
-     "why": "In this lesson, *performance* means how well you do at that moment."
+     "why": "In learning, *performance* means how well you do at that moment."
     },
     {
      "t": "What you can still do a month after you stopped practicing",
@@ -3170,7 +3170,7 @@ ICA.addUnit({
     },
     {
      "t": "A show with music, lights and an audience",
-     "why": "That’s what *performance* means in everyday English, but the lesson uses it differently."
+     "why": "That’s another meaning of the word. Here, we’re talking about learning."
     },
     {
      "t": "The number of hours that you’ve practiced in total",
@@ -3291,7 +3291,7 @@ ICA.addUnit({
     {
      "t": "The small amount you can hold in mind and use right now",
      "ok": true,
-     "why": "In this lesson, working memory is the small desk."
+     "why": "Some people compare working memory to a small desk, where only a few things fit."
     },
     {
      "t": "The kind of memory that you use only while you’re at your job",
@@ -3307,7 +3307,7 @@ ICA.addUnit({
    "id": "s1u1-q08",
    "lesson": "s1u1-l2",
    "level": 1,
-   "q": "What is a chunk?",
+   "q": "In learning and memory, what is a chunk?",
    "options": [
     {
      "t": "A long piece of text that has to be read twice",
@@ -3336,7 +3336,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "7 2 9 4 0 6 1 8 3",
-     "why": "That’s nine separate digits. For most people, there isn’t enough room on the desk."
+     "why": "That’s nine separate digits. For most people, there isn’t enough room in working memory."
     },
     {
      "t": "729 406 183",
@@ -3386,7 +3386,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Tell her to concentrate, and leave everything as it is",
-     "why": "If everything else stays the same, there’s still no more room on her desk."
+     "why": "If everything else stays the same, there’s still no more room in her working memory."
     },
     {
      "t": "Move her to another job, because she can’t learn this one",
@@ -3399,7 +3399,7 @@ ICA.addUnit({
     },
     {
      "t": "Give her a second new task, so that she gets used to pressure",
-     "why": "A second task brings even more new pieces, and her desk is already full."
+     "why": "A second task brings even more new pieces, and her working memory is already full."
     }
    ]
   },
@@ -3432,7 +3432,7 @@ ICA.addUnit({
    "id": "s1u1-q13",
    "lesson": "s1u1-l3",
    "level": 1,
-   "q": "Which three steps does this lesson use for a memory?",
+   "q": "Which three steps does a memory go through?",
    "options": [
     {
      "t": "Read, repeat, relax",
@@ -3457,7 +3457,7 @@ ICA.addUnit({
    "id": "s1u1-q14",
    "lesson": "s1u1-l3",
    "level": 1,
-   "q": "What is a cue?",
+   "q": "In learning and memory, what is a cue?",
    "options": [
     {
      "t": "Anything that helps a memory come back",
@@ -3507,7 +3507,7 @@ ICA.addUnit({
    "id": "s1u1-q16",
    "lesson": "s1u1-l3",
    "level": 2,
-   "q": "What’s the most likely reason that people in the coin study drew the coin so poorly?",
+   "q": "In a study, people tried to draw a common coin from memory, and they did it poorly. What’s the most likely reason?",
    "options": [
     {
      "t": "They had never seen one before",
@@ -3595,7 +3595,7 @@ ICA.addUnit({
     },
     {
      "t": "That you speak a language perfectly well",
-     "why": "The word can mean this too, but not in this lesson."
+     "why": "The word can mean this too, but here it’s about the feeling of knowing."
     },
     {
      "t": "That you’ve studied for enough hours this week",
@@ -3770,11 +3770,11 @@ ICA.addUnit({
     },
     {
      "t": "Men and women have different halves",
-     "why": "The lesson says nothing about different halves for men and women."
+     "why": "This has nothing to do with the story about left-brained and right-brained people."
     },
     {
      "t": "The left half stops growing at twenty",
-     "why": "The lesson doesn’t say that one half stops growing."
+     "why": "This isn’t part of the left-brain and right-brain story."
     }
    ]
   },
@@ -3882,7 +3882,7 @@ ICA.addUnit({
    "id": "s1u1-q31",
    "lesson": "s1u1-l6",
    "level": 1,
-   "q": "In this lesson, what does the letter **O** stand for?",
+   "q": "When you note how you study, you can mark an action with **I** for *in*, or with **O**. What does the **O** stand for?",
    "options": [
     {
      "t": "Something that you open, like a new book",
@@ -3932,7 +3932,7 @@ ICA.addUnit({
    "id": "s1u1-q33",
    "lesson": "s1u1-l6",
    "level": 2,
-   "q": "Which action is an **O**?",
+   "q": "Which action brings something **out** of your memory?",
    "options": [
     {
      "t": "Watching a cook make dumplings",
@@ -3940,7 +3940,7 @@ ICA.addUnit({
     },
     {
      "t": "Reading the dumpling recipe twice",
-     "why": "Reading is *in*, and you do it twice here."
+     "why": "Reading only takes something in, and you do it twice here."
     },
     {
      "t": "Copying the recipe neatly into a notebook",
@@ -3982,7 +3982,7 @@ ICA.addUnit({
    "id": "s1u1-q35",
    "lesson": "s1u1-l6",
    "level": 3,
-   "q": "After two weeks, a father has two dots on his page. What would this lesson suggest?",
+   "q": "A father plans to practice something small every day, with a dot for each day that he does it. After two weeks, he has two dots. What’s the best step?",
    "options": [
     {
      "t": "Make the change smaller, or tie it to another moment",
@@ -4007,15 +4007,15 @@ ICA.addUnit({
    "id": "s1u1-q36",
    "lesson": "s1u1-l6",
    "level": 3,
-   "q": "Someone’s table shows: guitar, *tried, tried, asked, played for a friend*. History: *read, read, read*. What’s the wisest first change?",
+   "q": "Someone notes how they study. Guitar: *tried, tried, asked, played for a friend*. History: *read, read, read*. What’s the wisest first change?",
    "options": [
     {
      "t": "Stop the guitar, to have more time for reading",
-     "why": "The guitar is going well. And if this person reads more, they only add more *in*."
+     "why": "The guitar is going well. And if this person reads more, they only take more in, without bringing anything out."
     },
     {
      "t": "Read the history book more slowly, with four colors",
-     "why": "Reading slowly with four colors is still *in*."
+     "why": "Reading slowly with four colors still only takes something in."
     },
     {
      "t": "Tell a friend one story from each history chapter",
@@ -4024,7 +4024,7 @@ ICA.addUnit({
     },
     {
      "t": "Find out which half of the brain likes history",
-     "why": "The lesson on myths explains why nobody learns with only one half of the brain."
+     "why": "Nobody learns with only one half of the brain, so this won’t help with history."
     }
    ]
   }

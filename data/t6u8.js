@@ -152,7 +152,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["it-system-map","it-system-owner","it-recovery-order"]}]}
    ],
    try:[
-    {id:"t6u8-l1-x1", after:0, type:"order", q:"Put the chain of the 2021 attack in order, from where it began to the customer in the store.", items:[
+    {id:"t6u8-l1-x1", after:0, type:"order", q:"In 2021, Coop food stores in Sweden had to close after an attack that began far away from them. Put the chain in order, from the start to the end.", items:[
       {t:"Attackers use a weak place in a tool made by Kaseya", why:"The attack started with this tool, far away from any food store."},
       {t:"Ransomware travels through the payment supplier that uses the tool", why:"The supplier, Visma EssCom, used the tool to look after computers from a distance."},
       {t:"Cash registers in Coop’s stores lock", why:"Coop’s stores depended on that supplier’s systems, so their cash registers stopped working."},
@@ -162,11 +162,11 @@ ICA.addUnit({
       {t:"“Tell me about the last time something didn’t work. What did you do?”", ok:true, why:"When people describe a real event, you hear about the system, the effect, the way around it and the person they called."},
       {t:"“Do you think the systems here are good enough?”", why:"You’d get an opinion. A yes or a no gives you nothing to put on the map."},
       {t:"“Is your password strong, and do you share it with anyone?”", why:"The question sounds like a test, so people may protect themselves and not tell you how things work."}]},
-    {id:"t6u8-l1-x3", after:4, type:"number", q:"In the practice case, the small shop’s copy of the member list has 612 rows. The other list has 634. Each member has paid $25 for a share. How many dollars of members’ shares are missing from the small shop’s copy?", answer:550, tol:0, unit:"dollars", why:"The small shop’s copy is missing 634 − 612 = 22 members, and 22 × 25 = **$550**. The money isn’t lost, but one of the two lists gives a wrong picture.", wrongs:[{v:22, tol:0, why:"You found the number of missing members. Now multiply it by the price of a share."},{v:15850, tol:0, why:"You multiplied 634 × 25, which gives the shares of all the members. You need only the missing ones."}], hint2:"Find the missing members first, then multiply by 25."},
-    {id:"t6u8-l1-x4", after:5, type:"match", q:"Match each line of a system map with the answer that belongs there.", pairs:[
+    {id:"t6u8-l1-x3", after:4, type:"number", q:"A food co-op’s small shop has a member list with 612 rows. Another list has 634. Each member paid $25 for a share. How many dollars of shares are missing from the small shop’s list?", answer:550, tol:0, unit:"dollars", why:"The small shop’s copy is missing 634 − 612 = 22 members, and 22 × 25 = **$550**. The money isn’t lost, but one of the two lists gives a wrong picture.", wrongs:[{v:22, tol:0, why:"You found the number of missing members. Now multiply it by the price of a share."},{v:15850, tol:0, why:"You multiplied 634 × 25, which gives the shares of all the members. You need only the missing ones."}], hint2:"Find the missing members first, then multiply by 25."},
+    {id:"t6u8-l1-x4", after:5, type:"match", q:"Match each line of a system map for a shop’s cold-room sensor with its answer.", pairs:[
       ["Does","Tells the manager if the cold room is too warm","“Does” says what the system is for, in words that anyone understands."],
       ["Needs","The shop’s Wi-Fi and the internet","“Needs” lists the things the system can’t work without. If one of them stops, the system stops too."],
-      ["Looked after by","The shop manager","This line names one role inside the co-op that is responsible for the system."],
+      ["Looked after by","The shop manager","This line names one role inside the shop that is responsible for the system."],
       ["If it stops","Read the thermometer every two hours","This line tells people how to keep the food safe without the system."]]},
     {id:"t6u8-l1-x5", after:5, type:"sort", q:"The internet at one shop fails. What happens to each thing?", buckets:["Stops at once","Still works"], items:[
       {t:"Paying by card", b:0, why:"The card reader has to ask the bank, and it can’t do that without the internet."},
@@ -175,9 +175,9 @@ ICA.addUnit({
       {t:"Opening the member list on the old office computer", b:1, why:"The spreadsheet is stored on that computer, so it doesn’t need the internet."},
       {t:"Reading new emails from suppliers", b:0, why:"New messages come through the internet."},
       {t:"Reading the thermometer on the cold-room wall", b:1, why:"A person only has to walk over and look, so this is a good plan B."}]},
-    {id:"t6u8-l1-x6", after:8, type:"mcq", q:"On the 26th of the month, the treasurer’s laptop and the co-op’s website both stop. The shift leader has two hours. What comes first?", options:[
+    {id:"t6u8-l1-x6", after:8, type:"mcq", q:"On the 26th, a co-op’s website stops, and so does the treasurer’s laptop with the accounts. Wages are due on the 28th. The shift leader has two hours. What comes first?", options:[
       {t:"The website, because everybody in the city can see that it is down", why:"Everybody can see that the website is down, but a sign at the door can replace it for a few days."},
-      {t:"Both, with one hour for each, so that nobody feels forgotten", why:"Sharing the time equally treats the systems fairly, but not the 14 people who are paid on the 28th."},
+      {t:"Both, with one hour for each, so that nobody feels forgotten", why:"Sharing the time equally treats the systems fairly, but not the people who are paid on the 28th."},
       {t:"The website, because the accounts can stop for two days", why:"The accounts can stop for two days in a normal week, but two days from now is payday."},
       {t:"The laptop, because wages are due in two days", ok:true, why:"The right order depends on the date. A late wage hurts people more than a missing web page does."}]},
     {id:"t6u8-l1-x7", after:8, type:"explain", q:"The co-op’s general manager asks, “Why did you spend a whole day talking to people? I could have sent you a list of our computers.” What would you answer?", size:"3–4 sentences", model:"A list of computers shows what you own. It doesn’t show what you depend on. By talking to both shop managers, I learned that the cash registers work without the internet, and that one shop didn’t know. That one fact could save you an afternoon’s sales, and it costs a sheet of paper.", points:["Says the difference between devices and what the work depends on","Uses one finding from the notes","Is polite and has no jargon"]}
@@ -294,14 +294,14 @@ ICA.addUnit({
       {t:"An old server still runs, but nobody has used its files for three years", b:3, why:"The server costs power and care, and attackers could use it. Copy the files that must be kept, and then stop it."},
       {t:"The office door code hasn’t changed since the theater opened", b:1, why:"The lock works, but nobody ever changes the code, so many former staff still know it."}]},
     {id:"t6u8-l2-x3", after:4, type:"number", q:"Use the table with four weeks of bread sales. On average, how many loaves a day is the AI’s prediction wrong?", answer:21, tol:0, unit:"loaves", why:"The AI’s predictions are wrong by 22, 19, 25 and 18. Together that makes 84, and 84 ÷ 4 = **21**. The manager’s differences are 2, 1, 5 and 2, which is 2.5 on average.", wrongs:[{v:84, tol:0, why:"You added up all four weeks. Now divide the sum by 4."},{v:2.5, tol:0, why:"You found the average for the manager’s orders. Use the column with the AI’s prediction."},{v:39, tol:0, why:"You found the average number of loaves sold. Compare each week with 60."}], hint2:"Subtract the loaves sold from 60 for each week, then find the average of the four results."},
-    {id:"t6u8-l2-x4", after:7, type:"spot", q:"Another helper wrote this account plan for a pet store. Tap the parts that open a door too wide or leave it open.", ask:"opens a door too wide or leaves it open", parts:[
+    {id:"t6u8-l2-x4", after:7, type:"spot", q:"An IT helper wrote this account plan for a pet store. Tap the parts that open a door too wide or leave it open.", ask:"opens a door too wide or leaves it open", parts:[
       {t:"Each of the six workers gets an account with their own name", flag:false, why:"When each person has an account, you can see who did what. You can also close one account without touching the others."},
       ". ",{t:"All six are admins, so that nobody has to wait for help", flag:true, why:"If all six are admins, one stolen password gives control over everything. One or two admin accounts are enough."},
       ". ",{t:"The bookkeeper can open the wages folder", flag:false, why:"The bookkeeper needs the wages folder to pay people, so this access is fine."},
       ". ",{t:"When someone leaves, we will close the account when we have time", flag:true, why:"“When we have time” often means never. Write down a day and the name of the person who’ll do it."},
       ". ",{t:"The holiday helper uses the account of a worker who left", flag:true, why:"The records would show the wrong name, and the old worker may still know the password."},
       ". ",{t:"Everyone uses a second sign-in step", flag:false, why:"If someone steals a password, they still can’t get in with the password alone."},"."]},
-    {id:"t6u8-l2-x5", after:8, type:"mcq", q:"A customer’s phone has harmful software on it and joins the Wi-Fi at the co-op’s main shop. The shop now has two networks. What can the software most likely reach?", options:[
+    {id:"t6u8-l2-x5", after:8, type:"mcq", q:"A shop has a network for its cash registers, office computer and cold-room sensor, and another for guests. A customer’s phone with harmful software joins the guest one. What can it most likely reach?", options:[
       {t:"The cash registers, because all the traffic still goes through one router", why:"One router can keep networks apart. It has a rule that blocks the way from the guests to the shop network."},
       {t:"Nothing at all, because a guest network checks phones for harmful software", why:"A guest network doesn’t examine phones. It only limits where they can go."},
       {t:"The internet, but not the cash registers or the office computer", ok:true, why:"The guest network leads out to the internet, but the way to the shop network is closed."},
@@ -423,7 +423,7 @@ ICA.addUnit({
       {t:"Write a policy as long as a big company’s", b:1, why:"People will follow one page of rules, but they won’t read a whole book."},
       {t:"Copy the member list to a drive that is kept in another building", b:0, why:"The member list is hard to replace, and a copy costs very little."},
       {t:"Make members change their password on the first day of each month", b:1, why:"People who must change passwords every month choose weak ones. A change makes sense when someone else may know the password."}]},
-    {id:"t6u8-l3-x4", after:5, type:"mcq", q:"On Wednesday at 10 a.m., a program damages the co-op’s accounts file. The treasurer notices on Friday at 9 a.m. The backup service copies the files every night at 2 a.m. and keeps 30 days. Which copy is the right one?", options:[
+    {id:"t6u8-l3-x4", after:5, type:"mcq", q:"On Wednesday at 10 a.m., a program damages a co-op’s accounts file. The treasurer notices on Friday at 9 a.m. The backup service copies the files every night at 2 a.m. and keeps 30 days. Which copy is the right one?", options:[
       {t:"The one from Friday at 2 a.m., because it is the newest", why:"The file was damaged on Wednesday, so Friday’s copy has the damage in it too."},
       {t:"The one from Wednesday at 2 a.m.", ok:true, why:"Wednesday’s copy is the last one from before the damage. The treasurer only has to type in the work from Wednesday on again."},
       {t:"The one from Thursday at 2 a.m., because it is in the middle", why:"The damage happened on Wednesday morning, so Thursday’s copy has it too."},
@@ -557,7 +557,7 @@ ICA.addUnit({
     {h:"Key terms", body:[{terms:["it-system-map","it-recovery-order","it-paper-day-kit","executive-summary","jargon"]}]}
    ],
    try:[
-    {id:"t6u8-l4-x1", after:0, type:"mcq", q:"What does the British Library’s report teach someone who writes a plan?", options:[
+    {id:"t6u8-l4-x1", after:0, type:"mcq", q:"The British Library reported that a 2023 attack used a weak sign-in, a risk it had noted in 2020. What does this teach someone who writes a plan?", options:[
       {t:"Writing a risk down is enough, because then everyone has been warned", why:"The library had written the gap down in 2020, but nobody saw how much damage it could do."},
       {t:"A known risk must be explained to the people who decide", ok:true, why:"The risk was on a list, but people judged its effects too lightly. Leaders need to understand what a line on a list means."},
       {t:"Libraries shouldn’t use remote access, because it is always dangerous", why:"Many organizations need remote access. The weak place was a server without a second sign-in step."},
@@ -576,14 +576,14 @@ ICA.addUnit({
       ". ",{t:"If something doesn’t work, come and see me on Tuesday", flag:false, why:"This part is fine. The reader knows what to do, whom to ask and when."},
       ". ",{t:"You have read-only permissions on the share", flag:true, why:"Say what it means for the reader: “You can open the shared files, but you can’t change them.”"},"."]},
     {id:"t6u8-l4-x4", after:9, type:"number", q:"Suppose that you cut the mobile internet, one of the two drives and two hours of help from the co-op’s model plan. Now the plan costs $1,880 once, $107 a month and $20 a year for the website’s name. What does the first year cost?", answer:3184, tol:0, unit:"dollars", why:"The monthly costs are 107 × 12 = 1,284. Then 1,880 + 1,284 + 20 = **$3,184**, with $316 left. But with only one drive, there’s no copy at the other shop while the treasurer is using it. Say that openly in the plan.", wrongs:[{v:3164, tol:0, why:"You forgot the $20 for the website’s name."},{v:2007, tol:0, why:"You added only one month, but the first year has 12."},{v:1284, tol:0, why:"You found the monthly costs for a year. Now add the $1,880 and the $20."}], hint2:"Multiply the monthly cost by 12, and then add the other two sums."},
-    {id:"t6u8-l4-x5", after:6, type:"sort", q:"You have two minutes with the co-op’s general manager, and a written plan for later. Where does each thing belong?", buckets:["In the talk","Only in the written plan"], items:[
+    {id:"t6u8-l4-x5", after:6, type:"sort", q:"You plan IT for a food co-op. You have two minutes to talk to its general manager, and a written plan for later. Where does each thing belong?", buckets:["In the talk","Only in the written plan"], items:[
       {t:"The exact sum that you ask for", b:0, why:"The manager has to decide about this sum, so say it in the talk."},
       {t:"The price of each drive and router", b:1, why:"The manager can look the prices up later. In a talk, a list of prices hides the total."},
-      {t:"The Saturday when the main shop closed", b:0, why:"Everyone at the co-op remembers that day, so they’ll see why you made the plan."},
+      {t:"The day a shop had to close because the internet failed", b:0, why:"Everyone at the co-op remembers that day, so they’ll see why you made the plan."},
       {t:"Which copy is made at 2 a.m., and by which service", b:1, why:"In the talk, it’s enough to say that the files are “copied every night”."},
       {t:"What the plan can’t promise", b:0, why:"The manager should hear the limits from you, before saying yes."},
-      {t:"The role table for all the accounts", b:1, why:"The shift leader needs the table for work, but nobody can follow a table by listening."}]},
-    {id:"t6u8-l4-x6", after:7, type:"mcq", q:"After your talk, the general manager asks, “So if I pay for this, we’re safe?” Which answer is best?", options:[
+      {t:"The table that shows what each account may do", b:1, why:"The shift leader needs the table for work, but nobody can follow a table by listening."}]},
+    {id:"t6u8-l4-x6", after:7, type:"mcq", q:"You present your IT plan, and the manager asks, “So if I pay for this, we’re safe?” Which answer is best?", options:[
       {t:"“Yes. With this plan, you don’t need to worry about it again.”", why:"The promise isn’t true. After the first problem, the manager would stop believing the rest of the plan too."},
       {t:"“Nobody is ever safe. Even the biggest companies are attacked.”", why:"The answer is true, but it only makes the manager afraid. It gives no reason to choose the plan."},
       {t:"“That depends on multi-factor coverage and how often we patch.”", why:"The answer may be correct, but the manager can’t decide anything with these IT words."},
@@ -610,14 +610,14 @@ ICA.addUnit({
   ],
   bank:[
     /* L1 */
-    {id:"t6u8-q01", lesson:"t6u8-l1", level:1, q:"What is a system map, as this unit uses the word?", options:[
+    {id:"t6u8-q01", lesson:"t6u8-l1", level:1, q:"In an organization’s IT, what is a system map?", options:[
       {t:"A drawing that shows where each cable runs in a building", why:"A drawing of the cables is called a cable plan. A system map is about what systems do and who depends on them."},
       {t:"A list of systems, with their use, needs, owner and plan B", ok:true, why:"The map has one row for each system. It shows what depends on what, and what to do when a system stops."},
       {t:"A price list of all the devices that an organization has bought", why:"Prices belong in the budget. A system map is about people’s work, not about costs."},
       {t:"A program that finds every device in a network by itself", why:"Such programs exist, but they can’t tell you who needs a device or what people do without it."}]},
     {id:"t6u8-q02", lesson:"t6u8-l1", level:1, q:"What does a system owner do?", options:[
       {t:"Repairs the system personally whenever something breaks", why:"The owner may call a supplier to repair it. Owning a system doesn’t mean repairing it yourself."},
-      {t:"Pays for the system with their own money", why:"The organization pays for its systems. In the co-op, a private credit card is one of the problems."},
+      {t:"Pays for the system with their own money", why:"The organization pays for its systems. Paying with a private card causes trouble later."},
       {t:"Uses the system more often than anyone else", why:"The person who uses it most may be an assistant who can’t decide about access or costs."},
       {t:"Answers for it: help, access and bills", ok:true, why:"The owner knows whom to call, who may use the system and when the bill comes."}]},
     {id:"t6u8-q03", lesson:"t6u8-l1", level:2, q:"An IT helper asks a school secretary, “What do you do when the attendance program is down?” The answer is, “Oh, one of the teachers always fixes it.” What should the helper ask next?", options:[
@@ -625,43 +625,43 @@ ICA.addUnit({
       {t:"“Why don’t you learn how to fix it yourself?”", why:"The question sounds like blame, and it doesn’t show how people do the work today."},
       {t:"“Which version of the program do you use?”", why:"The version may matter later. First, the helper needs to know what people depend on."},
       {t:"“Would you like a newer program?”", why:"The helper doesn’t understand the situation yet, so it’s too early to talk about solutions."}]},
-    {id:"t6u8-q04", lesson:"t6u8-l1", level:2, q:"In the practice case, the co-op’s cold-room message stops working, and nobody notices for two weeks. Why is this failure so easy to miss?", options:[
+    {id:"t6u8-q04", lesson:"t6u8-l1", level:2, q:"A shop’s cold-room sensor sends a message only when it gets too warm. The system breaks, and nobody notices for two weeks. Why is this failure so easy to miss?", options:[
       {t:"The sensor is small, and it hangs in a dark corner of the room", why:"The sensor’s size isn’t the reason, because nobody has to look at it in normal use."},
       {t:"Staff don’t think that the temperature is important", why:"The staff do think it’s important. They believe that the system is watching the temperature for them."},
-      {t:"No message looks the same as “everything is fine”", ok:true, why:"This system sends a message only when something is wrong, so it’s also silent when it breaks. The plan includes a test message every month for this reason."},
-      {t:"The message goes to a shop manager who often ignores the phone", why:"The notes don’t say that the manager ignores the phone. When the system is broken, it doesn’t send a message to anyone."}]},
+      {t:"No message looks the same as “everything is fine”", ok:true, why:"This system sends a message only when something is wrong, so it’s also silent when it breaks. A test message every month helps."},
+      {t:"The message goes to a shop manager who often ignores the phone", why:"Nothing here says that the manager ignores the phone. When the system is broken, it doesn’t send a message to anyone."}]},
     {id:"t6u8-q05", lesson:"t6u8-l1", level:3, q:"A plan for a small bookstore says: “All eight systems are priority 1.” The cash register, the website, the music and five others have failed after a storm. What is the problem with the plan?", options:[
       {t:"Eight systems are too many for a small bookstore", why:"Many small shops have eight systems or more, so the number is fine."},
       {t:"It gives no help with the choice that has to be made now", ok:true, why:"The helper can repair only one thing first. If everything is first, the plan doesn’t say where to start."},
       {t:"The music should be priority 2, and all the others are right", why:"This change isn’t enough. The cash register and the website still can’t be repaired at the same moment."},
       {t:"Storms can’t be planned for, so the list has no use", why:"It doesn’t matter much what caused the failure. You can plan the order of the repairs for any cause."}]},
-    {id:"t6u8-q06", lesson:"t6u8-l1", level:3, q:"In 2021, Coop’s stores in Sweden closed because of an attack that began with another company’s tool. What is the most useful question for the small co-op in our practice case to ask its own cash register supplier?", options:[
+    {id:"t6u8-q06", lesson:"t6u8-l1", level:3, q:"In 2021, an attack that began with another company’s tool closed Coop’s stores in Sweden. What is the most useful question for a small food co-op to ask its cash register supplier?", options:[
       {t:"“Can you promise that you will never be attacked?”", why:"A supplier can’t truthfully promise this, so the answer wouldn’t help you."},
       {t:"“Will you give us a lower price, because of the danger?”", why:"A lower price doesn’t help on the day when the cash registers stop."},
       {t:"“Do you also work for Coop in Sweden?”", why:"It doesn’t matter who else the supplier works for. Any supplier can have a problem."},
-      {t:"“If your systems stop, what still works in our shops, and for how long?”", ok:true, why:"You can put the answer straight on the map, and the shops learn what their plan B must cover."}]},
+      {t:"“If your systems stop, what still works in our shops, and for how long?”", ok:true, why:"You can write the answer straight into your plan, and the shops learn what their plan B must cover."}]},
     /* L2 */
-    {id:"t6u8-q07", lesson:"t6u8-l2", level:1, q:"In the practice case, the shift leader looks after IT. Why should this person have a normal account **and** a separate admin account?", options:[
+    {id:"t6u8-q07", lesson:"t6u8-l2", level:1, q:"A shift leader looks after a small shop’s IT. Why should this person have a normal account **and** a separate admin account?", options:[
       {t:"So that two people can work under one name at the same time", why:"People shouldn’t work under another person’s name, because the records would be wrong."},
       {t:"So that a mistake in daily work can’t change everything", ok:true, why:"The shift leader opens emails and files with the account that can’t do much, and uses the powerful one only when it’s needed."},
       {t:"So that there is a second account when a password is forgotten", why:"A forgotten password can be reset, so nobody needs a more powerful account for that."},
-      {t:"So that the co-op pays the lower price for one of them", why:"Two accounts make the co-op safer. They have nothing to do with the price."}]},
-    {id:"t6u8-q08", lesson:"t6u8-l2", level:1, q:"In the plan for the practice co-op, what does the guest network protect?", options:[
+      {t:"So that the shop pays the lower price for one of them", why:"Two accounts make the shop safer. They have nothing to do with the price."}]},
+    {id:"t6u8-q08", lesson:"t6u8-l2", level:1, q:"A shop has one network for its own devices and a guest network for visitors. What does the guest network protect?", options:[
       {t:"The cash registers and office computers from visitors’ devices", ok:true, why:"Guests can reach the internet, but the way to the shop network is closed."},
       {t:"The visitors’ phones from every kind of harmful software", why:"A guest network doesn’t check phones or remove harmful software from them."},
       {t:"The shop from a failure of the internet line", why:"Both networks use the same internet line. If it fails, both of them lose the internet."},
       {t:"The Wi-Fi password from being seen by customers", why:"Customers are supposed to see the guest password. It opens only the guest network."}]},
-    {id:"t6u8-q09", lesson:"t6u8-l2", level:2, q:"An assistant at the practice co-op will work her last day on Friday. What does the model plan say?", options:[
-      {t:"The shift leader closes the account at the next check, within six months", why:"The check every six months finds accounts that were forgotten. Normally, an account should be closed much earlier."},
+    {id:"t6u8-q09", lesson:"t6u8-l2", level:2, q:"A shop assistant will work her last day on Friday. What should happen to her account?", options:[
+      {t:"The shift leader closes the account at the next check, within six months", why:"A check every six months is for finding forgotten accounts. Normally, an account should be closed much earlier."},
       {t:"The account stays open for a month, in case she comes back", why:"If she comes back, a new account takes only a few minutes. Until then, the old account would be an open door."},
-      {t:"The account is closed at the end of her last day", ok:true, why:"The end of the last day is a clear moment, and the shift leader writes the date in the staff list."},
+      {t:"The account is closed at the end of her last day", ok:true, why:"The end of the last day is a clear moment, and the date can go in the staff list."},
       {t:"The next assistant takes over the account and its password", why:"The records would then show the wrong name, and the old worker would still know the password."}]},
     {id:"t6u8-q10", lesson:"t6u8-l2", level:2, q:"A cash register company offers a tool that predicts how many flowers a small village shop will sell. What should the shop do first?", options:[
       {t:"Order by the prediction for a month, and then count the old flowers", why:"The shop would be testing the tool with real money. It can learn the same thing from old weeks for free."},
       {t:"Compare its predictions with sales in weeks that are over", ok:true, why:"The shop already knows how many flowers it sold in those weeks, so a wrong prediction costs nothing."},
       {t:"Ask the company how many other shops have bought the tool", why:"Many shops may have bought the tool, but that doesn’t show whether it works for a village shop."},
       {t:"Refuse it, because a computer can’t predict what people buy", why:"Predictions can be useful. The shop needs to find out whether this tool fits it."}]},
-    {id:"t6u8-q11", lesson:"t6u8-l2", level:3, q:"The practice co-op wants to add the member module for $30 a month to the model plan. The plan now costs $122 a month and $3,684 for the year. Which statement is right?", options:[
+    {id:"t6u8-q11", lesson:"t6u8-l2", level:3, q:"A co-op’s IT plan costs $122 a month and $3,684 for the year. It has three limits: $150 a month, $4,500 for the year, and at least $400 left for surprises. It wants to add a $30 monthly member module. Which statement is right?", options:[
       {t:"It fits all three limits, because $30 a month is a small sum", why:"The new monthly cost is $122 + $30 = $152, but the monthly limit is $150."},
       {t:"It breaks the limit for the year, because it adds $360", why:"The year would cost $3,684 + $360 = $4,044. That’s under $4,500 and leaves $456."},
       {t:"It breaks all three limits, so the module is too expensive", why:"Only one limit is broken. The year and the $400 for surprises are still fine."},
@@ -672,7 +672,7 @@ ICA.addUnit({
       {t:"The time that customers need to learn the program", why:"Customers have to learn either program, so this makes no big difference."},
       {t:"Nothing, because a program that you own costs nothing", why:"When you own a program, you have to arrange and pay for every repair yourself."}]},
     /* L3 */
-    {id:"t6u8-q13", lesson:"t6u8-l3", level:1, q:"Why should the emergency page be printed on paper?", options:[
+    {id:"t6u8-q13", lesson:"t6u8-l3", level:1, q:"Why should a shop’s page of emergency instructions be printed on paper?", options:[
       {t:"Paper looks more official, so people follow it more carefully", why:"It isn’t important how official the page looks. People must be able to get to it."},
       {t:"A printed page can’t be read by customers", why:"Customers might see the page, so it shouldn’t contain any passwords."},
       {t:"On a bad morning, the computers may not work", ok:true, why:"If the page is only on the broken system, nobody can read it when they need it."},
@@ -687,9 +687,9 @@ ICA.addUnit({
       {t:"A copy from Sunday night", ok:true, why:"Sunday night’s copy was made before the mistake, so the 40 rows are still in it."},
       {t:"A second sign-in step, so that this can’t happen", why:"A second step keeps strangers out, but the person who made the mistake was allowed to sign in."},
       {t:"A faster internet connection, so that the rows come back", why:"A faster connection can’t bring back deleted rows."}]},
-    {id:"t6u8-q16", lesson:"t6u8-l3", level:2, q:"Which danger does “call the number you already have, and let a second person approve” protect against?", options:[
+    {id:"t6u8-q16", lesson:"t6u8-l3", level:2, q:"A co-op has a rule: “Call the number you already have, and let a second person approve.” Which danger does it protect against?", options:[
       {t:"A laptop that is stolen from a car", why:"For a stolen laptop, you need encryption and a backup."},
-      {t:"A supplier whose cash registers stop for a day", why:"When the cash registers stop, a paper day kit helps."},
+      {t:"A supplier whose cash registers stop for a day", why:"When the cash registers stop, a plan for selling without them helps."},
       {t:"A colleague who deletes a file by mistake", why:"If a file is deleted, you can get it back from last night’s backup."},
       {t:"A false email about a new bank account", ok:true, why:"With the number you already have, you reach the real supplier. The second person may also notice something that the first one missed."}]},
     {id:"t6u8-q17", lesson:"t6u8-l3", level:3, q:"In 2025, attackers copied the contact details of 6.5 million members of the Co-op in the UK. Would better backups have solved this problem?", options:[
@@ -697,7 +697,7 @@ ICA.addUnit({
       {t:"No, because a backup can’t bring back data that others have copied", ok:true, why:"Backups help when files are lost or locked. If you’re worried about copying, you need good protection and less data to steal."},
       {t:"Yes, if the backups had been made every hour, not every day", why:"The attackers would still have their copy, however many backups the company made."},
       {t:"No, because large companies can’t make backups of so much data", why:"Large companies can back up this much data, and they do."}]},
-    {id:"t6u8-q18", lesson:"t6u8-l3", level:3, q:"Late on Saturday, a new shop manager at the practice co-op sees a strange message on a cash register. She can’t reach the shift leader, and the emergency page doesn’t say what she may do. She waits for 50 minutes. What is the best improvement?", options:[
+    {id:"t6u8-q18", lesson:"t6u8-l3", level:3, q:"Late on Saturday, a new manager at a food co-op sees a strange message on a cash register. The shift leader, who looks after IT, doesn’t answer. The emergency page doesn’t help. She waits 50 minutes. What is the best improvement?", options:[
       {t:"Train the manager to recognize every kind of harmful message", why:"Nobody can learn to recognize them all. The manager needs to know what she may do when she isn’t sure."},
       {t:"Ask the shift leader to answer the phone at any time of the day or night", why:"The shift leader works 3 hours a week on IT. If a plan needs one person all the time, it will fail."},
       {t:"Write on the page that any manager may disconnect the shop", ok:true, why:"She wasn’t careless, but nobody had given her permission. One sentence on the page gives it to her before the next problem."},
@@ -706,22 +706,22 @@ ICA.addUnit({
     {id:"t6u8-q19", lesson:"t6u8-l4", level:1, q:"What should come first in a short talk to a boss about a plan?", options:[
       {t:"The history of the old system", why:"The boss would have to wait to find out what you want."},
       {t:"A list of all the problems you found", why:"If you don’t say what you want, the boss doesn’t know what to do with the problems."},
-      {t:"What you want from her", ok:true, why:"When she knows what she has to decide, she can listen for the reasons."},
+      {t:"What you want the boss to do", ok:true, why:"A boss who knows what there is to decide can listen for the reasons."},
       {t:"An explanation of the technical words", why:"If you choose words that everyone knows, you don’t have to explain them."}]},
-    {id:"t6u8-q20", lesson:"t6u8-l4", level:1, q:"What is the line “Not this year” in the model plan for?", options:[
+    {id:"t6u8-q20", lesson:"t6u8-l4", level:1, q:"An IT plan for a small shop has a line called “Not this year”. What is it for?", options:[
       {t:"It shows what was considered and left out", ok:true, why:"The reader sees that you thought about these ideas, and doesn’t have to ask about them again."},
       {t:"It lists the things that the boss has refused", why:"The planner chose what to leave out before the boss decided anything."},
-      {t:"It gives the date when the plan ends", why:"You’ll find the dates in the order of work."},
+      {t:"It gives the date when the plan ends", why:"A schedule of the work would give the dates."},
       {t:"It warns that the plan may be late", why:"The line tells you what was left out. It doesn’t say anything about delays."}]},
     {id:"t6u8-q21", lesson:"t6u8-l4", level:2, q:"Which sentence says “we have no offsite backup” best to the owner of a flower shop?", options:[
       {t:"“Our data isn’t protected by geographic redundancy.”", why:"This sentence says the same thing in even harder words."},
       {t:"“A fire in the shop would destroy the accounts and the copy.”", ok:true, why:"The owner can picture a fire, and understands why the copy should be somewhere else."},
       {t:"“Our backup situation isn’t very good at the moment.”", why:"The owner will understand this sentence, but it doesn’t say what could happen."},
       {t:"“Most experts agree that offsite backups are essential.”", why:"The sentence still uses the technical word, and it gives no reason that has to do with the shop."}]},
-    {id:"t6u8-q22", lesson:"t6u8-l4", level:2, q:"The practice co-op moves to a new network on a Tuesday evening, and the old router goes into a cupboard for a month. Why?", options:[
+    {id:"t6u8-q22", lesson:"t6u8-l4", level:2, q:"A shop moves to a new router on a Tuesday evening, and the old one goes into a cupboard for a month. Why?", options:[
       {t:"It can be sold for a better price after a month", why:"An old router is worth very little, so nobody keeps it for the money."},
       {t:"The new router needs parts from the old one", why:"The new router is complete and doesn’t need any parts from the old one."},
-      {t:"The law says that old devices must be kept", why:"The lesson doesn’t mention a law like this. The co-op has a practical reason."},
+      {t:"The law says that old devices must be kept", why:"This isn’t about a law. The reason is practical."},
       {t:"If the new one fails, the shop can go back", ok:true, why:"A small change is safe when you can go back. After a good month, nobody needs the old router anymore."}]},
     {id:"t6u8-q23", lesson:"t6u8-l4", level:3, q:"An office manager’s plan for a clinic is over budget by $300. She can remove the tested backup ($300 a year) or the new office chairs that someone added to the list ($320). She removes the backup, because “nobody will notice”. What is wrong with her reason?", options:[
       {t:"Nobody notices a missing backup until the day it is needed", ok:true, why:"Nobody will notice today, and that makes the missing backup dangerous. The chairs can wait, and everyone can see that they’re missing."},

@@ -2451,7 +2451,7 @@ ICA.addUnit({
      id:"t2u9-l4-x2",
      after:1,
      type:"mcq",
-     q:"In the `scores.py` traceback, the last frame points at line 2, `return sum(numbers) / len(numbers)`. Where should Mei look to find the **cause**?",
+     q:"Mei’s program stops with `ZeroDivisionError` on line 2, `return sum(numbers) / len(numbers)`. The traceback shows the calls that led there: line 8, then line 5, then line 2. Where should she look for the **cause**?",
      options:[
       {
        t:"Up the traceback, at line 8’s call with an empty list",
@@ -2684,7 +2684,7 @@ ICA.addUnit({
      id:"t2u9-l4-x4",
      after:0,
      type:"number",
-     q:"A data-cleaning script runs 64 steps in order, and the result is wrong. Ana checks the data halfway through the remaining suspects each time. At most, how many checks does she need to find the one faulty step?",
+     q:"A data-cleaning script runs 64 steps in order, and the result is wrong. Ana checks the data in the middle of the steps that could be faulty, and halves them each time. At most how many checks does she need to find the one faulty step?",
      answer:6,
      tol:0,
      unit:"checks",
@@ -3258,7 +3258,7 @@ ICA.addUnit({
      id:"t2u9-l5-x1",
      after:1,
      type:"sort",
-     q:"Lucía’s script failed with `KeyError: 'Membership_Fee_2026'` in her file `C:\\Users\\Lucia\\Desktop\\club\\fees.py`. Which parts belong in her search?",
+     q:"Lucía’s script reads a CSV file with Python’s `csv` module and fails with `KeyError: 'Membership_Fee_2026'`. The script is `C:\\Users\\Lucia\\Desktop\\club\\fees.py`. Which parts belong in her web search?",
      buckets:["Keep in the search", "Leave out"],
      items:[
       {t:"`python`", b:0, why:"`python` tells the search engine which language Lucía uses. Without it, she may get results about other tools that also use the word KeyError."},
@@ -4203,7 +4203,7 @@ ICA.addUnit({
     q:"`scores.txt` already holds 20 lines. Amara’s program opens it with mode `\"w\"` and writes one line. How many lines does the file hold afterward?",
     options:[
      {t:"1", ok:true, why:"Write mode empties the file as soon as it opens it, so only the new line is left."},
-     {t:"21", why:"You’d get 21 lines if the program added to the end. That’s mode `\"a\"` (Lesson 3)."},
+     {t:"21", why:"You’d get 21 lines if the program added to the end. That’s mode `\"a\"`."},
      {t:"20", why:"The file does change. `\"w\"` empties it, and then the new line is written."},
      {t:"0", why:"The file is emptied when it’s opened, but then the program writes the new line into it."}
     ]
@@ -4217,7 +4217,7 @@ ICA.addUnit({
      {
       t:"`C:\\Users\\Ana\\data\\members.txt`",
       ok:true,
-      why:"A relative path starts from the working directory, and in the terminal that’s `C:\\Users\\Ana`. Ana can run the script from `club`, or build the path from the script’s own folder (Lesson 9)."
+      why:"A relative path starts from the working directory, and in the terminal that’s `C:\\Users\\Ana`. Ana can run the script from `club`, or build the path from the script’s own folder."
      },
      {t:"`C:\\Users\\Ana\\club\\data\\members.txt`", why:"Python looks there when Ana runs the script in her editor. In the terminal the working directory is different."},
      {t:"Always next to the script file, wherever it is run from", why:"Relative paths start from the working directory, not from the script’s folder."},
@@ -4367,7 +4367,7 @@ ICA.addUnit({
     id:"t2u9-q12",
     lesson:"t2u9-l8",
     level:2,
-    q:"Which code counts the total `qty` per `item` in a CSV?",
+    q:"Which code, inside a loop over a CSV’s rows, adds up the total `qty` for each item? The variable `name` holds the row’s item.",
     options:[
      {
       t:"`counts[name] = counts.get(name, 0) + int(row[\"qty\"])` inside the loop",
@@ -4514,7 +4514,7 @@ ICA.addUnit({
     id:"t2u9-q22",
     lesson:"t2u9-l3",
     level:2,
-    q:"Why does the renamer use `sorted(folder.glob(\"IMG_*\"))` instead of just `folder.glob(\"IMG_*\")`?",
+    q:"A script renames photos to `beach-001.jpg`, `beach-002.jpg` and so on. Why does it use `sorted(folder.glob(\"IMG_*\"))` instead of just `folder.glob(\"IMG_*\")`?",
     options:[
      {
       t:"Folder listings have no guaranteed order",
@@ -4546,7 +4546,7 @@ ICA.addUnit({
     id:"t2u9-q24",
     lesson:"t2u9-l10",
     level:3,
-    q:"Hana’s first version of a cleanup script uses `Path.unlink()` to delete duplicate photos. What safer first version does this lesson recommend?",
+    q:"Hana’s first version of a cleanup script uses `Path.unlink()` to delete duplicate photos. What is a safer first version?",
     options:[
      {
       t:"Move the duplicates to a to-delete folder first",
@@ -4792,7 +4792,7 @@ ICA.addUnit({
     id:"t2u9-q40",
     lesson:"t2u9-l5",
     level:3,
-    q:"Priya has changed her code at random for an hour and it now fails in new ways. What does Think Python’s “retreating” suggest?",
+    q:"Priya has changed her code at random for an hour and it now fails in new ways. The book Think Python advises “retreating” at times like this. What does that mean?",
     options:[
      {
       t:"Undo recent changes back to the last version that worked, then make one change at a time",
@@ -4811,7 +4811,7 @@ ICA.addUnit({
     q:"What does `f.read()` give back?",
     options:[
      {t:"The whole file as one string, line breaks included", ok:true, why:"`read()` gives you the whole file at once, so the `\\n` characters are inside the string too."},
-     {t:"A list with one item per line", why:"For a list, you’d need something else, such as a loop over the file (Lesson 3). `read()` gives you a single string."},
+     {t:"A list with one item per line", why:"For a list, you’d need something else, such as a loop over the file. `read()` gives you a single string."},
      {t:"Only the first line", why:"`read()` without a number reads to the end of the file."},
      {t:"The number of characters in the file", why:"`read()` gives you the text itself. To get the number of characters, you’d use `len()` on that text."}
     ]
@@ -5107,7 +5107,7 @@ ICA.addUnit({
     id:"t2u9-q63",
     lesson:"t2u9-l3",
     level:3,
-    q:"Ana’s renamer uses `folder.glob(\"*\")` and gives every file a new number. Her folder also has `budget.xlsx` and a subfolder `old`. What is the problem?",
+    q:"Ana’s renaming script uses `folder.glob(\"*\")` and gives every file a new number. Her folder also has `budget.xlsx` and a subfolder `old`. What is the problem?",
     options:[
      {
       t:"`*` matches everything, so the spreadsheet and subfolder get renamed",
@@ -5123,7 +5123,7 @@ ICA.addUnit({
     id:"t2u9-q64",
     lesson:"t2u9-l3",
     level:2,
-    q:"Why does the renamer end with `print(len(photos), \"files matched\")`?",
+    q:"A script that renames photos ends with `print(len(photos), \"files matched\")`. Why is that useful?",
     options:[
      {
       t:"So a run with nothing to do still says something, such as `0 files matched`",
@@ -5155,7 +5155,7 @@ ICA.addUnit({
     id:"t2u9-q66",
     lesson:"t2u9-l10",
     level:3,
-    q:"Kenji’s renamer selects `folder.glob(\"*.jpg\")` and numbers every photo from 1. Last month’s run left `beach-001.jpg` to `beach-010.jpg`, and three new `IMG_` photos have arrived. Why is running it again risky?",
+    q:"Kenji’s renaming script selects `folder.glob(\"*.jpg\")` and numbers every photo from 1. Last month’s run left `beach-001.jpg` to `beach-010.jpg`, and three new `IMG_` photos have arrived. Why is running it again risky?",
     options:[
      {
       t:"It renumbers from 1, so new names land on old ones and replace them",
@@ -5173,7 +5173,7 @@ ICA.addUnit({
     level:1,
     q:"Inside a loop, what does `continue` do?",
     options:[
-     {t:"Skips the rest of this round and goes on to the next item", ok:true, why:"`tidy.py` uses `continue` to skip folders and unknown files."},
+     {t:"Skips the rest of this round and goes on to the next item", ok:true, why:"For example, a script that sorts files can use `continue` to skip folders and unknown files."},
      {t:"Stops the loop completely", why:"To stop a loop completely, you’d use `break`."},
      {t:"Repeats the same item again", why:"The loop doesn’t repeat anything. It moves on to the next item."},
      {t:"Continues the program after an error, as if nothing happened", why:"To handle errors, you need `try` and `except`."}
@@ -5185,7 +5185,7 @@ ICA.addUnit({
     level:2,
     q:"`kinds = {\".pdf\": \"Documents\"}`. What does `kinds.get(\".mp3\")` give?",
     options:[
-     {t:"`None`", ok:true, why:"When a key is missing, `.get()` gives `None` and the program doesn’t stop. Then `if folder is None:` can skip the file."},
+     {t:"`None`", ok:true, why:"When a key is missing, `.get()` gives `None` and the program doesn’t stop. Then the script can check for `None` and skip the file."},
      {t:"`KeyError`", why:"You’d get a KeyError from `kinds[\".mp3\"]`, but `.get()` doesn’t raise one."},
      {t:"`\"Documents\"`", why:"`.get()` only finds a key that matches completely, and `.mp3` isn’t in the dictionary."},
      {t:"An empty string", why:"You didn’t give `.get()` a default, so it gives `None`."}

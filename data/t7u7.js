@@ -962,7 +962,7 @@ ICA.addUnit({
      id:"t7u7-l3-x1",
      after:1,
      type:"order",
-     q:"Put these steps in order, from the earliest to the latest.",
+     q:"Put these steps in the US–China fight over chips and minerals in order, from the earliest to the latest.",
      items:[
       {t:"The US limits advanced chips and chip machines for China", why:"The US introduced these limits in October 2022."},
       {t:"China announces controls on gallium and germanium", why:"China announced these controls in July 2023."},
@@ -975,11 +975,11 @@ ICA.addUnit({
      id:"t7u7-l3-x2",
      after:2,
      type:"sort",
-     q:"Whose argument is it? Put each one where its own supporters would put it.",
+     q:"The US limits exports of advanced chips to China. Is each argument for these controls or against them?",
      buckets:["For the US controls", "Against them"],
      items:[
       {t:"A few years of delay can matter a lot for safety", b:0, why:"Supporters want the delay. It’s one of their main goals."},
-      {t:"Self-reliance was the other side’s plan long before 2022", b:0, why:"Critics say that the controls caused this plan, and supporters answer with this argument."},
+      {t:"China planned to rely on itself long before 2022", b:0, why:"Critics say that the controls caused this plan, and supporters answer with this argument."},
       {t:"Only a small part of trade is limited", b:0, why:"Supporters stress that most trade goes on as before."},
       {t:"Lost sales mean less money for research at home", b:1, why:"American critics of the controls often say this."},
       {t:"The rules teach every buyer to look for another supplier", b:1, why:"Critics say that the seller becomes weaker in the long run if buyers look elsewhere."},
@@ -1024,10 +1024,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each question with the evidence that would help most to answer it.",
      pairs:[
-      ["Did the controls slow Chinese chip makers?", "Numbers of advanced chips made each year", "You could compare these numbers with the plans and with other countries."],
-      ["Did they cost US companies money?", "Sales and research budgets of suppliers", "You could compare the numbers from before and after the rule."],
+      ["Did US chip controls slow Chinese chip makers?", "Numbers of advanced chips made each year", "You could compare these numbers with the plans and with other countries."],
+      ["Did the controls cost US companies money?", "Sales and research budgets of suppliers", "You could compare the numbers from before and after the rule."],
       ["Would China have built its own chips anyway?", "Plans and budgets from before 2022", "Plans from before 2022 show what China had already decided."],
-      ["Is delay worth the cost?", "No evidence alone can settle this", "The answer depends partly on people’s values."]
+      ["Is a delay for China worth the cost?", "No evidence alone can settle this", "The answer depends partly on people’s values."]
      ]
     },
     {
@@ -1587,7 +1587,7 @@ ICA.addUnit({
      id:"t7u7-l5-x1",
      after:1,
      type:"order",
-     q:"Put the four questions in order, from the first step of evidence to the last.",
+     q:"A cable under the sea is damaged. Put these questions in order, from the first one evidence can answer to the hardest.",
      items:[
       {t:"What is broken, and when did it happen?", why:"Measurements in the cable can answer this question first."},
       {t:"Which ship or event caused it?", why:"Ship tracks and marks on the sea floor help to answer this."},
@@ -1611,7 +1611,7 @@ ICA.addUnit({
      id:"t7u7-l5-x3",
      after:2,
      type:"mcq",
-     q:"Why did the first Finnish court refuse to judge the Eagle S case?",
+     q:"In 2024, the ship Eagle S damaged cables near Finland. Why did the first Finnish court refuse to judge the case?",
      options:[
       {t:"It found that no cable had been damaged", why:"There was clear damage: a power line stopped for months."},
       {t:"It found that the crew had acted by accident", why:"The court didn’t decide whether it was an accident."},
@@ -1906,7 +1906,7 @@ ICA.addUnit({
      id:"t7u7-l6-x2",
      after:0,
      type:"mcq",
-     q:"Why did it say something important when the UK used the words “almost certainly”?",
+     q:"The UK government said that a state was “almost certainly” behind a cyberattack. Why do those two words matter?",
      options:[
       {t:"They show that the government was only guessing", why:"“Almost certainly” is far stronger than a guess."},
       {t:"They mean that a court had already judged the case", why:"No court had decided the case at that time."},
@@ -1950,7 +1950,7 @@ ICA.addUnit({
      id:"t7u7-l6-x5",
      after:6,
      type:"mcq",
-     q:"“A promise that nobody has to keep is weak.” Whose argument is this?",
+     q:"In a debate about rules for cyberspace, someone says, “A promise that nobody has to keep is weak.” Who argues like this?",
      options:[
       {t:"People who want a binding treaty", ok:true, why:"These people want states to have real duties and not only good intentions."},
       {t:"People who want to use the rules we have", why:"These people say that the law and norms we have are enough if states act on them."},
@@ -2196,7 +2196,7 @@ ICA.addUnit({
      id:"t7u7-l7-x1",
      after:1,
      type:"match",
-     q:"Match each question from a meeting with one of the three questions.",
+     q:"A team talks about an online service. Match each question with the bigger question behind it.",
      pairs:[
       ["“Can the company stop our email if its government says so?”", "Who can switch it off?", "This question asks who has power over the service."],
       ["“Could a court in another country ask for our files?”", "Whose law applies?", "If a court in another country can ask for the files, that country’s law applies to them."],
@@ -2207,7 +2207,7 @@ ICA.addUnit({
      id:"t7u7-l7-x2",
      after:6,
      type:"sort",
-     q:"Is it an argument **for** buying more at home, or **against** it?",
+     q:"A government wants to buy more technology from local suppliers. Is each argument for this, or against it?",
      buckets:["For", "Against"],
      items:[
       {t:"A ministry must work in any political crisis", b:0, why:"The ministry can’t risk that someone abroad switches off its services."},
@@ -2251,7 +2251,7 @@ ICA.addUnit({
      type:"mcq",
      q:"“Our government wants to decide what citizens may read online.” Which idea is this?",
      options:[
-      {t:"Digital sovereignty, in the sense of this lesson", why:"Digital sovereignty, as this lesson uses it, means that you have a choice in the technology you depend on."},
+      {t:"Digital sovereignty", why:"Digital sovereignty means that you have a real choice about the technology you depend on."},
       {t:"Vendor lock-in", why:"People talk about vendor lock-in when it’s hard to leave a supplier."},
       {t:"Cyber sovereignty", ok:true, why:"This government wants to control the internet inside its own borders."},
       {t:"Open software", why:"Open software means programs whose code everyone can use."}
@@ -2551,9 +2551,9 @@ ICA.addUnit({
      id:"t7u7-l8-x2",
      after:2,
      type:"match",
-     q:"Match each sentence with the side that would say it.",
+     q:"The chip maker Nexperia was caught in a dispute between its Chinese owner and others. Match each sentence with who would say it.",
      pairs:[
-      ["“We bought it legally, and then we lost control.”", "Wingtech", "Wingtech is the owner, so it talks about buying the company and losing control."],
+      ["“We bought it legally, and then we lost control.”", "Wingtech, the Chinese owner", "Wingtech is the owner, so it talks about buying the company and losing control."],
       ["“These chips must stay available in Europe.”", "The Dutch government", "The Dutch government gave this reason for its order."],
       ["“Our director had a conflict of interest.”", "Nexperia’s managers in Europe", "The managers in Europe took the case against their director to the court."],
       ["“We’ll have to send people home on Monday.”", "A carmaker", "The carmaker isn’t part of the dispute, but it has to pay for it."]
@@ -2563,7 +2563,7 @@ ICA.addUnit({
      id:"t7u7-l8-x3",
      after:5,
      type:"sort",
-     q:"Fact, claim or value?",
+     q:"These sentences are about a dispute over the chip maker Nexperia. Is each one a fact, a claim or a value?",
      buckets:["Fact", "Claim", "Value"],
      items:[
       {t:"A court ordered an investigation in February 2026.", b:0, why:"The court published this decision, so you can look it up."},
@@ -2610,7 +2610,7 @@ ICA.addUnit({
      id:"t7u7-l8-x6",
      after:3,
      type:"mcq",
-     q:"Which question looks for a “quiet corner” of the **carmakers’** story?",
+     q:"In a chip dispute, carmakers blame others for a shortage. Which question tests something their story says little about?",
      options:[
       {t:"“How many wheels does a normal car have?”", why:"The number of wheels has nothing to do with the dispute."},
       {t:"“Do you agree that you’re the victims here?”", why:"This question repeats the carmakers’ story and doesn’t test it."},
@@ -2833,7 +2833,7 @@ ICA.addUnit({
    options:[
     {t:"One of them must have read the figures wrongly", why:"The ministers agree on all the figures. If two people disagree, that doesn’t prove that one has made a mistake."},
     {t:"They give different weight to safety and cost", ok:true, why:"When people agree on the facts but still disagree, the reason is often their values."},
-    {t:"One of them doesn’t know what a chip is", why:"The text doesn’t suggest this, and it would be unfair to assume it."},
+    {t:"One of them doesn’t know what a chip is", why:"Nothing suggests this, and it would be unfair to assume it."},
     {t:"Figures can never help in a political decision", why:"Figures do help, because they show what each choice costs."}
    ]
   },
@@ -2889,7 +2889,7 @@ ICA.addUnit({
    id:"t7u7-q16",
    lesson:"t7u7-l3",
    level:2,
-   q:"Which sentence about an export rule could **both** governments accept as true?",
+   q:"Two governments disagree about an export rule. Which sentence about it could **both** accept as true?",
    options:[
     {t:"“The ministry was finally brave enough to protect its people.”", why:"With “finally” and “brave,” the writer shows approval."},
     {t:"“The ministry used security as a cheap excuse for the measure.”", why:"“Cheap excuse” judges the ministry’s motives."},
@@ -2901,7 +2901,7 @@ ICA.addUnit({
    id:"t7u7-q17",
    lesson:"t7u7-l3",
    level:3,
-   q:"A researcher finds that Chinese chip production grew after 2022. She writes, “So the controls caused the growth.” What is missing?",
+   q:"Chinese chip production grew after the US limited chip exports in 2022. A researcher writes, “So the controls caused the growth.” What is missing?",
    options:[
     {t:"A photo of the factories that made the additional chips", why:"A photo can show the factories, but not why production grew."},
     {t:"A look at what was planned and growing before 2022", ok:true, why:"The growth may have come from older plans. If something happens after the controls, that doesn’t mean the controls caused it."},
@@ -2973,7 +2973,7 @@ ICA.addUnit({
    id:"t7u7-q23",
    lesson:"t7u7-l4",
    level:3,
-   q:"A company says, “We don’t harm drinking water, because we pump only salty water.” Which question goes to the center of the dispute?",
+   q:"A lithium company says, “We don’t harm drinking water, because we pump only salty water.” Which question goes to the center of the dispute?",
    options:[
     {t:"“How many liters does a person drink each day?”", why:"The answer wouldn’t show whether pumping changes the fresh water."},
     {t:"“Are the salty and the fresh water connected?”", ok:true, why:"If the two are connected, there may be less fresh water when the company pumps out salty water."},
@@ -3105,7 +3105,7 @@ ICA.addUnit({
    id:"t7u7-q34",
    lesson:"t7u7-l6",
    level:2,
-   q:"Which headline about an open accusation is the fairest?",
+   q:"Country B is accused of a cyberattack on a ministry. Which headline is the fairest?",
    options:[
     {t:"“B attacks ministry in shameless act of cyber war”", why:"This headline treats the claim as a fact, and it also judges B."},
     {t:"“Ministry says group linked to B was behind attack; B denies it”", ok:true, why:"The headline says who made the claim, and it also gives B’s answer."},
@@ -3141,7 +3141,7 @@ ICA.addUnit({
    id:"t7u7-q37",
    lesson:"t7u7-l7",
    level:1,
-   q:"What does digital sovereignty mean in this lesson?",
+   q:"What does digital sovereignty mean?",
    options:[
     {t:"Making every program and device in your own country", why:"No country makes everything itself."},
     {t:"Blocking all websites from other countries", why:"Blocking websites is about controlling what people can see."},
@@ -3158,7 +3158,7 @@ ICA.addUnit({
     {t:"Public systems for sending money quickly", ok:true, why:"Banks and apps connect to these systems, and people pay by phone."},
     {t:"Private card companies with foreign owners", why:"Card companies compete with UPI and Pix."},
     {t:"New coins that replace the national money", why:"With these systems, people still pay in rupees and reais."},
-    {t:"Programs for writing letters in public offices", why:"These would be office programs, as in the German case."}
+    {t:"Programs for writing letters in public offices", why:"These would be office programs, not systems for sending money."}
    ]
   },
   {

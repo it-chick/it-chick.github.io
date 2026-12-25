@@ -105,7 +105,7 @@ ICA.addUnit({
       {t:"Farmers grow rice where rain and flat land allow fields to be flooded", b:0, why:"Farmers can grow rice there because of the rain and the flat land."},
       {t:"A dam floods a valley and creates a lake", b:1, why:"People built the dam, and it changed the river and the land."},
       {t:"A port city grows at the mouth of a large river", b:0, why:"People settled there because the river mouth is a good place to trade."},
-      {t:"Water taken from rivers for cotton makes a lake shrink", b:1, why:"People decided to take the water, and that changed the lake, as in the Aral Sea case."},
+      {t:"Water taken from rivers for cotton makes a lake shrink", b:1, why:"People decided to take the water, and that changed the lake, as happened to the Aral Sea."},
       {t:"Houses in a hot, dry region have thick walls and small windows", b:0, why:"People build their houses this way because of the hot, dry climate."},
       {t:"A forest is cleared to make cattle pasture", b:1, why:"When people clear a forest for pasture, they change the plants, soil and wildlife."}]},
     {id:"e2u5-l1-x4", after:4, type:"mcq", q:"A map shows that most cases of an illness in a town are near one well. What should a geographer do **first** with this pattern?", options:[
@@ -651,9 +651,9 @@ ICA.addUnit({
       {t:"1:2", why:"You left out the change of units. 2 km is 200,000 cm, not 2 cm."},
       {t:"1:2,000", why:"You changed 2 km to 2,000 meters, but the map side is in centimeters. Both sides need the same unit."},
       {t:"1:20,000,000", why:"This number is 100 times too big, because 2 km is only 200,000 cm."}]},
-    {id:"e2u5-l6-x4", after:4, type:"sort", q:"Sort the maps into **larger scale** and **smaller scale** in each pair. Put the map with more detail of a smaller area in “Larger scale”.", buckets:["Larger scale","Smaller scale"], items:[
-      {t:"1:10,000 (from the pair 1:10,000 and 1:1,000,000)", b:0, why:"1/10,000 is a larger fraction than 1/1,000,000, so this map has the larger scale."},
-      {t:"1:1,000,000 (from the same pair)", b:1, why:"This map shows a larger area with less detail, so its scale is smaller."},
+    {id:"e2u5-l6-x4", after:4, type:"sort", q:"Sort each map: does it have a larger scale (more detail of a smaller area) or a smaller scale?", buckets:["Larger scale","Smaller scale"], items:[
+      {t:"1:10,000 (compared with 1:1,000,000)", b:0, why:"1/10,000 is a larger fraction than 1/1,000,000, so this map has the larger scale."},
+      {t:"1:1,000,000 (compared with 1:10,000)", b:1, why:"This map shows a larger area with less detail, so its scale is smaller."},
       {t:"A plan of one hospital", b:0, why:"The plan shows a small area, one hospital, in great detail."},
       {t:"A map of all of South America", b:1, why:"South America is a very large area, so the map can’t show much detail."},
       {t:"A phone map zoomed in on one street", b:0, why:"When you zoom in, you move to a larger scale and see more detail."},
@@ -1292,7 +1292,7 @@ ICA.addUnit({
       {t:"Where do the data come from, and when?", why:"Once you’ve read the data, check where they come from and how old they are."},
       {t:"Who made it, and for whom?", why:"At the end, think about the map’s purpose and its choice of names and borders."}]},
     {id:"e2u5-l12-x2", after:2, type:"number", q:"On a map at **1:20,000**, a village is **3 cm** from a river. How far is it on the ground, in **kilometers**?", answer:0.6, tol:0.001, unit:"km", why:"3 × 20,000 = 60,000 cm on the ground, and 60,000 ÷ 100,000 = **0.6 km** (600 m).", wrongs:[{v:60000, tol:0, why:"You have the distance in centimeters. Divide by 100,000 to get kilometers."},{v:6, tol:0, why:"Check how you changed the units: 60,000 cm is 600 m, which is 0.6 km."},{v:600, tol:0, why:"You have the distance in meters, but the question asks for kilometers."}]},
-    {id:"e2u5-l12-x3", after:2, type:"number", q:"The flood map’s district has **180,000** people. **45** of them were injured in floods last year. What is the injury rate **per 1,000 people**?", answer:0.25, tol:0.001, unit:"per 1,000", why:"45 ÷ 180,000 = 0.00025 injuries per person. Multiply by 1,000 and you get **0.25 per 1,000** people.", wrongs:[{v:4000, tol:1, why:"You divided 180,000 by 45. Divide the number of injuries by the population."},{v:25, tol:0, why:"You multiplied by 100,000, but the question asks for the rate per 1,000."}]},
+    {id:"e2u5-l12-x3", after:2, type:"number", q:"A district has **180,000** people. **45** of them were injured in floods last year. What is the injury rate **per 1,000 people**?", answer:0.25, tol:0.001, unit:"per 1,000", why:"45 ÷ 180,000 = 0.00025 injuries per person. Multiply by 1,000 and you get **0.25 per 1,000** people.", wrongs:[{v:4000, tol:1, why:"You divided 180,000 by 45. Divide the number of injuries by the population."},{v:25, tol:0, why:"You multiplied by 100,000, but the question asks for the rate per 1,000."}]},
     {id:"e2u5-l12-x4", after:3, type:"spot", q:"A school textbook shows a world map titled “Coffee exports”. Tap each feature that is a **problem** for comparing countries.", ask:"a problem", parts:[
       {t:"The title and the year of the data, 2023, are printed at the top.", flag:false, why:"It’s good practice to give a map a clear title and a date."},
       " ",
@@ -1531,7 +1531,7 @@ ICA.addUnit({
   ],
   bank:[
    /* ---- Lesson 1 (e2u5-l1) ---- */
-   {id:"e2u5-q01", lesson:"e2u5-l1", level:1, q:"Which question sums up what geography studies, according to the companion textbook?", options:[
+   {id:"e2u5-q01", lesson:"e2u5-l1", level:1, q:"Which question sums up what geography studies?", options:[
      {t:"What is where, and why?", ok:true, why:"Geographers ask where things are and why they’re there."},
      {t:"What happened, and when did it happen?", why:"That’s closer to the central question of history. Geography’s question is about place."},
      {t:"How do people make choices with scarce resources?", why:"Choices with scarce resources are what economics studies, as it’s usually defined."},
@@ -1541,14 +1541,14 @@ ICA.addUnit({
      {t:"Why people move from villages to growing cities", why:"When people move to another place, that’s migration, a topic in human geography."},
      {t:"Where languages are spoken across a region", why:"People speak languages, so this is a topic in human geography."},
      {t:"How rivers wear away rock and shape valleys over time", ok:true, why:"Rivers and the landforms they shape belong to physical geography."}]},
-   {id:"e2u5-q03", lesson:"e2u5-l1", level:2, q:"Kenji says: “Geography is just memorizing capitals.” Which reply fits the lesson best?", options:[
+   {id:"e2u5-q03", lesson:"e2u5-l1", level:2, q:"Kenji says: “Geography is just memorizing capitals.” Which reply is best?", options:[
      {t:"He is right: names are the main content of geography.", why:"It helps to know names, but geography explains patterns. It asks why things are where they are."},
      {t:"Geography is only about rocks and weather, so capitals don’t matter.", why:"Geography is about more than that. Human geography studies people, cities and politics too."},
      {t:"Geography explains why things are where they are, like why a market grew at a crossroads.", ok:true, why:"The most important question in geography is why something is in a certain place."},
      {t:"Geography is mostly the study of the past, so it is about old capitals and the empires that built them.", why:"Geography can use history, but it’s mainly about space and place."}]},
    {id:"e2u5-q04", lesson:"e2u5-l1", level:2, q:"Which example shows **people changing the environment**?", options:[
      {t:"Farmers plant drought-tolerant crops because the region is dry", why:"This is the other way around. The dry environment shapes what the farmers do."},
-     {t:"River water taken for irrigation makes a large lake shrink", ok:true, why:"People decided how to use the water, and that changed the lake, as in the Aral Sea case."},
+     {t:"River water taken for irrigation makes a large lake shrink", ok:true, why:"People decided how to use the water, and that changed the lake, as happened to the Aral Sea."},
      {t:"A town grows at a sheltered natural harbor", why:"Here the environment gives people a good place to build."},
      {t:"Houses in a hot region are built with thick walls", why:"Here the climate shapes how people build."}]},
    {id:"e2u5-q05", lesson:"e2u5-l1", level:3, q:"Lucía maps heat illness in her city and sees that cases cluster in neighborhoods with few trees. What should she do next, as a geographer?", options:[
@@ -1556,7 +1556,7 @@ ICA.addUnit({
      {t:"Conclude that trees prevent heat illness and stop there", why:"The pattern is a clue, but it doesn’t prove anything yet. The neighborhoods may differ in other ways that matter."},
      {t:"Ignore the pattern, because maps can’t help explain health", why:"A pattern on a map is often the first clue to a cause."},
      {t:"Study the whole country instead, because one city is too small a scale to show any pattern that means something", why:"The pattern is in one city, so the local scale is the right place to start."}]},
-   {id:"e2u5-q06", lesson:"e2u5-l1", level:3, q:"A report on the shrinking Aral Sea says that Soviet planners from the 1960s took river water for cotton, and fishing towns lost their livelihoods. Which statement best follows the primer’s approach?", options:[
+   {id:"e2u5-q06", lesson:"e2u5-l1", level:3, q:"A report on the shrinking Aral Sea says that Soviet planners from the 1960s took river water for cotton, and fishing towns lost their livelihoods. How should a geographer write about this?", options:[
      {t:"Blame the people of the region for using too much water", why:"The record shows that the government planned this. It doesn’t say that the local people did anything wrong."},
      {t:"Say that nobody was responsible, because lakes in dry regions always shrink and grow by themselves over time", why:"The record shows that people’s decisions caused the change, so it’s accurate to name them."},
      {t:"Avoid the topic, because it is political", why:"Geographers do study cases like this, and they report the evidence with care."},
@@ -1614,7 +1614,7 @@ ICA.addUnit({
      {t:"It has a warm, wet climate and fertile soil", why:"Climate and soil are part of the site."},
      {t:"Its old town has narrow, winding streets", why:"The streets are one of the city’s human characteristics. They don’t tell you how it’s connected to other places."}]},
    {id:"e2u5-q17", lesson:"e2u5-l3", level:3, q:"A port town grew rich for centuries. Then a canal opened elsewhere, and ships stopped passing it. Its harbor and land are unchanged. What best explains its decline?", options:[
-     {t:"Its situation weakened", ok:true, why:"A town’s situation depends on its routes. Here the ships took a new route, and Timbuktu’s case was similar."},
+     {t:"Its situation weakened", ok:true, why:"A town’s situation depends on its routes. Here the ships took a new route, and something similar happened to Timbuktu."},
      {t:"Its site became poorer", why:"The question says that the harbor and the land are unchanged."},
      {t:"Its absolute location moved", why:"A town’s coordinates stay the same when trade routes change."},
      {t:"People there lost their sense of place", why:"People’s feelings may have changed, but the question describes a change in routes."}]},

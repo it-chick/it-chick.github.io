@@ -513,7 +513,7 @@ ICA.addUnit({
     {id:"d1u12-l3-x5", after:5, type:"spot", q:"Ana fills in a short sign-up form. Tap the parts that are design problems.", ask:"design problems", parts:[
       {t:"Label above each field", flag:false, why:"It’s good to have a label above each field, because it stays visible."},
       " · ",
-      {t:"“Send me offers” already checked", flag:true, why:"If a box is already checked, people get a choice that they didn’t make. You’ll read more about this in lesson 11."},
+      {t:"“Send me offers” already checked", flag:true, why:"If a box is already checked, people get a choice that they didn’t make. That isn’t a fair default."},
       " · ",
       {t:"Date of birth required for a newsletter", flag:true, why:"A newsletter doesn’t need a date of birth. Ask only for what you need."},
       " · ",
@@ -1144,7 +1144,7 @@ ICA.addUnit({
       {t:"AAA for every page", why:"AAA is the strictest level. The W3C doesn’t expect whole sites to meet it."},
       {t:"WCAG has no levels", why:"WCAG has three levels: A, AA and AAA."}
     ]},
-    {id:"d1u12-l6-x3", after:2, type:"mcq", q:"The lab shows “4.48 (just under 4.5)” for 14-px text. Does it pass WCAG level AA?", options:[
+    {id:"d1u12-l6-x3", after:2, type:"mcq", q:"A contrast checker shows “4.48 (just under 4.5)” for 14-px text. Does it pass WCAG level AA?", options:[
       {t:"No, 4.5 : 1 is the minimum", ok:true, why:"WCAG uses the exact value, and 4.48 is a little below 4.5."},
       {t:"Yes: 4.48 rounds up to 4.5", why:"You can’t round the number. WCAG uses the exact value."},
       {t:"Yes: 14 px counts as large text", why:"Text only counts as large from 24 px, or from about 18.66 px if it’s bold."},
@@ -1162,7 +1162,7 @@ ICA.addUnit({
       {t:"The phone books two tables, one for each of the two names", why:"A button does only one thing, even if its name and its label are different."},
       {t:"Nothing is wrong, because names never matter", why:"Names do matter, because assistive technology uses them to find buttons and fields."}
     ]},
-    {id:"d1u12-l6-x6", after:0, type:"match", q:"Microsoft’s inclusive design guide shows the same need as permanent, temporary or situational. Match each person to the type.", pairs:[["Ahmad has one arm","Permanent","Ahmad’s condition is lasting, so it’s permanent."],["Ji-woo broke her wrist last week","Temporary","Ji-woo’s wrist will heal, so the need is temporary."],["Rafael is holding a sleeping baby","Situational","Rafael has only one free hand at the moment, because of the situation."]]},
+    {id:"d1u12-l6-x6", after:0, type:"match", q:"Microsoft’s inclusive design guide says a need can be permanent, temporary or situational. Match each person to the type.", pairs:[["Ahmad has one arm","Permanent","Ahmad’s condition is lasting, so it’s permanent."],["Ji-woo broke her wrist last week","Temporary","Ji-woo’s wrist will heal, so the need is temporary."],["Rafael is holding a sleeping baby","Situational","Rafael has only one free hand at the moment, because of the situation."]]},
     {id:"d1u12-l6-x7", after:12, type:"mcq", q:"A company adds a one-line “accessibility overlay” widget to its website. Is the site now accessible?", options:[
       {t:"No: overlays can’t replace accessible design", ok:true, why:"Many experts and disabled users have criticized overlays."},
       {t:"Yes, the widget finds and fixes every problem automatically", why:"No tool can judge every problem. For example, it can’t tell if alt text is poor or an error message is unclear."},
@@ -1482,7 +1482,7 @@ ICA.addUnit({
       {t:"It applies to studies that measure exact times", why:"If you want to measure numbers, you need far more people. Nielsen suggested about 20."},
       {t:"It says one person is enough for any test", why:"In Nielsen’s model, one person finds only about 31% of the problems."}
     ]},
-    {id:"d1u12-l8-x3", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><path class="d-ink" d="M40 14 V124 H320" stroke-width="1.5"/><path class="d-ink" d="M40 124 L58.7 90 L77.3 66.4 L96 50.2 L114.7 39 L133.3 31.2 L152 25.9 L189.3 19.6 L226.7 16.6 L320 14.4" stroke-width="2.5" stroke-linejoin="round"/><text x="34" y="18" text-anchor="end" class="s">100%</text><text x="34" y="128" text-anchor="end" class="s">0</text><text x="133" y="140" text-anchor="middle" class="s">5</text><text x="227" y="140" text-anchor="middle" class="s">10</text><text x="320" y="140" text-anchor="middle" class="s">15</text></svg>', alt:"The same rising curve as in the lesson: steep at first, then almost flat after about 10 people.", q:"What does the shape of this curve say?", options:[
+    {id:"d1u12-l8-x3", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><path class="d-ink" d="M40 14 V124 H320" stroke-width="1.5"/><path class="d-ink" d="M40 124 L58.7 90 L77.3 66.4 L96 50.2 L114.7 39 L133.3 31.2 L152 25.9 L189.3 19.6 L226.7 16.6 L320 14.4" stroke-width="2.5" stroke-linejoin="round"/><text x="34" y="18" text-anchor="end" class="s">100%</text><text x="34" y="128" text-anchor="end" class="s">0</text><text x="133" y="140" text-anchor="middle" class="s">5</text><text x="227" y="140" text-anchor="middle" class="s">10</text><text x="320" y="140" text-anchor="middle" class="s">15</text></svg>', alt:"A rising curve: steep at first, then almost flat after about 10 people.", q:"This curve shows the problems found as more people test a design. What does its shape say?", options:[
       {t:"Each extra person finds fewer new problems", ok:true, why:"The curve gets flatter, because later people mostly find the same problems again."},
       {t:"Testing more people always doubles what you find", why:"The curve gets flatter as you add people, so you don’t find twice as much."},
       {t:"Testing with five people finds nothing", why:"With five people, the model shows about 85% of the problems."},
@@ -1506,7 +1506,7 @@ ICA.addUnit({
       {t:"Groups of five found about a third of the problems on average", why:"The average was much higher: 85%."},
       {t:"Each group of five found exactly 85% of the problems", why:"The average was 85%, but single groups found from 55% to almost 100%."}
     ]},
-    {id:"d1u12-l8-x11", after:3, type:"match", q:"Match each part of a test plan to an example from the booking test.", pairs:[["Goal","Can people book a table for a given day and time?","The goal says what you want to learn from the test."],["People","Customers of different ages who sometimes eat out","You need people who are like your real users."],["Task scenario","“You’d like dinner here on Friday at 7:30. Arrange it.”","The scenario describes a real situation and doesn’t name the button."],["Consent","“May I take notes? You can stop at any time.”","You ask for consent before the session starts."]]}
+    {id:"d1u12-l8-x11", after:3, type:"match", q:"Match each part of a test plan to an example. The test is about booking a table.", pairs:[["Goal","Can people book a table for a given day and time?","The goal says what you want to learn from the test."],["People","Customers of different ages who sometimes eat out","You need people who are like your real users."],["Task scenario","“You’d like dinner here on Friday at 7:30. Arrange it.”","The scenario describes a real situation and doesn’t name the button."],["Consent","“May I take notes? You can stop at any time.”","You ask for consent before the session starts."]]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"One task for something you run", how:["Think of something people use that you can change: a club sign-up form, a shared spreadsheet, a notice.","Write one task scenario for it, in everyday words that don’t name its buttons."]},
@@ -1767,7 +1767,7 @@ ICA.addUnit({
     {id:"d1u12-l9-x4", after:2, type:"mcq", q:"On a booking screen, Reserve is a big dark button and Cancel is a quieter text button. Is this a dark pattern?", options:[
       {t:"No: booking is what people came to do", ok:true, why:"The strong button helps people do what they want to do, and Cancel is still easy to find."},
       {t:"Yes: every difference in emphasis is a trick", why:"It’s normal that one button stands out more. It becomes deceptive when it works against the person."},
-      {t:"Yes: all buttons must be exactly the same color", why:"Different button colors are fine. Lesson 2 even asks for one primary button on each screen."},
+      {t:"Yes: all buttons must be exactly the same color", why:"Different button colors are fine. A screen usually has one primary button that stands out."},
       {t:"Only if Reserve is green", why:"You can’t tell from the color alone whether a button is deceptive."}
     ]},
     {id:"d1u12-l9-x5", after:1, type:"spot", q:"Oluwaseun is about to pay for a concert ticket. Tap the parts of this checkout that are deceptive patterns.", ask:"deceptive patterns", parts:[
@@ -1944,7 +1944,7 @@ ICA.addUnit({
       {t:"A list of the fonts you like", why:"Developers need the fonts that you use, as tokens and with their sizes."},
       {t:"Nothing; developers prefer to guess", why:"If developers have to guess, the result looks different and they have to do it again."}
     ]},
-    {id:"d1u12-l10-x2", after:1, type:"match", q:"Match each design word to the CSS property that builds it.", pairs:[["Space inside a button, around its words","padding","Padding is inside the box, around the words."],["Space between two boxes","margin or gap","Both margin and gap make space outside the box."],["How round the corners are","border-radius","You know this setting as Corners in the Design Lab."],["The smallest height a button may have","min-height","With min-height, a button can get taller, but it can’t get lower than this height."]]},
+    {id:"d1u12-l10-x2", after:1, type:"match", q:"Match each design word to the CSS property that builds it.", pairs:[["Space inside a button, around its words","padding","Padding is inside the box, around the words."],["Space between two boxes","margin or gap","Both margin and gap make space outside the box."],["How round the corners are","border-radius","With border-radius, you decide how round the corners of a box are."],["The smallest height a button may have","min-height","With min-height, a button can get taller, but it can’t get lower than this height."]]},
     {id:"d1u12-l10-x3", after:1, type:"mcq", q:"Which set of spacing values follows an 8-point grid?", options:[
       {t:"8, 16, 24, 40", ok:true, why:"You can divide all of these numbers by 8."},
       {t:"10, 15, 20, 25", why:"These numbers are multiples of 5, not of 8."},
@@ -1957,7 +1957,7 @@ ICA.addUnit({
       {t:"Makes the color darker", why:"With var(), you only read a value. You don’t change it."},
       {t:"Checks the contrast of the color against white", why:"CSS doesn’t check the contrast, so the designer has to do that."}
     ]},
-    {id:"d1u12-l10-x5", after:3, type:"mcq", q:"Why does the code use `min-height: 52px` instead of a fixed height?", options:[
+    {id:"d1u12-l10-x5", after:3, type:"mcq", q:"Why might the code for a button use `min-height: 52px` instead of a fixed height?", options:[
       {t:"So the button can grow when words wrap", ok:true, why:"Long labels and large text need more room. If the height is fixed, they get cut off."},
       {t:"Because fixed heights are not allowed in CSS", why:"CSS allows fixed heights. They cause problems when the real words are longer."},
       {t:"To make the button load faster", why:"The height of a button doesn’t change how fast it loads."},
@@ -2086,13 +2086,13 @@ ICA.addUnit({
       {t:"A", ok:true, why:"Only one button is strong, and the photo and the other choices stand out less."},
       {t:"B", why:"You still notice the photo, the badge and the big yellow button before the small dark one."}
     ]},
-    {id:"d1u12-l11-x4", after:5, type:"mcq", q:"What is the best thing to do with the big “ORDER DELIVERY INSTEAD” button?", options:[
+    {id:"d1u12-l11-x4", after:5, type:"mcq", q:"A table-booking screen has a small “Reserve” button and a big orange “ORDER DELIVERY INSTEAD” button. What is the best thing to do with the orange one?", options:[
       {t:"Keep it as a quiet text button", ok:true, why:"Some people want delivery, but most come to this screen to book a table."},
       {t:"Delete it, because only booking matters to anyone", why:"Some people really want delivery, so don’t take the choice away."},
       {t:"Keep it big and orange", why:"A big orange button would still compete with Reserve."},
       {t:"Hide it behind a swipe", why:"People can’t see a gesture, so it would be hard to find."}
     ]},
-    {id:"d1u12-l11-x5", after:5, type:"mcq", q:"The restaurant really does offer 20% off food before 6 p.m. How should the redesign show it?", options:[
+    {id:"d1u12-l11-x5", after:5, type:"mcq", q:"On a table-booking screen, Reserve is the main button. The restaurant really does offer 20% off food before 6 p.m. How should the screen show it?", options:[
       {t:"As a short line that doesn’t compete", ok:true, why:"The offer is true, so show it, but don’t let it stand out more than Reserve."},
       {t:"As a huge red circle on the photo", why:"A huge red circle would get more attention than Reserve."},
       {t:"With a countdown that restarts every visit", why:"If the countdown starts again on every visit, it’s false urgency."},
@@ -2104,11 +2104,11 @@ ICA.addUnit({
       {t:"Ignore it, because one person isn’t enough", why:"Many real users could have the same problem as Tomás."},
       {t:"Make the time text red so that everyone notices it", why:"Red doesn’t tell people that they can change the time. A row with an arrow does."}
     ]},
-    {id:"d1u12-l11-x7", after:5, type:"mcq", q:"Your final screen has Reserve’s bottom edge 6 px above the bottom of the screen. Which lesson’s advice does that break?", options:[
-      {t:"Lesson 6: keep buttons out of the system bars", ok:true, why:"Many phones need about 34 px at the bottom for the home indicator."},
-      {t:"Lesson 11: honest design", why:"A button near the edge doesn’t trick anyone. It’s a problem of reach and of the safe area."},
-      {t:"Lesson 8: tokens", why:"Tokens are values that you share between screens. They don’t tell you how close a button can be to the edge."},
-      {t:"No lesson: buttons should touch the very bottom edge of the screen", why:"The home indicator is at the very bottom, so a button there can get in its way."}
+    {id:"d1u12-l11-x7", after:5, type:"mcq", q:"A phone screen’s Reserve button ends just 6 px above the bottom of the screen. Which advice does that break?", options:[
+      {t:"Keep buttons out of the system bars", ok:true, why:"Many phones need about 34 px at the bottom for the home indicator."},
+      {t:"Don’t trick people with the design", why:"A button near the edge doesn’t trick anyone. It’s a problem of reach and of the safe area."},
+      {t:"Use tokens for shared values", why:"Tokens are values that you share between screens. They don’t tell you how close a button can be to the edge."},
+      {t:"None: buttons should touch the very bottom edge of the screen", why:"The home indicator is at the very bottom, so a button there can get in its way."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2595,7 +2595,7 @@ ICA.addUnit({
      {t:"A free text field", why:"It takes longer to type an answer, and it’s harder to count the results."},
      {t:"A switch", why:"A switch turns one setting on or off."}
    ]},
-   {id:"d1u12-q15", lesson:"d1u12-l3", level:2, q:"After an error, a form clears every field. What does this break?", options:[
+   {id:"d1u12-q15", lesson:"d1u12-l3", level:2, q:"After an error, a form clears every field. Which rule for forms does this break?", options:[
      {t:"Keep what people typed", ok:true, why:"People have to type everything again, and some of them give up."},
      {t:"Use inline validation", why:"Inline validation is about when you show an error, not about clearing the fields."},
      {t:"Ask less", why:"The form doesn’t ask too many questions here. It loses the answers."},
@@ -2811,7 +2811,7 @@ ICA.addUnit({
      {t:"Stay completely silent", why:"You want people to talk in this kind of test."},
      {t:"Vote on their favorite colors", why:"If people vote on colors, you’ve made an opinion survey."}
    ]},
-   {id:"d1u12-q44", lesson:"d1u12-l8", level:2, q:"Ioana wants to test a sign-up page for both students and teachers. Following Nielsen, how many people?", options:[
+   {id:"d1u12-q44", lesson:"d1u12-l8", level:2, q:"Ioana wants to test a sign-up page for both students and teachers. Following Nielsen’s advice, how many people are needed?", options:[
      {t:"About three or four from each group", ok:true, why:"Students and teachers may have different problems, so each group needs its own small sample."},
      {t:"Five in total, mixed", why:"Nielsen’s model with five people only works if the users are similar."},
      {t:"One from each group", why:"If you test only one person, the result can be misleading."},
@@ -2896,8 +2896,8 @@ ICA.addUnit({
      {t:"Yes, unless every button looks the same", why:"If all the buttons look equal, it’s harder for people to do the main task."},
      {t:"Yes, if Reserve uses the brand color", why:"The color doesn’t decide this. Ask whose goal the strong button serves."}
    ]},
-   {id:"d1u12-q52", lesson:"d1u12-l9", level:3, q:"A manager says: “The checked box doubles newsletter sign-ups.” What is the strongest reply?", options:[
-     {t:"Trust and law risks, plus an honest test", ok:true, why:"Count the complaints and the unsubscribes too, and offer a design where people really choose."},
+   {id:"d1u12-q52", lesson:"d1u12-l9", level:3, q:"A manager says: “The already-checked box doubles newsletter sign-ups.” What is the strongest reply?", options:[
+     {t:"Point to trust and law risks, and test an honest version", ok:true, why:"Count the complaints and the unsubscribes too, and offer a design where people really choose."},
      {t:"Agree; numbers are numbers", why:"Some people signed up without choosing to, so the number doesn’t show real interest."},
      {t:"Make the checked box smaller so fewer people notice it", why:"If people notice the box even less, the design is more deceptive than before."},
      {t:"Remove the newsletter completely", why:"You don’t have to remove it. Let people choose the newsletter themselves."}
@@ -2958,21 +2958,21 @@ ICA.addUnit({
      {t:"Choosing a photo", why:"You can only choose a good photo when you know what the screen is for."},
      {t:"Adding more buttons", why:"If you add more buttons, the screen usually gets more cluttered."}
    ]},
-   {id:"d1u12-q62", lesson:"d1u12-l11", level:2, q:"In the cluttered screen, which part most likely pulled taps away from Reserve?", options:[
-     {t:"The big orange delivery button", ok:true, why:"The delivery button was larger and brighter than Reserve."},
+   {id:"d1u12-q62", lesson:"d1u12-l11", level:2, q:"On a cluttered table-booking screen, which part would most likely pull taps away from the Reserve button?", options:[
+     {t:"The big orange delivery button", ok:true, why:"The delivery button is large and bright, so it competes with Reserve for attention."},
      {t:"The restaurant’s name", why:"The name helps people see where they are, and it doesn’t ask for a tap."},
      {t:"The date line", why:"People need the date to book a table."},
      {t:"The thin top bar at the very top of the screen", why:"The thin top bar doesn’t look like something you’d tap."}
    ]},
-   {id:"d1u12-q63", lesson:"d1u12-l11", level:2, q:"Which change makes the date, time and people look changeable?", options:[
+   {id:"d1u12-q63", lesson:"d1u12-l11", level:2, q:"On a booking screen, which change makes the date, time and number of people look changeable?", options:[
      {t:"Rows with a value and an arrow", ok:true, why:"People know rows with arrows from other apps, so they understand that they can tap them."},
      {t:"Making them bold", why:"Bold text still looks like plain text, not like something you can change."},
      {t:"Making them red", why:"A red color doesn’t tell people that they can tap here."},
      {t:"Hiding them under the photo", why:"If the details are under the photo, nobody can find them."}
    ]},
-   {id:"d1u12-q64", lesson:"d1u12-l11", level:3, q:"Your final screen passes every rubric line, but your tester tapped the photo first. What should you do?", options:[
-     {t:"Note it, and make the photo less dominant", ok:true, why:"The rubric is only a guide. You’ve seen what a real person does, so use that."},
-     {t:"Ignore it; the rubric passed", why:"What a real person does matters more than a checklist."},
+   {id:"d1u12-q64", lesson:"d1u12-l11", level:3, q:"Your design passes every check on your list, but your tester tapped the photo first. What should you do?", options:[
+     {t:"Note it, and make the photo less dominant", ok:true, why:"A checklist is only a guide. You’ve seen what a real person does, so use that."},
+     {t:"Ignore it; the checklist passed", why:"What a real person does matters more than a checklist."},
      {t:"Tell the tester they were wrong", why:"You’re testing the design, so the tester can’t be wrong."},
      {t:"Make the photo bigger so it is clearly not a button", why:"A bigger photo gets even more attention."}
    ]},
@@ -2982,7 +2982,7 @@ ICA.addUnit({
      {t:"To use it again for real users", why:"Real users should get the final version."},
      {t:"Because the first try is always the best", why:"Your first try usually isn’t your best one."}
    ]},
-   {id:"d1u12-q66", lesson:"d1u12-l11", level:2, q:"The “20% OFF” badge is a real offer. What is the honest, well-designed way to show it?", options:[
+   {id:"d1u12-q66", lesson:"d1u12-l11", level:2, q:"A table-booking screen has a Reserve button and a “20% OFF” badge for a real offer. What is the honest, well-designed way to show the offer?", options:[
      {t:"A short line of text near the details", ok:true, why:"The offer is true, and in this size it doesn’t compete with Reserve."},
      {t:"A big red circle over the photo", why:"A big red circle would compete with Reserve."},
      {t:"A flashing banner", why:"Flashing distracts people, and it can even harm some of them."},

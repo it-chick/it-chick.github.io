@@ -748,7 +748,7 @@ ICA.addUnit({
               why: "You divided √(0.4 × 0.6) by n (0.49 ÷ 900). Divide p × (1 − p) by n first, and then take the square root."
             }
           ],
-          hint2: "=SQRT(0.4*0.6/900) in the practice sheet.",
+          hint2: "In a spreadsheet: =SQRT(0.4*0.6/900).",
           after: 2
         },
         {
@@ -1758,12 +1758,12 @@ ICA.addUnit({
         {
           id: "t3u6-l3-x2",
           type: "mcq",
-          q: "Amara’s shuffling test gives p ≈ 0.021. Which sentence states correctly what that means?",
+          q: "With a new guide, people finished a task 3.5 minutes faster on average than with the old one (17.2 against 20.7). A shuffling test gives p ≈ 0.021. Which sentence says correctly what that means?",
           options: [
             {
               t: "Chance alone would give a gap this big about 2% of the time",
               ok: true,
-              why: "Suppose the guide made no difference. Then random splitting would still give a gap of 3.5 minutes or more (either way) about 2% of the time. Amara’s shuffles measured how often chance alone does this."
+              why: "Suppose the guide made no difference. Then random splitting would still give a gap of 3.5 minutes or more (either way) about 2% of the time. The shuffles measured how often chance alone does this."
             },
             {
               t: "There is a 2.1% chance that the new guide doesn’t really work at all",
@@ -1775,7 +1775,7 @@ ICA.addUnit({
             },
             {
               t: "97.9% of people will be faster with the new guide",
-              why: "A p-value isn’t about individual people. Several people with the new guide were slower than some people with the old one."
+              why: "A p-value isn’t about individual people. It says how often chance alone would give a gap this big."
             }
           ],
           after: 2
@@ -2077,7 +2077,7 @@ ICA.addUnit({
             {
               t: "It is well above 0.05, because t is less than 1 standard error from 0",
               ok: true,
-              why: "When t is about 1, roughly a third of the t curve is in the two tails, as T.DIST.2T(1, df) showed. A gap this small is quite normal under H₀."
+              why: "When t is about 1, roughly a third of the t curve is in the two tails. A gap this small is quite normal under H₀."
             },
             {
               t: "It is below 0.05, because t is positive",
@@ -2394,7 +2394,7 @@ ICA.addUnit({
         {
           id: "t3u6-l3-x6",
           type: "mcq",
-          q: "Sione’s typing data give p = 0.003 with a paired t-test but p = 0.53 when the before and after scores are treated as two independent groups. Why the big difference?",
+          q: "Sione measured 8 people’s typing speed before and after practice. A paired t-test gives p = 0.003, but treating the two sets of scores as independent groups gives p = 0.53. Why the big difference?",
           options: [
             {
               t: "Pairing removes the large differences between people and tests each person’s change, which was consistently positive",
@@ -2466,7 +2466,7 @@ ICA.addUnit({
             ],
             [
               "Whether preferred drink (tea, coffee, neither) differs between two age groups",
-              "Not a t-test: a chi-square test (Lesson 8)",
+              "Not a t-test: a chi-square test",
               "Both variables are categories, so there are no means to compare."
             ]
           ],
@@ -2753,7 +2753,7 @@ ICA.addUnit({
         {
           id: "t3u6-l4-x1",
           type: "number",
-          q: "In the library table, 140 members are 40 and over, and 110 members in total prefer email (out of 300). Under independence, how many members 40 and over would you expect to prefer email? (Two decimal places.)",
+          q: "In a library survey of 300 members, 140 are 40 and over, 110 prefer email, and 46 are in both groups. If age and preference were independent, how many members 40 and over would you expect to prefer email? (Two decimal places.)",
           answer: 51.33,
           tol: 0.01,
           unit: "members",
@@ -2836,7 +2836,7 @@ ICA.addUnit({
         {
           id: "t3u6-l4-x2",
           type: "mcq",
-          q: "The chi-square test for the library table gives χ² = 8.41, df = 2, p = 0.015. Which conclusion is best?",
+          q: "In a survey of 300 library members, 13.8% of those under 40 prefer phone calls, against 27.1% of those 40 and over. A chi-square test of age group and contact method gives χ² = 8.41, df = 2, p = 0.015. Which conclusion is best?",
           options: [
             {
               t: "The data suggest preference is associated with age group",
@@ -3135,7 +3135,7 @@ ICA.addUnit({
         {
           id: "t3u6-l4-x4",
           type: "number",
-          q: "Using ŷ = 47.47 + 4.2x, what is the residual for the learner who practiced 3 hours and scored 55? (Two decimal places.)",
+          q: "A line predicts test scores from hours of practice: ŷ = 47.47 + 4.2x. What is the residual for a learner who practiced 3 hours and scored 55? (Two decimal places.)",
           answer: -5.07,
           tol: 0.01,
           unit: "points",
@@ -3154,7 +3154,7 @@ ICA.addUnit({
             {
               v: -7.17,
               tol: 0.01,
-              why: "You compared the score with the mean score (55 − 62.17). A residual compares it with what the line predicts for 3 hours."
+              why: "You compared the score with the mean score of all the learners (55 − 62.17). A residual compares it with what the line predicts for 3 hours."
             }
           ],
           after: 1
@@ -3189,7 +3189,7 @@ ICA.addUnit({
         {
           id: "t3u6-l4-x6",
           type: "match",
-          q: "Match each regression term to its meaning for the practice data.",
+          q: "For six learners who practiced 1 to 6 hours, the line ŷ = 47.47 + 4.2x predicts test scores. Match each regression term to its meaning.",
           pairs: [
             [
               "Slope, 4.2",
@@ -3639,7 +3639,7 @@ ICA.addUnit({
             {
               t: "In small studies, only unusually large estimates reach significance, so significant small-study effects tend to be exaggerated",
               ok: true,
-              why: "This is called the winner’s curse, and you saw it in the simulation. With 20 people per group, the significant estimates were 66% too big on average."
+              why: "This is called the winner’s curse. In a simulation with 20 people per group, for example, the significant estimates were 66% too big on average."
             },
             {
               t: "The second study must have been done wrongly",
@@ -5363,7 +5363,7 @@ ICA.addUnit({
         },
         {
           t: "His simulation must have a mistake, because averages are always normal",
-          why: "When the population is skewed, averages of small samples are skewed too. You saw this in the waiting-time example."
+          why: "When the population is skewed, averages of small samples are skewed too, so this is no sign of a mistake."
         }
       ]
     },
@@ -5721,7 +5721,7 @@ ICA.addUnit({
       id: "t3u6-q18",
       lesson: "t3u6-l2",
       level: 2,
-      q: "A Numbers user calculates a margin for 12 loaves with `CONFIDENCE(0.05, s, 12)` and gets 3.34 g instead of 3.75 g. Why?",
+      q: "In Apple Numbers, `CONFIDENCE(0.05, s, 12)` gives a margin of 3.34 g for the mean weight of 12 loaves. The correct 95% margin is 3.75 g. Why do they differ?",
       options: [
         {
           t: "CONFIDENCE uses the normal multiplier 1.96, not t*, so the margin is too narrow for a small sample with an estimated SD",

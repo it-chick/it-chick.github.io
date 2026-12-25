@@ -201,9 +201,9 @@ ICA.addUnit({
       answer:"やま",
       wrongs:[
         {v:"さん",
-         why:"サン is the reading that came from Chinese. It’s used in names such as [富士山]{ふじさん}, but a mountain on its own is やま. Lesson 3 explains the two kinds of reading."}
+         why:"サン is the reading that came from Chinese. It’s used in names such as [富士山]{ふじさん}, but a mountain on its own is やま."}
       ],
-      hint:"Look at the furigana on 山 in the table of four types.",
+      hint:"Think of the native Japanese word, not the reading that came from Chinese.",
       why:"When 山 stands on its own, it’s read やま: [山]{やま}, mountain.",
       book:"Write the word for 山 on its own: やま."},
      {id:"e3u4-l1-x3",
@@ -358,7 +358,7 @@ ICA.addUnit({
         {v:"ひとべん", why:"The name uses the on reading of 人, which is ニン, so the radical is called にんべん."},
         {v:"ごんべん", why:"ごんべん is the name of 言, the speech radical. 亻 is the person radical, and its name is にんべん."}
       ],
-      hint:"Look at the table of seven radicals.",
+      hint:"It uses a reading of 人, plus the name for the left position.",
       why:"亻 is called にんべん, and you can see it in [休]{やす}む and [何]{なに}. The べん comes from へん, the name for the left position.",
       book:"Write the name of 亻: にんべん."},
      {id:"e3u4-l6-x2",
@@ -421,11 +421,11 @@ ICA.addUnit({
       type:"order",
       q:"Put the four strokes of 中 (middle) in the standard order.",
       items:[
-        {t:"The short vertical on the left of the box", why:"Rule 6 says that you start a box with its left side."},
+        {t:"The short vertical on the left of the box", why:"You start a box with its left side."},
         {t:"The top and right side of the box, in one stroke that turns the corner",
          why:"The second stroke of a box goes across the top and then down the right side without lifting the pen."},
         {t:"The bottom of the box", why:"The bottom closes the box, so it comes after the top and right side."},
-        {t:"The long vertical through the middle", why:"Rule 7 says that a stroke that cuts through everything comes last."}
+        {t:"The long vertical through the middle", why:"A stroke that cuts through everything comes last."}
       ]},
      {id:"e3u4-l1-x7",
       after:5,
@@ -435,7 +435,7 @@ ICA.addUnit({
         {t:"右 starts with the slanting ノ; 左 starts with the horizontal 一",
          ok:true,
          why:"右 starts with the slanting ノ and breaks the usual pattern, while 左 starts with the horizontal 一. This pair is famous for it, so practice both."},
-        {t:"Both start with the horizontal 一, as rule 3 says", why:"Rule 3 works for 左, but 右 starts with the slanting stroke."},
+        {t:"Both start with the horizontal 一, which is the usual pattern", why:"The usual pattern works for 左, but 右 starts with the slanting stroke."},
         {t:"Both start with the slanting ノ", why:"右 does start with the slanting ノ, but 左 starts with the horizontal stroke."},
         {t:"The order doesn’t matter for these two",
          why:"Japanese schools teach a standard order for both kanji. They’re often taught side by side because their orders differ."}
@@ -2538,7 +2538,7 @@ ICA.addUnit({
      {id:"e3u4-l5-x6",
       after:3,
       type:"sort",
-      q:"It is a weekday afternoon. Can you go in now?",
+      q:"It’s a weekday afternoon, and you see one of these signs on a door. Can you go in now?",
       buckets:["Yes, you can go in", "No, not now"],
       items:[
         {t:"[営業中]{えいぎょうちゅう}", b:0, why:"[営業中]{えいぎょうちゅう} means open for business, so you can go in."},
@@ -2566,7 +2566,7 @@ ICA.addUnit({
      {id:"e3u4-l5-x3",
       after:5,
       type:"mcq",
-      q:"In Rodrigo’s message, 「[午後]{ごご}[二時]{にじ}に[駅]{えき}の[東口]{ひがしぐち}で[会]{あ}いませんか。」 What is he doing?",
+      q:"Rodrigo sends Cheska this message: 「[午後]{ごご}[二時]{にじ}に[駅]{えき}の[東口]{ひがしぐち}で[会]{あ}いませんか。」 What is he doing?",
       options:[
         {t:"Inviting Cheska to meet at the station’s east exit at 2 p.m.",
          ok:true,
@@ -2785,7 +2785,7 @@ ICA.addUnit({
      {id:"e3u4-l12-x2",
       after:0,
       type:"type",
-      q:"Another kanji-reading item: type the reading of 今月 (this month).",
+      q:"Type the reading of 今月 (this month).",
       answer:"こんげつ",
       wrongs:[
         {v:"いまつき", why:"You used the kun readings. In the compound 今月, both kanji take their on readings, コン and ゲツ."},
@@ -3469,7 +3469,7 @@ ICA.addUnit({
     {id:"e3u4-q09",
      lesson:"e3u4-l6",
      level:3,
-     q:"Rodrigo wants to learn the 80 N5 kanji. Which plan fits what research and this lesson suggest?",
+     q:"Rodrigo wants to learn the 80 N5 kanji. Which plan fits the research best?",
      options:[
        {t:"About 10 new kanji a day in words, reviewed daily",
         ok:true,
@@ -3751,7 +3751,7 @@ ICA.addUnit({
     {id:"e3u4-q36",
      lesson:"e3u4-l11",
      level:3,
-     q:"Rodrigo wants to remember N5 vocabulary for a long time. Which method best fits this lesson?",
+     q:"Rodrigo wants to remember N5 vocabulary for a long time. Which method is best?",
      options:[
        {t:"Learn words in phrases and pairs, and review daily",
         ok:true,
@@ -3838,7 +3838,7 @@ ICA.addUnit({
     {id:"e3u4-q44",
      lesson:"e3u4-l12",
      level:3,
-     q:"Cheska pressed Good on a Kanji Lab card she had only half remembered. What is the likely effect?",
+     q:"In Kanji Lab, a flashcard tool, Cheska only half remembered a card but pressed “Good”, not “Again”. What is the likely effect?",
      options:[
        {t:"The card comes back later than it should",
         ok:true,

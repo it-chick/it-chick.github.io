@@ -509,7 +509,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u4-l4-x1", type:"sort", q:"Which explanation of the postwar “miracle” does each piece of evidence mainly support?", buckets:["State-led (developmental state)","Markets and the world economy"], items:[
+    {id:"e4u4-l4-x1", type:"sort", q:"Which explanation of Japan’s postwar economic “miracle” does each piece of evidence mainly support?", buckets:["State-led (developmental state)","Markets and the world economy"], items:[
       {t:"MITI used licenses and access to foreign currency to steer investment into steel and machinery.", b:0, why:"The state steers investment here, and that’s the center of Johnson’s argument."},
       {t:"Households saved a large share of their income, giving banks money to lend.", b:1, why:"The savings came from households, not from the state. High saving belongs to the explanation with markets and catching up."},
       {t:"The yen was fixed at 360 to the dollar until 1971, keeping exports cheap.", b:1, why:"This was a favorable international condition, and it was part of the Bretton Woods system."},
@@ -651,7 +651,7 @@ ICA.addUnit({
       {t:"Stay neutral between the United States and the Soviet Union.", why:"The Socialist Party wanted neutrality. Yoshida chose the US alliance."},
       {t:"Use aid to Southeast Asia as the main tool of security policy.", why:"This is closer to the Fukuda Doctrine, which came later (1977). Yoshida focused on the alliance and on recovery at home."}
     ]},
-    {id:"e4u4-l5-x2", type:"sort", q:"Which IR lens would most naturally make each argument about Japan?", buckets:["Realism","Liberalism","Constructivism"], items:[
+    {id:"e4u4-l5-x2", type:"sort", q:"Which theory of international relations (IR) would most likely make each argument about Japan?", buckets:["Realism","Liberalism","Constructivism"], items:[
       {t:"Japan free-rode on US protection while it grew rich.", b:0, why:"Realists would say that Japan made rational use of a stronger ally’s power."},
       {t:"Antimilitarist norms built after 1945 limited Japan’s security choices.", b:2, why:"Katzenstein and Berger made this constructivist argument about norms and identity."},
       {t:"Japan used trade agreements such as the CPTPP to lock in rules that reduce conflict.", b:1, why:"Liberals look at institutions and at how countries depend on each other, and trade agreements are a good example."},
@@ -1468,11 +1468,11 @@ ICA.addUnit({
      {t:"Abandonment", why:"Abandonment is the opposite fear, that your ally won’t help you."},
      {t:"Bandwagoning", why:"Bandwagoning means that a state joins the stronger side. It isn’t a fear inside an alliance."},
      {t:"Soft power", why:"Soft power is about being attractive to others, not about fears inside an alliance."}]},
-   {id:"e4u4-q44", lesson:"e4u4-l5", level:3, q:"Since the 1990s, which corner of the Yoshida Doctrine has changed most, and how?", options:[
+   {id:"e4u4-q44", lesson:"e4u4-l5", level:3, q:"Since the 1990s, which part of the Yoshida Doctrine (US alliance, light arms, economy first) has changed most, and how?", options:[
      {t:"“Light arms”: Japan’s military role has grown.", ok:true, why:"It grew step by step: peacekeeping from 1992, limited collective self-defense from 2014–15, and the 2022 strategy with counterstrike capabilities. Japan still has the alliance and still puts the economy first."},
      {t:"The US alliance: Japan left it in 2015.", why:"Japan didn’t leave the alliance. The two countries work together more closely now."},
      {t:"Economy first: Japan stopped trading with Asia.", why:"Trade with Asia grew, and Japan led the CPTPP in 2018."},
-     {t:"None of them: Japan’s security policy has not changed since 1951.", why:"This lesson describes several major changes since 1951."}]},
+     {t:"None of them: Japan’s security policy has not changed since 1951.", why:"Japan’s security policy has changed in several major ways since 1951."}]},
    {id:"e4u4-q45", lesson:"e4u4-l5", level:2, q:"Which statement about Japan’s statements on the wartime past is accurate?", options:[
      {t:"Japanese governments have apologized; whether that is enough is debated.", ok:true, why:"This is accurate and neutral. The Kōno Statement (1993) and the Murayama Statement (1995) expressed apology and remorse, and people still debate whether they’re enough."},
      {t:"Japan has never made any statement about the war.", why:"Japanese governments have made several statements about the war."},

@@ -116,7 +116,7 @@ ICA.addUnit({
       {t:"Sociology avoids common sense by relying only on theory, never on evidence.", why:"Sociology does the opposite. Its strength is that researchers gather evidence carefully and test their theories against data."},
       {t:"Sociology is about opinions, so there’s no way to say whether it’s more than common sense.", why:"Sociology is more than a collection of opinions. It uses methods such as surveys, observation and experiments, and other people can check the results."}
     ]},
-    {id:"e2u1-l1-x1", after:3, type:"sort", q:"Each situation is described in a particular way. Sort it by whether the description treats it as a personal trouble or a public issue.", buckets:["Personal trouble","Public issue"], items:[
+    {id:"e2u1-l1-x1", after:3, type:"sort", q:"Does each description treat the situation as a personal trouble or as a public issue?", buckets:["Personal trouble","Public issue"], items:[
       {t:"Kenji oversleeps, misses an important exam and has to retake the course.", b:0, why:"The cause and the fix are both in Kenji’s own life: his alarm, his sleep and his course. The description doesn’t mention a wider pattern."},
       {t:"Across a country, young graduates in every region struggle to find jobs that match their training after a recession.", b:1, why:"Many people in different places are affected at once, and the cause is the economy. Mills would call that a public issue."},
       {t:"Ana argues with her sister about who should host a family dinner.", b:0, why:"Ana and her sister disagree inside one family, and the description doesn’t mention a wider social cause. That makes it a personal trouble."},
@@ -514,19 +514,19 @@ ICA.addUnit({
     {id:"e2u1-l3-x4", after:3, type:"mcq", q:"Which critique is most often made of structural functionalism?", options:[
       {t:"It struggles to explain change and can make inequality look necessary.", ok:true, why:"Functionalism focuses on stability and on what each part does for society. It can miss conflict and change, and it can treat inequality as if it were good for everyone."},
       {t:"It focuses so much on conflict that it ignores stability.", why:"People usually make this criticism of conflict theory, which is the opposite perspective."},
-      {t:"It studies only tiny face-to-face interactions.", why:"Functionalism is a macro perspective (Lesson 1), so it looks at whole societies and large structures."},
+      {t:"It studies only tiny face-to-face interactions.", why:"Functionalism is a macro perspective, so it looks at whole societies and large structures."},
       {t:"It refuses to consider institutions such as schools, families or religion.", why:"Functionalists study institutions all the time. Schools, families and religion are central to their work."}
     ]},
     {id:"e2u1-l3-x10", after:4, type:"mcq", q:"A government plans to move a city’s main bus station from the center to the edge of the city, to free land for offices. Which question shows conflict theory most clearly?", options:[
       {t:"Who gains from the new land, and who pays with longer, costlier trips?", ok:true, why:"The move sets off a competition for space and money. Conflict theorists always ask who benefits from that and who pays."},
       {t:"How does a bus station help the city run smoothly?", why:"A functionalist would ask this, because it’s about how one part serves the whole city."},
-      {t:"What does the old bus station mean to people who meet there?", why:"This question is about meanings, like Weber’s *verstehen* (Lesson 3). It doesn’t ask who gains and who pays."},
+      {t:"What does the old bus station mean to people who meet there?", why:"This question is about meanings, like Weber’s *verstehen*. It doesn’t ask who gains and who pays."},
       {t:"How many buses leave the station each hour?", why:"The number of buses is useful to know, but it doesn’t tell you who gains and who loses."}
     ]},
     {id:"e2u1-l3-x7", after:5, type:"mcq", q:"A town’s annual music festival brings in tourists, but some long-time residents complain they’ve been priced out of the town center. Which pair of lenses fits this description best?", options:[
       {t:"Functionalism for the festival’s benefits to the town, and conflict theory for who is being priced out", ok:true, why:"A functionalist would point out how the festival helps the town’s economy and community. A conflict theorist would ask who gains and who loses when prices go up."},
       {t:"Conflict theory for both parts", why:"Conflict theory fits the complaint about prices. But a functionalist would be the one to point out how the festival helps the whole town."},
-      {t:"Positivism for the tourism, and verstehen for the prices", why:"Positivism and *verstehen* are ways of doing research (Lessons 2 and 3). They aren’t lenses that ask what the festival does for the town or who is priced out."},
+      {t:"Positivism for the tourism, and verstehen for the prices", why:"Positivism and *verstehen* are ways of doing research. They aren’t lenses that ask what the festival does for the town or who is priced out."},
       {t:"No sociological lens applies to festivals", why:"You can study a festival from every perspective, because so much social life happens there."}
     ]}
    ],
@@ -2222,7 +2222,7 @@ ICA.addUnit({
    {id:"e2u1-q26", lesson:"e2u1-l3", level:3, q:"A city introduces a congestion charge for driving into the center. Which statement correctly applies a perspective?", options:[
      {t:"A conflict theorist asks if poorer drivers pay a bigger share of their income.", ok:true, why:"Conflict theory asks who bears the costs and who gains. Here, drivers with lower incomes may have fewer alternatives to paying the charge."},
      {t:"A conflict theorist asks only how the charge helps traffic flow smoothly.", why:"A functionalist asks how one part helps the whole system run. Conflict theory asks who gains and who pays."},
-     {t:"A functionalist asks only what the charge means emotionally to individual drivers.", why:"Personal meanings are closer to Weber’s *verstehen* (Lesson 3). A functionalist would ask how the charge affects the city as a system, for example its traffic flow and public transport."},
+     {t:"A functionalist asks only what the charge means emotionally to individual drivers.", why:"Personal meanings are closer to Weber’s *verstehen*. A functionalist would ask how the charge affects the city as a system, for example its traffic flow and public transport."},
      {t:"Neither lens can say anything about transport.", why:"Both lenses can help here. Functionalism asks what transport does for the whole city, and conflict theory asks who gains and who pays."}
    ]},
    {id:"e2u1-q27", lesson:"e2u1-l7", level:2, q:"Why do sociologists often use several theoretical perspectives together?", options:[
@@ -2232,7 +2232,7 @@ ICA.addUnit({
      {t:"Because a study must use exactly five perspectives.", why:"There’s no such rule. Researchers choose the perspectives that fit their question."}
    ]},
    /* ---- Lesson 4 ---- */
-   {id:"e2u1-q28", lesson:"e2u1-l4", level:1, q:"Juma has chosen his research question and read what earlier studies found. In the textbook’s six steps, what does he do next?", options:[
+   {id:"e2u1-q28", lesson:"e2u1-l4", level:1, q:"Juma has chosen his research question and read what earlier studies found. In the usual six steps of sociological research, what does he do next?", options:[
      {t:"Form a hypothesis", ok:true, why:"The six steps are: ask a question, review the literature, form a hypothesis, design and carry out a study, draw conclusions, and report results. Juma has finished the first two."},
      {t:"Report his results", why:"Reporting is the sixth and last step, and Juma doesn’t have any results yet."},
      {t:"Draw conclusions", why:"Drawing conclusions is the fifth step. Juma has to collect data first."},
@@ -2363,7 +2363,7 @@ ICA.addUnit({
    {id:"e2u1-q49", lesson:"e2u1-l3", level:2, q:"Which critique is most often made of conflict theory?", options:[
      {t:"It can overlook the cooperation and shared values that also hold society together.", ok:true, why:"Conflict theory focuses on competition. Stability and cooperation are real too, and it can miss them."},
      {t:"It ignores inequality between groups.", why:"Inequality between groups is the main thing that conflict theorists study."},
-     {t:"It only studies small face-to-face interactions.", why:"Conflict theory is a macro perspective (Lesson 1), so it looks at whole groups and large structures."},
+     {t:"It only studies small face-to-face interactions.", why:"Conflict theory is a macro perspective, so it looks at whole groups and large structures."},
      {t:"It assumes every social pattern helps society stay stable.", why:"People usually make this criticism of functionalism."}
    ]},
    {id:"e2u1-q50", lesson:"e2u1-l3", level:2, q:"A country makes university entrance depend on a single exam. Many students who fail it leave education with no qualification at all. In Merton’s terms, this effect is a…", options:[

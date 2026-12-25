@@ -165,7 +165,7 @@ ICA.addUnit({
       {t:"Your listener is worried about a sick child", why:"The listener’s worry is in the mind, so it’s psychological noise."}]},
     {id:"a1u1-l1-x5", after:8, type:"mcq", q:"Shannon’s 1948 model came from engineering. What is it most useful for when you think about talk?", options:[
       {t:"Seeing what could stop a message from getting through", ok:true, why:"Shannon built the model to study signals and noise, so it can show you where a message might break."},
-      {t:"Explaining how two people build meaning together as they talk", why:"The model is weak at this. You’ll see a model in the next lesson that explains shared meaning better."},
+      {t:"Explaining how two people build meaning together as they talk", why:"The model is weak at this. Other models, such as the transactional model, explain shared meaning better."},
       {t:"Deciding whether a speaker is honest", why:"The model shows how a message travels. It can’t tell you whether the speaker is honest."},
       {t:"Measuring how confident a speaker sounds", why:"The model has a sender, a channel, noise and a receiver, but no part for confidence."}]},
     {id:"a1u1-l1-x6", after:10, type:"order", q:"Put this short announcement in the order the lesson recommends.", items:[
@@ -297,7 +297,7 @@ ICA.addUnit({
     {id:"a1u1-l2-x2", after:1, type:"mcq", q:"In the transactional model, why does the overlap between two people matter?", options:[
       {t:"Meaning comes most easily where their experience and background overlap", ok:true, why:"Each listener builds meaning from your words and their own experience. When you share more experience, it’s easier to share meaning too."},
       {t:"It shows who is speaking and who is listening", why:"In this model, both people speak and listen at the same time, so nobody is only the speaker or only the listener."},
-      {t:"It measures how loud the noise is", why:"In this model, noise is all around the picture. The overlap shows shared experience."},
+      {t:"It measures how loud the noise is", why:"In this model, noise can affect the whole exchange. The overlap shows shared experience."},
       {t:"It shows that people with the same background never misunderstand each other", why:"It helps to have a lot in common, but vague words and assumptions still cause trouble."}]},
     {id:"a1u1-l2-x3", after:2, type:"spot", q:"Ana writes to a volunteer: “Thanks for helping. Please come a bit early on Saturday, bring the usual stuff, and park in the lot behind the hall.” Tap the parts that could easily be understood in different ways.", ask:"could be understood in different ways", parts:[{t:"Thanks for helping.",flag:false,why:"Everybody understands this as a thank-you."}," Please come ",{t:"a bit early",flag:true,why:"“A bit early” could mean five minutes to one person and an hour to another. Give a time."}," ",{t:"on Saturday",flag:false,why:"Ana names one clear day."},", bring ",{t:"the usual stuff",flag:true,why:"The volunteer may not remember what “the usual stuff” is. Name the items."},", and ",{t:"park in the lot behind the hall",flag:false,why:"Ana names a specific place."},"."]},
     {id:"a1u1-l2-x4", after:3, type:"mcq", q:"Hana thinks her new coworkers see her as “the one who asks too many questions”, so she stops asking. Which idea from the lesson explains this?", options:[
@@ -455,7 +455,7 @@ ICA.addUnit({
       {t:"The real purpose, a request, was hidden behind “update”", ok:true, why:"Dmitri said “update” but wanted something from people. Listeners can feel tricked by that, even if the request is reasonable."},
       {t:"Updates should never include requests", why:"You can ask for something in an update. But Dmitri should have said so from the start."},
       {t:"He spoke for too short a time to explain the plan properly", why:"The meeting wasn’t too short. People were surprised by what Dmitri really wanted."},
-      {t:"Saturday work is always unfair", why:"The lesson doesn’t ask whether Saturday work is fair. It’s about being open about your purpose."}]},
+      {t:"Saturday work is always unfair", why:"The problem isn’t whether Saturday work is fair. It’s that Dmitri wasn’t open about his purpose."}]},
     {id:"a1u1-l3-x7", after:9, type:"order", q:"Put the steps for planning a short recommendation in a sensible order.", items:[
       {t:"Decide your specific purpose: what your friend will do", why:"Start with your purpose, because all your other choices depend on it."},
       {t:"Name the thing you recommend, early", why:"Your friend needs to know what you’re talking about before you give reasons."},
@@ -585,7 +585,7 @@ ICA.addUnit({
     {id:"a1u1-l4-x4", after:2, type:"mcq", q:"What does “Prepare for the group. Respond to the people.” mean?", options:[
       {t:"Prepare with group facts, then adjust to the real listeners", ok:true, why:"Facts about the group help you prepare. The people in front of you may be different, so keep watching and adjust."},
       {t:"Treat every listener exactly as people in their group usually behave", why:"If you do this, you turn a fact about a group into a stereotype about each person."},
-      {t:"Ignore the audience and focus on your content", why:"The lesson says that everything you say should fit your audience."},
+      {t:"Ignore the audience and focus on your content", why:"Everything that you say should fit your audience, so you can’t ignore the people listening."},
       {t:"Ask every listener for their background before speaking", why:"It can help to ask, but you don’t need personal details from every listener."}]},
     {id:"a1u1-l4-x5", after:5, type:"mcq", q:"Halfway through Malik’s explanation, several listeners look puzzled and nobody answers his question. What is the best next step?", options:[
       {t:"Give an example or explain the last point a different way", ok:true, why:"The puzzled faces and the silence suggest that people didn’t understand. A new example often helps."},
@@ -1450,7 +1450,7 @@ ICA.addUnit({
       {t:"Listen as a listener and say the main point in one sentence", why:"First, listen for the big picture. Don’t judge any details yet."},
       {t:"Go through the rubric and check off only what you can really hear", why:"The second time, go through the checklist point by point."},
       {t:"Name one strength to keep and one change for the next take", why:"At the end, choose one thing to do differently next time."}]},
-    {id:"a1u1-l10-x2", after:1, type:"mcq", q:"Which self-review note is most useful for the next take?", options:[
+    {id:"a1u1-l10-x2", after:1, type:"mcq", q:"You’ve recorded a short talk. Which note to yourself is most useful before you record it again?", options:[
       {t:"“My main point came after 40 seconds. Next time I’ll say it in the first sentence.”", ok:true, why:"The note is specific and kind, and you know what to change next time."},
       {t:"“That was terrible.”", why:"The note is harsh, and it doesn’t tell you what to change."},
       {t:"“I need to sound like a TED speaker.”", why:"Compare your takes with each other, not with famous speakers."},
@@ -1458,7 +1458,7 @@ ICA.addUnit({
     {id:"a1u1-l10-x3", after:2, type:"mcq", q:"What did Clark and Fox Tree (2002) argue about “uh” and “um”?", options:[
       {t:"They are words that signal a coming delay", ok:true, why:"Clark and Fox Tree argued that speakers use “uh” and “um” to tell listeners that a pause is coming, a short one or a longer one."},
       {t:"They are always a sign that the speaker is nervous", why:"Calm, fluent speakers use them too."},
-      {t:"They should be removed completely", why:"You don’t have to remove all of them. The lesson wants fewer fillers, and in the right places."},
+      {t:"They should be removed completely", why:"You don’t have to remove all of them. The goal is fewer fillers, and in the right places."},
       {t:"They only appear in non-native speech", why:"All speakers use fillers, native speakers too."}]},
     {id:"a1u1-l10-x4", after:3, type:"spot", q:"Tap the fillers that do the most damage: the ones inside key facts. Leave the harmless ones.", ask:"does the most damage", parts:[{t:"“So,",flag:false,why:"It’s normal to start a new part with “so”, and it does no harm."}," the meeting is on ",{t:"like, Thursday",flag:true,why:"The day is a key fact. With a filler in front of it, listeners can easily miss it or doubt it."}," at ",{t:"um, room, kind of, 14",flag:true,why:"The room number is the most important detail, and the fillers make it hard to hear."},". ",{t:"Well,",flag:false,why:"“Well” is a natural way to start the next sentence."}," bring your laptop.”"]},
     {id:"a1u1-l10-x5", after:4, type:"match", q:"Match each checklist question to the lesson it comes from.", pairs:[
@@ -1467,10 +1467,10 @@ ICA.addUnit({
       ["Is the level of formality right?","Register","Lesson 6 is about the scale from casual to formal."],
       ["Does my voice match my words?","Voice and words","In Lesson 7, you learn how to avoid mixed messages."],
       ["Is it honest, respectful and responsible?","Ethics","Lesson 9 is about honesty, respect and responsibility."]]},
-    {id:"a1u1-l10-x6", after:6, type:"mcq", q:"In Zainab’s introduction, which line gives listeners a detail to remember?", options:[
+    {id:"a1u1-l10-x6", after:6, type:"mcq", q:"Zainab introduces herself to her new choir. Which of her lines gives listeners a detail to remember?", options:[
       {t:"“If you ever have a cough before a concert, I’m your person.”", ok:true, why:"The detail is specific and friendly. It fits a choir, because singers worry about coughs, and it’s easy to remember."},
       {t:"“Hello, everyone.”", why:"Zainab only opens with this line. There’s no detail in it to remember."},
-      {t:"“Thank you for the warm welcome.”", why:"Zainab says this near the end. It’s polite, but it doesn’t tell people anything about her."},
+      {t:"“Thank you for the warm welcome.”", why:"It’s polite, but it doesn’t tell people anything about her."},
       {t:"“I’m looking forward to learning from you all.”", why:"Zainab ends politely with this line, but it doesn’t tell people anything about her."}]},
     {id:"a1u1-l10-x7", after:11, type:"sort", q:"Sort these goals: specific enough to hear on a recording, or too vague?", buckets:["Specific","Too vague"], items:[
       {t:"“Say my main point in the first two sentences.”", b:0, why:"You can listen to the recording and check whether you did it."},
@@ -1799,7 +1799,7 @@ ICA.addUnit({
      {t:"“Can you finish it really soon?”", why:"“Really soon” is as vague as “soon”."},
      {t:"“Can you finish it ASAP?”", why:"People understand “ASAP” in different ways."},
      {t:"“Can you finish it whenever is best?”", why:"“Whenever is best” is even less exact than “soon”."}]},
-   {id:"a1u1-q12", lesson:"a1u1-l2", level:2, q:"Why does the lesson suggest saying “I’m not sure I explained that well” before a check?", options:[
+   {id:"a1u1-q12", lesson:"a1u1-l2", level:2, q:"You want to check that people understood you. Why is it a good idea to say “I’m not sure I explained that well” first?", options:[
      {t:"It blames the explanation, so people can admit confusion", ok:true, why:"Nobody wants to look stupid. If you blame your explanation, it’s easier for people to say that they’re confused."},
      {t:"It makes the speaker sound less confident, which audiences prefer", why:"You don’t say this to sound unsure. You want people to answer honestly."},
      {t:"It is a formal phrase required in meetings", why:"No meeting needs this phrase. It’s a friendly way to check."},
@@ -1825,11 +1825,11 @@ ICA.addUnit({
      {t:"She should never ask for volunteers during a regular meeting", why:"Renata can ask for volunteers in a meeting. But she should say so from the start."},
      {t:"The news was not entertaining enough", why:"Nobody came to the meeting to be entertained."},
      {t:"She talked to the wrong audience", why:"These may well be the right people to ask. The problem is how Renata did it."}]},
-   {id:"a1u1-q17", lesson:"a1u1-l3", level:1, q:"Many textbooks list three general purposes. Which one does this lesson add, and why?", options:[
+   {id:"a1u1-q17", lesson:"a1u1-l3", level:1, q:"Many textbooks list three general purposes of speaking: to inform, to persuade and to entertain. Which fourth purpose is worth adding, and why?", options:[
      {t:"Connect: much everyday talk is about the relationship", ok:true, why:"When we say thank you, welcome someone or make small talk, we mainly want to connect."},
-     {t:"Complain, because people complain often", why:"You might complain to persuade or to connect with somebody, but the lesson doesn’t add it as a purpose."},
+     {t:"Complain, because people complain often", why:"You might complain to persuade or to connect with somebody, so complaining isn’t a general purpose of its own."},
      {t:"Instruct, because giving instructions differs from informing", why:"When you give instructions, you’re informing people."},
-     {t:"Impress, because speakers want to look good", why:"With this purpose, speakers think about their own image. The lesson warns against that."}]},
+     {t:"Impress, because speakers want to look good", why:"With this purpose, speakers think about their own image and not about their listeners."}]},
    {id:"a1u1-q18", lesson:"a1u1-l3", level:2, q:"A welcome speech both informs (the new person’s role) and connects (we’re glad you’re here). What should the speaker do?", options:[
      {t:"Choose a main purpose; let the other support it", ok:true, why:"It’s normal to have more than one purpose. Choose the one that listeners should remember most."},
      {t:"Give two separate speeches", why:"Real messages often have mixed purposes, so you don’t need two speeches. Choose one purpose to lead."},
@@ -1877,7 +1877,7 @@ ICA.addUnit({
      {t:"Saying thanks for a birthday card", why:"The message is simple, so one channel is enough."},
      {t:"Telling a friend you’re running five minutes late for lunch", why:"For a message like this, a quick text is fine."},
      {t:"Sharing a meeting link", why:"A meeting link is routine information, so a written message is enough."}]},
-   {id:"a1u1-q27", lesson:"a1u1-l5", level:2, q:"Which voice message follows “who, why, detail, action, repeat”?", options:[
+   {id:"a1u1-q27", lesson:"a1u1-l5", level:2, q:"Which voice message says who is calling and why, gives the detail and the action, and repeats the key point?", options:[
      {t:"“Hi Tom, it’s Lena from the garage. Your car is ready. You can collect it until 6 today. Please call 555-0142 if you can’t. Again, it’s ready until 6.”", ok:true, why:"Lena says who she is and why she’s calling. Then she gives an exact time and asks for one thing, and at the end she repeats the key detail."},
      {t:"“Hi, um, it’s about the car, so, call us back sometime, thanks.”", why:"The caller doesn’t say their name or give any details, and “sometime” is vague."},
      {t:"“Your car is ready. Bye.”", why:"The caller gives no name, doesn’t say what to do and doesn’t repeat anything."},
@@ -1887,12 +1887,12 @@ ICA.addUnit({
      {t:"One where both people talk at the same time, as in a call", why:"A call is synchronous, because both people talk at the same time."},
      {t:"One with no sound", why:"A voice message has sound, and it’s asynchronous."},
      {t:"One used only at work", why:"*Asynchronous* is about when people listen, not where they use the channel."}]},
-   {id:"a1u1-q29", lesson:"a1u1-l5", level:3, q:"Ines must tell a team member that his position will end next month. He works in the same office. What does the lesson suggest?", options:[
+   {id:"a1u1-q29", lesson:"a1u1-l5", level:3, q:"Ines must tell a team member that his position will end next month. He works in the same office. What is the best thing to do?", options:[
      {t:"Talk in person, then follow up in writing with the details", ok:true, why:"Bad news needs the richest channel, so Ines should talk to him in person. With a written message afterward, he also has a record."},
      {t:"Send a detailed email so he can read it privately and calmly", why:"This is bad news, and it brings strong feelings. Email is too lean for it."},
      {t:"Leave a voice message so he has time to think", why:"If he only gets a voice message, he can’t ask any questions."},
      {t:"Mention it briefly in a team meeting", why:"Ines shouldn’t give bad personal news in front of the whole team."}]},
-   {id:"a1u1-q30", lesson:"a1u1-l5", level:2, q:"On a phone call, why does the lesson suggest pausing more than face to face?", options:[
+   {id:"a1u1-q30", lesson:"a1u1-l5", level:2, q:"On a phone call, why should you pause more than face to face?", options:[
      {t:"They can’t see your face, so pauses help them follow and reply", ok:true, why:"On the phone, people can’t see your face. A pause shows them that an idea is finished and that they can speak."},
      {t:"Phone lines carry speech more slowly than real conversation", why:"A phone line isn’t slower. But you can’t see each other on the phone."},
      {t:"Pauses save phone credit", why:"You pause so that people can follow you, not to save money."},
@@ -1913,8 +1913,8 @@ ICA.addUnit({
      {t:"It’s fine: all emails are casual now", why:"Every workplace and every relationship is different. To a director, this email may sound disrespectful."},
      {t:"Use the most formal language possible in every email to anyone", why:"If you’re too formal, you can sound cold. Choose what fits the situation."},
      {t:"Avoid emailing the director at all", why:"Joon can email the director. Only the register doesn’t fit."}]},
-   {id:"a1u1-q34", lesson:"a1u1-l6", level:2, q:"Which statement about code-switching matches the lesson?", options:[
-     {t:"A normal, rule-governed skill", ok:true, why:"Since the 1970s, research has shown that fluent bilinguals switch in regular ways."},
+   {id:"a1u1-q34", lesson:"a1u1-l6", level:2, q:"Which statement about code-switching is the most accurate?", options:[
+     {t:"It is a normal, rule-governed skill", ok:true, why:"Since the 1970s, research has shown that fluent bilinguals switch in regular ways."},
      {t:"It shows a speaker has not learned either language well", why:"Switching between languages is a skill. It doesn’t mean that somebody has a gap in either one."},
      {t:"It only happens in writing", why:"People code-switch all the time when they speak."},
      {t:"It is always unprofessional", why:"It can be very professional to switch so that your listeners understand you."}]},
@@ -1927,7 +1927,7 @@ ICA.addUnit({
      {t:"It can sound cold, distant or even sarcastic", ok:true, why:"Your register should fit the situation. If you’re too formal with people you’re close to, you may push them away."},
      {t:"Formal English is grammatically wrong", why:"Formal English is correct, but it doesn’t fit every situation."},
      {t:"Listeners can’t understand most formal words and phrases", why:"Most listeners understand formal words. But the words can make the relationship colder."},
-     {t:"It is never a mistake", why:"The lesson has examples where formal language is a mistake."}]},
+     {t:"It is never a mistake", why:"It can be a mistake, for example in a text to a close friend."}]},
    /* ---- Lesson 7 ---- */
    {id:"a1u1-q37", lesson:"a1u1-l7", level:1, q:"What is paralanguage?", options:[
      {t:"How words sound: pitch, speed, volume, pauses, sighs", ok:true, why:"Paralanguage is everything in your voice except the words themselves."},
@@ -1949,7 +1949,7 @@ ICA.addUnit({
      {t:"Looking away is a reliable sign of lying, according to research", why:"People also look away because they’re thinking or shy, or want to show respect. There are many other reasons too."},
      {t:"Trained interviewers are always right", why:"Research shows that most people do only slightly better than chance."},
      {t:"Body signals can’t carry any meaning", why:"Body signals do have a meaning, but they’re only clues, not proof."}]},
-   {id:"a1u1-q41", lesson:"a1u1-l7", level:2, q:"Your voice sounds bored because you’re tired, but you mean to welcome a visitor warmly. What is one fix from the lesson?", options:[
+   {id:"a1u1-q41", lesson:"a1u1-l7", level:2, q:"Your voice sounds bored because you’re tired, but you mean to welcome a visitor warmly. What is one good fix?", options:[
      {t:"Align your voice with your words, or name the gap honestly", ok:true, why:"In both cases, the visitor won’t read the wrong feeling into your voice."},
      {t:"Use longer, more formal words to sound more serious", why:"Your voice still sounds flat when you use longer words."},
      {t:"Speak more quietly", why:"If you speak more quietly, you may sound even less welcoming."},
@@ -1985,7 +1985,7 @@ ICA.addUnit({
      {t:"people talk more loudly", why:"Context has nothing to do with how loudly people talk."},
      {t:"people use more technical words", why:"Context isn’t about how difficult the words are."},
      {t:"every person in a country communicates in exactly the same way", why:"People are different in every culture, and there’s only weak support for ranking countries."}]},
-   {id:"a1u1-q48", lesson:"a1u1-l8", level:2, q:"A listener says, “Sorry, I didn’t follow.” What does the lesson suggest?", options:[
+   {id:"a1u1-q48", lesson:"a1u1-l8", level:2, q:"A listener says, “Sorry, I didn’t follow.” What is the best thing to do?", options:[
      {t:"Slow down a little and say it again in simpler words", ok:true, why:"If you use other words and speak a little more slowly, it helps more than repeating the same sentence."},
      {t:"Repeat the same words, but louder and with more emphasis", why:"If you’re louder, the listener still doesn’t know the words, and your speech may still be too fast."},
      {t:"Switch to a different topic", why:"The listener still needs to know what you were saying."},
@@ -2022,7 +2022,7 @@ ICA.addUnit({
      {t:"“The other team slowed us down, as usual.”", why:"The speaker blames the other team and puts them down."},
      {t:"“Things are basically on track.”", why:"The project is behind schedule, so this sentence misleads people."}]},
    /* ---- Lesson 10 ---- */
-   {id:"a1u1-q55", lesson:"a1u1-l10", level:1, q:"In the “three listens” method, what do you listen for first?", options:[
+   {id:"a1u1-q55", lesson:"a1u1-l10", level:1, q:"You listen to your recording three times. What should you listen for the first time?", options:[
      {t:"Whether your main point would come through", ok:true, why:"The first time, you listen for the big picture, like someone who hears the message for the first time."},
      {t:"Every filler", why:"Fillers are a detail. You can listen for them later."},
      {t:"Your accent", why:"Your accent isn’t the focus. You want people to understand you."},
@@ -2042,11 +2042,11 @@ ICA.addUnit({
      {t:"Remove every remaining filler before trying anything else", why:"Hiro already uses fewer fillers. His main point matters more now."},
      {t:"Speak with a different accent", why:"There’s nothing wrong with Hiro’s accent."},
      {t:"Make the talk twice as long", why:"In a longer talk, the main point would still come at the very end."}]},
-   {id:"a1u1-q59", lesson:"a1u1-l10", level:1, q:"What should you compare your after recording with?", options:[
-     {t:"Your own starting recording from lesson 1", ok:true, why:"When you compare your own two takes, you can see your progress."},
+   {id:"a1u1-q59", lesson:"a1u1-l10", level:1, q:"You record a short talk again after some practice. What is it best to compare this recording with?", options:[
+     {t:"Your own first recording, made before you practiced", ok:true, why:"When you compare your own two takes, you can see your progress."},
      {t:"A famous speaker’s talk on the same kind of topic", why:"If you compare yourself with a famous speaker, you rarely find out what to work on next."},
-     {t:"Another learner’s recording", why:"Recordings stay on each person’s device. Compare your own takes."},
-     {t:"Nothing: one take is enough", why:"You make two takes so that you can compare them, one before the unit and one after."}]},
+     {t:"Another learner’s recording", why:"Another learner started from a different point, so you wouldn’t hear your own progress."},
+     {t:"Nothing: one take is enough", why:"You make two recordings, one before you practice and one after, so that you can compare them."}]},
    {id:"a1u1-q60", lesson:"a1u1-l10", level:2, q:"Why is a silent pause often better than “um” before an important point?", options:[
      {t:"It gives thinking time and makes the point stand out", ok:true, why:"A pause gives you time to think. It also shows listeners that something important is coming, without a distracting sound."},
      {t:"“Um” is grammatically incorrect", why:"“Um” isn’t a grammar mistake. It only distracts people when it’s in the wrong place."},

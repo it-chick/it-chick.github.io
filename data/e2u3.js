@@ -1322,7 +1322,7 @@ ICA.addUnit({
       {t:"Employers gain when workers are divided along ethnic lines and can’t organize together.", b:1, why:"The conflict lens asks who gains when people are divided."},
       {t:"A child learns what her skin color “means” from how teachers and classmates react to her.", b:2, why:"Interactionists focus on how people create meaning in everyday interaction."},
       {t:"Shared hostility to an out-group strengthens loyalty inside the in-group.", b:0, why:"This explanation looks at what prejudice does for a group: it keeps the members loyal to each other. That’s a functionalist way of thinking."},
-      {t:"Race, class and gender combine to shape a Black working-class woman’s experience at work.", b:1, why:"Intersection theory focuses on overlapping systems of power. As the lesson said, of these three lenses it is closest to conflict theory, even though the textbook gives it its own heading."},
+      {t:"Race, class and gender combine to shape a Black working-class woman’s experience at work.", b:1, why:"Intersectionality focuses on overlapping systems of power. Of these three lenses, it is closest to conflict theory."},
       {t:"Racial symbols, more than race itself, shape how people treat each other.", b:2, why:"Interactionists focus on symbols and what they mean to people."}
     ]},
     {id:"e2u3-l4-x7", after:6, type:"explain", q:"A friend says, ‘If race isn’t biological, it can’t really matter.’ Explain why sociologists say race is socially constructed and also has real effects.", size:"3–4 sentences", model:"Sociologists call race a social construction because societies create the categories, usually from visible features, and give them meaning. The categories aren’t fixed biological groups. Any two people share about 99.9% of their DNA. There is more variation within groups than between them. The categories also differ between countries and change over time. But constructed doesn’t mean unreal. People and institutions act on these categories. So race shapes real outcomes through prejudice, discrimination and systemic racism. These can produce unequal effects even when no one intends harm.", points:["Explains that societies create racial categories and give them meaning", "Gives evidence that the categories aren’t biological, such as shared DNA or differences between countries", "Explains that people and institutions act on the categories", "Names a real effect, such as discrimination or systemic racism"]}
@@ -2562,7 +2562,7 @@ ICA.addUnit({
      {t:"How can a label become a master status?", why:"Labeling theorists often use this idea, so the question isn’t hard for them."}
    ]},
    {id:"e2u3-q56", lesson:"e2u3-l7", level:3, q:"A risk score is equally accurate for two groups, yet people in one group who don’t reoffend are wrongly scored “high risk” more often. Researchers say this can happen when the groups have different arrest rates. What does this show?", options:[
-     {t:"Different definitions of a fair score can conflict, so choosing one involves values.", ok:true, why:"People had this debate after ProPublica’s 2016 study. The tool’s maker and its critics were using different definitions of fairness."},
+     {t:"Different definitions of a fair score can conflict, so choosing one involves values.", ok:true, why:"People had this debate after ProPublica’s 2016 study of a US risk score. The score’s maker and its critics were using different definitions of fairness."},
      {t:"The score must have been calculated wrongly, because a fair score can’t treat groups differently.", why:"The math can be correct. The conflict comes from different definitions of fairness, not from an error."},
      {t:"Risk scores are always fairer than human judges.", why:"The case doesn’t show this. Supporters argue that scores are more consistent, but here the score has a fairness problem."},
      {t:"Arrest rates don’t affect risk scores.", why:"Scores are often built from arrest records, so arrest rates matter a lot."}
@@ -2583,7 +2583,7 @@ ICA.addUnit({
    {id:"e2u3-q57", lesson:"e2u3-l8", level:1, q:"What is the “dark figure of crime”?", options:[
      {t:"Crime that happens but never appears in police records", ok:true, why:"The dark figure includes crimes that victims never report and crimes that police never record."},
      {t:"Crime committed at night", why:"The name doesn’t refer to the time of day."},
-     {t:"Crime that is solved", why:"Solved crime is the smallest part of the funnel, not the hidden part."},
+     {t:"Crime that is solved", why:"A solved crime is one that the police already know about, so it isn’t hidden."},
      {t:"Crime against businesses only", why:"The dark figure includes all kinds of unreported crime."}
    ]},
    {id:"e2u3-q58", lesson:"e2u3-l8", level:2, q:"Why do researchers compare police-recorded crime with victim surveys instead of using only one?", options:[
@@ -2608,10 +2608,10 @@ ICA.addUnit({
    {id:"e2u3-q10", lesson:"e2u3-l2", level:1, q:"What is the difference between income and wealth?", options:[
      {t:"Income is money coming in; wealth is assets minus debts.", ok:true, why:"Income is a flow: it’s money that comes in over time. Wealth is a stock: it’s what you own minus what you owe at one moment."},
      {t:"They are the same thing measured in different currencies.", why:"Income and wealth measure different things. Income is a flow, and wealth is a stock."},
-     {t:"Income includes property; wealth includes only wages.", why:"It’s the other way round. Property is part of wealth, and wages are income."},
+     {t:"Income includes property; wealth includes only wages.", why:"It’s the other way around. Property is part of wealth, and wages are income."},
      {t:"Wealth is income after tax.", why:"Income after tax is still income. Wealth is assets minus debts."}
    ]},
-   {id:"e2u3-q11", lesson:"e2u3-l2", level:2, q:"Dr Fatima trained as a surgeon abroad and now works as a hospital porter while her qualifications are assessed. Which concept fits best?", options:[
+   {id:"e2u3-q11", lesson:"e2u3-l2", level:2, q:"Dr. Fatima trained as a surgeon abroad and now works as a hospital porter while her qualifications are assessed. Which concept fits best?", options:[
      {t:"Low status consistency", ok:true, why:"Fatima’s education ranks high, but her occupation and income rank low. Her ranks don’t match, so her status is inconsistent."},
      {t:"A caste system", why:"The question doesn’t suggest that Fatima’s position is fixed by birth."},
      {t:"Upward intergenerational mobility", why:"Intergenerational mobility compares generations. This question is about a mismatch in Fatima’s own current position."},
@@ -2681,7 +2681,7 @@ ICA.addUnit({
    /* ---- Measuring global inequality (e2u3-l3) ---- */
    {id:"e2u3-q19", lesson:"e2u3-l3", level:1, q:"Since June 2025, what is the World Bank’s international (extreme) poverty line?", options:[
      {t:"$3.00 per person per day, in 2021 PPP dollars", ok:true, why:"The World Bank set the line at $3.00 in its June 2025 update, using 2021 purchasing power parities."},
-     {t:"$1.90 per person per day", why:"$1.90 is an older line, based on 2011 prices. The textbook still prints it."},
+     {t:"$1.90 per person per day", why:"$1.90 is an older line, based on 2011 prices. Some textbooks still print it."},
      {t:"$2.15 per person per day", why:"$2.15 was the line based on 2017 prices, and it was replaced in 2025."},
      {t:"$3.00 per household per day at market exchange rates", why:"The line is per person, not per household. It’s also in PPP dollars, not at market exchange rates."}
    ]},
@@ -2737,7 +2737,7 @@ ICA.addUnit({
    {id:"e2u3-q64", lesson:"e2u3-l10", level:1, q:"What would modernization theory recommend for a poor, mostly farming country?", options:[
      {t:"Invest in industry, technology and schools to reach take-off", ok:true, why:"Modernization theory says that poorer countries can develop by following the path of richer ones. It would also recommend building modern institutions."},
      {t:"Cut trade links with rich countries", why:"This is closer to dependency theory, which would advise a country to depend less on rich countries."},
-     {t:"Accept a permanent place in the periphery and keep exporting raw crops", why:"No theory in this lesson recommends this, and world-systems theory expects that countries can move between zones."},
+     {t:"Accept a permanent place in the periphery and keep exporting raw crops", why:"Modernization theory doesn’t recommend this. Even world-systems theory expects that countries can move between zones."},
      {t:"Return to a traditional economy", why:"Modernization theory sees traditional society as the first stage, and countries should move beyond it."}
    ]},
    {id:"e2u3-q65", lesson:"e2u3-l10", level:2, q:"Raúl Prebisch argued that prices of raw materials tend to fall compared with prices of manufactured goods. What does this mean for a country that exports coffee and imports machines?", options:[
@@ -2843,7 +2843,7 @@ ICA.addUnit({
      {t:"Intersex is about sex characteristics; transgender is about gender identity.", ok:true, why:"An intersex person is born with sex characteristics that don’t fit typical definitions. A transgender person’s gender identity differs from the sex they were assigned at birth."},
      {t:"They mean the same thing.", why:"The two words describe different dimensions. One is about bodies, and the other is about identity."},
      {t:"Intersex is a sexual orientation.", why:"Orientation is about attraction. Intersex is about sex characteristics."},
-     {t:"Transgender is about chromosomes and hormones; intersex is about a person’s identity.", why:"This answer has the two the wrong way round."}
+     {t:"Transgender is about chromosomes and hormones; intersex is about a person’s identity.", why:"This answer has the two the wrong way around."}
    ]},
    {id:"e2u3-q71", lesson:"e2u3-l5", level:2, q:"A doctor asks every adult woman patient, “Do you have a husband?” Which concept describes the assumption behind the question?", options:[
      {t:"Heteronormativity", ok:true, why:"The doctor assumes that a woman’s partner will be a man. This treats heterosexuality as the default."},
@@ -2897,13 +2897,13 @@ ICA.addUnit({
    {id:"e2u3-q44", lesson:"e2u3-l12", level:1, q:"According to UN Women, how does the time women and girls spend on unpaid care work compare with men’s?", options:[
      {t:"More than 2.5 times as many hours a day", ok:true, why:"UN Women (2024) reports that women and girls spend more than 2.5 times as many hours a day on unpaid care."},
      {t:"About the same", why:"The global data show a large gap."},
-     {t:"Half as much", why:"It’s the other way round: women and girls spend more time on it than men."},
+     {t:"Half as much", why:"It’s the other way around: women and girls spend more time on it than men."},
      {t:"About 1.2 times as much", why:"The gap is far larger: more than 2.5 times as many hours."}
    ]},
    {id:"e2u3-q45", lesson:"e2u3-l12", level:3, q:"Which explanation of the gender division of labor reflects the functionalist perspective? What is its main critique?", options:[
      {t:"Separate roles help families function; critics say this ignores inequality.", ok:true, why:"Parsons’s instrumental (earning) and expressive (caring) roles are the classic functionalist view. Critics say that it ignores power and change, and that it treats one family form as natural."},
      {t:"Men benefit from women’s unpaid labor; critics say it’s too focused on biology.", why:"This is a conflict view, and the critique doesn’t fit it."},
-     {t:"Gender is done in everyday interaction; critics say it’s a macro theory.", why:"This is the interactionist view. It’s a micro theory, not a macro theory, so the critique is the wrong way round."},
+     {t:"Gender is done in everyday interaction; critics say it’s a macro theory.", why:"This is the interactionist view. It’s a micro theory, not a macro theory, so the critique is the wrong way around."},
      {t:"Race, class and gender combine; critics say it ignores gender.", why:"This is intersectionality, and gender is central to it, along with other positions."}
    ]}
   ]

@@ -542,7 +542,7 @@ ICA.addUnit({
      "id": "c1u6-l1-x2",
      "after": 1,
      "type": "order",
-     "q": "Put these beginnings in order, from the earliest to the latest.",
+     "q": "Put these moments from the history of EdTech in order, from the earliest to the latest.",
      "items": [
       {
        "t": "Edison predicts that films will replace schoolbooks",
@@ -558,7 +558,7 @@ ICA.addUnit({
       },
       {
        "t": "The Radio Mathematics Project starts in Nicaragua",
-       "why": "The project started in the 1970s. It used a “newer” idea with an “older” machine."
+       "why": "The project started in the 1970s. Radio was already an old machine then, but this way of using it was new."
       },
       {
        "t": "Universities open MOOCs to the whole world",
@@ -673,7 +673,7 @@ ICA.addUnit({
       {
        "t": "It uses the newest technology.",
        "flag": false,
-       "why": "New technology isn’t always useful. Radio wasn’t new in the 1970s, and it worked."
+       "why": "New doesn’t always mean better for learning. In Nicaragua in the 1970s, math lessons by radio worked well, although radio wasn’t new."
       }
      ]
     },
@@ -1010,7 +1010,7 @@ ICA.addUnit({
      "id": "c1u6-l2-x1",
      "after": 1,
      "type": "match",
-     "q": "Match each need with the part of the platform that serves it.",
+     "q": "Match each need with the part of a learning platform that serves it.",
      "pairs": [
       [
        "Two people need 15 extra minutes in the quiz",
@@ -1071,11 +1071,11 @@ ICA.addUnit({
      "id": "c1u6-l2-x3",
      "after": 3,
      "type": "number",
-     "q": "A unit has 40 people. In the report, 36 are marked “completed”, because they opened the last page. Of these, 27 passed the quiz. What percentage of **all 40 people** passed the quiz?",
+     "q": "40 people take a unit of an online course. In the report, 36 are marked “completed”, because they opened the last page. Of these, 27 passed the quiz. What percentage of **all 40 people** passed the quiz?",
      "answer": 67.5,
      "tol": 0.6,
      "unit": "%",
-     "why": "27 ÷ 40 = 0.675, so 67.5% passed. The green bar shows 36 ÷ 40 = 90%. Both numbers are correct, but they answer different questions.",
+     "why": "27 ÷ 40 = 0.675, so 67.5% passed. The share marked “completed” is 36 ÷ 40 = 90%. Both numbers are correct, but they answer different questions.",
      "wrongs": [
       {
        "v": 90,
@@ -1110,7 +1110,7 @@ ICA.addUnit({
        "why": "Opening the timetable is a click, and a report counts clicks."
       },
       {
-       "t": "Whether a new nurse washes the thumbs too",
+       "t": "Whether a new nurse washes their hands properly, thumbs too",
        "b": 1,
        "why": "Somebody has to watch the nurse to know this."
       },
@@ -1573,7 +1573,7 @@ ICA.addUnit({
      "id": "c1u6-l3-x5",
      "after": 1,
      "type": "mcq",
-     "q": "Which sentence is fair to the study in Delhi?",
+     "q": "In a study in Delhi, a lottery gave some children free places at after-school centers with learning software and helpers. Some of these children hardly came. Which sentence about the study is fair?",
      "options": [
       {
        "t": "Software teaches better than teachers do",
@@ -1917,7 +1917,7 @@ ICA.addUnit({
      "id": "c1u6-l4-x1",
      "after": 1,
      "type": "sort",
-     "q": "Is the skill **inside** the game, or is the game only a payment?",
+     "q": "Do players use the skill **inside** the game, or is the game only a payment for their work?",
      "buckets": [
       "Inside the game",
       "A payment"
@@ -1959,7 +1959,7 @@ ICA.addUnit({
      "id": "c1u6-l4-x2",
      "after": 2,
      "type": "match",
-     "q": "Match the problem with a kinder version of the same part.",
+     "q": "Match each problem in a learning game or app with a kinder design.",
      "pairs": [
       [
        "The same three people are always at the top of the ranking",
@@ -2421,7 +2421,7 @@ ICA.addUnit({
      "id": "c1u6-l5-x3",
      "after": 3,
      "type": "sort",
-     "q": "Where does each job belong?",
+     "q": "You have an AI tool. Which jobs may it draft, which drafts need every line checked, and which jobs do you keep yourself?",
      "buckets": [
       "AI may draft",
       "Check every line",
@@ -2464,7 +2464,7 @@ ICA.addUnit({
      "id": "c1u6-l5-x4",
      "after": 4,
      "type": "spot",
-     "q": "The language volunteer asked an AI tool for a plan for an evening class. Tap the parts that the volunteer should **change** before using it.",
+     "q": "A volunteer who teaches a language asked an AI tool for a plan for an evening class. Tap the parts that the volunteer should **change** before using it.",
      "ask": "has to be changed first",
      "parts": [
       {
@@ -2995,7 +2995,7 @@ ICA.addUnit({
      "id": "c1u6-l6-x5",
      "after": 5,
      "type": "spot",
-     "q": "A teacher wants advice from an AI tool. Tap the parts that should be **left out**.",
+     "q": "A teacher writes to an AI tool for advice. Tap the parts of the message that should be **left out**.",
      "ask": "should be left out",
      "parts": [
       {
@@ -3440,7 +3440,7 @@ ICA.addUnit({
       },
       {
        "t": "Calls work only in Botswana",
-       "why": "The trials in five countries found good results in other places too."
+       "why": "Trials in India, Kenya, Nepal, the Philippines and Uganda found good results too."
       }
      ]
     },
@@ -3448,7 +3448,7 @@ ICA.addUnit({
      "id": "c1u6-l7-x4",
      "after": 3,
      "type": "sort",
-     "q": "Does the job need a picture or movement, or will words do it?",
+     "q": "Are words enough for the job, or does it need a picture or movement?",
      "buckets": [
       "Words are enough",
       "It needs a picture or movement"
@@ -3845,7 +3845,7 @@ ICA.addUnit({
      "id": "c1u6-l8-x1",
      "after": 0,
      "type": "order",
-     "q": "Put the six steps in order.",
+     "q": "You want to choose a tool for your group. Put the six steps in order.",
      "items": [
       {
        "t": "Write the job in one sentence",
@@ -3877,7 +3877,7 @@ ICA.addUnit({
      "id": "c1u6-l8-x2",
      "after": 1,
      "type": "sort",
-     "q": "Is this sentence a job, or a tool in disguise?",
+     "q": "Does the sentence describe a job to be done, or does it really just name a tool?",
      "buckets": [
       "A job",
       "A tool in disguise"
@@ -3971,7 +3971,7 @@ ICA.addUnit({
      "id": "c1u6-l8-x5",
      "after": 5,
      "type": "spot",
-     "q": "This decision note needs work. Tap the parts that are **weak**.",
+     "q": "This note about choosing an app needs work. Tap the parts that are **weak**.",
      "ask": "a weak part of the note",
      "parts": [
       {
@@ -4127,7 +4127,7 @@ ICA.addUnit({
    "id": "c1u6-q02",
    "lesson": "c1u6-l1",
    "level": 1,
-   "q": "What does *EdTech* mean in this unit?",
+   "q": "What does *EdTech* mean?",
    "options": [
     {
      "t": "Any app that uses artificial intelligence to teach",
@@ -4235,7 +4235,7 @@ ICA.addUnit({
     },
     {
      "t": "Mexican students like television more",
-     "why": "The lesson doesn’t say anything about how much students liked television."
+     "why": "Nothing here says how much the students in either place liked television."
     },
     {
      "t": "Results with a machine are only luck, so studies don’t help",
@@ -4502,7 +4502,7 @@ ICA.addUnit({
    "id": "c1u6-q17",
    "lesson": "c1u6-l3",
    "level": 3,
-   "q": "Study A was ordered by the maker, had 40 people, and found 0.8. Study B was independent, had 4,000 people, and found 0.12. What’s the best reading?",
+   "q": "Study A of a tool was ordered by its maker, had 40 people, and found an effect size of 0.8. Study B was independent, had 4,000 people, and found 0.12. What’s the best reading?",
    "options": [
     {
      "t": "Take the average, 0.46, because both of them are studies",
@@ -4652,7 +4652,7 @@ ICA.addUnit({
    "id": "c1u6-q23",
    "lesson": "c1u6-l4",
    "level": 3,
-   "q": "A shop trains its staff with a public ranking. Sales knowledge at the top grows. Several people at the bottom stop taking part. What would you change first?",
+   "q": "A shop trains its staff with a public ranking. The people at the top learn more about sales. Several people at the bottom stop taking part. What would you change first?",
    "options": [
     {
      "t": "Give the winner a larger prize",
@@ -4677,7 +4677,7 @@ ICA.addUnit({
    "id": "c1u6-q24",
    "lesson": "c1u6-l4",
    "level": 3,
-   "q": "Two apps teach fractions. In A, children share a pizza fairly between guests to win. In B, they do 20 fractions and then play football. What does the lesson’s evidence suggest?",
+   "q": "Two apps teach fractions. In A, children share a pizza fairly between guests to win. In B, they do 20 fractions and then play football. What does research on learning games suggest?",
    "options": [
     {
      "t": "B, because football is more popular than pizza",
@@ -4685,11 +4685,11 @@ ICA.addUnit({
     },
     {
      "t": "Both equal, since the children do fractions in each of them",
-     "why": "The two versions of the skeleton game also had the same exercises, but they didn’t work equally well."
+     "why": "Two apps can have the same exercises and still not work equally well. It matters whether you need the math to play."
     },
     {
      "t": "Neither, as games and math don’t belong together",
-     "why": "The skeleton game shows that games and math can go together."
+     "why": "In a study, children fought skeletons by dividing numbers, and it worked well. Games and math can go together."
     },
     {
      "t": "A is more promising, because sharing fairly is the game",
@@ -4752,7 +4752,7 @@ ICA.addUnit({
    "id": "c1u6-q27",
    "lesson": "c1u6-l5",
    "level": 2,
-   "q": "Which instruction for an AI tutor follows this lesson?",
+   "q": "Which instruction for an AI tutor is best for learning?",
    "options": [
     {
      "t": "“Explain the whole chapter, and then give the answers to all tasks.”",
@@ -5027,7 +5027,7 @@ ICA.addUnit({
    "id": "c1u6-q38",
    "lesson": "c1u6-l7",
    "level": 1,
-   "q": "Why does the formula for file size divide by 8?",
+   "q": "You work out a file’s size from its speed in bits per second and its length. Why do you divide by 8?",
    "options": [
     {
      "t": "Because a video has 8 pictures in a second",
@@ -5127,7 +5127,7 @@ ICA.addUnit({
    "id": "c1u6-q42",
    "lesson": "c1u6-l7",
    "level": 3,
-   "q": "Trials in one country found that calls helped, and a trial in another found that they didn’t. What should a small project do?",
+   "q": "Trials in one country found that teaching by phone call helped, and a trial in another found that it didn’t. What should a small project do?",
    "options": [
     {
      "t": "Forget about calls, because the results cancel each other out",
@@ -5177,7 +5177,7 @@ ICA.addUnit({
    "id": "c1u6-q44",
    "lesson": "c1u6-l8",
    "level": 1,
-   "q": "Which candidate should always be on the list?",
+   "q": "You’re choosing a tool. Which candidate should always be on your list?",
    "options": [
     {
      "t": "The most popular app of the year",
@@ -5202,7 +5202,7 @@ ICA.addUnit({
    "id": "c1u6-q45",
    "lesson": "c1u6-l8",
    "level": 2,
-   "q": "Which is the best job sentence?",
+   "q": "Before you choose a tool, you describe the job. Which sentence does that best?",
    "options": [
     {
      "t": "“Volunteers need to find the right form quickly, so that nobody waits at the desk.”",
@@ -5227,7 +5227,7 @@ ICA.addUnit({
    "id": "c1u6-q46",
    "lesson": "c1u6-l8",
    "level": 2,
-   "q": "You’re watching a tester who can’t find the button. What do you do?",
+   "q": "You’re watching a person test your page, and they can’t find a button. What do you do?",
    "options": [
     {
      "t": "Point to it, so that the test can go on",
@@ -5252,7 +5252,7 @@ ICA.addUnit({
    "id": "c1u6-q47",
    "lesson": "c1u6-l8",
    "level": 3,
-   "q": "A note says: “I choose the platform. It has only advantages.” What’s missing?",
+   "q": "A note about a decision says: “I choose this platform. It has only advantages.” What’s missing?",
    "options": [
     {
      "t": "The names of famous schools that use it",
@@ -5277,7 +5277,7 @@ ICA.addUnit({
    "id": "c1u6-q48",
    "lesson": "c1u6-l8",
    "level": 3,
-   "q": "A tool did its job well last year. This year, the group is smaller, and only two people use it. What would this lesson say?",
+   "q": "A tool did its job well last year. This year, the group is smaller, and only two people use it. What should you do?",
    "options": [
     {
      "t": "Keep it, because it has passed the test once",

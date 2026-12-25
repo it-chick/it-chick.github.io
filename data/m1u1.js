@@ -3007,7 +3007,7 @@ ICA.addUnit({
      "id": "m1u1-l2-x4",
      "after": 5,
      "type": "number",
-     "q": "The theme has 8 groups of 4 beats. The low **thump** comes on beats 1 and 3 of each group. How many thumps is that, each time the theme goes round?",
+     "q": "A tune has 8 groups of 4 beats. A low **thump** comes on beats 1 and 3 of each group. How many thumps is that, each time you play the tune through?",
      "answer": 16,
      "tol": 0,
      "unit": "thumps",
@@ -4078,7 +4078,7 @@ ICA.addUnit({
      "id": "m1u1-l3-x4",
      "after": 6,
      "type": "sort",
-     "q": "Which knob is each person talking about?",
+     "q": "What is each person talking about?",
      "buckets": [
       "Pitch",
       "Loudness",
@@ -4203,7 +4203,7 @@ ICA.addUnit({
      "id": "m1u1-l3-x7",
      "after": 7,
      "type": "spot",
-     "q": "Imagine that someone is learning the words. Tap the sentences that are **wrong**.",
+     "q": "A music student says these things. Tap the sentences that are **wrong**.",
      "ask": "wrong",
      "parts": [
       {
@@ -5947,7 +5947,7 @@ ICA.addUnit({
      "id": "m1u1-l5-x1",
      "after": 4,
      "type": "match",
-     "q": "Match each way with what it shows.",
+     "q": "Match each way of writing or learning music with what it shows.",
      "pairs": [
       [
        "Staff notes",
@@ -6435,7 +6435,7 @@ ICA.addUnit({
     },
     {
      "t": "The sparkle",
-     "why": "In the Academy’s theme, that’s the very fast high layer."
+     "why": "This word suits a very fast, high layer, not the lowest one."
     },
     {
      "t": "The bass",
@@ -6452,7 +6452,7 @@ ICA.addUnit({
    "id": "m1u1-q08",
    "lesson": "m1u1-l2",
    "level": 1,
-   "q": "The Academy’s theme has a layer of drums. What’s their main job?",
+   "q": "A tune has a melody, chords and a layer of drums. What’s the drums’ main job?",
    "options": [
     {
      "t": "To carry the tune that you hum",
@@ -6460,11 +6460,11 @@ ICA.addUnit({
     },
     {
      "t": "To play three-note chords",
-     "why": "The sparkle does that, one note at a time."
+     "why": "Chords need clear high and low notes, and drum hits usually don’t give them."
     },
     {
      "t": "To make the music end",
-     "why": "The theme doesn’t stop when it gets to the end. It goes round again."
+     "why": "Drums don’t make a tune end. They keep time while it goes on."
     },
     {
      "t": "To mark the beat",

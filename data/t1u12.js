@@ -125,7 +125,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u12-l1-x9", after:1, type:"mcq", q:"In `bus.py`, Lucía changes line 3 to `price = 2.00` and keeps `tickets = 3`. What does the program show now?", options:[
+    {id:"t1u12-l1-x9", after:1, type:"mcq", q:"Lucía’s program:\n\n`tickets = 3`\n`price = 2.50`\n`total = tickets * price`\n`print(\"Total:\", total)`\n\nShe changes the price line to `price = 2.00`. What does the program show now?", options:[
       {t:"Total: 6.0", ok:true, why:"3 × 2.00 is 6. Because `price` has a decimal point, the answer is a decimal number, so Python shows `6.0`."},
       {t:"Total: 7.5", why:"7.5 was the answer for the old price of 2.50. The program works out `total` again from the new price every time it runs."},
       {t:"Total: tickets * price", why:"`tickets * price` is not in quotes, so Python works it out. Only `\"Total:\"` is shown as written."},
@@ -505,17 +505,17 @@ ICA.addUnit({
     {id:"t1u12-l8-x2", after:1, type:"mcq", q:"Kenji’s function is `def double(n):` with one indented line, `n * 2`. `print(double(4))` shows `None`. Why?", options:[
       {t:"The line works out n × 2 but never returns it", ok:true, why:"Without `return`, the answer is thrown away and the function gives back `None`. Kenji can fix it with `return n * 2`."},
       {t:"4 can’t be doubled", why:"Python has no trouble with 4 × 2, which is 8. The problem is that the answer isn’t handed back."},
-      {t:"Functions can only take text, not numbers", why:"You can pass any type of value to a function. For example, `ticket_cost` in this lesson takes numbers."},
+      {t:"Functions can only take text, not numbers", why:"You can pass any type of value to a function. For example, a function that adds up ticket prices takes numbers."},
       {t:"The function was never called", why:"The function was called, because `double(4)` is a call. If it hadn’t been called, `None` wouldn’t appear."}
     ]},
-    {id:"t1u12-l8-x3", after:2, type:"sort", q:"In `book.title` and `book.renew()`, which is a property and which is a method? Sort these too.", buckets:["Property (a fact)","Method (an action)"], items:[
+    {id:"t1u12-l8-x3", after:2, type:"sort", q:"Which of these is a property (a fact) and which is a method (an action)? Sort them.", buckets:["Property (a fact)","Method (an action)"], items:[
       {t:"`book.title`", b:0, why:"There are no parentheses, so this only reads a fact about the book."},
       {t:"`book.renew()`", b:1, why:"The parentheses show that something happens here: the book is renewed."},
       {t:"`member.name`", b:0, why:"This reads a fact about the member. There are no parentheses."},
       {t:"`title.upper()`", b:1, why:"The parentheses show that something happens here: you get a copy of the text in capital letters."},
       {t:"`book.due_date`", b:0, why:"This reads a fact about the book. There are no parentheses."}
     ]},
-    {id:"t1u12-l8-x4", after:3, type:"match", q:"Match each line from the library app to the building block it is.", pairs:[
+    {id:"t1u12-l8-x4", after:3, type:"match", q:"Match each line of code from a library app with the right building block.", pairs:[
       ["`MAX_LOANS = 10`","A constant","The value doesn’t change while the program runs, and that’s why the name is in capitals."],
       ["`loans_now = 3`","A variable","The value changes when a member borrows or returns a book."],
       ["`titles = [\"Rice and Rain\", \"Tide Tables\"]`","A list (array)","Several values are stored under one name, in a fixed order. The square brackets show that it’s a list."],
@@ -767,7 +767,7 @@ ICA.addUnit({
     {id:"t1u12-l2-x7", after:3, type:"sort", q:"Flat file or database? Sort each situation by the better fit.", buckets:["A flat file (spreadsheet or CSV) is fine","A database is the better fit"], items:[
       {t:"Lucía’s list of the 40 books she owns", b:0, why:"The list is short, it has only books in it, and only Lucía uses it. A spreadsheet is enough."},
       {t:"Kenji’s weekly shopping list", b:0, why:"Only Kenji uses this short list. A database would only be more work."},
-      {t:"A sign-up sheet for 25 people at one event", b:0, why:"The list is small, and she needs it only for this event. A spreadsheet or a form is enough."},
+      {t:"A sign-up sheet for 25 people at one event", b:0, why:"The list is small, and it’s needed only for this event. A spreadsheet or a form is enough."},
       {t:"An online store taking orders from thousands of customers at once", b:1, why:"Many people order at the same time, and customers, products and orders are connected. Databases are made for this."},
       {t:"A clinic booking system used by five receptionists at the same time", b:1, why:"Five people book at the same time, and they shouldn’t delete each other’s bookings. Patients, staff and appointments are also connected."},
       {t:"A school system linking students, classes, teachers and rooms", b:1, why:"Students, classes, teachers and rooms are all connected. In a database, you don’t have to write the same information again and again."}
@@ -1093,7 +1093,7 @@ ICA.addUnit({
       {t:"Renting virtual machines and installing your own operating system updates", b:0, why:"You only rent the computers. You take care of the operating system and everything on it."},
       {t:"Renting raw storage and network capacity to build your own servers on", b:0, why:"You rent only the basic parts and build everything else yourself."}
     ]},
-    {id:"t1u12-l3-x4", after:2, type:"sort", q:"A small charity uses an online file-sharing service (SaaS). Sort each job: whose is it?", buckets:["The charity’s job","The provider’s job"], items:[
+    {id:"t1u12-l3-x4", after:2, type:"sort", q:"A small charity uses an online file-sharing service (SaaS). Who has to do each job, the charity or the provider?", buckets:["The charity’s job","The provider’s job"], items:[
       {t:"Removing a volunteer’s account when they leave", b:0, why:"In every cloud model, the customer decides who has an account."},
       {t:"Turning on two-step verification for staff", b:0, why:"The customer decides how people sign in."},
       {t:"Choosing which folders are shared with “anyone with the link”", b:0, why:"The customer chooses the settings. Folders that are shared with too many people are a common reason for leaks."},
@@ -1102,7 +1102,7 @@ ICA.addUnit({
       {t:"Replacing failed drives and keeping the data center powered and cool", b:1, why:"In every cloud model, the provider takes care of the building and the machines."}
     ]},
     {id:"t1u12-l3-x7", after:2, type:"mcq", q:"Kenji accidentally deletes a folder in his cloud storage (a SaaS service) and empties the trash. Three months later he needs it. What does the shared responsibility model tell him?", options:[
-      {t:"His data is his responsibility; without his own backup, it may be gone", ok:true, why:"Providers protect you if their hardware fails. Some give you a time window to recover files, but they don’t promise to keep data you’ve deleted. The 3-2-1 rule from Unit 2 helps with this."},
+      {t:"His data is his responsibility; without his own backup, it may be gone", ok:true, why:"Providers protect you if their hardware fails. Some give you a time window to recover files, but they don’t promise to keep data you’ve deleted. A separate backup of his own would protect him."},
       {t:"The provider must restore it, because with SaaS they handle everything", why:"With SaaS, the provider takes care of the servers and the app. You’re still responsible for your data."},
       {t:"It’s safe, because cloud data is copied to several data centers", why:"Those copies help when hardware fails. When you delete something, the deletion is copied too."},
       {t:"He can get it back by restarting his laptop", why:"The deletion happened in the cloud copy and then synced. Restarting his laptop doesn’t change that."}
@@ -1426,14 +1426,14 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u12-l5-x1", after:0, type:"order", q:"Put the journey of Mei’s reservation in order.", items:[
+    {id:"t1u12-l5-x1", after:0, type:"order", q:"Mei reserves a library book with an app on her phone. Put the journey of her reservation in order.", items:[
       {t:"Mei taps Reserve, and the app builds a request with her sign-in token", why:"The journey starts on the front end, on Mei’s phone."},
       {t:"DNS finds the service’s address, and the request crosses the internet over HTTPS", why:"DNS gives the app the address of the server. Then the request travels to the data center in encrypted packets."},
       {t:"The back end checks her token and the library’s rules", why:"The server does the checks, because nobody can change them there."},
       {t:"The back end queries the database and records the reservation", why:"The back end saves the reservation only if all the checks were fine."},
       {t:"The back end sends a reply, and the app shows “Reserved”", why:"The answer travels back to the phone, and the app shows it to her."}
     ]},
-    {id:"t1u12-l5-x2", after:1, type:"sort", q:"In the library app, where does each job happen?", buckets:["Front end (on Mei’s phone)","Back end (on the servers)"], items:[
+    {id:"t1u12-l5-x2", after:1, type:"sort", q:"Mei uses her library’s app. Where does each job happen?", buckets:["Front end (on Mei’s phone)","Back end (on the servers)"], items:[
       {t:"Laying out the catalog screen and its buttons", b:0, why:"The front end is everything that you see and touch."},
       {t:"Remembering that Mei prefers dark mode on this phone", b:0, why:"Dark mode is only for this phone, so the setting can stay on it."},
       {t:"Showing “Please choose a date” before the form is sent", b:0, why:"The phone can show this hint right away. (The back end still has to check the data.)"},
@@ -1458,7 +1458,7 @@ ICA.addUnit({
     ], hint2:"First work out the queries per minute, then multiply by the minutes in an hour."},
     {id:"t1u12-l5-x3", after:4, type:"match", q:"Match each symptom to the layer most likely to be at fault.", pairs:[
       ["After an update, the app crashes on Kenji’s phone, but the website works","The front end on his device","The website works, and the problem is only on Kenji’s phone. So it’s the app on his device."],
-      ["The service shows “503 Service Unavailable” to everyone","The back-end servers","A code that starts with 5 means that something failed on the server (Unit 4, Lesson 7)."],
+      ["The service shows “503 Service Unavailable” to everyone","The back-end servers","A code that starts with 5, such as 503, means that something failed on the server."],
       ["Nothing loads on home Wi-Fi, but everything works on mobile data","The home network","The same app works on a different network, so the home network is the problem."],
       ["Your address is wrong both in the app and on the website","The data in the database","The app and the website both read the same data, so the data itself is wrong."],
       ["“You might also like” keeps suggesting books for small children to an adult who never borrows them","The recommendation (AI) feature","The AI guesses from patterns, and its guess can be wrong while the rest of the app works fine."]
@@ -1820,7 +1820,7 @@ ICA.addUnit({
      {t:"DNS on your router", why:"The service itself reports a fault in its database, so your router isn’t the cause."}
    ]},
    {id:"t1u12-q42", lesson:"t1u12-l5", level:1, q:"Designing tables with primary and foreign keys belongs to which CompTIA Tech+ domain?", options:[
-     {t:"Data and database fundamentals", ok:true, why:"Domain 5 covers how databases are structured, including tables, keys and schemas."},
+     {t:"Data and database fundamentals", ok:true, why:"This domain covers how databases are structured, including tables, keys and schemas."},
      {t:"Security", why:"The Security domain covers protecting systems and data, not table design."},
      {t:"Infrastructure", why:"The Infrastructure domain covers hardware, networks, storage, virtualization and cloud."},
      {t:"Tech concepts and terminology", why:"The domain on tech concepts covers basics such as notation, units and troubleshooting."}
@@ -1963,7 +1963,7 @@ ICA.addUnit({
      {t:"Names can’t be sorted", why:"You can sort names alphabetically without any trouble."},
      {t:"Names are private, so they can’t be stored", why:"Databases do store names. Privacy rules decide who may see them."}
    ]},
-   {id:"t1u12-q64", lesson:"t1u12-l10", level:1, q:"In `SELECT name FROM members WHERE town = 'Lima';`, what does the WHERE line do?", options:[
+   {id:"t1u12-q64", lesson:"t1u12-l10", level:1, q:"In `SELECT name FROM members WHERE town = 'Lima';`, what does the WHERE part do?", options:[
      {t:"Keeps only the rows where the town is Lima", ok:true, why:"WHERE filters the rows first, and then the query shows the columns you chose."},
      {t:"Chooses which columns to show", why:"The columns are chosen in the SELECT part."},
      {t:"Sorts the results", why:"To sort the results, you’d use ORDER BY."},

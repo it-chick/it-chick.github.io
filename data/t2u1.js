@@ -156,7 +156,7 @@ ICA.addUnit({
       {t:"An old photo that the server picks instead", why:"The server can’t guess a different file. The browser shows the alt text where the photo should be."}
     ]},
     {id:"t2u1-l1-x2", type:"mcq", q:"Lucía’s café page shows the menu in two columns on her laptop and one column on her phone. She didn’t make two versions. What explains it?", after:4, options:[
-      {t:"Each browser lays out the same files for its own screen width", ok:true, why:"The server sends the same HTML and CSS to both devices. Each browser does its own layout, so the CSS can adapt to the space available (Unit 3 shows how)."},
+      {t:"Each browser lays out the same files for its own screen width", ok:true, why:"The server sends the same HTML and CSS to both devices. Each browser does its own layout, so the CSS can adapt to the space available."},
       {t:"The server sends a different picture of the page to each device", why:"Servers send files of code and assets, not pictures of pages. Both of her devices got the same files."},
       {t:"Her phone is showing an old copy that it saved earlier", why:"An old copy would contain the same files, and her phone would lay them out in the same way. The difference comes from the screen width."},
       {t:"Phones can’t display two columns", why:"Phones can show columns perfectly well. Lucía’s CSS chose one column because the screen is narrow."}
@@ -642,7 +642,7 @@ ICA.addUnit({
       {t:"Saves the page to the server", why:"`console.log` only writes a message. It doesn’t save anything anywhere, even though the message says “Saved”."},
       {t:"Stops the script", why:"`console.log` writes its message, and then the script carries on with the next line."}
     ]},
-    {id:"t2u1-l2-x5", type:"mcq", q:"Kenji puts `<script src=\"script.js\"><\/script>` in his page’s `<head>`. Chrome’s Console says: `Cannot read properties of null (reading 'addEventListener')`. What happened?", after:4, options:[
+    {id:"t2u1-l2-x5", type:"mcq", q:"Kenji puts `<script src=\"script.js\"><\/script>` in his page’s `<head>`. The script should make a button react to clicks, but Chrome’s Console says: `Cannot read properties of null (reading 'addEventListener')`. What happened?", after:4, options:[
       {t:"The script ran before the browser had read the button", ok:true, why:"Without `defer`, a script in the head runs as soon as it arrives, before the browser reads the body. So `querySelector` found no button and returned `null`. Kenji can add `defer` or move the script to the end of the body."},
       {t:"The file script.js doesn’t exist, so the browser can’t find it", why:"If the file were missing, none of its code would run, and the Console would say that the file failed to load. This error came from code that did run."},
       {t:"Buttons can’t be used with JavaScript", why:"JavaScript works with buttons all the time. Kenji’s error has to do with timing."},
@@ -1857,7 +1857,7 @@ ICA.addUnit({
      {t:"Makes the page’s background navy", why:"`color` sets the color of the text. For a background, you’d use the `background` property."},
      {t:"Adds a new navy paragraph to the page", why:"CSS changes how existing elements look. It doesn’t add content."}
    ]},
-   {id:"t2u1-q51", lesson:"t2u1-l2", level:2, q:"In the café script, when does the line `msg.textContent = \"Good morning!\";` run?", options:[
+   {id:"t2u1-q51", lesson:"t2u1-l2", level:2, q:"A page’s script uses `addEventListener(\"click\", …)` on a button. Inside it is the line `msg.textContent = \"Good morning!\";`. When does that line run?", options:[
      {t:"Each time the button is clicked or tapped", ok:true, why:"This line is inside the braces of `addEventListener(\"click\", …)`, so it runs on every click."},
      {t:"Once, as soon as the page opens", why:"The lines inside the click listener don’t run until someone clicks."},
      {t:"Only the first time the button is clicked", why:"The listener stays in place after the first click, so the code runs every time."},

@@ -459,14 +459,14 @@ ICA.addUnit({
       {t:"A", ok:true, why:"The ball speeds up as it falls (slow in and slow out) and squashes when it lands."},
       {t:"B", why:"The spacing is even, so the ball keeps one speed and floats down like a balloon."}
     ]},
-    {id:"d1u13-l10-x2", after:2, type:"match", q:"Match each screen moment to the principle it borrows.", pairs:[["A button dips a little before a card jumps up","Anticipation","The small dip is a move before the main one."],["Only the new message moves; the rest stays still","Staging","Only one thing moves, so the idea is clear."],["Menu items arrive one after another","Follow through and overlapping action","The items arrive in a short stagger."],["A paper plane icon flies along a curve","Arcs","Things in nature move along curves, and the paper plane does too."]]},
+    {id:"d1u13-l10-x2", after:2, type:"match", q:"Match each screen moment to the animation principle it borrows.", pairs:[["A button dips a little before a card jumps up","Anticipation","The small dip is a move before the main one."],["Only the new message moves; the rest stays still","Staging","Only one thing moves, so the idea is clear."],["Menu items arrive one after another","Follow through and overlapping action","The items arrive in a short stagger."],["A paper plane icon flies along a curve","Arcs","Things in nature move along curves, and the paper plane does too."]]},
     {id:"d1u13-l10-x3", after:6, type:"mcq", q:"Four list items fade in. Each fade takes 200 ms, and each starts 100 ms after the one before. When is the fourth item solid?", options:[
       {t:"At 500 ms", ok:true, why:"The items start at 0, 100, 200 and 300 ms. The fourth starts at 300 ms, and its fade takes 200 ms."},
       {t:"At 400 ms", why:"At 400 ms, the third item is solid."},
       {t:"At 800 ms, after four fades of 200 ms", why:"You’d get 800 ms if the four fades came one after another, with no overlap."},
       {t:"At 300 ms", why:"At 300 ms, the fourth item only starts to fade in."}
     ]},
-    {id:"d1u13-l10-x4", after:4, type:"mcq", q:"In your ibisPaint X bounce, the ball looks like jelly when it lands. Which principle went too far?", options:[
+    {id:"d1u13-l10-x4", after:4, type:"mcq", q:"You animate a bouncing ball, and it looks like jelly when it lands. Which animation principle went too far?", options:[
       {t:"Squash and stretch, pushed too far", ok:true, why:"With a small squash, the ball looks lively. With a big one, it looks soft and wobbly."},
       {t:"Staging, because the landing isn’t clear enough", why:"Staging is about showing one idea clearly, and the landing isn’t unclear here."},
       {t:"Timing", why:"Timing sets the speed, but the ball looks like jelly because of its shape."},
@@ -2066,7 +2066,7 @@ ICA.addUnit({
      {t:"How big each frame is", why:"How big a frame is on the screen is called its size."},
      {t:"How many colors each frame uses", why:"The number of colors is called color depth."}
    ]},
-   {id:"d1u13-q07", lesson:"d1u13-l1", level:2, q:"Which Gestalt idea from Unit 3 explains why fast frames look like movement?", options:[
+   {id:"d1u13-q07", lesson:"d1u13-l1", level:2, q:"Which Gestalt idea explains why fast frames look like movement?", options:[
      {t:"Apparent movement", ok:true, why:"For example, when two lights flash one after the other, you seem to see one moving light."},
      {t:"Closure", why:"Closure fills gaps in shapes, not gaps in time."},
      {t:"Figure and ground", why:"Figure and ground is about separating an object from its background."},
@@ -2119,7 +2119,7 @@ ICA.addUnit({
    {id:"d1u13-q15", lesson:"d1u13-l3", level:1, q:"What is kinetic typography?", options:[
      {t:"Text that moves or changes to show meaning", ok:true, why:"You see it in film titles, lyric videos and phone stories."},
      {t:"A typeface for sports logos", why:"Kinetic typography is about motion, not about a style of letters."},
-     {t:"Printing with movable metal letters, as in early print shops", why:"Printing with metal letters is called movable type, and you met it in Unit 2."},
+     {t:"Printing with movable metal letters, as in early print shops", why:"Printing with metal letters is called movable type."},
      {t:"Text that readers can edit", why:"Whether people can edit the text doesn’t matter here."}
    ]},
    {id:"d1u13-q16", lesson:"d1u13-l3", level:2, q:"Ravi’s story beat says “Join us for the river cleanup on Saturday, 9 a.m.” (10 words). Using words ÷ 3, plus 1 second, how long should it hold?", options:[
@@ -2174,7 +2174,7 @@ ICA.addUnit({
    {id:"d1u13-q24", lesson:"d1u13-l4", level:1, q:"What is progressive reveal?", options:[
      {t:"Showing parts as you talk about them", ok:true, why:"People can’t read ahead."},
      {t:"Showing the whole deck at the start, as an overview", why:"If you show the whole deck first, you’re giving an overview."},
-     {t:"Revealing the answers to a quiz", why:"In this lesson, progressive reveal has nothing to do with quizzes."},
+     {t:"Revealing the answers to a quiz", why:"Here, progressive reveal is about showing a slide in parts, not about quizzes."},
      {t:"Making slides brighter over time", why:"Progressive reveal is about the order of the parts, not about brightness."}
    ]},
    {id:"d1u13-q25", lesson:"d1u13-l4", level:2, q:"Why put the headline in the same place on every slide?", options:[
@@ -2398,9 +2398,9 @@ ICA.addUnit({
      {t:"Pretty is enough", why:"People must understand an announcement, even if it looks pretty."},
      {t:"She should add more effects", why:"More effects would pull attention away from the date."}
    ]},
-   {id:"d1u13-q61", lesson:"d1u13-l9", level:2, q:"Why does the model plan use fades for most moves?", options:[
+   {id:"d1u13-q61", lesson:"d1u13-l9", level:2, q:"A plan for an animated announcement uses fades for most moves. Why is this a good choice?", options:[
      {t:"They are calm and close to reduced motion", ok:true, why:"The text is easy to read, and the motion is safe for more people."},
-     {t:"Slides are not allowed", why:"One slide is fine if you only use it once."},
+     {t:"Slide-in moves are not allowed", why:"A slide-in move is fine if you only use it once."},
      {t:"Fades are the only moves that ibisPaint X can make", why:"In ibisPaint X, you can draw any move frame by frame."},
      {t:"Fades are faster to export", why:"The plan uses fades because they’re easy to read and safe for more people."}
    ]},
@@ -2417,7 +2417,7 @@ ICA.addUnit({
      {t:"A contrast checker", why:"A contrast checker only checks colors."}
    ]},
    /* ---- Added after the learner test: lesson 2, lesson 10 (shown 3rd), lesson 9 and lesson 11 (shown last) ---- */
-   {id:"d1u13-q64", lesson:"d1u13-l2", level:2, q:"A side menu slides in from the left edge of a phone screen. Which timing fits this lesson?", options:[
+   {id:"d1u13-q64", lesson:"d1u13-l2", level:2, q:"A side menu slides in from the left edge of a phone screen. Which timing fits best?", options:[
      {t:"About 250 ms, with ease-out", ok:true, why:"The menu enters the screen, so it should start fast and settle, and 250 ms is in the 200–300 ms range."},
      {t:"About 250 ms, with ease-in", why:"Ease-in works better for things that leave the screen."},
      {t:"About 2 seconds, with ease-out", why:"People open a menu often, so two seconds is far too long."},

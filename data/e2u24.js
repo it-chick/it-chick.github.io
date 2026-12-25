@@ -385,7 +385,7 @@ ICA.addUnit({
       {t:"Existing law already covers these weapons, and new limits could block useful technology", ok:true, why:"Several major military powers have used this as their main argument in the talks."},
       {t:"Humanitarian law doesn’t apply to any weapon invented after 1977", why:"The law applies to all weapons, old and new. Article 36 of Additional Protocol I even asks states to review new ones."},
       {t:"A human must keep meaningful control over every decision to kill", why:"States and groups that **want** a new treaty make this argument."},
-      {t:"The CCW adopted a binding ban in November 2026, so no more talks are needed", why:"In November 2026, states agreed only to keep working on an instrument for two more years. They didn’t adopt a binding treaty."}
+      {t:"UN weapons talks adopted a binding ban in November 2026, so no more talks are needed", why:"In November 2026, states agreed only to keep working on an instrument for two more years. They didn’t adopt a binding treaty."}
     ]}
    ],
    apply:{intro:"Look at the rules of war in their own words, and at how they are applied to new weapons. Some of this material is upsetting; skip any task you would rather not do.", tasks:[
@@ -502,7 +502,7 @@ ICA.addUnit({
       {t:"With no world government, each side’s arms build-up looked like a threat to the other.", b:2, why:"Having no world government (anarchy) and the security dilemma are both features of the whole system."},
       {t:"A powerful nationalist movement made any compromise over the border look like treason.", b:1, why:"A movement inside the country limits what its leaders can accept. Domestic politics and national identity belong to the second level."}
     ]},
-    {id:"e2u24-l2-x9", after:3, type:"mcq", q:"Why do critics say the system level struggles to explain why a particular war started?", options:[
+    {id:"e2u24-l2-x9", after:3, type:"mcq", q:"Some explanations of war work at the “system level”: they look at the whole international system. Why do critics say they struggle to explain why a particular war started?", options:[
       {t:"The system changes slowly, so it can’t easily explain the timing of one war", ok:true, why:"A shift in power can take decades. It can explain why tension grew, but not why war began in one month rather than another."},
       {t:"The system level only looks at one leader’s personality", why:"The individual level looks at a leader’s personality. The system level looks at the structure that all states share."},
       {t:"There is no anarchy in the international system", why:"System-level explanations start from anarchy, which means that there is no world government."},
@@ -861,7 +861,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l3-x1", after:2, type:"sort", q:"Is each concern part of the traditional security agenda? Or is it a human security concern, added by the widened view?", buckets:["Traditional security","Human security"], items:[
+    {id:"e2u24-l3-x1", after:2, type:"sort", q:"Is each concern part of the traditional security agenda? Or is it a human security concern, added by a wider view of security?", buckets:["Traditional security","Human security"], items:[
       {t:"A neighboring state moves tanks to the border.", b:0, why:"Another state is threatening the country’s territory with its military. The traditional security agenda is about threats like this."},
       {t:"Drought wipes out a region’s harvest and families go hungry.", b:1, why:"Hunger threatens people’s survival and livelihoods. Food security belongs to the wider human security agenda."},
       {t:"A rival state tests a new long-range missile.", b:0, why:"A rival state is building up its military capability, which is a traditional concern of state security."},
@@ -1008,7 +1008,7 @@ ICA.addUnit({
       {t:"November 24, 2016: a revised agreement is signed", why:"The new version responded to some of the critics’ concerns, and Congress then approved it."},
       {t:"2017: the FARC hands its weapons to a UN mission", why:"The FARC gave up its weapons after the signing, and the UN verified it."}
     ]},
-    {id:"e2u24-l4-x5", after:5, type:"sort", q:"Hard power or soft power?", buckets:["Hard power","Soft power"], items:[
+    {id:"e2u24-l4-x5", after:5, type:"sort", q:"Is each example hard power or soft power?", buckets:["Hard power","Soft power"], items:[
       {t:"A government threatens trade sanctions unless a neighbor changes its policy.", b:0, why:"The government is trying to force its neighbor by threatening economic punishment. Coercion like this is hard power."},
       {t:"Students around the world apply for a country’s scholarships because its universities are well known.", b:1, why:"The students are attracted by the country’s universities and the opportunities there, and nobody forces them. This is soft power."},
       {t:"A state offers a large aid package if another state signs a deal.", b:0, why:"In Nye’s terms, payments and other inducements are hard power too. Hard power includes carrots as well as sticks."},
@@ -1118,7 +1118,7 @@ ICA.addUnit({
       {t:"Peacekeepers make peace end sooner", why:"Fortna’s findings suggest that peace lasts longer where peacekeepers are deployed."},
       {t:"No one can study this question with evidence", why:"Researchers can compare cases and check how hard they were before missions arrived, as Fortna did."}
     ]},
-    {id:"e2u24-l10-x1", after:4, type:"order", q:"Put the three steps of DDR in their usual order.", items:[
+    {id:"e2u24-l10-x1", after:4, type:"order", q:"Put the three steps of DDR, a program for former fighters, in their usual order.", items:[
       {t:"Disarmament: fighters hand in their weapons", why:"The weapons are collected first, so that fighting can’t easily start again."},
       {t:"Demobilization: fighters formally leave their armed groups", why:"After giving up their weapons, fighters are released from their units, often through short stays in camps."},
       {t:"Reintegration: former fighters get training and jobs in their communities", why:"Reintegration takes the longest. It helps people return to ordinary life, so they don’t go back to fighting."}
@@ -1903,13 +1903,13 @@ ICA.addUnit({
       {t:"Practicing soft power", why:"Soft power is influence through attraction. Nobody is attracted by secret overfishing, and K is taking advantage of the others’ cooperation."},
       {t:"Exercising positive peace", why:"Positive peace is about fair institutions that remove the causes of violence. Country K is cheating on a shared resource."}
     ]},
-    {id:"e2u24-l5-x9", after:1, type:"mcq", q:"In a prisoner’s dilemma table, cooperating gives each side 3 points if the other also cooperates. Defecting (holding back) gives 5 if the other cooperates, and 1 if both defect. Cooperating alone gives 0. Why do both sides tend to end up defecting?", options:[
+    {id:"e2u24-l5-x9", after:1, type:"mcq", q:"In a prisoner’s dilemma, a side that cooperates gets 3 points if the other also cooperates, and 0 if it doesn’t. Defecting (not cooperating) gives 5 if the other cooperates, and 1 if both defect. Why do both sides tend to defect?", options:[
       {t:"Whatever the other side does, each side scores more by defecting", ok:true, why:"If the other side cooperates, defecting gives 5 instead of 3. If the other side defects, defecting gives 1 instead of 0. So each side defects, and both get 1 instead of 3."},
       {t:"Defecting gives the highest total for both sides together", why:"The total is highest when both cooperate (3 + 3 = 6). If both defect, the total is only 2."},
       {t:"Both sides want the other to score as little as possible", why:"Neither side needs to wish the other any harm. Each one is only choosing what’s best for itself."},
       {t:"Cooperating is against the rules of the game", why:"Cooperating is allowed, but it never gives a side more points than defecting, whatever the other side does."}
     ]},
-    {id:"e2u24-l5-x10", after:3, type:"match", q:"Match each of Ostrom’s features to an example from a shared forest.", pairs:[
+    {id:"e2u24-l5-x10", after:3, type:"match", q:"Match each of Ostrom’s features of well-run shared resources to an example from a shared forest.", pairs:[
       ["Clear boundaries","Only families from three named villages may collect wood, and markers show the forest’s edge","The markers show everyone where the forest ends, and it’s clear which families may use it."],
       ["Local rules","The villages agree that wood may be cut only in winter, when trees grow back best","The villages made this rule themselves, and it suits the way their trees grow."],
       ["Monitoring","Each week, two villagers walk the forest and count fresh stumps","The villagers check for themselves how much wood has been taken."],
@@ -2151,7 +2151,7 @@ ICA.addUnit({
       {t:"Fighting has killed thousands", flag:true, why:"As you saw in Lesson 2, a number of deaths needs a source and a date."},
       "."
     ]},
-    {id:"e2u24-l5-x5", after:5, type:"sort", q:"An article about a dispute over a shared river uses several lenses. Sort each sentence by the lens it reflects.", buckets:["Realist","Liberal","Constructivist","Critical"], items:[
+    {id:"e2u24-l5-x5", after:5, type:"sort", q:"An article about a dispute over a shared river looks at it through several theories of international relations. Which theory does each sentence reflect?", buckets:["Realist","Liberal","Constructivist","Critical"], items:[
       {t:"The upstream country, with the larger army, decides how much water flows down.", b:0, why:"The sentence explains the outcome by the size of the army. Realists look at military power and relative strength."},
       {t:"A joint commission publishes water data monthly, so cheating is visible.", b:1, why:"The commission shares information, so each side can check that the other is cooperating. Liberals stress institutions like this."},
       {t:"Both governments now call themselves “river partners”, unthinkable twenty years ago.", b:2, why:"The two governments see themselves and each other differently now. Constructivists look at changing identities and shared meanings."},
@@ -3119,7 +3119,7 @@ ICA.addUnit({
    ]},
    {id:"e2u24-q50", lesson:"e2u24-l7", level:2, q:"State A invades State B without any lawful reason. B’s soldiers then shell a town in A full of civilians, saying A started the war. What does humanitarian law say?", options:[
      {t:"B’s soldiers break jus in bello: the rules for fighting bind every side, whoever started the war", ok:true, why:"A broke jus ad bellum when it invaded, but B still has to follow jus in bello. Attacking civilians is forbidden for every side."},
-     {t:"B is allowed to do anything, because it is defending itself", why:"B may lawfully use force to defend itself, but every attack must still follow the three rules for fighting."},
+     {t:"B is allowed to do anything, because it is defending itself", why:"B may lawfully use force to defend itself, but every attack must still follow the rules for fighting."},
      {t:"Only A can break humanitarian law, because A started the war", why:"The rules bind every side in the same way. This is called the equal application of the law."},
      {t:"Humanitarian law doesn’t apply to wars between states", why:"Humanitarian law applies to all armed conflicts, both between states and inside them."}
    ]},
@@ -3172,7 +3172,7 @@ ICA.addUnit({
      {t:"The system level", why:"Misperception happens in the minds of individuals. The system level is about how power is spread between states."},
      {t:"It isn’t about the causes of war", why:"The book does explain war. Its idea of misperception is one of the best-known explanations of why wars happen."}
    ]},
-   {id:"e2u24-q55", lesson:"e2u24-l2", level:2, q:"Many historians see Argentina’s 1982 landing on the Falkland Islands (Islas Malvinas) partly as a move by a government in crisis. In their view, the military government wanted to win public support. Which level and idea does this use?", options:[
+   {id:"e2u24-q55", lesson:"e2u24-l2", level:2, q:"Many historians see Argentina’s 1982 landing on the Falkland Islands (Islas Malvinas) partly as a move by a military government in crisis that wanted public support. Which level of analysis and which idea does this view use?", options:[
      {t:"The state level: diversionary war", ok:true, why:"The government had trouble at home and used a foreign conflict to rally the public. This is the diversionary idea, a second-level explanation."},
      {t:"The system level: power transition", why:"Power transition is about a rising challenger nearing the leading power, and this explanation doesn’t mention one."},
      {t:"The individual level: human nature", why:"Human nature is always the same. The explanation here is about the government’s situation at home."},
@@ -3185,7 +3185,7 @@ ICA.addUnit({
      {t:"Leaders never make mistakes", why:"Leaders often misjudge things, and their mistakes can be an individual-level explanation of war."}
    ]},
    /* ---- Lesson 5 · Why talks fail ---- */
-   {id:"e2u24-q12", lesson:"e2u24-l8", level:1, q:"In a 1995 article, one political scientist argued that because war is costly, there is almost always a deal both sides prefer. So why do wars happen? Who asked this question?", options:[
+   {id:"e2u24-q12", lesson:"e2u24-l8", level:1, q:"Which political scientist argued in a 1995 article that war is so costly that there is almost always a deal both sides prefer, and asked why wars still happen?", options:[
      {t:"James Fearon", ok:true, why:"Fearon set out this bargaining puzzle in “Rationalist Explanations for War”."},
      {t:"Thucydides", why:"Thucydides explained one ancient war by power and fear. He didn’t write the bargaining model."},
      {t:"Robert Jervis", why:"Jervis wrote about how leaders misperceive each other, which is an individual-level explanation."},
@@ -3326,10 +3326,10 @@ ICA.addUnit({
      {t:"Peacebuilding", why:"Peacebuilding is the long work after an agreement, when people deal with the causes of the conflict."},
      {t:"Deterrence", why:"Deterrence prevents an attack by threatening costs. It isn’t one of the UN’s peace tools."}
    ]},
-   {id:"e2u24-q62", lesson:"e2u24-l4", level:2, q:"Peace talks include only government and rebel commanders. A women’s peace movement stages a sit-in outside, as Liberian women did in 2003, and asks for seats at the table. Which idea from the lesson supports their demand?", options:[
+   {id:"e2u24-q62", lesson:"e2u24-l4", level:2, q:"Peace talks include only government and rebel commanders. A women’s peace movement stages a sit-in outside, as Liberian women did in 2003, and asks for seats at the table. Which idea supports their demand?", options:[
      {t:"Who takes part in talks matters; the UN calls for women to take part fully", ok:true, why:"In Liberia, women pressed the negotiators for a deal. Security Council resolution 1325 (2000) also called for women’s full participation."},
      {t:"Talks succeed only when one side still believes it can win soon", why:"Zartman argued the opposite. Talks tend to succeed when both sides feel stuck in a mutually hurting stalemate."},
-     {t:"Mediators should always be states, never religious or civil groups", why:"The lesson shows many kinds of mediators. Sant’Egidio is a religious group, and a private group helped end the war in Aceh."},
+     {t:"Mediators should always be states, never religious or civil groups", why:"There are many kinds of mediators. Sant’Egidio is a religious group, and a private group helped end the war in Aceh."},
      {t:"Soft power works only through military force and payments", why:"Force and payments are hard power. Soft power works through attraction, and it doesn’t decide who takes part in talks."}
    ]},
    /* ---- Lesson 9 · Keeping and building peace ---- */
@@ -3444,7 +3444,7 @@ ICA.addUnit({
      {t:"750 Mt", why:"You added 25% instead of cutting it."}
    ]},
    /* ---- Lesson 12 · Reading world news ---- */
-   {id:"e2u24-q43", lesson:"e2u24-l12", level:3, q:"Priya reads an article that explains a fishing dispute through each country’s idea of itself as a “maritime nation” and a new shared norm of protecting the sea. Which lens is the article mainly using?", options:[
+   {id:"e2u24-q43", lesson:"e2u24-l12", level:3, q:"Priya reads an article that explains a fishing dispute through each country’s idea of itself as a “maritime nation” and a new shared norm of protecting the sea. Which theory of international relations is the article mainly using?", options:[
      {t:"Constructivist", ok:true, why:"The article explains the dispute by an identity (“maritime nation”) and a shared norm. Constructivists look at both."},
      {t:"Realist", why:"A realist article would stress power, threats and relative strength."},
      {t:"Liberal", why:"A liberal article would stress institutions, trade or information sharing."},
@@ -3462,7 +3462,7 @@ ICA.addUnit({
      {t:"A think tank blog post about the vote", why:"Commentary is useful after Tomás has read the source, but it can’t replace the source."},
      {t:"How many news sites repeated the word “ordered”", why:"A word doesn’t become accurate because it’s repeated. Many sites can copy the same mistake."}
    ]},
-   {id:"e2u24-q70", lesson:"e2u24-l12", level:2, q:"A news story about a new dam quotes three ministers and one engineer. People who live along the river are mentioned but never quoted. Which of the six questions does this raise most clearly?", options:[
+   {id:"e2u24-q70", lesson:"e2u24-l12", level:2, q:"A news story about a new dam quotes three ministers and one engineer. People who live along the river are mentioned but never quoted. Which question about the story does this raise most clearly?", options:[
      {t:"Whose voices are heard, and whose are missing?", ok:true, why:"The dam affects the people along the river most, but the story only talks about them and never lets them speak."},
      {t:"Where are the numbers from?", why:"The description doesn’t mention any numbers. The problem is who gets to speak."},
      {t:"What does the primary document say?", why:"It’s always worth asking what the document says, but something else is clearly missing from this story."},

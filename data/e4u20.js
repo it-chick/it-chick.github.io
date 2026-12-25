@@ -97,7 +97,7 @@ ICA.addUnit({
       {t:"Women move more than men, especially over short distances.", why:"The study doesn’t say how many of the movers were women or men, so it can’t show a gender pattern."},
       {t:"Town people move more than country people.", why:"Ravenstein found the reverse: rural people were more likely to move. Also, the study only looks at people who leave villages, so it can’t compare them with town people."}
     ]},
-    {id:"e4u20-l1-x3", after:2, type:"match", q:"Match each of Ravenstein’s patterns to the Riverbend example that shows it.", pairs:[
+    {id:"e4u20-l1-x3", after:2, type:"match", q:"Match each of Ravenstein’s patterns to the example from the village of Riverbend that shows it.", pairs:[
       ["Step migration","Sami works at the mill in the market town, then moves on to the capital","Sami moves in stages, from village to town to city."],
       ["Counter-stream","Retired factory workers move back from the city to Riverbend","The retired workers are a smaller flow, and they move in the opposite direction to the main stream."],
       ["Most migrants move short distances","Most people who leave Riverbend go no farther than the market town","In Riverbend, short moves outnumber long ones."],
@@ -212,7 +212,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u20-l1-x2", after:0, type:"sort", q:"Sort each part of Riverbend’s story into the right part of Lee’s model.", buckets:["Factor at the origin","Factor at the destination","Intervening obstacle","Personal factor"], items:[
+    {id:"e4u20-l1-x2", after:0, type:"sort", q:"Sami and his mother Nadia live in Riverbend, a farming village. Sort each fact into the right part of Lee’s model.", buckets:["Factor at the origin","Factor at the destination","Intervening obstacle","Personal factor"], items:[
       {t:"Riverbend’s harvests have failed three years running.", b:0, why:"The failed harvests are a problem in the place where people live now, so they’re a minus at the origin."},
       {t:"Riverbend has a good primary school.", b:0, why:"The school is in Riverbend, so it’s also a factor at the origin. But it’s a plus, because it gives people a reason to stay. Lee’s model includes pluses like this."},
       {t:"A garment factory in the capital is hiring.", b:1, why:"The jobs attract people to a place where they might go, so they’re a plus at the destination."},
@@ -234,7 +234,7 @@ ICA.addUnit({
       {t:"less educated than average, because only people with no options leave", why:"Lee expected negative or weak selection when people react mainly to minuses at home, such as war. Here, job offers for qualified nurses attract people, so the selection goes the other way."},
       {t:"mostly people over 65", why:"Recruiters look for people of working age. Lee also noted that people move most at life transitions, such as starting work."}
     ]},
-    {id:"e4u20-l1-x7", after:2, type:"mcq", q:"Omar is among the poorest people in Riverbend. Conditions at home are hard and he would like to leave, but he hasn’t. Which critique of push–pull thinking does his situation show?", options:[
+    {id:"e4u20-l1-x7", after:2, type:"mcq", q:"Omar is among the poorest people in his village. Conditions at home are hard and he would like to leave, but he hasn’t. Which critique of push–pull thinking does his situation show?", options:[
       {t:"Strong push conditions don’t mean someone can afford to move.", ok:true, why:"To migrate, people need resources such as money, contacts and documents. Push–pull thinking predicts that the worst-off should move most, but the poorest often can’t pay the costs."},
       {t:"Ravenstein’s step migration only applies to people moving to cities.", why:"Step migration means moving in stages. Omar hasn’t moved at all, so his situation says nothing about it."},
       {t:"Lee’s model ignores destinations.", why:"Lee’s model does include factors at the destination. Omar’s problem is that he doesn’t have the resources to move."},
@@ -438,13 +438,13 @@ ICA.addUnit({
       {t:"Their income hasn’t changed, but most families on the street now have new brick houses.", b:1, why:"Their own income is the same as before. They only seem poorer when they compare themselves with their neighbors, so this is relative deprivation."},
       {t:"They feel left behind since neighbors with migrants bought motorbikes.", b:1, why:"Feeling poorer than others in the same community is relative deprivation."}
     ]},
-    {id:"e4u20-l2-x4", after:3, type:"mcq", q:"In Riverbend, the government introduces cheap, reliable crop insurance and a rural bank that lends to small farmers. What would **NELM** predict?", options:[
+    {id:"e4u20-l2-x4", after:3, type:"mcq", q:"In a farming village, the government introduces cheap, reliable crop insurance and a rural bank that lends to small farmers. What would the new economics of labor migration (**NELM**) predict?", options:[
       {t:"Some households would feel less need to send a migrant.", ok:true, why:"Insurance and credit give families some of the protection that a migrant gave them. NELM sees migration partly as a way around missing insurance and credit markets. When a village has both, one reason to migrate gets weaker."},
       {t:"Migration would rise sharply, because insured farmers can afford to leave their land.", why:"NELM predicts the opposite: if the risk is already covered, the household needs a migrant less. (Other effects are possible, but this isn’t NELM’s main prediction.)"},
       {t:"Nothing would change, because NELM only looks at wage gaps.", why:"It’s neoclassical theory that focuses on wage gaps. NELM looks at household risk and missing markets, and this policy changes both."},
-      {t:"Employers abroad would stop recruiting.", why:"Recruitment depends on demand at the destination (Lesson 5). The policy changes conditions in Riverbend, not abroad."}
+      {t:"Employers abroad would stop recruiting.", why:"Recruitment depends on demand at the destination. The policy changes conditions in the village, not abroad."}
     ]},
-    {id:"e4u20-l7-x3", after:3, type:"mcq", q:"Which criticism of NELM did researchers who study gender raise?", options:[
+    {id:"e4u20-l7-x3", after:3, type:"mcq", q:"Which criticism of the new economics of labor migration (NELM) did researchers who study gender raise?", options:[
       {t:"It pictures households as united teams, though members have unequal power.", ok:true, why:"People in the same household may disagree. Who decides that a daughter goes abroad, and who spends her money? The answers depend on who has power in the family."},
       {t:"It ignores families completely and looks only at single workers deciding alone.", why:"NELM does the opposite and puts the household at the center."},
       {t:"It says remittances don’t matter.", why:"Remittances matter a lot in NELM. They’re one of its central ideas."},
@@ -575,7 +575,7 @@ ICA.addUnit({
       " ",
       {t:"Harris and Todaro used expected income to explain why people keep moving to cities where unemployment is high.", flag:false, why:"Their model does use expected income, which is the city wage times the chance of finding a job."},
       " ",
-      {t:"Neoclassical theory correctly predicts that the poorest countries send the most emigrants.", flag:true, why:"The claim is wrong, and this is a well-known failure of simple wage-gap thinking. The poorest countries usually don’t have the highest emigration (Lesson 8)."}
+      {t:"Neoclassical theory correctly predicts that the poorest countries send the most emigrants.", flag:true, why:"The claim is wrong, and this is a well-known failure of simple wage-gap thinking. The poorest countries usually don’t have the highest emigration."}
     ]},
    ],
    apply:{
@@ -690,7 +690,7 @@ ICA.addUnit({
       {t:"More people will move from village B, because it has more people left to go.", why:"Network theory predicts the opposite. Without contacts, it’s harder to move."},
       {t:"Nobody will move from village A, because the city is already full of its people.", why:"A network can sometimes become full. But the basic prediction is that existing ties make further moves more likely."}
     ]},
-    {id:"e4u20-l3-x2", after:3, type:"order", q:"Put these steps of **cumulative causation** in Riverbend in a typical order.", items:[
+    {id:"e4u20-l3-x2", after:3, type:"order", q:"Put these steps of **cumulative causation** in the village of Riverbend in a typical order.", items:[
       {t:"A few pioneers leave for jobs in one city abroad.", why:"Someone has to go first. The pioneers usually face high costs and risks, because they have no contacts yet."},
       {t:"They send money and news home, and help the next people find work and housing.", why:"The pioneers are now a link between the village and the city, so money and information can flow back home."},
       {t:"Moving becomes cheaper and less risky, so relatives and friends follow.", why:"The people who already left help the next ones, so each new migrant pays less and risks less."},
@@ -800,12 +800,12 @@ ICA.addUnit({
       {t:"Lina wanted work abroad, had the means, and went.", b:0, why:"Lina had high aspirations and high capabilities, and she went. This is voluntary mobility."},
       {t:"Omar wants to work abroad but can’t pay the fees.", b:1, why:"Omar wants to move but can’t. Carling called this involuntary immobility."},
       {t:"A young woman longs to join her sister abroad but has no passport.", b:1, why:"She has high aspirations but low capabilities, because she has no passport. This is involuntary immobility."},
-      {t:"Nadia could join her son in the city but prefers Riverbend.", b:2, why:"Nadia is able to move and chooses not to, so this is voluntary immobility."},
+      {t:"Nadia could join her son in the city but prefers to stay in her village.", b:2, why:"Nadia is able to move and chooses not to, so this is voluntary immobility."},
       {t:"A doctor with a job offer abroad chooses to stay home.", b:2, why:"The doctor has high capabilities but low aspirations to move, so this is voluntary immobility."},
       {t:"An old farmer has never wanted to leave, and couldn’t afford to.", b:3, why:"The farmer has low aspirations and low capabilities. Schewel called this acquiescent immobility."},
       {t:"A man has never thought of moving, and has no money.", b:3, why:"He doesn’t want to move, and he wouldn’t be able to. This is acquiescent immobility."}
     ]},
-    {id:"e4u20-l3-x6", after:1, type:"mcq", q:"In de Haas’s framework, why does he place refugees in the same cell as people who choose to stay (low aspirations, high capabilities)?", options:[
+    {id:"e4u20-l3-x6", after:1, type:"mcq", q:"In de Haas’s grid of aspirations (the wish to move) and capabilities (the means), why do refugees share a cell with people who choose to stay: low aspirations, high capabilities?", options:[
       {t:"Because they didn’t want to move but had to.", ok:true, why:"Refugees didn’t aspire to move, but they had no real option to stay. De Haas calls this involuntary mobility: the person moved, but not because they wanted to. They count as “high capability” only in the narrow sense that they did manage to leave. The grid simplifies their situation here."},
       {t:"Because refugees don’t really need protection.", why:"De Haas’s framework doesn’t say that. It only describes the mix of aspirations and capabilities, and it stresses that refugees were forced to move."},
       {t:"Because refugees are usually rich.", why:"The framework isn’t about wealth. Refugees come from every income group. What they share is that they had no option to stay."},
@@ -1246,7 +1246,7 @@ ICA.addUnit({
       {v:500000, tol:0, why:"You added the 100,000 people displaced twice to the 400,000 displacements. But they’re already in the 400,000, twice each."},
       {v:200000, tol:0, why:"You counted only the people displaced once. Add the 100,000 people displaced twice."}
     ], hint2:"People displaced twice account for two displacements each."},
-    {id:"e4u20-l5-x5", after:0, type:"mcq", q:"Riverbend suffers a severe drought. Based on research on environmental mobility, which outcome is **most likely**?", options:[
+    {id:"e4u20-l5-x5", after:0, type:"mcq", q:"A farming village suffers a severe drought. Based on research on environmental mobility, which outcome is **most likely**?", options:[
       {t:"Some people move, mostly nearby and often temporarily.", ok:true, why:"Most environment-related movement is internal and short-distance, and environmental stress combines with other reasons to move. Some of the poorest people can’t move at all, so they’re trapped."},
       {t:"The whole village emigrates to another continent within weeks.", why:"Long-distance international moves are the exception. If people move, most of them stay nearby."},
       {t:"Nobody moves, because the environment never affects migration.", why:"Environmental change clearly does affect whether people move, usually together with other factors."},
@@ -1917,7 +1917,7 @@ ICA.addUnit({
      {t:"Neoclassical micro theory", why:"Neoclassical micro theory focuses on how one person weighs up wages, not on historical links between countries."},
      {t:"NELM", why:"NELM focuses on household risk and income, not colonial history."},
      {t:"Ravenstein’s step migration", why:"Step migration is about the stages of a move, not about colonial links."}]},
-   {id:"e4u20-q56", lesson:"e4u20-l8", level:1, q:"Which is an example of a state recruiting migrant workers, as described in this lesson?", options:[
+   {id:"e4u20-q56", lesson:"e4u20-l8", level:1, q:"Which is an example of a state recruiting migrant workers?", options:[
      {t:"West Germany’s recruitment agreements with Italy (1955) and Turkey (1961)", ok:true, why:"West Germany recruited “guest workers” from 1955 and stopped in 1973."},
      {t:"Ravenstein’s 1885 paper", why:"Ravenstein’s paper was a study of census data. No workers were recruited."},
      {t:"A family paying for a son’s journey to the city", why:"The family makes that decision, so no state is recruiting workers."},
@@ -1933,10 +1933,10 @@ ICA.addUnit({
      {t:"No migrant workers at all", why:"Sassen argued that global cities attract migrant workers at both ends of the job ladder."},
      {t:"Only farm workers", why:"Sassen wrote about service and professional work in big cities, not about farming."}]},
    /* ---- Lesson 6 (e4u20-l3) ---- */
-   {id:"e4u20-q18", lesson:"e4u20-l3", level:3, q:"A critic says: “Neoclassical theory predicts that migration should stop once wages are equal, yet migration often continues after wage gaps shrink.” Which theories in this unit help explain continued migration?", options:[
-     {t:"Network and cumulative causation theories", ok:true, why:"Over time, ties between people keep lowering the cost of moving. Once networks exist, migration can continue even when the original wage gap has narrowed (Lesson 6)."},
+   {id:"e4u20-q18", lesson:"e4u20-l3", level:3, q:"A critic says: “Neoclassical theory predicts that migration should stop once wages are equal, yet migration often continues after wage gaps shrink.” Which theories help explain continued migration?", options:[
+     {t:"Network and cumulative causation theories", ok:true, why:"Over time, ties between people keep lowering the cost of moving. Once networks exist, migration can continue even when the original wage gap has narrowed."},
      {t:"Only Ravenstein’s laws, because they are laws of nature", why:"Ravenstein’s patterns are generalizations, not laws of nature. They also don’t explain why migration continues."},
-     {t:"No theory can explain it", why:"Researchers developed two of the theories in this unit partly to explain why migration continues."},
+     {t:"No theory can explain it", why:"Network theory and cumulative causation help explain exactly this."},
      {t:"The Harris–Todaro model, because it says wages never matter", why:"The Harris–Todaro model is about expected wages, so it says that wages matter a great deal."}]},
    {id:"e4u20-q19", lesson:"e4u20-l3", level:1, q:"What is a migration network?", options:[
      {t:"Personal ties linking migrants and non-migrants", ok:true, why:"Family, friendship and shared community link migrants, former migrants and non-migrants. Massey and colleagues described networks this way in 1993."},
@@ -2149,10 +2149,10 @@ ICA.addUnit({
      {t:"Recruiting or moving someone in order to exploit them", why:"Recruiting or moving someone is the act in trafficking, and exploiting them is the purpose."},
      {t:"Using deception or force", why:"Deception and force are “means” in the definition of trafficking."},
      {t:"Taking place only inside one country", why:"Smuggling always crosses a border. Trafficking may or may not."}]},
-   {id:"e4u20-q73", lesson:"e4u20-l12", level:3, q:"A student writes: “Lina moved only because wages abroad were higher.” Using this unit, what is the strongest improvement?", options:[
-     {t:"Add other lenses: the family’s risk strategy, demand abroad and Rosa’s help.", ok:true, why:"Good explanations combine several lenses. The wage gap is part of Lina’s story, but her family, the employers and her network all mattered too."},
-     {t:"Remove the wage gap completely, because wages never matter to anyone who migrates.", why:"Wages do matter. The problem is that the student uses only one lens."},
-     {t:"Say she was trafficked.", why:"Lina’s story doesn’t involve force, deception for exploitation or abuse of vulnerability."},
-     {t:"Say she is a climate refugee.", why:"Drought played a part in her family’s decision, but “climate refugee” isn’t a legal category, and she moved for work."}]}
+   {id:"e4u20-q73", lesson:"e4u20-l12", level:3, q:"Lina left her farming village for a childcare job abroad. A student writes: “Lina moved only because wages abroad were higher.” What is the strongest improvement?", options:[
+     {t:"Check other explanations too: her family’s risks, demand abroad and help from contacts.", ok:true, why:"Good answers combine several explanations. The wage gap may be part of the story, but her family, employers and personal contacts can matter too."},
+     {t:"Remove the wage gap completely, because wages never matter to anyone who migrates.", why:"Wages do matter. The problem is that the student gives only one cause."},
+     {t:"Say she was trafficked.", why:"Nothing here suggests force, deception or abuse, so there’s no sign of trafficking."},
+     {t:"Say she is a climate refugee.", why:"“Climate refugee” isn’t a legal category, and she moved for work."}]}
   ]
 });

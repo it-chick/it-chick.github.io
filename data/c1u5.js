@@ -590,7 +590,7 @@ ICA.addUnit({
      "id": "c1u5-l1-x3",
      "after": 4,
      "type": "spot",
-     "q": "The engineer’s page explains how a valve keeps air in a tire. Tap the parts that should **come out** of the explanation.",
+     "q": "A page explains how a valve keeps air in a tire. Tap the parts that should **come out** of the explanation.",
      "ask": "should come out",
      "parts": [
       {
@@ -993,7 +993,7 @@ ICA.addUnit({
      "id": "c1u5-l2-x1",
      "after": 1,
      "type": "mcq",
-     "q": "A manager says, “Studies prove that people stop learning after six minutes.” What’s the most accurate reply?",
+     "q": "A manager says, “A study of online courses proves that people stop learning after six minutes.” What’s the most accurate reply?",
      "options": [
       {
        "t": "“True. So let’s cut our two-hour workshop to six minutes.”",
@@ -1518,7 +1518,7 @@ ICA.addUnit({
      "id": "c1u5-l3-x4",
      "after": 3,
      "type": "spot",
-     "q": "An example check. These sentences come from one set. Tap the ones where a group appears **only as the problem or as helpless**.",
+     "q": "These sentences are examples from one set of teaching material. Tap the ones where a group appears **only as the problem or as helpless**.",
      "ask": "shows a group only as the problem or as helpless",
      "parts": [
       {
@@ -1556,7 +1556,7 @@ ICA.addUnit({
      "id": "c1u5-l3-x5",
      "after": 4,
      "type": "sort",
-     "q": "Does this change bring in a new situation, or only a new label?",
+     "q": "A teacher changes an example. Does the change bring in a new situation, or only a new label?",
      "buckets": [
       "New situation",
       "New label only"
@@ -1995,7 +1995,7 @@ ICA.addUnit({
      "id": "c1u5-l4-x4",
      "after": 4,
      "type": "order",
-     "q": "The baker wants to publish a short video with reliable captions. Put the steps in order.",
+     "q": "A baker wants to publish a short video with reliable captions. Put the steps in order.",
      "items": [
       {
        "t": "Record the clip, and say aloud what the pictures show",
@@ -3209,7 +3209,7 @@ ICA.addUnit({
    "id": "c1u5-q03",
    "lesson": "c1u5-l1",
    "level": 2,
-   "q": "The baker wants to show when dough has rested long enough. Which picture does that job?",
+   "q": "A baker wants to show when dough has rested long enough. Which picture does that job?",
    "options": [
     {
      "t": "A portrait of the baker with a finished loaf",
@@ -3359,7 +3359,7 @@ ICA.addUnit({
    "id": "c1u5-q09",
    "lesson": "c1u5-l2",
    "level": 2,
-   "q": "The engineer wants to show how to wrap a handlebar with tape. Where should the camera be?",
+   "q": "An engineer wants to show how to wrap a handlebar with tape. Where should the camera be?",
    "options": [
     {
      "t": "In front of the engineer, so that viewers see a friendly face",
@@ -3409,7 +3409,7 @@ ICA.addUnit({
    "id": "c1u5-q11",
    "lesson": "c1u5-l2",
    "level": 3,
-   "q": "Two groups learn a knot. Group A watches the clip three times. Group B watches once, stops, ties it, and compares. Group A feels surer. Who’s likely to tie it better next week?",
+   "q": "Two groups learn a knot. Group A watches a video clip of it three times. Group B watches once, stops, ties it, and compares. Group A feels surer. Who’s likely to tie it better next week?",
    "options": [
     {
      "t": "Group A, because three views are more than one",
@@ -3459,7 +3459,7 @@ ICA.addUnit({
    "id": "c1u5-q13",
    "lesson": "c1u5-l3",
    "level": 1,
-   "q": "In the study with the two wedding letters, which letter did readers remember better?",
+   "q": "In a 1979 study, people from the United States and India read two letters, about an American and an Indian wedding. Which letter did they remember better?",
    "options": [
     {
      "t": "The letter about a wedding in their own culture",
@@ -3484,7 +3484,7 @@ ICA.addUnit({
    "id": "c1u5-q14",
    "lesson": "c1u5-l3",
    "level": 1,
-   "q": "In the bread and paint example, what’s the *idea*, and not the surface?",
+   "q": "A baker mixes 3 cups of flour with 2 of water. A painter mixes 3 cans of blue with 2 of yellow. In these two examples, what’s the *idea*, and not the surface?",
    "options": [
     {
      "t": "Flour, water, cans and cups",
@@ -3609,11 +3609,11 @@ ICA.addUnit({
    "id": "c1u5-q19",
    "lesson": "c1u5-l4",
    "level": 1,
-   "q": "What’s a *barrier* in this lesson?",
+   "q": "In accessible teaching, what’s a *barrier*?",
    "options": [
     {
      "t": "A person who disturbs the class",
-     "why": "In this lesson, the word is about material, rooms and plans. It isn’t about people."
+     "why": "Here, the word is about material, rooms and plans. It isn’t about people."
     },
     {
      "t": "Something in the lesson that keeps a person out",
@@ -3784,7 +3784,7 @@ ICA.addUnit({
    "id": "c1u5-q26",
    "lesson": "c1u5-l5",
    "level": 1,
-   "q": "What does the code *SA* ask you to do?",
+   "q": "In a Creative Commons license, what does *SA* ask you to do?",
    "options": [
     {
      "t": "Share your version under the same license",
@@ -3809,7 +3809,7 @@ ICA.addUnit({
    "id": "c1u5-q27",
    "lesson": "c1u5-l5",
    "level": 2,
-   "q": "The baker puts a CC BY-ND poster on the wall and hands out unchanged copies, free, with credit. Is that allowed?",
+   "q": "A baker puts a CC BY-ND poster on the wall and hands out unchanged copies, free, with credit. Is that allowed?",
    "options": [
     {
      "t": "No, because ND forbids making any copies of a work",

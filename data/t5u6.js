@@ -241,7 +241,7 @@ ICA.addUnit({
           id:"t5u6-l1-x1",
           after:0,
           type:"mcq",
-          q:"What does METR’s 2025 study support?",
+          q:"METR’s 2025 study timed experienced programmers working with and without AI tools. What does the study support?",
           options:[
             {
               t:"AI tools make most people slower at most kinds of work",
@@ -259,14 +259,14 @@ ICA.addUnit({
           id:"t5u6-l1-x2",
           after:2,
           type:"order",
-          q:"Put the steps of a fair test in order.",
+          q:"Put the steps of a fair test of an AI tool in order.",
           items:[
             {t:"Choose one real task that you do often", why:"You need the task first, because every other step depends on it."},
             {t:"Write down what “good enough” means", why:"Decide what “good enough” means before you see any answers, so that the answers can’t change your mind."},
             {t:"Toss a coin to share similar jobs between the two ways", why:"If chance shares out the jobs, you can’t give all the easy ones to one side."},
             {t:"Time each job until the result is ready to use", why:"Checking and fixing are part of the work, so keep the clock running until the result is ready to use."},
             {t:"Ask someone to score the results without labels", why:"If the scorer can’t see who wrote a text, they’ll judge only the work."},
-            {t:"Decide to use the tool, limit it or skip it", why:"You decide at the end, when you can compare the results with the bar from step 2."}
+            {t:"Decide to use the tool, limit it or skip it", why:"You decide at the end, when you can compare the results with your idea of “good enough.”"}
           ]
         },
         {
@@ -313,7 +313,7 @@ ICA.addUnit({
           id:"t5u6-l1-x5",
           after:2,
           type:"sort",
-          q:"Is each choice fair, or does it give one side an advantage?",
+          q:"You’re testing an AI tool against doing the work yourself. Is each choice fair, or does it help one side?",
           buckets:["Fair", "Gives one side an advantage"],
           items:[
             {t:"A coin decides which jobs are done with AI", b:0, why:"A coin shares out the easy and hard jobs by chance, so neither side gets special treatment."},
@@ -336,7 +336,7 @@ ICA.addUnit({
           options:[
             {
               t:"Stop checking the notices, because the tool has now passed a fair test",
-              why:"A few good notices can’t show that errors never happen. Checking is also how the wrong day was caught."
+              why:"A few good notices can’t show that errors never happen. Checking is how you catch a wrong day."
             },
             {
               t:"Use it for grant applications too, since writing is writing",
@@ -616,7 +616,7 @@ ICA.addUnit({
           id:"t5u6-l2-x2",
           after:1,
           type:"match",
-          q:"Match each situation with the hidden cost.",
+          q:"Match each situation with the hidden cost of using a tool.",
           pairs:[
             ["An office worker spends Friday afternoons renewing passwords and permissions for the tool", "Upkeep", "Somebody has to renew these passwords and permissions regularly, just to keep the tool running."],
             ["A team would lose three years of notes if it changed apps", "Dependence", "The team would lose so much that leaving the app has become expensive."],
@@ -970,7 +970,7 @@ ICA.addUnit({
           id:"t5u6-l3-x1",
           after:0,
           type:"mcq",
-          q:"What is the fairest lesson from the Commonwealth Bank case?",
+          q:"In 2025, Commonwealth Bank cut 45 call roles for an AI voice bot, then said it was a mistake and apologized. What is the fairest lesson?",
           options:[
             {
               t:"Voice bots never work, so companies shouldn’t use them",
@@ -988,7 +988,7 @@ ICA.addUnit({
           id:"t5u6-l3-x2",
           after:2,
           type:"match",
-          q:"Match each sentence with the HEAR habit it shows.",
+          q:"Match each sentence with the good conversation habit it shows.",
           pairs:[
             ["“This could possibly save us an hour.”", "Hedge", "With “could possibly,” the speaker shows that they aren’t sure."],
             ["“We both want parents to get clear answers.”", "Emphasize agreement", "The speaker starts with a goal that both people share."],
@@ -1324,7 +1324,7 @@ ICA.addUnit({
           id:"t5u6-l4-x1",
           after:0,
           type:"mcq",
-          q:"Why did Amazon’s test tool lower the scores of some women’s resumes?",
+          q:"Why did Amazon’s experimental hiring tool lower the scores of some women’s resumes?",
           options:[
             {t:"A programmer told it to prefer men", why:"The report doesn’t mention any instruction like this."},
             {t:"It had learned from past resumes, mostly from men", ok:true, why:"Nobody wrote a rule against women. The tool picked up the pattern from the old resumes."},
@@ -1365,7 +1365,7 @@ ICA.addUnit({
           id:"t5u6-l4-x4",
           after:4,
           type:"match",
-          q:"Match each action with the duty it carries out.",
+          q:"Software helped to make decisions about people. Match each action with the duty it carries out.",
           pairs:[
             ["“A program helped us sort the applications.”", "Tell", "The sentence tells the applicant that software was involved."],
             ["“We couldn’t accept it because the budget page was empty.”", "Explain", "The applicant learns the main reason in plain words."],
@@ -1710,7 +1710,7 @@ ICA.addUnit({
           id:"t5u6-l5-x1",
           after:0,
           type:"mcq",
-          q:"Which sentence describes the Polish study fairly?",
+          q:"A Polish study looked at doctors’ examinations without AI, before and after AI arrived. Which sentence describes it fairly?",
           options:[
             {
               t:"AI caused the doctors to lose about a fifth of their skill, and the study shows that they will not get it back",
@@ -1731,8 +1731,8 @@ ICA.addUnit({
           type:"match",
           q:"Match each request with what it does for the learner.",
           pairs:[
-            ["“Give me the full answer.”", "You get a result with little practice", "The ordinary chatbot in the PNAS study worked in much the same way."],
-            ["“Give me a hint for the next step.”", "You keep doing the thinking", "A hint helps you with one step and leaves the rest to you. The tutor version in the study was similar."],
+            ["“Give me the full answer.”", "You get a result with little practice", "In a study of math students, an ordinary chatbot worked in much the same way."],
+            ["“Give me a hint for the next step.”", "You keep doing the thinking", "A hint helps you with one step and leaves the rest to you. A tutor chatbot in a study of math students was similar."],
             ["“Here is my answer. Which part should I look at again?”", "You try first and then find your own mistake", "You make the effort first, and the help comes afterward."],
             ["“Ask me five questions about this page.”", "You practice remembering", "When you pull something from memory, it’s easier to keep it there."]
           ]
@@ -1760,7 +1760,7 @@ ICA.addUnit({
           id:"t5u6-l5-x4",
           after:3,
           type:"order",
-          q:"You want to improve your business emails in English. Put the steps of the “try first” loop in order.",
+          q:"You want to improve your business emails in English by trying first and then asking for help. Put the steps in order.",
           items:[
             {t:"You write the email yourself", why:"You get the most practice from the first try, so write it before you ask for help."},
             {t:"You ask which two sentences are unclear, without asking for corrections", why:"The tool shows you where to look, but you still have to find the problem yourself."},
@@ -2323,7 +2323,7 @@ ICA.addUnit({
       id:"t5u6-q02",
       lesson:"t5u6-l1",
       level:1,
-      q:"Why should a coin decide which jobs are done with AI?",
+      q:"In a test of an AI tool, why should a coin decide which jobs are done with AI?",
       options:[
         {t:"So the test finishes sooner", why:"You don’t save any time with a coin. You use it to make the comparison fair."},
         {t:"So that the scorer can tell the two groups apart later", why:"The scorer shouldn’t be able to tell the two groups apart."},
@@ -2350,7 +2350,7 @@ ICA.addUnit({
       id:"t5u6-q04",
       lesson:"t5u6-l1",
       level:2,
-      q:"A shop owner’s test gives a tool an average of 5.6 out of 6, but one answer gave a customer the wrong delivery address. A wrong address was a red line. What should the owner report?",
+      q:"A shop’s AI tool averages 5.6 out of 6 in a test. But it gave one wrong delivery address, a “red line” error set in advance. What should the owner report?",
       options:[
         {t:"The average and the red-line error, separately", ok:true, why:"The good average can hide one serious mistake, so the report should include both."},
         {t:"Only the average, because one error in many is normal", why:"The owner decided before the test that a wrong address matters more than the average."},
@@ -2444,7 +2444,7 @@ ICA.addUnit({
       options:[
         {t:"Thirty minutes is too short to make any real difference in an office", why:"Thirty minutes a day could matter a lot. The problem is that the evidence is missing."},
         {t:"Reports about time should never use numbers", why:"Numbers are useful when we know how somebody collected them."},
-        {t:"The staff were probably not telling the truth", why:"The staff may be sincere and still be wrong, like the developers in Lesson 1."},
+        {t:"The staff were probably not telling the truth", why:"The staff may be sincere and still be wrong, like the experienced programmers in one 2025 study."},
         {
           t:"The time is self-reported, and nobody showed what the saved time produced",
           ok:true,
@@ -2480,19 +2480,19 @@ ICA.addUnit({
       id:"t5u6-q14",
       lesson:"t5u6-l3",
       level:1,
-      q:"What does the first step, “AI drafts, a person sends,” protect against?",
+      q:"A team starts using AI with one rule: “AI drafts, a person sends.” What does this rule protect against?",
       options:[
-        {t:"The cost of paying for an AI tool that nobody uses", why:"The step says nothing about price."},
+        {t:"The cost of paying for an AI tool that nobody uses", why:"The rule says nothing about price."},
         {t:"Customers who write too many messages", why:"Customers will write as many messages as before."},
         {t:"Mistakes that reach a customer before anyone sees them", ok:true, why:"A person reads each message first and can stop a mistake before it reaches the customer."},
-        {t:"Staff who prefer to write their own replies", why:"Staff can still write their own replies. The step only makes sure that a person reads every AI draft before it’s sent."}
+        {t:"Staff who prefer to write their own replies", why:"Staff can still write their own replies. The rule only makes sure that a person reads every AI draft before it’s sent."}
       ]
     },
     {
       id:"t5u6-q15",
       lesson:"t5u6-l3",
       level:2,
-      q:"A coworker says, “AI notes are useless. They got my name wrong twice.” Which reply uses the lesson’s advice best?",
+      q:"A coworker says, “AI notes are useless. They got my name wrong twice.” Which reply is best?",
       options:[
         {t:"“Nobody else has complained about the notes, so it can’t be that bad.”", why:"The tool really did get the name wrong, and this reply brushes that aside."},
         {t:"“You should try speaking more clearly in meetings, so that the tool can hear your name.”", why:"The tool made the mistake, but this reply blames the coworker."},
@@ -2567,7 +2567,7 @@ ICA.addUnit({
       id:"t5u6-q20",
       lesson:"t5u6-l4",
       level:1,
-      q:"Which is a sign of a rubber stamp?",
+      q:"Which is a sign that a person’s review of a tool is only a rubber stamp?",
       options:[
         {t:"The reviewer sometimes asks for more documents", why:"A reviewer who asks for more documents is probably looking at the case carefully."},
         {t:"The reviewer writes down the reasons for each change", why:"In a real review, people do keep a record like this."},
@@ -2579,7 +2579,7 @@ ICA.addUnit({
       id:"t5u6-q21",
       lesson:"t5u6-l4",
       level:2,
-      q:"A sports club uses a tool to choose which children get free places. Which message to parents best fits the duties to tell and explain?",
+      q:"A sports club uses a tool to choose which children get free places. Which message to parents is open about the tool and explains the decision?",
       options:[
         {
           t:"“Our advanced system has carefully compared all the children and selected the best candidates for this season.”",
@@ -2697,7 +2697,7 @@ ICA.addUnit({
       id:"t5u6-q29",
       lesson:"t5u6-l5",
       level:3,
-      q:"Suppose a newspaper writes: “AI makes doctors worse, study proves.” It means the Polish study. What is the best correction?",
+      q:"A newspaper writes: “AI makes doctors worse, study proves.” It means a Polish study that only compared before and after. What is the best correction?",
       options:[
         {t:"“The study was wrong, because AI always improves medical examinations.”", why:"The study did find a drop, and nobody can support the word “always” here."},
         {

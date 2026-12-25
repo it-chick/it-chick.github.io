@@ -802,7 +802,7 @@ ICA.addUnit({
         {
           id:"t3u11-l7-x5",
           type:"order",
-          q:"Put the lines of this simulation in an order that works.",
+          q:"Put the lines of this coin-flip simulation in an order that works.",
           items:[
             {t:"`set.seed(4)`", why:"Set the seed first, before R draws any random numbers."},
             {t:"`flips <- sample(c(\"H\", \"T\"), 500, replace = TRUE)`", why:"Next, make the flips and store them."},
@@ -1282,7 +1282,7 @@ ICA.addUnit({
         {
           id:"t3u11-l2-x3",
           type:"number",
-          q:"Same college table: online 80 (60 passed, 20 failed), in person 120 (96 passed, 24 failed). What is **P(failed | online)**?",
+          q:"A college’s results: online 80 students (60 passed, 20 failed), in person 120 students (96 passed, 24 failed). A student is picked at random. What is **P(failed | online)**?",
           answer:0.25,
           tol:0.001,
           unit:"",
@@ -1580,16 +1580,16 @@ ICA.addUnit({
         {
           id:"t3u11-l3-x2",
           type:"mcq",
-          q:"The team’s expected number of goals per match is 1.3. What does that mean?",
+          q:"A soccer team’s expected number of goals per match is 1.3. What does that mean?",
           options:[
             {
               t:"Over many matches, the team averages about 1.3 goals per match.",
               ok:true,
-              why:"An expected value is an average over many matches. In 40 matches you’d expect about 52 goals, even though every match ends with 0, 1, 2 or 3."
+              why:"An expected value is an average over many matches. In 40 matches you’d expect about 52 goals, even though no single match can end with 1.3 goals."
             },
             {t:"The team will probably score 1.3 goals in its next match.", why:"A team can’t score 1.3 goals in a match. The expected value describes the average over many matches."},
-            {t:"1.3 goals is the most common result.", why:"The most common result is 1 goal. That’s the mode, and the expected value is a weighted average."},
-            {t:"The team scores at least 1.3 goals in exactly half its matches.", why:"A value with half the matches at or above it would be a median. This team scores 2 or more goals in 40% of its matches."}
+            {t:"1.3 goals is the most common result.", why:"The most common result is called the mode, and it has to be a whole number of goals. The expected value is a weighted average."},
+            {t:"The team scores at least 1.3 goals in exactly half its matches.", why:"A value with half the matches at or above it would be a median. The expected value is a weighted average, so it doesn’t have to split the matches in half."}
           ],
           after:3
         },
@@ -3059,7 +3059,7 @@ ICA.addUnit({
               b:1,
               why:"Incomes are strongly skewed right, with a long tail. A normal model would describe the top very badly, and it could even predict negative incomes."
             },
-            {t:"Minutes waited at a walk-in clinic", b:1, why:"Waiting times can’t go below zero, and they’re skewed right. In this lesson’s clinic example, a normal model put 7% of the waits below zero."},
+            {t:"Minutes waited at a walk-in clinic", b:1, why:"Waiting times can’t go below zero, and they’re skewed right. A normal model could put some of the waits below zero."},
             {t:"Number of heads in 4 coin flips", b:1, why:"You can get only five values (0 to 4), and np = 2 is far below 10. Use the binomial directly."}
           ],
           after:3
@@ -4098,7 +4098,7 @@ ICA.addUnit({
         },
         {
           t:"After many repeats, the number of heads and tails becomes exactly equal.",
-          why:"The share settles near a half, but the number of heads usually moves further away from exactly half. Pearson still had 12 more heads than half at the end."
+          why:"The share settles near a half, but the number of heads usually moves further away from exactly half. Karl Pearson flipped a coin 24,000 times and still ended 12 heads above half."
         },
         {
           t:"After a run of one outcome, the opposite outcome becomes more likely so things balance out.",
@@ -4273,7 +4273,7 @@ ICA.addUnit({
       id:"t3u11-q12",
       lesson:"t3u11-l2",
       level:2,
-      q:"Same survey: 200 under 40 (50 cycle) and 200 aged 40 or over (30 cycle). One person is picked at random. What is **P(under 40 or cycles)**?",
+      q:"A survey asked 200 people under 40 (50 of them cycle) and 200 people aged 40 or over (30 of them cycle). One person is picked at random. What is **P(under 40 or cycles)**?",
       options:[
         {t:"0.575", ok:true, why:"Add the two probabilities and subtract the overlap: 0.5 + 0.2 − 0.125 = 0.575. You can check with the counts: the 200 under 40 plus the 30 older cyclists make 230 of 400."},
         {t:"0.7", why:"You get 0.7 when you add 0.5 and 0.2. The 50 people who are under 40 and also cycle are then counted twice, so you have to subtract them once."},
@@ -4285,7 +4285,7 @@ ICA.addUnit({
       id:"t3u11-q13",
       lesson:"t3u11-l8",
       level:3,
-      q:"Same survey: 25% of people under 40 cycle, 15% of people 40 or over cycle, and 20% cycle overall. Are “cycling” and “age group” independent?",
+      q:"A survey asked 200 people under 40 and 200 people aged 40 or over. 25% of the younger group cycle, 15% of the older group cycle, and 20% cycle overall. Are “cycling” and “age group” independent?",
       options:[
         {
           t:"No: the chance of cycling changes with age group (25% against 15%).",
@@ -4510,7 +4510,7 @@ ICA.addUnit({
         {
           t:"It is a long-run average and may not be a value that can actually happen.",
           ok:true,
-          why:"In the cake example, 1.95 cakes a day is an average. No single day has 1.95 cakes."
+          why:"For example, a store may sell 1.95 cakes a day on average, although no single day has 1.95 cakes."
         },
         {t:"It is the most likely single outcome.", why:"The most likely single outcome is the mode. The expected value is a weighted average, and it can be different."},
         {t:"It is what will happen next time.", why:"An expected value describes the average over many repeats. It can’t tell you what happens next time."},
@@ -4650,7 +4650,7 @@ ICA.addUnit({
           t:"Yes, as long as the people are chosen at random.",
           why:"If she picks people at random, she can use the binomial. But when np is small, the binomial isn’t bell-shaped."
         },
-        {t:"No, because counts can never be close to normal.", why:"When np and n(1 − p) are both large, a count is very close to normal (Lesson 13 shows 100 coin flips)."}
+        {t:"No, because counts can never be close to normal.", why:"When np and n(1 − p) are both large, a count is very close to normal, as with the number of heads in 100 coin flips."}
       ]
     },
     {
@@ -4749,7 +4749,7 @@ ICA.addUnit({
       id:"t3u11-q44",
       lesson:"t3u11-l13",
       level:3,
-      q:"Same machine: one cup under 246 ml happens about 31% of the time. A health inspector measures 16 cups and finds an **average** under 246 ml. How unusual is that if the machine is working as described?",
+      q:"A coffee machine fills cups with 250 ml on average, with an SD of 8 ml. One cup under 246 ml happens about 31% of the time. An inspector measures 16 cups and finds an **average** under 246 ml. How unusual is that if the machine works as described?",
       options:[
         {
           t:"Unusual: about 2% of the time, because the average has SD 2 ml and 246 is 2 SDs below 250",
@@ -5112,7 +5112,7 @@ ICA.addUnit({
       id:"t3u11-q70",
       lesson:"t3u11-l11",
       level:1,
-      q:"Why do we ask about “14 or fewer” sprouting rather than “exactly 14”?",
+      q:"A seed company claims 90% of seeds sprout, but only 14 of 20 planted seeds do. To judge the claim, why do we ask about “14 or fewer” sprouting rather than “exactly 14”?",
       options:[
         {
           t:"Every single count is fairly unlikely; what matters is how rare this result and anything worse are together",
@@ -5248,7 +5248,7 @@ ICA.addUnit({
         {
           t:"Highs and lows partly cancel, and the central limit theorem says the average’s shape gets close to normal as n grows",
           ok:true,
-          why:"Single die rolls have a flat distribution, but averages of 50 rolls are bell-shaped. You’ll use this again in Unit 7."
+          why:"Single die rolls have a flat distribution, but averages of 50 rolls are bell-shaped."
         },
         {t:"Because every data set is normal", why:"Many data sets aren’t normal. Incomes and waiting times, for example, are skewed, but averages of them still become close to normal."},
         {t:"Because averages always equal the mean exactly", why:"Averages do vary, but less than single values. Their SD is σ ÷ √n."},

@@ -635,7 +635,7 @@ ICA.addUnit({
      "id": "h1u1-l1-x3",
      "after": 4,
      "type": "order",
-     "q": "Put these moments in order, from the earliest to the latest.",
+     "q": "Put these moments from the history of home economics in order, from the earliest to the latest.",
      "items": [
       {
        "t": "Ellen Swallow Richards earns her degree in chemistry",
@@ -730,19 +730,19 @@ ICA.addUnit({
      "id": "h1u1-l1-x6",
      "after": 5,
      "type": "spot",
-     "q": "Someone answered “What’s really happening?” about a pot of rice. Tap the parts that really answer **that** question.",
+     "q": "Someone writes about a pot of rice. Tap the parts that explain **what’s really happening** as it cooks.",
      "ask": "explains what’s happening",
      "parts": [
       {
        "t": "The grains soak up water and swell.",
        "flag": true,
-       "why": "This part describes a change inside the pot, so it answers the question."
+       "why": "This part describes a change inside the pot, so it explains what’s happening."
       },
       " ",
       {
        "t": "My aunt taught me to rinse it three times.",
        "flag": false,
-       "why": "This is a lovely memory, but it answers question 4."
+       "why": "This is a lovely memory, but it answers “What feels good about it?”."
       },
       " ",
       {
@@ -754,13 +754,13 @@ ICA.addUnit({
       {
        "t": "A bag lasts us about a month.",
        "flag": false,
-       "why": "This part says how much rice the family uses, so it fits question 2."
+       "why": "This part is about what the family uses, not about what happens in the pot."
       },
       " ",
       {
        "t": "My brother always chooses the rice.",
        "flag": false,
-       "why": "This part tells you who decides, so it fits question 3."
+       "why": "This part is about who decides, not about what happens in the pot."
       }
      ]
     },
@@ -1101,7 +1101,7 @@ ICA.addUnit({
      "id": "h1u1-l2-x1",
      "after": 1,
      "type": "match",
-     "q": "Match each small sign with the part that’s doing its job.",
+     "q": "Match each good sign in daily life with the area of life it belongs to.",
      "pairs": [
       [
        "You know the date of the next electricity bill",
@@ -1134,7 +1134,7 @@ ICA.addUnit({
      "id": "h1u1-l2-x2",
      "after": 2,
      "type": "order",
-     "q": "This chain starts at the kitchen sink. Put the links in order.",
+     "q": "A small problem at the kitchen sink leads to more problems. Put them in order.",
      "items": [
       {
        "t": "The kitchen faucet starts to leak",
@@ -1183,7 +1183,7 @@ ICA.addUnit({
      "id": "h1u1-l2-x4",
      "after": 3,
      "type": "spot",
-     "q": "A friend writes about the craft study. Tap the parts that say **more than the study can show**.",
+     "q": "A study found a small link between crafts and feeling good. A friend writes about it. Tap the parts that say **more than the study can show**.",
      "ask": "says too much",
      "parts": [
       {
@@ -1221,7 +1221,7 @@ ICA.addUnit({
      "id": "h1u1-l2-x5",
      "after": 4,
      "type": "match",
-     "q": "Match each picture of a good life with something it’s known for.",
+     "q": "Match each idea of a good life with something it’s known for.",
      "pairs": [
       [
        "Te Whare Tapa Whā",
@@ -1724,7 +1724,7 @@ ICA.addUnit({
      "id": "h1u1-l3-x4",
      "after": 2,
      "type": "mcq",
-     "q": "A friend has watered her plants after breakfast for 25 days. Yesterday she forgot. What fits the study by Lally and her team?",
+     "q": "A friend has watered her plants after breakfast for 25 days, to make it a habit. Yesterday she forgot. What fits the research on habits by Lally and her team?",
      "options": [
       {
        "t": "She should start again from day 1",
@@ -2153,7 +2153,7 @@ ICA.addUnit({
      "id": "h1u1-l4-x1",
      "after": 1,
      "type": "match",
-     "q": "Match each rule with a value that could be inside it.",
+     "q": "Match each home rule with a value that could be behind it.",
      "pairs": [
       [
        "Take your shoes off at the door",
@@ -2248,7 +2248,7 @@ ICA.addUnit({
      "id": "h1u1-l4-x4",
      "after": 2,
      "type": "mcq",
-     "q": "An article says, “Shop once a week and fill your freezer.” A reader has a tiny fridge without a freezer, and passes a market on the way home. What’s the best fit?",
+     "q": "An article says, “Shop once a week and fill your freezer.” A reader has a tiny fridge without a freezer, and passes a market on the way home. What’s the best plan?",
      "options": [
       {
        "t": "Buy a freezer first, and then follow the article",
@@ -2265,7 +2265,7 @@ ICA.addUnit({
       {
        "t": "Buy a little fresh food on the way home, from a short list",
        "ok": true,
-       "why": "The value of the article is an easy dinner. The reader can have that with a tiny fridge too."
+       "why": "The point of the article is an easy dinner. The reader can have that with a tiny fridge too."
       }
      ]
     },
@@ -2836,7 +2836,7 @@ ICA.addUnit({
       {
        "t": "My cousin is bringing dinner.",
        "flag": false,
-       "why": "Help from other people belongs on the map too."
+       "why": "Help from other people is a good part of the plan too."
       },
       " ",
       {
@@ -2972,7 +2972,7 @@ ICA.addUnit({
     },
     {
      "t": "Home economics was the only subject with evening classes for adults",
-     "why": "The lesson doesn’t say anything about evening classes."
+     "why": "Evening classes weren’t the reason. Many other departments refused to hire women."
     },
     {
      "t": "The work was unpaid, so there was little competition",
@@ -3034,11 +3034,11 @@ ICA.addUnit({
    "id": "h1u1-q06",
    "lesson": "h1u1-l1",
    "level": 3,
-   "q": "A new school plans a home economics class. Which plan answers the critics in the lesson best?",
+   "q": "A new school plans a home economics class. Critics say such classes used to teach only girls, and only one way of living. Which plan answers them best?",
    "options": [
     {
      "t": "A class for girls, with prizes for the neatest work",
-     "why": "A class only for girls repeats the first criticism."
+     "why": "A class only for girls repeats the old problem of leaving boys out."
     },
     {
      "t": "A class for all, where the teacher’s own kitchen is the only model",
@@ -3109,7 +3109,7 @@ ICA.addUnit({
    "id": "h1u1-q09",
    "lesson": "h1u1-l2",
    "level": 2,
-   "q": "A broken bicycle makes someone late. They skip breakfast, buy a snack and arrive in a bad mood. Where does the chain start?",
+   "q": "A broken bicycle makes someone late. They skip breakfast, buy a snack and arrive in a bad mood. Where does this chain of events start?",
    "options": [
     {
      "t": "With the snack that cost too much",
@@ -3172,7 +3172,7 @@ ICA.addUnit({
     },
     {
      "t": "Start with the money, because it’s always the most important part",
-     "why": "In this lesson, no part always comes first."
+     "why": "Money doesn’t always have to come first. One step can help with food and money together."
     },
     {
      "t": "Buy a cookbook, a planter and a new dining table",
@@ -3184,7 +3184,7 @@ ICA.addUnit({
    "id": "h1u1-q12",
    "lesson": "h1u1-l2",
    "level": 3,
-   "q": "Someone says, “I made a list, but my real problem is that the rent takes most of my pay.” What’s the best answer in the spirit of this lesson?",
+   "q": "Someone says, “I made a list of small changes at home, but my real problem is that the rent takes most of my pay.” What’s the best answer?",
    "options": [
     {
      "t": "Better routines will solve it if you stick to them",
@@ -3197,11 +3197,11 @@ ICA.addUnit({
     {
      "t": "Some problems need help from outside, such as a tenants’ group",
      "ok": true,
-     "why": "The rent is a problem that nobody can solve with better habits alone. The lesson counts outside help as part of the picture."
+     "why": "Better habits alone can’t solve a high rent. Help from outside is part of the picture too."
     },
     {
-     "t": "The five parts don’t work for people with low pay, so skip them",
-     "why": "The five parts can still show where help would be most useful."
+     "t": "Lists like this are useless when pay is low, so stop making them",
+     "why": "A list can still show where help would be most useful."
     }
    ]
   },
@@ -3284,7 +3284,7 @@ ICA.addUnit({
    "id": "h1u1-q16",
    "lesson": "h1u1-l3",
    "level": 2,
-   "q": "On a tired evening, someone fills the dirty pot with water and goes to bed. What would the lesson call this?",
+   "q": "Someone’s evening routine is to wash the dishes. On a tired evening, they only fill the dirty pot with water and go to bed. What is this?",
    "options": [
     {
      "t": "Breaking the routine",
@@ -3293,7 +3293,7 @@ ICA.addUnit({
     {
      "t": "The tiny version of the routine",
      "ok": true,
-     "why": "The lesson plans a small version for days like this."
+     "why": "A tiny version is a very small step that keeps a routine going on days like this."
     },
     {
      "t": "A bad habit that will grow",
@@ -3309,7 +3309,7 @@ ICA.addUnit({
    "id": "h1u1-q17",
    "lesson": "h1u1-l3",
    "level": 3,
-   "q": "A headline says: “Everyone can build a habit in 21 days!” Which reply is best supported by the study in this lesson?",
+   "q": "A headline says: “Everyone can build a habit in 21 days!” Which reply is best supported by a study by Phillippa Lally’s team?",
    "options": [
     {
      "t": "It’s right, but only for people who never miss a day",
@@ -3359,11 +3359,11 @@ ICA.addUnit({
    "id": "h1u1-q19",
    "lesson": "h1u1-l4",
    "level": 1,
-   "q": "What is a **value**, as this lesson uses the word?",
+   "q": "When you think about how you want to live, what is a **value**?",
    "options": [
     {
      "t": "The price of something in a shop",
-     "why": "The word can have this meaning in a shop, but not in this lesson."
+     "why": "The word can have this meaning in a shop, but here it’s about how you want to live."
     },
     {
      "t": "A task that you do without thinking",
@@ -3384,7 +3384,7 @@ ICA.addUnit({
    "id": "h1u1-q20",
    "lesson": "h1u1-l4",
    "level": 1,
-   "q": "Which of these is a rule that shouldn’t bend?",
+   "q": "Which of these home rules should stay strict, with no exceptions?",
    "options": [
     {
      "t": "Keep medicine where small children can’t reach it",
@@ -3459,7 +3459,7 @@ ICA.addUnit({
    "id": "h1u1-q23",
    "lesson": "h1u1-l4",
    "level": 3,
-   "q": "A blog says: “Successful people make their bed right away.” A man with asthma has read that bedding should air out first. What fits this lesson best?",
+   "q": "A blog says: “Successful people make their bed right away.” A man with asthma has read that bedding should air out first. What’s best for him?",
    "options": [
     {
      "t": "He should follow the blog, because success comes first",
@@ -3484,7 +3484,7 @@ ICA.addUnit({
    "id": "h1u1-q24",
    "lesson": "h1u1-l4",
    "level": 3,
-   "q": "A volunteer group wants to teach “healthy cooking” to newcomers. Which start shows that they’ve learned from Hull-House?",
+   "q": "A volunteer group wants to teach “healthy cooking” to newcomers. What’s the best way for them to start?",
    "options": [
     {
      "t": "They ask the newcomers to bring a dish and explain it",
@@ -3493,11 +3493,11 @@ ICA.addUnit({
     },
     {
      "t": "They hand out a printed list of correct meals",
-     "why": "The kitchen at Hull-House made the same mistake. It didn’t ask people first what they liked to eat."
+     "why": "This doesn’t ask people first what they like to eat. A kitchen at Hull-House in Chicago once made that mistake."
     },
     {
      "t": "They cook for the newcomers, so that nobody has to choose",
-     "why": "At Hull-House, nobody asked the neighbors what they liked. This group wouldn’t be asking either."
+     "why": "A kitchen at Hull-House in Chicago didn’t ask its neighbors what they liked. This group wouldn’t be asking either."
     },
     {
      "t": "They wait until the newcomers have learned the local recipes",
@@ -3509,7 +3509,7 @@ ICA.addUnit({
    "id": "h1u1-q25",
    "lesson": "h1u1-l5",
    "level": 1,
-   "q": "Which week should you draw on your first map?",
+   "q": "You’re drawing a map of your week, to see where your time goes. Which week should you draw first?",
    "options": [
     {
      "t": "The week that you’d like to have next month",
@@ -3534,7 +3534,7 @@ ICA.addUnit({
    "id": "h1u1-q26",
    "lesson": "h1u1-l5",
    "level": 1,
-   "q": "What is a **fixed block**?",
+   "q": "On a plan of your week, what is a **fixed block**?",
    "options": [
     {
      "t": "Time that you can’t easily move, such as a shift",
@@ -3542,8 +3542,8 @@ ICA.addUnit({
      "why": "You can’t easily move a shift, so everything else has to fit around it."
     },
     {
-     "t": "A box on the map with a question mark",
-     "why": "A box with a question mark is a mystery box."
+     "t": "A box on the plan with a question mark",
+     "why": "A question mark shows time that’s a mystery to you, not time that’s fixed."
     },
     {
      "t": "A job that has been finished for the week",
@@ -3584,7 +3584,7 @@ ICA.addUnit({
    "id": "h1u1-q28",
    "lesson": "h1u1-l5",
    "level": 2,
-   "q": "Two weeks later, a change hasn’t helped. What now?",
+   "q": "You draw a map of your week and try one change. Two weeks later, the change hasn’t helped. What now?",
    "options": [
     {
      "t": "Do it twice as often until it works",
@@ -3634,20 +3634,20 @@ ICA.addUnit({
    "id": "h1u1-q30",
    "lesson": "h1u1-l5",
    "level": 3,
-   "q": "Two people share a home. On one map, all seven evenings say H. On the other, five evenings say R. What’s the most useful next step?",
+   "q": "Two people share a home and compare their weekly plans. One does home jobs on all seven evenings. The other rests on five of them. What’s the most useful next step?",
    "options": [
     {
-     "t": "Look at both maps together and swap one evening",
+     "t": "Look at both plans together and swap one evening",
      "ok": true,
-     "why": "Both people can see the pattern on the maps, and one change is easy to test."
+     "why": "Both people can see the pattern on the plans, and one change is easy to test."
     },
     {
      "t": "Ask the first person to find a faster way to do the jobs",
      "why": "The first person would still do the jobs on all seven evenings."
     },
     {
-     "t": "Hide the maps, because they could start an argument",
-     "why": "If they hide the maps, their evenings will stay the same."
+     "t": "Hide the plans, because they could start an argument",
+     "why": "If they hide the plans, their evenings will stay the same."
     },
     {
      "t": "Ask the second person to give up all five evenings of rest",

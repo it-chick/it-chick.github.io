@@ -1254,7 +1254,7 @@ ICA.addUnit({
      "id": "h1u11-l2-x1",
      "after": 2,
      "type": "order",
-     "q": "Put the steps of the over-and-under path in order.",
+     "q": "You’re threading the yarn through your yarn hand, over and under the fingers. Put the steps in order.",
      "items": [
       {
        "t": "Open your yarn hand, with the ball on the little-finger side",
@@ -1282,7 +1282,7 @@ ICA.addUnit({
      "id": "h1u11-l2-x2",
      "after": 2,
      "type": "sort",
-     "q": "The yarn doesn’t run well. What would help?",
+     "q": "The yarn doesn’t run well through your hand. For each problem, should you slow the yarn down more, or less?",
      "buckets": [
       "Add a little brake",
       "Take some brake away"
@@ -1976,7 +1976,7 @@ ICA.addUnit({
      "id": "h1u11-l3-x5",
      "after": 5,
      "type": "spot",
-     "q": "Here are some notes about rows 2 and 3. Tap the parts that would change the number of stitches.",
+     "q": "Here are some notes about rows 2 and 3 in single crochet. Tap the parts that would change the number of stitches.",
      "ask": "changes the number of stitches",
      "parts": [
       {
@@ -3034,7 +3034,7 @@ ICA.addUnit({
      "id": "h1u11-l5-x1",
      "after": 2,
      "type": "number",
-     "q": "A flat circle in single crochet has 6, 12, 18 and 24 stitches. How many stitches does **round 7** have?",
+     "q": "The first four rounds of a flat circle in single crochet have 6, 12, 18 and 24 stitches. How many stitches does **round 7** have?",
      "answer": 42,
      "tol": 0,
      "unit": "stitches",
@@ -3119,7 +3119,7 @@ ICA.addUnit({
      "id": "h1u11-l5-x4",
      "after": 5,
      "type": "mcq",
-     "q": "You finish round 3 and count **11** groups. Where do you look first?",
+     "q": "You finish round 3 of a granny square and count **11** groups. Where do you look first?",
      "options": [
       {
        "t": "At the hook size",
@@ -3622,7 +3622,7 @@ ICA.addUnit({
      "id": "h1u11-l6-x1",
      "after": 2,
      "type": "match",
-     "q": "Match each sign with its stitch, in US names.",
+     "q": "In crochet charts, match each sign with its stitch, in US names.",
      "pairs": [
       [
        "A small oval",
@@ -3739,7 +3739,7 @@ ICA.addUnit({
      "id": "h1u11-l6-x5",
      "after": 1,
      "type": "sort",
-     "q": "Is this a job for your hands, or just information?",
+     "q": "You read these in a crochet pattern. Is each one a job for your hands, or just information?",
      "buckets": [
       "Do it",
       "Only information"
@@ -4648,7 +4648,7 @@ ICA.addUnit({
     },
     {
      "t": "At the top",
-     "why": "None of the crochet charts in this unit begin at the top."
+     "why": "A granny square grows in rounds, so its chart isn’t read from the top."
     },
     {
      "t": "At any corner",

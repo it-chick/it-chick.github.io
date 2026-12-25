@@ -12,7 +12,7 @@ window.SPEAK_TOPICS = [
 "Is it better to read a book or watch the movie first?",
 "What makes a park a nice place to visit",
 "How to keep a houseplant alive",
-"Morning people and night owls: which is easier?",
+"Getting up early or staying up late: which is easier?",
 "The most useful thing in a kitchen",
 "Why people collect things",
 "How to give clear directions to someone who is lost",

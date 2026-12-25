@@ -149,7 +149,7 @@ GAMES.train = {name: ["FARM", "TRAIN"], line: ["Put the wagons in order,", "then
 })()};
 
 /* ---------- Paw prints: Noodle sniffs every sign, and the right ones get a paw print ---------- */
-GAMES.paws = {name: ["PAW", "PRINTS"], line: ["Follow your nose,", "find the right signs!"], still: 8.2, scene: (function(){
+GAMES.paws = {name: ["PAW", "PRINTS"], line: ["Use your nose,", "find the wrong signs!"], still: 8.2, scene: (function(){
   var SG = [{x: 24, r: 0}, {x: 66, r: 0, ok: 1}, {x: 108, r: 0}, {x: 108, r: 1, ok: 1}, {x: 66, r: 1}, {x: 24, r: 1, ok: 1}], STEP = 1.5, ROW = [54, 112], LOOP = 6 * STEP + 4.4, IN = 1;
   function pos(k){ return SG[k].r ? [SG[k].x + 6, ROW[1]] : [SG[k].x - 6, ROW[0]]; }
   /* where she is after t seconds: along the first path to the right, then along the second one to the left */
@@ -261,7 +261,7 @@ GAMES.cards = {name: ["FLASH", "CARDS"], line: ["The rabbits bring your", "cards
 
 /* ---------- how each game works: [under the start screen, more help on the pause screen] (owner, 25 Dec 2026: every game explains itself, as Kana Keys does) ---------- */
 var ABOUT = {
-  today: ["Ten questions from your recent lessons, and some that you got wrong. <b>Tap the answer you think is right</b>, and the chick hops up the hay bales to the golden bell.", "Answer while the SPEED bar is still there for 50 extra points. Right answers in a row are worth more and more. The set is the same all day, so you can come back and beat your score. The first run each day is free, and after that a run costs 1 token."],
+  today: ["Ten questions from your recent lessons, and some that you got wrong. <b>Tap the answer you think is right</b>, and the chick hops up the hay bales to the golden bell.", "Answer while the SPEED bar is still there for 50 extra points. Right answers in a row are worth more and more. The set is the same all day, so you can come back and beat your score. The first game each day is free, and after that a game costs 1 token."],
   practice: ["Questions from the lessons you choose, in the garden. <b>Tap the answer you think is right</b>, then read why. In Normal, every right answer makes a flower bloom.", "Three eggs has 20 questions, and every mistake costs an egg. Endless goes on until your eggs are gone. After the game, you can save the questions you missed as flashcards."],
   cards: ["The rabbits bring your cards as letters. <b>Think of the answer, then look at the back</b>, and say how well you knew it. Cards you know well stay away longer: 3 days, a week, a month. That’s how you remember them for a long time.", "Tap Again if you didn’t know it: it comes once more today, and again tomorrow. Everything is saved after each card, so you can stop any time."],
   chicks: ["The chicks got out! Each one carries a word. <b>Tap a chick, then tap the pen it belongs to</b>, and the dog helps you bring it home. If it was the wrong pen, the chick runs back, and you find out why.", "Take your time: the chicks never run away from you. Changed your mind? Tap the chick again to let it go, or tap another one."],

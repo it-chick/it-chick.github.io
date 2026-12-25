@@ -138,13 +138,13 @@ ICA.addUnit({
       {t:"A small piece of a photo", b:1, why:"A piece of the photo is part of the data being sent, so it goes in the payload."},
       {t:"A few words of a chat message", b:1, why:"The words of your message are data, so they travel in the payload."}
     ]},
-    {id:"t1u4-l1-x4", after:5, type:"number", q:"Lucía sends a **4.5 MB** photo. Each packet carries **1,500 bytes** of it. How many packets are needed? (1 MB = 1,000,000 bytes.)", answer:3000, tol:0, unit:"packets", why:"4.5 MB is 4,500,000 bytes, and 4,500,000 ÷ 1,500 = 3,000 packets. In the Python Lab, `print(4500000 / 1500)` shows `3000.0`.", wrongs:[
+    {id:"t1u4-l1-x4", after:5, type:"number", q:"Lucía sends a **4.5 MB** photo. Each packet carries **1,500 bytes** of it. How many packets are needed? (1 MB = 1,000,000 bytes.)", answer:3000, tol:0, unit:"packets", why:"4.5 MB is 4,500,000 bytes, and 4,500,000 ÷ 1,500 = 3,000 packets. In Python, `print(4500000 / 1500)` shows `3000.0`.", wrongs:[
       {v:0.003, tol:0.0005, why:"You divided 4.5 by 1,500, but you didn’t turn megabytes into bytes first."},
       {v:24000, tol:0, why:"You turned bytes into bits (× 8). The packet size is in bytes, so don’t change the bytes."},
       {v:3, tol:0, why:"You used 4,500 bytes, but 4.5 MB is 4,500,000 bytes. One megabyte is a million bytes."},
       {v:6750000000, tol:1000, why:"You multiplied, but you need to divide. The question is how many 1,500-byte pieces fit into 4,500,000 bytes."}
     ], hint2:"Write 4.5 MB as 4500000 bytes, then divide by 1500."},
-    {id:"t1u4-l1-x6", after:5, type:"sort", q:"How good is the envelope picture? Sort each statement.", buckets:["Accurate about packets","Misleading about packets"], items:[
+    {id:"t1u4-l1-x6", after:5, type:"sort", q:"A packet is often compared to an envelope sent by mail. Is each statement accurate or misleading about packets?", buckets:["Accurate about packets","Misleading about packets"], items:[
       {t:"Each piece carries a destination address and a return address.", b:0, why:"The header of every packet has the IP addresses of the sender and the receiver."},
       {t:"Pieces can travel by different routes and arrive out of order.", b:0, why:"Packets can take different paths. The receiver uses their numbers to put them back in order."},
       {t:"A lost piece can be requested again from the sender.", b:0, why:"For files and web pages, missing packets are sent again automatically."},
@@ -386,7 +386,7 @@ ICA.addUnit({
     {id:"t1u4-l2-x2", after:1, type:"mcq", q:"Which of these is an IPv6 address?", options:[
       {t:"`2001:db8:85a3::8a2e:370:7334`", ok:true, why:"An IPv6 address has groups of hexadecimal digits with colons between them. The `::` stands for a run of groups that are all zero."},
       {t:"`192.168.1.25`", why:"Four numbers with dots between them make an IPv4 address. This one is private."},
-      {t:"`www.example.org`", why:"`www.example.org` is a domain name. In Lesson 4 you’ll see how DNS turns names like this into IP addresses."},
+      {t:"`www.example.org`", why:"`www.example.org` is a domain name, not an IP address. DNS turns names like this into IP addresses."},
       {t:"`192.168.1.256`", why:"This looks like an IPv4 address, but it isn’t valid. Each number has to be between 0 and 255, so 256 is too big."}
     ]},
     {id:"t1u4-l2-x1", after:2, type:"sort", q:"Sort these IPv4 addresses: is each in one of the private ranges, or not?", buckets:["Private (only inside a local network)","Not private (could be a public address)"], items:[
@@ -897,7 +897,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u4-l4-x9", after:0, type:"mcq", q:"Mei opens a recipe website on her phone. In the client-and-server picture, which is the client?", options:[
+    {id:"t1u4-l4-x9", after:0, type:"mcq", q:"Mei opens a recipe website on her phone. In client-and-server terms, which is the client?", options:[
       {t:"The browser on Mei’s phone", ok:true, why:"The client is the side that asks. Mei’s browser asks for the page."},
       {t:"The computer in a data center that stores the recipe pages", why:"The computer in the data center is the web server. It answers requests and doesn’t make them."},
       {t:"Her home router", why:"The router only passes packets along, so it’s neither the client nor the server."},
@@ -2316,7 +2316,7 @@ ICA.addUnit({
       {t:"48,000", why:"You multiplied by 8, which turns bytes into bits. The packet size is in bytes, so keep everything in bytes."},
       {t:"13,500,000,000", why:"You multiplied the two numbers. You want to know how many 1,500-byte pieces fit into 9,000,000 bytes, so divide."}
     ]},
-    {id:"t1u4-q48", lesson:"t1u4-l6", level:2, q:"In Kenji’s trace, hop 4 shows `* * * Request timed out.`, but hops 5 to 9 show times in ms. What does this mean?", options:[
+    {id:"t1u4-q48", lesson:"t1u4-l6", level:2, q:"Kenji runs a trace that lists each router (hop) on the way to a website. Hop 4 shows `* * * Request timed out.`, but hops 5 to 9 show times in ms. What does this mean?", options:[
       {t:"The router at hop 4 chose not to answer, but packets passed through it", ok:true, why:"Some routers don’t reply to trace requests. The later hops do answer, so the packets clearly got through."},
       {t:"The connection broke at hop 4, so the website can’t be reached from there", why:"If the connection had broken at hop 4, hops 5 to 9 couldn’t answer either."},
       {t:"Hop 4 is Kenji’s home router, and it is switched off", why:"The home router is usually hop 1. If it were off, none of the hops after it would answer."},
@@ -2335,7 +2335,7 @@ ICA.addUnit({
       {t:"4 bits", why:"An IPv4 address has 4 numbers, but each one uses 8 bits."}
     ]},
     {id:"t1u4-q51", lesson:"t1u4-l2", level:3, q:"Mei searches for “what is my IP address” and sees `2001:db8:4f2a::17`. She expected four numbers with dots. What is going on?", options:[
-      {t:"Her connection uses IPv6; she can look for a line marked IPv4", ok:true, why:"Groups with colons between them are an IPv6 address. With IPv6, each device usually has its own public address. Many of these sites also show an IPv4 line with the address that Mei’s home shares."},
+      {t:"Her connection uses IPv6; she can look for a line marked IPv4", ok:true, why:"Groups with colons between them are an IPv6 address. With IPv6, each device usually has its own public address. Many sites that show your address also show an IPv4 line with the address that Mei’s home shares."},
       {t:"Her router has been hacked and its address replaced", why:"IPv6 addresses are completely normal. Most networks use IPv4 and IPv6 side by side."},
       {t:"It is her private address inside her home", why:"Private IPv4 addresses look like 192.168.x.x. Mei sees an IPv6 address, which is visible on the internet."},
       {t:"The search site made a mistake, because addresses always have dots", why:"Only IPv4 addresses are written with dots. IPv6 addresses use colons."}

@@ -120,7 +120,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u23-l1-x1", after:1, type:"mcq", q:"Article 2 of the Charter bans the threat or use of force against other states. Which situation does the Charter itself accept as an exception?", options:[
+    {id:"e2u23-l1-x1", after:1, type:"mcq", q:"Article 2 of the UN Charter bans the threat or use of force against other states. Which situation does the Charter itself accept as an exception?", options:[
       {t:"A state defends itself against an armed attack, or uses force authorized by the Security Council", ok:true, why:"The Charter names two exceptions. Article 51 keeps the right of self-defense against an armed attack, and Chapter VII lets the Security Council authorize force."},
       {t:"A state uses force because the General Assembly passed a resolution that criticizes its neighbor", why:"General Assembly resolutions are recommendations. The Charter doesn’t give the Assembly any power to authorize force against a state."},
       {t:"A state using force to collect an unpaid debt from another state", why:"Article 2.4 forbids this kind of force. The Charter makes no exception for collecting debts."},
@@ -429,8 +429,8 @@ ICA.addUnit({
       {t:"P and Q are a customs union; they should raise tariffs on each other", why:"In a customs union, P and Q would already have a common outside tariff, so there would be no gap to use."},
       {t:"This is normal free trade and can’t be prevented", why:"Countries can prevent it. They use rules of origin for this."}
     ]},
-    {id:"e2u23-l2-x8", after:4, type:"mcq", q:"Countries in one group share a single currency, and one central bank sets a single interest rate for all of them. Which step of the ladder have they reached?", options:[
-      {t:"Economic and monetary union", ok:true, why:"A shared currency and a shared central bank are the top step of the ladder, as in the euro area."},
+    {id:"e2u23-l2-x8", after:4, type:"mcq", q:"Countries in one group share a single currency, and one central bank sets a single interest rate for all of them. Which step of economic integration have they reached?", options:[
+      {t:"Economic and monetary union", ok:true, why:"A shared currency and a shared central bank are the deepest step of economic integration, as in the euro area."},
       {t:"A free trade area", why:"In a free trade area, members only remove the tariffs between them. Each one keeps its own currency."},
       {t:"A customs union", why:"A customs union adds a common outside tariff, but its members don’t share a currency."},
       {t:"A common market", why:"In a common market, goods, services, money and people move freely. A shared currency is one step further."}
@@ -573,7 +573,7 @@ ICA.addUnit({
       {t:"All regional organizations are slowly turning into copies of the EU.", flag:true, why:"Many members choose looser designs on purpose, so not every region follows the EU’s path."},
       "”"
     ]},
-    {id:"e2u23-l2-x5", after:5, type:"mcq", q:"For decades ASEAN members avoided criticizing each other in public and built habits of consultation. Four scholars explain why members still haven’t gone to war with each other. Which explanation is constructivist?", options:[
+    {id:"e2u23-l2-x5", after:5, type:"mcq", q:"For decades ASEAN members avoided criticizing each other in public and built habits of consultation. Which explanation of why they haven’t fought a full-scale war with each other is constructivist?", options:[
       {t:"Shared norms of consultation and restraint have become part of how members see themselves and each other", ok:true, why:"Constructivists explain behavior through norms and identity. Here, states act on what they have come to believe is appropriate."},
       {t:"No member is strong enough to defeat the others, and outside powers balance each other", why:"This explanation is about how power is distributed among states, so it’s a realist argument."},
       {t:"Members trade so much with each other that war would be too costly", why:"This explanation says that interdependence makes war more expensive. Liberals often argue this way."},
@@ -1122,7 +1122,7 @@ ICA.addUnit({
       {t:"Since then, R2P has been applied consistently in every crisis.", flag:true, why:"Supporters and critics agree that R2P has been applied unevenly. Divisions in the Council have blocked action in several crises."},
       "”"
     ]},
-    {id:"e2u23-l4-x7", after:5, type:"mcq", q:"An analyst says: “Since R2P, even governments accused of atrocities argue that they are protecting civilians, not that atrocities are their own business.” Which lens is she using?", options:[
+    {id:"e2u23-l4-x7", after:5, type:"mcq", q:"An analyst says: “Since R2P, even governments accused of atrocities argue that they are protecting civilians, not that atrocities are their own business.” Which theory is she using?", options:[
       {t:"Constructivism: a new norm has changed what states must say", ok:true, why:"States must now speak in a certain way to be seen as legitimate. Constructivists study how norms change what states say and expect, even when their behavior lags behind."},
       {t:"Realism: power alone decides what states say", why:"A realist would talk about interests and power. The analyst is describing how a new norm changes the way states justify themselves."},
       {t:"Liberalism: trade and institutions make cooperation cheaper", why:"Liberals stress interdependence and institutions. The analyst is talking about a norm that changes how states justify themselves."},
@@ -1233,7 +1233,7 @@ ICA.addUnit({
       {v:6, tol:0, why:"Coralia gives up 6 sacks for 2 radios. For one radio, divide by 2."},
       {v:2, tol:0, why:"Coralia makes 2 radios in a day. The question asks how much rice it gives up for each one."}
     ], hint2:"Divide the rice a worker could make (6) by the radios the same worker could make instead (2)."},
-    {id:"e2u23-l5-x2", after:1, type:"mcq", q:"In the same example, Montaña makes 1 sack of rice or 1 radio a day. Which country has the comparative advantage in radios?", options:[
+    {id:"e2u23-l5-x2", after:1, type:"mcq", q:"In one day, a worker in Coralia makes 6 sacks of rice or 2 radios. A worker in Montaña makes 1 sack of rice or 1 radio. Which country has the comparative advantage in radios?", options:[
       {t:"Montaña, because a radio costs it only 1 sack of rice, compared with 3 for Coralia", ok:true, why:"The country with the lower opportunity cost has the comparative advantage, even if it’s less productive."},
       {t:"Coralia, because it makes more radios per worker", why:"Making more radios per worker is absolute advantage. Coralia gives up more rice for each radio (3 sacks), so its comparative advantage is in rice."},
       {t:"Neither: Coralia is better at everything, so trade can’t help", why:"Many people think this, but Ricardo showed that it’s wrong. Because the opportunity costs are different, both countries can gain."},
@@ -1489,7 +1489,7 @@ ICA.addUnit({
     {id:"e2u23-l11-x2", after:3, type:"mcq", q:"In the 1960s a country puts high tariffs on imported refrigerators and gives cheap loans to local firms, so that refrigerators are made at home instead. What is this strategy called?", options:[
       {t:"Import substitution", ok:true, why:"The country protects its new industries so that it can make goods it used to import. This is called import substitution."},
       {t:"Comparative advantage", why:"Comparative advantage is the liberal argument for specializing and trading. It doesn’t support making imported goods at home."},
-      {t:"Structural adjustment", why:"Structural adjustment (Lesson 10) went the other way. Countries cut their budgets and opened their markets."},
+      {t:"Structural adjustment", why:"Structural adjustment went the other way. Countries cut their budgets and opened their markets."},
       {t:"Most-favored-nation treatment", why:"MFN is a WTO rule about treating all members equally at the border. It isn’t a development strategy."}
     ]},
     {id:"e2u23-l11-x3", after:4, type:"match", q:"Match each thinker with the argument linked to them.", pairs:[
@@ -2339,7 +2339,7 @@ ICA.addUnit({
      {t:"Africa", why:"Africa has the African Court on Human and Peoples’ Rights in Arusha."}
    ]},
    {id:"e2u23-q36", lesson:"e2u23-l9", level:3, q:"Mei reads a blog claiming “NATO used the responsibility to protect to justify bombing Kosovo in 1999.” What is wrong with this?", options:[
-     {t:"R2P did not exist yet; it was endorsed in 2005", ok:true, why:"The commission’s report came out in 2001, and leaders endorsed R2P in 2005. The controversy over Kosovo, where NATO acted without Council authorization, was one reason the idea was developed."},
+     {t:"R2P did not exist yet; it was endorsed in 2005", ok:true, why:"The idea was proposed in 2001, and leaders endorsed R2P in 2005. The controversy over Kosovo, where NATO acted without Council authorization, was one reason the idea was developed."},
      {t:"Nothing: R2P was agreed in 1945", why:"R2P dates from 2001–2005. It wasn’t part of the Charter in 1945."},
      {t:"Kosovo was authorized by the Security Council under R2P", why:"The Council didn’t authorize the action, which is why people debated it so much."},
      {t:"NATO is part of the UN, so it didn’t need justification", why:"NATO is a separate alliance, and any use of force needs a legal basis."}
@@ -2427,7 +2427,7 @@ ICA.addUnit({
    {id:"e2u23-q50", lesson:"e2u23-l2", level:2, q:"Dmitri’s country moves from a free trade area into a customs union with its neighbors. What can it no longer do on its own?", options:[
      {t:"Set its own tariffs on goods from outside the union", ok:true, why:"A customs union has one common outside tariff, so members also negotiate with outsiders together."},
      {t:"Trade with its neighbors without tariffs", why:"Dmitri’s country can still do this. A customs union keeps the tariff-free trade of the free trade area."},
-     {t:"Keep its own currency", why:"Members only share a currency in a monetary union, which is two steps higher."},
+     {t:"Keep its own currency", why:"Members only share a currency in a monetary union, which goes much further than a customs union."},
      {t:"Hold its own elections", why:"Trade agreements don’t affect national elections, so his country still holds its own."}
    ]},
    {id:"e2u23-q51", lesson:"e2u23-l2", level:1, q:"How did the path to today’s European Union begin?", options:[
@@ -2460,7 +2460,7 @@ ICA.addUnit({
      {t:"The European Convention and the African Charter", why:"These are regional treaties. The International Bill of Human Rights contains only UN texts."},
      {t:"The Convention on the Rights of the Child and the Vienna Convention", why:"The CRC is a core treaty, but it isn’t one of the two Covenants. The Vienna Convention is about treaties in general."}
    ]},
-   {id:"e2u23-q56", lesson:"e2u23-l9", level:1, q:"The 2001 commission proposed the responsibility to protect. Which older idea did it build on?", options:[
+   {id:"e2u23-q56", lesson:"e2u23-l9", level:1, q:"In 2001, an international commission proposed the responsibility to protect (R2P). Which older idea did it build on?", options:[
      {t:"Sovereignty as responsibility: a state has a duty to protect its people", ok:true, why:"Francis Deng and colleagues developed this idea, and the commission built R2P on it."},
      {t:"Sovereignty as absolute: no outsider may ever comment", why:"R2P tried to move beyond this view of sovereignty."},
      {t:"Comparative advantage", why:"Comparative advantage is a trade idea from David Ricardo."},
@@ -2478,9 +2478,9 @@ ICA.addUnit({
      {t:"Every country must make its own products", why:"If every country did this, there’d be no trade. National treatment is about equal treatment inside the country."},
      {t:"Imports must be treated better than local goods", why:"National treatment requires equal treatment. Imports don’t have to be treated better."}
    ]},
-   {id:"e2u23-q59", lesson:"e2u23-l5", level:3, q:"A union says a tariff on imported tires saved 1,000 jobs. An economist says the same tariff made tires more expensive for drivers and trucking firms. Which statement fits the lesson best?", options:[
+   {id:"e2u23-q59", lesson:"e2u23-l5", level:3, q:"A union says a tariff on imported tires saved 1,000 jobs. An economist says the same tariff made tires more expensive for drivers and trucking firms. Which statement is most accurate?", options:[
      {t:"Both can be true: protection helps some groups and costs others", ok:true, why:"A tariff can help protected workers and cost buyers money at the same time. This is why trade policy is political."},
-     {t:"Only the union can be right, because jobs matter most", why:"The lesson doesn’t say whose interests matter most. It shows that a tariff has winners and losers."},
+     {t:"Only the union can be right, because jobs matter most", why:"Economics alone can’t say whose interests matter most. It can show that a tariff has winners and losers."},
      {t:"Only the economist can be right, because tariffs never save jobs", why:"Protection can save some jobs in the protected industry, at a cost to others."},
      {t:"Neither: tariffs have no effect on prices or jobs", why:"Tariffs usually raise prices for buyers and can shield producers."}
    ]},
@@ -2532,11 +2532,11 @@ ICA.addUnit({
      {t:"They stay the same, because import prices didn’t change", why:"The terms of trade compare the two prices, so a rise in export prices alone changes them."},
      {t:"They can’t be measured without GDP figures", why:"You only need export and import prices to work out the index."}
    ]},
-   {id:"e2u23-q68", lesson:"e2u23-l11", level:1, q:"Which pairing of an IPE view with its cousin in IR theory is correct?", options:[
+   {id:"e2u23-q68", lesson:"e2u23-l11", level:1, q:"Which view of the world economy is correctly paired with the international relations theory closest to it?", options:[
      {t:"Mercantilism and realism", ok:true, why:"Mercantilists and realists both put state power and the national interest first."},
-     {t:"Economic liberalism and realism", why:"The two don’t fit together. The IR cousin of economic liberalism is liberalism."},
+     {t:"Economic liberalism and realism", why:"The two don’t fit together. The theory closest to economic liberalism is liberalism."},
      {t:"Structuralism and liberalism", why:"Structuralism is closer to Marxist and critical theories in IR."},
-     {t:"Mercantilism and constructivism", why:"Mercantilism’s cousin is realism, because both stress power."}
+     {t:"Mercantilism and constructivism", why:"The theory closest to mercantilism is realism, because both stress power."}
    ]},
    {id:"e2u23-q69", lesson:"e2u23-l11", level:3, q:"A writer argues that the Republic of Korea grew fast because its government guided and protected chosen industries for years, not only because it opened to world markets. How does this argument fit the debate?", options:[
      {t:"It challenges a purely liberal account and supports infant-industry protection", ok:true, why:"Liberals stress openness and exports, while this writer stresses state guidance and infant-industry protection. The evidence is debated."},

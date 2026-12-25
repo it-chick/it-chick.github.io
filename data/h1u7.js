@@ -668,7 +668,7 @@ ICA.addUnit({
      "id": "h1u7-l1-x1",
      "after": 1,
      "type": "sort",
-     "q": "In, out, or moved? Sort one week of a person’s money.",
+     "q": "Did the money come in, go out, or only move between the person’s own places? Sort one week.",
      "buckets": [
       "In",
       "Out",
@@ -761,7 +761,7 @@ ICA.addUnit({
      "id": "h1u7-l1-x4",
      "after": 1,
      "type": "spot",
-     "q": "Here is a person’s note about the week. Tap the parts that will make the numbers wrong.",
+     "q": "A person describes how they kept their money log this week. Tap the parts that will make the numbers wrong.",
      "ask": "makes the numbers wrong",
      "parts": [
       {
@@ -805,7 +805,7 @@ ICA.addUnit({
      "id": "h1u7-l1-x5",
      "after": 3,
      "type": "order",
-     "q": "Put the Sunday check in order.",
+     "q": "On Sunday, you check if the money in your wallet matches your notes. Put the steps in order.",
      "items": [
       {
        "t": "Write down what was in the wallet at the start of the week",
@@ -1221,7 +1221,7 @@ ICA.addUnit({
      "id": "h1u7-l2-x1",
      "after": 1,
      "type": "mcq",
-     "q": "A driver earned 610, 380, 540, 400 and 570 units in the last five months. The average is 500. Which number is the safest start for the plan?",
+     "q": "A driver earned 610, 380, 540, 400 and 570 units in the last five months. The average is 500. Which monthly income is the safest one to plan with?",
      "options": [
       {
        "t": "500",
@@ -1246,7 +1246,7 @@ ICA.addUnit({
      "id": "h1u7-l2-x2",
      "after": 3,
      "type": "number",
-     "q": "A household lives on a level of 400 units. The pot has 90 units. This month’s income is 350. How much is in the pot at the end of the month?",
+     "q": "A household plans to spend 400 units a month. A savings pot holds 90 units and fills any gap. This month’s income is 350. How much is in the pot at the end of the month?",
      "answer": 40,
      "tol": 0,
      "unit": "units",
@@ -1254,7 +1254,7 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 140,
-       "why": "You added the 50, but the income was below the level, so the pot gets smaller."
+       "why": "You added the 50, but the income was below 400, so the pot gets smaller."
       },
       {
        "v": 50,
@@ -1265,7 +1265,7 @@ ICA.addUnit({
        "why": "The income is only 350, so the pot has to fill the gap up to 400."
       }
      ],
-     "hint2": "How far is the income below the level?"
+     "hint2": "How far is the income below 400?"
     },
     {
      "id": "h1u7-l2-x3",
@@ -1734,7 +1734,7 @@ ICA.addUnit({
      "id": "h1u7-l3-x2",
      "after": 3,
      "type": "mcq",
-     "q": "Pot A costs 20 units and lasts 10 months. Pot B costs 54 units and lasts 36 months. A person has 25 units today and no pot. Which statement is true?",
+     "q": "Cooking pot A costs 20 units and lasts 10 months. Cooking pot B costs 54 units and lasts 36 months. A person has 25 units today and no pot. Which statement is true?",
      "options": [
       {
        "t": "Pot A costs less for each month, because its price is lower",
@@ -2263,7 +2263,7 @@ ICA.addUnit({
      "id": "h1u7-l4-x2",
      "after": 3,
      "type": "number",
-     "q": "Ten coworkers form a rotating group. Each pays 15 units a month. How big is the pot in each round?",
+     "q": "Ten coworkers form a rotating savings group. Each pays 15 units a month. How big is the pot in each round?",
      "answer": 150,
      "tol": 0,
      "unit": "units",
@@ -2287,7 +2287,7 @@ ICA.addUnit({
      "id": "h1u7-l4-x3",
      "after": 3,
      "type": "mcq",
-     "q": "In a group of 8 members, you have the **last** turn. What is the group most like, for you?",
+     "q": "In a rotating savings group of 8 members, you get the pot **last**. What is the group most like, for you?",
      "options": [
       {
        "t": "A savings box that opens at the end",
@@ -2354,7 +2354,7 @@ ICA.addUnit({
      "id": "h1u7-l4-x5",
      "after": 1,
      "type": "match",
-     "q": "Match each situation with a first emergency target that fits it.",
+     "q": "Match each situation with a fitting savings target for emergencies.",
      "pairs": [
       [
        "The last surprise cost was a taxi to a clinic",
@@ -2385,7 +2385,7 @@ ICA.addUnit({
      "q": "Turn a wish into a savings plan. Put the steps in order.",
      "items": [
       {
-       "t": "Choose a picture: “the night train to my sister”",
+       "t": "Picture the goal: “the night train to my sister”",
        "why": "When you have a clear picture, you stay interested in the plan."
       },
       {
@@ -2792,7 +2792,7 @@ ICA.addUnit({
      "id": "h1u7-l5-x2",
      "after": 2,
      "type": "number",
-     "q": "A pot of 200 units falls by 50%. In the next year it rises by 50%. How much is in the pot?",
+     "q": "A pot of invested money holds 200 units. It falls by 50%. In the next year, it rises by 50%. How much is in the pot?",
      "answer": 150,
      "tol": 0,
      "unit": "units",
@@ -2816,7 +2816,7 @@ ICA.addUnit({
      "id": "h1u7-l5-x3",
      "after": 0,
      "type": "sort",
-     "q": "Which money can wait through ups and downs?",
+     "q": "Investments go up and down in value. Which money can wait through that?",
      "buckets": [
       "Should be safe and ready",
       "May be able to wait through ups and downs"
@@ -3951,7 +3951,7 @@ ICA.addUnit({
      "id": "h1u7-l7-x2",
      "after": 2,
      "type": "mcq",
-     "q": "Money in is in B2, and the costs are in B3 to B10. Which formula gives the total of the costs?",
+     "q": "In a spreadsheet, the income is in cell B2, and the costs are in B3 to B10. Which formula gives the total of the costs?",
      "options": [
       {
        "t": "`=SUM(B2:B10)`",
@@ -4070,7 +4070,7 @@ ICA.addUnit({
      "id": "h1u7-l7-x6",
      "after": 5,
      "type": "spot",
-     "q": "Someone changes the plan for a weak month. Income falls by 30 units. Tap the steps that will cause a problem.",
+     "q": "Income falls by 30 units, so someone changes their budget table. Tap the steps that will cause a problem.",
      "ask": "will cause a problem",
      "parts": [
       {
@@ -4370,7 +4370,7 @@ ICA.addUnit({
    "id": "h1u7-q09",
    "lesson": "h1u7-l2",
    "level": 2,
-   "q": "The level is 500 units, and the pot is empty. Three months bring 560, 520 and 430. What happens in month three?",
+   "q": "A household plans to spend 500 units a month. Extra money goes into a pot, which is empty now. Three months bring in 560, 520 and 430. What happens in month three?",
    "options": [
     {
      "t": "The household is 70 short",
@@ -4383,7 +4383,7 @@ ICA.addUnit({
     },
     {
      "t": "The pot grows from 80 to 150 units",
-     "why": "The income in month three is below the level, so the pot gets smaller."
+     "why": "The income in month three is below 500, so the pot gets smaller."
     },
     {
      "t": "The pot pays 80 and is empty again",
@@ -4445,20 +4445,20 @@ ICA.addUnit({
    "id": "h1u7-q12",
    "lesson": "h1u7-l2",
    "level": 3,
-   "q": "Two plans for the same irregular income: plan A uses the average as its level, and plan B uses a level a little below it. Both start with an empty pot. Why is B safer?",
+   "q": "Two people have the same irregular income. Plan A spends the average income each month, and plan B spends a little less. Both save any extra in a pot that starts empty. Why is B safer?",
    "options": [
     {
      "t": "Its pot can grow before a weak month comes",
      "ok": true,
-     "why": "With a lower level, more money goes into the pot in the good months."
+     "why": "If you spend less each month, more money goes into the pot in the good months."
     },
     {
      "t": "It brings in more income in a year",
      "why": "The income is the same in both plans."
     },
     {
-     "t": "It needs no must-pays",
-     "why": "Must-pays are the same whatever plan you use."
+     "t": "It has no bills that must be paid",
+     "why": "The bills are the same whatever plan you use."
     },
     {
      "t": "It makes all weak months disappear",
@@ -4520,7 +4520,7 @@ ICA.addUnit({
    "id": "h1u7-q15",
    "lesson": "h1u7-l3",
    "level": 2,
-   "q": "Jacket A: 45 units, 15 months. Jacket B: 80 units, 40 months. How much less does B cost for each month?",
+   "q": "Jacket A costs 45 units and lasts 15 months. Jacket B costs 80 units and lasts 40 months. How much less does B cost for each month?",
    "options": [
     {
      "t": "1 unit",
@@ -4670,7 +4670,7 @@ ICA.addUnit({
    "id": "h1u7-q21",
    "lesson": "h1u7-l4",
    "level": 2,
-   "q": "Twelve members each pay 10 units a month. You receive the pot in month 3. How much have you paid by then, and how much will you still pay?",
+   "q": "In a rotating savings group, twelve members each pay 10 units a month. You receive the pot in month 3. How much have you paid by then, and how much will you still pay?",
    "options": [
     {
      "t": "Paid 120, and nothing to come",
@@ -4720,7 +4720,7 @@ ICA.addUnit({
    "id": "h1u7-q23",
    "lesson": "h1u7-l4",
    "level": 3,
-   "q": "You had 60 units in your emergency fund. A tooth cost 55. Your friend says, “All that saving, and now it’s gone!” What is the best answer?",
+   "q": "You had 60 units in your emergency fund. Fixing a tooth cost 55. Your friend says, “All that saving, and now it’s gone!” What is the best answer?",
    "options": [
     {
      "t": "“You’re right. I should have waited with the tooth.”",
@@ -4745,7 +4745,7 @@ ICA.addUnit({
    "id": "h1u7-q24",
    "lesson": "h1u7-l4",
    "level": 3,
-   "q": "An online “tanda” asks for 50 units and promises 80 back in two weeks. Which question shows the problem most clearly?",
+   "q": "A “tanda” is a savings group. An online “tanda” asks for 50 units and promises 80 back in two weeks. Which question shows the problem most clearly?",
    "options": [
     {
      "t": "Why does it take two whole weeks?",
@@ -5070,7 +5070,7 @@ ICA.addUnit({
    "id": "h1u7-q37",
    "lesson": "h1u7-l7",
    "level": 1,
-   "q": "What does the “Left” line show?",
+   "q": "In a budget table, what does the “Left” line show?",
    "options": [
     {
      "t": "Total out minus money in",
@@ -5095,7 +5095,7 @@ ICA.addUnit({
    "id": "h1u7-q38",
    "lesson": "h1u7-l7",
    "level": 1,
-   "q": "Why use `=SUM(…)` instead of typing the total?",
+   "q": "In a spreadsheet, why use `=SUM(…)` instead of typing the total?",
    "options": [
     {
      "t": "The sheet doesn’t accept typed numbers",
@@ -5145,7 +5145,7 @@ ICA.addUnit({
    "id": "h1u7-q40",
    "lesson": "h1u7-l7",
    "level": 2,
-   "q": "The plan leaves 12 units. Then money in falls by 40, and a cost of 15 is cancelled. What does the plan leave now?",
+   "q": "A budget leaves 12 units. Then the money coming in falls by 40, and a cost of 15 is cancelled. What does the budget leave now?",
    "options": [
     {
      "t": "−28 units",
@@ -5195,7 +5195,7 @@ ICA.addUnit({
    "id": "h1u7-q42",
    "lesson": "h1u7-l7",
    "level": 3,
-   "q": "A sheet shows “Left: 95”, but the wallet is nearly empty. The money log is complete. Where do you look first?",
+   "q": "A budget spreadsheet shows “Left: 95”, but the wallet is nearly empty. The money log is complete. Where do you look first?",
    "options": [
     {
      "t": "At the color of the table",

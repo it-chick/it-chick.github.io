@@ -81,7 +81,7 @@ ICA.addUnit({
       {t:"man", b:0, why:"*Man* has the TRAP vowel."}
     ]},
     {id:"e6u3-l1-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"Ellis writes about “received pronunciation” (1869)", why:"Ellis’s book has the earliest use of the phrase in this lesson."},
+      {t:"Ellis writes about “received pronunciation” (1869)", why:"Of these events, Ellis’s use of the phrase came first, long before Jones made it a label."},
       {t:"Jones’s dictionary uses “Public School Pronunciation” (1917)", why:"This was the first name that Jones gave to the accent."},
       {t:"Jones adopts “Received Pronunciation” in a later edition (1926)", why:"Jones now used the name RP, and it became the standard label."},
       {t:"Wells publishes *Accents of English* with the lexical sets (1982)", why:"Teachers can use the lexical sets to compare accents."},
@@ -178,7 +178,7 @@ ICA.addUnit({
       ["*bath* and *path*","*Bath* and *path* rhyme in every accent, with or without the split. They’re BATH words, so they tell you nothing about FOOT and STRUT."],
       ["*trap* and *tap*","*Trap* and *tap* differ by one consonant. The split only affects FOOT and STRUT words."],
       ["*put* and *putt*","Without the split, a speaker says both *put* and *putt* with the FOOT vowel /ʊ/."],
-      ["*cat* and *cot*","*Cat* and *cot* have different vowels in all the accents in this unit that have /æ/ or /a/ in *cat*."]
+      ["*cat* and *cot*","*Cat* and *cot* have different vowels in all the British and Irish accents that have /æ/ or /a/ in *cat*."]
     ]),
     {id:"e6u3-l2-x2", type:"sort", q:"Which vowel does each word have in SSBE?", buckets:["/ɑː/ (BATH)","/æ/ (TRAP)"], items:[
       {t:"grass", b:0, why:"*Grass* is in the BATH set, so it has /ɑː/ in SSBE."},
@@ -528,15 +528,15 @@ ICA.addUnit({
       ["Vowel length in many Scottish accents","peas, cheese, please","In all three words, the vowel comes before /z/, which is a voiced fricative."],
       ["*th* sounds","three, thick, these","These words start with /θ/ or /ð/."]
     ]},
-    {id:"e6u3-l5-x5", type:"order", q:"Put the steps of the listening routine in the best order.", items:[
+    {id:"e6u3-l5-x5", type:"order", q:"Put these steps for studying a speaker’s accent in a recording in the best order.", items:[
       {t:"Listen once for the message, without judging", why:"First understand what the speaker is saying. It’s easier to hear the features after that."},
       {t:"Choose one feature to listen for", why:"Listening for one thing is easier than listening for everything."},
       {t:"Listen again to the words that show the feature", why:"You hear a feature most easily in the words that contain it."},
       {t:"Write what you heard in plain words", why:"Without a written note, you may later remember what you expected to hear."},
       {t:"Write a claim that says what is typical and that one speaker is one person", why:"The last step shows the limits of your claim."}
     ]},
-    {id:"e6u3-l5-x6", type:"number", q:"The seven speakers come from London, Manchester, Edinburgh, Glasgow, Cardiff, Dublin and Belfast. How many of these places are **usually rhotic**?", answer:4, tol:0, unit:"places", why:"Four of the seven are usually rhotic: Edinburgh, Glasgow, Dublin and Belfast. London, Manchester and Cardiff are usually non-rhotic.", wrongs:[{v:3, tol:0, why:"You found the number of non-rhotic places. The question asks about the rhotic ones."},{v:5, tol:0, why:"Check Cardiff. English in the south of Wales is usually non-rhotic."}], hint2:"Count the places in Scotland, Ireland and Northern Ireland."},
-    {id:"e6u3-l5-x7", type:"spot", q:"A classmate writes these notes after the listening lab. Tap each note that **ranks, overgeneralizes or judges**.", ask:"ranks or overgeneralizes", parts:[
+    {id:"e6u3-l5-x6", type:"number", q:"Here are seven cities: London, Manchester, Edinburgh, Glasgow, Cardiff, Dublin and Belfast. How many of them are **usually rhotic**?", answer:4, tol:0, unit:"places", why:"Four of the seven are usually rhotic: Edinburgh, Glasgow, Dublin and Belfast. London, Manchester and Cardiff are usually non-rhotic.", wrongs:[{v:3, tol:0, why:"You found the number of non-rhotic places. The question asks about the rhotic ones."},{v:5, tol:0, why:"Check Cardiff. English in the south of Wales is usually non-rhotic."}], hint2:"Count the places in Scotland, Ireland and Northern Ireland."},
+    {id:"e6u3-l5-x7", type:"spot", q:"A classmate writes these notes after listening to some recordings of accents. Tap each note that **ranks, overgeneralizes or judges**.", ask:"ranks or overgeneralizes", parts:[
       "“", {t:"The Edinburgh speaker has a nicer accent than the Manchester speaker.", flag:true, why:"This note ranks two accents. *Nicer* shows a personal reaction and doesn’t describe the accent."}, " ", {t:"I did not hear any glottal stops in the Cardiff recording.", flag:false, why:"This note is fine. It reports what the classmate heard, and a missing feature is still a good observation."}, " ", {t:"Everyone from Belfast uses a rising tone at the end of a sentence.", flag:true, why:"This note overgeneralizes. Rising intonation is common in Northern Ireland, but not every speaker uses it every time."}, " ", {t:"The London speaker did not pronounce the *r* in *store*.", flag:false, why:"This note is fine. It reports what the classmate heard from one speaker, and it doesn’t rank or judge."}, "”"
     ]},
     {id:"e6u3-l5-x8", type:"explain", q:"Mariya, a Japanese student of English interpreting, will practice with recordings of speakers from several places in Britain and Ireland. Give her a short plan for listening that is useful and respectful.", size:"4–6 sentences", prompt:"Mariya could start by …", hint:"Use the routine from this lesson: gist, one feature, careful claim. Say what to avoid.", points:["Starts by listening for the message","Chooses one feature and listens to its words","Writes only what she hears, without judging words","Adds the limit that one speaker is one person"], model:"Mariya could start by listening for the message and writing the gist. On a second listening, she can choose one feature, such as the *r* after a vowel, and listen to the words that show it. She should write only what she hears, in plain words, and avoid words such as *good*, *bad* or *strong*. Her claim should say what this speaker does, what is typical in the place, and that one speaker is one person. If a speaker is hard to follow, she can note that she needed more listening, and she can practice with the same accent again, because familiarity helps."}
@@ -825,7 +825,7 @@ ICA.addUnit({
      ["A different vowel in *put* and *putt*","Different vowels in *put* and *putt* are typical of the south."],
      ["The same short vowel in *bath* and *trap*","Many northern accents have no BATH–TRAP split. Many speakers there also say *put* and *putt* with the same vowel."],
      ["No vowels at all in these words","Every word has a vowel, in every accent."]]),
-   Q("e6u3-q12","e6u3-l2",1,"In the history of the FOOT–STRUT split, which area changed?",3,[
+   Q("e6u3-q12","e6u3-l2",1,"The FOOT–STRUT split separates accents in the north and south of England. In its history, which area changed?",3,[
      ["The north changed, and the south kept the old vowel from earlier English.","You have the two areas the wrong way around."],
      ["Both areas changed in the same way.","The north didn’t take part in the change."],
      ["Neither area changed.","One area must have changed, because the split is the result of a change."],
@@ -953,17 +953,17 @@ ICA.addUnit({
      ["As examples of reported features and words, and not as a guide to how everyone talks","A few phrases can’t tell the traveler how everyone in Ireland talks."],
      ["As mistakes","These words and phrases belong to regular varieties of English, so they aren’t mistakes."]]),
    /* ---- Lesson 5 ---- */
-   Q("e6u3-q37","e6u3-l5",1,"Where does the “Please call Stella” paragraph come from?",1,[
+   Q("e6u3-q37","e6u3-l5",1,"Many accent recordings use a paragraph that begins “Please call Stella”. Where does this paragraph come from?",1,[
      ["A news website","Researchers use this paragraph for a collection of recordings. It isn’t from a news website."],
      ["The Speech Accent Archive","The archive is at George Mason University. Every speaker reads the same text, so you can compare the accents."],
      ["A language course for beginners in English","The paragraph is a text for research, not for a language course."],
      ["A radio program","Nobody wrote this paragraph for a radio program."]]),
-   Q("e6u3-q38","e6u3-l5",1,"What is the first step of the listening routine?",0,[
+   Q("e6u3-q38","e6u3-l5",1,"You want to study a speaker’s accent in a recording. What is a good first step?",0,[
      ["Listen for the message, without judging","First you need to understand what the speaker is saying."],
-     ["Decide whether the speaker is good","You don’t judge the speaker at any point in the routine."],
-     ["Write a claim about the whole region","A claim comes at the end of the routine, after you’ve listened."],
-     ["Compare the speaker with RP","The routine doesn’t rank speakers, so you don’t need RP for it."]]),
-   Q("e6u3-q39","e6u3-l5",2,"Which words in the paragraph help you to listen for the *r* after a vowel?",2,[
+     ["Decide whether the speaker is good","A careful listener doesn’t judge the speaker at any point."],
+     ["Write a claim about the whole region","A claim comes at the end, after you’ve listened."],
+     ["Compare the speaker with RP","The aim isn’t to rank speakers, so you don’t need to compare them with RP."]]),
+   Q("e6u3-q39","e6u3-l5",2,"You listen to someone reading aloud. Which words help you hear whether the speaker says the *r* after a vowel?",2,[
      ["Wednesday, station","*Wednesday* and *station* don’t have an *r* after a vowel."],
      ["snow, frog","In *frog*, the *r* comes before the vowel, and *snow* has no *r* at all."],
      ["store, her, for, brother","All four words have an *r* after a vowel in the spelling, so you can hear whether the speaker says it."],

@@ -413,7 +413,7 @@ ICA.addUnit({
       ["Lise Morjé Howard","Missions influence parties through persuasion, inducement and limited coercion","Howard describes these three kinds of influence in *Power in Peacekeeping* (2019)."],
       ["Virginia Page Fortna","Peace lasts longer with peacekeepers, once selection into harder cases is accounted for","Fortna reports this finding in *Does Peacekeeping Work?* (2008)."]
     ]},
-    {id:"e4u12-l3-x5", type:"mcq", q:"Which statement best represents Paris’s reply to critics of the liberal peace (2010)?", options:[
+    {id:"e4u12-l3-x5", type:"mcq", q:"Which statement best represents Roland Paris’s reply to critics of the liberal peace (2010)?", options:[
       {t:"Critics attack a caricature; liberal peacebuilding should be done better", ok:true, why:"Paris argued that critics often attack a caricature and offer no clear alternative. In “Saving Liberal Peacebuilding”, he wanted to reform it, not to give it up."},
       {t:"The liberal peace has failed and should be replaced by local customary rule", why:"Some critics come close to this view, but Paris rejected it."},
       {t:"Elections should always be held as soon as the fighting stops", why:"In his 2004 book, Paris argued the opposite: build institutions before you liberalize quickly."},
@@ -711,7 +711,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u12-l5-x1", type:"sort", q:"Which layer of the architecture does each arrangement belong to?", buckets:["Bilateral alliance","Minilateral","ASEAN-centered forum"], items:[
+    {id:"e4u12-l5-x1", type:"sort", q:"Security arrangements in Asia come in layers. Which layer does each of these belong to?", buckets:["Bilateral alliance","Minilateral","ASEAN-centered forum"], items:[
       {t:"The US–Philippines Mutual Defense Treaty (1951)", b:0, why:"Two states signed this treaty, and it’s one of the spokes in the hub-and-spoke system."},
       {t:"AUKUS", b:1, why:"In AUKUS, three states cooperate on submarines and technology, so it’s a minilateral."},
       {t:"The ASEAN Regional Forum", b:2, why:"ASEAN convenes this inclusive forum, which has 27 participants."},
@@ -731,12 +731,12 @@ ICA.addUnit({
       {t:"AUKUS is a dangerous alliance that threatens Asia", why:"This sentence states an opinion as fact and doesn’t say whose view it is."},
       {t:"AUKUS is a formal military alliance whose three members are bound by treaty to defend each other if any one is attacked", why:"AUKUS is a partnership for technology and capabilities. It isn’t a mutual defense treaty."}
     ]},
-    {id:"e4u12-l5-x4", type:"spot", q:"A draft paragraph on the Korean Peninsula. Tap each sentence that **breaks the neutrality rules** or **is inaccurate**.", ask:"breaks neutrality or is inaccurate", parts:[
+    {id:"e4u12-l5-x4", type:"spot", q:"A draft paragraph on the Korean Peninsula. Tap each sentence that **takes a side** or **is inaccurate**.", ask:"takes a side or is inaccurate", parts:[
       {t:"The Korean War ended in an armistice in July 1953, and no peace treaty has been signed.", flag:false, why:"The sentence is accurate, and it doesn’t take a side."},
       " ",
       {t:"South Korea signed the armistice along with the UN Command.", flag:true, why:"South Korea didn’t sign the armistice. The commanders of the UN Command, the Korean People’s Army and the Chinese People’s Volunteers did."},
       " ",
-      {t:"North Korea’s government says its nuclear weapons deter US hostility.", flag:false, why:"The sentence says whose position this is, so it follows the rules."},
+      {t:"North Korea’s government says its nuclear weapons deter US hostility.", flag:false, why:"The sentence says whose position this is, so it stays neutral."},
       " ",
       {t:"Talks are obviously pointless, so sanctions are the only answer.", flag:true, why:"This sentence presents an opinion as fact. A neutral writer says who holds which position, for example “some governments argue…, while China has argued that sanctions alone cannot solve the issue”."},
       " ",
@@ -756,11 +756,11 @@ ICA.addUnit({
       {t:"An arbitral tribunal rules in the Philippines’ case on the South China Sea.", why:"The tribunal gave its ruling in July 2016."},
       {t:"AUKUS is announced.", why:"The three governments announced it in September 2021."}
     ]},
-    {id:"e4u12-l5-x7", type:"sort", q:"Which theoretical lens is each reading of the region’s security using?", buckets:["Realist","Liberal","Constructivist"], items:[
+    {id:"e4u12-l5-x7", type:"sort", q:"Each sentence explains something about security in Asia. Is it a realist, liberal or constructivist explanation?", buckets:["Realist","Liberal","Constructivist"], items:[
       {t:"US allies are linking up with each other to balance a rising power.", b:0, why:"Realists expect states to balance against a rising power."},
       {t:"ASEAN forums reduce uncertainty. They share information and build habits of cooperation.", b:1, why:"Liberal institutionalists argue that institutions lower transaction costs and uncertainty."},
       {t:"Norms of consultation and consensus have shaped how ASEAN members see each other.", b:2, why:"This reading is about norms and identity, as in constructivist work on the ASEAN way."},
-      {t:"Separate alliances gave the stronger power control over weaker partners.", b:0, why:"Cha’s powerplay argument is about power and control, so it’s close to realism."},
+      {t:"Separate alliances gave the stronger power control over weaker partners.", b:0, why:"The scholar Victor Cha calls this “powerplay”. His argument is about power and control, so it’s close to realism."},
       {t:"No “Asian NATO” formed because US leaders did not see Asian partners as part of their community.", b:2, why:"Hemmer and Katzenstein explain this by identity, which is a constructivist idea."}
     ]},
     {id:"e4u12-l5-x8", type:"explain", q:"Apply two IR lenses to the Quad (Australia, India, Japan and the United States). How would a realist and a liberal each explain it, and what evidence would help you decide between them?", size:"3–5 sentences", hint:"The lesson did this for the Japan–Philippines agreement. Use the same steps, and attribute contested claims.", model:"A realist would read the Quad as balancing: four states drawing closer as China’s power grows. China’s government gives a similar reading when it calls such groups exclusive blocs with a “Cold War mentality”, while members say the Quad supports a stable, rules-based region. A liberal would point to its broad agenda (health, technology, infrastructure and maritime awareness) and see a forum that makes cooperation routine and reduces uncertainty. To decide, I would ask whether cooperation grows only when tensions with China rise, which favors realism, or keeps widening whatever the tension, which favors the liberal reading.", points:["Gives a realist reading: balancing against China’s growing power", "Gives a liberal reading: a forum that makes cooperation routine and reduces uncertainty", "Uses facts from the lesson, such as the Quad’s agenda or that it is not an alliance", "Attributes contested views (“China’s government says…”, “members say…”)", "Says what evidence would separate the two readings"]}
@@ -1573,7 +1573,7 @@ ICA.addUnit({
      {t:"Peacekeepers increase civilian deaths", why:"They found the opposite."},
      {t:"Only police matter, not troops", why:"They found that both troops and police were associated with fewer civilian deaths. Observers weren’t."},
      {t:"Peacekeeping has no measurable effect", why:"They found clear associations."}]},
-   {id:"e4u12-q22", lesson:"e4u12-l3", level:2, q:"Paris recommended “Institutionalization Before Liberalization.” What policy follows?", options:[
+   {id:"e4u12-q22", lesson:"e4u12-l3", level:2, q:"Roland Paris recommended “Institutionalization Before Liberalization” for countries after a war. What policy follows?", options:[
      {t:"Build institutions first, and liberalize later", ok:true, why:"Paris wanted effective institutions before rapid elections and market reforms. In a fragile state, rushed liberalization could start the conflict again."},
      {t:"Never hold elections after war", why:"Paris wanted to delay and prepare elections, not to give them up."},
      {t:"Hold elections and open markets as soon as fighting stops", why:"Paris advised the opposite."},

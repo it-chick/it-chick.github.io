@@ -3790,19 +3790,19 @@ ICA.addUnit({
      "id": "m1u5-l3-x5",
      "after": 4,
      "type": "order",
-     "q": "The wheel goes C, G, Am, F, and around again. Start on **Am**, and put one full turn in order.",
+     "q": "A song repeats the chords C, G, Am, F again and again. Start on **Am**, and put one full round in order.",
      "items": [
       {
        "t": "Am",
-       "why": "You start the wheel on this chord."
+       "why": "You start the round on this chord."
       },
       {
        "t": "F",
-       "why": "In the wheel, F comes after Am."
+       "why": "In this loop, F comes after Am."
       },
       {
        "t": "C",
-       "why": "After F, the wheel starts again from C."
+       "why": "After F, the loop starts again from C."
       },
       {
        "t": "G",
@@ -5805,7 +5805,7 @@ ICA.addUnit({
      "id": "m1u5-l4-x6",
      "after": 4,
      "type": "spot",
-     "q": "Imagine that someone explains guitar pictures to you. Tap the parts that are **wrong**.",
+     "q": "Imagine that someone explains guitar chord pictures to you. Tap the parts that are **wrong**.",
      "ask": "wrong",
      "parts": [
       {
@@ -8004,7 +8004,7 @@ ICA.addUnit({
      "id": "m1u5-l5-x3",
      "after": 2,
      "type": "order",
-     "q": "Put the three rows of the basic 12-bar blues in C in order.",
+     "q": "The basic 12-bar blues has three rows of four bars each. Put the rows for a blues in C in order.",
      "items": [
       {
        "t": "C – C – C – C",
@@ -10951,7 +10951,7 @@ ICA.addUnit({
    "id": "m1u5-q27",
    "lesson": "m1u5-l5",
    "level": 2,
-   "q": "Four parts, one after another. Which plan do you hear?",
+   "q": "Four parts play, one after another. Which pattern do you hear?",
    "hear": [
     {
      "t": "Hear the four parts",

@@ -135,7 +135,7 @@ window.DLAB = [
    {code:"SELECT crop, SUM(kg) FROM harvests GROUP BY crop HAVING SUM(kg) >= 10;", expect:"second"},{code:"SELECT crop, SUM(kg) FROM harvests WHERE crop IN ('tomatoes', 'squash') GROUP BY crop;", expect:"second"},{code:"SELECT crop, SUM(kg) FROM harvests GROUP BY crop HAVING SUM(kg) > 9;", expect:"second"},
    {code:"SELECT crop, SUM(kg) FROM harvests HAVING SUM(kg) > 10 GROUP BY crop;", expect:"HAVING goes after GROUP BY"},{code:"SELECT crop FROM harvests GROUP BY crop HAVING SUM(kg) > 10;", expect:"column"}],
  hints:["WHERE filters rows before grouping; HAVING filters groups after.", "… GROUP BY crop HAVING SUM(kg) > 10"],
- explain:"`WHERE` runs before grouping, so it can’t see totals. `HAVING` runs after `GROUP BY`, so it can filter on `SUM`, `COUNT` and friends. SQLite also lets HAVING use a name given in SELECT (`HAVING total > 10`), but many other databases don’t, so repeating `SUM(kg)` is the safer habit."},
+ explain:"`WHERE` runs before grouping, so it can’t see totals. `HAVING` runs after `GROUP BY`, so it can filter on `SUM`, `COUNT` and similar functions. SQLite also lets HAVING use a name given in SELECT (`HAVING total > 10`), but many other databases don’t, so repeating `SUM(kg)` is the safer habit."},
 {id:"dl-sql-join", group:"sql", kind:"sql", title:"JOIN: who grew what", lesson:"t3u9-l4",
  task:"Show each harvest with the **member’s name**, the **crop** and the **kg**. (Member names are in `members`; harvests store `member_id`.)", setup:G1, setup2:G2, tables:TABLES,
  start:"", solution:"SELECT members.name, harvests.crop, harvests.kg FROM harvests JOIN members ON harvests.member_id = members.id;",

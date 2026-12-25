@@ -306,7 +306,7 @@ ICA.addUnit({
      "id": "h1u5-l1-x1",
      "after": 1,
      "type": "order",
-     "q": "Put the story of a dough in order.",
+     "q": "How does gluten form in bread dough? Put the stages in order.",
      "items": [
       {
        "t": "Two proteins lie apart in dry flour",
@@ -455,7 +455,7 @@ ICA.addUnit({
      "id": "h1u5-l1-x6",
      "after": 5,
      "type": "match",
-     "q": "Match each bread with the fact that explains it.",
+     "q": "Match each food with the fact that explains it.",
      "pairs": [
       [
        "Corn tortilla",
@@ -1047,7 +1047,7 @@ ICA.addUnit({
        "why": "About 85% of the gas forms in the oven, and the bubbles grow."
       },
       {
-       "t": "Between 60 and 75 °C the walls set",
+       "t": "Between 60 and 75 °C the walls of the bubbles set",
        "why": "The starch and the egg turn firm, so the walls can’t stretch anymore."
       },
       {
@@ -1539,7 +1539,7 @@ ICA.addUnit({
      "id": "h1u5-l3-x5",
      "after": 4,
      "type": "order",
-     "q": "Put the steps of the sponge in order.",
+     "q": "You’re making a sponge cake. Put the steps in order.",
      "items": [
       {
        "t": "Beat butter and sugar until pale",
@@ -2185,7 +2185,7 @@ ICA.addUnit({
      "id": "h1u5-l4-x5",
      "after": 5,
      "type": "order",
-     "q": "Put the everyday bread in order.",
+     "q": "You’re making a simple everyday bread. Put the steps in order.",
      "items": [
       {
        "t": "Mix flour, salt, yeast and water",
@@ -2694,7 +2694,7 @@ ICA.addUnit({
      "id": "h1u5-l5-x4",
      "after": 1,
      "type": "number",
-     "q": "A cake has **180 g** of flour. A teaspoon of baking powder weighs about 4 g. The baker used 4 **tablespoons**. About how many grams was that? (1 tablespoon = 3 teaspoons)",
+     "q": "A cake has **180 g** of flour. A teaspoon of baking powder weighs about 4 g. The baker used 4 **tablespoons** of it. About how many grams was that? (1 tablespoon = 3 teaspoons)",
      "answer": 48,
      "tol": 0.5,
      "unit": "g",
@@ -2719,7 +2719,7 @@ ICA.addUnit({
      "id": "h1u5-l5-x5",
      "after": 1,
      "type": "spot",
-     "q": "Here’s how a cake went. Tap the parts that probably helped it to **sink**.",
+     "q": "Here’s how someone baked a cake. Tap the parts that probably helped it to **sink**.",
      "ask": "helped it to sink",
      "parts": [
       {
@@ -2763,7 +2763,7 @@ ICA.addUnit({
      "id": "h1u5-l5-x6",
      "after": 5,
      "type": "order",
-     "q": "Your bread was dense, and you don’t know why. Put the detective’s steps in a sensible order.",
+     "q": "Your bread was dense, and you don’t know why. Work like a detective, and put the steps in a sensible order.",
      "items": [
       {
        "t": "Cut the loaf, and look at the crumb",
@@ -3219,16 +3219,16 @@ ICA.addUnit({
      "id": "h1u5-l6-x4",
      "after": 3,
      "type": "mcq",
-     "q": "In case 2, why wasn’t warm butter the first suspect?",
+     "q": "Someone doubled a cookie recipe, but not the flour. The butter was soft but cool. The cookies ran together. Why isn’t warm butter the first suspect?",
      "options": [
       {
        "t": "Because butter never makes cookies spread",
        "why": "Butter does make cookies spread when it melts too early."
       },
       {
-       "t": "Because the notes say that it was cool, and the flour was clearly wrong",
+       "t": "Because the butter was cool, and the flour was clearly wrong",
        "ok": true,
-       "why": "Check the story and the numbers before you guess. The notes say the butter was cool, but the amount of flour was clearly wrong."
+       "why": "Check the story and the numbers before you guess. The butter was cool, but the amount of flour was clearly wrong."
       },
       {
        "t": "Because cookies with soda can’t spread",
@@ -3244,7 +3244,7 @@ ICA.addUnit({
      "id": "h1u5-l6-x5",
      "after": 5,
      "type": "match",
-     "q": "Match each note with the best next step.",
+     "q": "Match each baker’s note with the best next step.",
      "pairs": [
       [
        "“Crumb tight, 52% water”",
@@ -3253,8 +3253,8 @@ ICA.addUnit({
       ],
       [
        "“Crater, 11% baking powder”",
-       "Use about 5% of the flour",
-       "11% is about twice as much baking powder as the cake needs, so there was too much gas."
+       "Use only about half as much",
+       "A cake needs baking powder of about 5% of the flour’s weight. 11% is about twice as much, so there was too much gas."
       ],
       [
        "“Small loaf, 66% water, one hour at 16 °C”",
@@ -3272,7 +3272,7 @@ ICA.addUnit({
      "id": "h1u5-l6-x6",
      "after": 1,
      "type": "sort",
-     "q": "Where would you find the cause: in the **numbers** (amounts) or in the **story** (time, heat, method)?",
+     "q": "A bake went wrong. Is each cause in the **numbers** (amounts) or in the **story** (time, heat, method)?",
      "buckets": [
       "Numbers",
       "Story"
@@ -3486,7 +3486,7 @@ ICA.addUnit({
    "id": "h1u5-q05",
    "lesson": "h1u5-l1",
    "level": 3,
-   "q": "Two bakers use the same flour and water. One kneads for 8 minutes. The other mixes for 1 minute and waits for an hour. Both get a good window. What explains it?",
+   "q": "Two bakers use the same flour and water. One kneads for 8 minutes. The other mixes for 1 minute and waits for an hour. Both doughs pass the windowpane test. What explains it?",
    "options": [
     {
      "t": "The second baker’s flour had more protein",
@@ -3661,7 +3661,7 @@ ICA.addUnit({
    "id": "h1u5-q12",
    "lesson": "h1u5-l2",
    "level": 3,
-   "q": "A bakery plans a dough at 6 p.m. and wants to bake at 7 a.m. It uses ordinary yeast. Which plan is best?",
+   "q": "A bakery makes a dough at 6 p.m. and wants to bake it at 7 a.m. It uses ordinary yeast. Which plan is best?",
    "options": [
     {
      "t": "Leave the dough next to the warm oven all night",

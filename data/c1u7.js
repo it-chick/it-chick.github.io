@@ -490,7 +490,7 @@ ICA.addUnit({
      "id": "c1u7-l1-x1",
      "after": 2,
      "type": "mcq",
-     "q": "The retired engineer wants to test a lesson about checking a bicycle before a ride. Which three people would show the most?",
+     "q": "A retired engineer wants to test a lesson about checking a bicycle before a ride. Which three testers would show the most?",
      "options": [
       {
        "t": "Three old colleagues from the workshop, because they know bicycles",
@@ -515,7 +515,7 @@ ICA.addUnit({
      "id": "c1u7-l1-x2",
      "after": 3,
      "type": "order",
-     "q": "Put one round of a tryout in order.",
+     "q": "You test your new lesson with one person. Put the steps of this tryout in order.",
      "items": [
       {
        "t": "Ask the person one question about the topic, without any help",
@@ -568,7 +568,7 @@ ICA.addUnit({
      "id": "c1u7-l1-x4",
      "after": 5,
      "type": "sort",
-     "q": "Three tryouts gave you these notes. What goes to the top of the repair list, and what can wait?",
+     "q": "You tested your new lesson with a few people and took these notes. What goes to the top of the repair list, and what can wait?",
      "buckets": [
       "Repair now",
       "Can wait"
@@ -610,7 +610,7 @@ ICA.addUnit({
      "id": "c1u7-l1-x5",
      "after": 3,
      "type": "spot",
-     "q": "Read what a teacher says at the beginning of a tryout. Tap the parts that would **spoil the test**.",
+     "q": "A teacher asks someone to try a new lesson, to test it. Read what the teacher says at the start. Tap the parts that would **spoil the test**.",
      "ask": "would spoil the test",
      "parts": [
       {
@@ -654,7 +654,7 @@ ICA.addUnit({
      "id": "c1u7-l1-x6",
      "after": 4,
      "type": "match",
-     "q": "Match what happened in a tryout with the most likely repair.",
+     "q": "Someone tried your new lesson. Match what happened with the most likely repair.",
      "pairs": [
       [
        "The person scrolls back to look for a word",
@@ -969,7 +969,7 @@ ICA.addUnit({
      "id": "c1u7-l2-x2",
      "after": 3,
      "type": "number",
-     "q": "In the engineer’s lesson, 40 people tried the first exercise and 24 reached the end. What percentage of those 40 were lost on the way?",
+     "q": "80 people opened a lesson page, 40 tried its first exercise, and 24 reached the end of the page. What percentage of those 40 were lost on the way?",
      "answer": 40,
      "tol": 0.5,
      "unit": "%",
@@ -1026,7 +1026,7 @@ ICA.addUnit({
      "id": "c1u7-l2-x4",
      "after": 5,
      "type": "spot",
-     "q": "A trainer drafts five questions for the end of a course. Tap those that will probably lead to **a repair**.",
+     "q": "A trainer drafts five questions for the end of a course. Tap those whose answers will probably lead to **a repair**.",
      "ask": "leads to a repair",
      "parts": [
       {
@@ -1089,7 +1089,7 @@ ICA.addUnit({
      "id": "c1u7-l2-x6",
      "after": 6,
      "type": "match",
-     "q": "Match what you see with the best next move.",
+     "q": "People are taking your online course. Match what you notice with the best next step.",
      "pairs": [
       [
        "Many stop at the same exercise",
@@ -1408,7 +1408,7 @@ ICA.addUnit({
      "id": "c1u7-l3-x2",
      "after": 2,
      "type": "number",
-     "q": "A volunteer needed 7 hours to make one complete lesson. The course will have 5 lessons. Care takes 3 hours a month. How many hours is that in the first year, if care runs for all 12 months?",
+     "q": "A volunteer needed 7 hours to make one lesson. The course will have 5 lessons, and care (looking after it) takes 3 hours a month. How many hours is that in the first year, if care runs for all 12 months?",
      "answer": 71,
      "tol": 0.4,
      "unit": "hours",
@@ -1440,7 +1440,7 @@ ICA.addUnit({
      "id": "c1u7-l3-x3",
      "after": 3,
      "type": "mcq",
-     "q": "The engineer finds a tool that is free for the first year. Which question matters most before the engineer builds lessons in it?",
+     "q": "An engineer finds a tool for making lessons that is free for the first year. Which question matters most before building lessons in it?",
      "options": [
       {
        "t": "Does it have many colors and effects to choose from?",
@@ -1465,7 +1465,7 @@ ICA.addUnit({
      "id": "c1u7-l3-x4",
      "after": 5,
      "type": "spot",
-     "q": "Read a part of a handover note. Tap the parts that need **repair**.",
+     "q": "The owner of a bicycle course writes a note for the person who will take it over. Read this part of it. Tap the parts that need **repair**.",
      "ask": "needs repair",
      "parts": [
       {
@@ -1509,7 +1509,7 @@ ICA.addUnit({
      "id": "c1u7-l3-x5",
      "after": 4,
      "type": "mcq",
-     "q": "Why did much of the Connexions material survive when its website closed?",
+     "q": "Connexions was a university website where teachers shared small lessons. When it closed, why did much of the material survive?",
      "options": [
       {
        "t": "The university promised to keep every website open forever",
@@ -1562,7 +1562,7 @@ ICA.addUnit({
      "id": "c1u7-l3-x7",
      "after": 6,
      "type": "mcq",
-     "q": "The nurse’s training folder is used by three wards. Only the nurse can open it for editing. What’s the smallest useful step this week?",
+     "q": "A nurse’s training folder is used by three wards. Only the nurse can open it for editing. What’s the smallest useful step this week?",
      "options": [
       {
        "t": "Move everything to a bigger and more modern learning platform",
@@ -1888,7 +1888,7 @@ ICA.addUnit({
      "id": "c1u7-l4-x3",
      "after": 2,
      "type": "mcq",
-     "q": "In the study from Zambia, what did the price do?",
+     "q": "In a study in Zambia, a team sold a water treatment product from door to door at different prices. What did a higher price do?",
      "options": [
       {
        "t": "It made people use the product more, because they had paid for it",
@@ -1982,7 +1982,7 @@ ICA.addUnit({
      "id": "c1u7-l4-x6",
      "after": 5,
      "type": "sort",
-     "q": "Whom should the baker ask first?",
+     "q": "A baker teaches bread classes in a rented kitchen, and people pay online or into a jar. Whom should the baker ask each question first?",
      "buckets": [
       "Tax office",
       "Owner of the room",
@@ -2289,7 +2289,7 @@ ICA.addUnit({
      "id": "c1u7-l5-x1",
      "after": 1,
      "type": "mcq",
-     "q": "Which house rule is easiest to follow?",
+     "q": "A learning group writes its house rules. Which rule is easiest to follow?",
      "options": [
       {
        "t": "“Be nice, and don’t post anything inappropriate.”",
@@ -2314,7 +2314,7 @@ ICA.addUnit({
      "id": "c1u7-l5-x2",
      "after": 1,
      "type": "mcq",
-     "q": "What did the experiment with the science group test?",
+     "q": "In a large online science group, some discussions, chosen by chance, got a message at the top with the group’s usual rules. What did this experiment test?",
      "options": [
       {
        "t": "Whether strict rules are better than friendly ones",
@@ -2453,7 +2453,7 @@ ICA.addUnit({
      "id": "c1u7-l5-x6",
      "after": 2,
      "type": "order",
-     "q": "A new person joins the group on Monday. Put the week in a sensible order.",
+     "q": "A new person joins your online learning group on Monday. Put their first week in a sensible order.",
      "items": [
       {
        "t": "A greeting that says where to begin",
@@ -2766,7 +2766,7 @@ ICA.addUnit({
      "id": "c1u7-l6-x1",
      "after": 1,
      "type": "mcq",
-     "q": "The language volunteer can publish three lessons this month. Which set fits the idea of “useful on its own”?",
+     "q": "A volunteer language teacher can publish three lessons this month. In which set is every lesson useful on its own?",
      "options": [
       {
        "t": "Introduction, history of the language, how this course works",
@@ -2824,7 +2824,7 @@ ICA.addUnit({
      "id": "c1u7-l6-x3",
      "after": 5,
      "type": "sort",
-     "q": "The engineer runs the last check. Is this a reason to wait, or can it be improved after the launch?",
+     "q": "An engineer does a last check of a bicycle course before it goes online. Is each point a reason to wait, or can it be improved after the launch?",
      "buckets": [
       "Wait and repair",
       "Publish, improve later"
@@ -3036,7 +3036,7 @@ ICA.addUnit({
    "id": "c1u7-q01",
    "lesson": "c1u7-l1",
    "level": 1,
-   "q": "What is a *tryout* in this unit?",
+   "q": "When you’re making a lesson, what is a *tryout*?",
    "options": [
     {
      "t": "A test that learners must pass before they may join a course",
@@ -3086,7 +3086,7 @@ ICA.addUnit({
    "id": "c1u7-q03",
    "lesson": "c1u7-l1",
    "level": 2,
-   "q": "The language volunteer can test a lesson with one more person. So far, a teacher and a beginner with good internet have tried it. Who would add the most?",
+   "q": "A volunteer language teacher can test a lesson with one more person. So far, a teacher and a beginner with good internet have tried it. Who would add the most?",
    "options": [
     {
      "t": "A second teacher, who can check the first teacher’s remarks",
@@ -3261,7 +3261,7 @@ ICA.addUnit({
    "id": "c1u7-q10",
    "lesson": "c1u7-l2",
    "level": 2,
-   "q": "The nurse wants to know whether new staff learned to write the shift report. Which evidence is strongest?",
+   "q": "A nurse wants to know whether new staff learned to write the shift report. Which evidence is strongest?",
    "options": [
     {
      "t": "Their reports from a normal shift, two weeks later",
@@ -3293,9 +3293,9 @@ ICA.addUnit({
      "why": "You’d only be guessing that they’re lazy, and required tests may push them away."
     },
     {
-     "t": "They may have come to watch and not to be tested; ask a few of them",
+     "t": "They may have come to watch, not to be tested. Ask a few of them",
      "ok": true,
-     "why": "This looks like the “auditing” pattern, but only the learners can tell you."
+     "why": "Some learners only watch, which researchers call “auditing.” Only your learners can tell you if that’s what this is."
     },
     {
      "t": "The course has failed, since a course without tests teaches nobody anything",
@@ -3386,20 +3386,20 @@ ICA.addUnit({
    "id": "c1u7-q15",
    "lesson": "c1u7-l3",
    "level": 2,
-   "q": "Someone needs 10 hours for one lesson and has 2 free hours a week, all year. They plan 12 lessons and 5 hours of care a month. What’s the best advice?",
+   "q": "Someone needs 10 hours to make one lesson and has 2 free hours a week, all year. They plan 12 lessons, plus 5 hours a month to look after the course. What’s the best advice?",
    "options": [
     {
      "t": "Go ahead, because 2 hours a week is about 104 hours, which is plenty",
-     "why": "The lessons alone need 120 hours, and the care adds another 60."
+     "why": "The lessons alone need 120 hours, and looking after the course adds another 60."
     },
     {
-     "t": "Skip the care, since it takes 60 hours and nobody sees it",
+     "t": "Skip looking after it, since that takes 60 hours and nobody sees it",
      "why": "If nobody looks after the course, links break and nobody answers questions."
     },
     {
      "t": "Start with fewer lessons, for example four",
      "ok": true,
-     "why": "Four lessons take 40 hours and the care takes 60, so everything fits into about 104 hours."
+     "why": "Four lessons take 40 hours and looking after the course takes 60, so everything fits into about 104 hours."
     },
     {
      "t": "Work faster, because a good lesson never takes more than an hour",
@@ -3461,7 +3461,7 @@ ICA.addUnit({
    "id": "c1u7-q18",
    "lesson": "c1u7-l3",
    "level": 3,
-   "q": "What do the software study and the bread class have in common?",
+   "q": "A study asked what happens to software projects when their main developers leave. What do such projects and a weekly bread class run by one baker have in common?",
    "options": [
     {
      "t": "Both show that projects by volunteers nearly always fail",
@@ -3511,7 +3511,7 @@ ICA.addUnit({
    "id": "c1u7-q20",
    "lesson": "c1u7-l4",
    "level": 1,
-   "q": "What does “Somebody always pays” mean in this lesson?",
+   "q": "When we talk about the cost of courses, what does “Somebody always pays” mean?",
    "options": [
     {
      "t": "Every course has to charge its learners at least a small amount",
@@ -3519,7 +3519,7 @@ ICA.addUnit({
     },
     {
      "t": "People who don’t pay will feel bad about it later",
-     "why": "The lesson says the opposite: make it easy for people not to pay."
+     "why": "Nobody has to feel bad. A good teacher makes it easy for people not to pay."
     },
     {
      "t": "Costs and hours come from someone, even if learners pay nothing",
@@ -3636,7 +3636,7 @@ ICA.addUnit({
    "id": "c1u7-q25",
    "lesson": "c1u7-l5",
    "level": 1,
-   "q": "In the survey from 2004, what was the most common reason for reading and never posting?",
+   "q": "In a 2004 survey of people who read online groups but never posted, what was the most common reason?",
    "options": [
     {
      "t": "People were afraid that others would laugh at them",
@@ -3686,7 +3686,7 @@ ICA.addUnit({
    "id": "c1u7-q27",
    "lesson": "c1u7-l5",
    "level": 2,
-   "q": "The baker’s group asks “Which flour should I buy?” every week. What saves time and still helps?",
+   "q": "A baker’s online group gets the question “Which flour should I buy?” every week. What saves time and still helps?",
    "options": [
     {
      "t": "Stop answering, until people learn to search for old messages",
@@ -3711,7 +3711,7 @@ ICA.addUnit({
    "id": "c1u7-q28",
    "lesson": "c1u7-l5",
    "level": 2,
-   "q": "A volunteer wants help with the group. Which request will probably get the clearest answer?",
+   "q": "A volunteer who runs an online group wants help with it. Which request will probably get the clearest answer?",
    "options": [
     {
      "t": "“Can somebody do more around here, please?”",
@@ -3736,7 +3736,7 @@ ICA.addUnit({
    "id": "c1u7-q29",
    "lesson": "c1u7-l5",
    "level": 3,
-   "q": "After the rules are posted at the top, a group of 40 people doesn’t write more than before. What’s the fairest conclusion?",
+   "q": "In a 2019 study, a huge online group showed its rules at the top of discussions, and more newcomers wrote. A group of 40 does the same, but people don’t write more. What’s the fairest conclusion?",
    "options": [
     {
      "t": "The study from 2019 must have been wrong",
@@ -3761,7 +3761,7 @@ ICA.addUnit({
    "id": "c1u7-q30",
    "lesson": "c1u7-l5",
    "level": 3,
-   "q": "A 15-year-old joins an adult bicycle group and writes to the engineer privately with a question about brakes. What’s the best response?",
+   "q": "A 15-year-old joins an adult bicycle group and writes privately to a retired engineer there with a question about brakes. What’s the best response?",
    "options": [
     {
      "t": "Ignore the message, because contact with children is forbidden",
@@ -3836,7 +3836,7 @@ ICA.addUnit({
    "id": "c1u7-q33",
    "lesson": "c1u7-l6",
    "level": 2,
-   "q": "People in a village share phones, and data is expensive. Which door fits three lessons best?",
+   "q": "People in a village share phones, and data is expensive. What’s the best way to bring them three lessons?",
    "options": [
     {
      "t": "One long video for each lesson, in the highest quality",
@@ -3886,7 +3886,7 @@ ICA.addUnit({
    "id": "c1u7-q35",
    "lesson": "c1u7-l6",
    "level": 3,
-   "q": "A teacher has spent eight months on Lesson 1. “It isn’t good enough to show.” It’s correct and safe, and two beginners have managed it. What’s the best advice?",
+   "q": "A teacher has spent eight months on Lesson 1 and says, “It isn’t good enough to show.” It’s correct and safe, and two beginners have managed it. What’s the best advice?",
    "options": [
     {
      "t": "Keep polishing, since a first impression can never be repaired",

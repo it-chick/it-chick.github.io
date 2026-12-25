@@ -268,7 +268,7 @@ ICA.addUnit({
       {t:"Support for people who can’t work because of illness", b:2, why:"Support during an illness is a form of social security, so it’s a social right."},
       {t:"The right to a fair trial", b:0, why:"A fair trial protects a person against the state’s power to punish, so it’s a civil right."}
     ]},
-    {id:"e2u20-l2-x2", after:2, type:"mcq", q:"In the textbook sense, which situation is about **civil rights** rather than civil liberties?", options:[
+    {id:"e2u20-l2-x2", after:2, type:"mcq", q:"Political scientists often separate **civil rights** from civil liberties. Which situation is about **civil rights**?", options:[
       {t:"A landlord refuses to rent an apartment to Kwame because of his ethnicity.", ok:true, why:"Kwame is treated unequally because of who he is. Civil rights laws ask the state to prevent this kind of discrimination."},
       {t:"The government bans a newspaper for criticizing the minister.", why:"Here the state itself interferes with free speech, and freedom from that kind of interference is a civil liberty."},
       {t:"Police search Mei’s house without a warrant.", why:"Mei’s private life should be protected from the state. That protection is a civil liberty."},
@@ -402,7 +402,7 @@ ICA.addUnit({
     {id:"e2u20-l3-x3", after:3, type:"sort", q:"Is each bill of rights **entrenched** in a constitution or **statutory** (an ordinary law)?", buckets:["Entrenched","Statutory"], items:[
       {t:"Germany’s Basic Law, Articles 1–19", b:0, why:"These articles are part of the constitution, and Article 79(3) even forbids changing the principle of dignity."},
       {t:"New Zealand’s Bill of Rights Act 1990", b:1, why:"The Bill of Rights Act is an act of parliament, so parliament can change it by the normal procedure."},
-      {t:"The United Kingdom’s Human Rights Act 1998", b:1, why:"The Human Rights Act is an ordinary act of parliament. It brings the Convention rights into UK law."},
+      {t:"The United Kingdom’s Human Rights Act 1998", b:1, why:"The Human Rights Act is an ordinary act of parliament. It brings the rights of the European Convention on Human Rights into UK law."},
       {t:"Chapter 2 of South Africa’s constitution", b:0, why:"Chapter 2 is part of the constitution, and changing it takes a special majority."},
       {t:"Kenya’s Bill of Rights in its 2010 constitution", b:0, why:"Kenya’s Bill of Rights is Chapter Four of the constitution itself."}
     ]},
@@ -646,7 +646,7 @@ ICA.addUnit({
       {t:"A court reviews a minister’s decision to close a hospital without consultation.", b:0, why:"The court looks at one decision by a minister and at the procedure the minister followed."},
       {t:"A top court checks whether a law on surveillance breaks the right to privacy.", b:1, why:"The surveillance law is a statute, and the court tests it against a constitutional right."}
     ]},
-    {id:"e2u20-l5-x2", after:1, type:"mcq", q:"In a country with the **centralized** model, an ordinary judge thinks a law is unconstitutional. What does the judge usually do?", options:[
+    {id:"e2u20-l5-x2", after:1, type:"mcq", q:"In a country with the **centralized** model of judicial review, an ordinary judge thinks a law is unconstitutional. What does the judge usually do?", options:[
       {t:"Refers the question to the constitutional court", ok:true, why:"In the centralized model, only the constitutional court can set a law aside. Ordinary courts send their doubts to it."},
       {t:"Refuses to apply the law and decides the case alone", why:"In the decentralized (US) model, a judge could do this. The question asks about the centralized model."},
       {t:"Asks the government whether the law is valid", why:"The government doesn’t decide whether laws are constitutional. If it did, that would break the separation of powers."},
@@ -1130,13 +1130,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u20-l9-x1", after:1, type:"mcq", q:"Under Article 19 of the ICCPR, which part of the right has **no** exceptions?", options:[
+    {id:"e2u20-l9-x1", after:1, type:"mcq", q:"Article 19 of the ICCPR is about free speech. Which part of this right has **no** exceptions?", options:[
       {t:"The right to hold opinions without interference", ok:true, why:"Article 19(1) protects holding opinions with no exceptions. Only the expression of opinions can be limited."},
       {t:"The right to publish any information", why:"Publishing is a form of expression, and the law can limit expression for the listed aims."},
       {t:"The right to say anything online", why:"What you say online has the same protection as what you say offline, and it can be limited in the same ways."},
       {t:"The right to protest", why:"Protest falls under the right of assembly, which is a separate right in Article 21. It can be limited too."}
     ]},
-    {id:"e2u20-l9-x2", after:1, type:"sort", q:"Under Article 19(3), could a state lawfully aim to protect each of these, if the limit is set by law and necessary?", buckets:["A listed aim","Not a listed aim"], items:[
+    {id:"e2u20-l9-x2", after:1, type:"sort", q:"Article 19(3) of the ICCPR allows legal, necessary limits on free expression only for certain aims. Is each of these one of those aims?", buckets:["A listed aim","Not a listed aim"], items:[
       {t:"Other people’s reputations", b:0, why:"Article 19(3) lists “the rights or reputations of others”."},
       {t:"Public health", b:0, why:"Article 19(3) names public health as an aim."},
       {t:"The governing party’s popularity", b:1, why:"Article 19(3) doesn’t list protecting a party from criticism. Criticizing the government is central to free expression."},
@@ -1144,7 +1144,7 @@ ICA.addUnit({
       {t:"A minister’s feelings", b:1, why:"Officials must accept more criticism than other people, and hurt feelings aren’t a listed aim."},
       {t:"Public order", b:0, why:"Public order is one of the aims in Article 19(3)."}
     ]},
-    {id:"e2u20-l9-x3", after:3, type:"number", q:"Pew found blasphemy laws in 79 of 198 countries and territories in 2019. What percentage is that? Round to the nearest whole number.", answer:40, tol:0.5, unit:"%", why:"79 ÷ 198 = 0.399, which rounds to **40%**. That’s about 4 in 10.", wrongs:[
+    {id:"e2u20-l9-x3", after:3, type:"number", q:"The Pew Research Center found blasphemy laws in 79 of 198 countries and territories in 2019. What percentage is that? Round to the nearest whole number.", answer:40, tol:0.5, unit:"%", why:"79 ÷ 198 = 0.399, which rounds to **40%**. That’s about 4 in 10.", wrongs:[
       {v:79, tol:0.5, why:"79 is the number of countries and territories with these laws. To get the percentage, divide it by 198."},
       {v:60, tol:0.5, why:"60% of the countries and territories **don’t** have blasphemy laws (100 − 40). The question asks about those that do."},
       {v:2.5, tol:0.5, why:"You divided 198 by 79. Divide the part (79) by the whole (198)."}
@@ -1155,10 +1155,10 @@ ICA.addUnit({
       ["India","“Reasonable restrictions” for listed interests such as public order and defamation","India’s “reasonable restrictions” are in Article 19(2) of the constitution."],
       ["Kenya","The constitution says expression does not extend to hate speech or incitement to violence","Kenya’s rule is in Article 33(2) of its 2010 constitution."]
     ]},
-    {id:"e2u20-l9-x5", after:4, type:"mcq", q:"A famous singer with millions of followers posts a joke that many people find offensive about a religion. There is no call to action, and no unrest follows. Using the Rabat factors, what is the best judgment?", options:[
+    {id:"e2u20-l9-x5", after:4, type:"mcq", q:"A famous singer with millions of followers posts a joke that many people find offensive about a religion. There is no call to action, and no unrest follows. Using the UN’s Rabat factors for judging hate speech, what is the best judgment?", options:[
       {t:"It is unlikely to reach the level of incitement: there is no intent to stir up violence and no likely harm", ok:true, why:"The singer is influential and reaches many people, but there’s no intent to cause harm, and harm isn’t likely. A post can offend people without being incitement."},
       {t:"It is incitement, because the speaker is famous", why:"The speaker’s influence is only one of six factors. Without intent or likely harm, the joke doesn’t reach the threshold."},
-      {t:"It is incitement, because many people were offended", why:"The test doesn’t ask whether people were offended. Article 20 is about incitement to discrimination, hostility or violence."},
+      {t:"It is incitement, because many people were offended", why:"The test doesn’t ask whether people were offended. Article 20 of the ICCPR is about incitement to discrimination, hostility or violence."},
       {t:"The Rabat factors don’t apply to jokes", why:"The factors apply to any kind of expression, including jokes. In this case, they point away from incitement."}
     ]},
     {id:"e2u20-l9-x6", after:4, type:"explain", q:"Two democracies treat hate speech very differently. Describe the two approaches and the main reason each side gives, without saying which is better.", size:"3–5 sentences", model:"The United States protects most hateful speech and punishes only incitement to imminent lawless action, true threats and similar cases. Supporters say that giving the government power to decide which ideas are hateful is risky, and that bad ideas are best answered by more speech. Germany makes incitement to hatred against groups and Holocaust denial crimes. Supporters link this to its history and to protecting human dignity. Each approach has critics: one is said to leave groups unprotected, the other to risk limiting debate.", points:["Describes a broad-protection approach (such as the US)", "Describes a stricter approach (such as Germany)", "Gives the main reason supporters of each give", "Doesn’t rank them"]}
@@ -1398,12 +1398,12 @@ ICA.addUnit({
       {t:"The constitutional court, first of all", why:"A constitutional court answers questions about the constitution. Fatima’s problem is poor service from an office."},
       {t:"An anti-corruption agency", why:"Fatima is complaining about carelessness, and she doesn’t suspect corruption."}
     ]},
-    {id:"e2u20-l11-x4", after:3, type:"number", q:"A country appears in five CPI-style sources, with scores of 52, 47, 55, 50 and 46. What is the simple average?", answer:50, tol:0, unit:"points", why:"52 + 47 + 55 + 50 + 46 = 250. Then divide by the five sources: 250 ÷ 5 = **50**.", wrongs:[
+    {id:"e2u20-l11-x4", after:3, type:"number", q:"Five sources, like those behind the Corruption Perceptions Index (CPI), give a country scores of 52, 47, 55, 50 and 46. What is the simple average?", answer:50, tol:0, unit:"points", why:"52 + 47 + 55 + 50 + 46 = 250. Then divide by the five sources: 250 ÷ 5 = **50**.", wrongs:[
       {v:250, tol:0, why:"250 is the total of all the scores. Divide it by the number of sources (5)."},
       {v:62.5, tol:0, why:"You divided by 4, but there are five sources."},
       {v:9, tol:0, why:"9 is the range (55 − 46). The question asks for the average."}
     ], hint2:"Add all the scores, then divide by how many there are."},
-    {id:"e2u20-l11-x5", after:3, type:"spot", q:"A news article reports on the CPI. Tap the claims that misread the index.", ask:"misreads the index", parts:[
+    {id:"e2u20-l11-x5", after:3, type:"spot", q:"A news article reports on the Corruption Perceptions Index (CPI). Tap the claims that misread the index.", ask:"misreads the index", parts:[
       {t:"The index scores countries from 0 (highly corrupt) to 100 (very clean).", flag:false, why:"The CPI does use this scale, so the sentence is fine."},
       " ",
       {t:"Our country’s score rose by one point, which proves bribery has fallen.", flag:true, why:"A change of one point may be within the margin of error. The CPI also measures perceptions, so it can’t count the bribes that people paid."},
@@ -1986,10 +1986,10 @@ ICA.addUnit({
      {t:"The duty to protect", why:"The duty to protect is about stopping others, such as companies. Here, the state itself took the land."},
      {t:"The duty to fulfill", why:"The duty to fulfill is about people who can’t provide for themselves. The first problem here is that the state took something away."},
      {t:"No duty, because food is not a human right", why:"The right to food is in the ICESCR. States that join it accept duties to respect, protect and fulfill the right."}]},
-   {id:"e2u20-q11", lesson:"e2u20-l2", level:3, q:"Priya argues: “Our constitution should protect only negative rights, because positive rights cost money.” What is the strongest objection based on this lesson?", options:[
+   {id:"e2u20-q11", lesson:"e2u20-l2", level:3, q:"Priya argues: “Our constitution should protect only negative rights, because positive rights cost money.” What is the strongest objection?", options:[
      {t:"Negative rights are illegal under international law", why:"Negative rights are central to international law. Priya’s argument is about cost, so the objection should be too."},
      {t:"Positive rights cost nothing if a court orders them", why:"A court order doesn’t make a service free. Someone still has to pay for it."},
-     {t:"Negative rights also cost money, because courts, police and elections need public budgets", ok:true, why:"If we protected only rights that cost nothing, almost every right would fail the test. Holmes and Sunstein make this point."},
+     {t:"Negative rights also cost money, because courts, police and elections need public budgets", ok:true, why:"If we protected only rights that cost nothing, almost every right would fail the test. The scholars Holmes and Sunstein make this point."},
      {t:"Every constitution in the world includes positive rights", why:"Many constitutions include positive rights, but not all of them do. There’s also a stronger objection."}]},
    {id:"e2u20-q12", lesson:"e2u20-l2", level:3, q:"A city bans all street protests near a hospital, citing patients’ need for quiet. Protesters say their right to assembly is broken. How would most legal systems approach this?", options:[
      {t:"Assembly is absolute, so any ban is unlawful", why:"The right of assembly is a qualified right. The law can limit it, within strict tests."},
@@ -2099,10 +2099,10 @@ ICA.addUnit({
      {t:"Standing by things decided: following precedent", ok:true, why:"Stare decisis is the common law principle that courts follow earlier decisions."},
      {t:"The judge leads the questioning", why:"When the judge leads the questioning, the trial is inquisitorial. Stare decisis is about something else."},
      {t:"Customary law applies to land", why:"Customary law often covers land, but stare decisis doesn’t mean that."},
-     {t:"A law can’t punish past acts", why:"You’re thinking of the rule against retroactive laws from Lesson 1."}]},
+     {t:"A law can’t punish past acts", why:"You’re thinking of the rule against retroactive laws."}]},
    {id:"e2u20-q33", lesson:"e2u20-l6", level:2, q:"Which word has two different meanings in law, so you must check the context?", options:[
      {t:"Precedent", why:"Precedent has one main meaning: an earlier decision that courts follow in later cases."},
-     {t:"Code", why:"In this lesson, “code” means a written body of law. The confusing word is another one."},
+     {t:"Code", why:"In law, a “code” is a written body of law. The confusing word is another one."},
      {t:"Civil", ok:true, why:"“Civil law” can mean the tradition based on Roman law. It can also mean the law about private disputes, as opposed to criminal law."},
      {t:"Custom", why:"Custom means the accepted practice of a community. Another word here has two legal meanings."}]},
    {id:"e2u20-q34", lesson:"e2u20-l6", level:2, q:"Why is South Africa described as a mixed legal system?", options:[
@@ -2136,7 +2136,7 @@ ICA.addUnit({
      {t:"Nemo iudex in causa sua", why:"Nemo iudex in causa sua means that nobody may judge their own case."},
      {t:"Habeas corpus", why:"Habeas corpus is the name of the court order about detention."},
      {t:"Audi alteram partem", ok:true, why:"The principle says that a person must have a fair chance to answer the case against them."}]},
-   {id:"e2u20-q40", lesson:"e2u20-l7", level:2, q:"In which model do trained judges and ordinary people decide a crime case side by side?", options:[
+   {id:"e2u20-q40", lesson:"e2u20-l7", level:2, q:"In which model do trained judges and ordinary people decide a criminal case side by side?", options:[
      {t:"A jury", why:"In a jury trial, the citizens decide about guilt and the judge runs the trial. They don’t vote together."},
      {t:"A mixed panel", ok:true, why:"Germany’s lay judges and Japan’s lay judge system are examples of mixed panels."},
      {t:"An appeal court", why:"Appeal courts are usually made up of professional judges only."},
@@ -2184,10 +2184,10 @@ ICA.addUnit({
      {t:"Supporters say quotas fix past unfairness; critics say they judge people by group", ok:true, why:"The statement says who holds each view and doesn’t take a side. You can then compare the evidence on specific programs."}]},
    /* ---- Lesson 9 (e2u20-l9) ---- */
    {id:"e2u20-q49", lesson:"e2u20-l9", level:1, q:"Which thinker argued in *On Liberty* (1859) that silencing even a false opinion is wrong, because open debate tests ideas?", options:[
-     {t:"Hans Kelsen", why:"Kelsen’s name goes with constitutional courts (Lesson 5)."},
+     {t:"Hans Kelsen", why:"Kelsen’s name goes with constitutional courts."},
      {t:"John Stuart Mill", ok:true, why:"Mill’s argument from truth is one of the classic reasons for free expression."},
-     {t:"A. V. Dicey", why:"Dicey wrote about the rule of law (Lesson 1)."},
-     {t:"Isaiah Berlin", why:"Berlin wrote about two concepts of liberty in 1958 (Lesson 2)."}]},
+     {t:"A. V. Dicey", why:"Dicey wrote about the rule of law."},
+     {t:"Isaiah Berlin", why:"Berlin wrote about two concepts of liberty in 1958."}]},
    {id:"e2u20-q50", lesson:"e2u20-l9", level:1, q:"What does Article 20 of the ICCPR require states to ban by law?", options:[
      {t:"All speech that offends any religion or the beliefs of its followers, even without a call to harm", why:"Article 20 is about incitement. Speech that only offends people isn’t covered."},
      {t:"Criticism of the government", why:"Criticism of the government is protected expression."},
@@ -2203,10 +2203,10 @@ ICA.addUnit({
      {t:"Ban all reporting about public figures", why:"Public figures should accept more criticism than other people, so a ban like this would go the wrong way."},
      {t:"Think about taking it out of criminal law. Prison is never a fit penalty", ok:true, why:"People can still protect their reputation in a civil case."},
      {t:"Leave it entirely to social media companies", why:"The committee was writing about the laws of states. It didn’t deal with the rules of companies."}]},
-   {id:"e2u20-q53", lesson:"e2u20-l9", level:3, q:"A new law in an imaginary country bans “any statement that harms national dignity”, with prison terms. Critics say it will be used against journalists. Which concern from this lesson fits best?", options:[
+   {id:"e2u20-q53", lesson:"e2u20-l9", level:3, q:"A new law in an imaginary country bans “any statement that harms national dignity”, with prison terms. Critics say it will be used against journalists. Which concern fits best?", options:[
      {t:"The law is too narrow to be useful", why:"The wording of this law is very broad, so it isn’t too narrow."},
-     {t:"Vague wording and harsh penalties can chill speech, and the aim may not be a listed one", ok:true, why:"“National dignity” is vague, and it isn’t clearly one of the aims in Article 19(3)."},
-     {t:"The law is required by Article 20, which asks states to ban speech that harms national pride", why:"Article 20 asks for bans on war propaganda and on calls to hatred. It doesn’t ask for bans on criticism."},
+     {t:"Vague wording and harsh penalties can chill speech, and the aim may not be a listed one", ok:true, why:"“National dignity” is vague, and it isn’t clearly one of the aims in Article 19(3) of the ICCPR."},
+     {t:"The law is required by Article 20 of the ICCPR, which asks states to ban speech that harms national pride", why:"Article 20 asks for bans on war propaganda and on calls to hatred. It doesn’t ask for bans on criticism."},
      {t:"Laws can never limit expression", why:"A law can limit expression, but it must be clear, serve one of the listed aims and go only as far as necessary."}]},
    {id:"e2u20-q54", lesson:"e2u20-l9", level:3, q:"A student writes: “Country X limits hate speech, so it doesn’t believe in free speech.” How should a political scientist respond?", options:[
      {t:"Agree, because any limit means rejecting free speech", why:"Almost every legal system has limits on speech. A country can have them and still believe in the right."},
@@ -2234,11 +2234,11 @@ ICA.addUnit({
      {t:"A court slowly approving a warrant", why:"The term is about how data are used. It isn’t about how fast a court works."},
      {t:"People slowly getting used to cameras", why:"People may well get used to cameras, but function creep means something more specific."},
      {t:"Data collected for one purpose being used later for other purposes", ok:true, why:"For example, the police might use health data later for work that has nothing to do with health."}]},
-   {id:"e2u20-q59", lesson:"e2u20-l10", level:3, q:"A secret government rule, never published, allows officials to read any citizen’s messages. Which test fails first?", options:[
+   {id:"e2u20-q59", lesson:"e2u20-l10", level:3, q:"A secret government rule, never published, allows officials to read any citizen’s messages. Which test for lawful surveillance fails first?", options:[
      {t:"Legality: the rule is secret, so people can’t foresee when they might be watched", ok:true, why:"A law must be public and clear before you even start with the other tests."},
      {t:"Legitimate aim, because governments never have good reasons", why:"A government can have a legitimate aim, such as fighting serious crime. This rule already fails at an earlier test."},
      {t:"Oversight is the only problem, because the other four tests are all clearly passed", why:"The rule has no oversight either, but it already fails the very first test."},
-     {t:"None, because governments can always read messages", why:"Article 17 says that interference must be lawful and must not be arbitrary."}]},
+     {t:"None, because governments can always read messages", why:"Article 17 of the ICCPR says that interference must be lawful and must not be arbitrary."}]},
    {id:"e2u20-q60", lesson:"e2u20-l10", level:3, q:"A city wants cameras that recognize faces near schools to find missing children. It will delete non-matching images at once, a judge approves the list, and an independent body reports yearly. What is the most careful assessment?", options:[
      {t:"It is automatically unlawful, because facial recognition near schools is banned in every country", why:"The rules differ from country to country, so you should judge this plan with the tests."},
      {t:"It needs no checks, because the aim is good", why:"A good aim passes only one test. The means and the safeguards matter too."},
@@ -2281,12 +2281,12 @@ ICA.addUnit({
      {t:"Ask every citizen for permission", why:"Article 4 doesn’t ask for this. Its conditions are about the emergency itself and about who has to be told."},
      {t:"Close all courts", why:"A state doesn’t have to close its courts, and it would be very worrying if it did."},
      {t:"Declare it in public, and tell other states through the UN’s top official", ok:true, why:"The state must also go only as far as strictly required, and it must not suspend non-derogable rights."}]},
-   {id:"e2u20-q68", lesson:"e2u20-l12", level:1, q:"Which right can **never** be suspended under Article 4?", options:[
+   {id:"e2u20-q68", lesson:"e2u20-l12", level:1, q:"Article 4 of the ICCPR lets states suspend some rights in an emergency. Which right can **never** be suspended?", options:[
      {t:"Freedom of movement", why:"A state can limit movement in an emergency if it’s strictly required."},
      {t:"Freedom from torture", ok:true, why:"Freedom from torture is in Article 7, which is on the non-derogable list."},
      {t:"Freedom of assembly", why:"A state can limit assemblies during an emergency."},
      {t:"The right to vote on a fixed date", why:"Elections aren’t on the non-derogable list, though it’s a serious concern when they’re delayed."}]},
-   {id:"e2u20-q69", lesson:"e2u20-l12", level:2, q:"Kenya needs a bigger vote in parliament for later extensions of an emergency. Why?", options:[
+   {id:"e2u20-q69", lesson:"e2u20-l12", level:2, q:"In Kenya, the second and later extensions of a state of emergency need more votes in parliament than the first one. Why?", options:[
      {t:"So that a long emergency needs support from beyond the governing side", ok:true, why:"The longer an emergency lasts, the more members of parliament have to agree to it."},
      {t:"To make the first declaration harder", why:"The first period is short and easier to start. Only the later extensions get harder."},
      {t:"Because courts can’t review emergencies", why:"Kenya’s Supreme Court can review the declaration of an emergency."},
@@ -2301,7 +2301,7 @@ ICA.addUnit({
      {t:"No, because two-thirds of 180 is 120, and only 110 voted yes", ok:true, why:"180 × 2 ÷ 3 = 120, so the extension needed 120 votes."},
      {t:"Yes, because a simple majority is enough", why:"A simple majority isn’t enough here, because the rule asks for two-thirds."},
      {t:"No, because all 180 members must vote yes", why:"The rule asks for two-thirds of the members, so they don’t all have to vote yes."}]},
-   {id:"e2u20-q72", lesson:"e2u20-l12", level:3, q:"During an epidemic, a government bans all gatherings, sets no end date, and says courts may not review the ban. Using this unit, which concerns are strongest?", options:[
+   {id:"e2u20-q72", lesson:"e2u20-l12", level:3, q:"During an epidemic, a government bans all gatherings, sets no end date, and says courts may not review the ban. Which concerns are strongest?", options:[
      {t:"None, because health emergencies allow anything", why:"Even in an emergency, rules must be strictly required and limited in time, and courts must be able to check them."},
      {t:"Only that the ban hurts businesses", why:"The effects on businesses matter, but the main legal concerns are the missing time limit and the missing review."},
      {t:"No time limit and no court review, which weaken the main safeguards against abuse and normalization", ok:true, why:"Time limits and court review are central safeguards against abuse, and this ban has neither."},

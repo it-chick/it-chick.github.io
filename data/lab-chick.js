@@ -139,7 +139,7 @@ levels: [
  ask:"Two bugs this time: one missing step and one wrong step. Fix one, run it again, and you’ll see the other.",
  hints:["First bug: the chick turns up one square too early. Tap line 3 and add a step right.", "Second bug: the last line goes right, but the sparkle is to the left. Tap it, press ✎ change and choose left."],
  sol:"chick.right()\nchick.right()\nchick.right()\nchick.right()\nchick.up()\nchick.up()\nchick.left()\nchick.left()",
- tip:"Fix one bug at a time, and run the program after each fix. Not every bug is a bonk: sometimes the program ends with the chick in the wrong place."},
+ tip:"Fix one bug at a time, and run the program after each fix. Not every bug makes the chick bump into something: sometimes the program ends with the chick in the wrong place."},
 {id:"cc-08", ch:1, type:true, title:"Type it", max:6,
  maps:[["gtfgbgtf","gb.Gfgtb","gf.tgbgf","S..gfgtg","gbgtgfgb","fgfgbgtg"]],
  start:"chick.right()\n",

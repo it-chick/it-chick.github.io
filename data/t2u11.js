@@ -1011,10 +1011,10 @@ ICA.addUnit({
       {id:"t2u11-l5-x8", type:"mcq", after:2, q:"Fatima simulates a coin landing heads with 100 flips and gets 0.56. What’s the best next step?", options:[
           {t:"Report that the coin lands heads 56% of the time", why:"With only 100 trials, you get a rough estimate. Chance alone easily moves it a few percentage points up or down."},
           {t:"Use `random.seed()` to make the answer exactly 0.5", why:"A seed lets you repeat a result, but it can’t make it correct. The estimate wouldn’t get any closer to the truth."},
-          {t:"Run many more trials, such as 100,000, and see where the estimate settles", ok:true, why:"More trials usually bring a Monte Carlo estimate closer to the true value, as the “at least one six” example showed."},
+          {t:"Run many more trials, such as 100,000, and see where the estimate settles", ok:true, why:"More trials usually bring a simulated estimate closer to the true value."},
           {t:"Switch to recursion, which is more accurate", why:"Recursion is a way of organizing code. It doesn’t change how good the estimate is."}
         ]},
-      {id:"t2u11-l5-x7", type:"number", after:4, q:"This question is about the optional π section. In a Monte Carlo run, 1,572 of 2,000 random points in the square land inside the quarter circle. What estimate of π does that give? Give three decimal places.", answer:3.144, tol:0.005, unit:"", why:"The share of points inside is 1,572 ÷ 2,000 = 0.786, which estimates π ÷ 4. So π ≈ 4 × 0.786 = **3.144**.", wrongs:[
+      {id:"t2u11-l5-x7", type:"number", after:4, q:"A program drops 2,000 random points into a square. Inside it is a quarter circle whose radius is the side of the square. 1,572 points land inside the quarter circle. What estimate of π does that give? Give three decimal places.", answer:3.144, tol:0.005, unit:"", why:"The share of points inside is 1,572 ÷ 2,000 = 0.786, which estimates π ÷ 4. So π ≈ 4 × 0.786 = **3.144**.", wrongs:[
           {v:0.786, tol:0.001, why:"You found the share of points inside, which estimates π ÷ 4. Now multiply it by 4."},
           {v:1.572, tol:0.001, why:"You multiplied the share by 2. The quarter circle is π ÷ 4 of the square, so multiply the share by 4."}
         ]},
@@ -1406,7 +1406,7 @@ ICA.addUnit({
         {t:"`['Zoe', 'Bea', 'adam']`", why:"You’re right that “adam” comes last, but among the capitalized names, B comes before Z."},
         {t:"`['adam', 'Zoe', 'Bea']`", why:"Capitals come first, and then each group is in alphabetical order. This list doesn’t follow either rule."}
       ]},
-   {id:"t2u11-q23", lesson:"t2u11-l3", level:3, q:"Mei’s list of 5,000 timestamps is already sorted, except for 3 new ones added at the end. Which of the two sorts from this lesson will do much less work?", options:[
+   {id:"t2u11-q23", lesson:"t2u11-l3", level:3, q:"Mei’s list of 5,000 timestamps is already sorted, except for 3 new ones added at the end. Which sort will do much less work: insertion sort or selection sort?", options:[
         {t:"Selection sort, because it always does the same work", why:"Selection sort does the same work on any input, so it doesn’t benefit from data that’s already in order. Here it would make about 12.5 million comparisons."},
         {t:"Insertion sort, since nearly every item is in place", ok:true, why:"Insertion sort makes one comparison for each item already in place (about 5,000), and at most about 5,000 more for each new item it slides left. That’s around 20,000 at most. Selection sort needs about 12.5 million."},
         {t:"Both do the same amount", why:"Selection sort ignores the order the data is already in, but insertion sort can take advantage of it."},
@@ -1529,7 +1529,7 @@ ICA.addUnit({
    {id:"t2u11-q43", lesson:"t2u11-l7", level:3, q:"Lucía simulates an event whose true chance is 0.52. With 100 trials she gets 0.47. What’s the best explanation?", options:[
         {t:"Her code must be wrong, because a simulation should give 0.52", why:"Lucía’s code could be fine. A simulation gives an estimate, and with few trials, chance moves it around."},
         {t:"The seed was wrong", why:"Any seed gives a valid run. With a different one, she’d get another estimate that’s just as rough."},
-        {t:"100 trials is too few; more trials should settle nearer 0.52", ok:true, why:"More trials usually give a closer estimate, as the “at least one six” example showed."},
+        {t:"100 trials is too few; more trials should settle nearer 0.52", ok:true, why:"More trials usually give a closer estimate, because chance has less effect on the result."},
         {t:"Monte Carlo methods only work for estimating π", why:"Monte Carlo methods work for many questions, including probabilities like this one."}
       ]},
    {id:"t2u11-q44", lesson:"t2u11-l5", level:2, q:"While `factorial(4)` runs, which call **finishes first**?", options:[

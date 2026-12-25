@@ -379,7 +379,7 @@ ICA.addUnit({
      id:"t7u2-l1-x2",
      after:1,
      type:"match",
-     q:"Match each event with the job it belongs to.",
+     q:"Different jobs keep the internet running. Match each event with the job it belongs to.",
      pairs:[
       ["A group improves the rules for video calls in browsers", "Standards", "These rules are about how machines talk to each other, so they’re standards."],
       ["A registry gives a new university a block of addresses", "Names and numbers", "An address may be used only once, so somebody has to keep a list of who has which numbers."],
@@ -438,7 +438,7 @@ ICA.addUnit({
      id:"t7u2-l1-x5",
      after:4,
      type:"sort",
-     q:"The `.amazon` dispute: whose argument is each one?",
+     q:"The company Amazon and the countries of the Amazon region both wanted the web ending `.amazon`. Whose argument is each one?",
      buckets:["The countries", "The company"],
      items:[
       {t:"The name belonged to a region before it was a brand.", b:0, why:"The countries said that the name is part of a shared heritage."},
@@ -746,7 +746,7 @@ ICA.addUnit({
      id:"t7u2-l2-x2",
      after:3,
      type:"number",
-     q:"Imagine a company with 500 units of traffic. Transit costs $4 a unit. An exchange costs $300 a month and takes 30 percent of the traffic. How much does the company save each month?",
+     q:"Imagine a company with 500 units of traffic. Transit costs $4 a unit. An internet exchange costs $300 a month and takes 30 percent of the traffic. How much does the company save each month?",
      answer:300,
      tol:0,
      unit:"dollars",
@@ -761,7 +761,7 @@ ICA.addUnit({
      id:"t7u2-l2-x3",
      after:1,
      type:"order",
-     q:"You are in a city **without** an exchange. Put the trip of a message to a neighbor at another company in order.",
+     q:"Your city has **no** internet exchange. You use Network A, and your neighbor uses Network B. Put the trip of your message to the neighbor in order.",
      items:[
       {t:"Your phone sends it to Network A", why:"Your message starts at your own provider, Network A."},
       {t:"Network A gives it to a larger network that it pays", why:"There’s no local place where the networks meet, so Network A has to use transit."},
@@ -1101,7 +1101,7 @@ ICA.addUnit({
      id:"t7u2-l3-x5",
      after:5,
      type:"spot",
-     q:"Which sentences in this practice speech are **arguments** that a serious supporter or critic of a required charger could use? Tap the ones that are only attacks or empty claims.",
+     q:"This is a practice speech about a required charger. Tap the sentences that are **not** real arguments, only attacks or empty claims.",
      ask:"isn’t an argument",
      parts:[
       {t:"One charger for five devices means less waste.", flag:false, why:"This is a real argument, because it gives a reason that you can check with figures."},
@@ -1375,7 +1375,7 @@ ICA.addUnit({
      id:"t7u2-l4-x1",
      after:0,
      type:"mcq",
-     q:"Which part of Free Basics broke the new rule in India?",
+     q:"Facebook’s Free Basics offered some phone services at no cost. In 2016, India made a net neutrality rule. Which part of Free Basics broke that rule?",
      options:[
       {t:"Its price depended on which services people used", ok:true, why:"People could use the chosen services for free, but they had to pay for all the others."},
       {t:"It was offered by a company from another country, not India", why:"The rule doesn’t ask which country a company comes from."},
@@ -1387,7 +1387,7 @@ ICA.addUnit({
      id:"t7u2-l4-x2",
      after:1,
      type:"match",
-     q:"Match each case with the treatment.",
+     q:"Match each case with the way the provider treats the data.",
      pairs:[
       ["A chat app doesn’t work at all in one network, and works in every other one", "Blocking", "In this network, the app’s data doesn’t get through at all."],
       ["One company’s films start faster because it pays the provider", "Paid fast lane", "The company pays, so the provider moves its data to the front."],
@@ -1430,7 +1430,7 @@ ICA.addUnit({
      id:"t7u2-l4-x5",
      after:7,
      type:"spot",
-     q:"A practice letter to a newspaper. Tap the **value** sentences.",
+     q:"This is a practice letter to a newspaper. Tap the sentences that express a **value**, not a fact or a forecast.",
      ask:"is a value",
      parts:[
       {t:"The appeals court gave its decision on January 2, 2025.", flag:false, why:"This is a fact, and it has a date that you can check."},
@@ -1746,7 +1746,7 @@ ICA.addUnit({
      id:"t7u2-l5-x3",
      after:3,
      type:"sort",
-     q:"Which question of the test does each point belong to?",
+     q:"To judge an internet shutdown, you can ask about law, aim, need and proportion. Which question does each point belong to?",
      buckets:["1. Law", "2. Aim", "3. Needed", "4. Proportion"],
      items:[
       {t:"The order was secret, and no rule mentions it.", b:0, why:"People must be able to know the rule, so a secret order fails the question about law."},
@@ -1761,7 +1761,7 @@ ICA.addUnit({
      id:"t7u2-l5-x4",
      after:1,
      type:"number",
-     q:"Access Now counted 313 shutdowns in 2025. 125 of them were connected with conflicts. What percentage is this? Round to a whole number.",
+     q:"The group Access Now counted 313 internet shutdowns in 2025. 125 of them were connected with conflicts. What percentage is this? Round to a whole number.",
      answer:40,
      tol:0,
      unit:"percent",
@@ -2053,7 +2053,7 @@ ICA.addUnit({
      id:"t7u2-l6-x1",
      after:1,
      type:"sort",
-     q:"On which level is each split?",
+     q:"The internet can split on three levels. On which level is each split?",
      buckets:["Company", "Government", "Technical"],
      items:[
       {t:"A streaming service has no license for a series in your country.", b:0, why:"The company’s contract decides where it may show the series."},
@@ -2068,11 +2068,11 @@ ICA.addUnit({
      id:"t7u2-l6-x2",
      after:2,
      type:"mcq",
-     q:"What is Milton Mueller’s main point?",
+     q:"What is Milton Mueller’s main point about the internet “breaking apart”?",
      options:[
       {t:"The internet has already broken into many separate technical pieces", why:"Mueller argues against this view."},
       {t:"Governments have no interest in the internet", why:"Mueller says that states try hard to control the internet."},
-      {t:"Companies should write all the laws", why:"Mueller doesn’t argue for this in the lesson."},
+      {t:"Companies should write all the laws", why:"Mueller doesn’t argue for this."},
       {
        t:"The technical net holds; the dispute is about state control",
        ok:true,
@@ -2084,15 +2084,15 @@ ICA.addUnit({
      id:"t7u2-l6-x3",
      after:2,
      type:"mcq",
-     q:"Which event would give the strongest support to “it is breaking apart”?",
+     q:"Which event would give the strongest support to the claim “The internet is breaking apart”?",
      options:[
       {
        t:"Several countries leave the shared system of names and addresses",
        ok:true,
-       why:"This would split the bottom level, and machines would stop understanding each other."
+       why:"This would split the technical base of the internet, and machines would stop understanding each other."
       },
       {t:"A popular app adds a new language", why:"With a new language, the app connects more people."},
-      {t:"One film is shown by a streaming service in only two countries", why:"This is common, and it only affects the top level."},
+      {t:"One film is shown by a streaming service in only two countries", why:"This is common. It’s only a company’s decision about its film, and the networks stay connected."},
       {t:"A country repairs an old cable", why:"A repaired cable connects networks again."}
      ]
     },
@@ -2264,7 +2264,7 @@ ICA.addUnit({
    id:"t7u2-q05",
    lesson:"t7u2-l1",
    level:3,
-   q:"Why is it useful that country codes come from an outside standard?",
+   q:"Why is it useful that the country codes in web addresses, such as `.tv`, come from an outside standard?",
    options:[
     {t:"Every country then receives the same number of websites and names", why:"A country code doesn’t say how many sites or names a country gets."},
     {t:"Countries can never sell names under their code", why:"Countries can do this. Tuvalu lets a company sell names under `.tv`."},
@@ -2412,7 +2412,7 @@ ICA.addUnit({
    id:"t7u2-q17",
    lesson:"t7u2-l3",
    level:3,
-   q:"“OSI failed because governments always choose badly.” What does this claim leave out?",
+   q:"“The OSI network standards failed because governments always choose badly.” What does this claim leave out?",
    options:[
     {t:"The fact that no government ever supported OSI", why:"Governments in the US and Europe did support OSI."},
     {t:"The rule that all good standards must come from the military", why:"There’s no rule like that."},
@@ -2476,7 +2476,7 @@ ICA.addUnit({
    id:"t7u2-q22",
    lesson:"t7u2-l4",
    level:2,
-   q:"What did the US appeals court decide on January 2, 2025?",
+   q:"What did a US appeals court decide on January 2, 2025, about net neutrality rules?",
    options:[
     {t:"The agency lacks the power to make these rules", ok:true, why:"The court read the law in this way and struck down the rules of 2024."},
     {t:"Net neutrality is a bad idea for the whole country", why:"The court judged the agency’s power. It didn’t say whether net neutrality is a good idea."},
@@ -2546,9 +2546,9 @@ ICA.addUnit({
    level:2,
    q:"A government blocks one site after a judge’s public order under a clear law. The owner can appeal. Which statement is the most careful?",
    options:[
-    {t:"It passes question 1; now look at the other three", ok:true, why:"A clear law is a good start, but there are still three questions to answer."},
+    {t:"It has a legal basis; now check aim, need and proportion", ok:true, why:"A clear law is a good start, but there are still three questions to answer."},
     {t:"It is lawful, because a judge signed the order in public", why:"A judge’s order isn’t enough. You still have to ask about the aim, the need and the proportion."},
-    {t:"It is censorship, so the test isn’t needed", why:"“Censorship” is already a judgment. The test helps you to give reasons for it."},
+    {t:"It is censorship, so there is nothing else to check", why:"“Censorship” is already a judgment. Questions about aim, need and proportion help you to give reasons for it."},
     {t:"It is a shutdown of the country’s internet", why:"The government blocked only one site, so this isn’t a shutdown."}
    ]
   },
@@ -2587,7 +2587,7 @@ ICA.addUnit({
    id:"t7u2-q30",
    lesson:"t7u2-l5",
    level:3,
-   q:"What do the judgments on Togo (2020) and RT France (2022) have in common?",
+   q:"Courts judged an internet shutdown in Togo (2020) and an EU ban on the broadcaster RT France (2022). What do the two judgments have in common?",
    options:[
     {t:"Both courts ended the restriction on the same day", why:"The EU ban stayed in place, and Togo’s shutdown was already over."},
     {t:"Both courts asked if a legal basis existed", ok:true, why:"In Togo there was no legal basis. The EU court found one and went on to the next questions."},
@@ -2666,7 +2666,7 @@ ICA.addUnit({
    id:"t7u2-q36",
    lesson:"t7u2-l6",
    level:3,
-   q:"All five sides sign the model rule. What does this show?",
+   q:"Four countries and a company all sign a rule about when a country may cut its internet connection. What does this show?",
    options:[
     {t:"Each side can accept it; it may still be unfair to others", ok:true, why:"Some people weren’t at the table, and the rule may be bad for them."},
     {t:"The rule is the best possible one for all users of the internet", why:"The five sides can live with the rule, but that doesn’t make it perfect."},

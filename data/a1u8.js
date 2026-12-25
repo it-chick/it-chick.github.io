@@ -341,11 +341,11 @@ ICA.addUnit({
       {t:"Leave out the app, because older people don’t use phones", why:"Omar would be following a stereotype. Many people over 70 use apps."},
       {t:"Speak very slowly and loudly to everyone", why:"Omar would be guessing again. He should speak at the speed and volume that fit the room, not an age."},
       {t:"Ignore it completely", why:"Facts about an audience can help you, as long as you use them to ask questions."}]},
-    {id:"a1u8-l2-x4", after:3, type:"mcq", q:"Why does Aisha start with “This one takes 30 seconds, and I timed it”?", options:[
-      {t:"Because nurses like numbers more than other people do", why:"That’s a guess about a group of people. Aisha’s notes give a different reason."},
+    {id:"a1u8-l2-x4", after:3, type:"mcq", q:"Aisha shows busy nurses a new app. Her first line is “This one takes 30 seconds, and I timed it.” What is the most likely reason?", options:[
+      {t:"Because nurses like numbers more than other people do", why:"That’s a guess about a group of people. Her first line is about time."},
       {t:"Because every talk should start with a statistic", why:"There are many good openings. Aisha chose this one for these listeners."},
-      {t:"Because her manager asked her to start every team talk with a number", why:"Aisha’s notes don’t mention anything like this from her manager."},
-      {t:"Because her listeners are worried that a new app will waste their time", ok:true, why:"Her audience notes showed her their main worry, so she answers it first."}]},
+      {t:"Because her manager asked her to start every team talk with a number", why:"Nothing suggests that a manager asked for this. Her line is about time."},
+      {t:"Because her listeners are worried that a new app will waste their time", ok:true, why:"Busy people often worry that a new app will cost them time, so she answers that worry first."}]},
     {id:"a1u8-l2-x5", after:6, type:"mcq", q:"You are asked to speak at a club you have never visited. Which question to the organizer helps your planning most?", options:[
       {t:"“Will there be coffee?”", why:"It’s nice to know about the coffee, but it doesn’t help you plan the talk."},
       {t:"“What do members already know about this topic, and why did you invite me?”", ok:true, why:"The answer tells you what the members know and why they want to hear you."},
@@ -511,7 +511,7 @@ ICA.addUnit({
       {t:"Because it is too broad to explain in three minutes with two or three points", ok:true, why:"A narrower topic would work, for example “What happens when you type a web address.”"},
       {t:"Because it is too personal a subject to discuss with people you don’t know well", why:"The internet isn’t a personal subject. The problem is the size of the topic."}]},
     {id:"a1u8-l3-x8", after:6, type:"match", q:"Match each topic problem with a fix.", pairs:[
-      ["Too broad","Climb down the ladder","With each step down the ladder, the topic gets smaller."],
+      ["Too broad","Make it narrower, step by step","With each step, the topic gets smaller."],
       ["Too technical for the listeners","Choose an angle they use in daily life","Listeners understand more if you start from something they know."],
       ["Wrong for the occasion","Choose a topic that serves why people came","People have come for a reason, and your topic should fit it."],
       ["Hard to check in time","Choose a part you can support with reliable facts","Speakers are responsible for what they claim, so choose something that you can check."]]}
@@ -869,7 +869,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"a1u8-l6-x1", after:0, type:"mcq", q:"Using the 10 to 15 percent guide, about how long should the opening of a 3-minute talk be?", options:[
+    {id:"a1u8-l6-x1", after:0, type:"mcq", q:"A common guide gives the opening 10 to 15 percent of a talk. About how long should the opening of a 3-minute talk be?", options:[
       {t:"About 5 seconds", why:"In 5 seconds, you can’t even get people’s attention and give a preview."},
       {t:"About one minute, so listeners get to know you", why:"One minute is a third of the talk, so there would be too little time for the main points."},
       {t:"It doesn’t matter", why:"If the opening is long, there’s less time for the main points."},
@@ -879,7 +879,7 @@ ICA.addUnit({
       ["“How many of you checked your phone before breakfast today?”","A question","The question makes listeners think, or even answer."],
       ["“According to the town library, loans of e-books doubled last year.”","A fact with a source","The speaker gives a number and says where it comes from."],
       ["“As parents, you all know the bedtime battle.”","A reference to the audience","The speaker says what everyone in the audience has in common."]]},
-    {id:"a1u8-l6-x3", after:2, type:"mcq", q:"Lin is nervous about her English. Which first sentence is the best choice?", options:[
+    {id:"a1u8-l6-x3", after:2, type:"mcq", q:"Lin is nervous about speaking English and will talk about new recycling bins at work. Which first sentence is the best choice?", options:[
       {t:"“Sorry, my English isn’t very good, so please be patient with me today.”", why:"If Lin apologizes first, people expect less before she has even started."},
       {t:"“Our office filled forty bags of trash last week.”", ok:true, why:"The English is simple, and the short, clear fact leads into her topic."},
       {t:"“Hello. I’m Lin, and my talk is about our new recycling bins.”", why:"Many talks start this way, and listeners don’t get a reason to listen."},
@@ -1546,11 +1546,11 @@ ICA.addUnit({
       {t:"That’s my second reason:", flag:true, why:"“My second reason” tells listeners where they are, so it’s a signpost."}," ",
       {t:"it’s good for you.", flag:false, why:"“It’s good for you” is the point itself, not a connective."}," ",
       {t:"You meet people you would never meet at work.”", flag:false, why:"Kwame supports his point here, so this isn’t a connective."}]},
-    {id:"a1u8-l11-x6", after:7, type:"mcq", q:"Which review note is most useful for your next take?", options:[
+    {id:"a1u8-l11-x6", after:7, type:"mcq", q:"You’ve recorded a practice talk. Which review note will help you most the next time you record it?", options:[
       {t:"“It was okay.”", why:"“Okay” is so general that you don’t know what to change."},
       {t:"“I sounded nervous, I think, and maybe a bit too quiet in some places.”", why:"The note describes a feeling, but it doesn’t tell you what to change."},
       {t:"“It was shorter than Kwame’s.”", why:"It doesn’t help you to compare yourself with someone else. You still don’t know what to change."},
-      {t:"“No preview. Next: add ‘I’ll give you three reasons’ after the story.”", ok:true, why:"The note says what was missing and names one change for the next take."}]},
+      {t:"“No preview. Next: add ‘I’ll give you three reasons’ after the story.”", ok:true, why:"The note says what was missing and names one change for next time."}]},
     {id:"a1u8-l11-x7", after:10, type:"mcq", q:"When you compare your starting and final recordings, what is most useful to listen for?", options:[
       {t:"Whether you sound like someone from another country", why:"You never had to sound like anyone else in this unit."},
       {t:"Specific planning habits: first line, one clear message, signposts, last line, time", ok:true, why:"You practiced these habits in this unit, and you can check each one in the recordings."},
@@ -1814,7 +1814,7 @@ ICA.addUnit({
      {t:"The purpose is said first in the talk; the central idea comes at the end", why:"You don’t say the purpose aloud, and the central idea comes early in the talk."},
      {t:"The purpose is for the planner; the central idea is the sentence said to listeners", ok:true, why:"The purpose helps you plan, and the central idea tells listeners your message."},
      {t:"The purpose is always longer, because it has to include every detail of the talk", why:"A purpose sentence doesn’t have to be long, and length isn’t the difference."}]},
-   {id:"a1u8-q02", lesson:"a1u8-l1", level:2, q:"Chiara writes: “After my talk, the new members will know how to book the club’s tennis courts.” Which check does it pass best?", options:[
+   {id:"a1u8-q02", lesson:"a1u8-l1", level:2, q:"Chiara writes: “After my talk, the new members will know how to book the club’s tennis courts.” What makes this a good purpose sentence?", options:[
      {t:"It has one audience, one result and one topic", ok:true, why:"Chiara knows who’s listening, what they’ll learn and that there’s only one topic, so she can plan from it."},
      {t:"It names the general purpose", why:"Chiara doesn’t use the word “inform,” although her aim is clear."},
      {t:"It is short enough to fit on a slide, so it is clear", why:"A purpose sentence isn’t for slides, so it doesn’t matter whether it fits on one."},
@@ -1877,7 +1877,7 @@ ICA.addUnit({
    {id:"a1u8-q14", lesson:"a1u8-l3", level:2, q:"Moana has 3 minutes at a parents’ night. Her topic is “education”. What is the best next step?", options:[
      {t:"Speak quickly so she can cover all of it", why:"Education is a huge topic, and it won’t fit into 3 minutes even if she speaks quickly."},
      {t:"Choose a different, smaller word, like “schools”", why:"“Schools” is still far too broad for 3 minutes."},
-     {t:"Climb down a ladder to a small part these parents need", ok:true, why:"For example, she could talk about “three ways to help with homework in ten minutes a night.”"},
+     {t:"Narrow it down to one small part that these parents need", ok:true, why:"For example, she could talk about “three ways to help with homework in ten minutes a night.”"},
      {t:"Keep “education” and add a second topic to make it more interesting", why:"With a second topic, there’d be even more to cover."}]},
    {id:"a1u8-q15", lesson:"a1u8-l3", level:2, q:"You speak at about 130 words per minute. About how many words fit in a 3-minute talk?", options:[
      {t:"About 130", why:"130 words would only take one minute."},
@@ -1889,7 +1889,7 @@ ICA.addUnit({
      {t:"How the couple helped each other through their first year in a new city", ok:true, why:"The story is personal and warm, and it’s the right size for a celebration."},
      {t:"The history of engagement rings, from ancient times to today, in many different countries", why:"The topic is far too broad, and it isn’t about the couple."},
      {t:"His own job search", why:"The party is for the couple, not for Farid."}]},
-   {id:"a1u8-q17", lesson:"a1u8-l3", level:1, q:"What is the rule while making a five-minute list of ideas?", options:[
+   {id:"a1u8-q17", lesson:"a1u8-l3", level:1, q:"You give yourself five minutes to list ideas for a talk. What is the best rule while you write?", options:[
      {t:"Write only ideas you already like", why:"If you judge your ideas early, you’ll have fewer of them."},
      {t:"Stop at the first good idea", why:"If you have more ideas, you can make a better choice."},
      {t:"Write everything first, and judge later", ok:true, why:"Collect all your ideas before you choose one."},
@@ -2119,7 +2119,7 @@ ICA.addUnit({
      {t:"About 90 seconds", why:"Three points of 90 seconds would take four and a half minutes."},
      {t:"About 45 seconds", ok:true, why:"You need about 25 seconds to open and 20 to close, so about 135 seconds are left for three points."},
      {t:"About 2 minutes", why:"Three points of 2 minutes would take six minutes."}]},
-   {id:"a1u8-q63", lesson:"a1u8-l11", level:2, q:"Bongani’s review says: “Opening 45 s. No preview. Points had support. Closing: ‘That’s it.’ Time 3:20.” What is the best single change?", options:[
+   {id:"a1u8-q63", lesson:"a1u8-l11", level:2, q:"Bongani was aiming for a 3-minute talk. The review says: “Opening 45 s. No preview. Points had support. Closing: ‘That’s it.’ Time 3:20.” What is the best single change?", options:[
      {t:"Add a fourth main point", why:"With a fourth point, the talk would be longer and less clear."},
      {t:"Speak faster everywhere", why:"If Bongani rushes, the opening and the closing are still weak."},
      {t:"Remove the support from every point, so that the talk fits into three minutes more easily", why:"The points had good support, so Bongani should keep it."},
@@ -2134,8 +2134,8 @@ ICA.addUnit({
      {t:"To practice memorizing", why:"You plan this task for one minute, but you don’t memorize it."},
      {t:"To compare the two takes and hear which planning habits changed", ok:true, why:"It’s fair to compare the two takes because the task is the same."},
      {t:"To check whether your accent has become more like a native speaker’s", why:"You’re working on clear, well-planned talks. You don’t have to sound like anyone else."}]},
-   {id:"a1u8-q66", lesson:"a1u8-l11", level:2, q:"Which comparison note is most useful?", options:[
-     {t:"“Start: no preview, ended with ‘So yeah’. Final: ‘Two reasons’ preview and a clear last line.”", ok:true, why:"The note names specific habits that you can count and repeat."},
+   {id:"a1u8-q66", lesson:"a1u8-l11", level:2, q:"You record a talk before you practice and again afterward. Which note comparing the two is most useful?", options:[
+     {t:"“First: no preview, ended with ‘So yeah’. Second: ‘Two reasons’ preview and a clear last line.”", ok:true, why:"The note names specific habits that you can count and repeat."},
      {t:"“The second take was better.”", why:"“Better” is so general that you don’t know what to do next time."},
      {t:"“I sounded more confident in the second take, I think, but I’m not sure why.”", why:"The note describes a feeling, but no habit that you could keep."},
      {t:"“Both takes were about the same length, which I suppose is good.”", why:"The length alone doesn’t tell you much."}]}

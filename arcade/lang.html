@@ -10,13 +10,13 @@
 <link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
 <link rel="stylesheet" href="retro.css?v=h77ac072d00">
 <link rel="stylesheet" href="../shared/adventure.css?v=hfc1b411977">
-<script src="../shared/catalog.js?v=hd8c84111b0"></script>
-<script src="../shared/engine.js?v=h5897aec318"></script>
+<script src="../shared/catalog.js?v=h4c897be435"></script>
+<script src="../shared/engine.js?v=h13639e62cb"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../data/tracks.js?v=h1a91b98377"></script>
-<script src="../shared/arcadefx.js?v=h61b5709bc7"></script>
+<script src="../shared/arcadefx.js?v=h30c0dab661"></script>
 <script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
-<script src="../shared/prizes.js?v=he45f933942"></script>
+<script src="../shared/prizes.js?v=hd7aa2eaa2c"></script>
 <script src="../shared/mosaics.js?v=hce40c58cb0"></script>
 <script src="../shared/gamesystem.js?v=h7d89397754"></script>
 <script src="../shared/critters.js?v=h66c6faf01c"></script>
@@ -24,11 +24,11 @@
 <script src="../shared/advart.js?v=he7c4737057"></script>
 <script src="../shared/kanjilab.js?v=hdce0828619"></script>
 <script src="../shared/jpgames.js?v=hbd8cf6a270"></script>
-<script src="../shared/advpick.js?v=h5ea13cd4bb"></script>
+<script src="../shared/advpick.js?v=ha344f87f74"></script>
 <script src="../shared/advmusic.js?v=hc4aa22be67"></script>
 <script src="../shared/adventure.js?v=hd96a000bf8"></script>
-<script src="retro.js?v=h6bd2517e2b"></script>
-<script src="lessonstart.js?v=h12e9875e43"></script>
+<script src="retro.js?v=ha463f084bc"></script>
+<script src="lessonstart.js?v=h082cc4e6a0"></script>
 <script src="beatsets.js?v=he4654c787d"></script>
 <script src="langgames.js?v=he90be136d5"></script>
 <style>
@@ -108,13 +108,13 @@ function groups(){ var L = [], j = jp(), n;
   return L; }
 var armed = false;
 function hint(){ if (bad) return "The words didn’t load. Check your connection, then tap Try again."; if (LG.MODES[g]) return LG.MODES[g].filter(function(x){ return x[0] === LG.mode(g); })[0][2] + (g === "sprint" || g === "match" ? " Words you miss go to the Kanji Lab." : "");
-  return {build: "8 sentences. Right the first time scores most, and quick work gives a bonus.", listen: "10 lines. Right after the first listen scores most.", echo: "8 lines. Your recordings stay on your device; the speech check uses your browser’s own speech service.", beat: LG.md("beat", "read") === "recall" ? "The cards show the picture and the English. The Japanese comes from you!" : "Six rounds of eight words. Slow it down until it feels easy, then speed it up."}[g]; }
+  return {build: "8 sentences. A correct first try scores the most, and speed gives a bonus.", listen: "10 lines. A correct answer after one listen scores the most.", echo: "8 lines. Your recordings stay on your device; the speech check uses your browser’s own speech service.", beat: LG.md("beat", "read") === "recall" ? "The cards show the picture and the English. The Japanese comes from you!" : "Six rounds of eight words. Slow it down until it feels easy, then speed it up."}[g]; }
 function load(){ bad = false; if (!FILE[g]){ ready = true; return; } var s = document.createElement("script"); s.src = "../data/" + FILE[g] + ".js?v=" + (ICA.dataV ? ICA.dataV("data/" + FILE[g] + ".js") : ICA.version); s.onload = function(){ if (FILE[g] === "lab-kanji") KL.init(window.KLAB); ready = true; level(); UI.refresh(); }; s.onerror = function(){ bad = true; UI.refresh(); }; document.head.appendChild(s); }
 /* ---------- after a run ---------- */
 function best(){ var k = LG.board(g); return k ? AFX.top(ICA.load(), k) : null; }
 function label(it){ return it.kind === "vocab" ? '<span lang="ja">' + esc(it.w) + (it.kanaOnly ? "" : "（" + esc(it.r) + "）") + "</span><span>" + esc(KL.meaningText(it)) + "</span>" : it.kind === "kanji" ? '<span lang="ja">' + esc(it.c) + " · " + esc(KL.readingChoices(it).slice(0, 4).map(function(r){ return r.r; }).join("、")) + "</span><span>" + esc(KL.meaningText(it)) + "</span>" : ""; }
 function missRow(x){ if (g === "rain") return '<div><span lang="ja">' + esc(x.q) + "</span><b>" + esc(x.ro) + "</b></div>"; if (g === "build") return '<div><span lang="ja">' + x.orders[0].map(function(k){ return md(x.tiles[k]); }).join(" ") + "</span><span>" + esc(x.en) + "</span></div>"; if (g === "listen" || g === "echo") return '<div><span lang="ja">' + (g === "echo" ? md(x[3] || x[0]) : esc(x[0])) + "</span>" + (x[4] ? "<span>" + esc(x[4]) + "</span>" : "") + '<button type="button" class="btn small" data-hear="' + esc(x[0]) + '">▶ Listen</button></div>'; return "<div>" + label(x) + '<button type="button" class="btn small" data-knew="' + esc(x.key) + '">I knew this</button></div>'; }
-function draw(){ if (!panel) return; var h = "", k = LG.board(g); if (last){ h += R.session.card("../"); if (last.r.missed.length) h += "<h2>Worth another look</h2>" + (g === "sprint" || g === "match" ? '<p>These wait for you in the <a href="../labs/kanji.html?from=arcade">Kanji Lab</a>. A slip of the finger? Tap “I knew this”.</p>' : "") + '<div class="lgm" data-nosay>' + last.r.missed.map(missRow).join("") + "</div>"; }
+function draw(){ if (!panel) return; var h = "", k = LG.board(g); if (last){ h += R.session.card("../"); if (last.r.missed.length) h += "<h2>Worth another look</h2>" + (g === "sprint" || g === "match" ? '<p>These wait for you in the <a href="../labs/kanji.html?from=arcade">Kanji Lab</a>. Tapped by mistake? Tap “I knew this”.</p>' : "") + '<div class="lgm" data-nosay>' + last.r.missed.map(missRow).join("") + "</div>"; }
   if (k && last && !last.off) h += '<div class="rg-board" aria-label="Top five"><h3>' + NAME[g].toUpperCase() + " · TOP 5</h3>" + AFX.boardRows(ICA.load(), k, last.entry, "../") + "</div>"; panel.innerHTML = h; panel.hidden = !h; }
 function over(r){ var st = ICA.load(), k = LG.board(g), was = best(), off = (g === "sprint" || g === "match") && jp().level === "missed", all = r.right === r.seen && r.seen > 0; R.session.off(); last = {r: r, off: off};
   if (k && !off && r.score > 0){ last.entry = AFX.add(st, k, r.score); ICA.save(); }

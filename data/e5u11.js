@@ -219,7 +219,7 @@ ICA.addUnit({
       {t:"plan", b:0, why:"You write *planning*. The word is stressed and ends in one vowel letter and one consonant letter."},
       {t:"help", b:1, why:"You write *helping*. The word ends in two consonants, so nothing doubles."}
     ]},
-    {id:"e5u11-l2-x3", type:"sort", q:"Which spelling set does each word belong to? Sort by the US spelling used on this site.", buckets:["US spelling","UK spelling"], items:[
+    {id:"e5u11-l2-x3", type:"sort", q:"Is each word in US spelling or in UK spelling?", buckets:["US spelling","UK spelling"], items:[
       {t:"color", b:0, why:"US spelling has *-or* where UK spelling has *-our*."},
       {t:"centre", b:1, why:"UK spelling has *-re* here. The US form is *center*."},
       {t:"traveling", b:0, why:"In US spelling, *traveling* has only one *l*."},
@@ -315,13 +315,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    M("e5u11-l3-x1","Which sentence says that all the students in the class passed?",1,[
+    M("e5u11-l3-x1","Which sentence says that all the students in the class pass the exam?",1,[
       ["*Students who study hard pass the exam.*","Without commas, the sentence is only about some of the students: those who study hard."],
       ["*Students, who study hard, pass the exam.*","The commas show that *who study hard* is extra information. So the sentence says that all the students pass, and adds that they study hard."],
       ["*Students who study, hard pass the exam.*","The comma after *study* cuts the verb phrase *study hard* in two, so it’s wrong."],
       ["*Students who study hard, pass the exam.*","This comma stands between the subject and its verb, *pass*, so it’s wrong."]
     ]),
-    {id:"e5u11-l3-x2", type:"sort", q:"Does the sentence need the comma, or is it wrong with one? Sort the sentences.", buckets:["Comma is correct","Comma is wrong"], items:[
+    {id:"e5u11-l3-x2", type:"sort", q:"Is the comma in each sentence correct or wrong?", buckets:["Comma is correct","Comma is wrong"], items:[
       {t:"After the lesson, we had tea.", b:0, why:"*After the lesson* is an introductory phrase, so a comma follows it."},
       {t:"The teacher, is waiting for us.", b:1, why:"*The teacher* is the subject of *is waiting*. Don’t put a comma between a subject and its verb."},
       {t:"I like tea, but my brother likes coffee.", b:0, why:"The comma comes before *but*, which joins two full clauses here."},
@@ -685,9 +685,9 @@ ICA.addUnit({
      ["No. His dictionary had no effect on how Americans spell.","Many people used Webster’s dictionary and his spelling book, so they did have an effect."],
      ["He changed English spelling in every country, not only the US.","Webster’s influence was mostly in the US."]]),
    Q("e5u11-q08","e5u11-l1",3,"Why has English never had an official spelling reform?",0,[
-     ["No body controls English spelling, and many countries use it.","English has no academy, so nobody can order a reform. A reform would also have to choose one accent for the new spellings."],
+     ["No organization controls English spelling, and many countries use it.","English has no academy, so nobody can order a reform. A reform would also have to choose one accent for the new spellings."],
      ["Nobody has ever proposed a reform of English spelling.","People have suggested reforms for centuries, but only small changes have lasted."],
-     ["English spelling is already regular, so no reform is needed.","Many English spellings are irregular, and this lesson shows why."],
+     ["English spelling is already regular, so no reform is needed.","Many English spellings are irregular, mostly for historical reasons."],
      ["Johnson’s dictionary of 1755 was the official reform.","Many people used Johnson’s dictionary as a reference, but no authority had ordered a reform."]]),
    Q("e5u11-q09","e5u11-l1",2,"Why do *bite*, *meet* and *house* have letters that stand for different sounds than in Italian or Spanish?",3,[
      ["Because the words were borrowed from French after 1066.","*Bite*, *meet* and *house* are native English words."],

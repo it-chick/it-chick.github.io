@@ -124,12 +124,12 @@ ICA.addUnit({
       ["A family has to choose where to go on vacation","Deliberation","The family starts with a practical problem: what should we do?"],
       ["Two drivers shout insults after a minor accident","Eristic dialogue (quarrel)","The drivers want to hurt each other with words. They aren’t trying to settle anything."],
       ["A buyer and a seller agree on a price for a used bike","Negotiation","The buyer and the seller are making a deal. Neither needs to prove who is right."]]},
-    {id:"a1u11-l1-x3", after:3, type:"mcq", q:"In Moshman and Geil’s study, why did the authors think the groups did so much better than individuals?", options:[
+    {id:"a1u11-l1-x3", after:3, type:"mcq", q:"In Moshman and Geil’s study of a logic puzzle, groups did far better than people working alone. How did the authors explain this?", options:[
       {t:"The groups had more time", why:"The authors explained the result by how the groups reasoned, not by how much time they had."},
       {t:"Members reasoned together about the task", ok:true, why:"The authors gave the credit to collaborative reasoning. They didn’t think it was copying or peer pressure."},
       {t:"Each group followed its most confident member", why:"The authors argued that the group members weren’t just imitating one person."},
       {t:"The groups had already seen the answer", why:"The study doesn’t suggest that the groups had seen the answer before."}]},
-    {id:"a1u11-l1-x4", after:3, type:"mcq", q:"What is a fair limit on what the 1998 study shows?", options:[
+    {id:"a1u11-l1-x4", after:3, type:"mcq", q:"A 1998 study found that groups solved a logic puzzle far more often than people alone. Which is a fair limit on what this shows?", options:[
       {t:"It shows that groups always beat individuals", why:"This was one study of one puzzle, so it can’t show what groups always do."},
       {t:"It used a puzzle with one right answer, unlike most real disagreements", ok:true, why:"Many real questions have no single right answer, so the result may not carry over to them directly."},
       {t:"It shows that arguing makes people unhappy", why:"The study measured people’s answers. It didn’t measure their feelings."},
@@ -150,7 +150,7 @@ ICA.addUnit({
       {t:"Ask for the other person’s reason", why:"Asking shows that you’re listening, and it stops the scorekeeping."},
       {t:"Give your own reason, once", why:"Once you’ve heard their reason, add yours calmly."},
       {t:"Agree on what would settle it", why:"Now the disagreement leads to a next step."}]},
-    {id:"a1u11-l1-x8", after:9, type:"mcq", q:"In version 2 of the meeting example, Amira and Tomasz still disagree at the end. Why is it still a good argument?", options:[
+    {id:"a1u11-l1-x8", after:9, type:"mcq", q:"Amira wants to move a meeting, and Tomasz worries that a report would suffer. They listen, still disagree, and plan to check last month’s notes. Why is this still a good argument?", options:[
       {t:"Because Amira won", why:"Nobody won. Amira and Tomasz agreed on how to decide."},
       {t:"Because each knows the other’s reason and they agreed what would settle it", ok:true, why:"They now see the question more clearly and have a next step. A good argument can give you both, even if you don’t agree."},
       {t:"Because Tomasz gave in", why:"Tomasz didn’t give in. He still had his concern at the end."},
@@ -724,8 +724,8 @@ ICA.addUnit({
       {t:"“I hear you. I still think it’s too risky. Have I missed something?”", ok:true, why:"You show that you heard them, calmly repeat your view, and stay open to a new reason."},
       {t:"“Shouting doesn’t make you right.”", why:"This may be true, but now you’re talking about the person and not about the question."},
       {t:"Say nothing now, then quietly do it your own way later", why:"You’d be avoiding the disagreement instead of handling it."}]},
-    {id:"a1u11-l5-x8", after:8, type:"spot", q:"Tap the parts of Nomvula’s polite and firm version that do these jobs: acknowledge, give a fact, offer another option.", ask:"does one of those jobs", parts:[
-      {t:"“I can see why an earlier launch is attractive.", flag:true, why:"Nomvula shows that she understands why he wants an earlier launch."},
+    {id:"a1u11-l5-x8", after:8, type:"spot", q:"Tap the parts of Nomvula’s polite and firm reply that do these jobs: acknowledge, give a fact, offer another option.", ask:"does one of those jobs", parts:[
+      {t:"“I can see why an earlier launch is attractive.", flag:true, why:"Nomvula shows that she understands why someone would want an earlier launch."},
       " ",{t:"I’m worried about the testing, though.", flag:false, why:"Here she signals her concern clearly, but that isn’t one of the three jobs in this question."},
       " ",{t:"We have three weeks of tests left, and moving the date would leave one.", flag:true, why:"The three weeks of tests are a fact that supports her concern."},
       " ",{t:"If we launch with untested features, support calls could go up.", flag:false, why:"She describes a likely result. It’s useful, but it isn’t one of the three jobs."},
@@ -828,7 +828,7 @@ ICA.addUnit({
    try:[
     {id:"a1u11-l6-x1", after:0, type:"mcq", q:"What is the main lesson of the Abilene paradox for someone in a discussion?", options:[
       {t:"Never travel with your family on a hot day", why:"The story is about how groups decide, not about travel."},
-      {t:"Silence is often taken as agreement, so say your doubts", ok:true, why:"The family went on the trip because nobody said what they really wanted."},
+      {t:"Silence is often taken as agreement, so say your doubts", ok:true, why:"In the story, a family took a trip that nobody wanted, because nobody said what they really thought."},
       {t:"The leader should always decide alone, without asking", why:"Asking wasn’t the problem. The problem was that people stayed silent."},
       {t:"Agreement is always a bad sign in a group, so be suspicious of it", why:"Real agreement is fine. It’s a problem when everyone seems to agree but nobody really does."}]},
     {id:"a1u11-l6-x2", after:1, type:"match", q:"Match each contribution with its move.", pairs:[
@@ -859,7 +859,7 @@ ICA.addUnit({
       {t:"Start with a question", b:0, why:"A question is an easy way in, because you don’t risk much."},
       {t:"Let a pause be a pause", b:1, why:"If you don’t fill the pause, others have time to think."},
       {t:"Speak early", b:0, why:"It’s easier to come in before the discussion speeds up."}]},
-    {id:"a1u11-l6-x7", after:7, type:"spot", q:"Tap the parts of Wei Ling’s contribution that link, ask and hand back.", ask:"links, asks or hands back", parts:[
+    {id:"a1u11-l6-x7", after:7, type:"spot", q:"Wei Ling speaks up in a discussion. Tap the parts that link to the last point, ask a question or hand the turn back.", ask:"links, asks or hands back", parts:[
       {t:"“Can I add something?", flag:false, why:"Wei Ling signals that she wants to speak. She isn’t linking, asking about the content or handing back yet."},
       " ",{t:"On the distance question:", flag:true, why:"With these words, Wei Ling links to what Ryan just said."},
       " ",{t:"the farm sends its own bus.", flag:false, why:"The bus is a fact, and it’s the point that she wants to make. It isn’t a link."},
@@ -980,7 +980,7 @@ ICA.addUnit({
       {t:"“What would a better schedule need to do for you?”", ok:true, why:"This question is open and specific. Everyone has an answer, and the leader doesn’t know it yet."},
       {t:"“Isn’t the new schedule better than the old one we had last year?”", why:"This is a leading question, because people can hear which answer you want."},
       {t:"“Do you like the schedule?”", why:"This is a yes-or-no question, so people will probably give a short answer."}]},
-    {id:"a1u11-l7-x3", after:2, type:"mcq", q:"Why start with a round, one short answer from each person?", options:[
+    {id:"a1u11-l7-x3", after:2, type:"mcq", q:"Why start a discussion with a round, with one short answer from each person?", options:[
       {t:"It gets every voice in early", ok:true, why:"When everyone has spoken early, it’s easier for all of them to speak again later."},
       {t:"It saves time, so the meeting can finish early", why:"A round takes a few minutes. You do it for balance, not to save time."},
       {t:"It lets the leader skip the discussion and decide alone", why:"The round starts the discussion and doesn’t replace it."},
@@ -1125,9 +1125,9 @@ ICA.addUnit({
       {t:"Between minute 1 and minute 6 of a seven-minute speech", ok:true, why:"The first and the last minute are protected time, so points are allowed in between."},
       {t:"Only after the speech has ended and the speaker is seated", why:"Points of information are offered while the speech is still going on."},
       {t:"Only in the last minute", why:"The last minute is protected, so no points are allowed then."}]},
-    {id:"a1u11-l8-x3", after:2, type:"mcq", q:"What must the Closing Government team do in BP?", options:[
+    {id:"a1u11-l8-x3", after:2, type:"mcq", q:"In British Parliamentary debate, what must the Closing Government team do?", options:[
       {t:"Repeat the opening team’s arguments more clearly", why:"The team gets little credit for repeating arguments. They have to add something different."},
-      {t:"Add new material for their side", ok:true, why:"The manual says that their material must be distinct from the opening team’s."},
+      {t:"Add new material for their side", ok:true, why:"The championship debating manual says that their material must be distinct from the opening team’s."},
       {t:"Argue against Opening Government", why:"Both teams are on the same side, so Closing Government must stay consistent with Opening Government."},
       {t:"Stay silent unless asked a question", why:"Both closing speakers give full speeches."}]},
     {id:"a1u11-l8-x4", after:4, type:"match", q:"Match each format with its description.", pairs:[
@@ -1259,7 +1259,7 @@ ICA.addUnit({
       {t:"The strongest, fairest version of the other side’s view", ok:true, why:"A steelman is the opposite of a straw man, which makes the other view look weaker."},
       {t:"A speaker who never changes their mind, however good the other side’s arguments are", why:"Someone who never changes their mind is stubborn. That has nothing to do with a steelman."},
       {t:"The judge in a debate", why:"The word “steelman” has nothing to do with judging."}]},
-    {id:"a1u11-l9-x3", after:2, type:"match", q:"Match each step of the four-step pattern with an example.", pairs:[
+    {id:"a1u11-l9-x3", after:2, type:"match", q:"Match each step of a four-step rebuttal with an example.", pairs:[
       ["They say…","“They say the new bus route saves time.”","This sentence states the other side’s point fairly."],
       ["But…","“But it skips the hospital stop.”","This sentence gives your answer to their point."],
       ["Because…","“Because the new route uses the highway.”","This sentence gives your reason or evidence."],
@@ -1269,7 +1269,7 @@ ICA.addUnit({
       ["“That assumes the cheapest option is always best.”","The warrant","The speaker says the hidden link out loud and questions it."],
       ["“If that’s true, shouldn’t we also close on Mondays?”","The warrant, taken further","The speaker shows where the warrant would lead if you followed it further."],
       ["“Speed matters, but so does getting it right.”","An opposing warrant","The speaker puts a competing value, getting it right, next to speed."]]},
-    {id:"a1u11-l9-x5", after:4, type:"mcq", q:"Which sentence weighs, rather than denies?", options:[
+    {id:"a1u11-l9-x5", after:4, type:"mcq", q:"Which sentence weighs the other side’s point instead of just denying it?", options:[
       {t:"“That’s simply not true.”", why:"The speaker only denies the point and gives no reason."},
       {t:"“Even if it costs more at first, the savings come back every week.”", ok:true, why:"The speaker accepts part of the point and then compares the size of the two effects."},
       {t:"“You don’t understand the issue.”", why:"This attacks the person instead of the argument."},
@@ -1432,7 +1432,7 @@ ICA.addUnit({
       ["You agree with part","“I still think we need a rule, but I’m less sure it should be this strict.”","You’ve changed your mind partly, and you say which part changed."],
       ["You need to check","“Good point. Let me check it and come back to you.”","You honestly need more time. You aren’t refusing to answer."]]},
     {id:"a1u11-l10-x8", after:9, type:"sort", q:"Is each one a good reason to change your mind, or not a reason?", buckets:["Good reason","Not a reason"], items:[
-      {t:"New, reliable figures that contradict your view", b:0, why:"New evidence is a very good reason to move your dial."},
+      {t:"New, reliable figures that contradict your view", b:0, why:"New evidence is a very good reason to change your mind."},
       {t:"The same claim repeated more loudly", b:1, why:"When you hear a claim many times, it can feel true, but that doesn’t make it true."},
       {t:"A warrant you hadn’t thought of, that makes sense", b:0, why:"If you hear a new reason and it makes sense, you can change your mind because of it."},
       {t:"Everyone else in the room agreeing", b:1, why:"If the others give no reasons, this is just a bandwagon."},
@@ -1527,7 +1527,7 @@ ICA.addUnit({
       ["Answering the other side","Restate fairly, then four steps","You learned how to restate fairly and use the four steps in lesson 9."],
       ["Making your claim harder to attack","A qualifier and an “unless”","You learned about qualifiers and the “unless” in lesson 2."],
       ["Hearing “Either… or…”","Ask: “Are those the only two options?”","You learned to answer a fallacy with a question in lesson 3."]]},
-    {id:"a1u11-l11-x2", after:1, type:"mcq", q:"Using the fact card, which is a warrant for the side for the motion?", options:[
+    {id:"a1u11-l11-x2", after:1, type:"mcq", q:"A debate motion says a town should make its main street car-free on Saturdays. You’re in favor. Which of these lines is a warrant?", options:[
       {t:"“About 18% more people walked on the street during the four Saturdays of the trial.”", why:"The 18% is a fact from the trial, so it’s grounds."},
       {t:"“More people passing usually means more people coming into stores.”", ok:true, why:"This general idea links the fact that more people walked there to the claim that it’s good for the street."},
       {t:"“The town should make the street car-free.”", why:"This is what the side wants people to accept, so it’s the claim."},
@@ -1537,11 +1537,11 @@ ICA.addUnit({
       {t:"“Some stores that sell heavy goods lost sales, and customers may not carry heavy items 300 meters.”", ok:true, why:"This uses a fact from the card, gives a clear reason and states both fairly."},
       {t:"“They want everyone to drive everywhere, all the time, even for short trips around the corner.”", why:"This makes their view much more extreme than it is."},
       {t:"“A few people disagree.”", why:"This makes the other side look too weak, because 15 of 30 store owners are against the motion."}]},
-    {id:"a1u11-l11-x4", after:3, type:"mcq", q:"You argue for the motion. Which sentence is a good qualifier?", options:[
+    {id:"a1u11-l11-x4", after:3, type:"mcq", q:"You argue for a car-free main street on Saturdays. In a test, some stores lost sales. Which sentence is a good qualifier?", options:[
       {t:"“Every store will gain.”", why:"This is too strong, because some stores lost sales in the trial."},
       {t:"“We aren’t saying every store will gain.”", ok:true, why:"With this sentence, you only claim what the evidence supports."},
       {t:"“Cars are terrible.”", why:"This doesn’t limit your claim, and it isn’t about this street either."},
-      {t:"“Obviously this is right.”", why:"“Obviously” does the opposite of a qualifier, and 38% of residents are against the motion."}]},
+      {t:"“Obviously this is right.”", why:"“Obviously” does the opposite of a qualifier: it suggests that nobody could doubt you."}]},
     {id:"a1u11-l11-x5", after:5, type:"mcq", q:"The other side says, “Every successful town center has done this, so we should too.” What is the best reply?", options:[
       {t:"“That’s a bandwagon fallacy.”", why:"This only puts a label on the argument, and a question works better."},
       {t:"“Is it right for our street, with our stores?”", ok:true, why:"This question shows what’s missing in the argument, and it doesn’t use a label."},
@@ -1558,9 +1558,9 @@ ICA.addUnit({
       {t:"Because there was no time to write a new one", why:"We repeat the task on purpose."},
       {t:"So you can memorize the answer word for word before the second recording", why:"You’re practicing how to argue well, so you don’t need to memorize an answer."},
       {t:"Because the first take was wrong", why:"Your first take wasn’t a mistake. It shows where you started."}]},
-    {id:"a1u11-l11-x8", after:9, type:"mcq", q:"In your final take, you argue for a different side from your starting take. What does that mean?", options:[
+    {id:"a1u11-l11-x8", after:9, type:"mcq", q:"You practice debating. Your second recording argues the opposite side from your first one. What does that mean when you compare them?", options:[
       {t:"Your final take doesn’t count", why:"Your take counts, because it matters how you argued and not which side you were on."},
-      {t:"Nothing bad: the comparison is about how you argued", ok:true, why:"If you changed sides after thinking about it, that can be a sign of the skill from lesson 10."},
+      {t:"Nothing bad: the comparison is about how you argued", ok:true, why:"If you changed sides after thinking about it, that can be a sign that you listen to good reasons."},
       {t:"You should record it again on your first side", why:"You don’t need to record it again."},
       {t:"Your first take was a quarrel", why:"The side you took doesn’t tell you whether it was a quarrel."}]}
    ],
@@ -1838,11 +1838,11 @@ ICA.addUnit({
   ],
   bank:[
    /* ---- Lesson 1 ---- */
-   {id:"a1u11-q01", lesson:"a1u11-l1", level:1, q:"In this unit, what does “an argument” mean?", options:[
+   {id:"a1u11-q01", lesson:"a1u11-l1", level:1, q:"In a discussion or debate, what does “an argument” mean?", options:[
      {t:"A fight with raised voices", why:"A fight with raised voices is a quarrel."},
      {t:"A claim with reasons", ok:true, why:"In this sense, friends can have an argument and stay calm."},
      {t:"Any conversation in which two people want different things at the same time", why:"If people want different things, that’s a conflict. In an argument, they give reasons."},
-     {t:"A speech with no questions", why:"In this unit, the word has nothing to do with whether there are questions in a speech."}]},
+     {t:"A speech with no questions", why:"The word has nothing to do with whether there are questions in a speech."}]},
    {id:"a1u11-q02", lesson:"a1u11-l1", level:2, q:"Which line shows that a discussion is turning into a quarrel?", options:[
      {t:"“What makes you think the train is faster?”", why:"The speaker asks for reasons, so it’s still an argument."},
      {t:"“The train takes forty minutes; the bus takes an hour.”", why:"The speaker states facts about the question, so it’s still an argument."},
@@ -1962,7 +1962,7 @@ ICA.addUnit({
      {t:"You should stop asking questions", why:"It was fair to ask your question."},
      {t:"You have won and can move on", why:"You don’t win a discussion just because of one gap."}]},
    /* ---- Lesson 5 ---- */
-   {id:"a1u11-q25", lesson:"a1u11-l5", level:1, q:"What does “polite and firm” mean in this unit?", options:[
+   {id:"a1u11-q25", lesson:"a1u11-l5", level:1, q:"What does “polite and firm” mean when you disagree with someone?", options:[
      {t:"Agreeing with everyone politely", why:"If you agree with everyone, nobody hears your own view."},
      {t:"Respectful delivery and a clear view", ok:true, why:"You can soften how you say something without changing what you say."},
      {t:"Saying what you think as strongly as possible", why:"If you’re as strong as possible, the respect may disappear."},
@@ -2013,7 +2013,7 @@ ICA.addUnit({
      {t:"Prepare one point and come in early", ok:true, why:"If you’ve prepared your point and signal early and briefly, it’s easier to join in."},
      {t:"Send all your ideas by email after the meeting", why:"This is useful sometimes, but by then the group has already decided."},
      {t:"Speak louder than everyone else", why:"The problem isn’t how loudly you speak. You need a way to come in."}]},
-   {id:"a1u11-q35", lesson:"a1u11-l6", level:2, q:"What should a contribution usually end with?", options:[
+   {id:"a1u11-q35", lesson:"a1u11-l6", level:2, q:"In a discussion, what should your contribution usually end with?", options:[
      {t:"Handing the turn back", ok:true, why:"You can ask “What do others think?” or leave a clear pause."},
      {t:"A second and third point, while you have everyone’s attention", why:"It’s better to make one point and then stop."},
      {t:"An apology", why:"You don’t need to apologize, and it makes your point weaker."},
@@ -2049,7 +2049,7 @@ ICA.addUnit({
      {t:"“What would make this a bad idea?”", ok:true, why:"The question asks for doubts, so people are more likely to share them. That helps against the Abilene paradox."},
      {t:"“Who disagrees with me?”", why:"If people disagree now, they have to oppose the leader."},
      {t:"“Can we vote right now, with a show of hands, before anyone leaves the room?”", why:"In a quick public vote, people may hide their doubts."}]},
-   {id:"a1u11-q42", lesson:"a1u11-l7", level:2, q:"Which belongs in a good closing?", options:[
+   {id:"a1u11-q42", lesson:"a1u11-l7", level:2, q:"Which belongs in a good closing of a discussion?", options:[
      {t:"The leader’s own long opinion", why:"The leader’s own opinion isn’t one of the closing jobs."},
      {t:"Who does what, by when", ok:true, why:"A decision only becomes real when people know the next steps."},
      {t:"A new topic for discussion", why:"A new topic opens the discussion again when it should be ending."},
@@ -2070,7 +2070,7 @@ ICA.addUnit({
      {t:"One against one, often about values", ok:true, why:"This format also has cross-examination, and debaters use a value and a criterion."},
      {t:"Two teams of three with cross-examination", why:"Karl Popper debate has two teams of three with cross-examination."},
      {t:"A whole class voting on every point", why:"In Lincoln–Douglas debate, there’s no class that votes on every point."}]},
-   {id:"a1u11-q46", lesson:"a1u11-l8", level:2, q:"What should the last speaker on a side do?", options:[
+   {id:"a1u11-q46", lesson:"a1u11-l8", level:2, q:"In a debate, what should the last speaker on a side do?", options:[
      {t:"Bring a brand-new argument", why:"The other side has no chance to answer an argument that comes so late."},
      {t:"Sum up the main clashes", ok:true, why:"The last speaker weighs the arguments and doesn’t add new ones."},
      {t:"Repeat the first speech word for word", why:"If the speaker repeats the first speech, the side gains nothing."},
@@ -2091,7 +2091,7 @@ ICA.addUnit({
      {t:"Listing points of agreement", why:"You list the points of agreement second."},
      {t:"Criticism or rebuttal", ok:true, why:"You only criticize after the other three steps."},
      {t:"Mentioning what you learned", why:"You mention what you learned third."}]},
-   {id:"a1u11-q50", lesson:"a1u11-l9", level:2, q:"What are the four steps of the refutation pattern in this unit?", options:[
+   {id:"a1u11-q50", lesson:"a1u11-l9", level:2, q:"What are the four steps of a clear refutation (answering an argument)?", options:[
      {t:"First, second, third, finally", why:"These words are signposts that help listeners follow a speech."},
      {t:"They say, but, because, therefore", ok:true, why:"You state their point, give your answer, add your reason and say why it matters."},
      {t:"Claim, grounds, warrant, backing", why:"These are parts of Toulmin’s model."},
@@ -2153,12 +2153,12 @@ ICA.addUnit({
      {t:"To make the debate longer", why:"Nobody votes twice just to make the debate longer."},
      {t:"Because official rules always require it", why:"Official rules don’t always require this. We do it in this mini-debate."},
      {t:"So the chair can vote twice and decide the result if the two sides finish with the same score", why:"The chair stays neutral and doesn’t decide the result."}]},
-   {id:"a1u11-q62", lesson:"a1u11-l11", level:2, q:"In your opening, which sentence makes your claim harder to attack?", options:[
-     {t:"“Every store will gain.”", why:"This is too strong for the evidence that you have."},
-     {t:"“We aren’t saying every store will gain.”", ok:true, why:"The sentence has a qualifier that fits the evidence."},
+   {id:"a1u11-q62", lesson:"a1u11-l11", level:2, q:"In a debate about a car-free street, which sentence makes your claim harder to attack?", options:[
+     {t:"“Every store will gain.”", why:"This is too strong. One store with lower sales would be enough to prove you wrong."},
+     {t:"“We aren’t saying every store will gain.”", ok:true, why:"The sentence has a qualifier, so one store with lower sales can’t prove you wrong."},
      {t:"“Anyone who disagrees hasn’t thought about it.”", why:"This attacks the people on the other side."},
      {t:"“This is obviously right.”", why:"You give no support for this claim, so it’s easy to challenge."}]},
-   {id:"a1u11-q63", lesson:"a1u11-l11", level:3, q:"The other side says, “Either we keep cars on the street, or it turns into a street of cafés and nothing else.” What is the best rebuttal move?", options:[
+   {id:"a1u11-q63", lesson:"a1u11-l11", level:3, q:"In a debate about a trial of a car-free street, the other side says, “Either we keep cars, or it turns into a street of cafés and nothing else.” What is the best rebuttal move?", options:[
      {t:"“That’s a false dilemma, and everyone in this room can see it.”", why:"This only puts a label on the argument, and a question works better."},
      {t:"“Only two options? All the stores stayed open in the trial.”", ok:true, why:"You ask a question and add a fact from the trial."},
      {t:"“You just don’t like cafés.”", why:"This attacks the person and doesn’t answer the argument."},
@@ -2168,7 +2168,7 @@ ICA.addUnit({
      {t:"Why your side wins the clash", why:"A closing speech should say why your side wins the clash."},
      {t:"A brand-new argument", ok:true, why:"The other side can’t answer an argument that you first make in your closing."},
      {t:"A short summary line", why:"A short summary line is a good way to end a closing speech."}]},
-   {id:"a1u11-q65", lesson:"a1u11-l11", level:3, q:"In your final recording you notice that you stated the other side’s strongest point fairly, but rushed the numbers. What is the most useful note?", options:[
+   {id:"a1u11-q65", lesson:"a1u11-l11", level:3, q:"You listen to a recording of your debate practice. You stated the other side’s strongest point fairly, but rushed the numbers. What is the most useful note?", options:[
      {t:"“Everything is worse.”", why:"This is too general, so you don’t know what to work on."},
      {t:"“Better: fair restatement. Next: slower numbers.”", ok:true, why:"The note says what got better and what to work on next."},
      {t:"“Delete both takes and record them again from the start.”", why:"Keep both takes, because you can compare them."},

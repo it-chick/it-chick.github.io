@@ -471,7 +471,7 @@ ICA.addUnit({
       {t:"Decide whether that curve shifts right or left", why:"When you know which curve it is, decide on the direction. If there’s more at every price, the curve shifts right, and if there’s less, it shifts left."},
       {t:"Find the new equilibrium and compare price and quantity", why:"Your prediction comes from comparing the new equilibrium with the first one, so this step is last."}
     ]},
-    {id:"e2u14-l4-x2", after:1, type:"mcq", q:"A disease kills many pigs in a large pork-producing country. Using the four steps, what happens in that country’s pork market?", options:[
+    {id:"e2u14-l4-x2", after:1, type:"mcq", q:"A disease kills many pigs in a large pork-producing country. What happens in that country’s pork market?", options:[
       {t:"Supply shifts left; the price rises and the quantity falls", ok:true, why:"The disease hits sellers, so supply shifts left. At the old price there’s now a shortage, so the price rises and less pork is sold."},
       {t:"Demand shifts left; the price falls and the quantity falls", why:"The disease affects producers, not what buyers want. (If people were afraid to eat pork, demand could fall too, but the direct effect is on supply.)"},
       {t:"Supply shifts left; the price falls and the quantity rises", why:"When supply shifts left, price and quantity do move in opposite directions, but the price goes **up**."},
@@ -482,7 +482,7 @@ ICA.addUnit({
       {v:18.75, tol:0.1, why:"18.75% is the price rise as a share of the old price (0.30 ÷ 1.60). The question asks about the share of the tax."},
       {v:100, tol:0, why:"Buyers would only pay 100% if the price rose by the full 0.40. It rose by 0.30."}
     ], hint2:"Price rise ÷ tax × 100."},
-    {id:"e2u14-l4-x4", after:3, type:"sort", q:"For each event, what happens to the **equilibrium price** in the named market? (One shock each.)", buckets:["Price rises","Price falls"], items:[
+    {id:"e2u14-l4-x4", after:3, type:"sort", q:"For each event, what happens to the **equilibrium price** in the market in parentheses? Count only that one event.", buckets:["Price rises","Price falls"], items:[
       {t:"A celebrity makes a brand of sneakers fashionable (sneakers)", b:0, why:"More people want these sneakers, so demand shifts right. The price and the quantity both rise."},
       {t:"A new factory doubles the world’s output of solar panels (solar panels)", b:1, why:"There are many more solar panels, so supply shifts right. The price falls and the quantity rises."},
       {t:"A drought cuts the wheat harvest (wheat)", b:0, why:"There’s less wheat, so supply shifts left. The price rises and the quantity falls."},
@@ -730,7 +730,7 @@ ICA.addUnit({
       {v:3000, tol:0, why:"You used the equilibrium quantity (12,000 − 9,000). Subtract what is **offered at 800**, which is 7,000."},
       {v:12000, tol:0, why:"12,000 is the quantity wanted at 800 dollars. Subtract the quantity offered."}
     ]},
-    {id:"e2u14-l6-x2", after:0, type:"mcq", q:"The market rent for a type of apartment is 600 euros a month. The city sets a maximum rent of 750 euros. What happens, according to the simple model?", options:[
+    {id:"e2u14-l6-x2", after:0, type:"mcq", q:"The market rent for a type of apartment is 600 euros a month. The city sets a maximum rent of 750 euros. What happens, according to the simple supply and demand model?", options:[
       {t:"Nothing: the ceiling is above the market rent, so it isn’t binding", ok:true, why:"The market rent of 600 euros is already allowed. A ceiling only matters if it’s below the equilibrium."},
       {t:"A shortage of apartments appears", why:"A ceiling only causes a shortage when it’s **below** the market rent."},
       {t:"Rents rise to 750 euros", why:"A ceiling is a maximum, not a target. The market still settles at 600 euros."},
@@ -754,12 +754,12 @@ ICA.addUnit({
       " ",
       {t:"Germany’s 2015 minimum wage raised pay, and a major study found no fall in employment.", flag:false, why:"This sentence is accurate. The study is by Dustmann and others (2022)."},
       " ",
-      {t:"The Seattle study found that hours in low-wage jobs fell.", flag:false, why:"This sentence is accurate. The study is by Jardim and others (2022)."},
+      {t:"A study of Seattle’s minimum wage found that hours in low-wage jobs fell.", flag:false, why:"This sentence is accurate. The study is by Jardim and others (2022)."},
       " ",
       {t:"So economists agree that any minimum wage, however high, is harmless.", flag:true, why:"Nearly everyone agrees that a very high minimum wage, compared with local wages, would cost jobs. The debate is about where that line is."}
     ]},
     {id:"e2u14-l6-x6", after:4, type:"mcq", q:"Why can a minimum wage raise pay without cutting jobs in the monopsony model?", options:[
-      {t:"The employer was paying less than a competitive wage, so a floor can raise pay and still be worth hiring at", ok:true, why:"Because the employer could set wages, it kept pay low and hired fewer people than a competitive market would. A moderate floor removes that gap."},
+      {t:"The employer paid less than a competitive wage, so workers are still worth hiring at a higher legal minimum", ok:true, why:"Because the employer could set wages, it kept pay low and hired fewer people than a competitive market would. A moderate floor removes that gap."},
       {t:"Employers in monopsony don’t care about costs", why:"These employers do care about costs. But they had been paying workers less than their value to the firm."},
       {t:"The minimum wage shifts labor demand to the right", why:"A wage floor doesn’t change what each worker is worth to the employer, so it doesn’t shift labor demand."},
       {t:"In monopsony, there are no limits: any minimum wage raises employment", why:"There’s a limit in the monopsony model too. Above a certain level, a minimum wage costs jobs again."}
@@ -1256,7 +1256,7 @@ ICA.addUnit({
       {v:1350, tol:0, why:"1,350 is only factory Y’s cost under the rule. Compare the total costs of the two plans."},
       {v:30, tol:0, why:"30 is the difference in cost per tonne (45 − 15). Work out the total cost of each plan first."}
     ], hint2:"Total cost of each plan, then subtract."},
-    {id:"e2u14-l10-x4", after:4, type:"match", q:"Match each policy to the fix it uses.", pairs:[
+    {id:"e2u14-l10-x4", after:4, type:"match", q:"Each example deals with pollution. Match it to the type of solution it uses.", pairs:[
       ["A legal maximum on soot from each chimney","Rules (command and control)","The law sets a direct limit, and it’s the same for every firm."],
       ["A charge per tonne of CO₂ emitted","Pigouvian tax","The charge puts a price on the harm, and the polluter pays it."],
       ["A fixed number of tradable permits for sulfur dioxide","Cap and trade","The total number of permits is fixed, and firms trade the right to emit."],
@@ -1483,12 +1483,12 @@ ICA.addUnit({
     ], hint2:"Share good × value good + share faulty × value faulty."},
     {id:"e2u14-l12-x2", after:1, type:"sort", q:"Is each one an example of **adverse selection** or **moral hazard**?", buckets:["Adverse selection (before the deal)","Moral hazard (after the deal)"], items:[
       {t:"People who expect to need dental work are the most eager to buy dental insurance", b:0, why:"These people know something that the insurer doesn’t know before the deal, and this changes who signs up."},
-      {t:"A renter with a deposit returned whatever happens takes less care of the apartment", b:1, why:"The renter’s behavior changes after the deal, because someone else bears the cost."},
+      {t:"A renter who will get the deposit back whatever happens takes less care of the apartment", b:1, why:"The renter’s behavior changes after the deal, because someone else bears the cost."},
       {t:"Drivers with the riskiest habits choose the plan with the lowest deductible", b:0, why:"The drivers know how risky their habits are, and the insurer doesn’t. That affects which plan they pick."},
       {t:"A firm that expects a government rescue takes bigger risks", b:1, why:"The firm feels protected by the expected rescue, and this changes how it behaves."},
       {t:"Owners of the best used cars refuse to sell at the average price", b:0, why:"The buyers can’t see how good a car is, and this changes which owners sell. It’s the lemons problem."}
     ]},
-    {id:"e2u14-l12-x3", after:2, type:"match", q:"Match each response to the information problem it uses.", pairs:[
+    {id:"e2u14-l12-x3", after:2, type:"match", q:"Each response helps when one side of a deal knows more than the other. Match it to its name.", pairs:[
       ["A seller offers a two-year warranty on a used car","Signaling","A warranty is a costly promise, and only a seller who is confident about the car can afford it."],
       ["An insurer offers a cheap plan with a high deductible and a more expensive plan with a low one","Screening","When customers choose between the two plans, they reveal how risky they are."],
       ["A law requires sellers to disclose known faults","Rules","The government requires sellers to share their information."],
@@ -1501,7 +1501,7 @@ ICA.addUnit({
       {t:"Adverse selection", why:"Adverse selection is an information problem between two sides of a deal. Ana is making a personal choice over time."}
     ]},
     {id:"e2u14-l12-x5", after:4, type:"spot", q:"A news article about nudges. Tap each sentence that is **inaccurate or overstated**.", ask:"inaccurate or overstated", parts:[
-      {t:"In Madrian and Shea’s study, the share of new workers in the plan rose from 37% to about 86%.", flag:false, why:"This sentence reports the study’s figures accurately."},
+      {t:"In Madrian and Shea’s study, automatic sign-up raised the share of new workers in a retirement savings plan from 37% to about 86%.", flag:false, why:"This sentence reports the study’s figures accurately."},
       " ",
       {t:"This proves that every nudge has large effects.", flag:true, why:"This is overstated. DellaVigna and Linos (2022) found an average effect of 1.4 percentage points in trials by nudge units."},
       " ",
@@ -1898,9 +1898,9 @@ ICA.addUnit({
    /* ---- Lesson 1 (e2u14-l1) ---- */
    {id:"e2u14-q01", lesson:"e2u14-l1", level:1, q:"What does the law of demand say?", options:[
      {t:"Other things equal, a higher price lowers the quantity demanded", ok:true, why:"Only the price changes here, and buyers respond by wanting less."},
-     {t:"Higher demand for a good always leads to a higher price for that good", why:"This describes how markets reach a new price (Lesson 4), which isn’t the law of demand."},
+     {t:"Higher demand for a good always leads to a higher price for that good", why:"This describes how markets reach a new price, which isn’t the law of demand."},
      {t:"People always buy more when they earn more", why:"This is true only for normal goods, and it’s about income, not price."},
-     {t:"Sellers offer more at higher prices", why:"This is the law of supply, and it’s about sellers (Lesson 2)."}]},
+     {t:"Sellers offer more at higher prices", why:"This is the law of supply, and it’s about sellers."}]},
    {id:"e2u14-q02", lesson:"e2u14-l1", level:1, q:"On a standard demand-and-supply graph, what goes on the vertical axis (up)?", options:[
      {t:"Price", ok:true, why:"By tradition, price goes up the side of the graph and quantity goes across."},
      {t:"Quantity", why:"Quantity goes across the bottom, on the horizontal axis."},
@@ -1963,7 +1963,7 @@ ICA.addUnit({
      {t:"The price the government thinks is fair", why:"The equilibrium comes from buyers and sellers, and it doesn’t tell you what’s fair."},
      {t:"The highest price any buyer would pay", why:"The highest price a buyer would pay is one point on the demand curve. It isn’t where demand meets supply."},
      {t:"The price at which sellers make the most profit from all of the goods that they sell", why:"At equilibrium, buyers and sellers are in balance. It isn’t about the best result for one side."}]},
-   {id:"e2u14-q14", lesson:"e2u14-l3", level:1, q:"Which is **not** one of the three jobs of a price described in this lesson?", options:[
+   {id:"e2u14-q14", lesson:"e2u14-l3", level:1, q:"Which is **not** one of the main jobs of a price in a market?", options:[
      {t:"Guaranteeing that everyone gets what they need", ok:true, why:"When a price rations goods, they go to people who are willing and able to pay. That doesn’t guarantee that everyone’s needs are met."},
      {t:"Signaling that a good has become scarcer or more plentiful", why:"A price does do this. It’s the job called the signal."},
      {t:"Giving buyers and sellers an incentive to respond", why:"A price does do this. It’s the job called the incentive."},
@@ -1989,7 +1989,7 @@ ICA.addUnit({
      {t:"The concert was in equilibrium at 50 dollars, since every ticket was sold", why:"At equilibrium, everyone who’s willing to pay the price gets a ticket. There wouldn’t be a rush, or tickets resold at four times the price."},
      {t:"Resellers created the shortage", why:"The low fixed price caused the shortage, and the resellers responded to it."}]},
    /* ---- Lesson 4 (e2u14-l4) ---- */
-   {id:"e2u14-q19", lesson:"e2u14-l4", level:1, q:"In the four-step method, what is step 2?", options:[
+   {id:"e2u14-q19", lesson:"e2u14-l4", level:1, q:"Economists can analyze how an event affects a market in four steps. What is step 2?", options:[
      {t:"Decide whether the event affects demand or supply", ok:true, why:"In this step, you ask who is directly affected: buyers or sellers."},
      {t:"Find the new equilibrium", why:"You find the new equilibrium in step 4."},
      {t:"Draw the market before the event", why:"You draw the market before the event in step 1."},
@@ -2014,7 +2014,7 @@ ICA.addUnit({
      {t:"She is right: falling sales always mean demand fell", why:"Sales can also fall because the price is higher, along the same demand curve."},
      {t:"The tax shifted demand to the right", why:"If demand shifted to the right, sales would rise. And the tax affects the sellers’ costs."},
      {t:"Prices can’t rise if demand falls, so the data must be wrong somehow", why:"The data don’t have to be wrong, because they fit a supply shift well."}]},
-   {id:"e2u14-q24", lesson:"e2u14-l4", level:3, q:"A grain suddenly becomes fashionable and its price doubles. Two years later the price is only 30% above the old level. Which explanation fits the lesson best?", options:[
+   {id:"e2u14-q24", lesson:"e2u14-l4", level:3, q:"A grain suddenly becomes fashionable and its price doubles. Two years later the price is only 30% above the old level. Which explanation is best?", options:[
      {t:"New farmers started growing it, shifting supply right", ok:true, why:"The high price attracted new sellers over time. This second shock, to supply, pulled the price back part of the way."},
      {t:"Demand kept rising, which lowered the price", why:"When demand rises, it pushes the price up, not down."},
      {t:"The higher price shifted demand left", why:"When the price changes, buyers move along the curve. Demand doesn’t shift."},
@@ -2045,7 +2045,7 @@ ICA.addUnit({
      {t:"Income will rise by about 30%", why:"Income would only rise by 30% if the price didn’t change. But when farmers sell far more, the price goes down."},
      {t:"Prices will rise, because there is more to sell", why:"When there’s more supply, the equilibrium price falls."},
      {t:"Nothing changes, because demand is inelastic", why:"Inelastic demand means that the price has to fall a lot before the extra crop is sold. That’s a big change."}]},
-   {id:"e2u14-q30", lesson:"e2u14-l5", level:3, q:"A government wants a tax that raises steady revenue **and** a tax that changes behavior strongly. Which pairing fits elasticity best?", options:[
+   {id:"e2u14-q30", lesson:"e2u14-l5", level:3, q:"A government wants one tax that raises steady revenue, and another that strongly changes behavior. What does elasticity suggest?", options:[
      {t:"For steady revenue, tax a good with inelastic demand; for behavior change, the response must be large", ok:true, why:"With inelastic demand, people keep buying, so revenue is steady. To change behavior, people have to respond, and with inelastic demand they don’t respond much."},
      {t:"Both goals are met best by taxing goods with elastic demand, because people buy those goods often and in large amounts", why:"With elastic demand, people switch to other goods. Then there’s less to tax, and revenue shrinks."},
      {t:"Elasticity doesn’t affect tax revenue", why:"Revenue depends on how much people still buy after the tax, and that’s what elasticity measures."},
@@ -2061,13 +2061,13 @@ ICA.addUnit({
      {t:"A market with one seller of a product", why:"If there’s one seller of a product, the market is a monopoly."},
      {t:"A market where the government sets all the wages for every kind of job", why:"Monopsony is about the power of employers. It doesn’t mean that the government sets wages."},
      {t:"A labor market with a minimum wage", why:"A minimum wage is a rule, but monopsony describes the structure of the market."}]},
-   {id:"e2u14-q33", lesson:"e2u14-l6", level:2, q:"In the San Francisco study (Diamond, McQuade and Qian, 2019), which pair of findings appeared together?", options:[
+   {id:"e2u14-q33", lesson:"e2u14-l6", level:2, q:"In a study of rent control in San Francisco (Diamond, McQuade and Qian, 2019), which pair of findings appeared together?", options:[
      {t:"Covered tenants were more likely to stay, and landlords cut the supply of rental housing", ok:true, why:"The study found a benefit for tenants who already lived there. It also found a fall in rental supply, which raised rents across the city."},
      {t:"Rents fell everywhere in the city, and builders added many more new apartments for people to rent", why:"Rents across the city rose by 5.1%, and covered landlords cut rental supply."},
      {t:"Nothing changed for tenants or landlords", why:"Both groups changed what they did: more tenants stayed, and landlords cut supply."},
      {t:"Tenants moved more often, and supply rose", why:"The study found the opposite of both of these."}]},
    {id:"e2u14-q34", lesson:"e2u14-l6", level:2, q:"Region X’s minimum wage is 45% of its median wage. Region Y’s is 70%. Other things equal, where is a 10% rise in the minimum more likely to cut jobs?", options:[
-     {t:"Region Y, because its minimum is already close to typical wages", ok:true, why:"Both models agree that it matters how high the minimum is compared with local wages. Region Y’s minimum affects many more jobs."},
+     {t:"Region Y, because its minimum is already close to typical wages", ok:true, why:"It matters how high the minimum is compared with local wages, whether or not employers have power over pay. Region Y’s minimum affects many more jobs."},
      {t:"Region X, because its minimum is low", why:"When the minimum is low compared with the median, it affects fewer jobs, so job losses are less likely."},
      {t:"Equally in both, because the rise is 10% in each", why:"The rise is the same percentage, but the two minimums start at very different levels compared with local wages."},
      {t:"Neither, because minimum wages never affect jobs", why:"Most economists agree that a minimum wage costs jobs if it’s high enough. The debate is about where that line is."}]},
@@ -2076,10 +2076,10 @@ ICA.addUnit({
      {t:"Is the campaign group popular?", why:"The group’s popularity doesn’t show whether the study’s method is sound."},
      {t:"Did the minimum wage rise?", why:"You already know that the minimum wage rose. The question is what this caused."},
      {t:"Do I agree with the conclusion, and does it fit what I and my friends already believe is true?", why:"Judge the method first, whichever side the result supports."}]},
-   {id:"e2u14-q36", lesson:"e2u14-l6", level:3, q:"Which statement best describes the state of the minimum wage debate, based on this lesson?", options:[
+   {id:"e2u14-q36", lesson:"e2u14-l6", level:3, q:"Which statement best describes the state of the minimum wage debate among economists?", options:[
      {t:"Many studies find few or no job losses from moderate rises. Others find losses, mainly for young and less-skilled workers", ok:true, why:"This is a fair summary of the evidence on each side, from Card and Krueger (1994) to Neumark and Shirley (2022)."},
      {t:"All studies find large job losses", why:"Many well-known studies find little or no job loss, such as Cengiz and others (2019) and Dustmann and others (2022)."},
-     {t:"All studies find no effect on jobs or hours, whatever the size of the rise or the country studied", why:"Many studies find negative effects, for example the Seattle study on hours."},
+     {t:"All studies find no effect on jobs or hours, whatever the size of the rise or the country studied", why:"Many studies find negative effects. For example, a study of Seattle’s minimum wage found that hours in low-wage jobs fell."},
      {t:"The question can’t be studied with data", why:"Economists have studied this question a great deal, with natural experiments and other methods."}]},
    /* ---- Lesson 7 (e2u14-l7) ---- */
    {id:"e2u14-q37", lesson:"e2u14-l7", level:1, q:"What is a firm’s marginal cost?", options:[
@@ -2096,7 +2096,7 @@ ICA.addUnit({
      {t:"Produce the 1,000th dozen but not the 1,001st", ok:true, why:"The 1,000th dozen adds 6 to revenue and 5 to cost. The 1,001st dozen adds 6 but costs 7, so it lowers profit."},
      {t:"Produce both, because more output is always better", why:"The 1,001st dozen costs more than it brings in."},
      {t:"Produce neither, because average cost matters more", why:"To decide about one more dozen, compare the price with the marginal cost."},
-     {t:"Raise the price to 7 for all eggs", why:"There are many egg sellers in the market. If one farm raises its price, it loses buyers (Lesson 8)."}]},
+     {t:"Raise the price to 7 for all eggs", why:"There are many egg sellers in the market. If one farm raises its price, it loses buyers."}]},
    {id:"e2u14-q40", lesson:"e2u14-l7", level:2, q:"What is the difference between accounting profit and economic profit?", options:[
      {t:"Economic profit also takes away hidden costs, such as the pay the owner gives up", ok:true, why:"These hidden costs are called implicit costs. They’re opportunity costs, because the owner gives something up to run the business."},
      {t:"Economic profit leaves out taxes", why:"The two differ in how they treat implicit costs, not taxes."},
@@ -2262,7 +2262,7 @@ ICA.addUnit({
      {t:"Moral hazard; raising the premium further until the insurer’s losses stop", why:"Customers leave before they make claims, so the problem is who’s in the pool. That’s adverse selection, and a higher premium makes it worse even faster."},
      {t:"A cartel; competition law", why:"The story doesn’t say that any firms agreed on prices."},
      {t:"Loss aversion; a nudge to stay", why:"The cause is hidden risk, and a nudge alone probably won’t solve that."}]},
-   {id:"e2u14-q72", lesson:"e2u14-l12", level:3, q:"A government plans to rely mainly on nudges to cut energy use by 20%. Based on the evidence in this lesson, what is the fairest advice?", options:[
+   {id:"e2u14-q72", lesson:"e2u14-l12", level:3, q:"A government plans to rely mainly on nudges to cut energy use by 20%. Based on research on nudges, what is the fairest advice?", options:[
      {t:"Test the nudges, because many have small average effects; compare them with prices or rules", ok:true, why:"DellaVigna and Linos (2022) found an average effect of 1.4 percentage points in trials by nudge units. To cut energy use by 20%, the government may need stronger tools too."},
      {t:"Go ahead: nudges always change behavior a lot, and they cost much less than new taxes or rules", why:"Some nudges do change behavior a lot, but large studies find that many have small effects."},
      {t:"Don’t try nudges: they never work", why:"Some nudges, such as defaults, have large effects. The fair advice is to test them."},

@@ -139,11 +139,11 @@ ICA.addUnit({
       {t:"“She gave the source for the one number she used.”", b:0, why:"Her number needed a source, and she gave one."}]},
     {id:"a1u14-l1-x3", after:10, type:"match", q:"Match each thing you notice in a recording with the rubric part it belongs to.", pairs:[
       ["“I have two reasons” at the start","Organization","“I have two reasons” is a preview. It tells listeners how the talk is organized."],
-      ["A word you can’t understand on playback","Voice and clarity","If you can’t understand a word on playback, the speech wasn’t clear there. Clarity belongs to part 3."],
-      ["Reading from notes for most of the talk","Body and presence","A speaker who reads from notes can’t keep eye contact, and eye contact belongs to part 4."],
-      ["An abbreviation nobody explains","Language","Listeners may not know what the abbreviation means. Unexplained terms belong to part 6."],
+      ["A word you can’t understand on playback","Voice and clarity","If you can’t understand a word on playback, the speech wasn’t clear there. That is about voice and clarity."],
+      ["Reading from notes for most of the talk","Body and presence","A speaker who reads from notes can’t keep eye contact, and eye contact is part of body and presence."],
+      ["An abbreviation nobody explains","Language","Listeners may not know what the abbreviation means. Unexplained terms are a language problem."],
       ["“This matters to you because…”","Connection","“This matters to you because…” gives these particular listeners a reason to care."],
-      ["A claim with no example","Content and purpose","An example would support the claim, and support belongs to part 1."]]},
+      ["A claim with no example","Content and purpose","An example would support the claim, and support is part of content and purpose."]]},
     {id:"a1u14-l1-x4", after:8, type:"mcq", q:"Valentina reviews an audio-only recording of her talk. What should she do with body and presence?", options:[
       {t:"Give it a 2, because it is the middle level", why:"She’d only be guessing, and a guess isn’t evidence."},
       {t:"Leave it out for this take", ok:true, why:"She can’t see her body in an audio recording. Next time, she can record a video."},
@@ -160,11 +160,11 @@ ICA.addUnit({
       " ",{t:"You seemed confident.", flag:false, why:"“Confident” is the listener’s impression. The feedback doesn’t say what they saw or heard that gave them that feeling."},
       " ",{t:"You said ‘um’ before both numbers.", flag:true, why:"You can play the recording and hear the “um” before each number."},
       " ",{t:"Really engaging style.”", flag:false, why:"“Engaging” is vague, because it doesn’t say what the speaker did to keep people interested."}]},
-    {id:"a1u14-l1-x7", after:13, type:"mcq", q:"Anil and Beatriz both score 12 out of 18. Anil has a 1 for voice and 3s or 2s elsewhere. Beatriz has a 1 for content and 3s or 2s elsewhere. What does this tell you?", options:[
+    {id:"a1u14-l1-x7", after:13, type:"mcq", q:"Anil and Beatriz both score 12 out of 18 on a speaking rubric. Anil has a 1 for voice and 3s or 2s elsewhere. Beatriz has a 1 for content and 3s or 2s elsewhere. What does this tell you?", options:[
       {t:"They are at the same level, so they should practice the same things", why:"The totals are the same, but they hide the fact that each speaker is weak in a different part."},
       {t:"They need different practice: Anil on voice, Beatriz on content", ok:true, why:"The analytic rubric shows where each one is weakest, so each of them knows what to practice."},
       {t:"The rubric is not working, because the totals are the same", why:"Two speakers can have the same total and different levels for each part. The rubric shows you that difference."},
-      {t:"Beatriz is the better speaker, because content matters most", why:"The lesson doesn’t say that content matters most, so you can’t rank the two speakers this way."}]},
+      {t:"Beatriz is the better speaker, because content matters most", why:"The scores don’t show that content matters most, so you can’t rank the two speakers this way."}]},
     {id:"a1u14-l1-x8", after:14, type:"mcq", q:"According to the lesson, which parts should you watch most in a mock interview?", options:[
       {t:"Body and presence and language", why:"Body and language count too, but the lesson names other parts to watch first in an interview."},
       {t:"Connection and organization", why:"The lesson names connection and organization as the main parts for leading a meeting."},
@@ -303,7 +303,7 @@ ICA.addUnit({
       {t:"Use the real job with names changed, and keep her notes private", ok:true, why:"Kamala gets to practice for the real interview, and nobody else sees her details."},
       {t:"She can’t: she must use the practice job, even though a real job is coming", why:"The lesson lets you use a real job, so she doesn’t have to use the practice one."},
       {t:"Skip the lesson until after the real interview", why:"The practice will help her most if she does it before the real interview."}]},
-    {id:"a1u14-l2-x7", after:11, type:"mcq", q:"Tariq’s topic is “Why sleep matters.” He can’t name his main points, and he would need about 20 minutes. Which of these tests does it clearly fail?", options:[
+    {id:"a1u14-l2-x7", after:11, type:"mcq", q:"Tariq has a five-minute slot. The topic is “Why sleep matters,” but he can’t name his main points, and he would need about 20 minutes. Which of these tests does the topic clearly fail?", options:[
       {t:"Will it fit the time without rushing?", ok:true, why:"He needs 20 minutes and has a five-minute slot, so the topic is too broad. A narrower topic will also give him points to name."},
       {t:"Am I comfortable with everyone hearing it?", why:"Sleep isn’t a private topic here, so he can talk about it comfortably."},
       {t:"Can I say the purpose in one sentence?", why:"Tariq can say roughly what the talk is for. His problem is that the topic is too big."},
@@ -566,12 +566,12 @@ ICA.addUnit({
       {t:"Objection", why:"After the plan, you name one fair worry that listeners may have, and you answer it."},
       {t:"Visualization", why:"Then you help listeners picture the future with your plan and without it."},
       {t:"Action", why:"At the end, you ask listeners to take one specific step."}]},
-    {id:"a1u14-l4-x2", after:1, type:"mcq", q:"In the time budget for a 5 to 6 minute persuasive talk, which step gets the most time?", options:[
+    {id:"a1u14-l4-x2", after:1, type:"mcq", q:"You plan a 5 to 6 minute persuasive talk with Monroe’s five steps. Which of these steps gets the most time?", options:[
       {t:"Attention: the opening", why:"The opening gets about 35 seconds. That’s enough to get attention and state the claim."},
       {t:"Satisfaction: the plan", ok:true, why:"The plan gets about 90 seconds, because listeners need to understand what you propose."},
       {t:"Action: the ask at the end", why:"The ask gets about 40 seconds, because it should be short and specific."},
       {t:"Visualization: the picture", why:"The picture of the future gets about 45 seconds, less than the plan and the need."}]},
-    {id:"a1u14-l4-x3", after:2, type:"match", q:"Match each line from Kwame’s card with its step.", pairs:[
+    {id:"a1u14-l4-x3", after:2, type:"match", q:"Match each line from Kwame’s notes for a persuasive talk with its step.", pairs:[
       ["“Think back to your first week here.”","Attention","Kwame gets listeners to remember their own first week, so they start to care about the topic."],
       ["“3 of 8 left within a year”","Need","The number of people who left is evidence that there’s a problem."],
       ["“Coffee on day 1, check-in twice a week”","Satisfaction","Coffee and check-ins are what Kwame wants the group to do, so they’re his plan."],
@@ -723,7 +723,7 @@ ICA.addUnit({
       {t:"Say, “That’s a good question. Let me think for a second,” and pause", ok:true, why:"It’s normal to say you need a second and then pause. It makes you look thoughtful."},
       {t:"Ask to skip the question and come back to it at the very end of the interview", why:"Most interviewers expect an answer now, so it’s better not to put the question off."},
       {t:"Look at her notes for a long time without saying anything", why:"If Daniela says nothing for a long time, the interviewer may not know what’s going on."}]},
-    {id:"a1u14-l5-x5", after:12, type:"spot", q:"Tap the sentences in model answer 3 where Amara says the mistake was hers, or says what she does differently now.", ask:"says it was hers, or what she does now", parts:[
+    {id:"a1u14-l5-x5", after:12, type:"spot", q:"In an interview, Amara answers a question about a mistake. Tap the sentences where Amara says the mistake was hers, or says what she does differently now.", ask:"says it was hers, or what she does now", parts:[
       {t:"“When the other guest arrived, we had no suite for them.", flag:false, why:"Amara is only describing what happened here. She hasn’t said whose mistake it was yet."},
       " ",{t:"That was my mistake.", flag:true, why:"Amara says in plain words that the mistake was hers."},
       " ",{t:"I apologized to the guest myself.", flag:false, why:"The apology is part of the fix: it’s what Amara did for that guest on the day. She said the mistake was hers one sentence earlier."},
@@ -734,7 +734,7 @@ ICA.addUnit({
       {t:"Because a hard call can stay with a person, and a leader looks after the team", ok:true, why:"The job card asks for someone who coaches and supports people, and Amara shows that she does."},
       {t:"Because the company policy requires a written report after every phone call", why:"Amara doesn’t mention a policy or a report in her answer."},
       {t:"To make the answer longer, so that it fills the full minute the interviewer expects", why:"Amara has a reason for every step in her plan. She isn’t adding steps to fill the time."}]},
-    {id:"a1u14-l5-x7", after:15, type:"mcq", q:"Femi’s review: answer 1 had a weak last line. In answer 2, the situation took 45 seconds and the actions were rushed. Which answer should he record again first?", options:[
+    {id:"a1u14-l5-x7", after:15, type:"mcq", q:"Femi records two mock interview answers. Answer 1 has a weak last line. In answer 2, the situation takes 45 seconds and the actions are rushed. Which answer should he record again first?", options:[
       {t:"Answer 1, because the last line is the part people remember", why:"The last line matters, but the problem in answer 2 is bigger."},
       {t:"Answer 2, because the action is the heart of a STAR answer", ok:true, why:"The interviewer scores what Femi did, and he rushed that part."},
       {t:"Both at once, in the same take", why:"It’s easier to improve when you change one clear thing at a time."},
@@ -848,13 +848,13 @@ ICA.addUnit({
       ["A quiet member knows the numbers","Invite by name, with a reason","When you say why you’re asking, the quiet member knows what to talk about, so it’s easier to speak."],
       ["Someone raises a topic not on the agenda","Park it and say when it returns","The topic won’t be forgotten, because everyone knows when it will come back."],
       ["Two people strongly disagree","Sum up both views, then go back to the criteria","Everyone can use the same criteria, so they’re a fair way to decide."]]},
-    {id:"a1u14-l6-x4", after:7, type:"mcq", q:"Hamid hasn’t spoken. He runs the café that the festival uses. Which invitation is best?", options:[
+    {id:"a1u14-l6-x4", after:7, type:"mcq", q:"At a meeting about a festival, Hamid hasn’t spoken. He runs the café that the festival uses. You are the chair. Which invitation is best?", options:[
       {t:"“Hamid, you’re very quiet today. Are you OK?”", why:"The question is about his silence. It doesn’t ask about anything he knows."},
       {t:"“Hamid, you run the café. Which activities brought you the most customers?”", ok:true, why:"The chair uses his name, says why he’s being asked, and gives him a clear question."},
       {t:"“Does anyone else want to say anything before we move on?”", why:"Quiet people often stay quiet when the question is open to everyone."},
       {t:"Wait until he decides to speak on his own, since some people prefer to listen first", why:"Hamid may never speak, and then the group would miss what he knows."}]},
-    {id:"a1u14-l6-x5", after:7, type:"mcq", q:"Ewa and Rosa disagree strongly. What should the chair do first?", options:[
-      {t:"Choose the better argument and decide for the group, so that the meeting can end on time", why:"The group agreed on a different way to decide, and the chair would be taking sides."},
+    {id:"a1u14-l6-x5", after:7, type:"mcq", q:"In a meeting, Ewa and Rosa disagree strongly about what the group should decide. What should the chair do first?", options:[
+      {t:"Choose the better argument and decide for the group, so that the meeting can end on time", why:"A chair who decides for the group is taking sides, and the others lose their say."},
       {t:"Sum up both views fairly, then go back to the agreed criteria", ok:true, why:"Ewa and Rosa will both feel heard, and the criteria give the group a fair way to go on."},
       {t:"Ask them to discuss it after the meeting", why:"The group is meeting to make this decision, so the discussion belongs here."},
       {t:"Move to a vote at once", why:"The group may vote in the end, but first everyone should hear both views and go back to the criteria."}]},
@@ -992,7 +992,7 @@ ICA.addUnit({
       {t:"Use recordings, evidence and a second listener", ok:true, why:"The researchers found that people’s ratings of themselves were only moderately or weakly linked to how well they did."},
       {t:"Trust your feeling right after the talk, because it is usually right", why:"Your feeling right after the talk is often far from what the listeners heard."},
       {t:"Always rate yourself one level lower than you think, just to be safe", why:"If you always go one level lower, you’re still guessing. It’s better to look at the evidence."}]},
-    {id:"a1u14-l7-x2", after:1, type:"order", q:"Put the three listens for a long recording in order.", items:[
+    {id:"a1u14-l7-x2", after:1, type:"order", q:"You listen to a long recording of your talk three times. Put the three listens in order.", items:[
       {t:"As a listener: say the main idea in one sentence", why:"First, hear the talk the way your audience did."},
       {t:"With the rubric: two or three parts, evidence and times", why:"Next, listen again and score two or three parts, with evidence for each one."},
       {t:"For delivery: pace, fillers, opening, closing, and video with the sound off", why:"Last, check how you sounded and how you looked."}]},
@@ -1002,7 +1002,7 @@ ICA.addUnit({
       " ",{t:"“Connection: no check of understanding.”", flag:true, why:"The note names one clear thing that was missing, and you can check it on the recording."},
       " ",{t:"“Language: pretty good overall.”", flag:false, why:"“Pretty good” is vague. The note doesn’t say what was good or where."},
       " ",{t:"“Voice: about 160 words per minute from 2:00 to 2:50.”", flag:true, why:"The speed was measured, and the note says which part of the recording it comes from."}]},
-    {id:"a1u14-l7-x4", after:5, type:"match", q:"Match each partner question with the feedback question it answers.", pairs:[
+    {id:"a1u14-l7-x4", after:5, type:"match", q:"Match each thing a speaker says to a practice partner with the feedback question it answers.", pairs:[
       ["“I’m working on my opening and my pace.”","Where am I going?","The speaker tells the partner what the goal is."],
       ["“What did you hear in my opening? Where did I rush?”","How am I going?","The speaker asks how it’s going so far, and wants examples from the talk."],
       ["“What one thing should I change next time?”","Where to next?","The speaker asks what to do next."]]},
@@ -1128,7 +1128,7 @@ ICA.addUnit({
       {t:"Listening to your takes with your eyes closed so that you can hear every detail better", why:"Closing your eyes may help you listen, but you’d still know which take is which."},
       {t:"Comparing your take with a famous speaker’s", why:"You’d be comparing yourself with someone else, not with your own earlier take."},
       {t:"Recording without looking at your notes", why:"You can record without notes, but that has nothing to do with comparing two takes."}]},
-    {id:"a1u14-l8-x4", after:8, type:"mcq", q:"Mariana’s Lab numbers went from about 175 to about 140 words per minute, and from 12 to 3 possible fillers. What do they suggest?", options:[
+    {id:"a1u14-l8-x4", after:8, type:"mcq", q:"Mariana’s Speaking Lab numbers went from about 175 to about 140 words per minute, and from 12 to 3 possible fillers. What do they suggest?", options:[
       {t:"She speaks at a calmer pace now, with far fewer fillers", ok:true, why:"About 140 words per minute is within the typical range for talks, and speech with fewer fillers is usually clearer."},
       {t:"Her talk now has less content", why:"Pace and fillers don’t tell you anything about content. Use the rubric to check that."},
       {t:"She is less confident now", why:"The numbers show her pace and her fillers. They don’t show how confident she is."},
@@ -1484,7 +1484,7 @@ ICA.addUnit({
      {t:"2, because an accent always lowers the level by one", why:"The rubric has no rule that lowers the level for an accent."},
      {t:"3, Strong", ok:true, why:"Zhou says every word clearly, keeps a steady pace and pauses before key points."},
      {t:"It can’t be scored for someone with an accent", why:"Everyone has an accent, and you can always score how clear a speaker is."}]},
-   {id:"a1u14-q06", lesson:"a1u14-l1", level:2, q:"Why does the lesson suggest listening for only one or two rubric parts per listen?", options:[
+   {id:"a1u14-q06", lesson:"a1u14-l1", level:2, q:"You review a recording of your own talk. Why should you listen for only one or two things each time?", options:[
      {t:"Because nobody can listen for six things at once", ok:true, why:"You’ll find more evidence if you listen for only one or two parts at a time."},
      {t:"Because the other parts don’t matter", why:"All six parts count. You listen for the others another time."},
      {t:"Because a long recording can only be played twice in the Speaking Lab", why:"The Speaking Lab has no limit like this."},
@@ -1541,7 +1541,7 @@ ICA.addUnit({
      {t:"About 40 seconds", ok:true, why:"In 40 seconds, you can get attention, say why the topic matters and preview your points."},
      {t:"About two minutes", why:"A two-minute opening would leave too little time for your points."},
      {t:"Half of the whole talk, so that the listeners have plenty of time to settle in", why:"Your points need most of the time, so the opening can’t take half of it."}]},
-   {id:"a1u14-q17", lesson:"a1u14-l3", level:2, q:"Which parts of the planning card should you write in full?", options:[
+   {id:"a1u14-q17", lesson:"a1u14-l3", level:2, q:"On a planning card for a talk, which parts should you write in full?", options:[
      {t:"Every sentence, so nothing is forgotten", why:"If you write every sentence, you’ll read your talk instead of speaking to people."},
      {t:"The first and last sentences", ok:true, why:"Write out how you start and how you end, and use keywords for everything else."},
      {t:"Only the numbers", why:"It helps to note the numbers, but the start and the end matter most."},
@@ -1556,12 +1556,12 @@ ICA.addUnit({
      {t:"“Turn to the person next to you and name the three habits.”", ok:true, why:"Listeners have to say the habits themselves, so you can hear if they understood."},
      {t:"“Is everyone OK?”", why:"“Is everyone OK?” is too general. People may just nod, even if they missed something."},
      {t:"“I hope that was all clear for everyone here, and please tell me later if it wasn’t.”", why:"The speaker hopes that it was clear, but doesn’t find out if it was."}]},
-   {id:"a1u14-q20", lesson:"a1u14-l3", level:1, q:"Why does the lesson suggest rehearsing on three different days?", options:[
-     {t:"Practice spread over time helps more than one long session", ok:true, why:"You learned about spaced practice in Unit 12: several shorter sessions help more than a long one."},
-     {t:"Because the talk changes every day", why:"The talk stays the same. The lesson has another reason for the three days."},
+   {id:"a1u14-q20", lesson:"a1u14-l3", level:1, q:"Why is rehearsing on three different days a good idea?", options:[
+     {t:"Practice spread over time helps more than one long session", ok:true, why:"This is spaced practice: several shorter sessions help more than one long one."},
+     {t:"Because the talk changes every day", why:"The talk stays the same. The three days are for another reason."},
      {t:"Because the Speaking Lab allows each learner only one recorded take a day", why:"The Speaking Lab doesn’t limit you to one take a day."},
      {t:"To make the talk longer each day", why:"The talk should fit its time, so you don’t want it to get longer."}]},
-   {id:"a1u14-q21", lesson:"a1u14-l3", level:3, q:"Halima explains how to start composting. Her three points are all claims with no example. What does the lesson suggest?", options:[
+   {id:"a1u14-q21", lesson:"a1u14-l3", level:3, q:"Halima explains how to start composting. Her three points are all claims with no example. What is the best thing to do?", options:[
      {t:"Add more points", why:"If the new points have no support either, the talk won’t get better."},
      {t:"Give each point its own example, number, analogy or story", ok:true, why:"With an example, a number, an analogy or a story, a point is clearer and easier to remember."},
      {t:"Speak more slowly", why:"Halima’s points have no examples, and speaking more slowly won’t change that."},
@@ -1589,7 +1589,7 @@ ICA.addUnit({
      {t:"End with “You have no choice”", why:"“You have no choice” puts pressure on listeners."}]},
    {id:"a1u14-q26", lesson:"a1u14-l4", level:1, q:"What are the four moves for answering an objection?", options:[
      {t:"Ignore it, repeat your claim, speak louder, move on", why:"If you ignore the objection or just get louder, you haven’t answered it."},
-     {t:"Name it fairly, agree with what is true, answer it, return to your claim", ok:true, why:"The lesson teaches these four moves, and they end with your own claim."},
+     {t:"Name it fairly, agree with what is true, answer it, return to your claim", ok:true, why:"These four moves deal with the worry fairly, and they end with your own claim."},
      {t:"Attack the person, change the topic, joke, end", why:"If you attack the person or change the subject, you’re being unfair and the worry is still there."},
      {t:"Apologize, agree completely, drop your claim, thank them", why:"You’d give up your claim before you had even checked the evidence."}]},
    {id:"a1u14-q27", lesson:"a1u14-l4", level:2, q:"Where should you slow down most in a persuasive talk?", options:[
@@ -1633,7 +1633,7 @@ ICA.addUnit({
      {t:"“What does success look like in this role in the first three months?”", ok:true, why:"The question shows that you’re interested in the work, and the answer helps you decide if you want the job."},
      {t:"“How many days off do I get?”", why:"It’s fine to ask about days off later, but this isn’t the strongest question to ask first."},
      {t:"“No, I think you’ve covered absolutely everything I could possibly want to know.”", why:"You’d miss a chance to show interest and learn about the job."}]},
-   {id:"a1u14-q35", lesson:"a1u14-l5", level:3, q:"Dina’s review: in answer 2 she said “we” in almost every sentence. Which rubric part does this affect most, and why?", options:[
+   {id:"a1u14-q35", lesson:"a1u14-l5", level:3, q:"After a practice interview, Dina’s review says that in answer 2 she said “we” in almost every sentence. Which rubric part does this affect most, and why?", options:[
      {t:"Content: the interviewer can’t hear what she did herself", ok:true, why:"An interviewer needs to know what Dina herself did, and “we” hides it."},
      {t:"Body and presence: “we” looks unfriendly", why:"“We” is part of what Dina says. It has nothing to do with how she sits or moves."},
      {t:"Organization: “we” breaks the STAR order", why:"The order can still be clear. The problem is that the interviewer can’t hear what she did herself."},
@@ -1644,7 +1644,7 @@ ICA.addUnit({
      {t:"Winning the argument", why:"The chair stays neutral, so winning the argument isn’t the chair’s role."},
      {t:"Taking all the notes", why:"Someone else in the meeting can take the notes."},
      {t:"Talking most of the time, so that the meeting never goes quiet", why:"The chair should help other people speak."}]},
-   {id:"a1u14-q37", lesson:"a1u14-l6", level:2, q:"Which of these belongs in a one-minute opening?", options:[
+   {id:"a1u14-q37", lesson:"a1u14-l6", level:2, q:"You chair a meeting. Which of these belongs in your one-minute opening?", options:[
      {t:"How the group will decide", ok:true, why:"If people know at the start how the group will decide, there’s less confusion later."},
      {t:"Your own view on the answer", why:"At the start, the chair explains how the meeting will work and keeps their own view out of it."},
      {t:"A full history of the problem", why:"A full history would take much longer than one minute."},
@@ -1680,12 +1680,12 @@ ICA.addUnit({
      {t:"Because nobody can hear their own voice", why:"You can hear your own voice. It just sounds different to you than it does to other people."},
      {t:"Because rubrics only work when you use them for other people’s talks, never your own", why:"Rubrics work for your own recordings too."},
      {t:"Because talks are too long to remember", why:"Even a short talk is hard to judge while you’re giving it, so length isn’t the main reason."}]},
-   {id:"a1u14-q44", lesson:"a1u14-l7", level:2, q:"In the three listens for a long recording, what do you do in the first listen?", options:[
+   {id:"a1u14-q44", lesson:"a1u14-l7", level:2, q:"You listen to a long recording of your talk three times. What should you do the first time?", options:[
      {t:"Listen as a listener, then say the main idea in one sentence", ok:true, why:"The first time, you hear the talk the way your audience did."},
      {t:"Score all six parts", why:"You score later, and only a few parts at a time."},
      {t:"Count the fillers", why:"You count fillers when you listen for delivery."},
      {t:"Watch the video with the sound off, to check your body and presence first", why:"You turn the sound off in the third listen."}]},
-   {id:"a1u14-q45", lesson:"a1u14-l7", level:2, q:"Your partner gives you organization 1; you gave yourself 3. What should you do?", options:[
+   {id:"a1u14-q45", lesson:"a1u14-l7", level:2, q:"On a speaking rubric from 1 to 3, your partner gives your organization a 1, but you gave yourself a 3. What should you do?", options:[
      {t:"Listen to that part again together, and look for the evidence", ok:true, why:"When the scores are a whole level or more apart, your own view may be off, so go back to the evidence."},
      {t:"Average the two scores, write down a 2, and move on to the next part of the rubric", why:"If you just write down a 2, you never find out why you two disagreed."},
      {t:"Ignore your partner", why:"If you ignore your partner, you lose a useful second opinion."},
@@ -1695,7 +1695,7 @@ ICA.addUnit({
      {t:"An idea for the speaker’s next topic", why:"SBI feedback is about the talk you heard. The next topic isn’t part of it."},
      {t:"The speaker’s intention", why:"You can’t hear what a speaker intended. SBI is about what you heard and the effect it had on you."},
      {t:"An instruction to the speaker", why:"SBI feedback doesn’t tell the speaker what to do."}]},
-   {id:"a1u14-q47", lesson:"a1u14-l7", level:3, q:"Yolanda’s sheet: voice 2 in three of four pieces, always for rushing before numbers; language 3 everywhere; connection 2 in one piece. What should her priority be?", options:[
+   {id:"a1u14-q47", lesson:"a1u14-l7", level:3, q:"Yolanda’s four talks were scored from 1 to 3. Voice got a 2 in three talks, always because she rushed before numbers. Connection got a 2 in one, and language got a 3 in all four. What should her priority be?", options:[
      {t:"Voice and clarity: slow down and pause before numbers", ok:true, why:"The 2 for voice comes up in three pieces, always for the same reason, so Yolanda knows what to practice."},
      {t:"Language, to make it even stronger", why:"Yolanda’s language is already strong in every piece."},
      {t:"Connection, because it is the newest problem and appeared in her most recent piece", why:"The 2 for connection appeared only once, but the 2 for voice comes back again and again."},
@@ -1731,17 +1731,17 @@ ICA.addUnit({
      {t:"Stop practicing", why:"One comparison isn’t a reason to give up."},
      {t:"Delete the new take", why:"The new take shows Tom what he can work on, so he should keep it."},
      {t:"Find a different partner who will probably pick the new take, and ask them instead", why:"Tom would be ignoring evidence that could help him."}]},
-   {id:"a1u14-q54", lesson:"a1u14-l8", level:1, q:"Which change does the lesson say is usually easier to hear after a few months?", options:[
+   {id:"a1u14-q54", lesson:"a1u14-l8", level:1, q:"After a few months of speaking practice, which change is usually easier to hear?", options:[
      {t:"A clearer opening and a real last line", ok:true, why:"The way you start and end a talk often changes quickly."},
-     {t:"A completely different accent from the one you had when you started", why:"You don’t need a different accent, so the lesson doesn’t ask you to listen for one."},
-     {t:"No more rushing when you are nervous", why:"The lesson says a habit like this often takes longer to change."},
+     {t:"A completely different accent from the one you had when you started", why:"You don’t need a different accent, so it isn’t something to listen for."},
+     {t:"No more rushing when you are nervous", why:"A habit like this often takes longer to change."},
      {t:"Faster speech", why:"Speaking faster isn’t the goal. You want to be clear."}]},
    {id:"a1u14-q55", lesson:"a1u14-l8", level:2, q:"Which goal on a portfolio page is written best?", options:[
      {t:"“Connection: add one check of understanding to every informative talk; my last talk had none.”", ok:true, why:"The goal names a rubric part and a specific change, and it gives evidence from the last talk."},
      {t:"“Be better.”", why:"“Be better” doesn’t say which part, what to change or how you know."},
      {t:"“Sound like a professional speaker.”", why:"“Like a professional” is vague, so you can’t check if you’ve reached the goal."},
      {t:"“Never make mistakes again.”", why:"Everyone makes mistakes, so the goal isn’t realistic, and it isn’t specific either."}]},
-   {id:"a1u14-q56", lesson:"a1u14-l8", level:3, q:"Ahmed’s first take was 1:05 long with 15 possible fillers; today’s is 1:55 with 5. His checklist went from 2 to 5 points. What is the most accurate summary?", options:[
+   {id:"a1u14-q56", lesson:"a1u14-l8", level:3, q:"Ahmed’s first recorded self-introduction was 1:05 long with 15 possible fillers. Today’s is 1:55 with 5. On the task’s checklist, he went from 2 points to 5. What is the most accurate summary?", options:[
      {t:"His introduction now covers the whole task, with far fewer fillers", ok:true, why:"The checklist shows that he covers more of the task, and the Lab counted 5 possible fillers instead of 15."},
      {t:"He only got better because his talk was longer, and length is what the checklist rewards", why:"A longer talk doesn’t get more checklist points by itself."},
      {t:"He has nothing left to work on", why:"Ahmed did well, but there’s always a next step."},
@@ -1767,8 +1767,8 @@ ICA.addUnit({
      {t:"Only the number of minutes you practiced, added up at the end of the week", why:"The number of minutes doesn’t tell you what you practiced or what to do next."},
      {t:"Your full transcript", why:"A full transcript is much too long for one line in a log."},
      {t:"A score out of 100", why:"A number can’t tell you what you heard. A note with evidence is more useful."}]},
-   {id:"a1u14-q61", lesson:"a1u14-l9", level:3, q:"Chiara wants to keep practicing but has little time. Which plan fits the lesson best?", options:[
-     {t:"Use her priority in real meetings and calls, and add two short Lab sessions a week", ok:true, why:"Chiara practices in short, spaced sessions and uses the skill in situations she has anyway."},
+   {id:"a1u14-q61", lesson:"a1u14-l9", level:3, q:"Chiara wants to keep practicing her speaking but has little time. Which plan is best?", options:[
+     {t:"Use her priority in real meetings and calls, and add two short Speaking Lab sessions a week", ok:true, why:"Chiara practices in short, spaced sessions and uses the skill in situations she has anyway."},
      {t:"Wait until she has a completely free weekend, and then practice for most of the day on Saturday", why:"A long session once in a while helps less than short, regular ones."},
      {t:"Join three clubs at once", why:"Three clubs are too much for someone with little time."},
      {t:"Stop until her next big presentation", why:"Speaking skills grow when you use them regularly, so she shouldn’t stop."}]},

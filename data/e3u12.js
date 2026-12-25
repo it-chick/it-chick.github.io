@@ -655,7 +655,7 @@ ICA.addUnit({
           answer:"ただし",
           accept:["但し"],
           hint2:"Three kana, the written “however (only if)”: た…し.",
-          hint:"It is the connector from paragraph 3 of 「[打]{う}ち水」.",
+          hint:"Written notices use it to add a condition or an exception.",
           wrongs:[
             {v:"でも", why:"でも shows a contrast in spoken Japanese. When a notice adds a condition, it uses ただし."},
             {v:"ただ", why:"You’re close. ただ adds a small drawback (“but”). For a rule or condition on a notice, use the longer ただし."},
@@ -976,7 +976,7 @@ ICA.addUnit({
           id:"e3u12-l2-x11",
           after:7,
           type:"mcq",
-          q:"At the pool, an adult comes with a child in the second grade of elementary school. How much do they pay together?",
+          q:"A pool notice says 「[大人]{おとな}400円　中学生以下200円」. An adult comes with a child in the second grade of elementary school. How much do they pay together?",
           options:[
             {t:"600 yen", ok:true, why:"The adult pays 400 yen, and the child pays 200 yen (中学生以下): 400 + 200 = 600."},
             {t:"800 yen", why:"The child doesn’t pay the adult price. 中学生以下 costs 200 yen."},
@@ -988,7 +988,7 @@ ICA.addUnit({
           id:"e3u12-l2-x12",
           after:7,
           type:"mcq",
-          q:"It is raining, with no thunder, on a Saturday in July. Is the pool open?",
+          q:"A pool notice says 「雨の日も[営業]{えいぎょう}します。ただし、[雷]{かみなり}のときは[一時]{いちじ}中止します」. It is raining, with no thunder, on a Saturday in July. Is the pool open?",
           options:[
             {t:"Yes, it is open", ok:true, why:"雨の日も[営業]{えいぎょう}します means that the pool is open on rainy days too. It only closes for a while if there’s thunder ([雷]{かみなり})."},
             {t:"No, it is closed when it rains", why:"The first note says the opposite: 雨の日も[営業]{えいぎょう}します."},
@@ -1321,7 +1321,7 @@ ICA.addUnit({
           id:"e3u12-l2-x8",
           after:9,
           type:"mcq",
-          q:"At the end, Yến says 「今度は、私の[番]{ばん}ですね。」 What does she mean?",
+          q:"In a story, a boy lent Yến his umbrella. A week later, she sees him caught in the rain, takes out that umbrella and says 「今度は、私の[番]{ばん}ですね。」 What does she mean?",
           options:[
             {
               t:"This time it’s my turn to help you",
@@ -1881,7 +1881,7 @@ ICA.addUnit({
           id:"e3u12-l3-x6",
           after:5,
           type:"spot",
-          q:"Transcript 3: tap the sentences that give the speaker’s present view. The others are about the past or set up the topic.",
+          q:"A speaker talks about packing for a trip. Tap the sentences that give the speaker’s present view. The others are about the past or set up the topic.",
           ask:"present view",
           parts:[
             {t:"[皆]{みな}さんは、旅行のとき、[荷物]{にもつ}が多いほうですか。", flag:false, why:"The speaker opens with this question to introduce the topic."},
@@ -2889,7 +2889,7 @@ ICA.addUnit({
             {v:"はいけん", why:"[拝見]{はいけん} is humble, so it’s for your own looking, and it doesn’t take ご in front. Asking her to [拝見]{はいけん}する would lower her."},
             {v:"みて", why:"見てください is grammatical, but you can’t put ご in front of 見て. In a first business email, the respectful ご[覧]{らん}ください also fits better."}
           ],
-          why:"ご[覧]{らん}になる is the respectful verb for “see”. As a request it becomes ご[覧]{らん}ください (Unit 10, Lesson 10).",
+          why:"ご[覧]{らん}になる is the respectful verb for “see”. As a request it becomes ご[覧]{らん}ください.",
           book:"Write the respectful word in hiragana: ぜひ私の絵（え）をご（　）ください。"
         },
         {
@@ -3122,13 +3122,13 @@ ICA.addUnit({
             {
               t:"「一日」 is always read いちにち.",
               flag:true,
-              why:"The first day of the month is ついたち (Unit 3, Lesson 10), while いちにち means “one day”. Be careful when a chatbot says “always” so confidently."
+              why:"The first day of the month is ついたち, while いちにち means “one day”. Be careful when a chatbot says “always” so confidently."
             },
             " ",
             {
               t:"〜てしまう can show that an action is finished, or that the speaker regrets it.",
               flag:false,
-              why:"The chatbot is right. Both uses are standard (Unit 6, Lesson 11)."
+              why:"The chatbot is right. Both uses are standard."
             },
             " ",
             {
@@ -3137,12 +3137,12 @@ ICA.addUnit({
               why:"With a teacher, use their name and title (〜先生) or no word at all. あなた can sound distant or rude."
             },
             " ",
-            {t:"In 「[熱]{ねつ}があるんだって」, って reports what someone said.", flag:false, why:"The chatbot is right. って is a casual way of quoting (Lesson 8)."},
+            {t:"In 「[熱]{ねつ}があるんだって」, って reports what someone said.", flag:false, why:"The chatbot is right. って is a casual way of quoting."},
             " ",
             {
               t:"です・ます is a safe choice with someone you have just met.",
               flag:false,
-              why:"The chatbot is right. Polite speech is the safe choice with people you don’t know well (Unit 5, Lesson 3)."
+              why:"The chatbot is right. Polite speech is the safe choice with people you don’t know well."
             },
             " ",
             {
@@ -3166,7 +3166,7 @@ ICA.addUnit({
             },
             {t:"Ask what kind of mistake it is, then fix it yourself", b:0, why:"With a hint, you still fix the mistake yourself, and you learn from doing that."},
             {
-              t:"Ask for an explanation of ために and ように, then check it in Unit 9, Lesson 1",
+              t:"Ask for an explanation of ために and ように, then check it in a textbook",
               b:0,
               why:"You use the explanation, but you also check it against a reliable source."
             },
@@ -3178,7 +3178,7 @@ ICA.addUnit({
             {
               t:"Copy every correction without reading the explanations",
               b:1,
-              why:"You see the right answer once but never work it out yourself, like the students who used the plain chatbot in the 2025 study."
+              why:"You see the right answer once but never work it out yourself, so you may not be able to produce it later."
             },
             {t:"Let it write your lines in a role-play to save time", b:1, why:"Saying your own lines is how you practice conversation, so you’d lose the practice."}
           ]
@@ -3488,7 +3488,7 @@ ICA.addUnit({
           hint2:"に + よる + と: “according to”.",
           hint:"に + よる + と.",
           wrongs:[
-            {v:"によれば", why:"によれば also means “according to”, but this lesson teaches the news phrase によると."},
+            {v:"によれば", why:"によれば also means “according to”, but the usual phrase in a news report like this one is によると."},
             {v:"について", why:"について means “about”. To name the source, use によると."},
             {v:"によって", why:"によって means “by” or “depending on”. For “according to”, use によると."}
           ],
@@ -4755,16 +4755,16 @@ ICA.addUnit({
       id:"e3u12-q08",
       lesson:"e3u12-l7",
       level:2,
-      q:"In 「[打]{う}ち水」, why is it better not to sprinkle water at midday?",
+      q:"A text about [打]{う}ち水 (sprinkling water to cool the street) says not to do it at midday. Why is that?",
       options:[
         {
           t:"The water evaporates fast, and it feels more humid",
           ok:true,
-          why:"The text gives the reason: [日差]{ひざ}しが強い昼に水をまくと、水がすぐに[蒸発]{じょうはつ}して、かえってむし[暑]{あつ}く[感]{かん}じることがある."
+          why:"The sun is strong at midday, so the water evaporates right away, and the air can feel even more humid (かえってむし[暑]{あつ}く[感]{かん}じる)."
         },
-        {t:"The water gets too hot in the midday sun", why:"The text doesn’t say anything about how warm the water is."},
-        {t:"Stores are busy, and the water gets in the way", why:"The paragraph about the best time doesn’t mention stores."},
-        {t:"It wastes too much water on a hot day", why:"The text gives a different reason. It’s about evaporation and humidity, not about wasting water."}
+        {t:"The water gets too hot in the midday sun", why:"The reason has nothing to do with how warm the water gets."},
+        {t:"Stores are busy, and the water gets in the way", why:"Stores aren’t the problem. At midday, the water evaporates too fast."},
+        {t:"It wastes too much water on a hot day", why:"The reason is different. It’s about evaporation and humidity, not about wasting water."}
       ]
     },
     {
@@ -4867,7 +4867,7 @@ ICA.addUnit({
       id:"e3u12-q16",
       lesson:"e3u12-l8",
       level:2,
-      q:"In the story 「[傘]{かさ}」, why does the boy say 「走れば[大丈夫]{だいじょうぶ}です」?",
+      q:"In a story, a boy gives Yến his umbrella in the rain and says 「ぼくの学校、すぐそこなので。走れば[大丈夫]{だいじょうぶ}です」. Why is it OK for him to go on without it?",
       options:[
         {t:"His school is very close", ok:true, why:"He says ぼくの学校、すぐそこなので. His school is so close that he can run there without an umbrella."},
         {t:"He has another umbrella at school", why:"The boy doesn’t say that. He says that the school is close."},
@@ -4920,7 +4920,7 @@ ICA.addUnit({
         },
         {t:"Catching every word", why:"Nobody catches every word, even in their first language. The gist is the main idea."},
         {t:"Listening only for numbers and dates", why:"Numbers and dates are details. The gist is the overall picture."},
-        {t:"Repeating what you hear", why:"Repeating what you hear is called shadowing (Lesson 8)."}
+        {t:"Repeating what you hear", why:"Repeating what you hear is called shadowing."}
       ]
     },
     {
@@ -4986,12 +4986,12 @@ ICA.addUnit({
       id:"e3u12-q24",
       lesson:"e3u12-l9",
       level:2,
-      q:"In Transcript 2, why is the man surprised that his friend is moving?",
+      q:"A man hears that a woman is moving out of her apartment and says: 「今のアパート、駅から近くて[便利]{べんり}だって言ってたのに。」 Why is he surprised?",
       options:[
         {t:"She had said her apartment was convenient", ok:true, why:"He says 駅から近くて[便利]{べんり}だって言ってたのに. She told him that it was convenient, so he wonders why she’s moving."},
         {t:"She had just bought her apartment", why:"They don’t mention buying an apartment."},
         {t:"She had said she would never leave the town", why:"She didn’t say anything like that in the conversation."},
-        {t:"Her company had told her to stay", why:"Her company is moving. It didn’t tell her to stay."}
+        {t:"Her company had told her to stay", why:"His words say nothing about her company. They are about what she had told him about her apartment."}
       ]
     },
     {
@@ -5260,13 +5260,13 @@ ICA.addUnit({
       q:"Dewi passed N3 and wants to study at a Japanese university and write reports there next year. What is a sensible next step?",
       options:[
         {
-          t:"Start Academic Japanese, Unit 5, and keep reviewing",
+          t:"Start studying academic Japanese, such as report style, and keep reviewing",
           ok:true,
-          why:"The Academic Japanese units are for people at about N3–N2, and Unit 5 starts with the styles used in reports. With daily review and reading, she’ll also keep what she’s learned."
+          why:"Academic Japanese suits people at about N3–N2, and it includes the styles used in reports. With daily review and reading, she’ll also keep what she’s learned."
         },
         {
           t:"Wait until she passes N1 before any academic Japanese",
-          why:"She doesn’t need N1 for this. The units are for people at roughly N3–N2, and academic Japanese is a register, not a JLPT level."
+          why:"She doesn’t need N1 for this. Academic Japanese suits people at roughly N3–N2, and it’s a register, not a JLPT level."
         },
         {t:"Stop reviewing kanji, since she passed N3", why:"Spaced review helps her to keep what she’s learned. If she stops, she’ll slowly forget it."},
         {t:"Only take practice tests", why:"Practice tests show her the formats, but they don’t teach her to write reports."}
@@ -5365,7 +5365,7 @@ ICA.addUnit({
       id:"e3u12-q50",
       lesson:"e3u12-l11",
       level:3,
-      q:"Rodrigo asks a chatbot to correct his diary every day. He copies each correction and never reads the explanations. Which risk does this lesson warn about?",
+      q:"Rodrigo asks a chatbot to correct his diary every day. He copies each correction and never reads the explanations. What’s the main risk?",
       options:[
         {
           t:"He may do well with the tool and worse without it",

@@ -240,7 +240,7 @@ ICA.addUnit({
       ["First global stocktake decision (2023)","Call to contribute to transitioning away from fossil fuels in energy systems","Parties agreed on this call at COP28 in Dubai."]
     ]},
     {id:"e4u17-l2-x2", type:"mcq", q:"Why is the Copenhagen Accord often described as a turning point, despite the conference’s reputation as a failure?", options:[
-      {t:"It brought in pledges from developing countries too", ok:true, why:"Developed and developing countries alike made pledges, and Paris later formalized this approach. Bodansky and others see the Accord as the move from top-down targets to pledge and review."},
+      {t:"It brought in pledges from developing countries too", ok:true, why:"Developed and developing countries alike made pledges, and Paris later formalized this approach. The legal scholar Daniel Bodansky and others see the Accord as the move from top-down targets to pledge and review."},
       {t:"It was adopted unanimously as a binding treaty text", why:"The COP only took note of the Accord. It wasn’t adopted by consensus, and it wasn’t binding."},
       {t:"It created the IPCC", why:"The IPCC is much older than the Accord. It dates from 1988."},
       {t:"It set binding targets for China and India", why:"The Accord set no such targets, because the pledges in it were voluntary."}
@@ -264,7 +264,7 @@ ICA.addUnit({
       {v:0.33, tol:0.01, why:"You divided 40 by 120, which gives the share of the budget used each year. Turn the division around to get years."},
       {v:160, tol:0, why:"You added the two numbers. To see how long a budget lasts, divide it by the annual rate."}
     ]},
-    {id:"e4u17-l2-x6", type:"mcq", q:"Mei is writing about why the IPCC could not agree its AR7 timeline. Which summary is accurate and neutral?", options:[
+    {id:"e4u17-l2-x6", type:"mcq", q:"Mei is writing about why the IPCC could not agree on a timeline for its next reports (the AR7 cycle). Which summary is accurate and neutral?", options:[
       {t:"Many wanted reports by 2028; others, including India and Russia, wanted later ones, citing rigor", ok:true, why:"Many developed and vulnerable countries wanted reports by 2028 to inform the second global stocktake. Some governments, including Saudi Arabia, India and Russia, favored a later schedule, citing scientific rigor and inclusiveness. The summary gives both positions and their reasons without endorsing either."},
       {t:"Scientists refused to write the reports on time", why:"The governments in the plenary disagreed. The authors didn’t refuse to write anything."},
       {t:"All governments agreed but the budget ran out", why:"There are funding pressures, but the main problem was that governments couldn’t agree on the timeline."},
@@ -374,10 +374,10 @@ ICA.addUnit({
       {t:"A company whose products caused most of a region’s emissions should fund the clean-up", b:0, why:"The company caused most of the emissions, so it should pay for the harm."},
       {t:"A wealthy Gulf state with low historical emissions should still contribute", b:2, why:"The state’s share of historical emissions is small, so the argument has to rest on its ability to pay."}
     ]},
-    {id:"e4u17-l3-x2", type:"number", q:"The Copenhagen goal was 100 billion US dollars a year (by 2020). The NCQG floor is 300 billion a year (by 2035). By what **factor** is the new floor larger, in nominal dollars?", answer:3, tol:0, unit:"times", why:"300 ÷ 100 = 3, so the new floor is three times the old goal in nominal terms. Prices rise between 2020 and 2035, so the real increase is smaller. Negotiators from developing countries made this point at Baku.", wrongs:[
+    {id:"e4u17-l3-x2", type:"number", q:"The Copenhagen climate finance goal was 100 billion US dollars a year (by 2020). The new goal (NCQG) has a floor of 300 billion a year (by 2035). By what **factor** is the new floor larger, in nominal dollars?", answer:3, tol:0, unit:"times", why:"300 ÷ 100 = 3, so the new floor is three times the old goal in nominal terms. Prices rise between 2020 and 2035, so the real increase is smaller. Negotiators from developing countries made this point at Baku.", wrongs:[
       {v:200, tol:0, why:"You subtracted: 300 − 100 is the difference in billions. The question asks for the factor."},
       {v:0.33, tol:0.01, why:"You divided 100 by 300, which gives the old goal as a share of the new one. Turn the division around."},
-      {v:13, tol:0, why:"You compared 1.3 trillion with 100 billion. The question asks about the 300 billion floor."}
+      {v:13, tol:0, why:"You compared 1.3 trillion, the wider goal for all sources, with 100 billion. The question asks about the 300 billion floor."}
     ]},
     {id:"e4u17-l3-x3", type:"order", q:"Put these steps in the history of loss and damage in order.", items:[
       {t:"Vanuatu, for AOSIS, proposes an international insurance pool", why:"Vanuatu made this proposal in 1991, while the Convention was still being negotiated."},
@@ -680,7 +680,7 @@ ICA.addUnit({
       {t:"It is a unilateral trade measure that ignores CBDR-RC", b:1, why:"India, China, South Africa and others make this argument."},
       {t:"It shifts the cost of Europe’s climate policy onto exporters in developing countries", b:1, why:"Exporting countries often complain about this."}
     ]},
-    {id:"e4u17-l5-x6", type:"order", q:"Put the steps in the fight over fossil fuel language in order.", items:[
+    {id:"e4u17-l5-x6", type:"order", q:"Countries have argued about what UN climate decisions should say on fossil fuels. Put these steps in that argument in order.", items:[
       {t:"Glasgow: “phasedown of unabated coal power”", why:"This wording comes from COP26 in Glasgow in 2021."},
       {t:"Dubai: “transitioning away from fossil fuels in energy systems”", why:"This wording comes from COP28 in 2023, in the decision on the first global stocktake."},
       {t:"Belém: a roadmap is left out of the decision; the presidency launches roadmaps outside it", why:"COP30 met in Belém in 2025."},
@@ -1500,7 +1500,7 @@ ICA.addUnit({
      {t:"Scientists write it alone with no government role", why:"Government delegates take part in approving every line."},
      {t:"It contains new research not in the reports", why:"The IPCC does no new research, and the summary must be consistent with the underlying report."},
      {t:"It is legally binding on governments", why:"IPCC reports assess the science. They aren’t legal instruments."}]},
-   {id:"e4u17-q18", lesson:"e4u17-l2", level:3, q:"Priya writes: “The IPCC failed to agree its AR7 timeline because scientists could not finish their work.” How should she correct it?", options:[
+   {id:"e4u17-q18", lesson:"e4u17-l2", level:3, q:"Priya writes: “The IPCC failed to agree on a timeline for its next reports (AR7) because scientists could not finish their work.” How should she correct it?", options:[
      {t:"The deadlock was among governments, which disagreed on timing", ok:true, why:"Some governments wanted reports by 2028 to inform the second global stocktake. Others favored a later schedule, citing rigor and inclusiveness. So Priya should write about a dispute among governments, not among scientists."},
      {t:"The IPCC was abolished in 2026", why:"The IPCC still exists. Its 65th session was suspended, but the panel itself wasn’t."},
      {t:"There was no disagreement at all; the timeline was agreed in 2024", why:"Governments tried six times between 2024 and October 2026 and failed to agree on the timeline each time."},

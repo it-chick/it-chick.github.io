@@ -305,7 +305,7 @@ ICA.addUnit({
           answer:"ように",
           wrongs:[
             {v:"ために", why:"読める is a potential form, so it describes a state and not an action that someone chooses. When you hope for a result, use ように."},
-            {v:"ことに", why:"ことに is part of ～ことにする (decide), which comes in Lesson 3. For “so that”, use ように."}
+            {v:"ことに", why:"ことに is part of ～ことにする (decide). For “so that”, use ように."}
           ],
           why:"Yến hopes that Sōta can read the notice, and she writes in hiragana to help with that, so it’s ように. Potential forms like 読める take ように.",
           hint:"Is 読める an action someone chooses, or something they are able to do?",
@@ -1273,7 +1273,7 @@ ICA.addUnit({
           answer:"ところ",
           wrongs:[
             {v:"ばかり", why:"ばかり goes after a た-form and means “only just did”. For “just about to”, use the dictionary form with ところ."},
-            {v:"はず", why:"はず is for something you expect (Lesson 5). For the moment just before an action, use ところ."}
+            {v:"はず", why:"はず is for something you expect. For the moment just before an action, use ところ."}
           ],
           why:"For the moment just before an action, use the dictionary form with ところ: 出かけるところ, “just about to go out”.",
           hint:"The moment just before an action.",
@@ -1963,7 +1963,7 @@ ICA.addUnit({
           after:3,
           type:"type",
           hint2:"Two kana. It is the word that follows a fact you’ve worked out: “that means…”.",
-          q:"Sōta tells his mother he reads ten pages every day. Megumi works it out: 「[一日]{いちにち}十ページなら、一週間で七十ページ読む（　）だね。」 (“Ten pages a day, so that means seventy pages a week.”) Type the missing word.",
+          q:"Sōta tells his mother, Megumi, that he reads ten pages every day. She works it out: 「[一日]{いちにち}十ページなら、一週間で七十ページ読む（　）だね。」 (“Ten pages a day, so that means seventy pages a week.”) Type the missing word.",
           answer:"わけ",
           wrongs:[
             {
@@ -2078,7 +2078,7 @@ ICA.addUnit({
           id:"e3u9-l3-x3",
           after:9,
           type:"sort",
-          q:"はず, わけ or べき? The context is in parentheses.",
+          q:"Which word fills each gap: はず, わけ or べき? The English in parentheses gives the context.",
           buckets:["はず", "わけ", "べき"],
           items:[
             {t:"[鍵]{かぎ}はかけた（　）です。 (I remember doing it.)", b:0, why:"The speaker remembers locking the door and expects that it’s locked, so it’s はず."},
@@ -2395,7 +2395,7 @@ ICA.addUnit({
             {
               t:"この[書類]{しょるい}を[確認]{かくにん}していただけませんか。",
               ok:true,
-              why:"～ていただけませんか is a polite request (Unit 6, Lesson 9), and you can use it with a manager."
+              why:"～ていただけませんか is a polite request, and you can use it with a manager."
             },
             {
               t:"この[書類]{しょるい}を[確認]{かくにん}してほしいです。",
@@ -2436,7 +2436,7 @@ ICA.addUnit({
             ["[明日]{あした}、[晴]{は}れればいいなあ。", "hoping for something in the future", "When you add なあ to ～ばいい, you say what you hope for."],
             ["もっと早く言えばよかった。", "regretting something in the past", "～ばよかった is how you say “I should have…”"],
             ["もっと早く言えばいいのに。", "wishing things were different, with a mild complaint", "With ～ばいいのに, you wish for something that isn’t so."],
-            ["どうすればいいですか。", "asking what to do", "You use this question when you need advice. You met it in Unit 6, Lesson 5."]
+            ["どうすればいいですか。", "asking what to do", "You use this question when you need advice."]
           ]
         },
         {
@@ -3437,7 +3437,7 @@ ICA.addUnit({
           id:"e3u9-l5-x3",
           after:5,
           type:"sort",
-          q:"にとって or に[対]{たい}して?",
+          q:"Which fills each gap, にとって or に[対]{たい}して?",
           buckets:["にとって", "に[対]{たい}して"],
           items:[
             {t:"子ども（　）、この本は少し[難]{むずか}しい。", b:0, why:"The book is difficult from the children’s point of view, so it’s にとって."},
@@ -4474,14 +4474,14 @@ ICA.addUnit({
         {t:"The speaker made it.", ok:true, why:"With ～ことにする, the speaker reports their own decision: [留学]{りゅうがく}することにしました (I’ve decided to study abroad)."},
         {t:"Other people or circumstances made it.", why:"If other people or circumstances decide, you use ～ことになる."},
         {t:"It is an official rule.", why:"For an official rule, you use ～ことになっている."},
-        {t:"Nobody made it: it is a change that came about.", why:"For a change that came about, you use ～ようになる, which you learned in Lesson 2."}
+        {t:"Nobody made it: it is a change that came about.", why:"For a change that came about, you use ～ようになる."}
       ]
     },
     {
       id:"e3u9-q11",
       lesson:"e3u9-l2",
       level:2,
-      q:"Toby’s friend from his English-teaching days now works for a company, and it has told him he will move to its Fukuoka office. The friend tells Toby: 「来月から[福岡]{ふくおか}に[転勤]{てんきん}する（　）。」",
+      q:"Toby’s friend works for a company, and the company has told the friend to move to its Fukuoka office. The friend tells Toby: 「来月から[福岡]{ふくおか}に[転勤]{てんきん}する（　）。」",
       options:[
         {t:"ことになりました", ok:true, why:"The company decided this, so the friend says ～ことになりました: “it’s been decided that I’ll transfer”."},
         {t:"ことにしました", why:"～ことにしました would mean that the friend decided this himself, but his company made the decision."},

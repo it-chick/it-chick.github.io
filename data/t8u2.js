@@ -1020,7 +1020,7 @@ ICA.addUnit({
      "id": "t8u2-l2-x2",
      "after": 1,
      "type": "mcq",
-     "q": "Why does the candidate list exist?",
+     "q": "When you type Japanese or Chinese, why does the software show a list of candidates to choose from?",
      "options": [
       {
        "t": "The software is too old to hold all the characters",
@@ -1065,7 +1065,7 @@ ICA.addUnit({
       [
        "Type a consonant and a vowel and get ሉ",
        "One sign for a consonant with its vowel",
-       "On the Amharic keyboard in this lesson, you type a consonant and a vowel and get one sign."
+       "With this kind of Amharic typing, you type a consonant and a vowel and get one sign."
       ]
      ]
     },
@@ -1436,7 +1436,7 @@ ICA.addUnit({
      "id": "t8u2-l3-x2",
      "after": 1,
      "type": "sort",
-     "q": "Is it *prediction* or *autocorrect*?",
+     "q": "Is this an example of *prediction* or of *autocorrect*?",
      "buckets": [
       "Prediction",
       "Autocorrect"
@@ -1548,7 +1548,7 @@ ICA.addUnit({
      "id": "t8u2-l3-x5",
      "after": 5,
      "type": "mcq",
-     "q": "In the 2019 study, people who tapped on suggested words typed more slowly than others. Your aunt has pain in her hands and likes the suggestions. What fits the evidence?",
+     "q": "In a large 2019 study of typing on phones, people who tapped on suggested words typed more slowly than others. Your aunt has pain in her hands and likes the suggestions. What fits the evidence?",
      "options": [
       {
        "t": "She should keep them, since fewer taps may matter more to her than speed",
@@ -1573,7 +1573,7 @@ ICA.addUnit({
      "id": "t8u2-l3-x6",
      "after": 6,
      "type": "spot",
-     "q": "A school writes a notice about keyboard apps. Tap the sentences that claim **more than this lesson can support**.",
+     "q": "A school writes a notice about keyboard apps. Tap the sentences that claim **too much**.",
      "ask": "claims too much",
      "parts": [
       {
@@ -1597,7 +1597,7 @@ ICA.addUnit({
       {
        "t": "“Suggestions make all people write badly.”",
        "flag": true,
-       "why": "One study found that captions were shorter and more predictable. That doesn’t mean *badly*, and it doesn’t mean *all people*."
+       "why": "One study found that picture captions written with word suggestions were shorter and more predictable. That doesn’t mean *badly*, and it doesn’t mean *all people*."
       },
       " ",
       {
@@ -1905,7 +1905,7 @@ ICA.addUnit({
      "id": "t8u2-l4-x2",
      "after": 3,
      "type": "number",
-     "q": "A correct text has 5,000 characters. The machine made 60 wrong, 25 missing and 15 extra characters. What’s the character error rate, in percent?",
+     "q": "A correct text has 5,000 characters. A machine’s copy of it has 60 wrong, 25 missing and 15 extra characters. What’s the character error rate, in percent?",
      "answer": 2,
      "tol": 0.01,
      "unit": "%",
@@ -1957,7 +1957,7 @@ ICA.addUnit({
      "id": "t8u2-l4-x4",
      "after": 4,
      "type": "match",
-     "q": "Match each difficulty with an example.",
+     "q": "Match each difficulty that a text-reading program can have with an example.",
      "pairs": [
       [
        "Marks look like dirt",
@@ -2491,7 +2491,7 @@ ICA.addUnit({
      "id": "t8u2-l5-x5",
      "after": 6,
      "type": "sort",
-     "q": "What does the search program have to do so that it finds the word?",
+     "q": "To find words in each of these cases, what does a search program have to do?",
      "buckets": [
       "Cut the text into words",
       "Connect several forms of one word"
@@ -2528,7 +2528,7 @@ ICA.addUnit({
      "id": "t8u2-l5-x6",
      "after": 7,
      "type": "number",
-     "q": "A list has 26 letters, A to Z, with 40 cards each. The Swedish drawer adds Å, Ä and Ö, with 10 cards each. How many cards are in the drawer?",
+     "q": "A card drawer has 40 cards for each of the 26 letters A to Z. A Swedish drawer also has Å, Ä and Ö, with 10 cards each. How many cards are in the Swedish drawer?",
      "answer": 1070,
      "tol": 0,
      "unit": "cards",
@@ -2933,7 +2933,7 @@ ICA.addUnit({
      "id": "t8u2-l6-x4",
      "after": 3,
      "type": "mcq",
-     "q": "What did Ireland’s data protection authority say about names without their fada?",
+     "q": "In Irish, a name like *Seán* has a mark called a fada. What did Ireland’s data protection authority say about names stored without it?",
      "options": [
       {
        "t": "Every company has to add all missing marks at once",
@@ -2962,7 +2962,7 @@ ICA.addUnit({
      "answer": 13,
      "tol": 0,
      "unit": "characters",
-     "why": "María (5) + space (1) + José (4) + space (1) + Carreño (7) + space (1) + Quiñones (8) = 27. And 40 − 27 = 13. The name fits easily. The old limit of 15 letters was the problem.",
+     "why": "María (5) + space (1) + José (4) + space (1) + Carreño (7) + space (1) + Quiñones (8) = 27. And 40 − 27 = 13. The name fits easily.",
      "wrongs": [
       {
        "v": 27,
@@ -3021,7 +3021,7 @@ ICA.addUnit({
       {
        "t": "“No special characters!”",
        "flag": true,
-       "why": "For this person, é isn’t special. It’s a letter of their name."
+       "why": "For somebody called José, é isn’t special. It’s a letter of their name."
       }
      ]
     },
@@ -3195,7 +3195,7 @@ ICA.addUnit({
    "id": "t8u2-q05",
    "lesson": "t8u2-l1",
    "level": 3,
-   "q": "A company offers a new layout for a language. In a test, people type 20% faster after three months. Ten years later, few people use it. What does the story of the Turkish F layout suggest?",
+   "q": "A company’s new keyboard layout makes people type 20% faster in a three-month test. Ten years later, few people use it. The Turkish F layout was also fast, yet little used. What do such cases suggest?",
    "options": [
     {
      "t": "The test must have been wrong, because the better layout always wins",
@@ -3220,7 +3220,7 @@ ICA.addUnit({
    "id": "t8u2-q06",
    "lesson": "t8u2-l1",
    "level": 3,
-   "q": "South Africa’s official written languages could each have had their own layout. Why might one shared layout be more useful in an office?",
+   "q": "South Africa has many official written languages, and each could have its own keyboard layout. Why might one shared layout be more useful in an office?",
    "options": [
     {
      "t": "A shared layout has fewer letters, so it’s easier to learn",
@@ -3520,7 +3520,7 @@ ICA.addUnit({
    "id": "t8u2-q18",
    "lesson": "t8u2-l3",
    "level": 3,
-   "q": "A team wants to build suggestions for a language with long words made of many parts, and with little text online. Which idea from the lesson fits best?",
+   "q": "A team wants to build suggestions for a language with long words made of many parts, and with little text online. Which idea fits best?",
    "options": [
     {
      "t": "Wait until a billion words are online, and count whole words then",
@@ -3529,7 +3529,7 @@ ICA.addUnit({
     {
      "t": "Suggest the next part of the word",
      "ok": true,
-     "why": "The program for Plains Cree works this way."
+     "why": "A program for Plains Cree, a language spoken in Canada, works this way."
     },
     {
      "t": "Use the English dictionary, and change the font",

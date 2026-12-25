@@ -68,7 +68,7 @@ ICA.addUnit({
     {id:"e2u17-l1-x1", after:1, type:"mcq", q:"Which statement about the history of political science is accurate?", options:[
       {t:"People wrote about power long ago in many places; the university subject is newer.", ok:true, why:"Confucius, Kautilya, Aristotle and Ibn Khaldun wrote about rule long ago. Departments and associations came in the late 1800s and 1900s (APSA 1903, IPSA 1949)."},
       {t:"Political science began in 1903, when people first started to think about government.", why:"The American association was founded in 1903. People thought and wrote about government thousands of years earlier."},
-      {t:"Only European thinkers wrote about politics before the 1900s.", why:"Thinkers in China, India and North Africa also wrote about power and good rule, as the lesson shows."},
+      {t:"Only European thinkers wrote about politics before the 1900s.", why:"Thinkers in China, India and North Africa also wrote about power and good rule."},
       {t:"The International Political Science Association created the subject in 1949.", why:"IPSA, set up in 1949, joined groups that already existed. Many universities taught the subject before then."}]},
     {id:"e2u17-l1-x2", after:2, type:"sort", q:"Which subfield mainly asks each question?", buckets:["Political theory","Comparative politics","International relations","Public policy"], items:[
       {t:"Is it ever right to break an unjust law?", b:0, why:"This question asks what should be, and people argue about it with reasons. That’s political theory."},
@@ -166,7 +166,7 @@ ICA.addUnit({
       {t:"No. Politics only means elections and parliaments.", why:"This is one everyday meaning. The wide meaning used here includes any group that makes binding decisions."},
       {t:"No, because nobody is using tricks to get ahead.", why:"This is the insulting everyday meaning. In the wide sense, politics is neither good nor bad."},
       {t:"Only if the residents settle it with a formal vote by secret ballot.", why:"It doesn’t depend on the method. The residents could discuss it, vote or get a rule from the owner, and each of these would settle the shared decision."}]},
-    {id:"e2u17-l2-x2", after:1, type:"match", q:"A city decides where to build one new bridge. Match each part of Lasswell’s definition to the right detail.", pairs:[
+    {id:"e2u17-l2-x2", after:1, type:"match", q:"A city decides where to build one new bridge. Match each part of Lasswell’s definition of politics to the right detail.", pairs:[
       ["Who?","Commuters, shop owners, the city council and a construction company","“Who” means the people and groups that are involved."],
       ["Gets what?","A shorter trip to work, more customers, a building contract","“Gets what” means the valued things that people receive from the decision."],
       ["When?","The east side’s bridge is built first; the west side waits ten years","“When” is about timing and about who comes first."],
@@ -445,13 +445,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u17-l5-x1", after:1, type:"sort", q:"Is each claim **empirical** or **normative**? Empirical claims are about what people believe. Normative claims are about what should be accepted.", buckets:["Empirical","Normative"], items:[
+    {id:"e2u17-l5-x1", after:1, type:"sort", q:"Is each claim about government **empirical** or **normative**? Empirical claims describe what people really believe or do. Normative claims say what should be accepted.", buckets:["Empirical","Normative"], items:[
       {t:"In a survey, 62% of respondents said they trust the courts.", b:0, why:"The survey reports what people believe, so the claim is empirical."},
       {t:"A government that jails journalists does not deserve to be obeyed.", b:1, why:"This is a moral judgment about what deserves to be accepted, so the claim is normative."},
       {t:"Tax payment rose after the new government took office.", b:0, why:"The claim describes behavior that may show acceptance, so it’s empirical."},
       {t:"Only rulers chosen by free elections have a right to rule.", b:1, why:"The claim sets a standard for what makes rule rightful, so it’s normative."},
       {t:"Support for the government is much lower in the northern region than in the capital.", b:0, why:"The claim reports how beliefs differ between groups, so it’s empirical."}]},
-    {id:"e2u17-l5-x2", after:2, type:"match", q:"Match each case to the condition in Beetham’s test that it fails.", pairs:[
+    {id:"e2u17-l5-x2", after:2, type:"match", q:"Match each case to the condition in Beetham’s test of legitimacy that it fails.", pairs:[
       ["Generals take over the government by force, ignoring the constitution","Legal validity","The generals got their power by breaking the rules."],
       ["A legal rule gives all top jobs to one ethnic group in a mixed country","Shared beliefs","The rule is legal, but it’s hard to justify with beliefs that the whole society shares."],
       ["Most voters boycott an election, and a general strike follows","Expressed consent","The citizens had shown their consent, and now they’re taking it back."]]},
@@ -554,7 +554,7 @@ ICA.addUnit({
       {t:"As a thought experiment about what state reasonable people would accept", ok:true, why:"The state of nature is a tool for justifying the state or for limiting it. It isn’t meant as history."},
       {t:"Because they believed humans once really signed a written contract with a ruler", why:"None of these thinkers claimed that people really signed a contract."},
       {t:"To describe life in rural areas of their time", why:"The state of nature means life without any government, not life in the countryside."},
-      {t:"To argue that states should be abolished", why:"All three thinkers used it to justify some kind of state. Anarchists draw different conclusions (Lesson 7 and Lesson 10)."}]},
+      {t:"To argue that states should be abolished", why:"All three thinkers used it to justify some kind of state. Anarchists draw different conclusions."}]},
     {id:"e2u17-l6-x3", after:5, type:"match", q:"Match each idea to the thinker.", pairs:[
       ["Life without government would be “solitary, poor, nasty, brutish, and short”","Hobbes","Hobbes wrote this in Leviathan (1651)."],
       ["Government exists to protect natural rights to life, liberty and property","Locke","Locke argued this in Two Treatises of Government (1689)."],
@@ -734,13 +734,13 @@ ICA.addUnit({
       {t:"A national flood warning system", b:0, why:"The warnings reach everyone in the area, whether they paid or not."},
       {t:"A sandwich", b:1, why:"A shop can sell the sandwich only to people who pay, and once someone eats it, it’s gone."},
       {t:"A higher minimum wage won by a campaign", b:0, why:"All workers in the job benefit, even those who didn’t join the campaign."}]},
-    {id:"e2u17-l8-x2", after:2, type:"number", q:"Practice figures. A new rule would give 4 sugar producers a total extra profit of 30 million a year. The cost is spread over 60 million consumers through higher prices. How much does the rule cost **each consumer** per year?", answer:0.5, tol:0.001, unit:"per consumer", why:"Divide the total cost by the number of consumers: 30,000,000 ÷ 60,000,000 = **0.5** per year. Each producer gains 30,000,000 ÷ 4 = 7.5 million. This is what Olson pointed out: the producers have a strong reason to organize, and the consumers hardly notice the cost.", wrongs:[{v:7500000, tol:1, why:"You found the gain for each producer (30 million ÷ 4). The question asks for the cost to each consumer."},{v:2, tol:0.001, why:"You divided 60 million by 30 million. Divide the total cost by the number of consumers: 30 million ÷ 60 million."},{v:30000000, tol:1, why:"This is the total cost for all consumers together. Divide it by 60 million consumers."}]},
+    {id:"e2u17-l8-x2", after:2, type:"number", q:"Imagine a new rule that would give 4 sugar producers a total extra profit of 30 million a year. The cost is spread over 60 million consumers through higher prices. How much does it cost **each consumer** per year?", answer:0.5, tol:0.001, unit:"per consumer", why:"Divide the total cost by the number of consumers: 30,000,000 ÷ 60,000,000 = **0.5** per year. Each producer gains 30,000,000 ÷ 4 = 7.5 million. This is what Olson pointed out: the producers have a strong reason to organize, and the consumers hardly notice the cost.", wrongs:[{v:7500000, tol:1, why:"You found the gain for each producer (30 million ÷ 4). The question asks for the cost to each consumer."},{v:2, tol:0.001, why:"You divided 60 million by 30 million. Divide the total cost by the number of consumers: 30 million ÷ 60 million."},{v:30000000, tol:1, why:"This is the total cost for all consumers together. Divide it by 60 million consumers."}]},
     {id:"e2u17-l8-x3", after:3, type:"match", q:"Match each case to the solution to free riding it uses.", pairs:[
       ["A professional association offers members free legal advice","Selective incentive","Only members get the legal advice, so people have a reason to join."],
       ["Every household must pay a local tax for street lighting","Rules and coercion","Every household has to pay, so no one can ride for free."],
       ["Six fishing families meet weekly and see who has helped repair the harbor","Small group","In a small group, each person’s share is large, and everyone can see who doesn’t help."],
       ["People join a march because they feel they belong to the community","Shared identity","People may take part because they feel they belong or feel a duty."]]},
-    {id:"e2u17-l8-x4", after:3, type:"mcq", q:"An organization of 5 million car owners wants lower fuel taxes, but few members pay fees and it has little influence. Using Olson, what is the most likely explanation?", options:[
+    {id:"e2u17-l8-x4", after:3, type:"mcq", q:"An organization of 5 million car owners wants lower fuel taxes, but few members pay fees and it has little influence. Using Mancur Olson’s theory of group action, what is the most likely explanation?", options:[
       {t:"Each owner’s share is small, so many enjoy any success without paying", ok:true, why:"In a large group, the benefits are spread over many people, so there’s a strong free-rider problem."},
       {t:"Car owners don’t really want lower fuel taxes", why:"Car owners may want lower taxes. But wanting something is different from paying to organize for it."},
       {t:"Large groups always have more power, so something else must be wrong", why:"Olson argued that large groups often have less power than you’d expect from their size."},
@@ -936,17 +936,17 @@ ICA.addUnit({
       {t:"Anarchism is the same as anarchy in International Relations.", why:"These are two different ideas. Anarchism is an ideology, and anarchy describes the system of states."}]},
     {id:"e2u17-l10-x3", after:5, type:"sort", q:"Imagine two parties, X and Y. Is each difference mainly **economic** or mainly **social and cultural**?", buckets:["Economic","Social and cultural"], items:[
       {t:"Party X wants a higher top income tax rate; Party Y wants a lower one.", b:0, why:"The parties disagree about taxes, and that’s an economic question."},
-      {t:"Party X wants stricter immigration rules; Party Y wants more open ones.", b:1, why:"Immigration and the nation are cultural questions, so they belong on the GAL–TAN axis."},
+      {t:"Party X wants stricter immigration rules; Party Y wants more open ones.", b:1, why:"Immigration and the nation are cultural questions, so they belong on the cultural axis, called GAL–TAN."},
       {t:"Party X wants to privatize the railways; Party Y wants them public.", b:0, why:"The parties disagree about who should own an industry, and that’s an economic question."},
       {t:"Party X wants religion taught in public schools; Party Y does not.", b:1, why:"Religion and tradition are social and cultural questions."},
-      {t:"Party X wants stronger police powers; Party Y wants more privacy protection.", b:1, why:"The second axis includes the question of how to balance authority and personal freedom."}]},
+      {t:"Party X wants stronger police powers; Party Y wants more privacy protection.", b:1, why:"The social and cultural axis includes the question of how to balance authority and personal freedom."}]},
     {id:"e2u17-l10-x4", after:5, type:"mcq", q:"Two parties both want higher taxes on the rich. One wants more immigration and the other wants much less. What does this show?", options:[
       {t:"One left–right line can put them together, though they are far apart on cultural questions", ok:true, why:"This is why political scientists add a second axis, such as GAL–TAN."},
       {t:"They must belong to the same ideology", why:"The parties share an economic view, but they disagree sharply on cultural questions."},
-      {t:"Immigration is not a political question", why:"Immigration is a major political question, and it’s a main part of the second axis."},
+      {t:"Immigration is not a political question", why:"Immigration is a major political question, and it’s a main part of the social and cultural axis."},
       {t:"The left–right scale is always useless", why:"The left–right scale is still useful for economic questions. It just isn’t enough by itself."}]},
     {id:"e2u17-l10-x5", after:6, type:"mcq", q:"A new movement says, “Ordinary people are honest; the political class is corrupt and has stolen power from the people.” It wants both higher spending on pensions and less immigration. Where does it fit?", options:[
-      {t:"It is populism, joined to a left economic view and a TAN cultural view", ok:true, why:"The movement sets the people against the elite, and that’s the core of populism. It then adds positions from different places on the map."},
+      {t:"It is populism, joined to a left economic view and a TAN cultural view", ok:true, why:"The movement sets the people against the elite, and that’s the core of populism. It then adds positions from different places on the political map."},
       {t:"It must be a far-left party", why:"Less immigration is usually a TAN position, so this movement doesn’t fit neatly on one side."},
       {t:"It must be a far-right party", why:"Higher pension spending is usually a position of the economic left, so one label doesn’t fit."},
       {t:"It is anarchist, because it criticizes politicians", why:"Someone can criticize politicians without rejecting the state."}]},
@@ -1305,7 +1305,7 @@ ICA.addUnit({
     {id:"normative-political-theory", term:"Normative political theory", def:"Political theory that asks what ought to be, and answers with reasoned arguments about values.", codex:"theories-of-justice"}
   ],
   bank:[
-    {id:"e2u17-q01", lesson:"e2u17-l1", level:1, q:"Which description of political science fits this lesson best?", options:[
+    {id:"e2u17-q01", lesson:"e2u17-l1", level:1, q:"Which description of political science is best?", options:[
       {t:"The careful study of how shared decisions are made, mostly by governments", ok:true, why:"Political scientists study who decides, who gets what, and why people accept or resist decisions. They use evidence and comparison."},
       {t:"The training of people who want to become politicians", why:"Some politicians did study political science. But the field does research and teaching about politics, and it isn’t a career school for politicians."},
       {t:"The study of which political party is right", why:"Political scientists describe, explain and compare. They don’t choose a winning party."},
@@ -1409,7 +1409,7 @@ ICA.addUnit({
       {t:"Charismatic", why:"Ana has never met the minister, so she can’t be obeying because of the minister’s personal qualities."},
       {t:"Traditional", why:"The question doesn’t mention custom or inheritance. The minister was appointed under rules."},
       {t:"Rational-legal", ok:true, why:"Ana obeys the office of minister, and rules created that office."},
-      {t:"None, because Ana is just afraid of losing her job", why:"Fear may play a part, but the lesson says that staff accept the office as rightful."}]},
+      {t:"None, because Ana is just afraid of losing her job", why:"Fear may play a part, but staff usually follow a new minister because they accept the office as rightful."}]},
     {id:"e2u17-q22", lesson:"e2u17-l4", level:2, q:"Why did Weber see charismatic authority as unstable?", options:[
       {t:"Because it depends on one person and faces a crisis when that person fails or dies", ok:true, why:"Charismatic authority is tied to followers’ belief in one leader."},
       {t:"Because charismatic leaders are always removed by courts", why:"Weber wasn’t thinking of courts. The problem is that this authority depends on one person."},
@@ -1440,16 +1440,16 @@ ICA.addUnit({
       {t:"Because people who accept it usually obey without force", ok:true, why:"When people follow the rules willingly, the government spends less on police, inspectors and courts."},
       {t:"Because legitimate governments collect no taxes", why:"Legitimate governments do collect taxes, but people pay them more willingly."},
       {t:"Because foreign countries pay for legitimate governments", why:"Legitimacy is about the people who are governed, not about money from abroad."}]},
-    {id:"e2u17-q28", lesson:"e2u17-l5", level:2, q:"A president stays in office after the constitutional term ends, using a court ruling that many judges call invalid. Which of Beetham’s conditions is most clearly in doubt?", options:[
+    {id:"e2u17-q28", lesson:"e2u17-l5", level:2, q:"A president stays in office after the constitutional term ends, using a court ruling that many judges call invalid. Which of Beetham’s conditions for legitimacy is most clearly in doubt?", options:[
       {t:"Legal validity", ok:true, why:"The first condition asks whether a ruler holds power according to the rules. Here, people disagree about that."},
       {t:"Shared beliefs", why:"Shared beliefs may also be in doubt, but the most direct problem is whether the president followed the rules."},
       {t:"Expressed consent", why:"Consent may also be weak, but this case is mainly about breaking or bending the rules."},
       {t:"None, because a court was involved", why:"Many judges reject the court ruling, so it doesn’t settle whether the president followed the rules."}]},
-    {id:"e2u17-q29", lesson:"e2u17-l5", level:3, q:"A government’s support rests mostly on fast economic growth. Growth suddenly stops for two years. What would the lesson lead you to expect?", options:[
+    {id:"e2u17-q29", lesson:"e2u17-l5", level:3, q:"A government’s support rests mostly on fast economic growth. Growth suddenly stops for two years. What would you expect?", options:[
       {t:"Nothing, because legitimacy never changes", why:"Legitimacy is a matter of degree, and it changes over time."},
       {t:"Its legitimacy may weaken, because its support depends on results", ok:true, why:"Performance legitimacy depends on results, and that’s its main weakness."},
       {t:"Its legitimacy will rise, because people support governments in hard times", why:"People sometimes support their government more in a crisis. But this government’s claim is based on results, so it’s in trouble when the results stop."},
-      {t:"It will automatically become a democracy", why:"The lesson doesn’t say that a loss of legitimacy leads to any particular type of regime."}]},
+      {t:"It will automatically become a democracy", why:"A loss of legitimacy doesn’t lead automatically to any particular type of regime."}]},
     {id:"e2u17-q30", lesson:"e2u17-l5", level:3, q:"Sione reads, “Ninety percent of citizens say they support the ruling council.” Which extra fact would most reduce his confidence that this shows real legitimacy?", options:[
       {t:"The survey had 2,000 respondents.", why:"A large sample usually makes a survey stronger, not weaker."},
       {t:"The survey was done in all regions.", why:"It’s good for a survey to cover every region."},
@@ -1480,14 +1480,14 @@ ICA.addUnit({
       {t:"Locke; a critic would say property must be protected first.", why:"Locke cared most about rights and limited government, not about order first."},
       {t:"Hobbes; a critic following Locke would ask what protects people from the strong power itself.", ok:true, why:"Hobbes ranked order above everything. Locke objected that unlimited power can become the greatest danger."},
       {t:"Weber; a critic would say Weber’s definition is outdated.", why:"Weber defined the state. He didn’t argue that order should come before rights."}]},
-    {id:"e2u17-q36", lesson:"e2u17-l6", level:3, q:"Why does the lesson call the social contract a “thought experiment” rather than history?", options:[
+    {id:"e2u17-q36", lesson:"e2u17-l6", level:3, q:"Why is the social contract called a “thought experiment” rather than history?", options:[
       {t:"Because historians have found the original contract and shown it was fake", why:"There was never a document to find, because these thinkers don’t claim that anyone really signed one."},
       {t:"Because it asks what reasonable people would agree to; it is not a real event", ok:true, why:"The social contract is useful for its reasoning, not as a description of history."},
-      {t:"Because only Europeans had states before the 1600s, so there was nobody else to sign", why:"There were states in many parts of the world. This isn’t why the lesson calls it a thought experiment."},
+      {t:"Because only Europeans had states before the 1600s, so there was nobody else to sign", why:"There were states in many parts of the world. This isn’t why it’s called a thought experiment."},
       {t:"Because Hobbes, Locke and Rousseau did not believe in states", why:"All three used the idea to justify some kind of state."}]},
     {id:"e2u17-q37", lesson:"e2u17-l7", level:1, q:"What is the problem of **political obligation**?", options:[
       {t:"Whether people have a moral duty to obey the law because it is the law", ok:true, why:"The problem is to find a reason to obey even the laws that you disagree with."},
-      {t:"Whether governments must hold elections", why:"This is a question about types of regime, and Unit 21 covers it."},
+      {t:"Whether governments must hold elections", why:"This is a question about types of regime."},
       {t:"How much tax people must pay", why:"The law sets how much tax people pay. Political obligation asks why we should obey laws at all."},
       {t:"Whether politicians must keep their promises", why:"This is about the duties of politicians, not about the citizens’ duty to obey."}]},
     {id:"e2u17-q38", lesson:"e2u17-l7", level:1, q:"Which book argued that the classic social contract hid an agreement among men that placed women under men’s rule?", options:[
@@ -1510,7 +1510,7 @@ ICA.addUnit({
       {t:"He would say staying is not free consent when leaving is almost impossible.", ok:true, why:"Hume made this objection with his example of the sleeping sailor."},
       {t:"He would say she has no reason at all to obey the government or its laws.", why:"Hume thought that people do have reasons to obey: they’re used to it, and order is useful."},
       {t:"He would say she has given express consent.", why:"Mei hasn’t made any open promise."}]},
-    {id:"e2u17-q42", lesson:"e2u17-l7", level:3, q:"A group secretly blocks a road at night with no message and runs away before the police arrive. Why does this **not** count as civil disobedience in the careful definition?", options:[
+    {id:"e2u17-q42", lesson:"e2u17-l7", level:3, q:"A group secretly blocks a road at night with no message and runs away before the police arrive. Why is this **not** civil disobedience in the strict sense?", options:[
       {t:"Because civil disobedience must target a national law", why:"People can also use civil disobedience against local laws and policies."},
       {t:"Because it is secret and avoids the legal consequences", ok:true, why:"With civil disobedience, people act in public and accept the penalty. They want to appeal to the public’s sense of justice."},
       {t:"Because only famous leaders can practice civil disobedience", why:"Anyone can practice civil disobedience. The definition is about the act, not the person."},
@@ -1530,12 +1530,12 @@ ICA.addUnit({
       {t:"She showed that many communities manage shared resources well", ok:true, why:"Ostrom studied cases from many countries, and they led to her design principles."},
       {t:"She showed that only governments can protect resources such as forests and fish", why:"Ostrom found that communities can manage resources successfully, often without much help from a government."},
       {t:"She proved that free riding never happens", why:"Ostrom accepted that free riding happens. She studied how communities limit it."}]},
-    {id:"e2u17-q46", lesson:"e2u17-l8", level:2, q:"Lesson 8 links Olson’s ideas to Hobbes’s solution, coercion. Which idea explains why states make taxes compulsory?", options:[
+    {id:"e2u17-q46", lesson:"e2u17-l8", level:2, q:"Olson wrote about collective action, and Hobbes saw coercion as a solution. Which idea explains why states make taxes compulsory?", options:[
       {t:"Voluntary gifts would not pay for public goods", ok:true, why:"Without compulsory taxes, many people would be free riders, and there wouldn’t be enough money for public goods."},
       {t:"People enjoy paying taxes", why:"If people enjoyed paying taxes, the state wouldn’t have to make them compulsory."},
       {t:"Taxes are a selective incentive that only members of the state receive", why:"Taxes are a form of coercion, not a benefit for members only."},
       {t:"Small groups cannot exist without taxes", why:"Small groups often organize without any tax."}]},
-    {id:"e2u17-q47", lesson:"e2u17-l8", level:3, q:"Practice figures: a rule would give 3 taxi companies 12 million a year in total, while costing 4 million riders 3 each. Which prediction fits Olson’s theory best?", options:[
+    {id:"e2u17-q47", lesson:"e2u17-l8", level:3, q:"Imagine a rule that would give 3 taxi companies 12 million a year in total, while costing 4 million riders 3 each. Which prediction fits Olson’s theory best?", options:[
       {t:"The riders will organize quickly, because together they lose 12 million.", why:"The total is large, but each rider loses only 3. Most people won’t start a campaign for so little."},
       {t:"The taxi companies will lobby hard, because each gains 4 million; the riders will mostly not organize.", ok:true, why:"Each company gains 4 million, so it has a strong reason to act. Each rider loses only 3, so most of them won’t."},
       {t:"Neither side will act, because the totals are equal.", why:"Olson says that the totals matter less than the share of each member."},
@@ -1546,7 +1546,7 @@ ICA.addUnit({
       {t:"Users decide who may use it, set limits, check in turns and warn first", ok:true, why:"Ostrom stressed clear limits, local rules, checking, and penalties that start small."},
       {t:"Do nothing, because communities can never manage shared resources", why:"Ostrom’s work showed that many communities can manage shared resources."}]},
     {id:"e2u17-q49", lesson:"e2u17-l9", level:1, q:"Which three parts do most political ideologies have?", options:[
-      {t:"A view of how society works, a picture of a better society, and a program for change", ok:true, why:"The lesson uses these three parts to define an ideology."},
+      {t:"A view of how society works, a picture of a better society, and a program for change", ok:true, why:"These three parts are what make a set of ideas an ideology."},
       {t:"A leader, a flag and a party", why:"Parties and movements have these things, but they aren’t part of the ideas themselves."},
       {t:"A constitution, a court and a parliament", why:"These are institutions of the state, not parts of an ideology."},
       {t:"A religion, a language and a nation", why:"Some ideologies stress these things, but not every ideology has them."}]},
@@ -1560,7 +1560,7 @@ ICA.addUnit({
       {t:"People need education and health care to use freedom, so the state should provide them.", ok:true, why:"Social liberals argue that people need real means to use their freedom."},
       {t:"Traditions should be kept because they contain wisdom.", why:"This is conservatism."},
       {t:"Private ownership of factories should be replaced by workers’ ownership.", why:"This is a socialist position."}]},
-    {id:"e2u17-q52", lesson:"e2u17-l9", level:2, q:"Why does the lesson say that conservatism varies more between countries than some other ideologies?", options:[
+    {id:"e2u17-q52", lesson:"e2u17-l9", level:2, q:"Why does conservatism vary more between countries than some other ideologies?", options:[
       {t:"Because conservatives have no core values", why:"Conservatives do have core values: tradition, order and gradual change."},
       {t:"Because what conservatives want to conserve depends on each country’s own traditions", ok:true, why:"A conservative may defend a monarchy in one country and a republic in another."},
       {t:"Because conservatism only exists in Europe", why:"Conservative parties and ideas exist on every continent."},
@@ -1571,7 +1571,7 @@ ICA.addUnit({
       {t:"Social democracy", ok:true, why:"Social democracy keeps the market economy and reforms it with a welfare state, redistribution and labor rights."},
       {t:"Traditional conservatism", why:"The party doesn’t defend tradition. Its aims are equality and security."}]},
     {id:"e2u17-q54", lesson:"e2u17-l9", level:3, q:"Which pair correctly gives a criticism of liberalism **from the left** and **from conservatives**?", options:[
-      {t:"Left: legal freedom means little to the poor. Conservatives: it weakens family and community.", ok:true, why:"The lesson describes these as the two main criticisms."},
+      {t:"Left: legal freedom means little to the poor. Conservatives: it weakens family and community.", ok:true, why:"These are two main criticisms of liberalism, one from each side."},
       {t:"Left: it taxes too much. Conservatives: it is too religious.", why:"Neither of these is a main criticism of liberalism from those sides."},
       {t:"Left: it protects old traditions too much. Conservatives: it is far too slow to change anything.", why:"These criticisms fit conservatism better, and the two sides are the wrong way around."},
       {t:"Left: it abolishes markets. Conservatives: it abolishes property.", why:"Liberalism supports markets and property, so it doesn’t abolish them."}]},

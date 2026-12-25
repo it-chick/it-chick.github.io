@@ -133,13 +133,13 @@ ICA.addUnit({
       {t:"A lesson for young readers", why:"Montaigne wrote mostly for himself and his friends, and he didn’t claim to teach."},
       {t:"An attempt, or a try", ok:true, why:"In each chapter, Montaigne tried to understand something. Personal essays still work in this spirit."},
       {t:"A short school assignment", why:"School essays came much later, and they took the name from writers like Montaigne."}]},
-    {id:"w1u12-l1-x4", after:3, type:"sort", q:"Sort these lines from Daniyar’s bus stop essay.", buckets:["What happened (the situation)","What it means (the story)"], items:[
+    {id:"w1u12-l1-x4", after:3, type:"sort", q:"Daniyar writes an essay about a moment with a bus driver. Sort these lines from it.", buckets:["What happened (the situation)","What it means (the story)"], items:[
       {t:"The driver took two coins and pushed the rest back.", b:0, why:"A camera could record this event."},
       {t:"A line of people waited behind me in the snow.", b:0, why:"This line belongs to the scene. It shows where he is and why he feels under pressure."},
       {t:"I have tried to be that person for newcomers at my job.", b:1, why:"Daniyar tells us here what the moment means to him now."},
       {t:"I held out my open hand with all my coins on it.", b:0, why:"He describes an action in the moment."},
       {t:"Now I think of that driver often.", b:1, why:"“Now” shows that this is the writer today, looking back on the moment."}]},
-    {id:"w1u12-l1-x5", after:4, type:"order", q:"Order these subjects from the biggest to the smallest.", items:[
+    {id:"w1u12-l1-x5", after:4, type:"order", q:"Order these essay subjects from the biggest to the smallest.", items:[
       {t:"My twenties", why:"Ten years is far too much for one essay."},
       {t:"The year I worked in a bakery", why:"You’d still have to summarize most of a whole year."},
       {t:"My first week at the bakery", why:"A week is smaller, but it still covers several days."},
@@ -155,7 +155,7 @@ ICA.addUnit({
       {t:"Ten years of working in different hospitals", why:"Ten years is far too much time for one short essay."},
       {t:"Everything my family taught me about cooking", why:"This subject covers a lifetime of lessons. The writer could choose one meal instead."}]},
     {id:"w1u12-l1-x8", after:7, type:"match", q:"Match each essay shape with how it works.", pairs:[
-      ["Narrative essay","One story in time order, with thinking woven in","In this unit, you practice this shape."],
+      ["Narrative essay","One story in time order, with thinking woven in","You tell what happened in time order, and you add your thoughts as you go."],
       ["List essay","Short parts with numbers or titles","One example is an essay about seven things in a kitchen drawer."],
       ["Braided essay","Two or three threads that take turns","For example, a writer could mix swimming lessons with a father’s fear of water."],
       ["Letter essay","Written to one person, often someone absent","Readers feel as if they’re reading somebody else’s letter."]]}
@@ -433,7 +433,7 @@ ICA.addUnit({
       {t:"“We write less every year, but I still smile when her name appears.”", why:"This line is specific, and it fits only this friendship."}]},
     {id:"w1u12-l3-x5", after:3, type:"mcq", q:"Why is “This taught me never to give up” a weak ending for most personal essays?", options:[
       {t:"Because essays should never mention lessons", why:"Essays can show that somebody learned something. The problem is how this sentence does it."},
-      {t:"Because it tells readers what to think and claims more than one story proves", ok:true, why:"A tacked-on moral has three problems, and these are two of them. The third is that it’s a cliché."},
+      {t:"Because it tells readers what to think and claims more than one story proves", ok:true, why:"A moral added at the end has these two problems, and it’s often a cliché too."},
       {t:"Because it is too short", why:"Short endings can be very strong, so the length isn’t the problem."},
       {t:"Because personal essays must always end with a question, not with a statement", why:"There is no such rule. An essay can also end with an image or an honest statement."}]},
     {id:"w1u12-l3-x6", after:6, type:"mcq", q:"Where can reflection go in a personal essay?", options:[
@@ -735,13 +735,13 @@ ICA.addUnit({
       {t:"“The office was cold, and the coffee was bad.”", why:"This is a small complaint, and it doesn’t hurt anyone’s reputation."},
       {t:"“I think my manager, Ana Silva, could have handled the problem with the schedule better.”", why:"The writer names her, but “I think” clearly marks an opinion, and the criticism is mild."},
       {t:"“My former manager, Ana Silva at Brightline Foods, stole money from the company.”", ok:true, why:"The writer states a serious fact about a real person who is named. If it isn’t true, it could damage her reputation."}]},
-    {id:"w1u12-l5-x7", after:6, type:"match", q:"Match each problem with a fix from the checklist.", pairs:[
+    {id:"w1u12-l5-x7", after:6, type:"match", q:"Match each problem in a true essay with a fix.", pairs:[
       ["A friend’s name and workplace are in the essay","Change the identifying details, and add a note","Your friend didn’t choose to be in the essay, and this protects them."],
       ["Two summers are told as one","Add a short note saying so","If you tell readers about a change like this, they’ll forgive it."],
       ["“My lazy brother”","Show what he did instead","It’s fairer to show what your brother did than to give him a label."],
       ["The writer isn’t sure it happened in June","“I remember it as June”","In true writing, you tell readers when you’re not sure."]]},
-    {id:"w1u12-l5-x8", after:9, type:"mcq", q:"The model final piece has the line “My mother says it was onions, not tomatoes.” What does a line like this do in a true essay?", options:[
-      {t:"It shows that the mother has a bad memory", why:"The writer isn’t attacking the mother, and even says, “She may be right.”"},
+    {id:"w1u12-l5-x8", after:9, type:"mcq", q:"A writer puts this line into a true essay: “My mother says it was onions, not tomatoes.” What does a line like this do?", options:[
+      {t:"It shows that the mother has a bad memory", why:"The writer isn’t attacking the mother. The line only shows that they remember it differently."},
       {t:"It helps keep the nonfiction promise by admitting that memories differ", ok:true, why:"Readers see where a memory is uncertain, and this helps them trust the rest of the essay."},
       {t:"It adds a second subject to the essay", why:"One sentence about a memory doesn’t add a new subject."},
       {t:"It follows a rule that every essay must include another person’s view of events", why:"There is no such rule. A line like this makes the essay more honest."}]}
@@ -895,7 +895,7 @@ ICA.addUnit({
     {id:"w1u12-q01", lesson:"w1u12-l1", level:1, q:"What are the two parts of a personal essay?", options:[
       {t:"An introduction and a conclusion", why:"Most kinds of writing have these, so they don’t tell you what makes a personal essay."},
       {t:"A problem in the writer’s life and the solution the writer found for it", why:"Reports and proposals often follow this pattern."},
-      {t:"What happened, and the writer’s thinking about what it means", ok:true, why:"The unit calls these two parts the situation and the story. In the essay, they’re woven together."},
+      {t:"What happened, and the writer’s thinking about what it means", ok:true, why:"These two parts are often called the situation and the story. In the essay, they’re woven together."},
       {t:"A claim and the evidence for it", why:"Persuasive writing has these two parts."}]},
     {id:"w1u12-q02", lesson:"w1u12-l1", level:1, q:"What is creative nonfiction?", options:[
       {t:"True writing that uses story tools such as scenes, details and voice", ok:true, why:"Personal essays and memoirs are both creative nonfiction."},
@@ -922,7 +922,7 @@ ICA.addUnit({
       {t:"Seven numbered memories about one kitchen drawer", why:"Numbered parts like these make a list essay."},
       {t:"A letter to a favorite teacher who died before the writer could thank her", why:"An essay written to one person is a letter essay."},
       {t:"Driving lessons at 50, mixed with memories of her mother’s first car", ok:true, why:"The plan has two threads, the lessons and the memories, and they take turns."}]},
-    {id:"w1u12-q07", lesson:"w1u12-l1", level:2, q:"Lena says, “Nothing interesting has ever happened to me, so I can’t write a personal essay.” Which advice from this lesson fits?", options:[
+    {id:"w1u12-q07", lesson:"w1u12-l1", level:2, q:"Lena says, “Nothing interesting has ever happened to me, so I can’t write a personal essay.” Which advice is best?", options:[
       {t:"Small, ordinary moments, such as a meal or a mistake, can open large questions", ok:true, why:"A personal essay doesn’t need drama. You need a moment and a question about it."},
       {t:"Write about a famous person’s life instead", why:"If Lena wrote about somebody else’s life, it would be a biography."},
       {t:"Wait until something dramatic happens", why:"Lena doesn’t have to wait. Ordinary moments often make the best essays."},
@@ -1007,12 +1007,12 @@ ICA.addUnit({
       {t:"I commenced travel toward the urban center.", why:"“Commenced travel” and “urban center” are still dressed-up."},
       {t:"I began my momentous voyage.", why:"“Momentous voyage” sounds big but shows nothing."},
       {t:"I went somewhere.", why:"This sentence is plain, but it’s vague."}]},
-    {id:"w1u12-q24", lesson:"w1u12-l4", level:2, q:"Kofi writes his first drafts in Twi, then writes them again in English. A friend says this is “cheating.” What does this unit suggest?", options:[
+    {id:"w1u12-q24", lesson:"w1u12-l4", level:2, q:"Kofi writes his first drafts in Twi, then writes them again in English. A friend says this is “cheating.” What is a fair view?", options:[
       {t:"The friend is right: write only in English", why:"It helps to use your strongest language first, and it isn’t cheating."},
       {t:"He should translate word for word to stay accurate", why:"If you translate word for word, the result often sounds unnatural."},
       {t:"A useful first step, if he then writes it again in English as he would say it", ok:true, why:"In Twi, his ideas come out freely. Then he finds his own voice in English."},
       {t:"He should use a thesaurus to make the English sound more literary and educated", why:"Words from a thesaurus usually hide the writer’s voice."}]},
-    {id:"w1u12-q25", lesson:"w1u12-l4", level:3, q:"Hye-jin’s essay opens: “My heart skipped a beat as I embarked upon this unforgettable adventure.” Reading aloud, she marks it [not me]. What should she do?", options:[
+    {id:"w1u12-q25", lesson:"w1u12-l4", level:3, q:"Hye-jin’s essay opens: “My heart skipped a beat as I embarked upon this unforgettable adventure.” Reading it aloud, she feels this isn’t how she sounds. What should she do?", options:[
       {t:"Rewrite it in plain words, with where she was and what she did", ok:true, why:"With plain words and a real detail, the opening will sound like her again."},
       {t:"Add more adjectives to make it stronger", why:"More adjectives would only decorate the sentence, and it would sound even less like her."},
       {t:"Keep it, because first lines must sound literary", why:"There is no such rule. A first line should sound like the writer."},

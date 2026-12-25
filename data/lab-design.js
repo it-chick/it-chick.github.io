@@ -64,7 +64,7 @@ window.DLAB_PRESETS = [
       {id:"b4", kind:"text", x:4, y:112, w:110, text:"rosa@example.com", font:"jost", weight:400, size:7, lh:1.3, color:"#444444", align:"left"},
       {id:"b5", kind:"text", x:140, y:127, w:108, text:"+1 555 0142", font:"inter", weight:600, size:11, lh:1.2, color:"#222222", align:"right"}
     ]}},
-  {id:"poster-messy", name:"Flat centered poster", blurb:"Every line centered and the same size, so nothing leads. Give it hierarchy.",
+  {id:"poster-messy", name:"Flat centered poster", blurb:"Every line centered and the same size, so nothing stands out first. Give it hierarchy.",
     doc:{fmt:"a4", w:595, h:842, bg:"#ffffff", grid:{cols:6, gutter:12, margin:36, rows:8, baseline:12}, blocks:[
       {id:"b1", kind:"text", x:36, y:250, w:523, text:"Night Market by the River", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
       {id:"b2", kind:"text", x:36, y:292, w:523, text:"Friday, August 21", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
@@ -75,7 +75,7 @@ window.DLAB_PRESETS = [
       {id:"b7", kind:"text", x:36, y:502, w:523, text:"Free entry · Everyone welcome", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
       {id:"b8", kind:"icon", x:285, y:544, w:24, h:24, icon:"moon", fill:"#333333"}
     ]}},
-  {id:"screen-cluttered", name:"Cluttered app screen", blurb:"A booking screen where a loud photo, a badge and a big orange button all beat Reserve. Make Reserve the focal point.",
+  {id:"screen-cluttered", name:"Cluttered app screen", blurb:"A booking screen where a loud photo, a badge and a big orange button all stand out more than Reserve. Make Reserve the focal point.",
     doc:{fmt:"phone", w:390, h:844, bg:"#ffffff", grid:{cols:4, gutter:16, margin:20, rows:12, baseline:8}, blocks:[
       {id:"b1", kind:"shape", x:0, y:0, w:390, h:88, fill:"#1d3b3a", shape:"rect", radius:0},
       {id:"b2", kind:"text", x:20, y:46, w:260, text:"Lantern Noodle Bar", font:"inter", weight:700, size:20, lh:1.2, color:"#ffffff", align:"left"},

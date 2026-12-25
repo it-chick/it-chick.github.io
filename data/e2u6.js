@@ -1250,7 +1250,7 @@ ICA.addUnit({
       {t:"A drought that leaves a region’s people without food and water for months", b:1, why:"The drought disrupts society and people suffer losses, so it’s a disaster."},
       {t:"A storm that passes over the open sea and fades away", b:0, why:"The storm never reached any people or property, so it stayed a hazard."}
     ]},
-    {id:"e2u6-l10-x2", after:3, type:"match", q:"Match each fact about a town to the risk ingredient it describes.", pairs:[
+    {id:"e2u6-l10-x2", after:3, type:"match", q:"Match each fact about a town to the part of disaster risk that it describes.", pairs:[
       ["The town is on a fault that has had large earthquakes","Hazard","Hazard means how likely an event is and how strong it would be."],
       ["40,000 people live in the zone that would shake hardest","Exposure","Exposure means the people and things that a hazard could reach."],
       ["Most homes are unreinforced brick and few families have insurance","Vulnerability","Vulnerability means how easily people and things are harmed."],
@@ -1901,7 +1901,7 @@ ICA.addUnit({
      {t:"Ocean currents carry warm summer water from one hemisphere to the other every six months, so the seasons swap places", why:"Currents change local temperatures, but they don’t create the seasons."},
      {t:"The Earth’s tilted axis makes each hemisphere lean toward the Sun at opposite times of year", ok:true, why:"When the Southern Hemisphere leans toward the Sun, the Northern Hemisphere leans away from it."},
      {t:"Mongolia is in a desert", why:"A dry climate doesn’t explain opposite seasons. They come from the tilt of the Earth’s axis."}]},
-   {id:"e2u6-q05", lesson:"e2u6-l1", level:3, q:"Ana reads: “Our country had its hottest summer on record, so its climate has definitely changed.” What is the best response, based on this lesson?", options:[
+   {id:"e2u6-q05", lesson:"e2u6-l1", level:3, q:"Ana reads: “Our country had its hottest summer on record, so its climate has definitely changed.” What is the best response?", options:[
      {t:"She is right: one record summer is enough to prove a change in climate", why:"One summer is weather. To judge climate change, you need long-term data."},
      {t:"Record summers have nothing to do with climate, so the data should be ignored", why:"Records are useful evidence, but they need to be seen as part of a long-term pattern."},
      {t:"One summer is not enough; she should compare many years with the long-term normal", ok:true, why:"When a climate changes, you see a pattern over decades, compared with a baseline."},
@@ -1963,7 +1963,7 @@ ICA.addUnit({
      {t:"Mediterranean scrub", ok:true, why:"The plants there can survive dry summers. You find them in central Chile, around the Mediterranean and near Cape Town."},
      {t:"Boreal forest", why:"Boreal forest grows where winters are long and cold."},
      {t:"Tropical rainforest", why:"Rainforest needs heat and rain all year."}]},
-   {id:"e2u6-q17", lesson:"e2u6-l3", level:3, q:"Kenji’s textbook map puts a city in group C, but a website puts it in group D. The coldest month averages −1.5 °C. What is the most likely reason?", options:[
+   {id:"e2u6-q17", lesson:"e2u6-l3", level:3, q:"Kenji’s textbook map puts a city in Köppen climate group C, but a website puts it in group D. The coldest month averages −1.5 °C. What is the most likely reason?", options:[
      {t:"One of them must contain a typing error", why:"That isn’t necessarily so. Different versions of Köppen draw the C/D line at 0 °C or at −3 °C."},
      {t:"They use different lines between C and D: 0 °C or −3 °C", ok:true, why:"At −1.5 °C, the city is in group D if the line is at 0 °C, but in group C if it’s at −3 °C."},
      {t:"The city’s climate changed between the two maps", why:"This is possible over decades, but there’s a simpler explanation: the maps use a different C/D line."},
@@ -2030,7 +2030,7 @@ ICA.addUnit({
      {t:"Intensity always rises with height above sea level", why:"Height isn’t the main factor here. The soft ground is."},
      {t:"Soft, wet ground can make shaking much stronger than on rock", ok:true, why:"Two places can be the same distance away and still have different intensities, because the ground is different."},
      {t:"Her cousin’s town measured magnitude instead of intensity", why:"Both values are intensities, because they’re Roman numerals. The ground made the difference."}]},
-   {id:"e2u6-q30", lesson:"e2u6-l5", level:3, q:"A website says an earthquake will hit a city “next month”, based on animal behavior. What does this lesson suggest?", options:[
+   {id:"e2u6-q30", lesson:"e2u6-l5", level:3, q:"A website says an earthquake will hit a city “next month”, based on animal behavior. What should you think?", options:[
      {t:"Be skeptical: no one can predict the date; scientists give long-term probabilities", ok:true, why:"The USGS says that no scientist has ever predicted a major earthquake. Long-term forecasts only give probabilities."},
      {t:"Trust it, because animals can sense coming earthquakes", why:"People have tested whether animals can predict earthquakes, and the claims haven’t held up."},
      {t:"Leave the city at once to be safe", why:"If people act on a prediction that has no basis, they can come to harm. Use official hazard information to prepare instead."},
@@ -2061,7 +2061,7 @@ ICA.addUnit({
      {t:"They are right, because every volcanic hazard stays within about 10 km of the crater, even in very large eruptions", why:"Lahars and ash travel much farther than 10 km."},
      {t:"Only lava is a danger, and it moves slowly", why:"Lava is usually slow, but lahars and pyroclastic flows are fast and deadly."},
      {t:"The town should be abandoned at once", why:"With monitoring, hazard maps and plans, people can reduce the risk and still live there."}]},
-   {id:"e2u6-q36", lesson:"e2u6-l6", level:3, q:"Which comparison of Pinatubo (1991) and Armero (1985) fits the evidence in this lesson?", options:[
+   {id:"e2u6-q36", lesson:"e2u6-l6", level:3, q:"Which comparison of the disasters at Pinatubo (1991) and Armero (1985) fits the evidence?", options:[
      {t:"Pinatubo was a small eruption, so it was easy to survive", why:"Pinatubo was a very large eruption. People survived because they were warned and evacuated."},
      {t:"Scientists failed to notice any signs of unrest at Nevado del Ruiz before the eruption, so no one was warned", why:"The volcano did show unrest, and scientists warned of lahars."},
      {t:"Both had warnings; only at Pinatubo did they lead to evacuation", ok:true, why:"At Pinatubo, people acted on the warnings. At Armero, they weren’t evacuated in time."},
@@ -2149,10 +2149,10 @@ ICA.addUnit({
      {t:"Cities get more sunlight hours", why:"Nearby places get about the same number of sunlight hours. The materials in the city make the difference."},
      {t:"Concrete and asphalt store heat, and there are fewer trees", ok:true, why:"For these reasons, cities can stay much hotter, especially at night."},
      {t:"Heat waves happen only in cities, never in the countryside, because cities have more cars and factories", why:"Heat waves affect whole regions, but it’s often hotter in the cities."}]},
-   {id:"e2u6-q53", lesson:"e2u6-l9", level:3, q:"After a hurricane, a city floods because flood walls collapse before water reaches their tops. An investigation finds design faults. Who does this lesson suggest is responsible?", options:[
+   {id:"e2u6-q53", lesson:"e2u6-l9", level:3, q:"After a hurricane, a city floods because flood walls collapse before water reaches their tops. An investigation finds design faults. Who is mainly responsible?", options:[
      {t:"No one, because hurricanes are natural", why:"The hurricane is natural, but people made the decisions that led to faulty flood walls."},
      {t:"The residents, for living in the city", why:"This blames the victims. The investigation found faults in the way the walls were designed and built."},
-     {t:"The agency that designed and built the flood walls", ok:true, why:"In 2006, the Corps publicly accepted responsibility for the failure of the system."},
+     {t:"The agency that designed and built the flood walls", ok:true, why:"This happened in New Orleans in 2005. The US Army Corps of Engineers, which was in charge of the flood walls, publicly accepted responsibility in 2006."},
      {t:"Weather forecasters, for not stopping the storm before it reached the coast and the city", why:"Forecasters can warn people, but they can’t stop storms. The faults were in the flood walls."}]},
    {id:"e2u6-q54", lesson:"e2u6-l9", level:3, q:"Two regions face the same drought. One has jobs programs, stable food prices and aid that arrives quickly. Based on Amartya Sen’s work, what would you expect?", options:[
      {t:"Much less hunger in the region where people can still get food", ok:true, why:"Whether people can get food depends on incomes, prices and aid."},
@@ -2180,7 +2180,7 @@ ICA.addUnit({
      {t:"They were destroyed by a tsunami", why:"The shaking caused the damage, not a tsunami."},
      {t:"They were far from the epicenter and should have survived any earthquake, whatever its size or depth", why:"A weak building isn’t safe just because it’s far away. The important question was whether the buildings followed the codes."},
      {t:"Many broke the codes, and amnesties had let them be registered", ok:true, why:"The codes weren’t enforced, and the amnesties accepted unsafe buildings. Both made people more vulnerable."}]},
-   {id:"e2u6-q59", lesson:"e2u6-l10", level:3, q:"A report says Country Y “suffers disasters because its people are careless.” Which response fits this lesson?", options:[
+   {id:"e2u6-q59", lesson:"e2u6-l10", level:3, q:"A report says Country Y “suffers disasters because its people are careless.” Which response is best?", options:[
      {t:"Reject it: look for evidence on conditions and decisions, and who made them", ok:true, why:"To explain a disaster, look for evidence about conditions and decisions, not at the character of a people."},
      {t:"Agree, because some peoples are more careful than others, and the report says so clearly", why:"This blames the supposed character of a people, and the evidence doesn’t support it."},
      {t:"Ignore the report, because disasters are purely natural", why:"Human decisions help to shape disasters, so we should ask who was responsible."},
@@ -2211,7 +2211,7 @@ ICA.addUnit({
      {t:"Releasing agreed funds before a forecast hazard arrives", ok:true, why:"The money arrives early enough for families to prepare."},
      {t:"Predicting earthquakes from animal behavior", why:"This isn’t a reliable method, and “anticipatory action” means something else."},
      {t:"Building seawalls along every coast", why:"Seawalls are one kind of protection, but “anticipatory action” means something else."}]},
-   {id:"e2u6-q65", lesson:"e2u6-l11", level:3, q:"A flood warning was sent only by text message in the national language. Afterwards, many older people and migrant workers said they never knew. Which link of the chain failed?", options:[
+   {id:"e2u6-q65", lesson:"e2u6-l11", level:3, q:"A flood warning was sent only by text message in the national language. Afterwards, many older people and migrant workers said they never knew. Which link of the early warning chain failed?", options:[
      {t:"Detection and forecasting", why:"A warning was sent, so the flood had been forecast."},
      {t:"Warning communication", ok:true, why:"Many people couldn’t receive the message or couldn’t understand it."},
      {t:"Risk knowledge only", why:"The main problem was the way the message was sent."},
@@ -2237,7 +2237,7 @@ ICA.addUnit({
      {t:"Protecting a forest so it keeps storing carbon", why:"The forest keeps storing carbon, which limits emissions, so this is mitigation."},
      {t:"A city heat action plan", ok:true, why:"A heat action plan reduces the harm that hotter weather does to people."},
      {t:"Taxing fuel to reduce its use", why:"A tax like this aims to cut emissions, so it’s mitigation."}]},
-   {id:"e2u6-q70", lesson:"e2u6-l12", level:2, q:"A news story says: “Climate change caused last week’s earthquake.” What does this lesson say?", options:[
+   {id:"e2u6-q70", lesson:"e2u6-l12", level:2, q:"A news story says: “Climate change caused last week’s earthquake.” Is this right?", options:[
      {t:"Not supported: earthquakes come from the Earth’s interior", ok:true, why:"Climate change mainly affects heat, rain, drought, storms and sea level."},
      {t:"That is accurate: warming causes most earthquakes", why:"Earthquakes happen because plates move in the Earth’s interior."},
      {t:"That is accurate, with high confidence according to the IPCC’s 2023 Synthesis Report", why:"The IPCC doesn’t say this about earthquakes."},
