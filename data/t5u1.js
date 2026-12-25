@@ -125,7 +125,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {table:[["You gave this","The tool filled this in"],["A reading group at the library","6:00 p.m."],["Thursday","The main hall"],["New members are welcome","A prize-winning novel, and light refreshments"]]},
-      "Notice that the invented details aren’t strange. They are what many reading group notices say. That is why they are easy to miss. You would laugh at a silly mistake and fix it. A normal-looking one goes straight to the printer.",
+      "Notice that the invented details are what many reading group notices say. That is why they are easy to miss. You would laugh at a silly mistake and fix it. A normal-looking one goes straight to the printer.",
       "A good question to ask: “Is the time right, and who is bringing the refreshments?” If the answer is “nobody”, some readers will go home hungry.",
       {tip:"A [[ai-filled-detail|filled-in detail]] is a fact in the answer that you never gave. As you read a draft, ask of each fact: did this come from me? If not, check it or delete it."}
     ]},
@@ -186,7 +186,7 @@ ICA.addUnit({
       ["“It’s only word prediction, so it’s useless.”","It can still help with drafts and ideas that we check.","Prediction can be very useful when you check the results."],
       ["“It found the answer in its database.”","It probably predicted it. Did it show any links?","A model produces text. If a tool also searches, that’s a separate step, and you’d usually see links."],
       ["“It apologized, so it learned its lesson.”","An apology is a common next line after a complaint.","The tool can say sorry without correcting anything."]]},
-    {id:"t5u1-l1-x7", after:6, type:"explain", q:"A friend says, “This chatbot really understands me. It always knows what to say.” Explain kindly what is happening. Use one example from the lesson.", size:"3–5 sentences", model:"It can feel that way, and you’re not the first person to feel it. In the 1960s, people told their problems to a program called ELIZA, even though it mostly turned their own words into questions. Today’s tools are much better, but they still produce words that are likely to fit. That makes them pleasant and often useful. It doesn’t mean that anyone is listening, so for important things I would also talk to a person.", points:["Is kind, and doesn’t laugh at the friend","Says that the tool produces likely words","Uses ELIZA or another example from the lesson","Says what the tool is still good for, or when to ask a person"]}
+    {id:"t5u1-l1-x7", after:6, type:"explain", q:"A friend says, “This chatbot really understands me. It always knows what to say.” Explain to them what is happening. Use one example from the lesson.", size:"3–5 sentences", model:"It can feel that way, and you’re not the first person to feel it. In the 1960s, people told their problems to a program called ELIZA, even though it mostly turned their own words into questions. Today’s tools are much better, but they still produce words that are likely to fit. That makes them pleasant and often useful. It doesn’t mean that anyone is listening, so for important things I would also talk to a person.", points:["Doesn’t laugh at the friend","Says that the tool produces likely words","Uses ELIZA or another example from the lesson","Says what the tool is still good for, or when to ask a person"]}
    ],
    apply:{intro:"You don’t need an AI account for this task. The sample below and your phone keyboard are enough. Don’t use private messages.", tasks:[
      {t:"Hunt for filled-in details", how:[
@@ -236,7 +236,7 @@ ICA.addUnit({
       {ex:"Subject: Summer courses start July 6\n\nDear parents,\n\nOur summer courses begin on July 6, and we would love to see your child there. If you book by June 1, you will pay the old price.\n\nTo book a place, simply reply to this email.\n\nWarm regards,\n[Your name]", label:"Sample AI answer (written for this lesson)"},
       "It is a useful draft. All three facts are there, and the tone is right. You can check it easily because the facts are yours.",
       "There is still one thing to fix. Your note says “until June 1”. Does the old price include June 1 or not? The draft says “by June 1”, which many people read as including that day. The tool turned an unclear note into a promise. So you ask the director, and then you write “up to and including June 1”.",
-      {key:"A good draft shows you the holes in your own notes. Fill them with facts, not with guesses."}
+      {key:"A good draft shows you the holes in your own notes. Fill them with facts."}
     ]},
     {h:"Your turn 1: use the four signs", body:[
       {h:"Your turn 1"},
@@ -337,7 +337,7 @@ ICA.addUnit({
       "The edge also moves. New versions improve, and some tools can run a calculator or search the web. So don’t memorize a list of things AI can’t do. Learn the *kinds* of mistakes, and check for those."
     ]},
     {h:"Invented facts", body:[
-      "The first kind is the best known. The tool states something false, with the same calm voice it uses for everything else. The usual name is [[hallucination]]. In this lesson we also say [[confident-error|confident error]], because the confidence is what fools us.",
+      "The first kind is the best known. The tool states something false, in the same confident voice it uses for everything else. The usual name is [[hallucination]]. In this lesson we also say [[confident-error|confident error]], because the confidence is what fools us.",
       "In September 2025, researchers at OpenAI described a small test. They asked a popular chatbot for the birthday of one of the researchers. They got three different dates, and all three were wrong.",
       "Why didn’t it just say “I don’t know”? The researchers compared it to a multiple-choice exam. If a blank answer earns nothing and a guess may earn a point, students guess. AI models are often tested in the same way, so guessing has been rewarded.",
       {table:[["Be extra careful with","Because"],["Birthdays, addresses, phone numbers","There is no pattern to follow. One digit is as likely as another."],["Small places and little-known people","The tool has seen little text about them."],["Titles, quotes and links","The shape is easy to copy, even when the thing doesn’t exist."]]}
@@ -489,7 +489,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {table:[["Words that gave it away","A neutral version"],["“polite enough, isn’t it?”","“How might a landlord react to this email? Name any sentence that could sound rude.”"],["“Why is that a good choice?”","“What are the advantages and disadvantages of dark blue walls in a clinic’s waiting room?”"],["“was wrong… don’t you agree?”","“Two coworkers share a schedule. One changed it without asking the other. How might each of them see it?”"]]},
-      "Look at number 2 again. It has no “isn’t it?”, but “why is that good?” allows only one kind of answer. And in number 3, the neutral version doesn’t say which coworker you are. That one small change can make the answer much fairer.",
+      "Look at number 2 again. It has no “isn’t it?”, but “why is that good?” allows only one kind of answer. And in number 3, the neutral version doesn’t say which coworker you are. That one change can make the answer much fairer.",
       {tip:"Before you send a question, ask: could someone guess which answer I hope for? If yes, rewrite it."}
     ]},
     {h:"Habits that help", body:[
@@ -503,7 +503,7 @@ ICA.addUnit({
       "People do this too, of course. Many of us have a friend who loves every haircut. We just don’t ask that friend to check our contracts. Unit 2 shows how to make a tool a better thinking partner ({{ai-thinking-partner}})."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["“It agreed with me, so I was right.”","It often agrees. Agreement from the tool is weak evidence."],["“It changed its answer when I complained, so the first one was wrong.”","It may change a correct answer, too. Check in another source."],["“The companies do this on purpose to flatter us.”","OpenAI described a mistake and took it back. But people like agreeable tools, so companies need to resist it."],["“I should be suspicious of every kind word.”","Praise can be true. Ask for the reason, and see whether it is specific."]]}
+      {table:[["Misconception","Closer to the truth"],["“It agreed with me, so I was right.”","It often agrees. Agreement from the tool is weak evidence."],["“It changed its answer when I complained, so the first one was wrong.”","It may change a correct answer, too. Check in another source."],["“The companies want the tools to flatter us.”","OpenAI described a mistake and took it back. But people like agreeable tools, so companies need to resist it."],["“I should be suspicious of every kind word.”","Praise can be true. Ask for the reason, and see whether it is specific."]]}
     ]},
     {h:"Key terms", body:[ {terms:["sycophancy","confirmation-bias","ai-neutral-question"]} ]}
    ],
@@ -554,7 +554,7 @@ ICA.addUnit({
        "Write the question you would naturally ask, the one that hopes for a yes.",
        "Rewrite it as a neutral question. Ask for both sides, or for what could go wrong.",
        "Write the strongest reason against your plan yourself. Then name one person who would tell you the truth about it (just “my cousin” or “a coworker”)."], write:"My natural question… my neutral question… the strongest reason against… a person who can say no…"}],
-     proof:"One question in two versions, one honest reason against your own plan, and one person to ask."},
+     proof:"One question in two versions, one real reason against your own plan, and one person to ask."},
    read:[{book:"eling", where:"Chapter 1, section 1.8 “How do ChatBots Synthesize Sentences?”", note:"The part on “reinforcement learning from human feedback” shows how people’s ratings shape the answers. It also describes disturbing work that some raters do."}, {book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"A short section on what can go wrong between people and AI systems, such as trusting them too much."}],
    sources:[
      {t:"OpenAI (May 2, 2025), Expanding on What We Missed with Sycophancy", url:"https://openai.com/index/expanding-on-sycophancy/"},
@@ -579,7 +579,7 @@ ICA.addUnit({
       "Four questions were easy for both tools. The fifth had a trap. The AI tool tended to confuse two numbers for one car: the space with the back seats up, and the space with the seats folded down.",
       {table:[["","Ordinary search","AI search"],["Average time for a question","3.4 minutes","1.6 minutes"],["Right on the four easy questions","92%","95%"],["Right on the tricky question","93%","47%"]]},
       "Look at what people did next. Most of the AI group asked once and took the answer. In that group, the people who asked four or more questions all got it right. And both groups gave their tool about the same score for reliability.",
-      "The study was presented at the CHI conference in 2025. It used an older model, one kind of task and a trap that was chosen on purpose. In a second experiment, the researchers colored the numbers that the tool was less certain about. Then more people checked, and about twice as many got the tricky question right."
+      "The study was presented at the CHI conference in 2025. It used an older model, one kind of task and a trap that the researchers chose. In a second experiment, the researchers colored the numbers that the tool was less certain about. Then more people checked, and about twice as many got the tricky question right."
     ]},
     {h:"Four tools, four strengths", body:[
       "A hammer isn’t better than a spoon. It depends on whether you have a nail or soup. The same is true here.",
@@ -594,7 +594,7 @@ ICA.addUnit({
     {h:"Example: a morning at the front desk", body:[
       "Imagine that you work at the front desk of a small clinic. Five jobs come up in one morning.",
       {table:[["The job","A good choice","Why"],["A patient asks when a nearby pharmacy closes today","Search: the pharmacy’s own page, or a phone call","One correct fact, and it can change on holidays"],["Count last month’s missed appointments","Spreadsheet","Exact numbers from the clinic’s own records"],["A patient is crying after a phone call","A person: you","Nobody should get a chat window at that moment"],["Rewrite the clinic’s parking notice in plain words","AI can help","Words from a public text, and you can judge the result"],["A patient asks if a new rash is serious","A person: the nurse","A mistake could harm someone"]]},
-      "Only one of the five jobs went to the AI tool, and that is fine. Using AI well doesn’t mean using it for everything."
+      "Only one of the five jobs went to the AI tool. Using AI well doesn’t mean using it for everything."
     ]},
     {h:"One job, several tools", body:[
       "Bigger jobs often need more than one tool. Imagine that you own a bike shop and need a new supplier for tires. You can split the job.",
@@ -655,7 +655,7 @@ ICA.addUnit({
       {t:"Visitors often enjoy the old boats and the harbor view.", flag:false, why:"This is only a general impression, and your visit doesn’t depend on it."},
       " ",
       {t:"The elevator is working again.", flag:true, why:"If someone in your group needs the elevator, no other fact here matters more. Call the museum."}]},
-    {id:"t5u1-l5-x6", after:3, type:"mcq", q:"You work at a clinic’s front desk. A patient asks if she can take two medicines together. An AI tool gives a clear, calm answer in seconds. What should you do?", options:[
+    {id:"t5u1-l5-x6", after:3, type:"mcq", q:"You work at a clinic’s front desk. A patient asks if she can take two medicines together. An AI tool gives a clear, confident answer in seconds. What should you do?", options:[
       {t:"Read the answer aloud, but say that it comes from an AI tool", why:"The patient could still be harmed by a wrong answer, even if she knows that it came from an AI tool."},
       {t:"Ask a second AI tool and use the answer if both agree", why:"Two tools can repeat the same mistake, so this question needs a professional."},
       {t:"Send the question to the nurse or a pharmacist", ok:true, why:"A mistake could harm the patient, and you can’t judge the tool’s answer yourself."},

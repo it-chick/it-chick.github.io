@@ -1,7 +1,7 @@
 /* Track 1 · Unit 7 · Troubleshooting and getting help */
 ICA.addUnit({
   id:"t1u7", track:"t1", n:7, title:"Troubleshooting and getting help", icon:"🛠️",
-  blurb:"A calm, step-by-step method for fixing problems yourself, in eleven lessons. You practice it on devices that won’t start, run slowly or won’t connect, on apps and files that misbehave, and on accessories, cables and printers. Then you learn to ask for help well, spot fake support, and prepare for repairs.",
+  blurb:"A step-by-step method for fixing problems yourself, in eleven lessons. You practice it on devices that won’t start, run slowly or won’t connect, on apps and files that misbehave, and on accessories, cables and printers. Then you learn to ask for help well, spot fake support, and prepare for repairs.",
   goals:[
     "Use the six-step method that IT staff learn, in everyday words",
     "Find the cause when a device won’t start, runs slowly, drains its battery or can’t reach the internet",
@@ -55,7 +55,7 @@ ICA.addUnit({
         ["Step (CompTIA’s name)","In everyday words"],
         ["1 Identify the problem","What exactly is happening, where, since when, and what changed just before?"],
         ["2 Establish a theory of probable cause","What is the most likely cause? Start with the obvious and the cheap to check."],
-        ["3 Test the theory","Check that one idea with one small change, and watch the result."],
+        ["3 Test the theory","Check that one idea with one change, and watch the result."],
         ["4 Plan and implement the fix","Decide on the fix, think about what it might break, then do it."],
         ["5 Verify, and prevent","Does everything work now? Can you stop it happening again?"],
         ["6 Document","Write down what you found and did, so next time is faster."]
@@ -72,8 +72,8 @@ ICA.addUnit({
         "**What changed just before?** An update, a new app, a new charger, a moved router, a dropped phone. Problems very often follow changes.",
         "**Is there an exact message?** Copy the [[error-message|error message]] word for word, including any [[error-code|error code]] (a short number or code such as `0x80070070`), or take a [[screenshot]]."
       ]},
-      "Then try to [[reproduce]] the problem: can you make it happen again on purpose? If you can, you can test fixes, because you can check whether the problem goes away. Problems that come and go are harder. For those, note the time and what you were doing each time. Look for a pattern: only on battery, only in one room, only when one app is open.",
-      {ex:"Imagine Kenji’s video freezes during online meetings.\n\nWhat exactly? The picture freezes for a few seconds; the sound keeps going.\nWhere? Only in meetings, and only on his laptop. His phone is fine on the same Wi-Fi.\nWhen? For about a week.\nWhat changed? He moved his desk to the spare room last week.\nReproduce? Yes: it happens in every meeting in that room, never in the kitchen.\n\nThe scope (only the laptop, only one room) and the change (the move) point to a weak Wi-Fi signal in the new room, not a broken laptop or meeting app.", label:"Example: describing a problem"},
+      "Then try to [[reproduce]] the problem: can you make it happen again? If you can, you can test fixes, because you can check whether the problem goes away. Problems that come and go are harder. For those, note the time and what you were doing each time. Look for a pattern: only on battery, only in one room, only when one app is open.",
+      {ex:"Imagine Kenji’s video freezes during online meetings.\n\nWhat exactly? The picture freezes for a few seconds; the sound keeps going.\nWhere? Only in meetings, and only on his laptop. His phone is fine on the same Wi-Fi.\nWhen? For about a week.\nWhat changed? He moved his desk to the spare room last week.\nReproduce? Yes: it happens in every meeting in that room, never in the kitchen.\n\nThe scope (only the laptop, only one room) and the change (the move) point to a weak Wi-Fi signal in the new room. The laptop and the meeting app are probably fine.", label:"Example: describing a problem"},
       {tip:"Start your notes before you change anything. Once you start fixing, it’s easy to forget what the problem looked like at the start."},
       {h:"Your turn 2"},
       "Mei says: “My tablet is broken.” When you ask questions, you learn these facts, in no particular order: the tablet is fine on Wi-Fi at home; she installed a new keyboard app on Saturday; since Sunday, typing in every app is slow and letters appear late; her phone types normally; there is no error message.",
@@ -206,7 +206,7 @@ ICA.addUnit({
     ]},
     {h:"Plan, fix, verify, prevent", body:[
       "Once a test confirms the cause, **plan** the fix before you do it. Ask: what could this fix break or delete? Do I need a password or an administrator account? Is this a work or school device, where IT staff should make the change?",
-      "If the answer is beyond you, [[escalation|escalate]]. That means handing the problem, with your notes, to someone with more skill or access: a help desk, a repair shop, or a friend who knows more. Escalating is part of the method, not a failure.",
+      "If the answer is beyond you, [[escalation|escalate]]. That means handing the problem, with your notes, to someone with more skill or access: a help desk, a repair shop, or a friend who knows more. Escalating is part of the method.",
       "After the fix, **verify**. That means more than “the error is gone”. Do the original task again. Check that related things still work: if you reinstalled a printer, print from two apps; if you changed Wi-Fi settings, check that other devices still connect.",
       "Then think about **prevention**. If a full drive caused the problem, turn on automatic cleanup. If a cheap cable caused it, label it or throw it out. If an update fixed it, make sure updates are automatic.",
       {ex:"Amara’s printer stopped printing from her laptop. Other laptops at home print fine, so the scope is her laptop.\nGuess: a stuck job in the print queue (the list of documents waiting to print). Test: she opens the queue and sees one job marked “Error”. Guess confirmed.\nPlan and fix: canceling that job loses nothing. She cancels it.\nVerify: she prints a test page, then a document from another app. Both work.\nPrevent: the error happened when the printer ran out of paper in the middle of a job, so she now checks the paper before long print jobs.\nDocument: one entry in her log, with the date.", label:"Example: all six steps on a small problem"}
@@ -217,7 +217,7 @@ ICA.addUnit({
       "Capture evidence while the problem is visible: a screenshot of the error, a photo of the screen if you can’t take a screenshot, or a short screen recording. Devices also keep their own records of events and errors, called [[log-file|log files]]. Support staff may ask for them. On Windows 10 and 11, **Reliability Monitor** (search Start for “reliability history”) shows a timeline of crashes and updates.",
       {h:"Your turn 3"},
       "Go back to the log entry you started in the last lesson. Add four headings: **Tests**, **Cause**, **Fix**, **Verified**. Fill them in for your problem. If you never solved it, write what you would test first, and “not yet” under the others.",
-      "Then check two things. Every test should change only one thing, and **Verified** should say how you checked, not only “yes”. Compare the shape with the note above, which has eleven short lines."
+      "Then check two things. Every test should change only one thing, and **Verified** should say how you checked. Compare the shape with the note above, which has eleven short lines."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -271,7 +271,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Won’t turn on or start ===================== */
   {id:"t1u7-l2", title:"When it won’t turn on or start", minutes:85,
-   hook:{q:"Your laptop’s fan spins and a light comes on, but the screen stays black. Which kind of “won’t turn on” is this?", options:["No power at all","Power, but no picture","A failed startup","A dead battery"], answer:1, reveal:"**Power, but no picture.** Lights and a fan mean power is reaching the laptop. So you check the display side first, not the charger. “It won’t turn on” can mean three different problems, and each has its own first checks."},
+   hook:{q:"Your laptop’s fan spins and a light comes on, but the screen stays black. Which kind of “won’t turn on” is this?", options:["No power at all","Power, but no picture","A failed startup","A dead battery"], answer:1, reveal:"**Power, but no picture.** Lights and a fan mean power is reaching the laptop. So you check the display side first. “It won’t turn on” can mean three different problems, and each has its own first checks."},
    goals:[
      "Tell apart no power, no picture and a failed startup, and check each one",
      "Force a stuck device to restart",
@@ -345,7 +345,7 @@ ICA.addUnit({
       {list:[
         "**“Safe mode deletes things.”** It loads less, but it doesn’t remove your files. (Android may remove some Home screen widgets, which you can add back.)",
         "**“A black screen means it won’t turn on.”** If lights or a fan come on, it has power; check the display side.",
-        "**“If it won’t start, reinstall everything.”** Gentler recovery tools, such as Startup Repair or removing a recent update, come first.",
+        "**“If it won’t start, reinstall everything.”** Recovery tools that change less, such as Startup Repair or removing a recent update, come first.",
         "**“Trying again and again can’t hurt.”** With a clicking drive or a wet device, it can. Stop and get help."
       ]}
     ]}
@@ -579,7 +579,7 @@ ICA.addUnit({
     {h:"Common misconceptions", body:[
       {list:[
         "**“Full Wi-Fi bars means the internet works.”** Bars only show the signal between you and the router.",
-        "**“Resetting network settings is a quick fix.”** It wipes saved Wi-Fi passwords. It is a last step for one device, not a first step.",
+        "**“Resetting network settings is a quick fix.”** It wipes saved Wi-Fi passwords. Leave it until last when only one device has the problem.",
         "**“If my phone works, the router is broken.”** If your phone works on the same Wi-Fi, the router is fine. Look at the other device.",
         "**“I should keep changing settings during an outage.”** If the provider has a fault, nothing at home fixes it. Wait, and note the time."
       ]}
@@ -631,10 +631,10 @@ ICA.addUnit({
   },
   /* ===================== LESSON 6 · Apps that crash or freeze ===================== */
   {id:"t1u7-l3", title:"Apps that crash or freeze", minutes:85,
-   hook:{q:"You’re halfway through a long document when the app freezes: a spinning wheel, and clicks do nothing. What should you do first?", options:["Force it to quit right away","Wait a minute: it may be busy, and recover with your work","Restart the whole device","Uninstall and reinstall the app"], answer:1, reveal:"**Wait a minute first.** A frozen app may be busy saving a large file or waiting for a slow connection, and it can come back with your work. Force quitting loses anything unsaved, so it comes next, not first. This lesson gives you a numbered list of fixes, from gentlest to most drastic."},
+   hook:{q:"You’re halfway through a long document when the app freezes: a spinning wheel, and clicks do nothing. What should you do first?", options:["Force it to quit right away","Wait a minute: it may be busy, and recover with your work","Restart the whole device","Uninstall and reinstall the app"], answer:1, reveal:"**Wait a minute first.** A frozen app may be busy saving a large file or waiting for a slow connection, and it can come back with your work. Force quitting loses anything unsaved, so it comes next. This lesson gives you a numbered list of fixes, from mildest to most drastic."},
    goals:[
      "Tell a crash from a freeze, and force an app to quit",
-     "Work through seven fixes for a misbehaving app, gentlest first",
+     "Work through seven fixes for a misbehaving app, mildest first",
      "Choose between repair, clear cache, reset or clear storage, offload and reinstall, knowing what each deletes"
    ],
    learn:[
@@ -652,11 +652,11 @@ ICA.addUnit({
         ["Android","Open the recent-apps view and swipe the app away. If it keeps misbehaving: **Settings → Apps →** the app **→ Force stop**"]
       ]},
       {warn:"Force quitting loses anything you hadn’t saved in that app. Many apps offer to recover an unsaved document the next time you open them, so look for that before you start again."},
-      "If one app crashes now and then, that’s normal life with software. If it crashes again and again, or at the same point every time, use the method from Lessons 1 and 2. What exactly triggers it? What changed (often an update)? Can you reproduce it?"
+      "Most apps crash now and then. If it crashes again and again, or at the same point every time, use the method from Lessons 1 and 2. What exactly triggers it? What changed (often an update)? Can you reproduce it?"
     ]},
-    {h:"Seven fixes, gentlest first", body:[
+    {h:"Seven fixes, mildest first", body:[
       "Work through these fixes in order, starting at 1. Each later step fixes more problems but risks more of your data and settings. So only go on to the next step when the one before hasn’t worked.",
-      {fig:'<svg viewBox="0 0 340 394"><defs><marker id="m73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-sage" x="10" y="22" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="41" text-anchor="middle">1 · Close and reopen the app</text><text class="s" x="136" y="58" text-anchor="middle">nothing lost if your work is saved</text><rect class="d-sage" x="10" y="72" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="91" text-anchor="middle">2 · Restart the device</text><text class="s" x="136" y="108" text-anchor="middle">clears stuck memory and drivers</text><rect class="d-sage" x="10" y="122" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="141" text-anchor="middle">3 · Update the app and system</text><text class="s" x="136" y="158" text-anchor="middle">many bugs are already fixed</text><rect class="d-sage" x="10" y="172" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="191" text-anchor="middle">4 · Repair, or clear the cache</text><text class="s" x="136" y="208" text-anchor="middle">keeps your data and settings</text><rect class="d-gold" x="10" y="222" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="241" text-anchor="middle">5 · Reset, or clear storage</text><text class="s" x="136" y="258" text-anchor="middle">deletes the app’s data on this device</text><rect class="d-gold" x="10" y="272" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="291" text-anchor="middle">6 · Uninstall and reinstall</text><text class="s" x="136" y="308" text-anchor="middle">back up local data first</text><rect class="d-lup" x="10" y="322" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="341" text-anchor="middle">7 · Contact the app’s maker</text><text class="s" x="136" y="358" text-anchor="middle">with your notes and error message</text><text class="s" x="302" y="17" text-anchor="middle">gentle</text><path class="d-ink" d="M302,24 L302,364" stroke-width="2" marker-end="url(#m73)"/><text class="s" x="302" y="384" text-anchor="middle">drastic</text></svg>', alt:"Seven numbered fixes in a column, from gentle at the top to drastic at the bottom. 1, close and reopen the app. 2, restart the device. 3, update the app and system. 4, repair or clear the cache (this keeps data). 5, reset or clear storage (this deletes the app’s data on this device). 6, uninstall and reinstall (back up local data first). 7, contact the app’s maker.", cap:"Start at step 1. Steps 5 and 6 can delete data that is stored only inside the app."},
+      {fig:'<svg viewBox="0 0 340 394"><defs><marker id="m73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-sage" x="10" y="22" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="41" text-anchor="middle">1 · Close and reopen the app</text><text class="s" x="136" y="58" text-anchor="middle">nothing lost if your work is saved</text><rect class="d-sage" x="10" y="72" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="91" text-anchor="middle">2 · Restart the device</text><text class="s" x="136" y="108" text-anchor="middle">clears stuck memory and drivers</text><rect class="d-sage" x="10" y="122" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="141" text-anchor="middle">3 · Update the app and system</text><text class="s" x="136" y="158" text-anchor="middle">many bugs are already fixed</text><rect class="d-sage" x="10" y="172" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="191" text-anchor="middle">4 · Repair, or clear the cache</text><text class="s" x="136" y="208" text-anchor="middle">keeps your data and settings</text><rect class="d-gold" x="10" y="222" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="241" text-anchor="middle">5 · Reset, or clear storage</text><text class="s" x="136" y="258" text-anchor="middle">deletes the app’s data on this device</text><rect class="d-gold" x="10" y="272" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="291" text-anchor="middle">6 · Uninstall and reinstall</text><text class="s" x="136" y="308" text-anchor="middle">back up local data first</text><rect class="d-lup" x="10" y="322" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="341" text-anchor="middle">7 · Contact the app’s maker</text><text class="s" x="136" y="358" text-anchor="middle">with your notes and error message</text><text class="s" x="302" y="17" text-anchor="middle">gentle</text><path class="d-ink" d="M302,24 L302,364" stroke-width="2" marker-end="url(#m73)"/><text class="s" x="302" y="384" text-anchor="middle">drastic</text></svg>', alt:"Seven numbered fixes in a column, from mild at the top to drastic at the bottom. 1, close and reopen the app. 2, restart the device. 3, update the app and system. 4, repair or clear the cache (this keeps data). 5, reset or clear storage (this deletes the app’s data on this device). 6, uninstall and reinstall (back up local data first). 7, contact the app’s maker.", cap:"Start at step 1. Steps 5 and 6 can delete data that is stored only inside the app."},
       "Steps 4 to 6 have names that sound alike but do very different things:",
       {table:[
         ["Option","What it does","What you lose"],
@@ -683,7 +683,7 @@ ICA.addUnit({
       "**When an app won’t install or update from the store:** check free storage first, because the download needs room. Then check the connection, restart the phone, and make sure the system is up to date: some apps need a newer system version. If the store says your device isn’t supported, the app’s maker has stopped supporting it on your device, and no setting will change that.",
       {h:"Your turn 2"},
       "For each case, write the number of the next step to try.",
-      {ol:["A banking app shows a blank screen. Chen has closed it, restarted the phone and updated everything.","A drawing app on a tablet crashed once yesterday, for the first time.","After clearing its cache, Ana’s music app still crashes. All her songs are downloaded only to this phone, not from an account."]},
+      {ol:["A banking app shows a blank screen. Chen has closed it, restarted the phone and updated everything.","A drawing app on a tablet crashed once yesterday, for the first time.","After clearing its cache, Ana’s music app still crashes. All her songs are stored only on this phone, and she has no account to download them from again."]},
       {h:"Answer to Your turn 2"},
       {table:[
         ["Case","Next step"],
@@ -708,7 +708,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u7-l3-x1", after:2, type:"order", q:"A note-taking app on Mei’s Android phone keeps crashing. Put these fixes in order, from gentlest to most drastic.", items:[
+    {id:"t1u7-l3-x1", after:2, type:"order", q:"A note-taking app on Mei’s Android phone keeps crashing. Put these fixes in order, from mildest to most drastic.", items:[
       {t:"Close the app and reopen it", why:"Closing and reopening the app is the gentlest fix. She loses nothing, and it clears up a glitch that happened only once."},
       {t:"Restart the phone", why:"A restart clears stuck memory and background tasks for the whole phone, and it still doesn’t touch her data."},
       {t:"Update the app and Android", why:"The crash may already be fixed in a newer version, so she should update before she removes anything."},
@@ -728,9 +728,9 @@ ICA.addUnit({
       {t:"Whether a factory reset would help", why:"A factory reset is far too drastic when one app won’t install."},
       {t:"Whether an app store downloaded from a website would install it", why:"Malware often spreads through apps from unofficial sources. Ana should stay with the official store."}
     ]},
-    {id:"t1u7-l3-x8", after:4, type:"explain", q:"A notes app keeps crashing and Chen is about to reinstall it. Explain why he should first ask “Is this app’s data stored only on this device?”", hint:"Which of the seven steps delete the app’s data? What comes back when you sign in again?", model:"Fixes for a misbehaving app go from gentle to drastic. The later steps (resetting, clearing storage, reinstalling) fix more problems, but they delete the app’s data and settings on the device. If Chen’s notes sync to an account, they come back when he signs in again after reinstalling. If they are stored only on this device, reinstalling could lose them for good. So he should check first, back up anything stored only on the device, and try the gentler steps, such as updating or Repair, before reinstalling.", points:["Says resetting or reinstalling can delete the app’s data on the device", "Says data synced to an account comes back after signing in", "Says data stored only on the device may be lost", "Suggests backing up first or trying gentler fixes before reinstalling"]}
+    {id:"t1u7-l3-x8", after:4, type:"explain", q:"A notes app keeps crashing and Chen is about to reinstall it. Explain why he should first ask “Is this app’s data stored only on this device?”", hint:"Which of the seven steps delete the app’s data? What comes back when you sign in again?", model:"Fixes for a misbehaving app go from mild to drastic. The later steps (resetting, clearing storage, reinstalling) fix more problems, but they delete the app’s data and settings on the device. If Chen’s notes sync to an account, they come back when he signs in again after reinstalling. If they are stored only on this device, reinstalling could lose them for good. So he should check first, back up anything stored only on the device, and try the milder steps, such as updating or Repair, before reinstalling.", points:["Says resetting or reinstalling can delete the app’s data on the device", "Says data synced to an account comes back after signing in", "Says data stored only on the device may be lost", "Suggests backing up first or trying milder fixes before reinstalling"]}
    ],
-   apply:{intro:"Practice the gentle steps on a real app, and check where your app data is kept.", tasks:[
+   apply:{intro:"Practice the mild steps on a real app, and check where your app data is kept.", tasks:[
      {t:"Check which apps keep data only on your phone", how:["List five apps you use every week: notes, photos, messages, a game, a fitness app.","For each, write whether its data is saved to an account (you could sign in on another device and see it) or only on this phone.","For any app that keeps data only on this phone, write how you would back it up before step 5 or 6 (an export option in the app, or the phone’s own backup)."], write:"Five apps, where each one’s data is kept, and how to back up the ones kept only on this phone"},
      {t:"Clear one app’s cache", how:["Android: pick an app that has felt slow. **Settings → Apps →** the app **→ Storage → Clear cache**. Note the cache size before and after.","iPhone: there’s no clear-cache button for most apps. Look at **Settings → General → iPhone Storage** and note which app uses the most **Documents & Data**. Some apps, such as browsers, let you clear their data in their own settings."]}
    ], proof:"A list of where five apps keep their data, and one app’s cache cleared or checked."},
@@ -1146,7 +1146,7 @@ ICA.addUnit({
         ["The maker’s name, if you get too many unrelated results","add the words `Microsoft support` to your search"]
       ]},
       "Remove anything personal before searching: your name, email address, file names and account numbers. They don’t help the search and can end up in places you didn’t intend.",
-      {ex:"Too vague: printer not working\nBetter: printer offline Windows 11\nBest: \"Printer in error state\" Windows 11 Wi-Fi printer\n\nThe best search uses the exact status text, the system, and the detail that matters (a Wi-Fi printer, not a USB one).", label:"Example: building a search", mono:true},
+      {ex:"Too vague: printer not working\nBetter: printer offline Windows 11\nBest: \"Printer in error state\" Windows 11 Wi-Fi printer\n\nThe best search uses the exact status text, the system, and the detail that matters (it is a Wi-Fi printer).", label:"Example: building a search", mono:true},
       "Prefer the **official help pages** of whoever makes the device, system or app. Many keep a [[knowledge-base|knowledge base]], a searchable collection of articles about known problems. They are usually written for current versions, and they are a safe place to start.",
       {tip:"AI chatbots can be useful for explaining an error in plain words or suggesting guesses to test. Check what they suggest against official help before you act on it (Unit 6 covers why)."},
       {h:"Your turn 1"},
@@ -1174,7 +1174,7 @@ ICA.addUnit({
         ["“Microsoft’s article for this error says to free up 10 GB. Here’s the link.”","Good: it points to an official source you can check"],
         ["“Download FixAllErrors.exe from my site.”","Unsafe: unknown software from a stranger"],
         ["“Just turn off your antivirus permanently.”","Unsafe: it removes your protection"],
-        ["“Reinstall Windows, it’s quicker.”","Drastic: try the gentler steps first, and back up"]
+        ["“Reinstall Windows, it’s quicker.”","Drastic: try the milder steps first, and back up"]
       ]}
     ]},
     {h:"Write a help request people can act on", body:[
@@ -1194,7 +1194,7 @@ ICA.addUnit({
       "Take the log entry you wrote in Lessons 1 and 2. Turn it into a help request with the seven parts above. Remove personal details you wouldn’t show a stranger. Then read it as the helper: could you start testing right away? Check it against this list:",
       {list:[
         "The summary names the device **and** the problem.",
-        "There is a system version, not only a model.",
+        "There is a system version as well as a model.",
         "The error is copied exactly, or the request says there is none.",
         "“Tried” lists each step and its result, not “everything”.",
         "No password, code or card number appears anywhere."
@@ -1317,7 +1317,7 @@ ICA.addUnit({
         ["2","On the laptop: uninstall the remote-access app they had her install, and run a full security scan"],
         ["3","From another, trusted device: change important passwords and check her bank accounts. Then report it"]
       ]},
-      "If your steps 2 and 3 were in the other order, that is fine: both matter, and step 3 happens on a different device. Disconnecting must come first."
+      "Your steps 2 and 3 can be in the other order: both matter, and step 3 happens on a different device. Disconnecting must come first."
     ]},
     {h:"Repairs, warranties and your rights", body:[
       "Before anyone repairs your device, including you, **back up** your files and check that the backup opens (Codex pages: {{backup}} and {{restore-test}}). Repairs can end with a wiped or replaced drive. The repair shop may ask you to turn off **Find My** (Apple) or remove your Google Account. Do that only when they ask, following their written instructions.",
@@ -1330,7 +1330,7 @@ ICA.addUnit({
       "Go to a repair shop for physical damage, a swollen battery, liquid, or a failing drive, or when the method has run out of guesses. The shop can be the maker’s, one the maker approves, or an independent one with good reviews."
     ]},
     {h:"Factory reset: the last resort", body:[
-      "A [[factory-reset|factory reset]] erases your data, settings and apps and returns the device to how it left the factory. It fixes stubborn software problems and is essential before you sell or give away a device. But it is the **last resort**, after every gentler step.",
+      "A [[factory-reset|factory reset]] erases your data, settings and apps and returns the device to how it left the factory. It fixes stubborn software problems and is essential before you sell or give away a device. But it is the **last resort**, after every milder step.",
       "Before you sell or give a device away, also sign out of your accounts on it, following the maker’s instructions: your Apple Account (this also turns off **Find My**) or your Google Account. If you skip this, the new owner can be locked out by your account after the reset.",
       {table:[
         ["Device","Where it is"],
@@ -1388,7 +1388,7 @@ ICA.addUnit({
      {t:"Make a factory-reset readiness check for your computer (needs a computer; don’t reset)", how:{
        win:["Windows 10: find **Settings → Update & Security → Recovery → Reset this PC** but don’t press it. Windows 11: **Settings → System → Recovery → Reset PC**.","Check your backup is recent and opens, and that you know where your BitLocker recovery key is (Lesson 3)."],
        mac:["Find **System Settings → General → Transfer or Reset** but don’t erase.","Check Time Machine or your cloud backup is recent, and that you know your Apple Account password."],
-       chromeos:["Check your important files are in Google Drive, not only in Downloads.","Write the Powerwash steps from this lesson in your log."],
+       chromeos:["Check that your important files are in Google Drive. Files that are only in Downloads will be lost.","Write the Powerwash steps from this lesson in your log."],
        phone:["Do Your turn 3 again for any tablet you own."]
      }}
    ], proof:"A scam plan in your log, and a written check that you could reset your phone and computer without losing anything."},
@@ -1855,7 +1855,7 @@ ICA.addUnit({
    {id:"symptom", term:"Symptom", def:"What you notice when something is wrong, such as “the laptop is slow”. One symptom can have many possible causes.", codex:"troubleshooting-method"},
    {id:"root-cause", term:"Root cause", def:"The underlying reason a problem happens. Fixing it stops the problem coming back; fixing only the symptom doesn’t.", codex:"troubleshooting-method"},
    {id:"hypothesis-tech", term:"Theory of probable cause", def:"Your best testable guess at what is causing a problem, chosen because it is likely and quick to check. Also called a hypothesis.", codex:"troubleshooting-method"},
-   {id:"reproduce", term:"Reproduce", def:"To make a problem happen again on purpose, so you can test whether a change fixes it.", codex:"troubleshooting-method"},
+   {id:"reproduce", term:"Reproduce", def:"To make a problem happen again, so you can test whether a change fixes it.", codex:"troubleshooting-method"},
    {id:"escalation", term:"Escalation", def:"Handing a problem, with your notes, to someone with more skill, tools or permissions, such as a help desk or repair shop.", codex:"troubleshooting-method"},
    {id:"safe-mode", term:"Safe mode", def:"A way of starting a device with only its essential parts. If a problem disappears in safe mode, something extra that loads at startup is the likely cause.", codex:"safe-mode-recovery"},
    {id:"recovery-environment", term:"Recovery environment", def:"A separate set of repair tools that can run even when the main system won’t start, such as the Windows Recovery Environment (WinRE) or macOS Recovery.", codex:"safe-mode-recovery"},
@@ -2051,7 +2051,7 @@ ICA.addUnit({
      {t:"Both the laptop and the phone are broken", why:"It’s unlikely that two devices fail in the same way at once. Both tests used the same headphones, and that’s the simpler explanation."},
      {t:"The test tells her nothing", why:"The test tells her a lot. The crackle happens on both devices, so she can stop suspecting them and look at the headphones."}
    ]},
-   {id:"t1u7-q07", lesson:"t1u7-l1", level:3, q:"Dmitri’s video calls drop “sometimes”. He can’t make it happen on purpose. What’s the most useful next step?", options:[
+   {id:"t1u7-q07", lesson:"t1u7-l1", level:3, q:"Dmitri’s video calls drop “sometimes”. He can’t make it happen when he tries. What’s the most useful next step?", options:[
      {t:"Note when and where it happens, to find a pattern", ok:true, why:"Problems that come and go usually have a pattern, like a room, a time of day or another app. If Dmitri writes down the time, the place and what else is running, he can see the pattern and test it."},
      {t:"Reinstall the call app immediately", why:"He doesn’t know the cause yet, so a drastic fix may not help, and he’d lose his settings."},
      {t:"Ignore it, because intermittent problems can’t be fixed", why:"You can fix a problem that comes and goes once you’ve found its pattern."},

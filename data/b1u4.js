@@ -338,7 +338,7 @@ ICA.addUnit({
    "goals": [
     "Sort your things by what would happen if a bag got lost",
     "Work out an arrival fund for the time before the first pay",
-    "Prepare calm, true answers for the border",
+    "Prepare true answers for the border",
     "Plan three first days with few tasks and enough sleep"
    ],
    "hook": {
@@ -1736,7 +1736,7 @@ ICA.addUnit({
    "goals": [
     "Say what a bank needs to know, and why it asks",
     "Tell an identity check from a credit check",
-    "Ask for a basic account, and answer a refusal calmly",
+    "Ask for a basic account, and answer a refusal politely",
     "Bridge the weeks before the account works, without using someone else’s"
    ],
    "hook": {
@@ -2066,7 +2066,7 @@ ICA.addUnit({
      "id": "b1u4-l4-x5",
      "after": 4,
      "type": "order",
-     "q": "The person at the counter says, “Sorry, we can’t do that.” Put your next steps in a calm order.",
+     "q": "The person at the counter says, “Sorry, we can’t do that.” Put your next steps in a sensible order.",
      "items": [
       {
        "t": "Ask if a paper is missing or if it’s a refusal",
@@ -2340,7 +2340,7 @@ ICA.addUnit({
         "Don’t send it by mail without asking. That’s often not allowed."
        ]
       },
-      "Take enough for the way and the first weeks, within the limit of the rule. Then the search for a new doctor is calm. If the medicine isn’t allowed and there’s no other for you, this may change your plan. It’s much better to know that at home.",
+      "Take enough for the way and the first weeks, within the limit of the rule. Then you have time to look for a new doctor. If the medicine isn’t allowed and there’s no other for you, this may change your plan. It’s much better to know that at home.",
       "A few countries also have entry or residence rules about certain health conditions, such as HIV. If this could touch you, ask a clinic or a patient group that you trust, in private, before you apply."
      ]
     },
@@ -2380,7 +2380,7 @@ ICA.addUnit({
         "From **September 1 to September 30**. That includes days at home before the flight. The nurse needs cover for both places.",
         "21 days before September 12 is **August 22**. The prescriber’s letter is needed first, so the work starts in July.",
         "The original box, the prescription or letter, and the approval. The health page fits there, too.",
-        "“I’m sorry, I can’t. I may only bring my own medicine.” It’s a kind answer, because it protects both of them."
+        "“I’m sorry, I can’t. I may only bring my own medicine.” It’s a good answer, because it protects both of them."
        ]
       },
       {

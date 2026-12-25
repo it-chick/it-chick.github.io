@@ -72,7 +72,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 292\"><defs><marker id=\"e3u7a1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"20\" text-anchor=\"middle\">One event, two viewpoints</text><rect class=\"d-panel\" x=\"6\" y=\"32\" width=\"328\" height=\"108\" rx=\"10\" stroke-width=\"1.5\"/><text x=\"18\" y=\"54\">Active: the doer is the topic</text><rect class=\"d-gold\" x=\"16\" y=\"66\" width=\"112\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text x=\"72\" y=\"91\" text-anchor=\"middle\">せんせいが</text><path class=\"d-ink\" d=\"M132 86H206\" stroke-width=\"2\" marker-end=\"url(#e3u7a1)\"/><rect class=\"d-lup\" x=\"212\" y=\"66\" width=\"112\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text x=\"268\" y=\"91\" text-anchor=\"middle\">まりやさんを</text><text class=\"s\" x=\"170\" y=\"128\" text-anchor=\"middle\">ほめました (praised)</text><rect class=\"d-panel\" x=\"6\" y=\"152\" width=\"328\" height=\"108\" rx=\"10\" stroke-width=\"1.5\"/><text x=\"18\" y=\"174\">Passive: the receiver is the topic</text><rect class=\"d-lup\" x=\"16\" y=\"186\" width=\"112\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text x=\"72\" y=\"211\" text-anchor=\"middle\">まりやさんは</text><path class=\"d-ink\" d=\"M208 206H134\" stroke-width=\"2\" marker-end=\"url(#e3u7a1)\"/><rect class=\"d-gold\" x=\"212\" y=\"186\" width=\"112\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text x=\"268\" y=\"211\" text-anchor=\"middle\">せんせいに</text><text class=\"s\" x=\"170\" y=\"248\" text-anchor=\"middle\">ほめられました (was praised)</text><text class=\"s\" x=\"170\" y=\"284\" text-anchor=\"middle\">The arrow, who acts on whom, stays the same.</text></svg>",
               alt:"Two panels. Top, active: せんせいが with an arrow pointing to まりやさんを, labeled ほめました (praised). Bottom, passive: まりやさんは comes first, and the arrow still points from せんせいに to まりやさん, labeled ほめられました (was praised).",
-              cap:"The passive changes the starting point of the sentence, not the event."
+              cap:"The passive changes the starting point of the sentence. The event stays the same."
             },
             "English speakers are often taught to avoid the passive. Japanese uses it a lot, and especially with people as the topic: “I was scolded”, “I was asked the way”, “I was invited”. It lets you tell a story from the point of view of the person it happened to, usually yourself. This lesson builds the form and uses it for things done to people. The next lesson adds things, notices and the “suffering” passive."
           ]
@@ -492,7 +492,7 @@ ICA.addUnit({
           h:"Neutral report, or a complaint?",
           body:[
             "Compare [弟]{おとうと}がケーキを食べました, a neutral report of what happened, with [弟]{おとうと}にケーキを食べられました, which tells the listener that it was your cake, or that you minded. English needs extra words such as “on me” or “and I…” to say the same thing.",
-            "For a kindness you wanted, Japanese doesn’t use the passive. It uses [[morau|～てもらう]] from Unit 6 instead:",
+            "For a favor you wanted, Japanese doesn’t use the passive. It uses [[morau|～てもらう]] from Unit 6 instead:",
             {
               table:[
                 ["✓ Natural", "✗ Sounds wrong"],
@@ -885,7 +885,7 @@ ICA.addUnit({
           h:"Feelings, and one hidden causative",
           body:[
             "Causatives of feeling verbs are very common: [笑]{わら}わせる (make laugh), [泣]{な}かせる (make cry), [心配]{しんぱい}させる (make worry), びっくりさせる (surprise).",
-            "One small exception to the を rule: when a movement verb already has を for the place ([道]{みち}を[歩]{ある}く, [公園]{こうえん}を[走]{はし}る), the person takes に, to avoid two を: 子どもに[公園]{こうえん}を[走]{はし}らせました.",
+            "One exception to the を rule: when a movement verb already has を for the place ([道]{みち}を[歩]{ある}く, [公園]{こうえん}を[走]{はし}る), the person takes に, to avoid two を: 子どもに[公園]{こうえん}を[走]{はし}らせました.",
             "And one everyday phrase hides a causative: お[待]{ま}たせしました (“Sorry to have kept you waiting”) comes from [待]{ま}たせる, “make wait”, in a humble pattern you will meet in Lesson 14."
           ]
         },
@@ -1145,7 +1145,7 @@ ICA.addUnit({
               "Think about your childhood, school or a job.",
               "Write two sentences about someone who made others do things, and two about someone who let you do things (～させてくれました).",
               "Model: 母は[私]{わたし}に[毎日]{まいにち}[部屋]{へや}を[掃除]{そうじ}させました。[祖父]{そふ}は[私]{わたし}に車を[運転]{うんてん}させてくれました。",
-              "Check yours. The causer is the topic. The doer takes に when there is already a を, and usually を when there isn’t. ～てくれました turns “make” into a kind “let”."
+              "Check yours. The causer is the topic. The doer takes に when there is already a を, and usually を when there isn’t. ～てくれました turns “make” into “let”."
             ],
             write:"Made… Let me…"
           }
@@ -1269,7 +1269,7 @@ ICA.addUnit({
                 ["Sentence", "Meaning"],
                 ["父に[車]{くるま}を[運転]{うんてん}させられました。", "My father made me drive. (I didn’t want to.)"],
                 ["父に車を[運転]{うんてん}させてもらいました。", "My father let me drive. (I’m grateful.)"],
-                ["父が車を[運転]{うんてん}させてくれました。", "My father let me drive. (He did me a kindness.)"]
+                ["父が車を[運転]{うんてん}させてくれました。", "My father let me drive. (He did me a favor.)"]
               ]
             },
             "～させてもらう also appears in the very polite ～させていただく from the last lesson: “I humbly receive your permission to…”."
@@ -1499,7 +1499,7 @@ ICA.addUnit({
         q:"You look out of the window at dark, heavy clouds. Nobody has told you anything about the weather. Which sentence fits?",
         options:["[雨]{あめ}が[降]{ふ}りそうです。", "[雨]{あめ}が[降]{ふ}るそうです。", "Both mean the same thing.", "Neither: you need a forecast to say anything."],
         answer:0,
-        reveal:"**雨が[降]{ふ}りそうです** (“It looks like rain”). [降]{ふ}りそう, built on the ます stem, describes what you can see: the clouds tell you rain is coming. [降]{ふ}るそう, built on the dictionary form, means “I hear it will rain”: someone told you, or you read a forecast. One small change of form tells the listener **how you know**. This lesson and the next cover the four ways Japanese does this: ～そう and ～そうだ here, then ～ようだ・みたい and ～らしい."
+        reveal:"**雨が[降]{ふ}りそうです** (“It looks like rain”). [降]{ふ}りそう, built on the ます stem, describes what you can see: the clouds tell you rain is coming. [降]{ふ}るそう, built on the dictionary form, means “I hear it will rain”: someone told you, or you read a forecast. One change of form tells the listener **how you know**. This lesson and the next cover the four ways Japanese does this: ～そう and ～そうだ here, then ～ようだ・みたい and ～らしい."
       },
       goals:[
         "Say that something looks a certain way or is about to happen with ～そう, including よさそう and なさそう",
@@ -3680,7 +3680,7 @@ ICA.addUnit({
         {
           h:"Change over time",
           body:[
-            "With verbs of change, such as なる (become), [増]{ふ}える (increase), [慣]{な}れる (get used to) and [分]{わ}かる (understand), くる and いく move along a timeline, not a map. ～てくる shows a change that has been happening **up to now**, or has just started. ～ていく shows a change that will continue **from now on**.",
+            "With verbs of change, such as なる (become), [増]{ふ}える (increase), [慣]{な}れる (get used to) and [分]{わ}かる (understand), くる and いく move along a timeline. ～てくる shows a change that has been happening **up to now**, or has just started. ～ていく shows a change that will continue **from now on**.",
             {
               fig:"<svg viewBox=\"0 0 340 204\"><defs><marker id=\"e3u7b1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"20\" text-anchor=\"middle\">Change over time</text><path class=\"d-ink\" d=\"M8 100H332\" stroke-width=\"2\" marker-end=\"url(#e3u7b1)\"/><rect class=\"d-lup\" x=\"14\" y=\"86\" width=\"144\" height=\"28\" rx=\"6\" stroke-width=\"2\"/><text x=\"86\" y=\"105\" text-anchor=\"middle\">なってきた</text><rect class=\"d-sage\" x=\"182\" y=\"86\" width=\"136\" height=\"28\" rx=\"6\" stroke-width=\"2\"/><text x=\"250\" y=\"105\" text-anchor=\"middle\">なっていく</text><path class=\"d-ink\" d=\"M170 68V132\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"60\" text-anchor=\"middle\">now</text><text class=\"s\" x=\"86\" y=\"140\" text-anchor=\"middle\">up to now</text><text class=\"s\" x=\"250\" y=\"140\" text-anchor=\"middle\">from now on</text><text class=\"s\" x=\"86\" y=\"158\" text-anchor=\"middle\">～てくる</text><text class=\"s\" x=\"250\" y=\"158\" text-anchor=\"middle\">～ていく</text><text class=\"s\" x=\"86\" y=\"188\" text-anchor=\"middle\">さむく なってきた</text><text class=\"s\" x=\"250\" y=\"188\" text-anchor=\"middle\">もっと さむく なっていく</text></svg>",
               alt:"A timeline with a mark for now in the middle. Before now: なってきた, up to now, ～てくる, with the example さむく なってきた (it has been getting colder). After now: なっていく, from now on, ～ていく, with the example もっと さむく なっていく (it will get colder and colder).",
@@ -4342,7 +4342,7 @@ ICA.addUnit({
             {
               table:[["✗ Wrong", "✓ Right"], ["[雨]{あめ}が[降]{ふ}っているのに、[出]{で}かけましょう。", "雨が[降]{ふ}っているけど、出かけましょう。\nIt’s raining, but let’s go out anyway."]]
             },
-            "**のに or けど?** けど and が are a neutral “but”. のに adds feeling: 高いけど、おいしいです (It’s expensive, but good) is a calm comment; 高いのに、おいしくないです carries a complaint."
+            "**のに or けど?** けど and が are a neutral “but”. のに adds feeling: 高いけど、おいしいです (It’s expensive, but good) is a neutral comment; 高いのに、おいしくないです carries a complaint."
           ]
         },
         {

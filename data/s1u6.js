@@ -390,7 +390,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Why it feels slow, and why that’s normal",
+     "h": "Why it feels slow",
      "body": [
       "A language is many skills at once. You remember words, hear sounds, build sentences and move your mouth in new ways. In a signed language, you train your eyes and hands instead. Each part grows at its own speed.",
       "Understanding usually comes before speaking. You may follow a story long before you can tell one. That isn’t failure. Children do the same.",
@@ -452,7 +452,7 @@ ICA.addUnit({
        ]
       },
       "With another person, two sentences are worth learning early: “Please say that again, slowly” and “How do you say this?” They keep a conversation going when your words run out.",
-      "If speaking feels frightening, make it smaller. Speak to a pet, then to a kind friend, then to a shopkeeper. If you don’t use your voice, typed messages in real time train the same quick search for words."
+      "If speaking feels frightening, make it smaller. Speak to a pet, then to a patient friend, then to a shopkeeper. If you don’t use your voice, typed messages in real time train the same quick search for words."
      ]
     },
     {
@@ -742,12 +742,12 @@ ICA.addUnit({
      "id": "s1u6-l1-x7",
      "after": 7,
      "type": "explain",
-     "q": "A friend stopped learning a language after two weeks, because “I understand a bit, but I can’t speak.” Write a kind, useful answer.",
+     "q": "A friend stopped learning a language after two weeks, because “I understand a bit, but I can’t speak.” Write a useful answer.",
      "size": "3–5 sentences",
-     "model": "It’s normal to understand more than you can say, so you haven’t done anything wrong. Speaking is a separate skill, and it needs its own practice. Try describing what you do while you make tea, in very short sentences. Do it on three days this week, not all at once. Then tell me one sentence on the phone!",
+     "model": "It’s normal to understand more than you can say, so you haven’t done anything wrong. Speaking is a separate skill, and it needs its own practice. Try describing what you do while you make tea, in very short sentences. Do it on three days this week. Then tell me one sentence on the phone!",
      "points": [
       "Says that understanding first is normal",
-      "Gives one small way to practice speaking",
+      "Gives one way to practice speaking",
       "Spreads the practice over several days",
       "Doesn’t promise a date for being fluent"
      ]
@@ -1300,7 +1300,7 @@ ICA.addUnit({
        "alt": "A map with five boxes in a circle. The sea gives off water vapor, with the sun’s heat. Water vapor cools into clouds. Clouds drop rain and snow. Rain and snow run into rivers and lakes. Rivers and lakes flow to the sea.",
        "cap": "Follow any arrow, and read it aloud: “Water vapor cools into clouds.” The picture is simpler than nature. For example, water also rises into the air from lakes, soil and plants."
       },
-      "A line without words only says “these belong together somehow”. *Cools into* says what happens. If you can’t find a word for an arrow, you’ve found something that you don’t understand yet. That’s useful to know.",
+      "A line without words only says “these belong together somehow”. *Cools into* says what happens. If you can’t find a word for an arrow, you’ve found something that you don’t understand yet.",
       "This is a little different from a [[mind-map|mind map]], where branches grow out of one topic in the center. A mind map is good for collecting ideas. A concept map shows how they work together."
      ]
     },
@@ -1830,7 +1830,7 @@ ICA.addUnit({
      "h": "Type it, then do it without looking",
      "body": [
       "Video lessons for code and software have a trap. The teacher clicks, everything works, and you nod. It feels like your own success. You’ve met that feeling before, with the solved example.",
-      "So use the same cure. Watch or read a small piece. **Pause.** Type it yourself, letter by letter, and run it. Copying and pasting skips the small details that you need to notice, such as a missing bracket.",
+      "So use the same cure. Watch or read a short piece. **Pause.** Type it yourself, letter by letter, and run it. Copying and pasting skips the small details that you need to notice, such as a missing bracket.",
       "Then close the lesson, open an empty page, and build the same small thing again. Finally, change it into something of your own. A price list becomes a list of your plants. That last step is where the subject starts to belong to you."
      ]
     },
@@ -2116,7 +2116,7 @@ ICA.addUnit({
       "how": [
        "Open the Say hello challenge in the Python Lab. It runs in your browser.",
        "Before each run, say what will appear.",
-       "Make one mistake on purpose, and read the error message in three parts."
+       "Put one mistake into your code, and read the error message in three parts."
       ],
       "write": "Where… What kind… What exactly…"
      }
@@ -2143,7 +2143,7 @@ ICA.addUnit({
     "Watch a movement twice, with a different question each time",
     "Cut a movement into small parts, and join them again",
     "Compare your try with a model, and change one thing",
-    "Practice gently, in a way that suits your own body"
+    "Practice without strain, in a way that suits your own body"
    ],
    "hook": {
     "q": "You’ve watched a video about tying a knot five times, and it looks easy. What is most likely to happen when you pick up the rope?",
@@ -2252,14 +2252,14 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Find an honest mirror",
+     "h": "Find a way to see yourself",
      "body": [
       "While you’re busy moving, it’s hard to notice what you’re doing. You need something that shows you afterward.",
       {
        "list": [
         "**A recording.** Film your hands, or record your voice for 20 seconds. Listen once as a friend, and then once for *one* detail.",
         "**The object itself.** Count the stitches. Hold the bread against the light. Look at the back of the seam.",
-        "**A steady beat.** A ticking clock or a metronome app tells you when you hurry.",
+        "**A regular beat.** A ticking clock or a metronome app tells you when you hurry.",
         "**A person who knows.** Ask about one thing: “Is my wrist all right here?”"
        ]
       },
@@ -2268,7 +2268,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Be kind to the instrument",
+     "h": "Look after the instrument",
      "body": [
       "The instrument is your body, and you only have the one. Short sessions with pauses are easier on hands, back and voice, and spreading them out helps the memory too.",
       "A new movement can feel strange or tiring. Pain, numbness or a voice that stays hoarse is different. Stop, rest, and ask a health professional if it continues. A good teacher can often find an easier way to hold or sit.",
@@ -2541,7 +2541,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "Your uncle has watched dozens of dance videos, and still can’t do the basic step. Suggest a first practice session.",
      "size": "3–5 sentences",
-     "model": "You’ve got a clear picture of the step now, so it’s time for your feet. Watch once more, and look only at the left foot. Then do just the first two counts, very slowly, without music. Film your feet, and find one difference from the video. Change that, and add the next counts when it feels steady.",
+     "model": "You’ve got a clear picture of the step now, so it’s time for your feet. Watch once more, and look only at the left foot. Then do just the first two counts, very slowly, without music. Film your feet, and find one difference from the video. Change that, and add the next counts when it feels secure.",
      "points": [
       "Gets the feet moving, after a short look",
       "Chooses a small part, and goes slowly",
@@ -2551,7 +2551,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Pick one small movement that you’d like to learn: a knot, a stitch, a chord, a dance step, a brush stroke, a verse sung aloud.",
+    "intro": "Pick one movement that you’d like to learn: a knot, a stitch, a chord, a dance step, a brush stroke, a verse sung aloud.",
     "tasks": [
      {
       "t": "Go around the loop three times",
@@ -2668,7 +2668,7 @@ ICA.addUnit({
         ],
         [
          "Doing something with body or voice",
-         "Watch, do, compare; small parts; an honest mirror",
+         "Watch, do, compare; small parts; a way to see yourself",
          "5 Hands, body and voice"
         ]
        ]
@@ -2712,7 +2712,7 @@ ICA.addUnit({
         ],
         [
          "7. My reason",
-         "Customers speak to me, so I need to listen and speak quickly, not to write perfectly"
+         "Customers speak to me, so I need to listen and speak quickly"
         ]
        ]
       },
@@ -2733,13 +2733,13 @@ ICA.addUnit({
         "**Sione** wants to recite a long poem by heart at his cousin’s wedding."
        ]
       },
-      "The sixth one isn’t in any single row. That’s on purpose. Ask the three questions, and you’ll find an answer."
+      "The sixth one isn’t in any single row. Ask the three questions, and you’ll find an answer."
      ]
     },
     {
      "h": "Check Your turn",
      "body": [
-      "There’s often more than one good choice. Compare the *reasons*, not the exact words.",
+      "There’s often more than one good choice. Compare the *reasons*. Your exact words can be different.",
       {
        "table": [
         [
@@ -4253,7 +4253,7 @@ ICA.addUnit({
    "id": "s1u6-q36",
    "lesson": "s1u6-l6",
    "level": 3,
-   "q": "A study plan has seven methods for one small goal. What would you suggest?",
+   "q": "A study plan has seven methods for one goal. What would you suggest?",
    "options": [
     {
      "t": "Add three more, to be on the safe side",

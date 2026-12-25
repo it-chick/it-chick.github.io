@@ -18,7 +18,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · Percent of what? ===================== */
   {id:"t3u1-l1", title:"Percent of what? Percentages and percentage points", minutes:85,
-   hook:{q:"At a town meeting, 8 of the 20 people volunteered to help. In a city vote, 800,000 of 2 million people voted yes. Which is the bigger percentage?", options:["The town meeting","The city vote","They are the same","You can’t compare them"], answer:2, reveal:"**They are the same: 40%.** 8 ÷ 20 = 0.4 and 800,000 ÷ 2,000,000 = 0.4. A percentage tells you the size of the slice, not the size of the whole. So the first question about any percentage is: **40% of what?** This lesson starts there."},
+   hook:{q:"At a town meeting, 8 of the 20 people volunteered to help. In a city vote, 800,000 of 2 million people voted yes. Which is the bigger percentage?", options:["The town meeting","The city vote","They are the same","You can’t compare them"], answer:2, reveal:"**They are the same: 40%.** 8 ÷ 20 = 0.4 and 800,000 ÷ 2,000,000 = 0.4. A percentage tells you only the size of the slice. So the first question about any percentage is: **40% of what?** This lesson starts there."},
    goals:[
      "Turn a count into a percentage, and move between percents and decimals",
      "Say what a percentage is a percentage of: its denominator",
@@ -95,7 +95,7 @@ ICA.addUnit({
       "Now type the wrong formula `=G2-F2/F2` in I2. It shows 1.5. Delete it again. If you show H2:H4 as percentages, they read 25%, 5% and −10%."
     ]},
     {h:"Percentage points and percent", body:[
-      "When the thing that changes is already a percentage, there are two honest ways to describe the change.",
+      "When the thing that changes is already a percentage, there are two ways to describe the change.",
       {list:[
         "The **absolute change**, in [[percentage-point|percentage points]]: new − old. An unemployment rate that goes from 4% to 5% rises by **1 percentage point**.",
         "The **relative change**, in percent: (new − old) ÷ old. From 4% to 5% is (5 − 4) ÷ 4 = 0.25, a rise of **25%**."
@@ -118,7 +118,7 @@ ICA.addUnit({
       "Shares of one whole add up to 100%, like the budget in Your turn 2. Some percentages are not meant to add up to 100 at all:",
       {list:[
         "**Choose-all-that-apply questions.** If people could check several reasons, the shares can add up to 160%. Each share is out of all the people who answered, and one person can be in several.",
-        "**Rounding.** Three equal groups each round to 33%, for a total of 99%. That is honest rounding, not a mistake.",
+        "**Rounding.** Three equal groups each round to 33%, for a total of 99%. That comes from rounding and is not a mistake.",
         "**Different wholes.** “40% of women and 30% of men” can’t be added into 70% of anything."
       ]},
       {h:"Common mistakes"},
@@ -153,7 +153,7 @@ ICA.addUnit({
       {v:33.3, tol:0.5, why:"You divided by the new value (2 ÷ 6). For a percent change, always divide by the **starting** value: 2 ÷ 8."},
       {v:75, tol:0.1, why:"6 is 75% *of* 8, so the rate is now three-quarters of what it was. The **fall** is the other quarter: 25%."}
     ]},
-    {id:"t3u1-l1-x7", after:4, type:"explain", q:"A news site says a party’s vote share “rose 5%” when it went from 20% to 25%. Explain why that wording is unclear, and give the two honest ways to describe the change.", hint:"One way subtracts; the other divides by where it started.", model:"From 20% to 25% the gap is 25 − 20 = **5 percentage points**: points measure the difference between two percentages. The relative change is that gap divided by the starting value, 5 ÷ 20 = 0.25, a **25% rise**. “Rose 5%” could mean either reading, and as a percent change it’s wrong. A careful writer says “up 5 percentage points” or “up 25%”, so readers know which denominator is meant.", points:["Gives the 5 percentage-point gap (25 − 20)", "Gives the 25% relative change (5 ÷ 20)", "Explains that points subtract, while percent divides by the starting value", "Suggests clear wording that says which one is meant"]},
+    {id:"t3u1-l1-x7", after:4, type:"explain", q:"A news site says a party’s vote share “rose 5%” when it went from 20% to 25%. Explain why that wording is unclear, and give two ways to describe the change.", hint:"One way subtracts; the other divides by where it started.", model:"From 20% to 25% the gap is 25 − 20 = **5 percentage points**: points measure the difference between two percentages. The relative change is that gap divided by the starting value, 5 ÷ 20 = 0.25, a **25% rise**. “Rose 5%” could mean either reading, and as a percent change it’s wrong. A careful writer says “up 5 percentage points” or “up 25%”, so readers know which denominator is meant.", points:["Gives the 5 percentage-point gap (25 − 20)", "Gives the 25% relative change (5 ÷ 20)", "Explains that points subtract, while percent divides by the starting value", "Suggests clear wording that says which one is meant"]},
    ],
    apply:{intro:"Use percentages on numbers from your own life.", tasks:[
      {t:"Shares of your week", app:{all:[
@@ -542,7 +542,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Three kinds of average", body:[
-      {lead:"“Average” is a name for a group of measures, not just one. Three of them are used the most."},
+      {lead:"“Average” is a name for a group of measures. Three of them are used the most."},
       {list:[
         "The [[mean-stat|mean]]: add up the values, then divide by how many there are.",
         "The [[median-stat|median]]: the middle value when the values are sorted from smallest to largest.",
@@ -560,8 +560,8 @@ ICA.addUnit({
       "Five of the six friends walk for less than the mean of 13.3 minutes. The one 30-minute walk pulls the mean up.",
       "When most values are modest and a few are very large, the data are [[skewness|skewed]]: they have a long tail on one side. Incomes, house prices, waiting times and social media followers are like this. The few large values drag the mean toward them. The median hardly moves.",
       {fig:'<svg viewBox="0 0 340 200"><text x="170" y="18" text-anchor="middle">15 household incomes (practice data)</text><line class="d-rose" x1="79.7" y1="72" x2="79.7" y2="150" stroke-width="2" stroke-dasharray="4 3"/><line class="d-sage" x1="59.6" y1="32" x2="59.6" y2="150" stroke-width="2"/><text class="s" x="64" y="42">median 33</text><text class="s" x="84" y="66">mean 49.7</text><circle class="d-lup" cx="41.6" cy="142" r="5" stroke-width="1.5"/><circle class="d-lup" cx="45.2" cy="131" r="5" stroke-width="1.5"/><circle class="d-lup" cx="48.8" cy="120" r="5" stroke-width="1.5"/><circle class="d-lup" cx="51.2" cy="109" r="5" stroke-width="1.5"/><circle class="d-lup" cx="52.4" cy="142" r="5" stroke-width="1.5"/><circle class="d-lup" cx="54.8" cy="98" r="5" stroke-width="1.5"/><circle class="d-lup" cx="57.2" cy="131" r="5" stroke-width="1.5"/><circle class="d-lup" cx="59.6" cy="120" r="5" stroke-width="1.5"/><circle class="d-lup" cx="62.0" cy="109" r="5" stroke-width="1.5"/><circle class="d-lup" cx="65.6" cy="142" r="5" stroke-width="1.5"/><circle class="d-lup" cx="70.4" cy="131" r="5" stroke-width="1.5"/><circle class="d-lup" cx="76.4" cy="142" r="5" stroke-width="1.5"/><circle class="d-lup" cx="86.0" cy="131" r="5" stroke-width="1.5"/><circle class="d-lup" cx="116.0" cy="142" r="5" stroke-width="1.5"/><circle class="d-lup" cx="308.0" cy="142" r="5" stroke-width="1.5"/><line class="d-ink" x1="20" y1="150" x2="322" y2="150" stroke-width="2"/><line class="d-ink" x1="20" y1="150" x2="20" y2="155" stroke-width="1.5"/><text class="s" x="20" y="170" text-anchor="middle">0</text><line class="d-ink" x1="80" y1="150" x2="80" y2="155" stroke-width="1.5"/><text class="s" x="80" y="170" text-anchor="middle">50</text><line class="d-ink" x1="140" y1="150" x2="140" y2="155" stroke-width="1.5"/><text class="s" x="140" y="170" text-anchor="middle">100</text><line class="d-ink" x1="200" y1="150" x2="200" y2="155" stroke-width="1.5"/><text class="s" x="200" y="170" text-anchor="middle">150</text><line class="d-ink" x1="260" y1="150" x2="260" y2="155" stroke-width="1.5"/><text class="s" x="260" y="170" text-anchor="middle">200</text><line class="d-ink" x1="320" y1="150" x2="320" y2="155" stroke-width="1.5"/><text class="s" x="320" y="170" text-anchor="middle">250</text><text class="s" x="304" y="126" text-anchor="end">one very high income</text><text class="s" x="170" y="190" text-anchor="middle">income, thousands per year</text></svg>', alt:"A dot plot of 15 household incomes (practice data) in thousands. Fourteen dots cluster between 18 and 80; one dot is far to the right at 240. A solid line marks the median at 33 and a dashed line marks the mean at 49.7, to the right of most dots.", cap:"One very high income pulls the mean to 49.7 thousand. The median stays at 33 thousand. Twelve of the 15 households earn less than the mean."},
-      "So most households in this group earn **less than the average** (the mean). That isn’t a contradiction. It is what skew does.",
-      "A mean can also be a value that nobody has. If 10 families have 18 children between them, the mean is 1.8 children per family, though every family has a whole number. That is fine for planning school places, but it doesn’t describe any real family.",
+      "So most households in this group earn **less than the average** (the mean). That is what skew does.",
+      "A mean can also be a value that nobody has. If 10 families have 18 children between them, the mean is 1.8 children per family, though every family has a whole number. That helps with planning school places, but it doesn’t describe any real family.",
       {key:"For questions about a typical case of something skewed (incomes, house prices, waiting times), the median is usually the fairer summary. When a claim uses the mean, ask what the median is."},
       {h:"Your turn 2"},
       "In a blank spreadsheet, type `Price` in A1. In A2:A10 type nine home prices on one street, in thousands: 150, 160, 170, 175, 180, 190, 200, 210, 1500.",
@@ -572,13 +572,13 @@ ICA.addUnit({
       {lab:"fl-average", t:"Practice: AVERAGE in the Formula Lab"}
     ]},
     {h:"When the mean is the right choice", body:[
-      "The mean isn’t the villain. It is the right average whenever you care about **totals**, because mean × count = total.",
+      "The mean is still useful. It is the right average whenever you care about **totals**, because mean × count = total.",
       {list:[
         "A village planning its water supply needs the **mean** use per household. 400 households × mean use gives the total the reservoir must supply. The median can’t do that.",
         "A business forecasting next year’s sales needs the mean spent per customer, big spenders included.",
         "A person asking “what will a home like mine cost?” is better served by the **median**, or better still by the prices of similar homes."
       ]},
-      "The honest approach is to give both when they differ a lot, and to say which one you used. When a headline says “the average family” or “the average price”, it often doesn’t say which average it means. Official statistics usually do, and they often publish more than one."
+      "Give both when they differ a lot, and say which one you used. When a headline says “the average family” or “the average price”, it often doesn’t say which average it means. Official statistics usually do, and they often publish more than one."
     ]},
     {h:"An average hides the spread", body:[
       "Imagine two places with the same mean monthly temperature over a year: **15 °C**.",
@@ -674,7 +674,7 @@ ICA.addUnit({
       "Stone size here is a [[confounder]]: a third factor that affected both which treatment people got and how likely success was. When there is a confounder like this, the comparison inside each group is usually the fairer one. But splitting data isn’t always right. Which comparison answers your question depends on what causes what, so experts think about the causes before they decide.",
       {warn:"Whenever groups are combined (regions, years, hospitals, schools), ask whether they differ in a way that also affects the outcome. A combined figure can reverse what is true in every part."}
     ]},
-    {h:"When the group changes, not the people", body:[
+    {h:"When only the group changes", body:[
       "An average can move because **who is in the group** changed, even if nothing happened to anyone in it. This is called a [[composition-effect|composition effect]].",
       {ex:"A firm has 10 staff: 6 earn 25,000 and 4 earn 50,000.\nMean pay: (6 × 25,000 + 4 × 50,000) ÷ 10 = 350,000 ÷ 10 = 35,000\n\nThree of the lower-paid staff leave. Now 3 earn 25,000 and 4 earn 50,000.\nMean pay: (3 × 25,000 + 4 × 50,000) ÷ 7 = 275,000 ÷ 7 ≈ 39,286\n\nThe mean rose about 12%, but nobody got a raise.", label:"Example: a rise with no raises (practice figures)", mono:true},
       "Composition effects appear in school results (which students took the exam?), hospital results (which patients were admitted?) and average pay in a recession (who lost their jobs?). When an average changes, ask: **did the values change, or did the group change?**",
@@ -1025,7 +1025,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Estimates come with a range", body:[
-      {lead:"Many numbers in the news are **estimates**. They come from a sample (a smaller group that was asked or counted), not from everyone."},
+      {lead:"Many numbers in the news are **estimates**. They come from a sample (a smaller group that was asked or counted)."},
       "Unemployment, jobs, inflation, crime surveys and opinion polls are usually estimates. A different sample would give a slightly different number, so a good estimate comes with a range. Polls call it the [[margin-of-error|margin of error]].",
       {ex:"A poll finds 43% support, with a margin of error of ±3 points (“plus or minus 3”).\n\nLow end:   43 − 3 = 40%\nHigh end:  43 + 3 = 46%\nThe true support is probably somewhere from 40% to 46%.", label:"Example: from an estimate to a range", mono:true},
       "Official statistics often give a [[confidence-interval|confidence interval]] instead. A **90% confidence interval** comes from a method that catches the true value in about 9 out of 10 uses. It doesn’t promise anything about one particular month.",
@@ -1052,7 +1052,7 @@ ICA.addUnit({
       "In a blank spreadsheet, type `Year` and `Thefts` in A1:B1 and the five rows from the table in A2:B6.",
       "In D2 type `=(B6-B2)/B2` (from 2019), in D3 `=(B6-B3)/B3` (from 2020), and in D4 `=(B6-B5)/B5` (from 2022).",
       {ex:"D2:  0           (no change since 2019)\nD3:  0.0526…    (up about 5% since 2020)\nD4:  -0.2        (down 20% since 2022)", label:"Expected result", mono:true},
-      "Same data, three honest calculations, three different headlines. A fair report shows the whole series, or says why it starts where it does."
+      "Same data, three correct calculations, three different headlines. A fair report shows the whole series, or says why it starts where it does."
     ]},
     {h:"Survivorship bias: who isn’t in the data?", body:[
       "[[survivorship-bias|Survivorship bias]] happens when you study only the things that made it through some filter and forget the ones that didn’t. The survivors look special, but you can’t see the failures that looked just like them.",
@@ -1072,7 +1072,7 @@ ICA.addUnit({
       {ex:"Opened 10–20 years ago: 30\nStill open:             30 − 20 = 10\nShare still open:       10 ÷ 30 ≈ 0.333, so about 33%", label:"Answer to Your turn 3", mono:true},
       "The guide’s 83% counts only the survivors. Of the restaurants that opened ten to twenty years ago, two in three have closed.",
       "Everything in this unit comes down to a handful of questions. You can ask them of any number: in a headline, a report, a spreadsheet or your own work.",
-      {ol:["**Of what?** What is the denominator, and who was counted? (Lesson 1)","**Compared with what?** Last year, another place, a group that didn’t get it, the whole population? (this lesson)","**Absolute and relative?** Points or percent? How many people, and not only what share? (Lessons 1 and 4)","**Which average,** and how spread out are the values? (Lessons 5 and 6)","**What’s the base rate?** How common was this before the test, the alert or the claim? (Lessons 7 and 8)","**How big, really?** Per person, per day, as a share of the total, adjusted for inflation? (Lessons 3 and 9)","**How sure?** Is there a range or a margin of error? Will it be revised? (this lesson)","**Who’s missing?** Who dropped out, closed down or was never asked? (this lesson)"]},
+      {ol:["**Of what?** What is the denominator, and who was counted? (Lesson 1)","**Compared with what?** Last year, another place, a group that didn’t get it, the whole population? (this lesson)","**Absolute and relative?** Points or percent? How many people, and what share? (Lessons 1 and 4)","**Which average,** and how spread out are the values? (Lessons 5 and 6)","**What’s the base rate?** How common was this before the test, the alert or the claim? (Lessons 7 and 8)","**How big, really?** Per person, per day, as a share of the total, adjusted for inflation? (Lessons 3 and 9)","**How sure?** Is there a range or a margin of error? Will it be revised? (this lesson)","**Who’s missing?** Who dropped out, closed down or was never asked? (this lesson)"]},
       {key:"You don’t need advanced math to read numbers critically. You need the habit of asking what each number is a number *of*, and what it is being compared with."}
     ]}
    ],
@@ -1389,7 +1389,7 @@ ICA.addUnit({
    {id:"survivorship-bias", term:"Survivorship bias", def:"Drawing conclusions only from the cases that made it through some filter (survived, succeeded, stayed open), ignoring the ones that didn’t.", codex:"numbers-in-context"},
     {id:"pct-multiplier", term:"Multiplier (for a percent change)", def:"The number you multiply by to apply a percent change: 1 plus the change written as a decimal. A 10% rise multiplies by 1.10; a 15% fall multiplies by 0.85.", codex:"percentages-rates"},
     {id:"relative-risk-reduction", term:"Relative risk reduction", def:"How much a risk falls compared with the starting risk: (risk without − risk with) ÷ risk without. From 20 to 15 in 1,000 is a 25% relative risk reduction.", codex:"absolute-relative-risk"},
-    {id:"composition-effect", term:"Composition effect", def:"A change in an average caused by a change in who is in the group, not by a change in anyone’s values. If lower-paid staff leave, mean pay rises with no raises.", codex:"averages-misleading"},
+    {id:"composition-effect", term:"Composition effect", def:"A change in an average caused by a change in who is in the group, while nobody’s values change. If lower-paid staff leave, mean pay rises with no raises.", codex:"averages-misleading"},
     {id:"false-positive-rate", term:"False positive rate", def:"Of the people who don’t have a condition, the share who still test positive. It is 100% − specificity: a test with 95% specificity has a 5% false positive rate.", codex:"base-rates"},
     {id:"base-rate-neglect", term:"Base-rate neglect", def:"Judging what a test result means from the test’s accuracy alone, and ignoring how common the condition is. It makes positives from tests for rare things look far more certain than they are.", codex:"base-rates"},
     {id:"prosecutors-fallacy", term:"Prosecutor’s fallacy", def:"Mixing up the chance of the evidence if someone is innocent with the chance they are innocent, given the evidence. A 1 in 100,000 match among 2 million people still matches about 20 innocent people.", codex:"base-rates"},

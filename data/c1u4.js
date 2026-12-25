@@ -552,7 +552,7 @@ ICA.addUnit({
         "Remember what *you* believed as a beginner."
        ]
       },
-      "How many do you need? In 2005, Michael Rodriguez reviewed 80 years of research, and his answer surprised many teachers. Three options, one key and two distractors, are usually enough. Writers often can’t find a third distractor that works. When Tarrant and two colleagues checked 514 questions with four options, only about half of the wrong options did their job. If your exam rules ask for four, that’s fine. But two believable distractors are better than two believable ones and a joke.",
+      "How many do you need? In 2005, Michael Rodriguez reviewed 80 years of research, and his answer surprised many teachers. Three options, one key and two distractors, are usually enough. Writers often can’t find a third distractor that works. When Tarrant and two colleagues checked 514 questions with four options, only about half of the wrong options did their job. If your exam rules ask for four, write four. But two believable distractors are better than two believable ones and a joke.",
       "And yes, some people will guess right. With three options, that’s about one time in three for each question. So never decide anything important from two or three questions."
      ]
     },
@@ -1050,7 +1050,7 @@ ICA.addUnit({
        "ex": "To A: “Go” is the right verb. Look at the first word of the sentence, though: “yesterday”. The verb has to show that it’s over. Which form of “go” do you use when you tell a story about last week?\n\nTo B: You added -ed for the past, and that’s the rule for most verbs: walked, cooked. “Go” is one of the few that change completely. You know the word from “I went home”. Try the sentence again with it.",
        "label": "One way to do it"
       },
-      "The reply to B gives the answer away, on purpose. Nobody can work out *went* by thinking, so there’s no point in hiding it. For A, a hint makes sense, because the person may well know the form.",
+      "The reply to B gives the answer away. Nobody can work out *went* by thinking, so there’s no point in hiding it. For A, a hint makes sense, because the person may well know the form.",
       "Now check your own. Could you send your reply to A to a person who chose B? If yes, it’s too general."
      ]
     },
@@ -1287,7 +1287,7 @@ ICA.addUnit({
      "points": [
       "Names the thought: subtracting the two numbers",
       "Shows why it doesn’t fit here: a new month begins",
-      "Ends with one small step, in friendly words"
+      "Ends with one step, in friendly words"
      ]
     }
    ],
@@ -1447,7 +1447,7 @@ ICA.addUnit({
         "**Ask someone else** to read the pieces that are close to the line between two levels."
        ]
       },
-      "In a group of eight you’ll know every handwriting, and you’ll have watched every loaf rise. That’s normal. Then the rubric and the order help more than hidden names."
+      "In a group of eight you’ll know every handwriting, and you’ll have watched every loaf rise. Then the rubric and the order help more than hidden names."
      ]
     },
     {
@@ -1839,7 +1839,7 @@ ICA.addUnit({
     {
      "h": "A better question than “Who cheated?”",
      "body": [
-      "Phillip Dawson and three colleagues in Australia wrote an article in 2024 with a clear title: *Validity matters more than cheating*. Their point is useful for a village course as well as for a university. The main question isn’t how to catch people. It’s this: **does the result show what you say that it shows?**",
+      "Phillip Dawson and three colleagues in Australia wrote an article in 2024 with a clear title: *Validity matters more than cheating*. Their point is useful for a village course as well as for a university. The main question is this: **does the result show what you say that it shows?**",
       "You know that question from the first lesson of this unit. If a tool can do the whole task, then the task no longer shows what the person can do. That’s true for the honest people in the group, too.",
       "So start with yourself, and not with them. What do I need to know about this person? And how sure do I have to be?"
      ]

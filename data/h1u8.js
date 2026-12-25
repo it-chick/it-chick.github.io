@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 8,
  "title": "Interest, Contracts and Protecting Yourself",
  "icon": "🔎",
- "blurb": "See the real price of a loan, understand your payslip, read a contract with calm eyes, and keep your money away from scams.",
+ "blurb": "See the real price of a loan, understand your payslip, read a contract carefully, and keep your money away from scams.",
  "goals": [
   "Work out interest on savings and on debt",
   "Compare loans by what they really cost, and find free help with debt",
@@ -849,7 +849,7 @@ ICA.addUnit({
     ],
     "proof": "Three rates with their periods, or a five-line table for 100 units."
    },
-   "read": [{"book":"osecon", "where":"Chapter 17, section 17.3 “How to Accumulate Personal Wealth”", "note":"See the worked example “Simple and Compound Interest”. The 7% a year earlier in the section is an assumption about US shares, not a promise."}, 
+   "read": [{"book":"osecon", "where":"Chapter 17, section 17.3 “How to Accumulate Personal Wealth”", "note":"See the worked example “Simple and Compound Interest”. The 7% a year earlier in the section is only an assumption about US shares."}, 
     {
      "book": "mymoney",
      "where": "Week 4 “Debt and borrowing”",
@@ -1110,7 +1110,7 @@ ICA.addUnit({
     {
      "h": "Free debt advice",
      "body": [
-      "A debt adviser looks at your list with you, checks which debts are right, and helps you write to lenders. Good advisers are calm and practical. They’ve seen every kind of debt letter.",
+      "A debt adviser looks at your list with you, checks which debts are right, and helps you write to lenders. Good advisers are patient and practical. They’ve seen every kind of debt letter.",
       {
        "table": [
         [
@@ -1644,7 +1644,7 @@ ICA.addUnit({
       },
       "Your phone was a gift from your sister, who used it for a year. Is it covered? Look at (d). It wasn’t “bought”, but the insurer may see it differently. Ask **before** you pay, and ask in writing.",
       {
-       "h": "Three honest habits"
+       "h": "Three good habits"
       },
       {
        "list": [
@@ -2640,7 +2640,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The year column is the honest one. Would you pay 84 units today for the language app? If yes, keep it with joy. If no, today is a good day to end it.",
+      "The year column shows the full price. Would you pay 84 units today for the language app? If yes, keep it with joy. If no, today is a good day to end it.",
       {
        "tip": "Look at three places: your bank or mobile money history, the subscription list in your phone’s app store, and your email (search for “renewal” or “receipt”)."
       }
@@ -2754,7 +2754,7 @@ ICA.addUnit({
        ]
       },
       "There are exceptions. In the EU, for example, you can’t usually return fresh food, things made just for you, or a hotel room for fixed dates. Since June 19, 2026, EU online shops must also offer a clear function on the website for withdrawing.",
-      "In an ordinary shop, there’s often **no** such right. If you may exchange a sweater there, it’s because the shop is kind, or because its own rules say so.",
+      "In an ordinary shop, there’s often **no** such right. If you may exchange a sweater there, it’s because the shop is generous, or because its own rules say so.",
       "**It’s broken, or it isn’t what they promised.** Then the seller usually has to help, in a shop too. Depending on the country, that means a repair, a new one or your money back. “No returns on sale items” rarely takes that right away."
      ]
     },
@@ -3125,7 +3125,7 @@ ICA.addUnit({
     "Recognize the shared path of five money scams",
     "Use four questions before any money leaves",
     "Know what to do in the first hour after a payment",
-    "Support someone who has been scammed, kindly"
+    "Support someone who has been scammed"
    ],
    "hook": {
     "q": "You put 200 units into an online investment. The app now shows 3,400. To withdraw it, you must first pay a “tax” of 400 to the platform. What’s most likely going on?",
@@ -3142,7 +3142,7 @@ ICA.addUnit({
      "h": "It’s somebody’s job to fool people",
      "body": [
       {
-       "lead": "The phone buzzes. “Hi Anna, are we still having lunch on Friday?” You aren’t Anna. You answer kindly, because you’re kind."
+       "lead": "The phone buzzes. “Hi Anna, are we still having lunch on Friday?” You aren’t Anna. You answer, because you’re friendly."
       },
       "That’s how some money scams begin: with your good manners. The person on the other side may do this all day, with a script, a team and a lot of patience. People of every age and education lose money to them. The scripts are tested on thousands of people, so they work on clever people too.",
       "Some of the people who write such messages are victims too. The UN has reported on [[scam-compounds|guarded sites]] where people are held and forced to run online fraud.",
@@ -3189,7 +3189,7 @@ ICA.addUnit({
       "They sound different, but the path underneath is very similar:",
       {
        "fig": "<svg viewBox=\"0 0 340 350\"><defs><marker id=\"h1u8l6a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-sage\" x=\"20\" y=\"8\" width=\"300\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\" font-weight=\"700\">A friendly start</text><text class=\"s\" x=\"170\" y=\"46\" text-anchor=\"middle\">a wrong number, a match, a job offer</text><path class=\"d-ink\" d=\"M170 57 V74\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#h1u8l6a)\"/><rect class=\"d-sage\" x=\"20\" y=\"76\" width=\"300\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"96\" text-anchor=\"middle\" font-weight=\"700\">Trust</text><text class=\"s\" x=\"170\" y=\"114\" text-anchor=\"middle\">weeks of chat, or a real-looking website</text><path class=\"d-ink\" d=\"M170 125 V142\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#h1u8l6a)\"/><rect class=\"d-gold\" x=\"20\" y=\"144\" width=\"300\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"164\" text-anchor=\"middle\" font-weight=\"700\">A small win</text><text class=\"s\" x=\"170\" y=\"182\" text-anchor=\"middle\">you receive 20 units, so it seems to work</text><path class=\"d-ink\" d=\"M170 193 V210\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#h1u8l6a)\"/><rect class=\"d-lup\" x=\"20\" y=\"212\" width=\"300\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"232\" text-anchor=\"middle\" font-weight=\"700\">Bigger payments</text><text class=\"s\" x=\"170\" y=\"250\" text-anchor=\"middle\">the balance on the screen grows and grows</text><path class=\"d-ink\" d=\"M170 261 V278\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#h1u8l6a)\"/><rect class=\"d-rose\" x=\"20\" y=\"280\" width=\"300\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"300\" text-anchor=\"middle\" font-weight=\"700\">A fee to get your money out</text><text class=\"s\" x=\"170\" y=\"318\" text-anchor=\"middle\">a “tax”, a “deposit”, an “unlock fee”</text><text x=\"170\" y=\"344\" text-anchor=\"middle\" font-weight=\"700\">You can step off at every stage.</text></svg>",
-       "alt": "Five steps from top to bottom. A friendly start: a wrong number, a match, a job offer. Trust: weeks of chat or a real-looking website. A small win: you receive 20 units, so it seems to work. Bigger payments: the balance on the screen grows. A fee to get your money out: a tax, a deposit, an unlock fee.",
+       "alt": "Five steps from top to bottom. A friendly start: a wrong number, a match, a job offer. Trust: weeks of chat or a real-looking website. A first success: you receive 20 units, so it seems to work. Bigger payments: the balance on the screen grows. A fee to get your money out: a tax, a deposit, an unlock fee.",
        "cap": "The small win is part of the plan. It costs the scammer 20 units, and it buys your trust."
       },
       "Fake “task” jobs show how fast a new version can spread. The US Federal Trade Commission received no reports of them in 2020, and about 20,000 in the first half of 2024 alone. Real employers pay you. You don’t pay them to work."
@@ -3265,7 +3265,7 @@ ICA.addUnit({
     {
      "h": "If you’ve already paid",
      "body": [
-      "It happens to many people. Be quick with the bank, and gentle with yourself.",
+      "It happens to many people. Be quick with the bank, and don’t blame yourself.",
       {
        "ol": [
         "**Stop paying.** Also the “last fee”.",
@@ -3607,7 +3607,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Ten calm minutes now can help you, or someone you love, on a difficult day.",
+    "intro": "Ten minutes now can help you, or someone you love, on a difficult day.",
     "tasks": [
      {
       "t": "Write your money rule",
@@ -3658,7 +3658,7 @@ ICA.addUnit({
    "title": "Hands-on: compare two loans, and find three traps in a contract",
    "minutes": 65,
    "goals": [
-    "Compare two loan offers by total cost, not by the slogan",
+    "Compare two loan offers by total cost",
     "Build a small comparison table in a sheet or on paper",
     "Find three traps in a practice contract",
     "Ask politely for a change before you sign"
@@ -4162,7 +4162,7 @@ ICA.addUnit({
      "after": 6,
      "type": "explain",
      "q": "Write a short message to the fitness studio. Ask for one change in line 3, 5 or 6 of the practice contract.",
-     "model": "Hello, I like your studio and I’d like to join. In line 5, you can raise the price at any time. Could you add that I may leave within a month if the price goes up? If that’s fine, please put it into the contract. Thank you!",
+     "model": "Hello, I like your studio and I’d like to join. In line 5, you can raise the price at any time. Could you add that I may leave within a month if the price goes up? If you agree, please put it into the contract. Thank you!",
      "points": [
       "Names the line",
       "Asks for one clear change",
@@ -4874,7 +4874,7 @@ ICA.addUnit({
    "id": "h1u8-q27",
    "lesson": "h1u8-l5",
    "level": 2,
-   "q": "You bought a sweater in an ordinary shop. It’s fine, but you no longer like it. What’s often true?",
+   "q": "You bought a sweater in an ordinary shop. Nothing is wrong with it, but you no longer like it. What’s often true?",
    "options": [
     {
      "t": "The shop must give your money back in any country",

@@ -5,11 +5,11 @@ ICA.addUnit({
  "n": 4,
  "title": "Time, Energy and Attention",
  "icon": "⏳",
- "blurb": "Fit learning into the life you have: easier starts, fewer interruptions, sleep and breaks, hard times, a kind way to come back, and a study week that can shrink.",
+ "blurb": "Fit learning into the life you have: easier starts, fewer interruptions, sleep and breaks, hard times, a way to come back, and a study week that can shrink.",
  "goals": [
-  "Make starting easier with a small first step and an if-then plan",
+  "Make starting easier with a short first step and an if-then plan",
   "Protect your attention, and find your place again after an interruption",
-  "Use sleep, breaks and gentle movement as part of learning",
+  "Use sleep, breaks and light movement as part of learning",
   "Adjust study to shift work, caring, illness, stress or the way your mind works",
   "Come back after a gap, and keep a study plan that can shrink",
   "Make a study plan from small slots, with some spare room"
@@ -314,7 +314,7 @@ ICA.addUnit({
    "id": "s1u4-cp12",
    "lesson": "s1u4-l7",
    "level": 3,
-   "q": "After a tiny week, someone feels well again. Their signals say: “If two calm weeks have gone well, then one size bigger.” What should they do on Monday?",
+   "q": "After a tiny week, someone feels well again. Their signals say: “If two normal weeks have gone well, then one size bigger.” What should they do on Monday?",
    "options": [
     {
      "t": "A double full week, to make up for the tiny one",
@@ -366,7 +366,7 @@ ICA.addUnit({
        "lead": "The course is open on the table. You’ve washed the sink, answered two messages and looked up how old a turtle can get. You *want* to learn this. So why is it so hard to begin?"
       },
       "Nearly everybody knows this moment. The word for it is **[[study-procrastination|procrastination]]**. You put off something you meant to do, although you expect that the delay will cost you.",
-      "Moving a task on purpose is something else. “My son is ill, so I’ll do it on Friday” is a decision, and often a wise one. You can tell the two apart by asking: did I *choose* this, or did it just happen again?",
+      "Deciding to move a task is something else. “My son is ill, so I’ll do it on Friday” is a decision, and often a wise one. You can tell the two apart by asking: did I *choose* this, or did it just happen again?",
       "This lesson uses its own method. Before you read on, choose one thing that you’ve been putting off, large or small. It will be your practice piece."
      ]
     },
@@ -374,7 +374,7 @@ ICA.addUnit({
      "h": "It’s often about a feeling",
      "body": [
       "In 2007, the psychologist Piers Steel brought together a large number of studies on putting things off. It went together with four things: the task is unpleasant, the reward is far away, you’re not sure that you can do it, and you tend to act on impulse. These are links. They don’t prove what causes what.",
-      "More recent work by Fuschia Sirois adds the feeling. When a task brings up boredom, doubt or worry, leaving it gives quick relief. The relief is real, so we do it again. Stress makes this more likely, because there’s less strength left for one more unpleasant thing. This model asks for a kinder view of people who put things off, and that includes you.",
+      "More recent work by Fuschia Sirois adds the feeling. When a task brings up boredom, doubt or worry, leaving it gives quick relief. The relief is real, so we do it again. Stress makes this more likely, because there’s less strength left for one more unpleasant thing. This model asks us not to blame people who put things off, and that includes you.",
       "So being strict with yourself may not help much. It adds one more bad feeling to the pile on the table. It’s more useful to ask: **what makes this task heavy?**"
      ]
     },
@@ -473,7 +473,7 @@ ICA.addUnit({
         "**Halve the step.** Reading a page becomes reading a heading.",
         "**Change the moment.** Perhaps the end of dinner is the busiest minute of your day.",
         "**Add company.** Tell someone, “I’m going to do ten minutes now,” or work in the same room as a friend.",
-        "**Ask whether you still want it.** You’re allowed to stop learning something. Letting go of one goal on purpose can make space for another."
+        "**Ask whether you still want it.** You’re allowed to stop learning something. Letting go of one goal can make space for another."
        ]
       },
       "Sometimes it’s bigger than one task. If nearly everything has felt too heavy for a long time, or if worry fills your days, please talk to someone you trust or to a health professional. You don’t have to solve that alone with a sentence on a piece of paper."
@@ -766,13 +766,13 @@ ICA.addUnit({
      "id": "s1u4-l2-x7",
      "after": 7,
      "type": "explain",
-     "q": "Your sister wants to get a boat license. She writes: “I’ve had the book for two months, and I haven’t opened it. What’s wrong with me?” Write a kind answer with one practical idea.",
+     "q": "Your sister wants to get a boat license. She writes: “I’ve had the book for two months, and I haven’t opened it. What’s wrong with me?” Write an answer with one practical idea.",
      "size": "3–5 sentences",
      "model": "Nothing’s wrong with you. Lots of people put off things that matter to them, often because one part feels heavy. Which part is it for you: the size of the book, or the test? Try something tiny: “If I’ve made my morning coffee, then I’ll open the book and look at one picture.” You can stop after that, and it still counts.",
      "points": [
       "Doesn’t blame her",
       "Asks about, or names, the heavy part",
-      "Gives a small first step",
+      "Gives an easy first step",
       "Ties the step to a clear moment"
      ]
     }
@@ -824,7 +824,7 @@ ICA.addUnit({
    "goals": [
     "Say what attention is, and what switching costs",
     "Explain why a very short interruption can still matter",
-    "Set up a calmer place to study, with what you have",
+    "Set up a place to study with fewer interruptions, with what you have",
     "Write a next-step note, so that you can stop and come back easily"
    ],
    "hook": {
@@ -842,7 +842,7 @@ ICA.addUnit({
      "h": "Before you read on",
      "body": [
       {
-       "lead": "Let’s use this lesson’s method on this lesson. Choose **one** thing that might interrupt you in the next few minutes, and make it a little quieter."
+       "lead": "Let’s use this lesson’s method on this lesson. Choose **one** thing that might interrupt you in the next few minutes, and make it less likely."
       },
       "You could turn your phone over, or put it across the room. If you’re reading on your phone, you could switch on its quiet mode. You could close two tabs. You could tell somebody at home, “I’m reading until the end of this page.”",
       "Only one thing, please. And if somebody needs you, a child or a patient or your mother, leave that line open. Those aren’t the interruptions we’re trying to silence."
@@ -868,7 +868,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Make a calmer place with what you have",
+     "h": "Make a better place with what you have",
      "body": [
       "You don’t need a silent room with a desk. Work through four layers, and change what you can.",
       {
@@ -915,7 +915,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Your turn: a calm quarter of an hour",
+     "h": "Your turn: a quarter of an hour without interruptions",
      "body": [
       "Plan one short study session, in the place where you’d really do it.",
       {
@@ -1226,7 +1226,7 @@ ICA.addUnit({
        "Each time, make a small mark on paper whenever you switch to something else.",
        "Compare the marks, and how the sessions felt."
       ],
-      "write": "Marks on the usual day… Marks on the calmer day… The change that helped most was…"
+      "write": "Marks on the usual day… Marks on the day with the change… The change that helped most was…"
      },
      {
       "t": "Leave three next-step notes",
@@ -1275,7 +1275,7 @@ ICA.addUnit({
     "Say what sleep does for new memories",
     "Fit study around the sleep that you can get",
     "Plan short breaks, and compare fixed and free ones",
-    "Choose a gentle way to move that suits your body and your place"
+    "Choose an easy way to move that suits your body and your place"
    ],
    "hook": {
     "q": "In a one-day study in the Netherlands, some students took breaks at fixed times. Others took a break whenever they liked. Which sentence fits what happened?",
@@ -1310,7 +1310,7 @@ ICA.addUnit({
     {
      "h": "With the sleep that you can get",
      "body": [
-      "Most advice about sleep is written for people with quiet nights. Here’s some for everybody else.",
+      "Most advice about sleep is written for people who can sleep through the night. Here’s some for everybody else.",
       {
        "table": [
         [
@@ -1396,7 +1396,7 @@ ICA.addUnit({
     {
      "h": "Move a little, in your own way",
      "body": [
-      "You don’t need a sport, a gym or special shoes for this. Here, movement means something gentle: a change of position, and a rest from the page.",
+      "You don’t need a sport, a gym or special shoes for this. Here, movement means something easy: a change of position, and a rest from the page.",
       {
        "list": [
         "**Standing or walking:** go to the door and back, or up one flight of stairs.",
@@ -1673,13 +1673,13 @@ ICA.addUnit({
      "id": "s1u4-l4-x7",
      "after": 5,
      "type": "explain",
-     "q": "A friend who works two jobs says, “I sleep five hours, and I use one of them to study. Is that smart?” Answer kindly, without telling them how to live.",
+     "q": "A friend who works two jobs says, “I sleep five hours, and I use one of them to study. Is that smart?” Answer without telling them how to live.",
      "size": "3–5 sentences",
      "model": "You’re working so hard for this. If you have a choice, I’d give that hour back to sleep, because sleep helps you to keep what you’ve learned. Could you use very small pieces when you’re awake anyway, such as five cards on the bus? On a really short night, repeating something you know is enough. And if there’s no room this month, the course will still be there next month.",
      "points": [
       "Respects how hard the friend works",
       "Says that sleep helps memory",
-      "Offers a small daytime piece",
+      "Offers a short daytime session",
       "Doesn’t blame or give orders"
      ]
     }
@@ -1700,14 +1700,14 @@ ICA.addUnit({
      {
       "t": "Or try a few minutes of nothing",
       "how": [
-       "Learn one small new thing.",
+       "Learn one new thing.",
        "Close the book and rest quietly for a few minutes, with no screen.",
        "Tomorrow, write down what you remember."
       ],
       "write": "What I learned… What I remembered the next day… The rest felt…"
      }
     ],
-    "proof": "A short comparison of two kinds of breaks, or a note on one quiet rest and what you remembered."
+    "proof": "A short comparison of two kinds of breaks, or a note on one rest and what you remembered."
    },
    "sources": [
     {
@@ -1775,7 +1775,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Change the plan, not the person",
+     "h": "Change the plan",
      "body": [
       "A bus that can lower its step is easier for a person with a wheelchair, a stroller, a suitcase or a sore knee. The passengers haven’t changed. The bus has.",
       "Study can work like that too. A **[[study-adjustment|study adjustment]]** is a change to how, when or where you learn, so that it fits you. Schools and employers may say *reasonable adjustment* or *accommodation*.",
@@ -1842,7 +1842,7 @@ ICA.addUnit({
        ]
       },
       "For the third line, there’s a useful word from occupational therapy: **[[life-pacing|pacing]]**. It means spreading activity and rest, so that one good morning doesn’t cost you the two days after it. The Everyday Life lesson *Time, energy and gentle routines that don’t burn you out* says more about it. With some illnesses, pushing through can make things worse, so ask the people who treat you to help you set the limit.",
-      "If you care for somebody, notice something else. You’re learning all day long: medicines, forms, how to lift, how to calm. It’s real learning, even if no course gives you points for it."
+      "If you care for somebody, notice something else. You’re learning all day long: medicines, forms, how to lift, how to calm someone. It’s real learning, even if no course gives you points for it."
      ]
     },
     {
@@ -1851,9 +1851,9 @@ ICA.addUnit({
       "Worries use the same small desk as learning. When the rent is late or someone is ill, there’s less room for a new idea. It isn’t a sign that you’ve lost your ability to learn.",
       {
        "list": [
-        "**Lower the load.** Review things that you know, and leave new, hard parts for a calmer week.",
+        "**Lower the load.** Review things that you know, and leave new, hard parts for an easier week.",
         "**Put the worry on paper.** Write one line about it, and one about when you’ll deal with it.",
-        "**Make the beginning always the same.** The same cup, the same chair, the same first small task.",
+        "**Make the beginning always the same.** The same cup, the same chair, the same first task.",
         "**Do the smallest helpful thing about the real problem first.** Sometimes a phone call to the landlord is the best study plan of the day."
        ]
       },
@@ -1880,7 +1880,7 @@ ICA.addUnit({
          "Listen while your eyes follow the text. Change the size of the letters or the color of the page. Ask for more time, or for the main points in a few lines. Speak, and let a device write."
         ],
         [
-         "**Clear and calm surroundings** (some autistic people ask for this)",
+         "**Clear surroundings without extra noise** (some autistic people ask for this)",
          "Ask people to say exactly what they mean. Ask to hear early about changes. Keep to the same times. Use a lamp instead of a bright ceiling light. Ask for a reminder before a deadline."
         ]
        ]
@@ -2275,7 +2275,7 @@ ICA.addUnit({
        "ol": [
         "**Recall.** Close everything. Write or say what you remember, for a few minutes.",
         "**Look.** Open your notes or the book. Mark what you had right, and circle the holes.",
-        "**Choose one small step.** Take the first hole that you need for the next thing. Leave the others for later.",
+        "**Choose one step.** Take the first hole that you need for the next thing. Leave the others for later.",
         "**Set the next slot.** Write a start, a place and one task. Make it smaller than your old plan."
        ]
       },
@@ -2329,7 +2329,7 @@ ICA.addUnit({
     {
      "h": "Go on, change it, or stop?",
      "body": [
-      "A gap is a good place to ask an honest question. Do I still want this? People change, and so do their lives.",
+      "A gap is a good place to ask yourself a question. Do I still want this? People change, and so do their lives.",
       {
        "table": [
         [
@@ -2350,7 +2350,7 @@ ICA.addUnit({
         ],
         [
          "“I feel lighter without it.”",
-         "Stop, on purpose. What you learned stays yours."
+         "Decide to stop. What you learned stays yours."
         ],
         [
          "“I want it, and I can’t now.”",
@@ -2358,7 +2358,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Stopping on purpose is a decision. It gives your time back to you.",
+      "Stopping can be a decision. It gives your time back to you.",
       "If there’s a teacher or a group, a short message opens the door again. You don’t have to explain the gap: “Hello, I’ve been away for a while, and I’d like to join again next week. What’s the one thing I should look at first?”"
      ]
     },
@@ -2370,7 +2370,7 @@ ICA.addUnit({
        "ol": [
         "Write down what you remember. No looking.",
         "Then look, if you can, and mark what was right.",
-        "Choose one small step.",
+        "Choose one step.",
         "Write the next slot: start, place, task."
        ]
       },
@@ -2424,7 +2424,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Remember first, look second, take one small step, and set the next slot. A gap is a part of learning, and you can plan the way back."
+       "key": "Remember first, look second, take one step, and set the next slot. A gap is a part of learning, and you can plan the way back."
       },
       {
        "h": "Key terms"
@@ -2445,7 +2445,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "**From earlier lessons.** Without looking, explain one of these in your own words: an if-then plan, a next-step note, or a short break.",
      "size": "1–3 sentences",
-     "model": "An if-then plan joins a moment that I’ll notice with one small action, for example: “If I’ve locked the shop, then I’ll read one page.” (A short break is a pause of about ten minutes or less. A next-step note says where you stopped and what comes next.)",
+     "model": "An if-then plan joins a moment that I’ll notice with one action, for example: “If I’ve locked the shop, then I’ll read one page.” (A short break is a pause of about ten minutes or less. A next-step note says where you stopped and what comes next.)",
      "points": [
       "You wrote it from memory, before you looked",
       "It says what the idea means, in your own words",
@@ -2642,10 +2642,10 @@ ICA.addUnit({
       "t": "Go back to something for ten minutes",
       "how": [
        "Choose something that you left months or years ago.",
-       "Do the four steps: recall, look, one small step, next slot.",
+       "Do the four steps: recall, look, one step, next slot.",
        "Before you look, guess how much is left: nothing, a little or a lot. Then compare."
       ],
-      "write": "I went back to… My guess… What was really there… My next small step…"
+      "write": "I went back to… My guess… What was really there… My next step…"
      },
      {
       "t": "Or write a letter to the you who comes back",
@@ -2706,7 +2706,7 @@ ICA.addUnit({
       {
        "list": [
         "*Hands-on: map your week* shows where your time and energy really go. The short version is {{life-week-map}}.",
-        "*Time, energy and gentle routines* gives one small routine three sizes. Here, you do that with a whole week of **learning**."
+        "*Time, energy and gentle routines* gives one routine three sizes. Here, you do that with a whole week of **learning**."
        ]
       },
       "If your map shows no open time at all, you’re probably reading it correctly. Open time isn’t divided equally among people. Begin with the tiny week below, or decide that this isn’t the month for it."
@@ -2749,10 +2749,10 @@ ICA.addUnit({
        "ol": [
         "**Time it once.** Choose a normal task, such as reading three pages with notes. Write down the start and the end. Next time, plan with *that* number and not with the number that you hope for.",
         "**Keep one spare slot.** Leave one slot in the week without a task. When Monday goes wrong, Monday’s task moves there.",
-        "**Plan less than you have.** If you find four open hours, plan about two. This is a handy rule, not a research finding. Change it after two weeks if it doesn’t fit."
+        "**Plan less than you have.** If you find four open hours, plan about two. This is a handy rule. It doesn’t come from research. Change it after two weeks if it doesn’t fit."
        ]
       },
-      "Does planning time help at all? A review of many studies, published in 2021, found a moderate link. People who manage their time more also tend to do somewhat better at work and in their studies. The link with *well-being* was even stronger. A link doesn’t prove a cause, but it’s a good reminder: a plan is also there to make your week feel calmer. If it makes you feel worse, make it smaller."
+      "Does planning time help at all? A review of many studies, published in 2021, found a moderate link. People who manage their time more also tend to do somewhat better at work and in their studies. The link with *well-being* was even stronger. A link doesn’t prove a cause, but it’s a good reminder: a plan should also make your week feel easier. If it makes you feel worse, make it smaller."
      ]
     },
     {
@@ -2787,7 +2787,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "All three are real weeks in your plan. The tiny one isn’t a failed full week. You wrote it yourself, on a calm day, for somebody who’d need it: you.",
+      "All three are real weeks in your plan. The tiny one isn’t a failed full week. You wrote it yourself, on a better day, for somebody who’d need it: you.",
       {
        "h": "How to cut"
       },
@@ -2824,7 +2824,7 @@ ICA.addUnit({
          "One size smaller"
         ],
         [
-         "Two calm weeks have gone well",
+         "Two normal weeks have gone well",
          "One size bigger, if I want"
         ]
        ]
@@ -2834,7 +2834,7 @@ ICA.addUnit({
       {
        "ol": [
         "**My next-step note** goes… (in the book, on the calendar, in one note on my phone)",
-        "**After a gap** I’ll… (recall for a few minutes, look, choose one small step, set the next slot)"
+        "**After a gap** I’ll… (recall for a few minutes, look, choose one step, set the next slot)"
        ]
       }
      ]
@@ -2924,14 +2924,14 @@ ICA.addUnit({
       {
        "list": [
         "Could you do the tiny week with a headache?",
-        "Is the medium week clearly smaller than the full one, and not just “the same, but faster”?",
+        "Is the medium week clearly smaller than the full one, or is it only “the same, but faster”?",
         "Does something come back from memory in the full and the medium week?",
         "Would you notice each signal without thinking about it?",
         "Is there still time for sleep, rest and the people in your life?",
         "Now think of last week, as it really was. Which size would have fitted?"
        ]
       },
-      "If the honest answer to the last question is “tiny”, begin with tiny. You can grow from there."
+      "If the answer to the last question is “tiny”, begin with tiny. You can grow from there."
      ]
     },
     {
@@ -2968,7 +2968,7 @@ ICA.addUnit({
        "list": [
         "**In a small shop:** summer hours, winter hours and holiday hours.",
         "**On a boat:** a full sail for a light wind, and a small one for a storm.",
-        "**Later in this track:** Unit 7 plans a whole month, and Unit 8 is a small project. This sheet is useful for both."
+        "**Later in this track:** Unit 7 plans a whole month, and Unit 8 is a project. This sheet is useful for both."
        ]
       },
       {
@@ -3189,7 +3189,7 @@ ICA.addUnit({
      "id": "s1u4-l7-x7",
      "after": 7,
      "type": "explain",
-     "q": "Someone shows you a plan: “Full: one hour every day. Medium: 45 minutes every day. Tiny: 30 minutes every day.” Suggest a kinder version, and say why.",
+     "q": "Someone shows you a plan: “Full: one hour every day. Medium: 45 minutes every day. Tiny: 30 minutes every day.” Suggest a better version, and say why.",
      "size": "3–5 sentences",
      "model": "Your three sizes are all quite big, so a hard week could break them all. I’d make full three slots a week with one spare. Medium could be one slot and one short review. Tiny could be two minutes, twice, something that you can do in bed. Then there’s a version for each kind of week, and you’ll never have to begin from nothing.",
      "points": [
@@ -4610,7 +4610,7 @@ ICA.addUnit({
   {
    "id": "study-return-session",
    "term": "Return session",
-   "def": "The first short session after a gap: recall, look, choose one small step, set the next slot."
+   "def": "The first short session after a gap: recall, look, choose one step, set the next slot."
   },
   {
    "id": "study-three-size-week",

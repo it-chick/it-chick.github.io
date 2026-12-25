@@ -91,7 +91,7 @@ ICA.addUnit({
           "The answers are at the start of the next part."
         ]
       },
-      {h:"Romaji: a bridge, not a destination",
+      {h:"Romaji: a bridge to kana",
         body:[
           "**Answer to Your turn 1.** チェスカ: KA, a name from another language. さん: H, a polite title. は: H, a grammar word. [毎日]{まいにち}: K, a word with meaning (“every day”). パン: KA, a loanword (from Portuguese). を: H, a grammar word. [食]{た}: K, the meaning “eat”. べます: H, the polite ending.",
           "**[[romaji|Romaji]]** (ローマ[字]{じ}, *rōmaji*) means Japanese written in the Latin alphabet. You see it on station signs, maps, passports and product labels for visitors. You also use it every day for **typing**: on most keyboards you type *ka* and the computer shows か.",
@@ -270,7 +270,7 @@ ICA.addUnit({
   },
   /* ===================== Five vowels and the kana table ===================== */
   {id:"e3u1-l6", title:"Five vowels and the kana table", minutes:50,
-    hook:{q:"How many different vowel sounds does standard Japanese have?", options:["Three","Five","About twelve","More than twenty"], answer:1, reveal:"**Five: a, i, u, e, o.** English has many more, including the gliding vowels in “day” and “no”. Japanese keeps to five short, steady vowels, and almost every kana ends in one of them. That makes the whole kana system a neat grid: learn the five vowels and the order of the rows, and every new kana has a place to go."},
+    hook:{q:"How many different vowel sounds does standard Japanese have?", options:["Three","Five","About twelve","More than twenty"], answer:1, reveal:"**Five: a, i, u, e, o.** English has many more, including the gliding vowels in “day” and “no”. Japanese keeps to five short vowels that don’t change, and almost every kana ends in one of them. That makes the whole kana system a neat grid: learn the five vowels and the order of the rows, and every new kana has a place to go."},
     goals:[
       "Pronounce the five Japanese vowels and read and write あ い う え お",
       "Write the five vowel kana in the right stroke order, with the right stroke endings",
@@ -281,7 +281,7 @@ ICA.addUnit({
       {h:"Five vowels",
         body:[
           {lead:"Every kana except two ends in one of five vowels. So the vowels come first."},
-          "Japanese has only **five vowels**, always listed in this order: あ い う え お (*a i u e o*). Each one is short and steady. It doesn’t glide into another vowel the way the vowels in English “no” or “day” do."
+          "Japanese has only **five vowels**, always listed in this order: あ い う え お (*a i u e o*). Each one is short and doesn’t change. It doesn’t glide into another vowel the way the vowels in English “no” or “day” do."
         ]
       },
       {h:"The five vowels, one by one",
@@ -386,7 +386,7 @@ ICA.addUnit({
       },
       {h:"Forgetting is part of learning",
         body:[
-          {tip:"Forgetting a kana you learned last week is completely normal. It doesn’t mean you are bad at this. It means it is time to review it. Spaced review is built around forgetting and relearning."},
+          {tip:"Forgetting a kana you learned last week is completely normal. It just means it is time to review it. Spaced review is built around forgetting and relearning."},
           {lab:"kl-hiragana", t:"Practice: the hiragana deck, 10 new kana a day"}
         ]
       },
@@ -557,7 +557,7 @@ ICA.addUnit({
       },
       {h:"Look-alikes in these rows",
         body:[
-          "Some kana look similar at first. Each pair below has one feature that tells them apart. Look for it on purpose for a week, and the confusion usually disappears.",
+          "Some kana look similar at first. Each pair below has one feature that tells them apart. Spend a week looking for it, and the confusion usually disappears.",
           {
             table:[
               ["Pair","How to tell them apart"],
@@ -723,7 +723,7 @@ ICA.addUnit({
         body:[
           {lead:"Five more rows and ん complete the 46 basic hiragana. Keep the same habit: one or two rows a day, saying each kana aloud as you write it."},
           {table:[["Row","Kana","Romaji"],["は[行]{ぎょう} (h)","は ひ ふ へ ほ","ha hi fu he ho"],["ま[行]{ぎょう} (m)","ま み む め も","ma mi mu me mo"]]},
-          "**ふ** (*fu*) is the one surprise. Blow gently through lips that almost touch, like blowing out a candle. Your top teeth don’t touch your lower lip, as they do for English “f”. **ひ** (*hi*) is a little breathier than English “he”.",
+          "**ふ** (*fu*) is the one surprise. Blow softly through lips that almost touch, like blowing out a candle. Your top teeth don’t touch your lower lip, as they do for English “f”. **ひ** (*hi*) is a little breathier than English “he”.",
           "め (*me*) looks like ぬ (*nu*) from the last lesson, but it has no loop at the end.",
           "Words to read: はな (*hana*, flower), ひと (*hito*, person), ふね (*fune*, ship), へや (*heya*, room), ほし (*hoshi*, star), みみ (*mimi*, ear), むし (*mushi*, insect), め (*me*, eye) and もも (*momo*, peach)."
         ]
@@ -789,7 +789,7 @@ ICA.addUnit({
       {h:"Look-alikes: what to look for",
         body:[
           "**Answer to Your turn 3.** 1 *neko wa* (particle), 2 *eki e* (particle), 3 *hon o* (を is always said *o*; this course writes it *hon wo*), 4 *hana* (part of a word, so *ha*), 5 *heya* (part of a word, so *he*).",
-          "Some hiragana look similar at first. Each pair below has one feature that tells them apart. Look for it on purpose for a week, and the confusion usually disappears.",
+          "Some hiragana look similar at first. Each pair below has one feature that tells them apart. Spend a week looking for it, and the confusion usually disappears.",
           {
             table:[
               ["Pair","How to tell them apart"],
@@ -897,7 +897,7 @@ ICA.addUnit({
         {t:"Find hiragana in the wild", write:"Where I looked… Five things I could read… Two meanings I found…",
           how:[
             "Look at anything with Japanese on it: a food package, a picture of a street sign, a children’s picture book, a website for Japanese learners.",
-            "Copy five hiragana words or parts you can read, with their romaji. If a word has kana with small marks (゛ or ゜), skip it for now. Don’t worry about kanji around them yet.",
+            "Copy five hiragana words or parts you can read, with their romaji. If a word has kana with small marks (゛ or ゜), skip it for now. You can skip the kanji around them for now.",
             "Look up the meaning of two of them in a free dictionary such as Jisho.org."
           ]
         },
@@ -1395,7 +1395,7 @@ ICA.addUnit({
         body:[
           "Everything you learned for hiragana works the same way: ゛ and ゜ (ガ, ザ, バ, パ), small ャ ュ ョ (キャ, シュ, チョ), and small ッ. ヲ exists but is rarely used, because the particle is written in hiragana, を.",
           "A few katakana look like their hiragana partners, which gives you a head start: カ/か, キ/き, セ/せ, ヤ/や, モ/も, リ/り, and ヘ/へ, which are almost identical. Most others are new, straight-lined shapes made from parts of kanji.",
-          {tip:"Learn katakana by reading words, not by staring at a chart. Menus, product labels and signs are full of katakana, and most of the words will be ones you already know in another language."},
+          {tip:"Learn katakana by reading words. Menus, product labels and signs are full of katakana, and most of the words will be ones you already know in another language."},
           "Words to read: テスト (*tesuto*, test), ホテル (*hoteru*, hotel), メモ (*memo*, note), ペン (*pen*, pen), ゲーム (*gēmu*, game) and シャツ (*shatsu*, shirt)."
         ]
       },
@@ -1682,7 +1682,7 @@ ICA.addUnit({
       },
       {h:"Model names in katakana",
         body:[
-          "**Model answers for Your turn 3.** Foreign names have no official katakana. Each spelling below is one choice, not a standard; the person decides. Pick one for your name and keep it.",
+          "**Model answers for Your turn 3.** Foreign names have no official katakana. Each spelling below is one choice. The person decides. Pick one for your name and keep it.",
           {
             table:[
               ["Name","One possible spelling","Beats","Other choices"],
@@ -1922,7 +1922,7 @@ ICA.addUnit({
           {v:"びょいん", why:"The *o* is long, びょ・う, so you need to add the う."}
         ]
       },
-      {id:"e3u1-l5-x10", after:7, type:"type", q:"おと (*oto*) means “sound”. Add one beat to make *otto* (husband), and type the word in hiragana.", answer:"おっと", hint:"The extra beat is a pause, not a vowel.", hint2:"Double the *t*: type *otto*.", why:"おっと (*otto*, husband) has three beats, お・っ・と. The small っ is the pause you added.", book:"On paper: write *otto* (husband) in hiragana. Answer: おっと.",
+      {id:"e3u1-l5-x10", after:7, type:"type", q:"おと (*oto*) means “sound”. Add one beat to make *otto* (husband), and type the word in hiragana.", answer:"おっと", hint:"The extra beat is a pause.", hint2:"Double the *t*: type *otto*.", why:"おっと (*otto*, husband) has three beats, お・っ・と. The small っ is the pause you added.", book:"On paper: write *otto* (husband) in hiragana. Answer: おっと.",
         wrongs:[
           {v:"おおと", why:"You added a long vowel. *Otto* has a pause before と, and you write that with a small っ."},
           {v:"おつと", why:"You typed a full-size つ, which is read *tsu*. The pause is a small っ: おっと."}
@@ -2074,7 +2074,7 @@ ICA.addUnit({
       {h:"Your routine from here",
         body:[
           "You now know how Japanese is written and how it sounds. You know the three scripts and the 46 basic kana in each of the two kana scripts. You know the marks and small kana that extend them. You know long vowels, morae and pitch. That is the core of the Japanese sound system.",
-          "What turns this knowledge into reading speed is **a little daily review**. Keep both Kanji Lab decks going: reviews first, then new cards. When a kana takes you more than a moment, that’s fine; it means the review is working on exactly the right card.",
+          "What turns this knowledge into reading speed is **a little daily review**. Keep both Kanji Lab decks going: reviews first, then new cards. When a kana takes you more than a moment, the review is working on exactly the right card.",
           "From Unit 2, the examples use kana and kanji with furigana, without romaji. If a word slows you down, read it beat by beat, the way you learned here.",
           {lab:"kl-katakana", t:"Practice: the katakana deck"},
           {lab:"kl-hiragana", t:"Practice: the hiragana deck"}
@@ -2183,7 +2183,7 @@ ICA.addUnit({
           how:[
             "Write when you will do your Kanji Lab reviews each day (both kana decks).",
             "Choose a small reward for 14 days in a row.",
-            "If you miss a day, just do your reviews the next day. Streaks are a tool, not a test."
+            "If you miss a day, just do your reviews the next day. Streaks are just a tool to help you."
           ]
         }
       ]

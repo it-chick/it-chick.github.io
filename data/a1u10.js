@@ -49,7 +49,7 @@ ICA.addUnit({
     ]},
     {h:"Three signs of manipulation", body:[
       "The *Stanford Encyclopedia of Philosophy* describes three main ideas about what makes influence manipulative. Philosophers still argue about the exact line, but the three ideas give you a practical checklist:",
-      {table:[["Sign","What it looks like","Example"],["Trickery","False or misleading claims, or facts left out on purpose","“Everyone on the team has already agreed.” (They haven’t.)"],["Pressure","Pushing harder than the situation needs: guilt, rushing, nagging, embarrassing","“If you cared about the team, you’d sign now.”"],["Skipping judgment","Using a weakness or a feeling that has nothing to do with the question","Pushing someone to decide when they are tired, scared or grieving"]]},
+      {table:[["Sign","What it looks like","Example"],["Trickery","False or misleading claims, or facts that the speaker hides","“Everyone on the team has already agreed.” (They haven’t.)"],["Pressure","Pushing harder than the situation needs: guilt, rushing, nagging, embarrassing","“If you cared about the team, you’d sign now.”"],["Skipping judgment","Using a weakness or a feeling that has nothing to do with the question","Pushing someone to decide when they are tired, scared or grieving"]]},
       "Emotion alone is not manipulation. The same encyclopedia notes that a graphic warning about the dangers of smoking is “not obviously manipulative”, even when it adds no new facts. The feeling fits the truth. An appeal becomes manipulative when the feeling is false, out of proportion, or used to stop people thinking."
     ]},
     {h:"Example: Leila’s two pitches", body:[
@@ -57,7 +57,7 @@ ICA.addUnit({
       {ex:"“OK, everyone else in the company has already switched. If we don’t sign up today, we lose the discount forever. Honestly, only someone who enjoys wasting time would say no to this.”", label:"Before"},
       "Three problems: “everyone else” is not true (only two teams have switched); the discount ends in a month, not today; and the last line shames anyone who has a question.",
       {ex:"“I’d like us to try the new calendar app for one month. Two other teams use it, and they say booking rooms takes about half the time. The discount lasts until the end of the month, so there’s time to try it first. If it doesn’t work for us, we go back. What questions do you have?”", label:"After"},
-      "The second version asks for something clear, gives a true reason, states the deadline honestly and invites questions. It may persuade fewer people today. It will not make anyone feel tricked tomorrow."
+      "The second version asks for something clear, gives a true reason, states the real deadline and invites questions. It may persuade fewer people today. It will not make anyone feel tricked tomorrow."
     ]},
     {h:"Your turn 1: label the lines", body:[
       {h:"Your turn 1"},
@@ -67,7 +67,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.**",
-      {ol:["**H:** a true, relevant reason he can check.","**T:** a false deadline.","**P:** it makes him feel he owes the caller something he never agreed to.","**S:** it uses his grief, which has nothing to do with the quality of the panels.","**H:** it gives him time and invites a comparison.","**T:** a fact left out on purpose. A 20-year lease is a big “catch”."]},
+      {ol:["**H:** a true, relevant reason he can check.","**T:** a false deadline.","**P:** it makes him feel he owes the caller something he never agreed to.","**S:** it uses his grief, which has nothing to do with the quality of the panels.","**H:** it gives him time and invites a comparison.","**T:** a fact that the speaker hides. A 20-year lease is a big “catch”."]},
       "Lines 1 and 5 show that a seller can persuade without crossing the line. The others work, when they work, by stopping Mr. Okafor from thinking clearly."
     ]},
     {h:"Four questions before you persuade", body:[
@@ -90,7 +90,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"1. “About half the street has signed the petition for a safer crossing. Would you like to read it? No pressure if it’s not for you.”\n2. “We need three people to stay until seven on Friday to finish the order. I know Fridays are hard. Who could do it? I’ll make sure you can leave early next week.”\n3. “I’m selling this cream for $18. Here’s what’s in it. If you’d like to try it, I can bring a sample first.”", label:"Models for Your turn 2"},
-      "Each model keeps the request, uses true facts and leaves room to say no. Model 2 also offers something fair in return, which is honest exchange, not pressure."
+      "Each model keeps the request, uses true facts and leaves room to say no. Model 2 also offers something fair in return, which is an honest exchange."
     ]},
     {h:"Your turn 3: an honest pitch", body:[
       {h:"Your turn 3"},
@@ -173,7 +173,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · Ethos, pathos and logos ===================== */
   {id:"a1u10-l2", title:"Ethos, pathos and logos", minutes:65,
    hook:{q:"Aristotle wrote about persuasion more than 2,300 years ago. Where did he say a speaker’s trustworthiness should come from, as part of the skill of speaking?", options:["Their reputation before they speak","Their title and their degrees","What they say in the speech itself","The quality of their clothes"], answer:2,
-     reveal:"**From the speech itself.** According to the *Stanford Encyclopedia of Philosophy*, Aristotle thought a good reputation before the speech was not part of the speaker’s skill. The skill was to show good sense, good character and goodwill through what you say. Reputation still matters, of course. But his idea is useful for anyone without a title: you can build trust with your words. This lesson shows how, and how to use feelings and reasons honestly."},
+     reveal:"**From the speech itself.** According to the *Stanford Encyclopedia of Philosophy*, Aristotle thought a good reputation before the speech was not part of the speaker’s skill. The skill was to show good sense, good character and goodwill through what you say. Reputation still matters, of course. But his idea is useful for anyone without a title: you can build trust with your words. This lesson shows how, and how to use feelings and reasons without tricking anyone."},
    goals:[
      "Name Aristotle’s three appeals and say what each one is based on",
      "Build credibility in what you say: knowledge, honesty and goodwill",
@@ -192,7 +192,7 @@ ICA.addUnit({
       "According to the *Stanford Encyclopedia of Philosophy*, Aristotle named three things a speaker must show: **practical wisdom** (good sense), **virtue** (good character) and **goodwill** toward the listeners. If one is missing, listeners can doubt the advice.",
       "Modern researchers still use similar parts. *Communication in Practice* combines character and goodwill into one dimension, trustworthiness, while the researchers James McCroskey and Jason Teven argued in 1999 that goodwill should stay a separate part. The three questions are useful either way:",
       {table:[["Part of [[credibility]]","The listener wonders","Show it in words"],["Competence","“Do you know what you’re talking about?”","Relevant experience; named sources"],["Character","“Are you honest with me?”","Admit limits; mention the other side; say whether you gain anything"],["Goodwill","“Do you care about us?”","Show you know their interests"]]},
-      {key:"Credibility is not something you have. It is something listeners give you, moment by moment."}
+      {key:"Credibility is something listeners give you, moment by moment."}
     ]},
     {h:"Building ethos with words", body:[
       "Kwame drives a city bus. He wants the city council to put a shelter at one bus stop. Here are two ways he could start.",
@@ -243,7 +243,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**Answers to Your turn 2.**",
       {ol:["**E:** relevant experience (competence).","**P:** a short story that shows the feeling.","**L:** survey evidence.","**L:** a cost comparison.","**E:** goodwill: she shows she understands the listeners’ worry."]},
-      "Sentence 5 is a little different from sentence 1. It builds ethos through goodwill, not knowledge. Some sentences do two jobs at once; that is normal."
+      "Sentence 5 is a little different from sentence 1. It builds ethos through goodwill, not knowledge. Some sentences do two jobs at once."
     ]},
     {h:"Your turn 3: all three appeals", body:[
       {h:"Your turn 3"},
@@ -399,7 +399,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“We all want Main Street to be busy on Sundays. I do too: I shop here every weekend. Many of you are worried: if customers can’t drive to your door, will they still come? And how do deliveries get in? Those are fair questions. A town near us tried this, and their café owners reported more Sunday customers, not fewer. I can’t promise that will happen here. So I’m not asking you to agree with the whole plan tonight. I’m asking for one month, in May, with deliveries before eight. Then we look at the numbers together and vote again.”", label:"Model answer (about 45 seconds)"},
-      "The model starts from shared ground, states the worry in the store owners’ own terms, admits the evidence comes from somewhere else, and asks for one month, not a permanent change. The same approach would work for a speaker on the other side, talking to supporters of the plan."
+      "The model starts from shared ground, states the worry in the store owners’ own terms, admits the evidence comes from somewhere else, and asks for only one month. The same approach would work for a speaker on the other side, talking to supporters of the plan."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Trying to move people from −3 to +3 in one talk","Ask for the next step"],["Guessing positions from age, job or background","Ask, and listen for reasons"],["Arguing with supporters who already agree","Give them an action"],["Starting with “You’re wrong”","Start with common ground and their concern"],["An extreme or vague proposition","Specific, limited and positive"]]}
@@ -757,7 +757,7 @@ ICA.addUnit({
   /* ===================== LESSON 6 · Stories, examples and numbers ===================== */
   {id:"a1u10-l6", title:"Stories, examples and numbers", minutes:65,
    hook:{q:"In a 2007 experiment, people were given $5 and a charity letter. One letter told the story of Rokia, a 7-year-old girl in Mali. One gave statistics about food shortages in Africa. One gave both. Which letter led to the highest average donation?", options:["The statistics alone","Rokia’s story alone","Rokia’s story plus the statistics","All three were about the same"], answer:1,
-     reveal:"**Rokia’s story alone.** Deborah Small, George Loewenstein and Paul Slovic found that people gave an average of $2.38 after reading about Rokia, $1.14 after the statistics, and $1.43 when the story came with the statistics. One person moved people more than millions, and adding the numbers did not help. But numbers have their own strengths. This lesson shows how to use stories and numbers together, honestly."},
+     reveal:"**Rokia’s story alone.** Deborah Small, George Loewenstein and Paul Slovic found that people gave an average of $2.38 after reading about Rokia, $1.14 after the statistics, and $1.43 when the story came with the statistics. One person moved people more than millions, and adding the numbers did not help. But numbers have their own strengths. This lesson shows how to use stories and numbers together without misleading anyone."},
    goals:[
      "Tell narrative evidence and statistical evidence apart, and say what each does best",
      "Explain the identifiable victim effect and what it means for persuading",
@@ -802,7 +802,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Choose story 1. It is local, true, typical of the people the stop would serve (clinic patients who don’t drive), and he has permission.\nStory 2: far away, a different cause (a strike, not a missing stop), and much more dramatic than the real local problem. It would make the risk look bigger than it is.\nStory 3: true, but weak. It is about a dentist, not the clinic, and missing a bus is a different problem from having no stop.", label:"Model answer to Your turn 1"},
-      "The best story is not the most dramatic one. It is the one that is true, typical and about this problem."
+      "The best story is true, typical and about this problem, even if another story is more dramatic."
     ]},
     {h:"Honest stories", body:[
       "Stories move people, so they need extra care:",
@@ -952,11 +952,11 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.**",
       {ol:["**Contrast:** “doesn’t take time away … gives time back.”","**Rhetorical question:** nobody is expected to answer aloud.","**List of three:** three things, in the same shape.","**Anaphora:** “We tried it…” repeated at the start. (It is also a list of three.)","**Metaphor:** the leaky bucket.","**Contrast,** in its shortest form."]},
-      "Line 4 shows that devices often combine. That’s fine, as long as the line stays easy to say."
+      "Line 4 shows that devices often combine. Just keep the line easy to say."
     ]},
     {h:"Devices don’t make it true", body:[
       "A device makes a point sound complete and confident. That is useful for a true point, and dangerous for a false one. Slogans use the same patterns to make weak claims feel obvious.",
-      {list:["**Use devices on points you can support.** The device is the packaging, not the evidence.","**Don’t turn a contrast into a false choice.** “Either we build the new road, or this town dies” leaves out every other option. Unit 11 covers this and other common faults in arguments.","**Use them sparingly.** One or two in a short talk, at the key moments: the opening, the main point, the closing. A talk full of devices sounds like a performance, not a conversation."]},
+      {list:["**Use devices on points you can support.** The device is the packaging, not the evidence.","**Don’t turn a contrast into a false choice.** “Either we build the new road, or this town dies” leaves out every other option. Unit 11 covers this and other common faults in arguments.","**Use them sparingly.** One or two in a short talk, at the key moments: the opening, the main point, the closing. A talk full of devices sounds like a performance."]},
       {key:"A device makes a true point easier to remember. It doesn’t make a weak point true."},
       "As a listener, notice when a line sounds powerful. Then ask what it actually claims, and whether you have evidence for it (lesson 11)."
     ]},
@@ -982,7 +982,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“So, let me sum up. Twenty trees. | Shade in summer, | a cooler street on hot days, | and something green outside every window. Yes, there’ll be leaves in the fall, and the city sweeps twice. And yes, we’ll need to water them for two summers, with bags the city gives us. This isn’t a favor we’re asking from the city. It’s a gift the city is offering us. Eighteen households have signed. We need twelve more by June first. If you haven’t signed yet, the form is on my clipboard, and it takes one minute.”", label:"Model answer (about 45 seconds)"},
-      "The model uses a list of three with pauses, a contrast (“not a favor … a gift”), and repeated “Yes, …” to answer two worries honestly. Every point comes from the card."
+      "The model uses a list of three with pauses, a contrast (“not a favor … a gift”), and repeated “Yes, …” to answer two worries. Every point comes from the card."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Devices in every sentence","One or two, at key moments"],["Three items with different shapes","The same grammar for each item"],["Rushing the device","Pause before the last item; stress the contrast"],["A contrast that hides other options","Contrast true opposites, not a false choice"],["A strong line with no evidence behind it","Use devices on points you can support"]]}
@@ -1385,7 +1385,7 @@ ICA.addUnit({
     ]},
     {h:"Using the principles honestly", body:[
       "As a speaker, you can use every principle without crossing the line from lesson 1, as long as the cue is true and relevant:",
-      {list:["**Social proof:** “Two other teams use this board, and both say it saved time.” (True, and similar people.)","**Authority:** “The city’s engineer checked the plan.” (A real expert in the right field.)","**Reciprocity:** help first, without asking for anything back. Don’t give in order to create a debt.","**Consistency:** remind people of a value they really hold, then show honestly how your idea fits it.","**Scarcity:** say the real deadline or the real number of places. Never invent one."]}
+      {list:["**Social proof:** “Two other teams use this board, and both say it saved time.” (True, and similar people.)","**Authority:** “The city’s engineer checked the plan.” (A real expert in the right field.)","**Reciprocity:** help first, without asking for anything back. Don’t give in order to create a debt.","**Consistency:** remind people of a value they really hold, then show how your idea fits it.","**Scarcity:** say the real deadline or the real number of places. Never invent one."]}
     ]},
     {h:"Your turn 2: questions to ask", body:[
       {h:"Your turn 2"},
@@ -1400,12 +1400,12 @@ ICA.addUnit({
     {h:"Your turn 3: talk a friend through it", body:[
       {h:"Your turn 3"},
       "A friend sends you a sales video and asks what you think. Read the card, then record a short, kind voice message.",
-      {lab:"speak", task:"a1u10-l10-s1", t:"Your turn 3: a voice message to a friend", prompt:"In about 60 seconds, record a voice message to a friend who is about to pay for an online course. Name two principles of influence the sales video uses, say what your friend should check for each one, suggest one practical step before paying, and stay kind: don’t make your friend feel foolish.", seconds:60, textLabel:"Your card", text:"**Your friend’s message:** “Look at this course! I’m going to sign up tonight. What do you think?”\n\n**What the sales video says (an imaginary course):**\n\n- “Join 10,000 happy students!”\n\n- “I’m a millionaire, and I’ll teach you my exact system.”\n\n- “The price goes from $49 to $499 at midnight.”\n\n- “Watch my free 3-hour training first, as my gift to you.”\n\n**What the video doesn’t say:** what the course contains week by week, who the students are, or how to get a refund.\n\n**Your task (about 60 seconds):** a kind voice message to your friend.", rubric:["I named two principles the video uses","For each one, I said what my friend should check","I suggested one practical step before paying","I stayed kind and didn’t make my friend feel foolish","It took about 60 seconds"], model:"Hi! Thanks for sending this. It looks exciting, and I can see why you like it."},
+      {lab:"speak", task:"a1u10-l10-s1", t:"Your turn 3: a voice message to a friend", prompt:"In about 60 seconds, record a voice message to a friend who is about to pay for an online course. Name two principles of influence the sales video uses, say what your friend should check for each one, suggest one practical step before paying, and don’t make your friend feel foolish.", seconds:60, textLabel:"Your card", text:"**Your friend’s message:** “Look at this course! I’m going to sign up tonight. What do you think?”\n\n**What the sales video says (an imaginary course):**\n\n- “Join 10,000 happy students!”\n\n- “I’m a millionaire, and I’ll teach you my exact system.”\n\n- “The price goes from $49 to $499 at midnight.”\n\n- “Watch my free 3-hour training first, as my gift to you.”\n\n**What the video doesn’t say:** what the course contains week by week, who the students are, or how to get a refund.\n\n**Your task (about 60 seconds):** a kind voice message to your friend.", rubric:["I named two principles the video uses","For each one, I said what my friend should check","I suggested one practical step before paying","I didn’t make my friend feel foolish","It took about 60 seconds"], model:"Hi! Thanks for sending this. It looks exciting, and I can see why you like it."},
       "Play it back. Would your friend feel helped or judged? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“Hi! Thanks for sending this. It looks exciting, and I can see why you like it. Two things I noticed, though. First, the ‘ten thousand happy students’. That’s social proof, but we can’t check it. Are there reviews somewhere else, from people like you? Second, the price going up to four hundred and ninety-nine dollars at midnight. That’s scarcity, and it’s there to rush you. Ask yourself: if there were no deadline, would you still want it? And the video doesn’t say what’s in the course or how refunds work. So my suggestion: wait until tomorrow, and look for the refund policy in writing. If it’s still good tomorrow, go for it!”", label:"Model answer (about 60 seconds)"},
-      "The model starts warmly, names two principles in plain words, gives a question for each, and suggests a practical step: wait one night and find the refund policy. It leaves the decision with the friend."
+      "The model starts in a friendly way, names two principles in plain words, gives a question for each, and suggests a practical step: wait one night and find the refund policy. It leaves the decision with the friend."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Thinking “I’m too smart to be persuaded by cues”","Everyone uses shortcuts, especially when tired or rushed"],["Treating every cue as a trick","Ask if it is true and relevant"],["Deciding while rushed, after a gift","“I don’t decide on the same day.”"],["Thinking that liking the seller means liking the offer","Separate the person from the offer"],["Using an invented cue in your own talk","Real numbers, real experts, real deadlines"]]}
@@ -1481,13 +1481,13 @@ ICA.addUnit({
      "Recognize foot-in-the-door, anchoring, low-balling, false urgency, loaded language and dark patterns",
      "Analyze persuasive messages from both sides of an issue with the same questions",
      "Explain what research says about learning manipulation techniques in advance",
-     "Use a calm routine and set phrases to slow down a pressured decision"
+     "Use a routine and set phrases to slow down a pressured decision"
    ],
    learn:[
     {h:"Tactics built on shortcuts", body:[
       {lead:"Lesson 10 showed the shortcuts. A tactic is a planned sequence that uses them to get a yes before you have thought it through."},
       "Some tactics are harmless and common. Others cross the line from lesson 1: they trick, they pressure, or they skip your judgment. *Communication in Practice* has a short list of sales techniques for selling a used car, and warns that some of them are close to manipulation. This lesson covers five tactics that you will meet in stores, on the phone, online and in political messages, and the tricks that some websites and apps build into their design.",
-      "The aim is not to suspect everyone. It is to notice the pattern, so that you decide on the facts."
+      "The aim is to notice the pattern, so that you decide on the facts."
     ]},
     {h:"Foot in the door", body:[
       "In the [[foot-in-the-door|foot-in-the-door]] technique, a small request comes first, and a bigger one follows. Freedman and Fraser’s 1966 lawn sign study showed how strong this can be.",
@@ -1498,7 +1498,7 @@ ICA.addUnit({
     ]},
     {h:"Anchors, low prices and add-ons", body:[
       "The first number you hear pulls your judgment toward it. This is the [[anchoring-effect|anchoring effect]]. In a famous experiment by Amos Tversky and Daniel Kahneman (1974), people first saw a number from a wheel of fortune, then estimated the percentage of African countries in the United Nations. People who saw 10 guessed about 25%; people who saw 65 guessed about 45%. A random number changed their answers.",
-      "Sellers use anchors on purpose:",
+      "Sellers plan their anchors:",
       {list:["**A high first price:** “Was $400, now $199!” The $400 makes $199 feel cheap, even if nobody ever paid $400.","**High-balling:** *Communication in Practice* describes asking a very high price, then “kindly” coming down.","**Low-balling:** the same book describes the opposite: a low price to get you interested, then fees added once you have decided. Concert tickets with “service fees” are an everyday example."]},
       {tip:"Decide your own number before you see theirs. Then ask: “What is the total, with every fee?”"}
     ]},
@@ -1509,7 +1509,7 @@ ICA.addUnit({
       "Loaded words are common in ads and in political messages from every side. They aren’t lies, but they replace a fact with a feeling. When you notice one, translate it into neutral words, then judge the facts."
     ]},
     {h:"Tricks built into a design", body:[
-      "Some pressure doesn’t come from a person at all. It is built into a website, an app or a form. A design that tricks or pushes you into a choice you wouldn’t otherwise make is called a [[dark-pattern|dark pattern]]. Three common examples:",
+      "Some pressure is built into a website, an app or a form. A design that tricks or pushes you into a choice you wouldn’t otherwise make is called a [[dark-pattern|dark pattern]]. Three common examples:",
       {list:["**A pre-checked box:** “Yes, send me offers from partners” is already checked, so you get the offers unless you notice the box and uncheck it.","**A hidden exit:** “Cancel subscription” is small gray text at the bottom of the page, while “Stay” is a big, bright button.","**A guilt button:** the way to say no reads “No thanks, I don’t like saving money.”"]},
       "The answer is the same as with a pushy seller: slow down, read every box before you click, and look for the choice the design is hiding."
     ]},
@@ -1559,7 +1559,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"1. “Thanks for calling. Before anything else, what is the total cost per month after the first year, with every fee?”\n2. “I don’t give personal or bank details on a call I didn’t make. Please send the offer and the full terms in writing.”\n3. “That’s fine. I don’t decide on the same day, so if the offer ends, it ends.”\n4. “I’ll compare it with my current plan when I have it in writing. Thank you. Goodbye.”", label:"Model answer (about 45 seconds, with pauses for the caller)"},
-      "The model never argues and never explains. It asks for the facts (the total, the terms), refuses details, answers the false urgency calmly, and ends the call. The emotional question about the family gets a factual answer."
+      "The model never argues and never explains. It asks for the facts (the total, the terms), refuses details, answers the false urgency, and ends the call. The emotional question about the family gets a factual answer."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Feeling you must explain your “no”","“No, thank you” is a full answer"],["Comparing with their “was” price","Compare with your own budget and other offers"],["Judging the second request by the first","Judge each request on its own"],["Checking only one side’s flyer for tricks","Ask the same questions of every side"],["Giving details to a caller who is rushing you","Hang up; call back on a number you know"]]}
@@ -1683,7 +1683,7 @@ ICA.addUnit({
       "Play it back once. Use the rubric. A model talk on the garden is at the start of the next part."
     ]},
     {h:"Model talk: attention", body:[
-      {ex:"“Good evening. My name is on a small piece of land across town: plot 17 at the Riverside community garden. I’ve grown tomatoes there for four years. And every spring, I meet people at the gate who ask me the same question: ‘How do I get a plot?’ The honest answer is: you wait. There are forty-five people on the Riverside waiting list.\n\nTonight I’m asking you to support one proposal: turn the empty lot on Fifth Street into a community garden, for a two-year trial.”", label:"Model talk, part 1"}
+      {ex:"“Good evening. My name is on a small piece of land across town: plot 17 at the Riverside community garden. I’ve grown tomatoes there for four years. And every spring, I meet people at the gate who ask me the same question: ‘How do I get a plot?’ The answer is: you wait. There are forty-five people on the Riverside waiting list.\n\nTonight I’m asking you to support one proposal: turn the empty lot on Fifth Street into a community garden, for a two-year trial.”", label:"Model talk, part 1"}
     ]},
     {h:"Model talk: the need", body:[
       {ex:"“Let me start with the lot itself. It belongs to the town, and it has been empty for six years. That isn’t free. The town spends about three thousand dollars a year to mow it and clear the trash. So right now, we pay to keep an empty lot empty. I walked past it on my way here tonight. There’s a broken chair in the corner, a lot of plastic bags in the fence, and a sign that says ‘No Dumping’, which nobody reads.\n\nAnd here is who is waiting. Mrs. Alvarez is eighty-two. She has gardened her whole life, and she has been on the Riverside waiting list for three years. She said I could tell you that. She is one of forty-five people. That’s forty-five neighbors who want to grow food and can’t, while a lot downtown grows weeds. And it isn’t only adults who would gain, as you’ll hear in a moment.”", label:"Model talk, part 2"}

@@ -2,7 +2,7 @@
 ICA.addUnit({
   id:"a1u6", track:"a1", n:6, title:"Conversation", icon:"💬",
   blurb:"How everyday conversation works and how to take part in it with ease: taking turns, fixing misunderstandings, starting and ending, small talk, questions and sharing, showing interest, interruptions, groups, phone and video calls, and differences between cultures. Each lesson ends with a short role-play you record in the Speaking Lab.",
-  goals:["Explain how turns, answer pairs and repair keep a conversation moving, and fix a misunderstanding quickly","Start a conversation with a stranger or colleague, and keep small talk going without interviewing the other person","Balance asking and sharing, and show interest in ways the speaker can hear","Take, keep and give the turn, and handle interruptions politely and firmly","Change the topic smoothly and end a conversation kindly","Include everyone in a group, run a clear phone or video call, and adjust to people whose conversation habits differ from yours"],
+  goals:["Explain how turns, answer pairs and repair keep a conversation moving, and fix a misunderstanding quickly","Start a conversation with a stranger or colleague, and keep small talk going without interviewing the other person","Balance asking and sharing, and show interest in ways the speaker can hear","Take, keep and give the turn, and handle interruptions politely and firmly","Change the topic smoothly and end a conversation politely","Include everyone in a group, run a clear phone or video call, and adjust to people whose conversation habits differ from yours"],
   read:[{book:"commprac", where:"Chapter 4 “Listening”, Section 4.4 “Becoming A Better Listener” (“Conversations with Friends and Family”)", note:"Short, practical advice on listening in everyday conversations."},{book:"eling", where:"Chapter 8 “Pragmatics”, Section 8.2 “Cross-community differences in discourse”", note:"A linguist explains, with her own story, how conversation rules differ between communities."}],
   checkpoint:["a1u6-q02","a1u6-q09","a1u6-q14","a1u6-q20","a1u6-q26","a1u6-q33","a1u6-q39","a1u6-q40","a1u6-q45","a1u6-q50","a1u6-q56","a1u6-q62"],
   cpBank:[
@@ -82,7 +82,7 @@ ICA.addUnit({
     {h:"Your starting recording", body:[
       {lead:"This unit is about everyday conversation: the back-and-forth talk you have with friends, neighbors, colleagues and strangers."},
       "Before you learn anything new, record a short role-play. You will record the same one in lesson 11 and compare the two takes. Don’t practice first.",
-      "**How it works:** the Speaking Lab records only you. The other person’s lines are written on the card above the Record button. Read each line (silently is fine), then answer out loud as yourself. Your recording will have short gaps while you read. That is normal.",
+      "**How it works:** the Speaking Lab records only you. The other person’s lines are written on the card above the Record button. Read each line (silently is fine), then answer out loud as yourself. Your recording will have short gaps while you read.",
       "**The scene:** you are at a one-day workshop. In the coffee break, a stranger called Jordan sits next to you. Talk for about 2 minutes in total, including reading time.",
       {lab:"speak", task:"a1u6-l1-s0", textLabel:"Your card", t:"Starting recording: coffee break with Jordan", prompt:"Role-play a coffee-break chat with Jordan, a stranger at a workshop. Read each of Jordan’s lines on the card and answer out loud as yourself, without long pauses: greet Jordan and give your name, answer with more than a word or two, react to Jordan’s news, ask at least one question, and close politely. Speak for about 2 minutes, including reading time. Don’t practice first.", seconds:120, text:"**Role-play: a coffee break at a one-day workshop.** You haven’t met Jordan before. Read each line (silently is fine), then answer out loud as yourself.\n\n**1. Jordan:** “Hi! Is this seat free? I’m Jordan, by the way.”\n\n**2. Jordan:** “So, what brings you to this workshop?”\n\n**3. Jordan:** “Oh, nice. I almost didn’t come today. I was up half the night helping my daughter finish a science project.”\n\n**4. Jordan:** “It was a volcano. There’s baking soda all over the kitchen. What about you? Are you more of a busy-weekend person or a quiet-weekend person?”\n\n**5. Jordan:** “Oh, it looks like the next session is starting.”\n\n**Now close the conversation politely.**", rubric:["I greeted Jordan and gave my name","My answers were more than one or two words","I asked Jordan at least one question of my own","I reacted to Jordan’s news about the science project","I started each answer without a long silence after reading the line","I ended the conversation politely, not suddenly"]},
       "Play your take once. Check off only the points you can really hear. Keep it: you will need it in lesson 11."
@@ -97,7 +97,7 @@ ICA.addUnit({
         "**Content:** a question, an invitation or the end of a story makes an answer expected."
       ]},
       "Because listeners predict the end, the [[turn-gap]] is very short: about 0.2 seconds on average in the Stivers study. Planning a reply takes longer than that, so people start planning while the other person is still talking.",
-      {tip:"If you need more time to think in English, that is normal. Fill the gap with a short starter that shows you are answering: “Hmm, good question…”, “Let me think…”, “Well, it depends.” Lesson 6 has more of these."}
+      {tip:"If you need more time to think in English, fill the gap with a short starter that shows you are answering: “Hmm, good question…”, “Let me think…”, “Well, it depends.” Lesson 6 has more of these."}
     ]},
     {h:"Pairs that belong together", body:[
       "Many turns come in pairs. A greeting expects a greeting back. A question expects an answer. An invitation expects a yes or a no. Conversation analysts call these [[adjacency-pair|adjacency pairs]]: the first part makes one kind of second part expected next. If the second part doesn’t come, people notice. Think of a “Hi!” that gets no reply.",
@@ -254,7 +254,7 @@ ICA.addUnit({
      "Explain why starting a conversation usually feels harder than it is",
      "Open with a comment or question about the shared situation",
      "Introduce yourself with your name and one detail the other person can use",
-     "Catch and use the other person’s name, and open warmly with people you already know"
+     "Catch and use the other person’s name, and use friendly openers with people you already know"
    ],
    learn:[
     {h:"Why starting feels harder than it is", body:[
@@ -347,7 +347,7 @@ ICA.addUnit({
       "Notice that every reply ends with something easy to answer. If your take had a long silence after a reply, try the scene again with a comment plus a question."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Waiting until you have a perfect first line","Comment on what you both see or share"],["Starting with personal questions or comments on looks","Start with the place, the event or the moment"],["Giving only your name","Add one detail the other person can ask about"],["Not catching a name and hoping it won’t matter","Ask at once: “Sorry, how do you say your name?”"],["Treating a short reply as rejection","People often warm up after a minute; if not, let it go kindly"]]}
+      {table:[["Mistake","Better"],["Waiting until you have a perfect first line","Comment on what you both see or share"],["Starting with personal questions or comments on looks","Start with the place, the event or the moment"],["Giving only your name","Add one detail the other person can ask about"],["Not catching a name and hoping it won’t matter","Ask at once: “Sorry, how do you say your name?”"],["Treating a short reply as rejection","People often warm up after a minute; if not, let it go"]]}
     ]},
     {h:"Key words", body:[
       {terms:["situational-opener","liking-gap"]},
@@ -446,7 +446,7 @@ ICA.addUnit({
     {h:"Ritual questions", body:[
       "Some questions are part of a greeting, not a real request for information. These [[ritual-question|ritual questions]] expect a short, positive answer, often with the question back.",
       {table:[["Question","In passing (a hallway, a store)","In a longer chat"],["“How are you?”","“Good, thanks. You?”","“Pretty good. Busy week, but a good one.”"],["“How’s it going?”","“Not bad. You?”","“Good! I just started a new project.”"],["“What’s up?”","“Not much. You?”","“Not much. Just planning the weekend.”"],["“Did you have a good weekend?”","“Yes, thanks. You?”","An answer with a detail (next section)"]]},
-      "In passing, a long, honest health report can surprise people. They asked as a greeting and are still walking. With a friend, or when someone stops and asks again (“No, really, how are you?”), it becomes a real question.",
+      "In passing, a long health report can surprise people. They asked as a greeting and are still walking. With a friend, or when someone stops and asks again (“No, really, how are you?”), it becomes a real question.",
       {tip:"You don’t have to say “fine” if you are not. A short, true answer works: “Okay, thanks. It’s been a long week.” The other person can then choose to ask more."},
       "Ritual questions differ between places and languages. In many English-speaking workplaces, “How are you?” is a greeting. In some other places, the usual greeting asks “Have you eaten?” or “Where are you going?” and expects a short, friendly reply in the same way. Lesson 10 looks at these differences."
     ]},
@@ -994,7 +994,7 @@ ICA.addUnit({
       ]},
       "Choose by situation. A quick, enthusiastic overlap needs nothing. An interruption that changes the topic can be handled with the second option. Say it calmly; firm doesn’t mean angry.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u6-l6-s1", textLabel:"Your card", t:"Your turn 3: hold, give and take the turn", prompt:"Role-play a team meeting using the card. Answer each line out loud: buy time, then give the two points about the schedule on the card; keep your turn calmly when Leo cuts in; hand the turn to Mina by name with a question; and interrupt Leo politely with a name, a short apology and a reason. Take about one minute in total.", seconds:60, text:"**A team meeting about the new schedule.** Read each line, then answer out loud.\n\n**1. Your manager:** “What do you think of the new schedule?”\n(Buy a little time, then give your first point.)\n\n**Your two points:** you like knowing your shifts two weeks ahead, and the late shift ends at 11 p.m., which is too late for people who take the bus.\n\n**2. Leo, cutting in after your first point:** “Yeah, but the old one was worse—”\n(Keep your turn politely and give your second point.)\n\n**3. (Silence.)** Mina knows the schedule well but hasn’t spoken.\n(Hand the turn to Mina.)\n\n**4. Leo, five minutes before the end:** “…and then on Sunday we drove to the lake, and my cousin’s car broke down, so…”\n(Interrupt politely and bring the meeting back.)", rubric:["In line 1, I used a short opener to buy time","In line 2, I kept my turn calmly, without sounding angry","I gave two clear points about the schedule","In line 3, I handed over to Mina by name with a question","In line 4, my interruption had a name, a short apology and a reason"], model:"Hold on, Leo, let me finish this point. Second, the late shift is too long."},
+      {lab:"speak", task:"a1u6-l6-s1", textLabel:"Your card", t:"Your turn 3: hold, give and take the turn", prompt:"Role-play a team meeting using the card. Answer each line out loud: buy time, then give the two points about the schedule on the card; keep your turn when Leo cuts in; hand the turn to Mina by name with a question; and interrupt Leo politely with a name, a short apology and a reason. Take about one minute in total.", seconds:60, text:"**A team meeting about the new schedule.** Read each line, then answer out loud.\n\n**1. Your manager:** “What do you think of the new schedule?”\n(Buy a little time, then give your first point.)\n\n**Your two points:** you like knowing your shifts two weeks ahead, and the late shift ends at 11 p.m., which is too late for people who take the bus.\n\n**2. Leo, cutting in after your first point:** “Yeah, but the old one was worse—”\n(Keep your turn politely and give your second point.)\n\n**3. (Silence.)** Mina knows the schedule well but hasn’t spoken.\n(Hand the turn to Mina.)\n\n**4. Leo, five minutes before the end:** “…and then on Sunday we drove to the lake, and my cousin’s car broke down, so…”\n(Interrupt politely and bring the meeting back.)", rubric:["In line 1, I used a short opener to buy time","In line 2, I kept my turn without sounding angry","I gave two clear points about the schedule","In line 3, I handed over to Mina by name with a question","In line 4, my interruption had a name, a short apology and a reason"], model:"Hold on, Leo, let me finish this point. Second, the late shift is too long."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1079,7 +1079,7 @@ ICA.addUnit({
      "Change the topic smoothly, using a link or a short signal",
      "Explain why people often misjudge when a conversation should end",
      "End a conversation with a pre-closing signal, a reason, thanks and a goodbye",
-     "Leave a group or a talkative person kindly"
+     "Leave a group or a talkative person politely"
    ],
    learn:[
     {h:"Changing the topic", body:[
@@ -1136,7 +1136,7 @@ ICA.addUnit({
         "**A plan or wish:** “See you at the next meeting.” “Good luck with the move!”",
         "**Goodbye:** “Bye!” “Take care.”"
       ]},
-      "The reason should be true and short. Lines like “I’m going to get some food” or “I promised to say hello to a colleague” are fine. An [[exit-line|exit line]] that is honest and kind ends the conversation without hurting anyone.",
+      "The reason should be true and short. Lines like “I’m going to get some food” or “I promised to say hello to a colleague” are fine. An [[exit-line|exit line]] that is true and polite ends the conversation without hurting anyone.",
       {h:"Your turn 2"},
       "Rewrite this abrupt ending with all five steps.",
       {ex:"(Diego and Laila have been chatting at a community fair for twenty minutes. Diego wants to go to the food stands.)\nDiego: “Okay, bye.” (He walks away.)", label:"Your turn 2: the community fair"},
@@ -1147,10 +1147,10 @@ ICA.addUnit({
       "It has a pre-closing (“Well…”), a reason (food), appreciation (nice talking, the tip), a plan (next fair) and a goodbye. It is still short. Laila knows the conversation went well."
     ]},
     {h:"Endings in different settings", body:[
-      {table:[["Setting","A kind way out"],["A party or event","Introduce them to someone: “Have you met Sam? He also cycles.” Then leave them talking."],["A colleague at their desk","“I’ll let you get back to work. Thanks for the help.”"],["A neighbor in the hallway","“Anyway, I’d better get these bags inside. Have a good evening!”"],["Someone who doesn’t notice your signals","Be kind and more direct: “I’m sorry, I have to go now. Let’s talk more another time.”"]]},
+      {table:[["Setting","A polite way out"],["A party or event","Introduce them to someone: “Have you met Sam? He also cycles.” Then leave them talking."],["A colleague at their desk","“I’ll let you get back to work. Thanks for the help.”"],["A neighbor in the hallway","“Anyway, I’d better get these bags inside. Have a good evening!”"],["Someone who doesn’t notice your signals","Be polite but more direct: “I’m sorry, I have to go now. Let’s talk more another time.”"]]},
       "If the other person keeps talking after your pre-closing, say your reason again and start moving: stand up, pick up your bag, take a step back. Unit 5 explains these body signals (see {{posture-and-movement}}).",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u6-l7-s1", textLabel:"Your card", t:"Your turn 3: three endings", prompt:"End each of the three conversations on the card politely, out loud. In scenes 1 and 2, use a pre-closing word (“Well…”, “Okay…”), a short true reason, thanks or a kind word, a plan or wish, and goodbye. In scene 3, you already used a pre-closing and the other person didn’t notice the signal, so skip it: be kind but more direct, with a reason. Take about one minute in total.", seconds:60, text:"**Scene 1.** At a networking event, you have talked with Felipe for fifteen minutes. You want to meet other people.\n\n**Felipe:** “…so that’s how I ended up in marketing.”\n\n**Scene 2.** Your neighbor Mrs. Adeyemi stops you in the hallway. You are carrying heavy grocery bags.\n\n**Mrs. Adeyemi:** “…and the new plants by the door look lovely, don’t they?”\n\n**Scene 3.** A colleague keeps talking about his vacation photos. You have a meeting in two minutes. You already said, “Well, I should…” once.\n\n**Colleague:** “Oh, and wait, here’s one more from the beach!”", rubric:["In scenes 1 and 2, the ending started with a pre-closing word like “Well” or “Okay”","Each ending gave a short reason","Each ending had thanks or a kind word","In scenes 1 and 2, I added a plan or a wish","In scene 3, I was more direct but still kind"], model:"Well, I should go and say hello to a few more people. It was great to meet you, Felipe."},
+      {lab:"speak", task:"a1u6-l7-s1", textLabel:"Your card", t:"Your turn 3: three endings", prompt:"End each of the three conversations on the card politely, out loud. In scenes 1 and 2, use a pre-closing word (“Well…”, “Okay…”), a short true reason, thanks or a kind word, a plan or wish, and goodbye. In scene 3, you already used a pre-closing and the other person didn’t notice the signal, so skip it: be polite but more direct, with a reason. Take about one minute in total.", seconds:60, text:"**Scene 1.** At a networking event, you have talked with Felipe for fifteen minutes. You want to meet other people.\n\n**Felipe:** “…so that’s how I ended up in marketing.”\n\n**Scene 2.** Your neighbor Mrs. Adeyemi stops you in the hallway. You are carrying heavy grocery bags.\n\n**Mrs. Adeyemi:** “…and the new plants by the door look lovely, don’t they?”\n\n**Scene 3.** A colleague keeps talking about his vacation photos. You have a meeting in two minutes. You already said, “Well, I should…” once.\n\n**Colleague:** “Oh, and wait, here’s one more from the beach!”", rubric:["In scenes 1 and 2, the ending started with a pre-closing word like “Well” or “Okay”","Each ending gave a short reason","Each ending had thanks or a kind word","In scenes 1 and 2, I added a plan or a wish","In scene 3, I was more direct but still kind"], model:"Well, I should go and say hello to a few more people. It was great to meet you, Felipe."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1158,7 +1158,7 @@ ICA.addUnit({
       "In scene 3, the speaker is direct (“I have to go now”) but keeps it warm with a plan for later. If your take ended with a sudden “Bye”, add a reason and a kind word."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Changing the topic with no link or signal","Link to what was said, or signal: “On a different note…”"],["Changing the topic away from someone’s important news","Respond first, then change"],["Staying in a conversation you want to leave, out of politeness","End it kindly. The other person may want to end too."],["“Okay, bye” and walking away","Use a pre-closing, a reason, thanks, a plan and a goodbye"],["Inventing a big excuse","A short, true reason is enough"]]}
+      {table:[["Mistake","Better"],["Changing the topic with no link or signal","Link to what was said, or signal: “On a different note…”"],["Changing the topic away from someone’s important news","Respond first, then change"],["Staying in a conversation you want to leave, out of politeness","End it politely. The other person may want to end too."],["“Okay, bye” and walking away","Use a pre-closing, a reason, thanks, a plan and a goodbye"],["Inventing a big excuse","A short, true reason is enough"]]}
     ]},
     {h:"Key words", body:[
       {terms:["stepwise-topic-shift","pre-closing","exit-line"]},
@@ -1318,7 +1318,7 @@ ICA.addUnit({
         "**For a new person:** give a catch-up and introduce them to one other person: “Lina, this is Ahmed. He also runs.”"
       ]},
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u6-l8-s1", textLabel:"Your card", t:"Your turn 3: welcome, include, balance", prompt:"You are in a small group at a work party. Follow the card: welcome the newcomer, Lina, by name with a catch-up summary and an easy question; bring in a quiet colleague by name; then kindly redirect someone who has talked for a long time, acknowledging him first. Take about one minute in total.", seconds:60, text:"**A work party.** You, Raj and Tomoko are talking about vacation plans. Raj has talked the most.\n\n**1.** Lina, who started last week, walks up to the group and smiles.\n(Welcome her: a catch-up summary and an easy question.)\n\n**2. Lina:** “I’m going to visit my grandparents in Chile.”\n(React, then bring in Tomoko, who hasn’t spoken. You know she lived in Chile for a year.)\n\n**3. Raj:** “Chile! When I was in Peru, I did this amazing trek, and the first day we… [he talks for two minutes]”\n(Kindly redirect the conversation back to Tomoko and Lina.)", rubric:["I welcomed Lina by name","My catch-up told her what we were talking about","I asked Lina an easy question","I brought Tomoko in by name with a question about Chile","I redirected Raj kindly: I acknowledged him, then moved on"], model:"Hi, Lina! We’re talking about vacation plans. Are you going anywhere?"},
+      {lab:"speak", task:"a1u6-l8-s1", textLabel:"Your card", t:"Your turn 3: welcome, include, balance", prompt:"You are in a small group at a work party. Follow the card: welcome the newcomer, Lina, by name with a catch-up summary and an easy question; bring in a quiet colleague by name; then politely redirect someone who has talked for a long time, acknowledging him first. Take about one minute in total.", seconds:60, text:"**A work party.** You, Raj and Tomoko are talking about vacation plans. Raj has talked the most.\n\n**1.** Lina, who started last week, walks up to the group and smiles.\n(Welcome her: a catch-up summary and an easy question.)\n\n**2. Lina:** “I’m going to visit my grandparents in Chile.”\n(React, then bring in Tomoko, who hasn’t spoken. You know she lived in Chile for a year.)\n\n**3. Raj:** “Chile! When I was in Peru, I did this amazing trek, and the first day we… [he talks for two minutes]”\n(Kindly redirect the conversation back to Tomoko and Lina.)", rubric:["I welcomed Lina by name","My catch-up told her what we were talking about","I asked Lina an easy question","I brought Tomoko in by name with a question about Chile","I redirected Raj politely: I acknowledged him, then moved on"], model:"Hi, Lina! We’re talking about vacation plans. Are you going anywhere?"},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1581,7 +1581,7 @@ ICA.addUnit({
       {ex:"Gabriela and Lukas start a project together. Gabriela talks fast and often says “Yes, yes, and…” while Lukas is still speaking. Lukas waits for the end of a sentence before he speaks, and he pauses to think.\n\nAfter a week, Gabriela thinks: “Lukas never says anything. Maybe he isn’t interested.”\nLukas thinks: “Gabriela never lets me finish. Maybe she doesn’t care what I think.”\n\nBoth are wrong. Gabriela overlaps to show interest. Lukas pauses out of respect.", label:"Example: two styles on one project"},
       "Nothing is wrong with either person. The problem is the gap between their habits, and the stories each one tells about the other.",
       {h:"Your turn 1"},
-      "Read the scene. In your notes, write what each person may be thinking, and one small change each could make.",
+      "Read the scene. In your notes, write what each person may be thinking, and one change each could make.",
       {ex:"In a video meeting, Leyla listens with frequent “Mm-hm” and “Yes, yes.” Her new colleague Ben is used to quiet listeners. At the end, Ben says, “Great, so you agree with the plan!” Leyla is surprised. She had several doubts.", label:"Your turn 1: the video meeting"},
       "Possible answers are at the start of the next part."
     ]},
@@ -1620,7 +1620,7 @@ ICA.addUnit({
       {ol:[
         "Observe: he listens without sounds. Reasons: in his family or culture, quiet listening may show respect; he may be concentrating. Adjust: watch for other signs (nods, questions), or ask, “Did that make sense?”",
         "Observe: she asked my age at once. Reasons: in some places it’s a friendly question; it may help her choose how to address me. Adjust: answer if I’m comfortable, or smile and move on: “Old enough to remember dial-up internet!”",
-        "Observe: he uses her first name. Reasons: in his last workplace, everyone may have used first names; nobody told him the habit here. Adjust: tell him kindly: “Here we usually say Dr. Mensah until she tells us otherwise.”"
+        "Observe: he uses her first name. Reasons: in his last workplace, everyone may have used first names; nobody told him the habit here. Adjust: tell him: “Here we usually say Dr. Mensah until she tells us otherwise.”"
       ]}
     ]},
     {h:"Adjusting both ways", body:[
@@ -1628,7 +1628,7 @@ ICA.addUnit({
       {list:[
         "With someone who waits for pauses: leave a slightly longer pause, and hand over by name.",
         "With someone who expects many listener signals: give a few more “mm-hm”s, especially on calls.",
-        "With someone who is more indirect: listen for softeners and reasons (lesson 1), and check gently: “So it sounds like Friday is hard for you?”"
+        "With someone who is more indirect: listen for softeners and reasons (lesson 1), and check: “So it sounds like Friday is hard for you?”"
       ]},
       "Adjust a little, not completely. You don’t need to copy anyone’s style, and too much adjusting can seem fake ([[we-over-accommodation]]). When English is the shared language between people from many backgrounds, both sides adjust. For the research on English as a shared language, see {{we-elf-research}}.",
       {h:"Your turn 3"},
@@ -1751,7 +1751,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"1. One-word answers: one (“No.” to the garden question).\n2. Questions I asked: one (“What do you think changed?”).\n3. Yes: “Wow, that’s a big drop. Why?”\n4. No: I said “No” and stopped. Next time: “No, but I’d love a small one. Do you need experience to volunteer?”\n5. Yes: “Sorry, how many minutes?”\n6. I used a pre-closing, a reason and a goodbye. I forgot thanks and a plan.\n7. There was one long silence before line 4.\nMy one change is to use answer, add, ask in line 4.", label:"Example: Bruno’s checklist"},
-      "Bruno doesn’t try to fix everything at once. One change per take is enough. If your list looks like his, that’s completely normal."
+      "Bruno doesn’t try to fix everything at once. One change per take is enough."
     ]},
     {h:"Your final recording", body:[
       "Now record the role-play from lesson 1 again: the coffee break with Jordan. Don’t listen to your starting take until you have finished this one.",
@@ -1769,7 +1769,7 @@ ICA.addUnit({
         "What is the one habit you most want to keep practicing?"
       ]},
       {ex:"Start: I gave two one-word answers (“Yes.” “Work.”), asked no questions, didn’t react to the project, and ended with “Okay, bye.”\nFinal: I gave no one-word answers, asked two questions (“What was the project?” and “Do you have more kids?”), said “Oh no, half the night!” first, and ended with “Well, I’d better find my seat. Nice to meet you, Jordan. Good luck with the cleaning! Bye.”\nMy next habit is answer, add, ask. I still forget the “ask”.", label:"Model: Kaveh’s comparison"},
-      "If your two takes sound similar, that is useful information too. Conversation habits change through use in real life more than through recordings. Choose one habit and use it on purpose this week."
+      "If your two takes sound similar, that is useful information too. Conversation habits change through use in real life more than through recordings. Choose one habit and use it this week."
     ]},
     {h:"Keep it going", body:[
       "Three small habits keep these skills growing after the unit:",
@@ -1833,7 +1833,7 @@ ICA.addUnit({
     tasks:[
      {t:"One habit, every conversation", how:[
        "Choose the habit from your comparison.",
-       "Use it on purpose in every conversation for a week."]},
+       "Use it in every conversation for a week."]},
      {t:"One new conversation", how:[
        "Start one conversation with someone new: a neighbor, a colleague from another team, someone at a class or event."]},
      {t:"Reflect", how:[
@@ -2003,7 +2003,7 @@ ICA.addUnit({
    {id:"competitive-interruption", term:"Competitive interruption", def:"Starting to speak in a way that takes the turn away, often changing or challenging the topic.", codex:"interruptions-overlap"},
    {id:"stepwise-topic-shift", term:"Stepwise topic shift", def:"Moving to a new topic through a link to something just said: “Speaking of trips…”.", codex:"topic-change-closings"},
    {id:"pre-closing", term:"Pre-closing", def:"A word like “Well…” or “Okay, so…” with a falling voice that signals you are ready to end the conversation.", codex:"topic-change-closings"},
-   {id:"exit-line", term:"Exit line", def:"A short, true and kind reason for ending a conversation: “I should go and find my seat.”", codex:"topic-change-closings"},
+   {id:"exit-line", term:"Exit line", def:"A short, true and polite reason for ending a conversation: “I should go and find my seat.”", codex:"topic-change-closings"},
    {id:"f-formation", term:"F-formation", def:"The shape people form when they talk together, around a shared space. An open shape with a gap usually welcomes newcomers. Described by Adam Kendon.", codex:"group-conversations"},
    {id:"catch-up-summary", term:"Catch-up summary", def:"One or two sentences that tell a newcomer what a group is talking about, often with an easy question: “We were just talking about pizza. Where do you go?”", codex:"group-conversations"},
    {id:"call-opening", term:"Call opening", def:"The start of a phone call. A clear one says who you are and why you are calling in the first two sentences.", codex:"phone-video-conversation"},

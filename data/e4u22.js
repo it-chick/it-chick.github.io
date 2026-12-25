@@ -164,8 +164,8 @@ ICA.addUnit({
     ]},
     {h:"Speeches and policies", body:[
       "Did countries really give multiculturalism up after those speeches? Keith Banting and Will Kymlicka built a **Multiculturalism Policy Index**. It counts actual laws and programs in each country over time.",
-      "Their index suggested that in most Western democracies, multicultural policies held steady or grew between 1980 and 2010. There were a few exceptions, most notably the Netherlands. In their reading, the “retreat” was stronger in speeches than in law. They also found that new civic integration rules (later in this lesson) were often added **on top of** existing multicultural programs, not in place of them. Other scholars, such as Christian Joppke, read the same period as a real turn toward civic integration.",
-      {tip:"To check a claim that a policy was “abandoned”, look for evidence about laws and programs, not only about speeches."}
+      "Their index suggested that in most Western democracies, multicultural policies stayed in place or grew between 1980 and 2010. There were a few exceptions, most notably the Netherlands. In their reading, the “retreat” was stronger in speeches than in law. They also found that new civic integration rules (later in this lesson) were often added **on top of** existing multicultural programs. Other scholars, such as Christian Joppke, read the same period as a real turn toward civic integration.",
+      {tip:"To check a claim that a policy was “abandoned”, look for evidence about laws and programs as well as speeches."}
     ]},
     {h:"Interculturalism: contact around a shared core", body:[
       "[[interculturalism|Interculturalism]] puts the stress on **contact and exchange** between groups. The groups meet around a shared core, such as one common public language and shared rules. Researchers call this a shared civic core.",
@@ -372,7 +372,7 @@ ICA.addUnit({
    },
    read:[
     {book:"imis", where:"Chapter 14 “The Contested Concept of ‘Integration’” (Sarah Spencer)", note:"Its sections on measuring integration explain why indicators of policies, outcomes and belonging often disagree."},
-    {book:"imis", where:"Chapter 16 “Cities of Migration” (Asya Pisarevskaya and Peter Scholten)", note:"Why researchers study integration in cities, not only in countries."}
+    {book:"imis", where:"Chapter 16 “Cities of Migration” (Asya Pisarevskaya and Peter Scholten)", note:"Why researchers study integration in cities as well as in countries."}
    ]
   },
   /* ===================== LESSON 4 · Acculturation ===================== */
@@ -402,7 +402,7 @@ ICA.addUnit({
     {h:"Placing a situation on the grid", body:[
       "Use the grid one area of life at a time. Answer the two questions, then read off the strategy.",
       {ex:"Imagine Arjun.\n\nAt work: Does he keep his heritage culture there? Mostly no: he speaks only the local language and eats what his colleagues eat. Does he take part in the wider society? Yes. Result: assimilation, at work.\n\nAt home: Does he keep his heritage culture there? Yes: he speaks Gujarati at home and keeps the family festivals. Does he take part in the wider society? Also yes: he invites neighbors to those festivals. Result: integration, at home.", label:"Example: one person, two areas of life"},
-      "Arjun gets two labels, one for each area. That is normal. The grid describes situations, not whole people."
+      "Arjun gets two labels, one for each area. The grid describes situations. It can’t describe a whole person."
     ]},
     {h:"Three cases to place", body:[
       {h:"Your turn 1"},
@@ -411,7 +411,7 @@ ICA.addUnit({
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**Answer to Your turn 1.** 1: yes and yes, integration. 2: yes heritage, no wider society, separation. 3: no and no, marginalization. Notice that case 3 is driven by rejection, not by a free choice."
+      "**Answer to Your turn 1.** 1: yes and yes, integration. 2: yes heritage, no wider society, separation. 3: no and no, marginalization. Notice that case 3 is driven by rejection."
     ]},
     {h:"The wider society has strategies too", body:[
       "Berry stressed that the **wider society** has strategies too. He paired each one with an individual strategy:",
@@ -440,7 +440,7 @@ ICA.addUnit({
         "**Measurement debates.** The psychologist Floyd Rudmin (2003) argued that the four categories are hard to measure cleanly, and that the evidence was weaker than often claimed.",
         "**Cultures aren’t fixed packages.** Both “heritage” and “wider” cultures are varied and changing. Many people build new, mixed identities rather than combining two set ones."
       ]},
-      {tip:"Use Berry’s grid to start a question, not as a box to put people in. Ask: “In this part of life, how does this person combine the two cultures? What helps, and what gets in the way?”"},
+      {tip:"Use Berry’s grid to start a question. Don’t use it to label people. Ask: “In this part of life, how does this person combine the two cultures? What helps, and what gets in the way?”"},
       {h:"Your turn 3"},
       "Choose a character from a novel, film or series who lives between cultures (or use Priya from this lesson). Write 3–4 sentences in your notes. Check that your answer:",
       {list:["places the character on the grid in two areas of life","answers Berry’s two questions for each area","names one thing in the wider society that helps or blocks them","uses the words as descriptions of situations, not labels for the person"]},
@@ -565,7 +565,7 @@ ICA.addUnit({
       "Many researchers use this theory, and many argue about it:",
       {list:[
         "**How common is decline?** Richard Alba, Victor Nee and others argued that most children of immigrants in the United States were moving up, and that downward paths describe a minority. Herbert Gans had raised the possibility of “second-generation decline” in 1992. The evidence since then has been mixed and varies by group and place.",
-        "**Risk of stereotyping.** Critics warn that talk of “downward” paths can sound as if poor neighborhoods or youth cultures are the problem. In their view, the real problems are discrimination, segregation and lack of opportunity. Portes and Zhou themselves placed the causes in structures and reception, not in the young people.",
+        "**Risk of stereotyping.** Critics warn that talk of “downward” paths can sound as if poor neighborhoods or youth cultures are the problem. In their view, the real problems are discrimination, segregation and lack of opportunity. Portes and Zhou themselves placed the causes in structures and reception.",
         "**Does it fit other places?** The theory was built on US cities in the 1990s. Researchers elsewhere test whether it fits."
       ]}
     ]},
@@ -603,7 +603,7 @@ ICA.addUnit({
       {t:"The children’s genes", why:"The theory is about social conditions. It has no biological part."},
       {t:"Whether the parents speak the local language perfectly on arrival", why:"Parents’ resources do matter, but the theory stresses reception, policy, discrimination and community. It doesn’t depend on one skill."}
     ]},
-    {id:"e4u22-l2-x7", after:6, type:"explain", q:"Two children of immigrants grow up in the same country but follow very different paths. Explain Portes and Zhou’s segmented assimilation theory, and what it says decides the path.", size:"4–5 sentences", model:"Portes and Zhou (1993) argued that the old picture of steady, upward assimilation didn’t fit everyone. They described three paths. The first is upward assimilation into the middle-class mainstream. The second is downward assimilation into persistent poverty, for some young people facing discrimination, poor schools and few good jobs. The third is upward mobility while keeping the parents’ community’s values and support. What decides the path is mainly the mode of incorporation. This means how government policy treats the group, how the wider society receives it (including racism), and how strong the co-ethnic community is. Critics such as Alba and Nee argued that most children of immigrants in the United States were moving up.", points:["Describes the three paths", "Names the mode of incorporation", "Gives factors in it, such as policy, reception and community", "Mentions a critique or that conditions matter more than ‘culture’"]},
+    {id:"e4u22-l2-x7", after:6, type:"explain", q:"Two children of immigrants grow up in the same country but follow very different paths. Explain Portes and Zhou’s segmented assimilation theory, and what it says decides the path.", size:"4–5 sentences", model:"Portes and Zhou (1993) argued that the old picture of continuous upward assimilation didn’t fit everyone. They described three paths. The first is upward assimilation into the middle-class mainstream. The second is downward assimilation into persistent poverty, for some young people facing discrimination, poor schools and few good jobs. The third is upward mobility while keeping the parents’ community’s values and support. What decides the path is mainly the mode of incorporation. This means how government policy treats the group, how the wider society receives it (including racism), and how strong the co-ethnic community is. Critics such as Alba and Nee argued that most children of immigrants in the United States were moving up.", points:["Describes the three paths", "Names the mode of incorporation", "Gives factors in it, such as policy, reception and community", "Mentions a critique or that conditions matter more than ‘culture’"]},
     {id:"e4u22-l2-x5", after:7, type:"order", q:"Put these contributions in time order, earliest first.", items:[
       {t:"Redfield, Linton and Herskovits define acculturation", why:"They published this in 1936. It’s the classic definition from anthropology."},
       {t:"Portes and Zhou publish “The New Second Generation” on segmented assimilation", why:"This came out in 1993, in the *Annals of the American Academy of Political and Social Science*."},
@@ -1169,7 +1169,7 @@ ICA.addUnit({
       {table:[["Type","Meaning"],["Return of failure","Couldn’t settle or find work abroad"],["Return of conservatism","Saved to buy land or a house and fit back into old ways"],["Return of innovation","Brings new ideas and skills, often meeting resistance"],["Return of retirement","Returns at the end of working life"]]},
       {h:"Your turn 2"},
       "In your notes, write Cerase’s type for each returnee:",
-      {ol:["Yusuf comes home after thirty years in a factory abroad and buys a small house near his sister.","After two years abroad, Lina never found steady work and her savings ran out, so she came home.","Teo returns with training in solar power and tries to start a solar cooperative. Older farmers say it is a waste of money."]},
+      {ol:["Yusuf comes home after thirty years in a factory abroad and buys a small house near his sister.","After two years abroad, Lina never found a regular job and her savings ran out, so she came home.","Teo returns with training in solar power and tries to start a solar cooperative. Older farmers say it is a waste of money."]},
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -1198,7 +1198,7 @@ ICA.addUnit({
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3** (a model): “Before you go, check whether your qualifications will be recognized at home, and keep some savings in case finding work takes time. Your children may need help with the language at school, so look for tutoring or a school with support classes. A returnee association or a counseling program can help you rebuild contacts. And keep your ties abroad: many people move again, and that is fine.”"
+      "**Answer to Your turn 3** (a model): “Before you go, check whether your qualifications will be recognized at home, and keep some savings in case finding work takes time. Your children may need help with the language at school, so look for tutoring or a school with support classes. A returnee association or a counseling program can help you rebuild contacts. And keep your ties abroad: many people move again.”"
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Return means migration failed.","That is one theory’s view. Others see return as a planned success, or as one step in ongoing ties."],["Returnees simply fit right back in.","Reintegration can be hard, especially after forced return or many years away."],["“Assisted voluntary” return is always fully voluntary.","Critics ask how free the choice is when the alternative is detention or removal."],["You can only return to a place you have lived.","Ancestral return takes descendants to homelands they have never lived in."]]},
@@ -1398,7 +1398,7 @@ ICA.addUnit({
     {h:"Three questions, many studies", body:[
       {lead:"Debates about migration often turn on three questions. Does it lower wages? Does it cost or benefit public budgets? Does it affect crime?"},
       "Researchers have studied all three for decades. This lesson reports what **major reviews** find. A review weighs many studies, so it is stronger than any single study.",
-      "As you read, notice how carefully each finding is limited: to one country, one period and one method. That care is not weakness. It is what makes a finding trustworthy.",
+      "As you read, notice how carefully each finding is limited: to one country, one period and one method. That care is what makes a finding trustworthy.",
       {key:"The careful answer is usually “it depends, and the average effect is smaller than the headlines suggest”. Always check the place, group, period and method."}
     ]},
     {h:"How researchers measure effects", body:[
@@ -1554,7 +1554,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Going beyond “do no harm”", body:[
-      "Catriona Mackenzie, Christopher McDowell and Eileen Pittaway (2007) argued that refugee research must go **beyond “do no harm”**. In their view, it should build respectful relationships, give something back and involve people as partners, not just sources.",
+      "Catriona Mackenzie, Christopher McDowell and Eileen Pittaway (2007) argued that refugee research must go **beyond “do no harm”**. In their view, it should build respectful relationships, give something back and involve people as partners.",
       "Karen Jacobsen and Loren Landau (2003) wrote about the **dual imperative** in research with refugees. Research should be sound, and also useful to the people who make policy. Neither goal should be a reason to be careless about ethics or method. Oliver Bakewell (2008) added a warning about categories. If researchers study only the groups that officials define, such as “refugees” in camps, they may miss people who move in other ways."
     ]},
     {h:"Positionality", body:[
@@ -1578,7 +1578,7 @@ ICA.addUnit({
     ]},
     {h:"Thank you: the end of Migration Studies", body:[
       "You have reached the end of Migration Studies. It draws on two fields from the Social Science Primers: **Sociology**, which sees private troubles as public issues, and **International Relations**, which looks at states, borders and shared world problems.",
-      "In these four units you brought the two together. You asked who moves and how we count them, and why people move. You saw how borders and rights shape their journeys. In this unit you saw how people settle, belong, keep ties across borders, form diasporas, go back, and are talked about. Above all, you learned to see migrants as people with choices, all different, not as one group.",
+      "In these four units you brought the two together. You asked who moves and how we count them, and why people move. You saw how borders and rights shape their journeys. In this unit you saw how people settle, belong, keep ties across borders, form diasporas, go back, and are talked about. Above all, you learned to see migrants as people with choices, all different.",
       "The habits travel with you. When you hear a claim about migration, ask: who is speaking, and who is missing? What is the source, and what year? Which frame is this? What would a careful study need to show?",
       "Where next? The last part of **International Studies**, Japan and the regions (Units 23–30), shows how movement shapes particular places: labor migration and remittances in Southeast Asia, South Asia and the Pacific, and migration and diasporas in Africa, Latin America and the Middle East. Global governance (Units 9–13) and economy and development (Units 14–18), earlier in the track, explain how the rules on movement get made and the inequalities that make people move. **Academic Language** builds the reading and writing skills for studying in English and Japanese.",
       {key:"Belonging is built, by newcomers and by the societies they join. Studying it carefully, with evidence and respect, is one way to help build it well. Thank you for learning with us."}
@@ -2019,7 +2019,7 @@ ICA.addUnit({
    {id:"hometown-association", term:"Hometown association", def:"An organization of migrants from the same town or region that raises money and organizes projects, such as roads or schools, back home.", codex:"transnationalism"},
    {id:"social-remittances", term:"Social remittances", def:"Ideas, practices, identities and social connections that travel with migrants between communities (Levitt, 1998); they can flow in both directions.", codex:"transnationalism"},
    {id:"methodological-nationalism", term:"Methodological nationalism", def:"The habit in research of treating the nation-state as the natural container of social life, so that cross-border processes are overlooked (Wimmer and Glick Schiller, 2002).", codex:"transnationalism"},
-   {id:"superdiversity", term:"Superdiversity", def:"Vertovec’s term (2007) for diversity shaped by many cross-cutting differences, such as origin, legal status, rights, skills, age and time since arrival, not just ethnicity.", codex:"transnationalism"},
+   {id:"superdiversity", term:"Superdiversity", def:"Vertovec’s term (2007) for diversity shaped by many cross-cutting differences, such as origin, legal status, rights, skills, age and time since arrival, as well as ethnicity.", codex:"transnationalism"},
    {id:"diaspora", term:"Diaspora", def:"A community dispersed across borders that keeps an orientation to a real or imagined homeland and a distinct identity over time. It is also a claim people and states make.", codex:"diaspora"},
    {id:"diaspora-engagement", term:"Diaspora engagement", def:"Policies and institutions through which origin states reach out to emigrants and their descendants, such as diaspora offices, external voting, dual citizenship and diaspora bonds.", codex:"diaspora"},
    {id:"return-migration", term:"Return migration", def:"Moving back to one’s country or place of origin after a significant time elsewhere, whether voluntary, assisted or forced.", codex:"return-migration"},

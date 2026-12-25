@@ -428,7 +428,7 @@ ICA.addUnit({
         {
           h:"～ようにする: making a point of it",
           body:[
-            "Add する to ように and you get [[you-ni-suru|～ようにする]]: “make sure to”, “try to”, “make a point of”. It describes an effort you keep making, not a single action.",
+            "Add する to ように and you get [[you-ni-suru|～ようにする]]: “make sure to”, “try to”, “make a point of”. It describes an effort you keep making.",
             {
               ex:"毎日三十分は歩くようにしています。\nI make sure I walk for at least thirty minutes every day.\n\n夜は[遅]{おそ}くまでスマホを見ないようにしています。\nI try not to look at my phone late at night.\n\nこれからは気をつけるようにします。\nI’ll be careful from now on.",
               label:"～ようにする"
@@ -640,10 +640,10 @@ ICA.addUnit({
           id:"e3u9-l6-x11",
           after:7,
           type:"type",
-          hint2:"よう + に + しています: a habit you keep up on purpose.",
+          hint2:"よう + に + しています: a habit you make an effort to keep up.",
           q:"Mariya wants to get better at listening, so she has made it a habit. Type the ending: 「毎日、英語のニュースを聞く（　）。」 (“I make a point of listening to the news in English every day.”)",
           answer:["ようにしています", "ようにしている"],
-          hint:"A habit you keep up on purpose: ように + する, in the ～ている form.",
+          hint:"A habit you make an effort to keep up: ように + する, in the ～ている form.",
           wrongs:[
             {v:"ようになりました", why:"～ようになる reports a change that came about. Mariya keeps up her habit with her own effort, so it’s ～ようにしています."},
             {v:"ようにしてください", why:"With ～ようにしてください, you ask someone else to make sure of something. Mariya is talking about her own habit."},
@@ -829,7 +829,7 @@ ICA.addUnit({
         {
           h:"Modest announcements",
           body:[
-            "There is one important extra use. People often announce their **own** decisions with ～ことになりました, especially big personal news. This sounds modest. The news is presented as the way things worked out, not as “I, I, I”.",
+            "There is one important extra use. People often announce their **own** decisions with ～ことになりました, especially big personal news. This sounds modest. The news is presented as the way things worked out.",
             {
               ex:"[実]{じつ}は、[結婚]{けっこん}することになりました。\nActually, we’re getting married.\n\nこのたび、国へ帰ることになりました。\nI’m going back to my home country.",
               label:"Modest announcements"
@@ -1493,7 +1493,7 @@ ICA.addUnit({
               ex:"あの[優]{やさ}しい人が、そんなことを言うはずがありません。\nThere’s no way someone that kind would say a thing like that.\n\nこんなに[難]{むずか}しい問題が、[一日]{いちにち}でできるはずがない。\nThere’s no way anyone can do such a hard problem in a day.",
               label:"はずがない"
             },
-            "Compare the weaker ～ないはず: トビーさんは[来]{こ}ないはずです (I expect Toby isn’t coming) is a calm expectation. トビーさんが[来]{く}るはずがありません (there’s no way Toby is coming) rules it out."
+            "Compare the weaker ～ないはず: トビーさんは[来]{こ}ないはずです (I expect Toby isn’t coming) is only an expectation. トビーさんが[来]{く}るはずがありません (there’s no way Toby is coming) rules it out."
           ]
         },
         {
@@ -1708,7 +1708,7 @@ ICA.addUnit({
           id:"e3u9-l3-x6",
           after:11,
           type:"mcq",
-          q:"A friend has had a cough for two weeks, and he hates going to the doctor. You want to suggest, kindly, that he sees a doctor. Which is the best choice?",
+          q:"A friend has had a cough for two weeks, and he hates going to the doctor. You want to suggest politely that he sees a doctor. Which is the best choice?",
           options:[
             {t:"病院に行ったほうがいいよ。", ok:true, why:"When you want to give a friend some advice, you usually say ～たほうがいい."},
             {t:"病院に行くべきだよ。", why:"べき is for a duty or a principle. To a friend with a cough, it can sound like a lecture and not like a kind suggestion."},
@@ -2218,9 +2218,9 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Asking gently",
+          h:"Asking politely",
           body:[
-            "The last row, ～ていただきたい, is the humble partner of ～てほしい; with のですが it becomes a soft, indirect request. Among friends and family, ～てほしいんだけど… is a common, gentle way to ask: ちょっと[手伝]{てつだ}ってほしいんだけど (I’d like you to help a bit, if that’s OK).",
+            "The last row, ～ていただきたい, is the humble partner of ～てほしい; with のですが it becomes a soft, indirect request. Among friends and family, ～てほしいんだけど… is a common, soft way to ask: ちょっと[手伝]{てつだ}ってほしいんだけど (I’d like you to help a bit, if that’s OK).",
             {
               tip:"～てほしい is perfect for talking **about** people to someone else, and for wishes that can’t be requests at all: [両親]{りょうしん}には[長生]{ながい}きしてほしい (I want my parents to live long)."
             }
@@ -2343,7 +2343,7 @@ ICA.addUnit({
           id:"e3u9-l4-x1",
           after:1,
           type:"mcq",
-          q:"Your roommate plays loud music late at night. In a calm talk, you say: “I’d like you not to play music late at night.” Which sentence says that?",
+          q:"Your roommate plays loud music late at night. In a friendly talk, you say: “I’d like you not to play music late at night.” Which sentence says that?",
           options:[
             {t:"夜[遅]{おそ}くに音楽をかけないでほしいです。", ok:true, why:"You use the ない-form with でほしい when you want someone else not to do something."},
             {t:"夜[遅]{おそ}くに音楽をかけたくないです。", why:"～たくない is about yourself, so this means “I don’t want to play music.” Your roommate is the one who plays it."},

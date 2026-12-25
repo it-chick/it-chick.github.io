@@ -5,13 +5,13 @@ ICA.addUnit({
  "n": 1,
  "title": "The Art and Science of Everyday Life",
  "icon": "🫖",
- "blurb": "A warm first look at the skills behind daily life: where the field comes from, five parts of a steady life, gentle routines, and a map of your own week.",
+ "blurb": "A first look at the skills behind daily life: where the field comes from, five parts of a steady life, routines, and a map of your own week.",
  "goals": [
   "Say what home economics is, and why it belongs to everyone",
   "See how home, food, money, making and people hold one another up",
   "Build a small routine that still works on a tired day",
   "Fit advice to your own culture, budget and season of life",
-  "Draw your week, and make one small thing easier or cozier"
+  "Draw your week, and make one thing easier or more comfortable"
  ],
  "read": [],
  "checkpoint": [
@@ -489,7 +489,7 @@ ICA.addUnit({
         "**What feels good about it?** Think about a smell, a sound or a memory."
        ]
       },
-      "Write one short line for each. “I don’t know yet” is a fine answer to the first one. It’s how all the good experiments begin."
+      "Write one short line for each. “I don’t know yet” is a good answer to the first one. It’s how all the good experiments begin."
      ]
     },
     {
@@ -768,7 +768,7 @@ ICA.addUnit({
      "id": "h1u1-l1-x7",
      "after": 6,
      "type": "explain",
-     "q": "A friend says, “Home economics? So, muffins?” Answer kindly in three or four sentences.",
+     "q": "A friend says, “Home economics? So, muffins?” Answer in three or four sentences.",
      "size": "3–4 sentences",
      "model": "Muffins are welcome, but there’s more. Home economics studies how people live every day: food, money, homes, clothes and care. One of its first leaders tested the drinking water of a whole US state. In countries like Japan and Finland, all pupils learn it, because everybody has a daily life to look after.",
      "points": [
@@ -838,12 +838,12 @@ ICA.addUnit({
    "minutes": 50,
    "goals": [
     "Name the five parts, and say what each one gives you",
-    "Follow a problem or a small win from one part to the next",
+    "Follow a problem or a success from one part to the next",
     "Read a study about crafts without promising too much",
     "Find the part of your own week where a little help would go furthest"
    ],
    "hook": {
-    "q": "Imagine a week when the fridge breaks, dinners get expensive, and everyone is in a bad mood. Where would one small fix help the most?",
+    "q": "Imagine a week when the fridge breaks, dinners get expensive, and everyone is in a bad mood. Where would one fix help the most?",
     "options": [
      "With the food: find cheaper meals that need no fridge",
      "With people’s moods: ask everyone to be nicer",
@@ -917,7 +917,7 @@ ICA.addUnit({
     {
      "h": "How the parts hold one another up",
      "body": [
-      "The parts pull on each other. Sometimes that’s bad news, and one small problem travels. Read this chain from the top:",
+      "The parts pull on each other. Sometimes that’s bad news, and one problem travels. Read this chain from the top:",
       {
        "ol": [
         "**Home:** the lock on the window is broken, so the room is cold and noisy.",
@@ -997,13 +997,13 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Your turn: a kind look at five parts",
+     "h": "Your turn: a look at five parts",
      "body": [
       "Take a piece of paper, and write the five words down the side: home, food, money, making, people. Add a sixth if you like. Next to each one, write two short things:",
       {
        "ol": [
         "**One thing that already works.** Tiny is good. “The kettle is reliable” counts.",
-        "**One small wish.** Choose something that you could notice in a week."
+        "**One wish.** Choose something that you could notice in a week."
        ]
       },
       "Now look for a line between two parts. Would one wish help another one to come true? Draw an arrow.",
@@ -1090,7 +1090,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Five parts, all joined. When life wobbles, find one link that you can reach, and give it a gentle pull."
+       "key": "Five parts, all joined. When life wobbles, find one link that you can reach, and give it a pull."
       },
       "There’s a short version to come back to in {{life-five-parts}}."
      ]
@@ -1269,7 +1269,7 @@ ICA.addUnit({
      "id": "h1u1-l2-x7",
      "after": 6,
      "type": "explain",
-     "q": "Think of a small good thing that could travel through **three** of the five parts. Describe the chain in three or four sentences.",
+     "q": "Think of a good thing that could travel through **three** of the five parts. Describe the chain in three or four sentences.",
      "size": "3–4 sentences",
      "model": "I learn to bake a simple flat bread, so that’s making. We eat it with whatever is in the fridge, and that helps with food. I buy less ready-made bread, so there’s a little more money at the end of the week. My neighbor smells it and comes over, so people is in there too.",
      "points": [
@@ -1280,7 +1280,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Now try one gentle pull on the chain. Choose something so small that it’s nearly funny.",
+    "intro": "Now try one pull on the chain. Choose something so small that it’s nearly funny.",
     "tasks": [
      {
       "t": "One link, this week",
@@ -1300,7 +1300,7 @@ ICA.addUnit({
       "write": "Already working: 1… 2… 3…"
      }
     ],
-    "proof": "One small step and what it changed, or a list of three things that already work."
+    "proof": "One step and what it changed, or a list of three things that already work."
    },
    "sources": [
     {
@@ -1425,7 +1425,7 @@ ICA.addUnit({
      "h": "How a habit grows",
      "body": [
       "A **[[life-habit|habit]]** is something that you do almost without deciding. You come in, and your hand finds the light switch. The thing that starts it is called a **[[life-cue|cue]]**: a place, a time, or something that has just happened.",
-      "In 2010, Phillippa Lally and her colleagues in London published a study of how that happens. Volunteers chose one small new action and tied it to a daily moment. Each day they noted whether they’d done it, and how automatic it felt.",
+      "In 2010, Phillippa Lally and her colleagues in London published a study of how that happens. Volunteers chose one new action and tied it to a daily moment. Each day they noted whether they’d done it, and how automatic it felt.",
       {
        "fig": "<svg viewBox=\"0 0 340 250\"><defs><marker id=\"h1u1l3a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><path class=\"d-ink\" d=\"M40 16 V200 H328\" stroke-width=\"2\"/><path class=\"d-lup\" d=\"M42 192 C80 96 120 62 200 50 C250 43 290 42 324 41\" stroke-width=\"4\" fill-opacity=\"0\"/><circle class=\"d-panel\" cx=\"112\" cy=\"84\" r=\"8\" stroke-width=\"3\"/><path class=\"d-rosel\" d=\"M178 122 L124 91\" stroke-width=\"3\" marker-end=\"url(#h1u1l3a)\"/><text x=\"184\" y=\"124\" text-anchor=\"start\">one missed day:</text><text x=\"184\" y=\"142\" text-anchor=\"start\">keep going</text><text class=\"s\" x=\"50\" y=\"26\" text-anchor=\"start\">feels automatic</text><text class=\"s\" x=\"76\" y=\"186\" text-anchor=\"start\">feels like work</text><text class=\"s\" x=\"184\" y=\"222\" text-anchor=\"middle\">weeks go by</text><text class=\"s\" x=\"184\" y=\"241\" text-anchor=\"middle\">fast at first, then slower, then steady</text></svg>",
        "alt": "A curve that starts low, where the action feels like work. It climbs quickly at first, then more slowly, and then stays steady where it feels automatic. A small circle on the curve marks one missed day, and the curve continues without a drop.",
@@ -1434,14 +1434,14 @@ ICA.addUnit({
       "The curve climbs quickly at first and then levels off. For the person in the middle it took 66 days. Simple actions, like drinking water, usually became automatic sooner than harder ones, like exercise.",
       "And the famous 21 days? That number is often traced to a book from 1960 by a plastic surgeon. He had noticed that patients needed *at least* about three weeks to get used to a new face. That’s a very different thing from learning to do the dishes after dinner.",
       {
-       "key": "Expect weeks or months, not a magic number. One missed day changes almost nothing. Just do it at the next cue."
+       "key": "Expect weeks or months. One missed day changes almost nothing. Just do it at the next cue."
       }
      ]
     },
     {
-     "h": "Build a gentle routine",
+     "h": "Build a routine",
      "body": [
-      "A gentle routine has three pieces. You can build one with a pencil and an old envelope.",
+      "A routine has three pieces. You can build one with a pencil and an old envelope.",
       {
        "ol": [
         "**An anchor.** This is something that already happens every day: the kettle boils, you lock the door, a child falls asleep. Tie the new thing to it. Say it as a sentence: “*When I’ve* put the kettle on, *I’ll* wipe the table.”",
@@ -1477,7 +1477,7 @@ ICA.addUnit({
     {
      "h": "When your hours keep changing",
      "body": [
-      "“Get up at six and drink lemon water.” Advice like that is written for somebody with quiet mornings. Perhaps you work nights, drive a taxi, wake up for a baby, or live with pain. Then use **[[life-anchor|anchors]]** instead of clock times.",
+      "“Get up at six and drink lemon water.” Advice like that is written for somebody with free mornings. Perhaps you work nights, drive a taxi, wake up for a baby, or live with pain. Then use **[[life-anchor|anchors]]** instead of clock times.",
       {
        "table": [
         [
@@ -1570,8 +1570,8 @@ ICA.addUnit({
         ]
        ]
       },
-      "Did you see the clever part? The anchor isn’t “at nine o’clock”. It’s the uniform, and that moves with the shift.",
-      "Check your own plan. Does the anchor really happen every day? Is the tiny version honestly tiny? Is rest written down? If so, it’s ready for its first try."
+      "Did you see the clever part? The anchor is the uniform, and that moves with the shift.",
+      "Check your own plan. Does the anchor really happen every day? Is the tiny version tiny enough? Is rest written down? If so, it’s ready for its first try."
      ]
     },
     {
@@ -1581,7 +1581,7 @@ ICA.addUnit({
        "table": [
         [
          "It’s easy to think",
-         "A kinder and truer way"
+         "A friendlier and truer way"
         ],
         [
          "“I missed a day, so I have to start again.”",
@@ -1633,7 +1633,7 @@ ICA.addUnit({
      "id": "h1u1-l3-x1",
      "after": 0,
      "type": "mcq",
-     "q": "Why do time-use surveys ask people to fill in a diary, and not just “How many hours of housework do you do?”",
+     "q": "Why do time-use surveys ask people to fill in a diary, when they could just ask, “How many hours of housework do you do?”",
      "options": [
       {
        "t": "A diary is quicker to fill in than one question",
@@ -1815,7 +1815,7 @@ ICA.addUnit({
      "id": "h1u1-l3-x7",
      "after": 7,
      "type": "explain",
-     "q": "A cousin wants to stretch every day but gives up each time after a week. Write a kind message with a better plan.",
+     "q": "A cousin wants to stretch every day but gives up each time after a week. Write a message with a better plan.",
      "size": "3–5 sentences",
      "model": "Hi! Try tying it to something that you do anyway: “When I’ve brushed my teeth, I’ll stretch my arms.” Start so small that it feels silly, and put on a song that you like. If you miss a day, just do it the next time you brush your teeth. It can take a couple of months to feel automatic, so there’s no hurry.",
      "points": [
@@ -1910,7 +1910,7 @@ ICA.addUnit({
       {
        "lead": "Think of a smell that means *home* to you. Is it frying garlic? Fresh bread? Fish on a grill, or cardamom in hot milk?"
       },
-      "Now imagine that a kind stranger brings you dinner instead. It’s warm, cheap and full of good things. It also tastes of nothing that you know.",
+      "Now imagine that a friendly stranger brings you dinner instead. It’s warm, cheap and full of good things. It also tastes of nothing that you know.",
       "That’s more or less what happened at **Hull-House** in Chicago. Jane Addams and Ellen Gates Starr had opened it in 1889 as a place for neighbors to meet, learn and get help. They saw that many families worked very long hours and had little time to cook.",
       "So they looked for the best science of the day, and found it in Boston. The New England Kitchen there sold plain, nourishing dishes. One of the people behind it was Ellen Swallow Richards, whom you met in lesson 1. Hull-House sent somebody to learn the method, and then opened a kitchen of its own.",
       "The soups were healthy and the prices were fair, and nearby factories bought some. But the neighbors came from Italy, Germany, Ireland, Greece, Russia and other places. They already had cuisines that they loved.",
@@ -1983,7 +1983,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "In many homes around the world, by the way, a cloth on the floor isn’t the *replacement* for a table. It’s the proper place to eat, and a very nice one."
+      "In many homes around the world, by the way, a cloth on the floor is the proper place to eat, and a very nice one."
      ]
     },
     {
@@ -2041,7 +2041,7 @@ ICA.addUnit({
       "Try this instead:",
       {
        "ol": [
-        "**Say the value, not the rule.** “I like to come into a calm kitchen.”",
+        "**Say the value behind the rule.** “I like to come into a tidy kitchen.”",
         "**Ask for theirs.** “I need to sit down after work.”",
         "**Find one version that serves both.** Maybe the sink is empty before breakfast, and nobody mentions it at night.",
         "**Try it for two weeks.** Then talk again, with something nice to drink."
@@ -2353,9 +2353,9 @@ ICA.addUnit({
       "how": [
        "Finish this sentence three times: “At home, it matters to me that…”",
        "Circle the one that matters most *this month*.",
-       "Write one tiny thing that would protect it."
+       "Write one thing that would protect it."
       ],
-      "write": "It matters to me that… Most of all this month… One tiny thing…"
+      "write": "It matters to me that… Most of all this month… One thing that would protect it…"
      },
      {
       "t": "Make one rule fit you",
@@ -2396,7 +2396,7 @@ ICA.addUnit({
    "goals": [
     "Draw a week on one page, with your own rows and letters",
     "Read the map: find the crowded spots, the rest and the repeats",
-    "Choose one small change, and test it gently",
+    "Choose one change, and test it",
     "Make a version for weeks with very little energy"
    ],
    "hook": {
@@ -2407,7 +2407,7 @@ ICA.addUnit({
      "About 500 hours"
     ],
     "answer": 1,
-    "reveal": "**About 52 hours.** That’s 60 minutes a week, for 52 weeks. It’s more than two whole days and nights. You won’t get it as one long vacation, of course. You’ll get it as sixty small minutes a week, and that’s enough to drink your tea while it’s hot."
+    "reveal": "**About 52 hours.** That’s 60 minutes a week, for 52 weeks. It’s more than two whole days and nights. You won’t get it as one long vacation, of course. You’ll get it as sixty separate minutes a week, enough to drink your tea while it’s hot."
    },
    "learn": [
     {
@@ -2416,7 +2416,7 @@ ICA.addUnit({
       {
        "lead": "Get a sheet of paper, a pen, and something nice to drink. Today you’ll draw your week so that you can see it all at once."
       },
-      "You’ll finish with two things: **a map of one ordinary week**, and **one small change** that makes it easier or cozier. That’s all. We’re not trying to change who you are.",
+      "You’ll finish with two things: **a map of one ordinary week**, and **one change** that makes it easier or more comfortable. That’s all. We’re not trying to change who you are.",
       {
        "table": [
         [
@@ -2445,7 +2445,7 @@ ICA.addUnit({
      "body": [
       "Make seven columns, one for each day. Start with the day that feels like the beginning to you. It could be Saturday, Sunday or Monday.",
       "Then make four rows. Most people can use *morning, afternoon, evening* and *night*. If your days don’t follow the sun, name the rows by events instead: *after I wake up, before work, work, after work*.",
-      "Four big rows are enough. You’re drawing a map, not a train schedule. A map leaves out the small details."
+      "Four big rows are enough for this map. A map leaves out the small details."
      ]
     },
     {
@@ -2474,8 +2474,8 @@ ICA.addUnit({
        "cap": "One letter for each box. Work happens at night here, so the mornings are full of S."
       },
       "Look at Tuesday, from top to bottom: sleep, school pickup, home jobs, work. That evening is a rush. Dinner has to be cooked, the uniform is still damp, and the bus won’t wait.",
-      "Now look at Monday morning. It’s calm, and it already says H. So here’s the idea: **on Monday morning, pack two work bags instead of one.** Two clean uniforms, two snacks that keep well, one charger for each.",
-      "It’s a tiny thing. But on Tuesday evening there’s one less job, and maybe even a story with the boy before the bus."
+      "Now look at Monday morning. It isn’t busy, and it already says H. So here’s the idea: **on Monday morning, pack two work bags instead of one.** Two clean uniforms, two snacks that keep well, one charger for each.",
+      "It takes very little time. But on Tuesday evening there’s one less job, and maybe even a story with the boy before the bus."
      ]
     },
     {
@@ -2510,9 +2510,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Step 4: choose one small thing",
+     "h": "Step 4: choose one thing",
      "body": [
-      "You can go for *easier* or for *cozier*. Both are good reasons. Here are some ideas that cost little or nothing:",
+      "You can go for *easier* or for *more comfortable*. Both are good reasons. Here are some ideas that cost little or nothing:",
       {
        "table": [
         [
@@ -2520,7 +2520,7 @@ ICA.addUnit({
          "Cozier"
         ],
         [
-         "Pack a bag at a calm time",
+         "Pack a bag when you aren’t in a hurry",
          "Put a lamp where the evening is dark"
         ],
         [
@@ -2570,7 +2570,7 @@ ICA.addUnit({
         ],
         [
          "The remaining hours",
-         "Whatever is easy and kind"
+         "Whatever is easy and does you good"
         ],
         [
          "Help that’s coming",
@@ -2590,7 +2590,7 @@ ICA.addUnit({
         "Draw the grid, with your own names for the rows.",
         "Fill in W, S, C, R and H, in that order.",
         "Look at the shape, and ask the four questions.",
-        "Choose one small thing, easier or cozier.",
+        "Choose one thing, easier or more comfortable.",
         "Write your sentence, your tiny version and your day to look back."
        ]
       },
@@ -2603,7 +2603,7 @@ ICA.addUnit({
       "You’ve finished when you can say yes to these:",
       {
        "list": [
-        "The map shows a week that really happened, not a dream week.",
+        "The map shows a week that really happened.",
         "Rest has its own boxes, or you’ve circled a box that could become rest.",
         "You can point to one crowded spot.",
         "You’ve chosen **one** change, and you could do its tiny version tonight.",
@@ -2652,7 +2652,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Draw the week you have. Find one crowded spot. Change one small thing, and look back in two weeks."
+       "key": "Draw the week you have. Find one crowded spot. Change one thing, and look back in two weeks."
       },
       "The steps are also in {{life-week-map}}. And if your drink has gone cold, make a fresh one. You’ve just drawn a whole week.",
       {
@@ -2850,7 +2850,7 @@ ICA.addUnit({
      "id": "h1u1-l5-x7",
      "after": 7,
      "type": "explain",
-     "q": "Describe one crowded spot in a week: yours, or the one in the model map. Then suggest one small change, with an anchor and a tiny version.",
+     "q": "Describe one crowded spot in a week: yours, or the one in the model map. Then suggest one change, with an anchor and a tiny version.",
      "size": "3–5 sentences",
      "model": "In the model map, Thursday is crowded, because the pickup and the evening are both filled with care. The change could be a trade: the sister cooks on Thursdays. The anchor is the school gate: “When I’ve picked him up, I’ll send her a message.” In the tiny version, they eat bread, eggs and tomatoes together and nobody cooks much.",
      "points": [
@@ -2870,7 +2870,7 @@ ICA.addUnit({
        "Put a dot on the map each time.",
        "On your day to look back, choose: keep it, change it or let it go."
       ],
-      "write": "My small change… Dots… What got easier or cozier… I’ll keep / change / let go…"
+      "write": "My change… Dots… What got easier or more comfortable… I’ll keep / change / let go…"
      },
      {
       "t": "Make one corner cozier",

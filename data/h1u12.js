@@ -5,11 +5,11 @@ ICA.addUnit({
  "n": 12,
  "title": "Knitting: Two Needles and a Rhythm",
  "icon": "🧣",
- "blurb": "Cast on, knit, purl and bind off, one small movement at a time. Then check your gauge, rescue a dropped stitch, and make a dishcloth or a scarf.",
+ "blurb": "Cast on, knit, purl and bind off, one movement at a time. Then check your gauge, rescue a dropped stitch, and make a dishcloth or a scarf.",
  "goals": [
   "Cast on, knit, purl and bind off, in the direction that suits your hands",
   "Measure your gauge, and predict the size of a finished piece",
-  "Repair a dropped stitch, and undo a mistake calmly",
+  "Repair a dropped stitch, and undo a mistake",
   "Follow a written pattern and a chart to make a dishcloth or a scarf"
  ],
  "read": [],
@@ -433,7 +433,7 @@ ICA.addUnit({
        "alt": "A metal needle goes through a hole in a flat tool. The holes get bigger from left to right, and have numbers above them.",
        "cap": "No number on the needle? Push it through a needle gauge. The hole that just fits is the size. This tool uses US numbers."
       },
-      "Thicker yarn needs thicker needles. These are common pairs from the Craft Yarn Council. They’re a starting point, not a law.",
+      "Thicker yarn needs thicker needles. These are common pairs from the Craft Yarn Council. They’re a starting point.",
       {
        "table": [
         [
@@ -827,7 +827,7 @@ ICA.addUnit({
       "how": [
        "Find or borrow medium yarn (4) in a light color, and needles of about 5 mm. Libraries, neighbors and repair cafés often have some.",
        "No needles? Two smooth, round chopsticks and thick yarn are enough to practice. Put a rubber band on one end of each.",
-       "Hold a needle in each hand. Swap them. Which way feels calmer?"
+       "Hold a needle in each hand. Swap them. Which way feels easier?"
       ],
       "write": "My yarn: … My needles: … mm. I’ll start with the working needle in my … hand."
      }
@@ -1023,7 +1023,7 @@ ICA.addUnit({
        "cap": "**Continental:** the yarn runs over the index finger of the waiting hand.",
        "hand": true
       },
-      "If you crochet, try continental first. Your yarn hand already knows that job. If you’ve never held yarn, try English first, because the photos below show it. Then stay with whatever feels calmer."
+      "If you crochet, try continental first. Your yarn hand already knows that job. If you’ve never held yarn, try English first, because the photos below show it. Then stay with whatever feels easier."
      ]
     },
     {
@@ -1116,7 +1116,7 @@ ICA.addUnit({
         [
          "Tight stitches that won’t move",
          "The yarn is pulled hard after each stitch",
-         "Make stitches on the thick part of the needle, not on the thin tip"
+         "Make stitches on the thick part of the needle"
         ]
        ]
       },
@@ -1352,7 +1352,7 @@ ICA.addUnit({
      "q": "A friend shows you a first swatch. It started with 20 stitches and has 26 now. It gets wider and wider. What do you say?",
      "model": "You’re knitting, and it’s holding together! It gets wider because you have six extra stitches. Look at the start of each row. If the yarn goes up over the needle, the first stitch looks like two. Pull the yarn down and to the back before you begin. Then count after every row, so you catch it early.",
      "points": [
-      "Is kind",
+      "Is friendly",
       "Says that extra stitches make it wider",
       "Names the start of the row, or yarn in front",
       "Suggests counting every row"
@@ -2033,7 +2033,7 @@ ICA.addUnit({
        ]
       },
       "What if you had cast on 100 stitches without a swatch, and your real gauge was 22? 100 ÷ 22 × 10 = 45.5 cm. That hat would fit a child.",
-      "So gauge isn’t a test that you pass or fail. It’s a small tool for making things in the size that you want, with the yarn that you have."
+      "So gauge is a tool for making things in the size that you want, with the yarn that you have."
      ]
     },
     {
@@ -2091,7 +2091,7 @@ ICA.addUnit({
        ]
       },
       "Did number 2 come out backward? Picture it. Many small stitches fit in a small space. To get fewer, make each one bigger, with a bigger needle.",
-      "The Digital Foundations unit *Spreadsheets from scratch* is useful here. One small sheet can do this math for every project that you ever make.",
+      "The Digital Foundations unit *Spreadsheets from scratch* is useful here. One sheet can do this math for every project that you ever make.",
       {
        "h": "Where you’ll see this"
       },
@@ -2451,7 +2451,7 @@ ICA.addUnit({
         ],
         [
          "Straight below the needle, in one column",
-         "Drop that stitch on purpose, and climb up again with the hook"
+         "Let that stitch drop, and climb up again with the hook"
         ],
         [
          "Many rows down, across the row",
@@ -2941,7 +2941,7 @@ ICA.addUnit({
         [
          "It feels like",
          "A small puzzle",
-         "A long, calm walk"
+         "A long walk"
         ]
        ]
       },
@@ -3019,7 +3019,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Pattern 2: a scarf for calm evenings",
+     "h": "Pattern 2: a scarf",
      "body": [
       {
        "ol": [

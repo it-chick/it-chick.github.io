@@ -326,7 +326,7 @@ ICA.addUnit({
     {h:"A song that you probably know", body:[
       "More than a hundred years ago, the composer Mykola Leontovych worked for about ten years on one short piece for choir. He had taken an old village song and built something bright around it. The words are about a swallow that flies into a house and promises a good year. The song is called “Shchedryk”.",
       "In 1919, a short-lived Ukrainian republic was fighting to survive. Its leaders sent a choir on tour through Europe, so that people would hear that the country existed. The republic was lost, but the choir went on, and in October 1922 it sang in New York. In 1936, Peter Wilhousky, an American whose family had Ukrainian roots, wrote English words about bells. Today the world sings it every winter as “Carol of the Bells”.",
-      "It’s a small story about a large question: how does a country make itself heard? This is a quiet lesson. The war appears in it, but the people come first. *Understanding today’s wars* (Social Science Primers) looks at the war itself."
+      "The story raises a large question: how does a country make itself heard? The war appears in this lesson, but the people come first. *Understanding today’s wars* (Social Science Primers) looks at the war itself."
     ]},
     {h:"1991: yes, in every region", body:[
       "Ukraine’s parliament declared independence in August 1991. On December 1, voters were asked to confirm it. About 84% of them took part, and more than 90% said yes. People had different reasons: hopes for a better life, their language and history, or the memory of Chornobyl and of how slowly the Soviet authorities had told them about it.",
@@ -338,7 +338,7 @@ ICA.addUnit({
       {table:[
         ["When","What people asked for","What happened"],
         ["October 1990","Students on hunger strike wanted new elections and no new union treaty with Moscow.","The head of the Soviet Ukrainian government resigned."],
-        ["November 2004 to January 2005, the [[eura-orange-revolution|Orange Revolution]]","An honest count. The official result named Viktor Yanukovych the winner, and observers reported serious fraud.","The Supreme Court ordered a new vote. Viktor Yushchenko won it."],
+        ["November 2004 to January 2005, the [[eura-orange-revolution|Orange Revolution]]","A fair count. The official result named Viktor Yanukovych the winner, and observers reported serious fraud.","The Supreme Court ordered a new vote. Viktor Yushchenko won it."],
         ["November 2013 to February 2014, the [[eura-euromaidan|Euromaidan]], or Revolution of Dignity","At first, an agreement with the EU that the government had stopped at the last minute. After police beat students, a government that answers to the law.","About a hundred people were killed, most of them protesters. President Yanukovych left Kyiv, and parliament voted to remove him."]
       ]},
       "Yanukovych had also won once, in 2010, in an election that international observers praised. Voters in the east and south supported him most. In the winter of 2013–2014, surveys showed that the country was divided about the protests.",
@@ -437,7 +437,7 @@ ICA.addUnit({
     ]},
     {id:"e4u29-l3-x7", after:4, type:"explain", q:"Explain why giving money and decisions to local communities could help people to trust their government more. Use one example of something that residents could see.", size:"3–4 sentences", hint:"What changed for a village head after 2015? What could a resident check with their own eyes?", model:"Before the reform, a village council had almost no money and had to ask a higher office for everything. After 2015, communities could join together and keep 60% of the income tax paid there. Residents could see the result, for example a warm kindergarten or a new bus. If something went wrong, they knew whom to ask. Neighbors also had to come together and decide. Researchers found that trust in local government did grow, and they think that deciding together was the main reason.", points:["Says how little money or power small councils had before","Mentions the 60% of income tax or the joining of communities","Gives a visible example","Links deciding together, or what people can check, to trust"]}
    ],
-   apply:{intro:"Two calm tasks. Choose one, or do both on different days.", tasks:[
+   apply:{intro:"Two tasks. Choose one, or do both on different days.", tasks:[
      {t:"One city, two spellings", how:["Choose Kyiv, Kharkiv, Odesa or Lviv.","Search for the name with its Ukrainian and its Russian spelling in one newspaper’s archive or in a library catalog.","Note about when the newspaper or library changed its spelling, if it did."], write:"City… Old spelling… New spelling… When it changed… What I think the reason was…"},
      {t:"Read something by somebody from Ukraine", how:["Choose one author: Serhiy Zhadan (poems and novels), Andrey Kurkov (novels, written in Russian), Serhii Plokhy (history) or Oksana Zabuzhko (essays and novels).","Read one poem, interview or book page.","Write down one sentence that you’d like to remember, in your own words."], write:"Author… What I read… In my own words… A question I’d ask the author…"}
    ], proof:"A few lines about a spelling, or a few lines about something that you read."},
@@ -454,7 +454,7 @@ ICA.addUnit({
   /* ===================== LESSON 4 ===================== */
   {id:"e4u29-l4",
   read: [{book:"ospol", where:"Chapter 13, section 13.1 “Contemporary Government Regimes: Power, Legitimacy, and Authority”", note:"A long section. The part on Belarus comes late, and shows how a government can steer what people hear. It covers only Belarus, not Moldova."}], title:"Belarus and Moldova", minutes:60,
-   hook:{q:"In October 2024, about 1.5 million people voted on whether to write the goal of joining the EU into Moldova’s constitution. By how many votes did “yes” win?", options:["About 10,000","About 100,000","About 300,000","About 600,000"], answer:0, reveal:"**About 10,000**: 50.35% to 49.65%. Inside Moldova, slightly more people voted no. The votes of Moldovans abroad decided it. In Belarus, four years earlier, people had asked for something simpler: an honest count. This lesson puts the two neighbors of Ukraine side by side."},
+   hook:{q:"In October 2024, about 1.5 million people voted on whether to write the goal of joining the EU into Moldova’s constitution. By how many votes did “yes” win?", options:["About 10,000","About 100,000","About 300,000","About 600,000"], answer:0, reveal:"**About 10,000**: 50.35% to 49.65%. Inside Moldova, slightly more people voted no. The votes of Moldovans abroad decided it. In Belarus, four years earlier, people had asked for something simpler: a fair count. This lesson puts the two neighbors of Ukraine side by side."},
    goals:[
      "Compare the political systems and foreign ties of Belarus and Moldova",
      "Explain what happened in Belarus in 2020, and what has happened since",
@@ -497,7 +497,7 @@ ICA.addUnit({
         ["President, November 2024","Sandu 55%, Alexandr Stoianoglo 45%","Stoianoglo won more votes inside the country. Voters abroad decided."],
         ["Parliament, September 2025","PAS 50.2% and 55 of 101 seats","Two parties were shut out two days before the vote. The opposition also said that too few polling stations opened in Russia and for people from Transnistria."]
       ]},
-      "Observers from ODIHR said that voters had a real choice in 2025. They also criticized those late decisions, illegal money and foreign interference. The opposition says that PAS talks about Europe and forgets prices and wages. Its supporters answer that EU law and EU money are the way to better wages. By December 2026, all groups of topics in the EU talks were open. Opening a topic is a beginning, not a promise of membership.",
+      "Observers from ODIHR said that voters had a real choice in 2025. They also criticized those late decisions, illegal money and foreign interference. The opposition says that PAS talks about Europe and forgets prices and wages. Its supporters answer that EU law and EU money are the way to better wages. By December 2026, all groups of topics in the EU talks were open. Opening a topic is only a beginning and doesn’t promise membership.",
       {ex:"Count for yourself. In the referendum, 749,719 people voted yes and 739,155 voted no.\n\n1. Difference: 749,719 − 739,155 = 10,564 votes.\n2. All valid votes: 749,719 + 739,155 = 1,488,874.\n3. Share of yes: 749,719 ÷ 1,488,874 = 0.5035, or **50.35%**.\n4. If just 5,283 people had changed from yes to no, the result would have changed.", label:"Example: how close is close?"}
     ]},
     {h:"What’s the language called?", body:[
@@ -517,7 +517,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Check Your turn, and common misconceptions", body:[
-      {ex:"1. It isn’t a recognized country, but it does exist: people work, vote, pay bills and go to school there. In law, it’s part of Moldova.\n2. The people whose home it is. A museum has objects and visitors. They have jobs, worries and phones.\n3. “Transnistria broke away from Moldova in the early 1990s, and no UN member recognizes it. Hundreds of thousands of people make a living there between two systems, and many of them have more than one passport.”", label:"One possible answer"},
+      {ex:"1. It does exist, although it isn’t recognized as a country: people work, vote, pay bills and go to school there. In law, it’s part of Moldova.\n2. The people whose home it is. A museum has objects and visitors. They have jobs, worries and phones.\n3. “Transnistria broke away from Moldova in the early 1990s, and no UN member recognizes it. Hundreds of thousands of people make a living there between two systems, and many of them have more than one passport.”", label:"One possible answer"},
       {table:[
         ["Misconception","Closer to the truth"],
         ["Belarusians support everything that their government does.","Tens of thousands marched in 2020. After that, speaking openly became dangerous."],

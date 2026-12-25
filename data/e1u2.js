@@ -16,7 +16,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 ===================== */
   {id:"e1u2-l1", title:"Formal and informal choices", minutes:50,
-   hook:{q:"A classmate tells you: “Never use phrasal verbs in academic writing.” Which sentence shows that this advice is too simple?", options:["The team carried out interviews in four districts.","We didn’t get much data.","Lots of studies say this.","The results were really nice."], answer:0, reveal:"**“Carried out” is a phrasal verb, and it is completely normal in research articles.** So are “set up” and “point out”, and other multi-word verbs such as “focus on” and “rely on”. The real advice is narrower. Some phrasal verbs, such as “look into” or “come up with”, sound conversational. A single verb such as “investigate” or “devise” is often more precise. The other three sentences each have a different informal feature (a contraction, “lots of”, “really nice”). This lesson sorts out which choices matter and why."},
+   hook:{q:"A classmate tells you: “Never use phrasal verbs in academic writing.” Which sentence shows that this advice is too simple?", options:["The team carried out interviews in four districts.","We didn’t get much data.","Lots of studies say this.","The results were really nice."], answer:0, reveal:"**“Carried out” is a phrasal verb, and it is standard in research articles.** So are “set up” and “point out”, and other multi-word verbs such as “focus on” and “rely on”. The real advice is narrower. Some phrasal verbs, such as “look into” or “come up with”, sound conversational. A single verb such as “investigate” or “devise” is often more precise. The other three sentences each have a different informal feature (a contraction, “lots of”, “really nice”). This lesson sorts out which choices matter and why."},
    goals:[
      "Explain what “formal” means in academic English, and why it is about precision more than long words",
      "Replace contractions, conversational phrasal verbs, the general “you” and vague words in a formal essay",
@@ -31,10 +31,10 @@ ICA.addUnit({
       {list:[
         "**Precise.** Each word says exactly what you mean: “increased by 12%” rather than “went up a lot”.",
         "**Written, not spoken.** It avoids features of conversation such as contractions (“don’t”), fillers (“like”, “you know”) and chatty phrases (“at the end of the day”).",
-        "**Focused on the ideas.** The writing keeps attention on the evidence and the argument, not on the writer’s feelings or the reader’s daily life."
+        "**Focused on the ideas.** The writing keeps attention on the evidence and the argument. The writer’s feelings and the reader’s daily life stay out."
       ]},
       {key:"Formal does not mean long or complicated words. “Use” is better than “utilize” in most sentences. The goal is precision, not decoration."},
-      "Register also changes with the genre (the type of text). A research article, a lab report and an exam essay are usually quite formal. A reflective journal, a blog post or a short email to a classmate can be less formal. This app is written in a plain, friendly style on purpose, with contractions and “you”, because it is a set of lessons, not an essay. The examples in this unit show the style of a **formal academic essay or report**, and every rule here assumes that context."
+      "Register also changes with the genre (the type of text). A research article, a lab report and an exam essay are usually quite formal. A reflective journal, a blog post or a short email to a classmate can be less formal. This app is written in a plain, friendly style, with contractions and “you”, because it is a set of lessons. The examples in this unit show the style of a **formal academic essay or report**, and every rule here assumes that context."
     ]},
     {h:"Contractions", body:[
       "A [[contraction]] joins two words and replaces some letters with an apostrophe: “don’t” (do not), “it’s” (it is or it has), “they’re” (they are), “won’t” (will not), “can’t” (cannot). Contractions are correct English, and everyone uses them in speech. But most formal academic genres avoid them.",
@@ -97,7 +97,7 @@ ICA.addUnit({
       ]},
       "Avoid other conversational habits in a formal essay. These are exclamation marks, lots of rhetorical questions (one, well placed, can work), “like” as a filler, and clichés such as “in today’s world” or “since the dawn of time”.",
       {tip:"Watch “much” and “many” when you replace “a lot of”. “Many” goes with countable plurals (many studies, many farmers). “Much” goes with uncountable nouns (much research, much evidence). In positive statements “much” can sound stiff, so “a great deal of” or “considerable” often reads better: “There is considerable evidence that…”. Lesson 3 explains countable and uncountable nouns."},
-      {warn:"“And” or “But” at the start of a sentence is not a grammar mistake, and many good writers do it. In formal essays, though, many tutors prefer “In addition,” or “However,”. Follow your tutor or style guide; it is a style choice, not a rule of English."}
+      {warn:"“And” or “But” at the start of a sentence is not a grammar mistake, and many good writers do it. In formal essays, though, many tutors prefer “In addition,” or “However,”. Follow your tutor or style guide; it is a style choice."}
     ]},
     {h:"Spelling: pick one variety and stay with it", body:[
       "English has more than one standard spelling system. The two you will meet most are US and UK spelling. Both are correct. Australian, Canadian, Indian, Nigerian, Singaporean and other varieties each mix them in their own ways. What matters in academic writing is **consistency**: choose one and use it throughout, unless your university, journal or publisher asks for a particular one.",
@@ -113,9 +113,9 @@ ICA.addUnit({
       {tip:"Quotations keep their original spelling. If you quote an American source in a UK-spelled essay, don’t “correct” its spelling."}
     ]},
     {h:"Putting it together", body:[
-      "Here is how the changes work together. Each step fixes one feature, and the meaning becomes clearer at every step, and not only more formal.",
+      "Here is how the changes work together. Each step fixes one feature, and the text becomes clearer as well as more formal.",
       {fig:'<svg viewBox="0 0 340 352"><defs><marker id="e1u2m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-rose" x="10" y="10" width="320" height="52" rx="8" stroke-width="2"/><text x="20" y="32">Researchers haven’t looked into</text><text x="20" y="51">this stuff much.</text><path class="d-ink" d="M30,64 L30,92" stroke-width="2" marker-end="url(#e1u2m1)"/><text class="s" x="44" y="83">1 Contraction → full form</text><rect class="d-gold" x="10" y="96" width="320" height="52" rx="8" stroke-width="2"/><text x="20" y="118">Researchers have not looked into</text><text x="20" y="137">this stuff much.</text><path class="d-ink" d="M30,150 L30,178" stroke-width="2" marker-end="url(#e1u2m1)"/><text class="s" x="44" y="169">2 Phrasal verb → single verb</text><rect class="d-lup" x="10" y="182" width="320" height="52" rx="8" stroke-width="2"/><text x="20" y="204">Researchers have not investigated</text><text x="20" y="223">this stuff much.</text><path class="d-ink" d="M30,236 L30,264" stroke-width="2" marker-end="url(#e1u2m1)"/><text class="s" x="44" y="255">3 Vague words → specific words</text><rect class="d-sage" x="10" y="268" width="320" height="52" rx="8" stroke-width="2"/><text x="20" y="290">Few studies have investigated the</text><text x="20" y="309">long-term effects of night-shift work.</text><text class="s" x="170" y="342" text-anchor="middle">Same idea, more precise wording</text></svg>', alt:"Four boxes, top to bottom, joined by arrows. Box 1: Researchers haven’t looked into this stuff much. Arrow labeled 1, contraction to full form. Box 2: Researchers have not looked into this stuff much. Arrow labeled 2, phrasal verb to single verb. Box 3: Researchers have not investigated this stuff much. Arrow labeled 3, vague words to specific words. Box 4: Few studies have investigated the long-term effects of night-shift work.", cap:"Three small changes turn a spoken sentence into an academic one. The biggest gain is the last: saying exactly what “this stuff” was."},
-      "Notice step 3. “Not … much” became “Few studies”, and “this stuff” became the actual topic. That step needed knowledge of the subject, not just better vocabulary. Formal writing often forces you to decide what you really mean.",
+      "Notice step 3. “Not … much” became “Few studies”, and “this stuff” became the actual topic. That step needed knowledge of the subject as well as better vocabulary. Formal writing often forces you to decide what you really mean.",
       {table:[
         ["Common belief","Closer to the truth"],
         ["Formal writing uses long, rare words.","It uses precise words. Short common words are often best."],
@@ -259,7 +259,7 @@ ICA.addUnit({
       {tip:"One exception: when “however” means “in whatever way”, it is not a transition and takes no comma after it: “However the data are analyzed, the trend remains.”"}
     ]},
     {h:"Fragments", body:[
-      "A [[sentence-fragment]] is a piece of a sentence punctuated as if it were complete. In formal academic writing, fragments are almost always errors. (Journalists and novelists use them on purpose; essays and reports usually don’t.) The three most common kinds:",
+      "A [[sentence-fragment]] is a piece of a sentence punctuated as if it were complete. In formal academic writing, fragments are almost always errors. (Journalists and novelists use them for effect; essays and reports usually don’t.) The three most common kinds:",
       {table:[
         ["Fragment","Why","Fix"],
         ["Because fares were lower.","A dependent clause on its own","Ridership rose more in the second city because fares were lower."],
@@ -708,7 +708,7 @@ ICA.addUnit({
         ["must","strong deduction (a booster)","The error must have occurred during transfer."],
         ["should","recommendation, or expectation","Future studies should include rural areas."]
       ]},
-      {tip:"Many writers feel that “might” is slightly more tentative than “may”, and “could” is close to both. The differences are small and depend on context, so don’t worry about a precise ranking. What matters more is choosing one modal, not three."}
+      {tip:"Many writers feel that “might” is slightly more tentative than “may”, and “could” is close to both. The differences are small and depend on context, so you don’t need a precise ranking. What matters more is choosing only one modal."}
     ]},
     {h:"More hedging tools", body:[
       "Modals are not the only way to hedge. Academic writers combine several kinds of word. The Academic Phrasebank’s “Being cautious” page groups them by job: distancing the writer from a claim, giving explanations and results cautiously, advising caution, and avoiding over-generalization.",
@@ -730,7 +730,7 @@ ICA.addUnit({
       "For the matching scale of reporting verbs (proves, shows, suggests, may contribute to), see {{academic-style}} in Research Skills."
     ]},
     {h:"Boosters: when to sound sure", body:[
-      "Boosters include adverbs (**clearly, certainly, undoubtedly, definitely**), phrases (**in fact, indeed, it is clear that, there is no doubt that**) and strong reporting verbs (**demonstrate, establish, confirm, show**). Boosters are not wrong. They are right when:",
+      "Boosters include adverbs (**clearly, certainly, undoubtedly, definitely**), phrases (**in fact, indeed, it is clear that, there is no doubt that**) and strong reporting verbs (**demonstrate, establish, confirm, show**). Boosters are right when:",
       {list:[
         "the evidence is strong and consistent (“The data clearly show a decline: all 12 monitoring sites recorded lower levels.”);",
         "you are stating something well established in your field;",
@@ -753,7 +753,7 @@ ICA.addUnit({
         ["Over-hedging","It could possibly be suggested that scores might perhaps have risen.","Scores rose by 2 points."],
         ["Hedging the wrong part","Attendance may have risen by 12%. This proves the scheme works.","Attendance rose by 12%. This suggests that the scheme helped."]
       ]},
-      {tip:"Expectations about directness differ between academic traditions and languages, and between fields. Following the conventions of the place you are writing for is a practical skill, not a judgment on your own tradition."}
+      {tip:"Expectations about directness differ between academic traditions and languages, and between fields. Following the conventions of the place you are writing for is a practical skill, and your own tradition is just as good."}
     ]},
     {h:"Writing concisely", body:[
       "[[concision|Concision]] means using no more words than clarity needs. It is different from being short: cutting a definition, a hedge or a limitation makes a text shorter but less accurate. Edit for clarity first, length second.",
@@ -1206,7 +1206,7 @@ ICA.addUnit({
      {t:"get rid of (errors)", why:"“Get rid of” is conversational. The formal choice is “eliminate” or “remove”."},
      {t:"cut down on (costs)", why:"“Cut down on” is conversational. “Reduce” is shorter and more formal."}
    ]},
-   {id:"e1u2-q03", lesson:"e1u2-l1", level:1, q:"Which sentence uses an apostrophe that is fine in a formal report?", options:[
+   {id:"e1u2-q03", lesson:"e1u2-l1", level:1, q:"Which sentence uses an apostrophe that is correct in a formal report?", options:[
      {t:"The study’s main aim was to compare two clinics.", ok:true, why:"The apostrophe shows possession, not a contraction, so it’s completely formal."},
      {t:"The results weren’t clear.", why:"“Weren’t” is a contraction. Write “were not”."},
      {t:"It’s been difficult to recruit participants.", why:"“It’s” is a contraction of “it has”. Write “It has been…”."},

@@ -1,12 +1,12 @@
 /* Visual Design · Unit 7 · Layout and grids */
 ICA.addUnit({
   id:"d1u7", track:"d1", n:7, title:"Layout and grids", icon:"📐",
-  blurb:"Units 3 to 6 gave you the parts: space, alignment, color and type. This unit is about the whole page. You choose a page format and margins, use white space on purpose, build column, modular and baseline grids, and learn when to break them. You look at what eye-tracking research really shows about how people read a page. You put pictures and words together, keep many pages consistent, and make a layout work on a phone and on a wide screen. You start and finish the unit by laying out the same poster, and you make a magazine spread and its phone version.",
+  blurb:"Units 3 to 6 gave you the parts: space, alignment, color and type. This unit is about the whole page. You choose a page format and margins, plan your white space, build column, modular and baseline grids, and learn when to break them. You look at what eye-tracking research really shows about how people read a page. You put pictures and words together, keep many pages consistent, and make a layout work on a phone and on a wide screen. You start and finish the unit by laying out the same poster, and you make a magazine spread and its phone version.",
   goals:[
     "Choose a page format and set margins that fit the job",
     "Use white space to show structure, with a small set of spacing steps",
     "Build column, modular and baseline grids, and calculate them",
-    "Break a grid on purpose, once, for a clear reason",
+    "Break a grid once, for a clear reason",
     "Explain what eye-tracking studies show about reading paths, and what they don’t",
     "Combine pictures and text so that the words stay readable",
     "Keep many pages or screens consistent with a template and shared styles",
@@ -38,7 +38,7 @@ ICA.addUnit({
     {h:"From parts to pages", body:[
       {lead:"Units 3 to 6 gave you the parts of a design: space, alignment, color and type. This unit puts the parts on a page."},
       "**Layout** is the arrangement of everything on a page or screen: where each block goes, how big it is, and how much space is around it. A good layout makes the order of reading clear and makes the page look planned. You met the idea of a [[design-grid|grid]] in Unit 2, with the [[international-typographic-style|Swiss designers]] of the 1950s. This unit shows you how to use grids in your own work.",
-      {table:[["Lesson","Question"],["1 The page","What shape is the page, and how wide is the frame?"],["2 White space","How do I use empty space on purpose?"],["3 Columns","How many columns, and how wide?"],["4 Modules and baselines","How do I line things up across and down?"],["5 Breaking the grid","When should something step out of line?"],["6 Reading paths","Where do people look, really?"],["7 Images and text","How do pictures and words work together?"],["8 Many pages","How do I keep a set of pages consistent?"],["9 Screens","How does a layout change from phone to computer?"],["10 to 12","Practice: a magazine spread, its phone version, and the starting poster again"]]}
+      {table:[["Lesson","Question"],["1 The page","What shape is the page, and how wide is the frame?"],["2 White space","How do I use empty space well?"],["3 Columns","How many columns, and how wide?"],["4 Modules and baselines","How do I line things up across and down?"],["5 Breaking the grid","When should something step out of line?"],["6 Reading paths","Where do people look, really?"],["7 Images and text","How do pictures and words work together?"],["8 Many pages","How do I keep a set of pages consistent?"],["9 Screens","How does a layout change from phone to computer?"],["10 to 12","Practice: a magazine spread, its phone version, and the starting poster again"]]}
     ]},
     {h:"Your starting poster", body:[
       "Before you learn anything new, lay out one poster. In lesson 12 you will do the same task again, and the Design Lab will show the two versions side by side. Don’t study first. Do what feels right to you today.",
@@ -83,18 +83,18 @@ ICA.addUnit({
       "The **[[margin|margins]]** are the empty space between the edges of the page and the content. They are the outside part of the grid: in the Design Lab, the pink rectangle you see when **Grid** is on shows where the margins end.",
       "Margins do several jobs at once:",
       {list:[
-        "**They frame the content.** A clear border tells the eye where the design starts and stops. Text that runs close to the edge looks crowded, even when the rest of the page is calm.",
+        "**They frame the content.** A clear border tells the eye where the design starts and stops. Text that runs close to the edge looks crowded, even when the rest of the page has space.",
         "**They protect the content.** Printers and cutting machines are not exact, and most home and office printers can’t print to the edge of the paper. Thumbs hold the edges of booklets, and phone screens have rounded corners and system bars.",
-        "**They give the eye a rest.** Wide margins make a page feel calm and expensive; narrow ones make it feel busy and full. Both can be right for the job."
+        "**They give the eye a rest.** Wide margins make a page feel relaxed and expensive; narrow ones make it feel busy and full. Both can be right for the job."
       ]},
-      {fig:'<svg viewBox="0 0 340 200"><rect class="d-panel" x="20" y="10" width="120" height="170" stroke-width="2"/><rect class="d-inkf" x="24" y="14" width="80" height="10"/><rect class="d-softf" x="24" y="30" width="112" height="4"/><rect class="d-softf" x="24" y="38" width="112" height="4"/><rect class="d-softf" x="24" y="46" width="112" height="4"/><rect class="d-softf" x="24" y="54" width="112" height="4"/><rect class="d-softf" x="24" y="62" width="112" height="4"/><rect class="d-softf" x="24" y="70" width="90" height="4"/><rect class="d-gold" x="24" y="150" width="112" height="26" stroke-width="1.5"/><rect class="d-panel" x="200" y="10" width="120" height="170" stroke-width="2"/><rect class="d-inkf" x="216" y="28" width="70" height="10"/><rect class="d-softf" x="216" y="46" width="88" height="4"/><rect class="d-softf" x="216" y="54" width="88" height="4"/><rect class="d-softf" x="216" y="62" width="88" height="4"/><rect class="d-softf" x="216" y="70" width="88" height="4"/><rect class="d-softf" x="216" y="78" width="88" height="4"/><rect class="d-softf" x="216" y="86" width="60" height="4"/><rect class="d-gold" x="216" y="132" width="88" height="24" stroke-width="1.5"/><text x="80" y="196" text-anchor="middle" font-weight="bold">Too tight</text><text x="260" y="196" text-anchor="middle" font-weight="bold">Clear margins</text></svg>', alt:"Two flyers with the same content. On the left, the heading, the text lines and a box run almost to the edges of the page. On the right, the same content has a clear empty border on all sides, and it looks calmer.", cap:"The same content with tight margins and with clear margins."},
+      {fig:'<svg viewBox="0 0 340 200"><rect class="d-panel" x="20" y="10" width="120" height="170" stroke-width="2"/><rect class="d-inkf" x="24" y="14" width="80" height="10"/><rect class="d-softf" x="24" y="30" width="112" height="4"/><rect class="d-softf" x="24" y="38" width="112" height="4"/><rect class="d-softf" x="24" y="46" width="112" height="4"/><rect class="d-softf" x="24" y="54" width="112" height="4"/><rect class="d-softf" x="24" y="62" width="112" height="4"/><rect class="d-softf" x="24" y="70" width="90" height="4"/><rect class="d-gold" x="24" y="150" width="112" height="26" stroke-width="1.5"/><rect class="d-panel" x="200" y="10" width="120" height="170" stroke-width="2"/><rect class="d-inkf" x="216" y="28" width="70" height="10"/><rect class="d-softf" x="216" y="46" width="88" height="4"/><rect class="d-softf" x="216" y="54" width="88" height="4"/><rect class="d-softf" x="216" y="62" width="88" height="4"/><rect class="d-softf" x="216" y="70" width="88" height="4"/><rect class="d-softf" x="216" y="78" width="88" height="4"/><rect class="d-softf" x="216" y="86" width="60" height="4"/><rect class="d-gold" x="216" y="132" width="88" height="24" stroke-width="1.5"/><text x="80" y="196" text-anchor="middle" font-weight="bold">Too tight</text><text x="260" y="196" text-anchor="middle" font-weight="bold">Clear margins</text></svg>', alt:"Two flyers with the same content. On the left, the heading, the text lines and a box run almost to the edges of the page. On the right, the same content has a clear empty border on all sides, and it looks less crowded.", cap:"The same content with tight margins and with clear margins."},
       "Starting points, to adjust by eye: for an A4 or Letter flyer, about 12–20 mm (35–55 pt) on each side; for an A5 flyer, about 10 mm (about 28 pt). On a phone screen, apps and websites often keep 16–24 px on each side. For text near the edge of a print job, also check the safe area that Unit 11 explains."
     ]},
     {h:"Margins in books and spreads", body:[
-      "When pages are bound, two pages face each other. The pair of facing pages is called a **[[page-spread|spread]]**, and designers usually plan the spread, not the single page.",
+      "When pages are bound, two pages face each other. The pair of facing pages is called a **[[page-spread|spread]]**, and designers usually plan the whole spread.",
       "In a spread, the two margins next to the spine, the **[[inside-margin|inside margins]]**, meet in the middle. Many classic books make each inside margin narrow, so the two together look about as wide as one outside margin. The bottom margin is often the widest. One reason given is that a text block placed exactly in the middle of a page looks to many people as if it is a little too low.",
       {fig:'<svg viewBox="0 0 340 204"><rect class="d-panel" x="20" y="18" width="150" height="160" stroke-width="2"/><rect class="d-panel" x="170" y="18" width="150" height="160" stroke-width="2"/><rect class="d-softf" x="70" y="32" width="84" height="104"/><rect class="d-softf" x="186" y="32" width="84" height="104"/><path class="d-rose" d="M154 80 H186" stroke-width="2"/><text class="s" x="170" y="13" text-anchor="middle">inside</text><path class="d-rose" d="M170 18 V76" stroke-width="1" stroke-dasharray="2 3"/><path class="d-rose" d="M20 80 H70" stroke-width="2"/><text class="s" x="45" y="70" text-anchor="middle">outside</text><path class="d-rose" d="M112 136 V178" stroke-width="2"/><text class="s" x="112" y="196" text-anchor="middle">bottom: widest</text><path class="d-rose" d="M228 18 V32" stroke-width="2"/><text class="s" x="252" y="29" text-anchor="start">top</text></svg>', alt:"A two-page spread. Each page has a text block placed toward the spine and toward the top. The two inside margins together are about as wide as one outside margin, the top margin is small and the bottom margin is the widest.", cap:"Classic book margins on a spread: narrow inside, wider outside, widest at the bottom."},
-      "The typographer Jan Tschichold, writing in the mid-20th century, described a proportion of 2 : 3 : 4 : 6 for the inside, top, outside and bottom margins of a book. He and others reconstructed it by measuring old books. Treat it as a tradition to learn from, not as proof of how every medieval scribe worked: historians still argue about how exact those old methods were.",
+      "The typographer Jan Tschichold, writing in the mid-20th century, described a proportion of 2 : 3 : 4 : 6 for the inside, top, outside and bottom margins of a book. He and others reconstructed it by measuring old books. Treat it as a tradition to learn from: historians still argue about how exact those old methods were.",
       {tip:"In bookbinding, “gutter” can also mean the inside margins where the pages meet. In a layout grid, a [[gutter|gutter]] is the gap between two columns. The context tells you which one people mean."}
     ]},
     {h:"Measure real margins", body:[
@@ -112,10 +112,10 @@ ICA.addUnit({
       "**What you might find in Your turn 2.**",
       {list:[
         "**Book:** the inside margin is usually the narrowest, and the bottom is often the widest. Cheap paperbacks often have narrow margins everywhere, to save paper. Then the text runs close to the spine and is hard to read near the fold.",
-        "**Flyer:** many flyers use the same margin on all four sides, often about 10–15 mm. If something is very close to the edge, it is usually a picture that runs off the edge on purpose, or a mistake.",
+        "**Flyer:** many flyers use the same margin on all four sides, often about 10–15 mm. If something is very close to the edge, it is usually a picture that is meant to run off the edge, or a mistake.",
         "**App screenshot:** text usually starts about 16–24 px from each side, roughly a fingertip. Pictures often run edge to edge while the text keeps its margins."
       ]},
-      "If your book had equal margins, that is fine: modern books vary. The point is to notice that margins are decisions, not leftover space."
+      "Your book may have had equal margins, since modern books vary. Either way, someone decided how wide those margins should be."
     ]},
     {h:"From square to story", body:[
       "Now change a format in the Design Lab. When you change **Format**, the lab stretches the positions of the blocks to the new page. It doesn’t move them to sensible places. You have to lay out the page again, which is what designers do too.",
@@ -200,7 +200,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · White space as structure ===================== */
   {id:"d1u7-l2", title:"White space as structure", minutes:65,
    hook:{q:"A booking screen has five groups of information. A designer makes it clearer without changing any words, colors or sizes. What did she most likely change?", options:["The gaps: small inside each group, larger between groups","She made every gap the same size","She removed all the gaps to fit more on the screen"], answer:0,
-     reveal:"**The gaps.** In Unit 3 you saw that empty space makes a crowded design calmer and that near things look related. This lesson treats white space as a tool for the whole page. You meet two kinds of white space, leftover pockets to avoid, and a small set of spacing steps that keeps a layout consistent."},
+     reveal:"**The gaps.** In Unit 3 you saw that empty space makes a crowded design easier to look at and that near things look related. This lesson treats white space as a tool for the whole page. You meet two kinds of white space, leftover pockets to avoid, and a small set of spacing steps that keeps a layout consistent."},
    goals:[
      "Tell macro white space from micro white space",
      "Use smaller gaps inside groups and larger gaps between them",
@@ -258,8 +258,8 @@ ICA.addUnit({
     {h:"How much space is enough?", body:[
       "More white space is not always better. The right amount depends on the job:",
       {list:[
-        "**Dense on purpose:** a train schedule, a newspaper front page, a market flyer packed with weekly offers. Readers expect a lot of information. These designs still need space between groups, or the reader gets lost.",
-        "**Open on purpose:** a wedding invitation, a gallery poster, a product with one message. Space makes the one message stand out and feel calm.",
+        "**Dense for a reason:** a train schedule, a newspaper front page, a market flyer packed with weekly offers. Readers expect a lot of information. These designs still need space between groups, or the reader gets lost.",
+        "**Open for a reason:** a wedding invitation, a gallery poster, a product with one message. Space makes the one message stand out.",
         "**Too much:** when spreading things out breaks the groups, or a short text is set so loosely that its lines no longer feel connected."
       ]},
       "White space also helps access. W3C’s guidance on cognitive accessibility includes a design pattern called “Use white spacing”. Enough space between blocks of content helps people who find dense pages hard to read or remember. It helps everyone else too.",
@@ -292,7 +292,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Margin: two finger-widths on the left; the right edge stays ragged.\nTitle “Lentil soup”, large, with 3 empty lines above it at the top of the card.\n“Serves 4 · 40 minutes” on the very next line: 0 empty lines, because it belongs to the title.\n2 empty lines.\n“Ingredients” heading, then the six ingredients, one per line, no empty lines between them.\n2 empty lines.\n“Method” heading, then the four steps, each starting on a new line, 1 empty line only if a step runs over two lines.", label:"One possible plan"},
-      "Every gap is 0, 1, 2 or 3 lines, so the card has a calm rhythm. If you used 1 line between groups instead of 2, check that the groups are still clear: one line is a small step. The exact scale matters less than using the same few steps everywhere."
+      "Every gap is 0, 1, 2 or 3 lines, so the card has a regular rhythm. If you used 1 line between groups instead of 2, check that the groups are still clear: one line is a small step. The exact scale matters less than using the same few steps everywhere."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["The same gap everywhere","Small gaps inside groups, bigger gaps between them"],["A heading floating halfway between two paragraphs","Put it closer to the paragraph it introduces"],["Empty pockets in the middle of a page","Move spare space to the edges or around groups"],["Gaps of many slightly different sizes","Choose four or five steps and use only those"],["Filling every gap with clip art or extra text","Let white space frame the main message"],["Adding so much space to a schedule that the rows fall apart","Dense content still needs space between groups, not everywhere"]]}
@@ -423,7 +423,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Version A: each body column has Width 242 and starts at X 48 or 305. That is 3 grid columns each (242.5 rounded).\nVersion B:\nHeadline: X 48, Width 413.5 (5 columns).\nPicture: X 48, Width 328 (columns 1–4), height unchanged.\nCaption: X 390, Width 157 (columns 5–6), top level with the picture’s top.\nBody: two columns of 3, as before, a normal gap under the picture.", label:"Model answer to Your turn 2"},
-      "In version B the caption is easier to find, because it is next to the picture, and the narrow side column gives the page an uneven, lively shape. Version A is calmer. Both are on the same grid, so both look ordered. The space under the caption is not trapped: it is open to the right margin and frames the caption."
+      "In version B the caption is easier to find, because it is next to the picture, and the narrow side column gives the page an uneven, lively shape. Version A is quieter to look at. Both are on the same grid, so both look ordered. The space under the caption is not trapped: it is open to the right margin and frames the caption."
     ]},
     {h:"Thumbnails on a grid", body:[
       {h:"Your turn 3"},
@@ -437,7 +437,7 @@ ICA.addUnit({
       "Three sample sketches are described at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {table:[["Sketch","Spans","Feeling"],["1 Classic","Headline 6; picture 6; body 3 + 3; caption and quote inside the body columns","Calm, orderly"],["2 Side column","Headline 4; picture 4 with caption 2 beside it; body 4; quote 2 in the side column","Lively, easy to scan"],["3 Picture first","Picture 6 across the top half; headline 5; body 2 + 2; quote 2 in the third column","Strong, magazine-like"]]},
+      {table:[["Sketch","Spans","Feeling"],["1 Classic","Headline 6; picture 6; body 3 + 3; caption and quote inside the body columns","Orderly"],["2 Side column","Headline 4; picture 4 with caption 2 beside it; body 4; quote 2 in the side column","Lively, easy to scan"],["3 Picture first","Picture 6 across the top half; headline 5; body 2 + 2; quote 2 in the third column","Strong, magazine-like"]]},
       "If your three sketches all looked alike, try changing one big thing each time: where the picture goes, or how wide the main text is. The grid stays the same; the layouts change."
     ]},
     {h:"Common mistakes", body:[
@@ -552,12 +552,12 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Picture: 72, 72, 936 × 456: the top half of the post.\nTitle: “Repair Café”, 110 px, dark green, in row 4.\nTagline: “Bring something broken. Leave with it fixed.”, 46 px, two lines, in row 5.\nRow 6: calendar symbol and “Sunday, June 7” at X 72; clock and “1 to 4 p.m.” at X 392; map pin and “Library hall” at X 712. Symbols 40 px, orange; facts 34 px, orange, weight 600.\nThe bottom margin stays empty.", label:"Model answer to Your turn 2"},
-      "The three facts are easier to scan than one long line with dots between them, because each has its own module and symbol. The picture and the text now share edges, so the post looks planned, not just put there. The grid gave you all the positions; you only chose which modules to fill."
+      "The three facts are easier to scan than one long line with dots between them, because each has its own module and symbol. The picture and the text now share edges, so the post looks planned. The grid gave you all the positions; you only chose which modules to fill."
     ]},
     {h:"The baseline grid", body:[
-      "Columns and modules line up the edges of blocks. A **[[baseline-grid|baseline grid]]** lines up the lines of text themselves. It is a set of horizontal lines, evenly spaced, usually at the [[leading|leading]] of the body text. Every line of body text is placed on one of them.", "In the Design Lab, each line of text fills the band between two blue lines, so the letters are just above a line rather than exactly on it. That is fine: what matters is that the lines of two columns match each other.",
+      "Columns and modules line up the edges of blocks. A **[[baseline-grid|baseline grid]]** lines up the lines of text themselves. It is a set of horizontal lines, evenly spaced, usually at the [[leading|leading]] of the body text. Every line of body text is placed on one of them.", "In the Design Lab, each line of text fills the band between two blue lines, so the letters are just above a line rather than exactly on it. What matters is that the lines of two columns match each other.",
       {fig:'<svg viewBox="0 0 340 168"><g class="d-lup"><path d="M10 26 H160 M10 40 H160 M10 54 H160 M10 68 H160 M10 82 H160 M10 96 H160 M10 110 H160 M10 124 H160 M180 26 H330 M180 40 H330 M180 54 H330 M180 68 H330 M180 82 H330 M180 96 H330 M180 110 H330 M180 124 H330" stroke-width="0.8"/></g><rect class="d-softf" x="12" y="22" width="66" height="4"/><rect class="d-softf" x="12" y="36" width="66" height="4"/><rect class="d-softf" x="12" y="50" width="66" height="4"/><rect class="d-softf" x="12" y="78" width="66" height="4"/><rect class="d-softf" x="12" y="92" width="66" height="4"/><rect class="d-softf" x="88" y="28" width="66" height="4"/><rect class="d-softf" x="88" y="44" width="66" height="4"/><rect class="d-softf" x="88" y="60" width="66" height="4"/><rect class="d-softf" x="88" y="76" width="66" height="4"/><rect class="d-softf" x="88" y="92" width="66" height="4"/><rect class="d-softf" x="182" y="22" width="66" height="4"/><rect class="d-softf" x="182" y="36" width="66" height="4"/><rect class="d-softf" x="182" y="50" width="66" height="4"/><rect class="d-softf" x="182" y="78" width="66" height="4"/><rect class="d-softf" x="182" y="92" width="66" height="4"/><rect class="d-softf" x="258" y="22" width="66" height="4"/><rect class="d-softf" x="258" y="36" width="66" height="4"/><rect class="d-softf" x="258" y="50" width="66" height="4"/><rect class="d-softf" x="258" y="64" width="66" height="4"/><rect class="d-softf" x="258" y="78" width="66" height="4"/><text x="85" y="150" text-anchor="middle" font-weight="bold">Off the grid</text><text x="255" y="150" text-anchor="middle" font-weight="bold">On the grid</text></svg>', alt:"Two pairs of text columns drawn over evenly spaced blue lines. On the left, the second column has a different line spacing, so its lines fall between the lines of the first column. On the right, both columns are on the same blue lines, and the gap between paragraphs is exactly one line.", cap:"With a baseline grid, the lines of neighboring columns are at the same height."},
-      "Why bother? When lines in neighboring columns are at the same height, the page looks calm and solid. When they don’t, the eye notices a small jitter, even if it can’t say why. In print, lines on both sides of a thin sheet line up, so less text shows through from the back.",
+      "Why bother? When lines in neighboring columns are at the same height, the page looks solid. When they don’t, the eye notices a small jitter, even if it can’t say why. In print, lines on both sides of a thin sheet line up, so less text shows through from the back.",
       "Rules for working with a baseline grid:",
       {list:[
         "Set the grid to the leading of the body: with text at 10/14, the lines are 14 pt apart.",
@@ -656,8 +656,8 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 · Breaking the grid ===================== */
   {id:"d1u7-l5", title:"Breaking the grid", minutes:60,
-   hook:{q:"On a calm page where every block lines up, one photo is turned slightly and crosses the margin. Most readers see it first. Why?", options:["It is the only thing that doesn’t follow the order around it","Turned pictures are always bigger","People read pages from the outside in"], answer:0,
-     reveal:"**It breaks the order.** A grid makes everything line up, so the one thing that doesn’t stands out strongly. That is the power of breaking the grid, and also its risk: a break that looks like a mistake pulls attention just as strongly. This lesson shows how to break a grid on purpose, once, for a reason."},
+   hook:{q:"On a page where every block lines up, one photo is turned slightly and crosses the margin. Most readers see it first. Why?", options:["It is the only thing that doesn’t follow the order around it","Turned pictures are always bigger","People read pages from the outside in"], answer:0,
+     reveal:"**It breaks the order.** A grid makes everything line up, so the one thing that doesn’t stands out strongly. That is the power of breaking the grid, and also its risk: a break that looks like a mistake pulls attention just as strongly. This lesson shows how to break a grid once, for a reason."},
    goals:[
      "Name common ways of breaking a grid",
      "Tell a deliberate break from a near miss",
@@ -678,7 +678,7 @@ ICA.addUnit({
     ]},
     {h:"A clear break, not a near miss", body:[
       "The difference between a break and a mistake is how clear it is. A block that is 3 mm off the column looks like a mistake. A block that crosses the margin by a third of its width, or turns by 15 degrees, looks intended.",
-      {fig:'<svg viewBox="0 0 340 176"><g class="d-rose"><path d="M30 10 V140 M60 10 V140" stroke-width="1" stroke-dasharray="3 3"/><path d="M200 10 V140 M230 10 V140" stroke-width="1" stroke-dasharray="3 3"/></g><rect class="d-softf" x="30" y="20" width="110" height="5"/><rect class="d-softf" x="30" y="30" width="110" height="5"/><rect class="d-soft" x="34" y="48" width="106" height="44" stroke-width="1.5"/><rect class="d-softf" x="30" y="104" width="110" height="5"/><rect class="d-softf" x="200" y="20" width="110" height="5"/><rect class="d-softf" x="200" y="30" width="110" height="5"/><rect class="d-soft" x="172" y="48" width="138" height="44" stroke-width="1.5"/><rect class="d-softf" x="200" y="104" width="110" height="5"/><text x="85" y="162" text-anchor="middle" font-weight="bold">Near miss</text><text x="255" y="162" text-anchor="middle" font-weight="bold">Clear break</text></svg>', alt:"Two columns, each with a dashed guide line at the left edge. On the left, a picture starts a few units to the right of the guide line, so it looks slightly wrong. On the right, the picture sticks out far into the margin on purpose.", cap:"A small offset looks like a mistake. A big, clear one looks like a decision."},
+      {fig:'<svg viewBox="0 0 340 176"><g class="d-rose"><path d="M30 10 V140 M60 10 V140" stroke-width="1" stroke-dasharray="3 3"/><path d="M200 10 V140 M230 10 V140" stroke-width="1" stroke-dasharray="3 3"/></g><rect class="d-softf" x="30" y="20" width="110" height="5"/><rect class="d-softf" x="30" y="30" width="110" height="5"/><rect class="d-soft" x="34" y="48" width="106" height="44" stroke-width="1.5"/><rect class="d-softf" x="30" y="104" width="110" height="5"/><rect class="d-softf" x="200" y="20" width="110" height="5"/><rect class="d-softf" x="200" y="30" width="110" height="5"/><rect class="d-soft" x="172" y="48" width="138" height="44" stroke-width="1.5"/><rect class="d-softf" x="200" y="104" width="110" height="5"/><text x="85" y="162" text-anchor="middle" font-weight="bold">Near miss</text><text x="255" y="162" text-anchor="middle" font-weight="bold">Clear break</text></svg>', alt:"Two columns, each with a dashed guide line at the left edge. On the left, a picture starts a few units to the right of the guide line, so it looks slightly wrong. On the right, the picture clearly sticks out far into the margin.", cap:"A small offset looks like a mistake. A big, clear one looks like a decision."},
       "Rules that make a break work:",
       {ol:[
         "**Have a grid first.** A break only shows when everything else is in line.",
@@ -689,14 +689,14 @@ ICA.addUnit({
       ]},
       {key:"Line everything up, then let one thing step out, clearly, for a reason."}
     ]},
-    {h:"Breaking rules on purpose", body:[
+    {h:"Breaking rules for a reason", body:[
       "Breaking the grid has a history. From the late 1960s, designers such as Wolfgang Weingart in Basel broke Swiss order from inside the school that had taught it. In the 1990s, magazine designers such as David Carson layered and turned type in ways that ignored the grid almost completely. Unit 2 told this story; see {{rule-breaking-design|Psychedelia, punk and postmodern design}}.",
       "Even the grid’s strongest supporters treated it as a tool. A line from Müller-Brockmann’s *Grid Systems in Graphic Design* is often quoted: the grid system is “an aid, not a guarantee”. A grid helps you make good decisions; it doesn’t make them for you.",
       "On screens, a break needs extra care. The screen may be narrower, the text may be larger, or a [[screen-reader|screen reader]] may read the page aloud. Then an overlapping or turned element can cover words or appear in a confusing order. Check that the page still makes sense when the break is removed."
     ]},
     {h:"Find a break", body:[
       {h:"Your turn 1"},
-      "Find a real design that breaks its grid on purpose: a magazine page, a poster, a website, a book cover, a menu or an app screen.",
+      "Find a real design that clearly breaks its grid: a magazine page, a poster, a website, a book cover, a menu or an app screen.",
       {ol:[
         "Take a photo or a screenshot, or sketch it on paper.",
         "Mark the grid you can see: draw a few lines along the edges that most blocks share.",
@@ -709,14 +709,14 @@ ICA.addUnit({
       "**What you might find in Your turn 1.**",
       {list:[
         "**Magazine pages:** a photo that runs off the outside edge, or a large quote that crosses the gutter between two columns.",
-        "**Posters:** a turned “Sold out” or “New date” sticker, added over a calm layout. The break carries the newest information.",
+        "**Posters:** a turned “Sold out” or “New date” sticker, added over an orderly layout. The break carries the newest information.",
         "**Websites:** a product photo that overlaps the edge of a colored band, so the page feels less boxy.",
         "**Book covers:** big title letters that run off the edge, so you see only part of them."
       ]},
       "If you couldn’t say what the break points to, it may be decoration rather than a decision. That is worth noticing too."
     ]},
     {h:"One deliberate break", body:[
-      "Now add one break to a calm layout in the Design Lab. You will turn **Snap** off for the break only. With Snap on, the lab pulls blocks onto the grid, which is the opposite of what you want for this one block.",
+      "Now add one break to an orderly layout in the Design Lab. You will turn **Snap** off for the break only. With Snap on, the lab pulls blocks onto the grid, which is the opposite of what you want for this one block.",
       {h:"Your turn 2"},
       {lab:"design", tool:"layout", task:"d1u7-l5-s1", start:"social-square", textLabel:"Your brief", t:"Your turn 2: one deliberate break",
        prompt:"The lab opens the Repair Café square post. Add one clear break: a turned badge that says “Free”, crossing the bottom edge of the picture. Keep every other block on the grid, and keep the badge readable. Save.",
@@ -725,7 +725,7 @@ ICA.addUnit({
       "If the word Free goes behind the badge, tap the badge and use **↓ Send backward**. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Badge: Circle, 200 × 200 px, fill dark green #1D3B3A (the title’s color), Rotate −15°, X 760, Y 370, so it is centered at about x 860, y 470. Most of it covers the orange and blue-green waves, and its bottom crosses onto the cream background. It ends above the title, so the lab draws no red outline.\nText: “Free”, Inter 700, 56 px, cream #FBF7F0, Width 180, centered, Rotate −15°, on the middle of the circle. Contrast: about 11.3 : 1.\nWhy not the orange? The picture is full of #E07A4D, so an orange badge disappears into the waves. The contrast line can’t warn you about that, because it compares the text with the badge, not the badge with the picture. Check it with your eyes, or with the Squint test.\nEverything else: unchanged and on the grid.", label:"Model answer to Your turn 2"},
+      {ex:"Badge: Circle, 200 × 200 px, fill dark green #1D3B3A (the title’s color), Rotate −15°, X 760, Y 370, so it is centered at about x 860, y 470. Most of it covers the orange and blue-green waves, and its bottom crosses onto the cream background. It ends above the title, so the lab draws no red outline.\nText: “Free”, Inter 700, 56 px, cream #FBF7F0, Width 180, centered, Rotate −15°, on the middle of the circle. Contrast: about 11.3 : 1.\nWhy not the orange? The picture is full of #E07A4D, so an orange badge disappears into the waves. The contrast line can’t warn you about that, because it only compares the text with the badge. Check it with your eyes, or with the Squint test.\nEverything else: unchanged and on the grid.", label:"Model answer to Your turn 2"},
       "The badge is the only angled shape on the post, so the eye goes there right after the title. Because it crosses the picture’s edge, it also ties the picture and the text area together. If you placed it over the title, the break would compete with the main message instead of adding to it."
     ]},
     {h:"Two breaks, one choice", body:[
@@ -800,7 +800,7 @@ ICA.addUnit({
      {t:"Collect breaks", how:["Photograph three grid breaks you see this week: posters, magazine covers, store windows, apps.","Sort them: clear decision or near miss?"]},
      {t:"Reflect", how:["Do you tend to break rules too much or too little?","Which kind of break do you like best, and for what kind of message?"]}
    ], proof:"A photo or sketch of a real grid break with notes, a saved post with one turned badge and two thumbnail versions with different breaks."},
-   read:[{book:"gdppf", where:"Chapter 1 “Design History”, Section 1.8 “Post Modern”", note:"Optional. Weingart, Greiman and Carson broke Swiss grids on purpose."}],
+   read:[{book:"gdppf", where:"Chapter 1 “Design History”, Section 1.8 “Post Modern”", note:"Optional. Weingart, Greiman and Carson deliberately broke Swiss grids."}],
    sources:[
      {t:"Graphic Design and Print Production Fundamentals, 1.8 Post Modern (BCcampus)", url:"https://opentextbc.ca/graphicdesign/chapter/1-8-post-modern/"}
    ]
@@ -885,9 +885,9 @@ ICA.addUnit({
         "People usually start at the biggest, boldest or most contrasting thing, often a face or a large word, wherever it is on the page.",
         "Small text at the bottom is often missed in five seconds, even if it holds the date or the price.",
         "Two things of similar weight split the first look: some people start at one, some at the other.",
-        "If the reader’s order matched yours, your hierarchy is working. If not, strengthen your first item or calm the thing that stole the first look."
+        "If the reader’s order matched yours, your hierarchy is working. If not, strengthen your first item or tone down the thing that stole the first look."
       ]},
-      "One person is not research, but it is far better than no test. Two or three people often show the same problem."
+      "A test with one person is far better than no test. Two or three people often show the same problem."
     ]},
     {h:"Design the path", body:[
       "You can’t force a path, but you can make one easy to follow:",
@@ -905,7 +905,7 @@ ICA.addUnit({
       {lab:"design", tool:"layout", task:"d1u7-l6-s1", start:"screen-cluttered", textLabel:"Your brief", t:"Your turn 2: clear the path",
        prompt:"The lab opens a booking screen where a loud badge, a big orange button and bright icons pull the eye away from booking. Plan the path you want, then change the screen so that the eye goes from the restaurant to the details to Reserve. Check with the Squint test and save.",
        text:"**Clear the path.**\n\nThe screen for our practice restaurant, Lantern Noodle Bar, should help people book a table. The path you want is: **1** the restaurant’s name, **2** the date, time and people, **3** the **Reserve** button.\n\n1. Turn on **Squint test**. Write down the first three things you notice. Turn it off.\n2. Calm the things that steal attention. For example: make the badge smaller and move it to a corner of the picture, or delete it (the circle and its words are two blocks, so it takes two deletes); make the three icons gray and smaller; change the picture’s **Pattern colors** to something calmer, such as **Grays only**.\n3. Turn **ORDER DELIVERY INSTEAD** into a quiet choice. Tap the orange pill and delete it with **🗑 Delete**. Then tap the words, retype them as “Order delivery instead”, and make them small and plain.\n4. **Cancel** is beside Reserve, so a wider button would cover it. Move it first: tap **Cancel** and set **X** 20, **Width** 350 and **Y** 806, so it is centered under the button.\n5. Make **Reserve** the strongest thing at the bottom. Tap the gray pill and set **Width** 350 and **Height** 56; give it a strong color. Then tap the word **Reserve** and set **Width** 350 and **Y** 756, so it stays centered on the pill. Make it bold, about 18 px, white or dark, and check that it passes the contrast check. (Leave the pill’s Y as it is. If you do type a new X or Y for the pill, its word moves with it.)\n6. Turn on **Squint test** again. Small text, like the details, always fades in the blur, so judge the big shapes: is the picture calmer than before, and is Reserve now the strongest thing at the bottom? Check that the details are easy to read at 100%.\n7. Save a version.",
-       rubric:["I wrote down what I noticed first before changing anything","The badge, the icons and the picture no longer compete with the name","Order delivery is now a quiet text choice","Reserve is the strongest thing at the bottom, and its text passes the contrast check","Cancel is still visible, under Reserve","With the Squint test on, the picture is calmer than before, and Reserve is the strongest thing at the bottom"]},
+       rubric:["I wrote down what I noticed first before changing anything","The badge, the icons and the picture no longer compete with the name","Order delivery is now a plain text choice","Reserve is the strongest thing at the bottom, and its text passes the contrast check","Cancel is still visible, under Reserve","With the Squint test on, the picture stands out less than before, and Reserve is the strongest thing at the bottom"]},
       "To change a pill’s color, tap the pill (the first tap selects the shape, not its words). To edit the words on it, tap again or use **✎ Edit text**. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -1058,14 +1058,14 @@ ICA.addUnit({
       "Notes on each arrangement are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {table:[["Arrangement","Strong point","Watch out for"],["Photo above","Clear, simple order: picture, then words","The headline can feel far from the top"],["Photo beside","Picture and text side by side, each with its own column","Text columns must stay wide enough to read"],["Photo fills the page","Strong mood, like a poster or a cover","Text needs a calm area or a panel"],["Photo off one edge","Feels bigger than the page","Don’t cut off faces or key details"]]},
+      {table:[["Arrangement","Strong point","Watch out for"],["Photo above","Clear, simple order: picture, then words","The headline can feel far from the top"],["Photo beside","Picture and text side by side, each with its own column","Text columns must stay wide enough to read"],["Photo fills the page","Strong mood, like a poster or a cover","Text needs a plain area or a panel"],["Photo off one edge","Feels bigger than the page","Don’t cut off faces or key details"]]},
       "In each version, the caption should touch its photo: under it, or beside it at the top. If your caption ended up closer to the headline than to the photo, move it."
     ]},
     {h:"Text on pictures", body:[
       "Putting words on a photo is popular and risky. A photo has light and dark areas, so words that are readable on one part may disappear on another. The contrast rules from Unit 4 still apply: 4.5 : 1 for small text, 3 : 1 for large text.",
       "Ways to keep the words readable:",
       {list:[
-        "**Use a calm area** of the photo: sky, a wall, a dark shadow. Test the busiest spot behind the letters, not the average.",
+        "**Use a plain area** of the photo: sky, a wall, a dark shadow. Test the busiest spot behind the letters.",
         "**Add a panel:** a solid shape behind the words, in a color from the page.",
         "**Add a [[scrim|scrim]]:** a see-through dark or light layer, or a fade, over part of the photo, so the words have an even background.",
         "**Make the text bigger and bolder**, so it needs less contrast and survives small changes in the background."
@@ -1075,7 +1075,7 @@ ICA.addUnit({
     ]},
     {h:"Pictures have direction", body:[
       "Many pictures point somewhere: a person looks or walks in one direction, a road leads away, an arrow-like shape points. Viewers tend to follow. A face looking toward the headline leads the eye to the headline; a face looking off the page leads the eye away.",
-      "There is some evidence for this **[[gaze-cue|gaze cue]]**. In a 2014 study of banner ads, Pitch Sajjacholapunt and Linden Ball tracked the eyes of 72 students. Sometimes a face in the ad looked toward the product and the text. Then people spent more time on that product and text, and recognized the brand better later, than when the face looked straight out. The ads and brands were invented for the study, and the authors note limits, so treat it as a useful hint, not a law.",
+      "There is some evidence for this **[[gaze-cue|gaze cue]]**. In a 2014 study of banner ads, Pitch Sajjacholapunt and Linden Ball tracked the eyes of 72 students. Sometimes a face in the ad looked toward the product and the text. Then people spent more time on that product and text, and recognized the brand better later, than when the face looked straight out. The ads and brands were invented for the study, and the authors note limits, so treat it as a useful hint.",
       {list:[
         "Place a person so they face into the page, toward the content.",
         "Put the headline where the picture’s lines lead.",
@@ -1113,7 +1113,7 @@ ICA.addUnit({
       "Each caption says more than the picture shows: the name, the place, the result, what the envelopes are for. The credit goes at the end of the caption, in the same style. A caption beside Picture B would make the narrow column even narrower, so under it works better. The bridge’s name and the repair details in the model are made up; in real work, take them from the story or ask the photographer, and never guess."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Decorative stock photos that say nothing","Pictures that show the real thing"],["Stretching a photo to fit a space","Crop it to the right shape"],["A caption far from its picture","Under or beside it, with a small gap"],["Words on a busy part of a photo","Use a calm area, a panel or a scrim"],["Trusting the lab’s contrast number for text on a picture","Put a solid shape behind the words"],["A face looking off the page, away from the headline","Let the picture lead toward the content"],["Text wrapped tightly around an odd shape","Keep wrapped lines long and their starts even"]]}
+      {table:[["Mistake","Better"],["Decorative stock photos that say nothing","Pictures that show the real thing"],["Stretching a photo to fit a space","Crop it to the right shape"],["A caption far from its picture","Under or beside it, with a small gap"],["Words on a busy part of a photo","Use a plain area, a panel or a scrim"],["Trusting the lab’s contrast number for text on a picture","Put a solid shape behind the words"],["A face looking off the page, away from the headline","Let the picture lead toward the content"],["Text wrapped tightly around an odd shape","Keep wrapped lines long and their starts even"]]}
     ]},
     {h:"Key words", body:[
       {terms:["caption","aspect-ratio","text-wrapping","scrim","gaze-cue","proximity-principle"]},
@@ -1175,7 +1175,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Improve a post or flyer", how:["Find a post, flyer or slide with text on a photo.","Check the busiest spot behind the words. Add a panel or move the words to a calm area if needed."]},
+     {t:"Improve a post or flyer", how:["Find a post, flyer or slide with text on a photo.","Check the busiest spot behind the words. Add a panel or move the words to a plain area if needed."]},
      {t:"Caption your photos", how:["Choose three photos you might share: from an event, a trip or a project.","Write a useful caption for each: who or what, where, and why it matters."]},
      {t:"Reflect", how:["Which pictures do you look at on websites, and which do you skip?","Did the gaze study change how you will place photos of people?"]}
    ], proof:"Four thumbnail arrangements, a saved post with words on a panel and two written captions."},
@@ -1216,7 +1216,7 @@ ICA.addUnit({
         "**Rules, colors and markers:** a thin line under the running head, a colored tab at the edge for each section, a small icon for each kind of article."
       ]},
       "Screens have their own repeated parts: the header with the logo and menu, and the footer with contact details. They work the same way. If they change position from page to page, people get lost.",
-      {tip:"Running heads and folios are usually small and quiet, like captions. They help people find their place; they are not the message. Keep them out of the way of the main text and inside the safe area of the page."}
+      {tip:"Running heads and folios are usually small and light, like captions. They help people find their place; they are not the message. Keep them out of the way of the main text and inside the safe area of the page."}
     ]},
     {h:"Master pages, styles and templates", body:[
       "Layout apps make consistency easier with three tools:",
@@ -1279,7 +1279,7 @@ ICA.addUnit({
       "When you drag the wipe slider, the running head, the line and the headline’s position stay still, while the content below changes. That is the feeling of a consistent publication: the frame is fixed, and the content moves inside it. In a layout app with master pages, the running head and folio would come from the master automatically, and the number would update by itself."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Formatting each heading by hand","Use paragraph styles"],["Page numbers in a different place on some pages","Put them on a master page"],["Odd page numbers on left-hand pages","In left-to-right books, odd pages are on the right"],["Every page with the same layout","Same grid and styles, different arrangements"],["Running heads as big as headlines","Keep them small and quiet"],["No written rules","Write a short spec with exact values"]]}
+      {table:[["Mistake","Better"],["Formatting each heading by hand","Use paragraph styles"],["Page numbers in a different place on some pages","Put them on a master page"],["Odd page numbers on left-hand pages","In left-to-right books, odd pages are on the right"],["Every page with the same layout","Same grid and styles, different arrangements"],["Running heads as big as headlines","Keep them small and light"],["No written rules","Write a short spec with exact values"]]}
     ]},
     {h:"Key words: pages and their parts", body:[
       {terms:["recto-verso","running-head","folio","master-page"]}
@@ -1431,7 +1431,7 @@ ICA.addUnit({
     ]},
     {h:"Screens in the Design Lab", body:[
       "The Design Lab can show the same page as a **Phone screen** (390 × 844 px) or a **Desktop screen** (1440 × 900 px). Turn on **Device frame** above the page to see it inside a phone or a browser window.",
-      "When you change **Format**, the lab stretches positions and widths to the new page. Text sizes change only as much as the smaller of the two stretches. From phone to desktop the height barely changes, so text sizes stay close to what they were, but every block gets almost four times wider: lines of text become very long and buttons become huge. That is not a responsive layout; it is a starting point for laying the page out again.",
+      "When you change **Format**, the lab stretches positions and widths to the new page. Text sizes change only as much as the smaller of the two stretches. From phone to desktop the height barely changes, so text sizes stay close to what they were, but every block gets almost four times wider: lines of text become very long and buttons become huge. Use that only as a starting point for laying the page out again.",
       {ex:"Desktop screen: 1440 px wide. Margins 72. 12 columns. Gutters 24.\nOne column: (1440 − 144 − 11 × 24) ÷ 12 = 1032 ÷ 12 = 86 px.\nHalf the page, 6 columns: 6 × 86 + 5 × 24 = 636 px.\nColumns start every 110 px: 72, 182, 292, 402, 512, 622, 732, …\nBody text at 18 px in a 636-px column: about 636 ÷ 9 ≈ 70 characters. Comfortable.\nThe same text across all 12 columns, 1296 px: about 144 characters. Far too long.", label:"Example"}
     ]},
     {h:"From phone to desktop", body:[
@@ -1540,7 +1540,7 @@ ICA.addUnit({
     {h:"The brief", body:[
       {lead:"This lesson brings the whole unit together in one real job."},
       "Our practice client is *Common Ground*, a small community magazine printed on A4. Its next issue has a two-page feature about street trees. You will plan the whole [[page-spread|spread]] on paper, then build its main parts in the Design Lab. In lesson 11 you add the pull quote and the fact box, and test the page with a reader.",
-      {table:[["Part","Content"],["Kicker","City life"],["Headline","Why our street trees matter more than we think"],["Standfirst","Shade, cleaner air and calmer streets: a short guide to the trees we walk past every day."],["Body","Four short paragraphs (in the brief of Your turn 2)"],["Main picture","A row of trees along a street"],["Caption","A row of plane trees on Station Road, planted in the 1950s."],["Pull quote","“A few minutes a week can keep a tree healthy for decades.”"],["Fact box","Adopt a tree: water it in dry weeks · report damage · join the autumn planting day"],["Running parts","Common Ground · Autumn issue; page numbers 14 and 15"]]},
+      {table:[["Part","Content"],["Kicker","City life"],["Headline","Why our street trees matter more than we think"],["Standfirst","Shade, cleaner air and quieter streets: a short guide to the trees we walk past every day."],["Body","Four short paragraphs (in the brief of Your turn 2)"],["Main picture","A row of trees along a street"],["Caption","A row of plane trees on Station Road, planted in the 1950s."],["Pull quote","“A few minutes a week can keep a tree healthy for decades.”"],["Fact box","Adopt a tree: water it in dry weeks · report damage · join the autumn planting day"],["Running parts","Common Ground · Autumn issue; page numbers 14 and 15"]]},
       "The left-hand page (page 14) will be one large picture. The right-hand page (page 15) holds the headline and the article."
     ]},
     {h:"Plan before you build", body:[
@@ -1549,7 +1549,7 @@ ICA.addUnit({
     ]},
     {h:"One plan, worked out", body:[
       "Here is one plan that answers those questions. Yours can be different.",
-      {ex:"Grid: 6 columns, margins 48, gutters 14, baseline 14 (body 10/14).\nLeft page 14: picture across the whole page, off all edges except the spine side; folio “14” small at the bottom outside corner, on a calm part of the picture.\nRight page 15: kicker and headline at the top, over 5 columns; standfirst under it over 4 columns; body in two columns of 3; pull quote breaking across the gutter between the columns; caption for the left picture at the bottom of column 1; fact box at the end of column 2; folio “15” at the bottom outside corner.", label:"Example: one plan"},
+      {ex:"Grid: 6 columns, margins 48, gutters 14, baseline 14 (body 10/14).\nLeft page 14: picture across the whole page, off all edges except the spine side; folio “14” small at the bottom outside corner, on a plain part of the picture.\nRight page 15: kicker and headline at the top, over 5 columns; standfirst under it over 4 columns; body in two columns of 3; pull quote breaking across the gutter between the columns; caption for the left picture at the bottom of column 1; fact box at the end of column 2; folio “15” at the bottom outside corner.", label:"Example: one plan"},
       {fig:'<svg viewBox="0 0 340 190"><rect class="d-panel" x="20" y="8" width="150" height="150" stroke-width="2"/><rect class="d-panel" x="170" y="8" width="150" height="150" stroke-width="2"/><rect class="d-soft" x="20" y="8" width="144" height="150" stroke-width="1.5"/><text class="s" x="92" y="86" text-anchor="middle">picture, page 14</text><rect class="d-rose" x="184" y="20" width="30" height="4" stroke-width="0"/><rect class="d-inkf" x="184" y="28" width="118" height="12"/><rect class="d-inkf" x="184" y="43" width="80" height="12"/><rect class="d-softf" x="184" y="62" width="96" height="5"/><rect class="d-softf" x="184" y="76" width="58" height="62"/><rect class="d-softf" x="248" y="76" width="58" height="62"/><rect class="d-gold" x="206" y="96" width="78" height="18" stroke-width="1.5"/><text x="314" y="152" text-anchor="end" font-weight="bold">15</text><text x="26" y="152" font-weight="bold">14</text><text class="s" x="170" y="178" text-anchor="middle">Plan A: picture left, article right, quote across the gutter</text></svg>', alt:"A spread. The left page is filled by a picture, with the page number 14 at the bottom left. The right page has a small kicker, a two-line headline, a standfirst, two text columns and a gold pull quote crossing the gap between the columns, with the page number 15 at the bottom right.", cap:"The worked plan as a thumbnail."}
     ]},
     {h:"Thumbnails of the spread", body:[
@@ -1589,7 +1589,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Grid: 6 columns on each page, margin 48, gutter 14, baseline 14.\nPage 14: picture X 0, Y 0, 595 × 842, the whole page. Folio “14”, Inter 9 bold, X 48, Y 790: white on the model’s dark green hills. On a pale corner, use dark gray.\nPage 15:\nRunning head: “Common Ground · Autumn issue”, Inter 8, gray, X 643, Y 48 (the top margin).\nKicker: “CITY LIFE”, 9 pt, tracked capitals, rust #A24A28, X 643, Y 76.\nHeadline: Baskervville 700, 30 pt, line height 1.15, X 643, Y 94, Width 413.5 (5 columns), two lines.\nStandfirst: Open Sans 13/18, #444444, X 643, Y 174, Width 328 (4 columns), two lines.\nBody: X 643 and X 899.5, Width 242.5 each, Open Sans 10/14, tops on the same baseline at Y 230. The left column is 9 lines long, the right one 8.\nCaption: Open Sans 8.5, gray, X 643, Y 370, Width 242.5, one line below the left column.\nFolio: “15”, Inter 9 bold, Width 40, right-aligned, X 1102, Y 790.", label:"Model answer to Your turn 2"},
-      "The headline leads, and the body reads as two calm columns that start on the same line. The caption says “Left:” because its picture is on the facing page, and it is placed near the fold, pointing toward it. If your plan put the picture across both pages, check that no face or important detail falls in the fold, and that every word stays on one page.",
+      "The headline leads, and the body reads as two even columns that start on the same line. The caption says “Left:” because its picture is on the facing page, and it is placed near the fold, pointing toward it. If your plan put the picture across both pages, check that no face or important detail falls in the fold, and that every word stays on one page.",
       "The lower part of page 15 is still empty. That is where the pull quote and the fact box go in lesson 11, so don’t fill it yet."
     ]},
     {h:"Check it and plan the break", body:[
@@ -1606,10 +1606,10 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Squint: 1 the headline, 2 the picture on page 14, 3 the two body columns. The headline leads page 15.\n100%: the 8-point running head and the caption are small but clear. The white “14” was hard to see on a pale part of my picture, so I changed it to dark gray.\nBaseline: both columns start at Y 230, and their lines match.\nPlan for the break: the pull quote crosses the gutter over columns 2 to 5, between paragraphs 1 and 2 on the left and paragraphs 3 and 4 on the right. Each body column becomes two blocks, with the quote between them. The fact box goes under the right column.", label:"Sample check and plan"},
-      "Notice what the plan says about the quote: the body makes room for it. A quote placed on top of the text would hide words. And if anything other than the headline stands out first, now or in a reader’s pointing test later, calm it: a loud picture, a bright fact box or a heavy rule can all steal the first look."
+      "Notice what the plan says about the quote: the body makes room for it. A quote placed on top of the text would hide words. And if anything other than the headline stands out first, now or in a reader’s pointing test later, tone it down: a loud picture, a bright fact box or a heavy rule can all steal the first look."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Building before planning","Thumbnails on a grid first"],["Words in the middle of a spread, across the fold","Keep words away from the spine"],["Placing small parts first","Big blocks first, small parts last"],["A pull quote planned on top of the body text","The body makes room for it"],["Running head as loud as the headline","Small and quiet"],["A white folio on a pale part of the picture","A color that stands out from that corner"],["Checking only at Fit zoom","Read the small text at 100%"]]}
+      {table:[["Mistake","Better"],["Building before planning","Thumbnails on a grid first"],["Words in the middle of a spread, across the fold","Keep words away from the spine"],["Placing small parts first","Big blocks first, small parts last"],["A pull quote planned on top of the body text","The body makes room for it"],["Running head as loud as the headline","Small and light"],["A white folio on a pale part of the picture","A color that stands out from that corner"],["Checking only at Fit zoom","Read the small text at 100%"]]}
     ]},
     {h:"Key words: the grid and the spread", body:[
       {terms:["page-spread","design-grid","baseline-grid"]}
@@ -1706,7 +1706,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       {ex:"Left column: paragraph 1 at X 643, Y 230 (5 lines); paragraph 2 at X 643, Y 398 (3 lines).\nRight column: paragraph 3 at X 899.5, Y 230 (3 lines); paragraph 4 at X 899.5, Y 398 (4 lines).\nRules: rust lines, 328 × 1, at X 728.5, Y 314 and Y 384.\nPull quote: Baskervville 400, 20 pt, line height 1.25, centered, rust #A24A28, X 728.5, Y 324, Width 328, two lines. Contrast on white: about 5.9 : 1.\nCaption: Open Sans 8.5, gray, X 643, Y 482, Width 242.5.\nFact box: Box #E3EFE6, X 899.5, Y 482, 242.5 × 78; its text Open Sans 9.5, X 911.5, Y 494, Width 218.5, 12 pt in from the box’s edges.", label:"Model answer to Your turn 1"},
       "The quote is the only block that crosses the gutter, so it is a clear second stop after the headline. The thin rules frame it without a heavy box. The fact box uses a pale fill, so it supports the article without pulling the eye first.",
-      "With this short article, the content ends a little past the middle of page 15. Leave that open space at the bottom. It reads as calm, because it is at the edge of the page instead of being trapped between parts."
+      "With this short article, the content ends a little past the middle of page 15. Leave that open space at the bottom. It looks planned, because it is at the edge of the page instead of being trapped between parts."
     ]},
     {h:"Critique your page", body:[
       "Before you call a page finished, check it like an editor. Use the [[squint-test|Squint test]] for the overall shape, 100% zoom for the small text, and one other person for the reading path.",
@@ -1729,7 +1729,7 @@ ICA.addUnit({
         "**One body column starts half a line lower.** Type the same Y value for both.",
         "**The caption is far from the edge it belongs to.** Keep it in the left column, near the spine, so it points toward page 14.",
         "**The fact box looks crowded.** Give it the same inside spacing on all sides, from your spacing scale.",
-        "**The reader saw the fact box first.** A strong color on the box can steal the first look. Calm it.",
+        "**The reader saw the fact box first.** A strong color on the box can steal the first look. Tone it down.",
         "**A gap above the quote.** If the quote starts far below the text above it, move it up to one line below the longer block."
       ]}
     ]},
@@ -1849,7 +1849,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Background: deep blue #1B2A41. Grid: 6 columns, 8 rows, margins 36.\nTop right, the one break: a large Moon symbol, 160 px, yellow #F2B84B, overlapping the top margin and the right edge of column 6.\nName: “Night Market by the River”, Jost 700, 60 pt, line height 1.05, cream #FBF7F0, X 36, starting in row 2, 5 columns wide, on two lines. Contrast about 13.5 : 1.\nWhen and where, starting in row 4: “Friday, August 21” in yellow, Jost 700, 26 pt; “6 p.m. to 11 p.m.” and “Riverside Park, East Gate” in cream, Inter 18 pt, each 6 pt below the line above.\nDetails, starting in row 6: “Street food from 30 stalls” and “Live music and a lantern walk”, Inter 15 pt, cream, 4 columns wide.\nBottom row: “Free entry · Everyone welcome”, Inter 600, 16 pt, yellow, at the bottom margin.\nAll text flush left at X 36.", label:"Model answer to Your turn 2"},
-      "Compare your two versions with the wipe slider. In the starting version, everything had the same size and the same gaps, centered in the middle of the page. In the final version, the name leads, the date is easy to find, the groups are clear and [[flush-left|flush left]], and the open space is on purpose. Your poster can look completely different from the model; check it against the rubric, not against the model."
+      "Compare your two versions with the wipe slider. In the starting version, everything had the same size and the same gaps, centered in the middle of the page. In the final version, the name leads, the date is easy to find, the groups are clear and [[flush-left|flush left]], and the open space is planned. Your poster can look completely different from the model; check it against the rubric."
     ]},
     {h:"Compare and test", body:[
       {h:"Your turn 3"},
@@ -1866,9 +1866,9 @@ ICA.addUnit({
       "Naming the lesson behind each change helps you remember why it works, so you can use it again without the lesson. If your reader chose the old version, ask why. Sometimes the answer is a real point, such as “it looks friendlier”, that you can bring into your next version."
     ]},
     {h:"What you can do now", body:[
-      "In this unit you learned to design a whole page. You chose formats and margins, used white space, and built column, modular and baseline grids. You also broke a grid on purpose, planned reading paths, combined pictures with text, kept pages consistent and made layouts for different screens.",
+      "In this unit you learned to design a whole page. You chose formats and margins, used white space, and built column, modular and baseline grids. You also broke a grid for a reason, planned reading paths, combined pictures with text, kept pages consistent and made layouts for different screens.",
       {key:"Choose the format, set the grid, group with space, lead the eye, and test with a real reader."},
-      "Unit 8 is about images: what they do and how to crop and edit them honestly. It also shows where to find images legally and how to describe them for people who can’t see them."
+      "Unit 8 is about images: what they do and how to crop and edit them without misleading anyone. It also shows where to find images legally and how to describe them for people who can’t see them."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Shrinking the print page onto a phone","A one-column layout with reset sizes"],["Keeping page numbers on screens","Remove them; use headings and a header bar"],["A headline so big that the picture falls off the first screen","Leave room for the picture on the first screen"],["Comparing versions only at Fit zoom","Also look at 100%"],["Telling the reader which version is new","Show both without saying"],["Judging your work against the model","Judge it against the rubric and the job"]]}
@@ -2218,7 +2218,7 @@ ICA.addUnit({
    {id:"page-format", term:"Format (page size)", def:"The size and shape of a page or screen you design for, such as A4, US Letter, a square post or a phone screen.", codex:"page-format-margins"},
    {id:"a-series-paper", term:"A sizes (ISO 216)", def:"The international paper sizes, such as A3, A4 and A5. Each is half of the one before and has the same shape, because the sides are in the ratio 1 : 1.41.", codex:"page-format-margins"},
    {id:"page-orientation", term:"Orientation", def:"Whether a page is taller than it is wide (portrait) or wider than it is tall (landscape).", codex:"page-format-margins"},
-   {id:"page-spread", term:"Spread", def:"Two pages that face each other in a bound document, such as a magazine or book. Designers usually plan the spread, not the single page.", codex:"page-format-margins"},
+   {id:"page-spread", term:"Spread", def:"Two pages that face each other in a bound document, such as a magazine or book. Designers usually plan the whole spread.", codex:"page-format-margins"},
    {id:"inside-margin", term:"Inside margin", def:"The margin next to the spine of a bound page. The two inside margins of a spread meet in the middle, so each is often narrower than the outside margin.", codex:"page-format-margins"},
    {id:"macro-white-space", term:"Macro white space", def:"The large empty areas of a layout: margins, gaps between sections and columns, and the open area around a main element.", codex:"white-space-in-layout"},
    {id:"micro-white-space", term:"Micro white space", def:"The small spaces in a design: between letters, lines and list items, and inside a button around its label.", codex:"white-space-in-layout"},
@@ -2305,7 +2305,7 @@ ICA.addUnit({
      {t:"12, 13, 14 and 15 pt", why:"These steps are so close together that you can’t tell them apart, and only 12 is a whole line."},
      {t:"Whatever looks right for each gap", why:"A scale is a fixed list of steps, so you don’t decide each gap by eye."}
    ]},
-   {id:"d1u7-q10", lesson:"d1u7-l2", level:3, q:"A client asks Priya to “fill the empty space” on an open, calm invitation. What is the best response?", options:[
+   {id:"d1u7-q10", lesson:"d1u7-l2", level:3, q:"A client asks Priya to “fill the empty space” on an open invitation. What is the best response?", options:[
      {t:"Explain what the space is doing", ok:true, why:"The empty space has a purpose here, and Priya can explain it to the client."},
      {t:"Fill it with clip art to please the client", why:"Decoration would make the message weaker."},
      {t:"Make every element bigger until the space is gone", why:"Without the empty space, the invitation would lose the calm feeling it needs."},

@@ -459,13 +459,13 @@ ICA.addUnit({
         "Draw a small arrow toward you where help comes in, and away from you where you give it. Many lines will have both."
        ]
       },
-      "You decide who belongs on the map. Not every relative is safe or kind, and nobody gets a place only because of a surname. If your first ring is nearly empty at the moment, that’s useful to know too. The lesson “Adult life: work, friendships and finding your footing” has gentle ways to fill it."
+      "You decide who belongs on the map. Not every relative is safe or good to you, and nobody gets a place only because of a surname. If your first ring is nearly empty at the moment, that’s useful to know too. The lesson “Adult life: work, friendships and finding your footing” has ways to fill it."
      ]
     },
     {
      "h": "Words that leave the door open",
      "body": [
-      "Now the part that you can use tomorrow. A small change in wording can tell a person: there’s a place here for you.",
+      "Now the part that you can use tomorrow. A change in wording can tell a person: there’s a place here for you.",
       {
        "table": [
         [
@@ -786,7 +786,7 @@ ICA.addUnit({
      "id": "h1u13-l1-x7",
      "after": 4,
      "type": "explain",
-     "q": "A coworker tells a new colleague: “You’re 35 and you have no family? How sad!” The new colleague lives alone and is close to two friends and a nephew. What could you say, kindly, to the coworker? You may write it as a short speech.",
+     "q": "A coworker tells a new colleague: “You’re 35 and you have no family? How sad!” The new colleague lives alone and is close to two friends and a nephew. What could you say to the coworker? You may write it as a short speech.",
      "model": "I know you meant it warmly. But living alone doesn’t mean having no family. Some people are close to friends, or to a nephew, and that’s their family. Maybe next time we can ask who they like to spend their weekends with, and let them tell us.",
      "points": [
       "Stays friendly to the coworker",
@@ -983,7 +983,7 @@ ICA.addUnit({
        "alt": "Three bars show when healthy children reached a milestone. Sitting without support: about 4 to 9 months. Crawling on hands and knees: about 5 to 13 and a half months. Walking alone: about 8 to 18 months.",
        "cap": "From the WHO study of motor milestones. Some healthy children never crawled on hands and knees at all."
       },
-      "A **[[life-milestone-range|milestone range]]** is a window, not a date. Many children walk around their first birthday, and many others take months longer.",
+      "A **[[life-milestone-range|milestone range]]** is a window of time. Many children walk around their first birthday, and many others take months longer.",
       "Ranges also help you to ask in good time. **Talk to a health worker if you’re worried**, if a child is outside the range, or if a child **stops doing something** that they could do before. You don’t need to be sure first. “I’ve noticed this, and I’d like to ask” is a perfect sentence."
      ]
     },
@@ -1019,7 +1019,7 @@ ICA.addUnit({
       {
        "h": "When crying doesn’t stop"
       },
-      "All babies cry. Many cry more from about two weeks of age, and less from around three months. Try food, a dry diaper, a cuddle, a walk, a quiet voice. Sometimes nothing works, and that isn’t your failure. If a baby cries without a stop, or the cry sounds different from usual, ask a health worker. It can be a sign of illness.",
+      "All babies cry. Many cry more from about two weeks of age, and less from around three months. Try food, a dry diaper, a cuddle, a walk, a soft voice. Sometimes nothing works, and that isn’t your failure. If a baby cries without a stop, or the cry sounds different from usual, ask a health worker. It can be a sign of illness.",
       {
        "warn": "**Never shake a baby**, not even for a moment. It can cause lasting injury or death. If you feel that you’re reaching your limit, put the baby on their back in a safe place, such as the crib, and leave the room for a few minutes, 10 at most. Breathe. Call someone. Then go back and check. Get medical help right away if a baby has trouble breathing, is hard to wake, or seems seriously ill. A baby under three months with a temperature of 38 °C (100.4 °F) or more needs emergency help, too."
       }
@@ -1308,7 +1308,7 @@ ICA.addUnit({
       "Doesn’t make one person wrong",
       "Says that babies can bond with several people",
       "Names something good about each way",
-      "Is kind and practical"
+      "Is friendly and practical"
      ],
      "size": "3–5 sentences"
     }
@@ -1326,7 +1326,7 @@ ICA.addUnit({
       "write": "The child served with… I answered… Then…"
      },
      {
-      "t": "A kind card for a new carer",
+      "t": "A card for a new carer",
       "how": [
        "Write a small card for someone who’s just started caring for a baby. It can be for a real person or for later.",
        "Add one encouraging sentence, and one offer that you could really keep, such as a meal or an hour of holding.",
@@ -1392,7 +1392,7 @@ ICA.addUnit({
      "Everyone, by the same amount"
     ],
     "answer": 1,
-    "reveal": "**The teenagers, but not the adults.** The surprise is in the other half: alone, the same teenagers took fewer risks. So they could drive carefully in the game. Having friends there changed what felt exciting. It was a small study with a game, not real traffic. Still, it’s kinder and more useful than “teenagers don’t think”."
+    "reveal": "**The teenagers, but not the adults.** The surprise is in the other half: alone, the same teenagers took fewer risks. So they could drive carefully in the game. Having friends there changed what felt exciting. It was a small study with a game, not real traffic. Still, it’s fairer and more useful than “teenagers don’t think”."
    },
    "learn": [
     {
@@ -1436,7 +1436,7 @@ ICA.addUnit({
       },
       "In puberty the **[[life-body-clock|body clock]]** moves later. Many teenagers simply aren’t sleepy at ten in the evening. Yet they need a lot of sleep: sleep doctors in the United States recommend **8 to 10 hours for ages 13 to 18**, and 9 to 12 hours for ages 6 to 12. If school starts early, the hours are missing.",
       {
-       "tip": "So sleeping late on Saturday is often a tired body, not a lazy person. What can help: daylight in the morning, a similar bedtime on most days, and a phone that sleeps in another room. It works best when the whole home does it."
+       "tip": "So sleeping late on Saturday is often a sign of a tired body. What can help: daylight in the morning, a similar bedtime on most days, and a phone that sleeps in another room. It works best when the whole home does it."
       }
      ]
     },
@@ -1526,7 +1526,7 @@ ICA.addUnit({
       {
        "h": "When to look for help"
       },
-      "Moods change, and that’s normal. Look for help if a change is big or stays for **more than two weeks or so**: no more joy in things they loved, very little or very much sleep, not eating, no friends, much fear or anger. A school counselor, a nurse or a doctor is a good person to go to first.",
+      "Every teenager’s moods change. Look for help if a change is big or stays for **more than two weeks or so**: no more joy in things they loved, very little or very much sleep, not eating, no friends, much fear or anger. A school counselor, a nurse or a doctor is a good person to go to first.",
       {
        "warn": "If a young person says that they want to die or to hurt themselves, take it seriously. Stay with them, listen, and get help right away: emergency services, a doctor or a crisis line. Don’t promise to keep it a secret. [Find a Helpline](https://findahelpline.com) lists lines by country. Asking calmly and directly doesn’t put the idea into someone’s head."
       }
@@ -1805,7 +1805,7 @@ ICA.addUnit({
      "after": 3,
      "type": "explain",
      "q": "An aunt says about her niece, 13: “First she wanted to be a vet, then a singer, and now she’s vegetarian and learning Korean. She doesn’t know what she wants!” Write a friendly answer to the aunt.",
-     "model": "She’s trying things on, and that’s what this age is good for. An identity is built from lots of small experiments, and some of them stay. You could ask her to teach you a word in Korean. She’ll feel that you’re interested in her, not only in the result.",
+     "model": "She’s trying things on, and that’s what this age is good for. An identity is built from lots of small experiments, and some of them stay. You could ask her to teach you a word in Korean. She’ll feel that you’re interested in her.",
      "points": [
       "Explains trying things out as a normal part of building an identity",
       "Doesn’t make fun of the niece",
@@ -1912,7 +1912,7 @@ ICA.addUnit({
       },
       "Everyone smiles. And inside you, something looks at a watch.",
       "In the 1960s the American psychologist Bernice Neugarten and her colleagues described this feeling. Societies have an unwritten timetable: the “right” age to finish school, to marry, to be settled, to stop working. She called it the **[[life-social-clock|social clock]]**. People notice when they’re early or late, and so does the rest of the table.",
-      "A clock on which two countries can’t agree isn’t a law of nature. The timetable changes from place to place, from grandparents to grandchildren, and with the price of an apartment. In some places it’s normal to live with your parents until you marry, and after. In others people move out at 19.",
+      "A clock on which two countries can’t agree isn’t a law of nature. The timetable changes from place to place, from grandparents to grandchildren, and with the price of an apartment. In some places people usually live with their parents until they marry, and after. In others people move out at 19.",
       {
        "key": "Adult life has no correct timetable. There’s only yours, and whatever life brings along the way."
       }
@@ -1925,9 +1925,9 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 196\"><text class=\"s\" x=\"8\" y=\"26\">Neighbor A</text><rect class=\"d-gold\" x=\"8\" y=\"32\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"38\" y=\"51\" text-anchor=\"middle\">study</text><rect class=\"d-lup\" x=\"74\" y=\"32\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"104\" y=\"51\" text-anchor=\"middle\">job</text><rect class=\"d-rose\" x=\"140\" y=\"32\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"51\" text-anchor=\"middle\">partner</text><rect class=\"d-sage\" x=\"206\" y=\"32\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"236\" y=\"51\" text-anchor=\"middle\">child</text><rect class=\"d-lup\" x=\"272\" y=\"32\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"302\" y=\"51\" text-anchor=\"middle\">new job</text><text class=\"s\" x=\"8\" y=\"88\">Neighbor B</text><rect class=\"d-sage\" x=\"8\" y=\"94\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"38\" y=\"113\" text-anchor=\"middle\">child</text><rect class=\"d-lup\" x=\"74\" y=\"94\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"104\" y=\"113\" text-anchor=\"middle\">job</text><rect class=\"d-panel\" x=\"140\" y=\"94\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"113\" text-anchor=\"middle\">move</text><rect class=\"d-gold\" x=\"206\" y=\"94\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"236\" y=\"113\" text-anchor=\"middle\">study</text><rect class=\"d-rose\" x=\"272\" y=\"94\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"302\" y=\"113\" text-anchor=\"middle\">choir</text><text class=\"s\" x=\"8\" y=\"150\">Neighbor C</text><rect class=\"d-lup\" x=\"8\" y=\"156\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"38\" y=\"175\" text-anchor=\"middle\">job</text><rect class=\"d-sage\" x=\"74\" y=\"156\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"104\" y=\"175\" text-anchor=\"middle\">care</text><rect class=\"d-panel\" x=\"140\" y=\"156\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"175\" text-anchor=\"middle\">move</text><rect class=\"d-rose\" x=\"206\" y=\"156\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"236\" y=\"175\" text-anchor=\"middle\">friends</text><rect class=\"d-gold\" x=\"272\" y=\"156\" width=\"60\" height=\"30\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"302\" y=\"175\" text-anchor=\"middle\">study</text></svg>",
        "alt": "Three rows of boxes. Neighbor A: study, job, partner, child, new job. Neighbor B: child, job, move, study, choir. Neighbor C: job, care, move, friends, study.",
-       "cap": "None of the three is behind. They took the pieces in a different order, and some pieces are missing on purpose."
+       "cap": "None of the three is behind. They took the pieces in a different order, and they chose to skip some."
       },
-      "When does a person become an adult? A law may give an age, often 18. Some communities have a ceremony. Many people say something quieter: I pay my own bills, I decide for myself, or I take care of my parents.",
+      "When does a person become an adult? A law may give an age, often 18. Some communities have a ceremony. Many people say something like this: I pay my own bills, I decide for myself, or I take care of my parents.",
       "The psychologist Jeffrey Arnett suggested the name **[[life-emerging-adulthood|emerging adulthood]]** for the years from the late teens through the twenties, when many people try out studies, jobs, places and partners. He wrote himself that it exists only where a culture gives young people that time. Critics add that it describes people with money to try things. Many others start full-time work, or raise children, at 17. Both can be true at once, even on the same street."
      ]
     },
@@ -1964,7 +1964,7 @@ ICA.addUnit({
        ]
       },
       "Not every job has to be a passion. A job may simply pay for the life around it, and that’s a respectable thing for a job to do. Others love their work and need a reason to go home. Both are ways of being an adult.",
-      "And people change direction. A bus driver becomes a nurse at 45. An accountant opens a noodle stall. You bring along more than you think: calm with difficult customers, a feeling for numbers, the habit of being on time."
+      "And people change direction. A bus driver becomes a nurse at 45. An accountant opens a noodle stall. You bring along more than you think: patience with difficult customers, a feeling for numbers, the habit of being on time."
      ]
     },
     {
@@ -1984,7 +1984,7 @@ ICA.addUnit({
       "Is there an old friend you haven’t written to for a year? In a set of experiments published in 2022, people who reached out with a short message or a small gift **guessed too low**. The other person was happier about it than they expected.",
       {
        "ex": "“I just walked past a shop that smelled like your grandmother’s soup, and I thought of you. How are you these days? No need to answer fast.”",
-       "label": "A message in three parts: a small reason, a warm line, no pressure"
+       "label": "A message in three parts: a reason to write, a friendly line, no pressure"
       },
       "If you feel lonely, you’re in a very large group. The World Health Organization reported in 2025 that about **one person in six** in the world is affected by loneliness. It’s a signal, like thirst, and it says nothing bad about you."
      ]
@@ -2225,7 +2225,7 @@ ICA.addUnit({
      "id": "h1u13-l4-x5",
      "after": 4,
      "type": "sort",
-     "q": "An anchor is something steady that helps you through change. Which kind of anchor is each one?",
+     "q": "An anchor is something that stays the same and helps you through change. Which kind of anchor is each one?",
      "buckets": [
       "Place",
       "Person",
@@ -2305,13 +2305,13 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Both tasks take a few quiet moments and no money.",
+    "intro": "Both tasks take a few minutes and no money.",
     "tasks": [
      {
       "t": "Send the message",
       "how": [
        "Choose somebody you haven’t written to for a while, and who’s good for you.",
-       "Write three parts: a small reason, a warm line, no pressure.",
+       "Write three parts: a reason to write, a friendly line, no pressure.",
        "Send it, or save it for a day when you’re ready."
       ],
       "write": "My message: …"
@@ -2484,7 +2484,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The last line has a name: **[[life-elderspeak|elderspeak]]**, a kind of baby talk to older adults. It’s usually meant kindly. In studies in nursing homes, residents with dementia resisted care more often when staff talked like this. Slow down, face the person, use normal words, and use the name that they like.",
+      "The last line has a name: **[[life-elderspeak|elderspeak]]**, a kind of baby talk to older adults. It’s usually meant well. In studies in nursing homes, residents with dementia resisted care more often when staff talked like this. Slow down, face the person, use normal words, and use the name that they like.",
       "Our thoughts about our own aging may matter too. A US study from 2002 looked at 660 people aged 50 and older, over up to 23 years. Those with friendlier ideas about growing older lived about seven and a half years longer on average. The researchers allowed for differences in health, money and loneliness. Even so, a study like that can’t prove the cause. Still, a friendly idea costs nothing."
      ]
     },
@@ -2691,7 +2691,7 @@ ICA.addUnit({
      "id": "h1u13-l5-x3",
      "after": 4,
      "type": "mcq",
-     "q": "Your neighbor has dementia. She asks where her husband is. He died ten years ago. What’s a kind first answer?",
+     "q": "Your neighbor has dementia. She asks where her husband is. He died ten years ago. What’s a good first answer?",
      "options": [
       {
        "t": "“He’s dead. I’ve told you many times.”",
@@ -2898,7 +2898,7 @@ ICA.addUnit({
      "People who were dying themselves"
     ],
     "answer": 2,
-    "reveal": "**People who were dying themselves.** She listened to patients at the end of their lives, at a time when few doctors did. That was brave and kind. But the stages were later used as a rule for everyone who mourns, and research hasn’t shown that people go through them in order. So if your grief didn’t follow the list, there’s nothing wrong with your grief."
+    "reveal": "**People who were dying themselves.** She listened to patients at the end of their lives, at a time when few doctors did. That was brave. But the stages were later used as a rule for everyone who mourns, and research hasn’t shown that people go through them in order. So if your grief didn’t follow the list, there’s nothing wrong with your grief."
    },
    "learn": [
     {
@@ -2924,7 +2924,7 @@ ICA.addUnit({
       "So laughing at a film doesn’t mean that you’ve forgotten. Crying in the third year doesn’t mean that you’ve gone backward. A song, a smell or a birthday can bring it all back for a moment.",
       "And you don’t have to “let go”. Many people keep a tie: they cook the old recipe, tell the stories, talk to a photo, or ask, “What would she say?” Researchers call these **[[life-continuing-bonds|continuing bonds]]**. In many cultures that’s simply what one does with the dead: one stays in touch.",
       {
-       "key": "Grief isn’t a line from bad to good. It’s learning to carry something. On some days it’s heavier."
+       "key": "Grief means learning to carry something. On some days it’s heavier."
       }
      ]
     },
@@ -2995,7 +2995,7 @@ ICA.addUnit({
        "table": [
         [
          "May hurt, although it’s meant well",
-         "Usually kinder"
+         "Usually more comforting"
         ],
         [
          "“At least he had a long life.”",
@@ -3045,7 +3045,7 @@ ICA.addUnit({
         "you simply want to talk with somebody who isn’t part of the family"
        ]
       },
-      "Health workers know a condition called **prolonged grief disorder**. In the World Health Organization’s list of illnesses, it’s considered only after **at least six months**, and only when the grief is far stronger or longer than a person’s own culture and religion would expect. That isn’t a deadline for feeling better. It’s there so that people can get good help, and good help exists.",
+      "Health workers know a condition called **prolonged grief disorder**. In the World Health Organization’s list of illnesses, it’s considered only after **at least six months**, and only when the grief is far stronger or longer than a person’s own culture and religion would expect. Nobody has to feel better by then. The condition is on the list so that people can get good help, and good help exists.",
       {
        "warn": "If you’re thinking about ending your life, or you’re afraid for someone else, please don’t wait. Call your local emergency number, go to a hospital, or contact a crisis line now. [Find a Helpline](https://findahelpline.com) lists free lines by country, and it has a topic for grief and loss. You can say just: “I’m not okay. Can you stay with me for a moment?”"
       }
@@ -3337,13 +3337,13 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Choose what feels right today. It’s fine to choose neither.",
+    "intro": "Choose what feels right today. You can also choose neither.",
     "tasks": [
      {
       "t": "A small act of remembering",
       "how": [
        "Think of a person, an animal, a place or a time that you miss.",
-       "Do one small thing: cook the dish, play the song, light a candle, say the name aloud.",
+       "Do one thing: cook the dish, play the song, light a candle, say the name aloud.",
        "Stop whenever you like."
       ],
       "write": "I remembered… by…"
@@ -3352,12 +3352,12 @@ ICA.addUnit({
       "t": "One message to somebody who’s carrying something",
       "how": [
        "Think of someone who had a loss, new or old, clear or unclear.",
-       "Write two sentences: “I thought of you” and one small offer or memory."
+       "Write two sentences: “I thought of you” and one offer or memory."
       ],
       "write": "My message: …"
      }
     ],
-    "proof": "One small act, or one message. You don’t have to share it with anybody."
+    "proof": "One act, or one message. You don’t have to share it with anybody."
    },
    "read": [
     {
@@ -3507,7 +3507,7 @@ ICA.addUnit({
     {
      "h": "Your turn: eight people on one street",
      "body": [
-      "Imagine a street on a normal day. For each person, write **one need** from the table, and **one small thing** that you could ask or offer.",
+      "Imagine a street on a normal day. For each person, write **one need** from the table, and **one thing** that you could ask or offer.",
       {
        "ol": [
         "**Six weeks old.** She cries each evening. Her father has carried her for an hour, and his hands are shaking.",
@@ -5358,7 +5358,7 @@ ICA.addUnit({
   {
    "id": "life-milestone-range",
    "term": "Milestone range",
-   "def": "The wide span of ages at which healthy children reach a skill, such as walking alone. It’s a window, not a date.",
+   "def": "The wide span of ages at which healthy children reach a skill, such as walking alone. It’s a window of time.",
    "codex": "life-baby-care-basics"
   },
   {
@@ -5409,7 +5409,7 @@ ICA.addUnit({
   {
    "id": "life-elderspeak",
    "term": "Elderspeak",
-   "def": "A kind of baby talk to older adults, with a high voice, pet names or “we”. It’s often meant kindly, and it can feel disrespectful.",
+   "def": "A kind of baby talk to older adults, with a high voice, pet names or “we”. It’s often meant well, but it can feel disrespectful.",
    "codex": "life-aging-well"
   },
   {

@@ -11,7 +11,7 @@ ICA.addUnit({
     "Check a file before printing: image resolution, fonts, colors, thin lines and edges",
     "Make a PDF for print, and know when a print shop’s template or Scribus is the right tool",
     "Read and approve a proof, and give a printer the information they need",
-    "Make honest, lower-impact print choices: printing less, certified or recycled paper, and accurate claims"
+    "Make lower-impact print choices: printing less, certified or recycled paper, and accurate claims"
   ],
   read:[{book:"gdppf", where:"Chapter 5 “Pre-press”", note:"Optional. A printer’s view of preparing files: color, trapping, transparency, imposition and preflight. Lessons 2, 6 and 7 point to its sections."}],
   sources:[
@@ -1149,7 +1149,7 @@ ICA.addUnit({
    learn:[
     {h:"The greenest copy is the one you don’t waste", body:[
       {lead:"Print uses wood fiber, water, energy, ink and transport. Some of that is the cost of being useful."},
-      "A poster that brings people to a market does its job. A box of 300 leftover flyers in a cupboard does nothing, and it has the same impact as 300 useful ones. So the first sustainable choice is not a kind of paper. It is the number of copies, and whether paper is the right medium at all.",
+      "A poster that brings people to a market does its job. A box of 300 leftover flyers in a cupboard does nothing, and it has the same impact as 300 useful ones. So the first sustainable choice comes before the kind of paper: how many copies you need, and whether paper is the right medium at all.",
       "Ask three questions before any print job:",
       {ol:["**Does this need to be on paper?** A notice for people who walk past, yes. A schedule that changes every week may be better online, with one printed sign that points to it.","**How many will really be used?** Count the places and people, then add a few spares.","**Will it still be useful later?** Dates and prices make leftovers useless. A flyer that says “every Saturday” can be used for months."]}
     ]},
@@ -1438,7 +1438,7 @@ ICA.addUnit({
       "If your first poster already did some of this well, that is good news: it shows what you knew before. Note what you learned in this unit that you didn’t know then."
     ]},
     {h:"Where to go next", body:[
-      "You can now plan a print job from the first idea to a stack of paper. You can choose the method, the size and the paper. You can set colors, blacks, bleed and the safe area. And you can preflight a file, make the PDF, read the proof and order an honest quantity.",
+      "You can now plan a print job from the first idea to a stack of paper. You can choose the method, the size and the paper. You can set colors, blacks, bleed and the safe area. And you can preflight a file, make the PDF, read the proof and order the right number of copies.",
       {list:[
         "**For your next real job,** start with the printer’s file guide and template, then design.",
         "**For multi-page work,** such as booklets and programs, Scribus is the free tool to learn (needs a computer). Its manual on FLOSS Manuals is a good start.",

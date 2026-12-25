@@ -9,7 +9,7 @@ ICA.addUnit({
     "Explain how tools such as the pen, the chisel, metal type and the screen shaped letters",
     "Choose a typeface for a job, and pair two typefaces that work together",
     "Tell legibility from readability, and judge claims about “easy to read” and dyslexia fonts by the evidence",
-    "Use a typeface’s personality on purpose, and avoid stereotypes and clichés",
+    "Choose a typeface for its personality, and avoid stereotypes and clichés",
     "Check a font’s license before you use it, and find good free and open fonts"
   ],
   read:[
@@ -119,11 +119,11 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Name: “Rosa Delgado”, Inter 800 (extra bold), 16 pt.\nJob: “BICYCLE REPAIR AND RESTORATION”, Inter 600 (semibold), 8 pt, in capitals with tracking +100.\nContacts: two lines in Inter 400 (regular), 8 pt, at the bottom left.\nThe rest: nothing new added. Lots of empty space between the job line and the contacts.", label:"Model answer to Your turn 3"},
-      "Three steps of contrast do the job: a heavy, large name; a small line in spaced capitals; and calm regular text. The capitals make the job line look different without making it big. Tracking helps capitals, which look crowded without extra space. Lowercase text usually needs no extra tracking.",
+      "Three steps of contrast do the job: a heavy, large name; a small line in spaced capitals; and plain regular text. The capitals make the job line look different without making it big. Tracking helps capitals, which look crowded without extra space. Lowercase text usually needs no extra tracking.",
       {fig:'<svg viewBox="0 0 340 190"><rect class="d-panel" x="10" y="8" width="150" height="86" rx="4" stroke-width="2"/><text x="20" y="32" font-weight="bold">Rosa Delgado</text><text x="20" y="50">Bicycle repair</text><text class="s" x="20" y="74">18 Harbor Street</text><text class="s" x="20" y="88">+1 555 0142</text><rect class="d-panel" x="180" y="8" width="150" height="86" rx="4" stroke-width="2"/><text transform="translate(190 34) scale(1.35)" font-weight="bold">Rosa Delgado</text><text class="s" x="190" y="52" font-weight="bold" letter-spacing="1.5">BICYCLE REPAIR</text><text class="s" x="190" y="74">18 Harbor Street</text><text class="s" x="190" y="88">+1 555 0142</text><text x="85" y="116" text-anchor="middle" font-weight="bold">Before</text><text class="s" x="85" y="134" text-anchor="middle">job and contacts alike</text><text x="255" y="116" text-anchor="middle" font-weight="bold">After</text><text class="s" x="255" y="134" text-anchor="middle">weight, size, capitals</text><text class="s" x="170" y="164" text-anchor="middle">Same typeface in both.</text><text class="s" x="170" y="180" text-anchor="middle">Only the styles changed.</text></svg>', alt:"Two small business cards in the same typeface. Before: the name is bold, but the job and the contact lines are about the same size and weight. After: the name is larger and bold, the job is in small spaced bold capitals, and the contacts are small and regular.", cap:"One family can make a clear order of reading."}
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Using a new typeface for every line","Use one or two families, and vary weight, size and style"],["Making a whole paragraph italic or bold","Keep italic and bold for a few words of emphasis"],["Choosing a family with only one weight for a long document","Check that the family has the weights and italics you need"],["Making text “bold” with a button when the family has no bold","Choose a family with a real bold; fake bold looks smudged"],["Thinking “font” and “typeface” must never be mixed up","Use typeface for the design and font for files; don’t worry in everyday talk"]]}
+      {table:[["Mistake","Better"],["Using a new typeface for every line","Use one or two families, and vary weight, size and style"],["Making a whole paragraph italic or bold","Keep italic and bold for a few words of emphasis"],["Choosing a family with only one weight for a long document","Check that the family has the weights and italics you need"],["Making text “bold” with a button when the family has no bold","Choose a family with a real bold; fake bold looks smudged"],["Thinking “font” and “typeface” must never be mixed up","Use typeface for the design and font for files; use either word in everyday talk"]]}
     ]},
     {h:"Key words", body:[
       {terms:["typography","typeface","font","type-family"]}
@@ -770,7 +770,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Start with the job", body:[
-      {lead:"Good typeface choices start with questions, not with scrolling through a menu."},
+      {lead:"Good typeface choices start with questions."},
       "Before you open a font menu, answer six questions about the job:",
       {table:[["Question","Why it matters"],["What do people read: long text, or a few words?","Long text needs comfort; a few words can be bold and unusual"],["Where and how big: phone, paper, a sign far away?","Small sizes, distance and screens need clear shapes"],["Who reads it, and what voice should it have?","The type should sound right for the audience and message"],["Which languages and characters are needed?","Missing accents or symbols break the design"],["Which styles are needed: bold, italic, numbers?","A family that lacks a style forces bad workarounds"],["May I use it, and will it work technically?","Licenses and file sizes matter (lesson 9)"]]},
       "Then choose a few candidates and **test them with the real text**. Don’t judge a typeface by its name in a menu or by a sample word."
@@ -851,13 +851,13 @@ ICA.addUnit({
       {lab:"design", tool:"poster", task:"d1u5-l5-s2", start:"flyer-plain", textLabel:"Your brief", t:"Your turn 3: retype a flyer",
        prompt:"Choose typefaces for the community garden flyer: one for the title and one for the details (or one family for both). Change only the type: typeface, weight, size, capitals and alignment. Keep the colors, the picture and the words.",
        text:"**Retype a flyer.**\n\nThe garden flyer uses Inter, 400, for everything. Your job: choose type that fits a friendly, outdoor community event, and makes the facts easy to find.\n\n**Change only:** typeface, weight, size, CAPITALS, tracking and alignment. You may move blocks to make room.\n**Don’t change:** the words, the colors or the picture.\n\n**Answer in your notes:** Which typeface did you choose for the title, and which for the details? Give one reason for each, from this lesson’s six questions.",
-       rubric:["The title uses a typeface or weight that suits a friendly outdoor event","The details use a calm text typeface that reads easily","I used no more than two typefaces","The date, time and place are easy to find","I wrote one reason for each typeface I chose"]},
+       rubric:["The title uses a typeface or weight that suits a friendly outdoor event","The details use a plain text typeface that reads easily","I used no more than two typefaces","The date, time and place are easy to find","I wrote one reason for each typeface I chose"]},
       "If a bigger title wraps onto two lines, it may cover the date. Keep the title selected and tap **↧ Make room below**. If you tap the page and the wrong block is selected, choose the title in the **Layers** list instead.",
       "When you finish, try the **Squint test**. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Title: “Community Garden Open Day” in Zilla Slab 700, 30 pt, left aligned. Reason: a sturdy, friendly slab feels outdoors and hands-on.\nDate and place: Open Sans 700, 15 pt, left aligned, directly under the title.\nDetails and call to action: Open Sans 400, 12 pt, left aligned.\nPicture: unchanged, moved to the bottom right.", label:"Model answer to Your turn 3"},
-      "Two typefaces from different groups, a slab and a humanist sans, give clear contrast. The slab gives the event a friendly, practical voice. The humanist sans keeps the details calm and easy to read. Left alignment helps too: every line starts at the same edge, so the eye finds each new line easily.",
+      "Two typefaces from different groups, a slab and a humanist sans, give clear contrast. The slab gives the event a friendly, practical voice. The humanist sans keeps the details easy to read. Left alignment helps too: every line starts at the same edge, so the eye finds each new line easily.",
       "If you kept Inter for everything and changed only weights and sizes, that can also work well. One family is always a safe choice."
     ]},
     {h:"Common mistakes", body:[
@@ -946,7 +946,7 @@ ICA.addUnit({
    learn:[
     {h:"Why pair at all?", body:[
       {lead:"A pair gives each typeface one job, so readers always know what they are looking at."},
-      "**[[type-pairing|Pairing]]** means choosing two typefaces to use together, usually one for **headings** and one for **body text**. The heading typeface attracts attention and sets the voice. The body typeface does the quiet work of being read.",
+      "**[[type-pairing|Pairing]]** means choosing two typefaces to use together, usually one for **headings** and one for **body text**. The heading typeface attracts attention and sets the voice. The body typeface does the work of being read.",
       "You don’t always need a pair. In lesson 1 you made a clear card with **one family**, using weight, size and capitals. One family is the safest choice and often the best. Add a second typeface when you want more contrast or a stronger voice in the headings than the family can give."
     ]},
     {h:"Concord, contrast, conflict", body:[
@@ -1187,7 +1187,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"1. Atkinson Hyperlegible: I, l and 1 all look different, 0 has a slash, and rn and m stay apart.\n2. Open Sans: its apertures are open, but I and l are both plain bars.\n3. Inter: it is very clear at a distance, but I and l look alike.\n4. Comic Relief: I and l are distinct and the x-height is large, but the uneven strokes look a little blotchy when small.\n5. Jost: the x-height is smaller, the round, geometric c, e and o look alike when small, and I and l look alike.\nTrouble in Jost: “cl” can look like “d”. The small x-height and very round shapes make the letters run together.", label:"Model answer to Your turn 1"},
-      "Your order may differ in the middle, and that is fine: Open Sans, Inter and Comic Relief are close. You may well put **Atkinson Hyperlegible** first. It was designed for exactly this test. Notice that “most legible” is not the same as “best for every job”: you might still choose Jost for a short headline, where its look matters and the tricky characters don’t appear."
+      "Your order may differ in the middle: Open Sans, Inter and Comic Relief are close. You may well put **Atkinson Hyperlegible** first. It was designed for exactly this test. Notice that “most legible” is not the same as “best for every job”: you might still choose Jost for a short headline, where its look matters and the tricky characters don’t appear."
     ]},
     {h:"Myth check", body:[
       {h:"Your turn 2"},
@@ -1324,7 +1324,7 @@ ICA.addUnit({
   /* ===================== LESSON 8 · Type with personality, and its risks ===================== */
   {id:"d1u5-l8", title:"Type with personality, and its risks", minutes:85,
    hook:{q:"A sympathy card says “We are so sorry for your loss.” One version uses bubbly cartoon letters; the other a calm, plain serif. What happens?", options:["Most people feel the cartoon version is wrong for the message","Nobody notices the typeface","The cartoon version feels more caring"], answer:0,
-     reveal:"**Most people feel the mismatch at once.** Readers judge the voice of letters before they read the words, and when voice and message clash, the message suffers. Personality is one of type’s strongest tools. This lesson shows how to use it on purpose, and how to avoid its risks: clichés, novelty that hurts reading, and stereotypes."},
+     reveal:"**Most people feel the mismatch at once.** Readers judge the voice of letters before they read the words, and when voice and message clash, the message suffers. Personality is one of type’s strongest tools. This lesson shows how to use it, and how to avoid its risks: clichés, novelty that hurts reading, and stereotypes."},
    goals:[
      "Describe a typeface’s personality with clear words, and say where it comes from",
      "Match the voice of type to the message and audience",
@@ -1362,7 +1362,7 @@ ICA.addUnit({
       "A **[[novelty-typeface|novelty typeface]]** imitates an object or material: letters made of flames, ice, chalk, wood, neon tubes or dripping paint. They can be fun for one or two big words, such as a party title. They quickly become hard to read, and they can make a design look cheap or dated.",
       "A **cliché** is a typeface so strongly tied to one kind of design that it feels lazy: the same brush script on every “handmade” label, the same tall, thin capitals on every film poster of a genre. Clichés aren’t forbidden, but they make your design look like many others.",
       "Some designers have tried to make text **hard** to read on purpose, hoping people would remember it better. In 2018 researchers at RMIT University in Melbourne released **Sans Forgetica**, a broken, back-slanted typeface, with that claim. Later studies tested it carefully and found no reliable memory benefit; one 2022 paper concluded that it “is not an effective tool for promoting retention.”",
-      {tip:"Use personality in one place, usually the title. Keep the text that must be read in a calm, legible typeface."}
+      {tip:"Use personality in one place, usually the title. Keep the text that must be read in a plain, legible typeface."}
     ]},
     {h:"Stereotypes in type", body:[
       "Some typefaces imitate another culture’s writing to suggest a place or a people. A **[[mimicry-typeface|mimicry typeface]]** dresses Latin letters up as something else:",
@@ -1406,14 +1406,14 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {fig:'<svg viewBox="0 0 340 200"><text x="20" y="40" letter-spacing="6">c a l m</text><path class="d-soft" d="M20 48 H120" stroke-width="1"/><text transform="translate(186 44) skewX(-12) rotate(-8) scale(1.6)" font-weight="bold">STORM</text><path class="d-ink" d="M266 20 L256 34 L264 34 L254 50" stroke-width="2" fill="none"/><text x="20" y="124" class="s" letter-spacing="3">f r a g i</text><text x="92" y="130" class="s" letter-spacing="3" transform="rotate(12 92 130)">l e</text><text transform="translate(186 132) scale(1.5 2.2)" font-weight="bold">heavy</text><path class="d-inkf" d="M184 140 H300 V146 H184 Z"/><text class="s" x="170" y="186" text-anchor="middle">Ideas for calm, storm, fragile and heavy</text></svg>', alt:"Four words drawn to show their meaning. Calm: light, widely spaced lowercase letters on a level line. Storm: heavy, slanted capitals tilted at an angle with a small lightning mark. Fragile: thin small letters with the last two falling out of line. Heavy: very bold, wide letters pressing down on a thick base line.", cap:"Ideas for Your turn 2."},
-      "Common ideas: **calm** in thin, level, widely spaced letters; **storm** in heavy, slanted, jagged letters; **fragile** in thin letters that crack or fall apart; **heavy** in very bold letters that sag or press on a line. If people guessed most of your words, your letters carry meaning. That is the same power a typeface has, in a smaller, quieter way."
+      "Common ideas: **calm** in thin, level, widely spaced letters; **storm** in heavy, slanted, jagged letters; **fragile** in thin letters that crack or fall apart; **heavy** in very bold letters that sag or press on a line. If people guessed most of your words, your letters carry meaning. That is the same power a typeface has, in a smaller way."
     ]},
     {h:"An opening post without stereotypes", body:[
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u5-l8-s2", start:"social-square", textLabel:"Your brief", t:"Your turn 3: an opening post without stereotypes",
        prompt:"Turn the square post into an opening announcement for a dumpling restaurant. Choose type that fits the owner’s own words (warm, modern, family-run) and avoid stereotyped “Asian-style” lettering. Keep the facts easy to read.",
        text:"**An opening post without stereotypes.**\n\nImagine Lin Wei, who is opening a dumpling restaurant with her parents. She says: “We want it to feel **warm, modern and family-run**. Please, no fake chopstick letters.”\n\n**Replace the text with:**\n**Name:** “Lin’s Dumplings”\n**Line 2:** “Handmade every morning by our family”\n**Opening:** “Opens Friday, May 8 · 11 a.m.”\n**Where:** “24 Orchard Street”\n\nThe post starts with three text blocks, so add the address with **＋ Text**.\n\n**Your task:** choose typefaces from the lab that fit **her three words**. Use one or two typefaces. You may change the colors and keep or change the picture.\n\n**Note:** if the restaurant wanted its Chinese name too, you would need a typeface made for Chinese. The lab’s Japanese typeface draws some characters differently from Chinese, so leave the Chinese name out here.",
-       rubric:["The type fits the words warm, modern and family-run","I used no lettering that imitates brush strokes or chopsticks","I used no more than two typefaces","The opening day, time and place are easy to read","The personality is mainly in the name; the details are calm"]},
+       rubric:["The type fits the words warm, modern and family-run","I used no lettering that imitates brush strokes or chopsticks","I used no more than two typefaces","The opening day, time and place are easy to read","The personality is mainly in the name; the details are plain"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1428,11 +1428,11 @@ ICA.addUnit({
         "**Respect:** does it imitate or mock another culture’s writing?",
         "**Originality:** is it a cliché that makes your design look like everyone else’s?",
         "**Time:** will a trendy look feel dated in a year? For a long-lasting identity, choose a calmer voice.",
-        "**Place:** is the personality in one place, such as the title, with calm text for the rest?"
+        "**Place:** is the personality in one place, such as the title, with plain text for the rest?"
       ]}
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Choosing a typeface only because it looks fun","Match its voice to three adjectives from the brief"],["Setting long text in a script or novelty typeface","Keep personality for the title; use a calm text face for reading"],["Using “chop suey” or faux Cyrillic letters to suggest a culture","Start from the client’s own words; use real scripts properly"],["Believing hard-to-read type helps memory","Studies of Sans Forgetica found no reliable benefit"],["Calling a typeface “bad”","Ask whether it suits this job"]]}
+      {table:[["Mistake","Better"],["Choosing a typeface only because it looks fun","Match its voice to three adjectives from the brief"],["Setting long text in a script or novelty typeface","Keep personality for the title; use a plain text face for reading"],["Using “chop suey” or faux Cyrillic letters to suggest a culture","Start from the client’s own words; use real scripts properly"],["Believing hard-to-read type helps memory","Studies of Sans Forgetica found no reliable benefit"],["Calling a typeface “bad”","Ask whether it suits this job"]]}
     ]},
     {h:"Key words", body:[
       {terms:["typeface-personality","type-congruence","novelty-typeface","mimicry-typeface"]}
@@ -1490,7 +1490,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Three adjectives", how:["Choose something you will make soon, such as an invitation, a sign or a slide.","Write three adjectives for how it should feel. Choose a typeface whose features match, and keep the details in a calm typeface."]},
+     {t:"Three adjectives", how:["Choose something you will make soon, such as an invitation, a sign or a slide.","Write three adjectives for how it should feel. Choose a typeface whose features match, and keep the details in a plain typeface."]},
      {t:"Spot a mismatch", how:["Find one sign, package or post where the voice of the type doesn’t fit the message.","Photograph it, and write how you would fix it."]},
      {t:"Reflect", how:["Which typeface voice surprised you most in the lab?","Have you ever used a stereotyped or cliché typeface? What would you choose now?"]}
    ], proof:"Five voices described in adjectives, four expressive words, and a dumpling restaurant post in the Design Lab."},
@@ -1838,7 +1838,7 @@ ICA.addUnit({
   /* ===================== LESSON 10 · Practice: one headline, five typefaces ===================== */
   {id:"d1u5-l10", title:"Practice: one headline, five typefaces", minutes:75,
    hook:{q:"You set the same event headline in five different typefaces. Will people expect the same kind of event each time?", options:["No: each typeface changes what people expect","Yes: only the words matter","Only if the colors change too"], answer:0,
-     reveal:"**No.** The same words in a script, a slab, a modern serif, a display face and a monospace suggest five different events: a wedding, a county fair, a fashion show, a sports match, a tech meetup. Designers use this on purpose. Before choosing, they **audition** several typefaces and test them with people. In this lesson you do the same, and in lesson 12 you redo your starting poster."},
+     reveal:"**No.** The same words in a script, a slab, a modern serif, a display face and a monospace suggest five different events: a wedding, a county fair, a fashion show, a sports match, a tech meetup. Designers use this. Before choosing, they **audition** several typefaces and test them with people. In this lesson you do the same, and in lesson 12 you redo your starting poster."},
    goals:[
      "Use the whole unit as a checklist for choosing type",
      "Audition five typefaces for one headline, and describe each voice",
@@ -2001,27 +2001,27 @@ ICA.addUnit({
         "**Voice:** Which three adjectives did you choose? Does the new title typeface show them better than the first?",
         "**Pairing:** How many typefaces did you use each time? Is each one’s job clear now?",
         "**Legibility:** Can every fact be read easily, including the small extra line?",
-        "**Personality in one place:** Is the strongest voice in the title, with calm text for the facts?",
+        "**Personality in one place:** Is the strongest voice in the title, with plain text for the facts?",
         "**Licenses:** Could you hand this poster to a paying client? (Yes: all lab fonts are open.)",
         "**Biggest change:** What is the single biggest difference between your two posters, and why did you make it?"
       ]},
-      "If your first poster was already strong, that’s fine. You can now **explain** why it works, which helps you repeat it. What you might notice is at the start of the next part."
+      "If your first poster was already strong, you can now **explain** why it works, which helps you repeat it. What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       "**What you might notice in Your turn 3.**",
       {list:[
         "**Fewer typefaces:** your first poster may have used three or more. The new one uses one family or a clear pair.",
         "**A clear first read:** the title is now much larger or heavier than everything else.",
-        "**Calmer facts:** the day, time and place are plain, grouped and easy to find.",
+        "**Clearer facts:** the day, time and place are plain, grouped and easy to find.",
         "**Reasons:** you can say why each typeface is there."
       ]},
-      "If your two posters look alike, that is fine too. Check whether you can now explain each choice."
+      "If your two posters look alike, check whether you can now explain each choice."
     ]},
     {h:"Looking ahead", body:[
       "This unit was about **choosing letters**. Unit 6, Typography II, is about **setting** them: size and scale, line spacing, line length, letter spacing, alignment, detailed hierarchy, numbers and punctuation, type on screens, many writing systems, and accessible type. Your choices from this unit are the starting point for all of it."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Starting in the lab without a plan","Write three adjectives and audition first"],["Putting personality everywhere","Keep it in the title; keep the facts calm"],["Never checking the smallest line","Read it at its real size before you finish"],["Skipping the license check because a font is “free”","Check every font, every time"]]}
+      {table:[["Mistake","Better"],["Starting in the lab without a plan","Write three adjectives and audition first"],["Putting personality everywhere","Keep it in the title; keep the facts plain"],["Never checking the smallest line","Read it at its real size before you finish"],["Skipping the license check because a font is “free”","Check every font, every time"]]}
     ]},
     {h:"Key words", body:[
       {terms:["type-pairing","legibility","font-license"]}

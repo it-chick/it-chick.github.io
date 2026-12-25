@@ -222,7 +222,7 @@ ICA.addUnit({
         ],
         "say": "Finish on C for a while. Then finish on A."
        },
-       "cap": "Many people hear a small change of mood between the two. You may hear it as something else, and that’s fine."
+       "cap": "Many people hear a small change of mood between the two. You may hear it as something else."
       }
      ]
     },
@@ -805,7 +805,7 @@ ICA.addUnit({
      "id": "m1u6-l1-x7",
      "after": 6,
      "type": "explain",
-     "q": "A friend says, “This song sounds pentatonic, so it must be Chinese.” Answer kindly, in two or three sentences.",
+     "q": "A friend says, “This song sounds pentatonic, so it must be Chinese.” Answer in two or three sentences.",
      "size": "2–3 sentences",
      "model": "“Pentatonic” only means that it uses five notes in each octave. People in Scotland, Ethiopia, southern Mali, Japan and many other places do that too, and they don’t all use the same five. To find out where a song comes from, look at who sings it, in which language and in which style.",
      "points": [
@@ -1052,9 +1052,9 @@ ICA.addUnit({
        "cap": "A rough sketch. We put the note exactly in the middle, and real players don’t have to. Its place changes with the maqam, the melody, the city and the player."
       },
       "In a solo called a **taqsim** (*tahk-seem*), a player explores a maqam without a fixed beat, moves to related ones, and finds the way home. When it goes well, listeners sigh and call out. Arabic has a word for that shared joy in music: *tarab*.",
-      "Notice where the melody rests. In Rast, the first note is home, and the fifth is a second resting place. In Bayati, the line often stays low at first, close to home, and climbs only later. That’s the kind of thing that a teacher shows by singing, not by drawing a scale.",
+      "Notice where the melody rests. In Rast, the first note is home, and the fifth is a second resting place. In Bayati, the line often stays low at first, close to home, and climbs only later. That’s the kind of thing that a teacher shows by singing.",
       {
-       "tip": "You may read about “24 quarter tones”. That’s a handy way to write the notes down, not a rule for how the notes must sound. In 1932, musicians and scholars met at a famous congress in Cairo. Whether to fix such a scale was one of the big arguments there."
+       "tip": "You may read about “24 quarter tones”. That’s a handy way to write the notes down, but the real notes can sound a little different. In 1932, musicians and scholars met at a famous congress in Cairo. Whether to fix such a scale was one of the big arguments there."
       }
      ]
     },
@@ -1748,7 +1748,7 @@ ICA.addUnit({
        ],
        "cap": "A rough sketch. A real tanpura shimmers in a way that computer tones can’t copy."
       },
-      "This low, steady sound comes from an instrument such as the **tanpura**. It holds the home note, called **sa**, and usually the fifth above it, **pa**. Everything that the singer does is heard against that sound.",
+      "This low, continuous sound comes from an instrument such as the **tanpura**. It holds the home note, called **sa**, and usually the fifth above it, **pa**. Everything that the singer does is heard against that sound.",
       "South Asia has two great classical traditions: **Hindustani** music in the north (India, Pakistan, Bangladesh, Nepal and beyond) and **Carnatic** music in the south of India. They share old roots, but they’re separate systems with their own composers, forms, instruments and schools."
      ]
     },
@@ -2597,7 +2597,7 @@ ICA.addUnit({
      {
       "t": "Keep adi tala for one minute",
       "how": [
-       "Walk, or tap your foot, at a calm, steady speed.",
+       "Walk, or tap your foot, at a slow, regular speed.",
        "Do the hand pattern: clap, little, ring, middle, clap, wave, clap, wave.",
        "If you get lost, stop, breathe, and start again on the clap."
       ],
@@ -2655,7 +2655,7 @@ ICA.addUnit({
      "A singer who counts aloud"
     ],
     "answer": 1,
-    "reveal": "**An iron bell.** In many pieces, a double bell called **gankogui** plays one short pattern from beginning to end. Drummers, singers and dancers all place themselves against it. The clock isn’t the biggest drum. It’s the bell."
+    "reveal": "**An iron bell.** In many pieces, a double bell called **gankogui** plays one short pattern from beginning to end. Drummers, singers and dancers all place themselves against it. The clock is the bell, not the biggest drum."
    },
    "learn": [
     {
@@ -4701,7 +4701,7 @@ ICA.addUnit({
        ]
       },
       "No player is “the star”. Many musicians say that a good player listens to all the others first.",
-      "The drummer leads without a stick or a podium. A few strokes on the kendhang say “slower”, and the core melody stretches out like a rubber band. Then the fast instruments have room for twice as many notes. The core gets calmer, and the surface gets busier, at the same time."
+      "The drummer leads without a stick or a podium. A few strokes on the kendhang say “slower”, and the core melody stretches out like a rubber band. Then the fast instruments have room for twice as many notes. The core gets slower, and the surface gets busier, at the same time."
      ]
     },
     {
@@ -4783,7 +4783,7 @@ ICA.addUnit({
          "say": "Seven steps up one octave: some small, some large."
         }
        ],
-       "cap": "Rough sketches, not the tuning of any real gamelan. For sléndro we made all five steps equal, which real sets don’t do. For pélog we only show the idea of small and large steps."
+       "cap": "Rough sketches. Real gamelans are tuned differently. For sléndro we made all five steps equal, which real sets don’t do. For pélog we only show the idea of small and large steps."
       },
       {
        "fig": "<svg viewBox=\"0 0 340 120\"><text class=\"d-inkf\" x=\"12\" y=\"22\" text-anchor=\"start\">Sléndro (sketch)</text><path class=\"d-soft\" stroke-width=\"1.5\" d=\"M20 36H320\"/><circle class=\"d-gold\" cx=\"20.0\" cy=\"36\" r=\"7\"/><circle class=\"d-gold\" cx=\"80.0\" cy=\"36\" r=\"7\"/><circle class=\"d-gold\" cx=\"140.0\" cy=\"36\" r=\"7\"/><circle class=\"d-gold\" cx=\"200.0\" cy=\"36\" r=\"7\"/><circle class=\"d-gold\" cx=\"260.0\" cy=\"36\" r=\"7\"/><circle class=\"d-gold\" cx=\"320.0\" cy=\"36\" r=\"7\"/><text class=\"d-inkf\" x=\"12\" y=\"80\" text-anchor=\"start\">Pélog (sketch)</text><path class=\"d-soft\" stroke-width=\"1.5\" d=\"M20 94H320\"/><circle class=\"d-rose\" cx=\"20.0\" cy=\"94\" r=\"7\"/><circle class=\"d-rose\" cx=\"55.0\" cy=\"94\" r=\"7\"/><circle class=\"d-rose\" cx=\"90.0\" cy=\"94\" r=\"7\"/><circle class=\"d-rose\" cx=\"157.5\" cy=\"94\" r=\"7\"/><circle class=\"d-rose\" cx=\"190.0\" cy=\"94\" r=\"7\"/><circle class=\"d-rose\" cx=\"220.0\" cy=\"94\" r=\"7\"/><circle class=\"d-rose\" cx=\"257.5\" cy=\"94\" r=\"7\"/><circle class=\"d-rose\" cx=\"320.0\" cy=\"94\" r=\"7\"/></svg>",
@@ -5969,7 +5969,7 @@ ICA.addUnit({
        ],
        "cap": "Rough sketches in computer tones. Notes stay the same, and nearly everything else can change."
       },
-      "In Japan, this melody has a different text, “Hotaru no Hikari”, and people hear it at graduations. Many shops play it at closing time, too. Music has always moved. The question isn’t whether it should travel. It’s **how**."
+      "In Japan, this melody has a different text, “Hotaru no Hikari”, and people hear it at graduations. Many shops play it at closing time, too. Music has always moved. The question is **how** it should travel."
      ]
     },
     {
@@ -6129,7 +6129,7 @@ ICA.addUnit({
     {
      "h": "Sampling: a voice in a machine",
      "body": [
-      "A **sample** is a piece of a recording that’s used in a new one. Now the borrowed thing isn’t only a tune. It’s a real person’s voice.",
+      "A **sample** is a piece of a recording that’s used in a new one. Now the borrowed thing is a real person’s voice.",
       {
        "hear": [
         {

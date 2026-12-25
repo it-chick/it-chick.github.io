@@ -575,7 +575,7 @@ ICA.addUnit({
     ]},
     {h:"Who pays for what?", body:[
       "Most public money in Europe is national. Schools, hospitals, pensions and police are paid from 27 separate budgets. The EU’s own budget is only about 1% of the EU’s yearly income. For comparison, the US federal government spends more than a fifth of the US economy’s output.",
-      "The countries share a currency, so one country’s debts can become everybody’s worry. That’s why they agreed on **[[eura-fiscal-rules|fiscal rules]]**: a yearly deficit of no more than 3% of GDP, and a debt of no more than 60%, or falling toward it. The numbers date from the Maastricht Treaty of 1992. They were a political compromise, not a law of economics.",
+      "The countries share a currency, so one country’s debts can become everybody’s worry. That’s why they agreed on **[[eura-fiscal-rules|fiscal rules]]**: a yearly deficit of no more than 3% of GDP, and a debt of no more than 60%, or falling toward it. The numbers date from the Maastricht Treaty of 1992. They were a political compromise.",
       {table:[
         ["The rule","The practice"],
         ["Deficit up to 3%","In 2025 the euro area as a whole was at about 3%. Some countries, including France, were well above it."],
@@ -799,7 +799,7 @@ ICA.addUnit({
       {table:[
         ["Where","What to notice"],
         ["Election night graphics","Party colors aren’t the same in every country. Look for the party family, and who chose the label."],
-        ["Job ads for nurses abroad","Hospitals in Germany and Ireland recruit in many countries. The ad is a small piece of the aging story."],
+        ["Job ads for nurses abroad","Hospitals in Germany and Ireland recruit in many countries. The ad is one piece of the aging story."],
         ["Rankings of “best welfare states”","Check the year, the measure and whether it’s a share of GDP."]
       ]}
     ]},
@@ -943,7 +943,7 @@ ICA.addUnit({
     ]},
     {h:"What it means in daily life", body:[
       {list:[
-        "**A closed road.** Finland closed all its road crossings to Russia in December 2023. Its government said that Russia was sending migrants to the border on purpose, which Russia denied. In December 2026 they were still closed. Many of Finland’s Russian speakers have parents or grandparents on the other side, and have protested. Lawyers have asked how people can now apply for asylum there.",
+        "**A closed road.** Finland closed all its road crossings to Russia in December 2023. Its government said that Russia was deliberately sending migrants to the border, which Russia denied. In December 2026 they were still closed. Many of Finland’s Russian speakers have parents or grandparents on the other side, and have protested. Lawyers have asked how people can now apply for asylum there.",
         "**A people in four states.** The Sámi live in Norway, Sweden, Finland and Russia. After the Cold War, groups from all four countries came together in the Saami Council. In April 2022, the Council put its work with the member groups in Russia on hold. People lost meetings that had united them for thirty years.",
         "**New neighbors.** In October 2026, 4.38 million people who had fled Ukraine had [[temporary-protection|temporary protection]] in the EU. The largest numbers were in Germany and Poland. They have the right to work, study and see a doctor. The EU has extended this protection until March 2028.",
         "**A letter from the state.** In late 2024, every household in Sweden received a booklet on what to do in a crisis or war. Much of it is about water, food that needs no cooking, a radio and checking on the neighbors.",
@@ -1042,7 +1042,7 @@ ICA.addUnit({
        "For each, write one verb that shows what the others must do.",
        "Write one sentence on the difference that surprised you."
      ], write:"NATO’s verb… the EU’s verb… I was surprised that…"},
-     {t:"Look at a calm kind of preparation", how:[
+     {t:"Look at advice for emergencies", how:[
        "Find your own country’s or city’s official advice for power cuts, storms or other emergencies.",
        "Note three things that it says to keep at home.",
        "Note one thing that it says about helping neighbors, or write that it says nothing about this."

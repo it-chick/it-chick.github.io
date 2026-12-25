@@ -275,7 +275,7 @@ ICA.addUnit({
     },
     {
      "t": "How to say thank you, because refusing a free gift would be rude",
-     "why": "The school can always say a kind “not yet”."
+     "why": "The school can always say a polite “not yet”."
     }
    ]
   },
@@ -1175,7 +1175,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u4-l3",
-   "read": [{"book":"eling", "where":"Chapter 9, section 9.1 “Preserving Mohawk”", "note":"A Mohawk teacher explains why a language has to be spoken in the street, and not only at home."}, {"book":"eling", "where":"Chapter 9, section 9.8 “Reclaiming Hul’q’umi’num’”", "note":"A learner of Hul’q’umi’num’ in British Columbia, Canada, talks about the work, the feelings and the people behind it."}],
+   "read": [{"book":"eling", "where":"Chapter 9, section 9.1 “Preserving Mohawk”", "note":"A Mohawk teacher explains why a language has to be spoken in the street as well as at home."}, {"book":"eling", "where":"Chapter 9, section 9.8 “Reclaiming Hul’q’umi’num’”", "note":"A learner of Hul’q’umi’num’ in British Columbia, Canada, talks about the work, the feelings and the people behind it."}],
    "title": "Small languages online: dictionaries, recordings and communities",
    "minutes": 55,
    "goals": [
@@ -1255,8 +1255,8 @@ ICA.addUnit({
      "body": [
       "**A dictionary that talks.** The First Peoples’ Cultural Council in British Columbia, Canada, runs FirstVoices. Teams from First Nations build online dictionaries there, with words and other media, for their own languages. The council states that the communities keep full control of their data.",
       "**An archive with doors.** In 2007, Warumungu people in Australia built a digital archive together with two researchers. An elder chose the name *Mukurtu*. It’s the Warumungu word for a dilly bag, a safe place for sacred things. In this archive, the community decides who may see what. Some items are open to all, and others only to certain people. The software is now free for any community. The next lesson returns to this idea.",
-      "**The tools of every day.** The Cherokee Nation’s language department works with large technology companies so that phones and computers support the Cherokee syllabary, the script of the language. It also helps people who see empty boxes where Cherokee letters should be. A keyboard isn’t an archive, but without one, nobody can send a message in the language.",
-      "Radio, group chats, songs, games and video calls with grandparents belong on this list too. They don’t look like projects. They’re where a language is used."
+      "**The tools of every day.** The Cherokee Nation’s language department works with large technology companies so that phones and computers support the Cherokee syllabary, the script of the language. It also helps people who see empty boxes where Cherokee letters should be. Without a keyboard, nobody can send a message in the language.",
+      "Radio, group chats, songs, games and video calls with grandparents belong on this list too. They’re where a language is used."
      ]
     },
     {
@@ -1560,7 +1560,7 @@ ICA.addUnit({
      "id": "t8u4-l3-x7",
      "after": 5,
      "type": "explain",
-     "q": "A kind stranger offers your community a free language app. Write a short, friendly reply with three questions that you’d like answered first.",
+     "q": "A stranger who wants to help offers your community a free language app. Write a short, friendly reply with three questions that you’d like answered first.",
      "size": "4–5 sentences",
      "model": "Thank you for thinking of us! Before we decide, we’d like to understand three things. Who would own the words and recordings that we put in? Does it work with our letters, and without internet, because many families have neither fast phones nor much data? And who repairs it in three years, when phones have changed? If the answers fit, we’d love to try it with one class first.",
      "points": [
@@ -2012,11 +2012,11 @@ ICA.addUnit({
      "id": "t8u4-l4-x7",
      "after": 5,
      "type": "explain",
-     "q": "Your cousin found a video of your great-aunt singing. He wants to upload it to a site that collects data for AI, “to save the language.” Answer kindly in three to five sentences.",
+     "q": "Your cousin found a video of your great-aunt singing. He wants to upload it to a site that collects data for AI, “to save the language.” Answer politely in three to five sentences.",
      "size": "3–5 sentences",
      "model": "I love that you found it, and I’d love to hear her sing! Before it goes online, let’s ask her children, because it’s their mother’s voice. We should also read what that site does with recordings, since we can’t take them back later. For now, let’s give everybody in the family a copy and write down who she was and what the song is about. If the family likes the idea, there are projects led by speakers that we could ask.",
      "points": [
-      "Is kind about the wish to help",
+      "Is polite about the wish to help",
       "Names who should be asked first",
       "Says that uploading can’t be undone, or that the use should be checked",
       "Offers something useful to do now"
@@ -2979,14 +2979,14 @@ ICA.addUnit({
      "id": "t8u4-l6-x7",
      "after": 6,
      "type": "explain",
-     "q": "Write a short message to a neighbor who speaks the language of your page. Ask for a reader check. Say what it is, how long it takes, and that honest answers help.",
+     "q": "Write a short message to a neighbor who speaks the language of your page. Ask for a reader check. Say what it is, how long it takes, and that you want to know what people really think.",
      "size": "4–5 sentences",
      "model": "Hello! I’m preparing a page about our repair evening in Portuguese, and I can’t read it myself. Could you look at it on your phone and tell me what you would do after reading it? It takes about ten minutes, and it isn’t a test of your Portuguese. If something is strange or missing, that’s exactly what I’d like to hear. I’ll bring the coffee, and I’ll show you the page when it’s finished.",
      "points": [
       "Says what the page is and why help is needed",
       "Asks what the reader would do",
       "Says how long it takes",
-      "Invites honest answers"
+      "Asks for people’s real opinion"
      ]
     }
    ],
@@ -3465,7 +3465,7 @@ ICA.addUnit({
   {
    "id": "lang-data-gap",
    "term": "Low-resource language",
-   "def": "A language for which little text, speech or other data has been collected for computers. The word describes the collections, not the language or its speakers.",
+   "def": "A language for which little text, speech or other data has been collected for computers. The word describes only the collections. It says nothing about the language or its speakers.",
    "codex": "lang-data-gap"
   },
   {

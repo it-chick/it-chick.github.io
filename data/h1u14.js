@@ -5,13 +5,13 @@ ICA.addUnit({
  "n": 14,
  "title": "Living, Communicating and Caring Together",
  "icon": "🫖",
- "blurb": "The people part of a home: warm answers and kind limits, arguments that end well, the invisible work, good days for someone who needs care, and rest and safety for you.",
+ "blurb": "The people part of a home: friendly answers and clear limits, arguments that end well, the invisible work, good days for someone who needs care, and rest and safety for you.",
  "goals": [
   "Build trust and set kind limits in a style that your people understand",
   "Disagree fairly, take a good break, and repair things afterward",
   "See the invisible work of a home, and share out whole jobs",
   "Care for a child, a parent or a partner with respect, and ask for help in clear pieces",
-  "Rest on purpose, and know where people can look for help if a home isn’t safe",
+  "Plan time to rest, and know where people can look for help if a home isn’t safe",
   "Map a household’s week, and share its work again"
  ],
  "read": [],
@@ -340,7 +340,7 @@ ICA.addUnit({
     "Answer someone’s good news in a way that brings you closer",
     "Name signs of a healthy relationship of any kind",
     "Build trust with small promises, and repair one that broke",
-    "Set a kind limit that fits your family and culture"
+    "Set a friendly limit that fits your family and culture"
    ],
    "hook": {
     "q": "Researchers filmed dating couples in the USA as they talked about bad news and about good news. Two months later, which talks were more closely linked to how the couples were doing?",
@@ -401,14 +401,14 @@ ICA.addUnit({
         "**Both people decide.** Big choices aren’t made by one person alone.",
         "**There’s room for others:** friends, relatives, a hobby, a faith.",
         "**Mistakes can be repaired,** in both directions.",
-        "**You feel like yourself** when you’re together, and calm afterward."
+        "**You feel like yourself** when you’re together, and relaxed afterward."
        ]
       },
       "No relationship has all six on a bad Monday. Look at the whole month.",
       {
        "h": "If you live alone"
       },
-      "Living alone and being lonely are two different things. You can feel lonely at a full table, and warmly connected in a one-room flat. The World Health Organization reported in 2025 that loneliness affects about one in six people in the world.",
+      "Living alone and being lonely are two different things. You can feel lonely at a full table, and close to someone in a one-room flat. The World Health Organization reported in 2025 that loneliness affects about one in six people in the world.",
       "Small contacts count: the baker who knows your order, a weekly call, a choir, a neighbor who has your spare key. This lesson is for those relationships, too."
      ]
     },
@@ -427,14 +427,14 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "A boundary is a door, not a wall",
+     "h": "A boundary is a door",
      "body": [
       "A door opens and closes. You decide when, and people know where to knock. A [[personal-limit|personal limit]], or boundary, works the same way. It says what **you** will do, so that you can stay close without getting worn out.",
       {
        "table": [
         [
          "What it protects",
-         "A kind sentence"
+         "A friendly sentence"
         ],
         [
          "Time",
@@ -458,7 +458,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "A kind limit often has three parts: **something warm + the limit + what you can do.**",
+      "A friendly limit often has three parts: **something warm + the limit + what you can do.**",
       {
        "ex": "“I love our Sunday lunches. I can’t come every week this winter. I’ll be there on the first Sunday of each month, with dessert.”",
        "label": "Example: the three parts together"
@@ -501,7 +501,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "All of these exist in every country, and often in one family. You may be direct with your sister and soft with your father-in-law. That isn’t fake. It’s skill.",
+      "All of these exist in every country, and often in one family. You may be direct with your sister and soft with your father-in-law. That’s a skill.",
       "What matters is the result. Does the other person understand? Can you live with it? Is the respect still there?",
       {
        "key": "Choose the style that your people can understand. Keep the limit itself clear in your own mind."
@@ -515,7 +515,7 @@ ICA.addUnit({
       {
        "ol": [
         "Your housemate runs in: “They liked my drawings! They want to put three of them in the café!” You’re tired, and you wonder if the café will pay. What do you say first?",
-        "A relative visits without calling, two or three evenings a week. You enjoy the visits, but you study at night. Write a kind limit with three parts. Use the style that would work in your own family."
+        "A relative visits without calling, two or three evenings a week. You enjoy the visits, but you study at night. Write a friendly limit with three parts. Use the style that would work in your own family."
        ]
       }
      ]
@@ -529,7 +529,7 @@ ICA.addUnit({
         "A direct model: *“I love it when you come by. I study on weekday evenings now, so I can’t open the door then. Come on Saturday, and I’ll make the good coffee.”* A softer model: *“The exam is making these evenings a little hard. Shall we make Saturday our day?”*"
        ]
       },
-      "Look for three things in your own answer. Is there something warm? Would the person know what to do next time? Does it say what *you’ll* do, and not only what they did wrong?",
+      "Look for three things in your own answer. Is there something warm? Would the person know what to do next time? Does it say what *you’ll* do?",
       {
        "h": "When it isn’t about style"
       },
@@ -566,7 +566,7 @@ ICA.addUnit({
         ],
         [
          "Thinking that real friends just know",
-         "They can’t see it. Tell them kindly."
+         "They can’t see it. Tell them in a friendly way."
         ],
         [
          "Building a wall after one hurt",
@@ -682,7 +682,7 @@ ICA.addUnit({
      "id": "h1u14-l1-x4",
      "after": 3,
      "type": "order",
-     "q": "Build a kind limit for a friend who calls every night at eleven. Put the sentences in the order from the lesson: warm, limit, offer.",
+     "q": "Build a friendly limit for a friend who calls every night at eleven. Put the sentences in the order from the lesson: warm, limit, offer.",
      "items": [
       {
        "t": "“I love hearing about your day.”",
@@ -766,7 +766,7 @@ ICA.addUnit({
      "after": 4,
      "type": "explain",
      "q": "A friend says, “A blog told me that I need strong boundaries with my parents, so I should stop helping them with money. But in my family, we all help each other.” What would you answer?",
-     "model": "I don’t think you have to choose between your family and yourself. You can be close to them and still make your own decisions. Maybe the question is what kind of help you can keep up without getting into trouble. You could choose an amount, and tell them kindly what you can do each month. The words can be soft if that’s how your family talks. The limit only needs to be clear.",
+     "model": "I don’t think you have to choose between your family and yourself. You can be close to them and still make your own decisions. Maybe the question is what kind of help you can keep up without getting into trouble. You could choose an amount, and tell them what you can do each month. The words can be soft if that’s how your family talks. The limit only needs to be clear.",
      "points": [
       "Says that closeness and choice can go together",
       "Suggests a limit about the friend’s own actions",
@@ -776,7 +776,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Two tiny things to try with real people. Leave out names and private details. If you’d like a version with no other person, the second task works with paper only.",
+    "intro": "Two things to try with real people. Leave out names and private details. If you’d like a version with no other person, the second task works with paper only.",
     "tasks": [
      {
       "t": "Answer one piece of good news",
@@ -846,7 +846,7 @@ ICA.addUnit({
       },
       "“You left the pan again.” “I was *going* to wash it.” Two minutes later, two people who love each other are talking about last summer.",
       "The pan is real. Under it, there’s often a second message: *I’m tired. I feel alone with this. Do you see me?* And on the other side: *I can never do it right.*",
-      "People who are close disagree. It’s a normal part of sharing a table, a bathroom or a mother. This lesson isn’t about never arguing. It’s about still being friends with each other, and with the pan, on Wednesday.",
+      "People who are close disagree. It’s a normal part of sharing a table, a bathroom or a mother. This lesson is about still being friends with each other, and with the pan, on Wednesday.",
       "Two lessons in *Articulation* give you the sentences: *“I” statements: behavior, not character* and *Disagreeing politely and firmly*. Here, we look at home."
      ]
     },
@@ -873,7 +873,7 @@ ICA.addUnit({
        "ol": [
         "**What happened?** Only things that a camera could film.",
         "**What was each person hoping for?** Give both a good reason.",
-        "**What could help next time?** One small idea."
+        "**What could help next time?** One idea."
        ]
       },
       {
@@ -1241,13 +1241,13 @@ ICA.addUnit({
      "points": [
       "Says what happened without judging",
       "Gives both people a good reason",
-      "Ends with one small idea for next time"
+      "Ends with one idea for next time"
      ],
      "size": "4–6 sentences"
     }
    ],
    "apply": {
-    "intro": "Choose one task. Both are quiet, and nobody else has to know. Use a small argument, never a frightening one. Leave out names.",
+    "intro": "Choose one task. Nobody else has to know. Use a small argument, never a frightening one. Leave out names.",
     "tasks": [
      {
       "t": "Write as the kind guest",
@@ -1309,7 +1309,7 @@ ICA.addUnit({
      "Checking"
     ],
     "answer": 1,
-    "reveal": "**Deciding.** Allison Daminger published this in 2019. Most of her couples were well-off parents in the USA, so it’s one small window. In it, women did more of the noticing and checking. Deciding is also the step that other people can see. The quiet steps, before and after, are easy to miss, even for the person who does them."
+    "reveal": "**Deciding.** Allison Daminger published this in 2019. Most of her couples were well-off parents in the USA, so the study can’t tell us about every couple. In it, women did more of the noticing and checking. Deciding is also the step that other people can see. The other steps, before and after, are easy to miss, even for the person who does them."
    },
    "learn": [
     {
@@ -1393,7 +1393,7 @@ ICA.addUnit({
     {
      "h": "Give away the whole job",
      "body": [
-      "“Just tell me what to do, and I’ll help.” It’s kindly meant. But then one person is still the manager, and the noticing never leaves their head.",
+      "“Just tell me what to do, and I’ll help.” It’s meant well. But then one person is still the manager, and the noticing never leaves their head.",
       "It gets lighter when somebody takes a [[life-whole-job|whole job]]: noticing, options, deciding, doing and checking.",
       {
        "table": [
@@ -1420,7 +1420,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "A calm way to share",
+     "h": "A fair way to share",
      "body": [
       {
        "ol": [
@@ -1648,7 +1648,7 @@ ICA.addUnit({
      "id": "h1u14-l3-x5",
      "after": 5,
      "type": "order",
-     "q": "Put the steps of a calm talk about sharing the housework in order.",
+     "q": "Put the steps of a talk about sharing the housework in order.",
      "items": [
       {
        "t": "Choose a good hour, with snacks",
@@ -1725,7 +1725,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "You can do this alone, with housemates, or with family. Do it as research, not as a trial. Use roles, not names.",
+    "intro": "You can do this alone, with housemates, or with family. Do it as research, and don’t blame anyone. Use roles, not names.",
     "tasks": [
      {
       "t": "Follow one small job through all its steps",
@@ -1858,7 +1858,7 @@ ICA.addUnit({
     {
      "h": "A parent who needs more help than before",
      "body": [
-      "It often begins with little things: an unopened letter, a burned pot, a fall that nobody mentioned. Start with a talk, not with a plan. **“What makes a good day for you?”** is a better first question than “When will you move?”",
+      "It often begins with little things: an unopened letter, a burned pot, a fall that nobody mentioned. Start with a talk before you make a plan. **“What makes a good day for you?”** is a better first question than “When will you move?”",
       "Then put the important facts on one page. A [[life-care-page|care page]] lets another person step in when you have the flu.",
       {
        "fig": "<svg viewBox=\"0 0 340 344\"><rect class=\"d-panel\" x=\"8\" y=\"6\" width=\"324\" height=\"332\" rx=\"12\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\">Care page</text><path class=\"d-soft\" d=\"M24 42 H316\" stroke-width=\"1.5\"/><rect class=\"d-gold\" x=\"22\" y=\"54\" width=\"296\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"74\">A good day</text><text class=\"s\" x=\"34\" y=\"91\">Radio at eight. A walk to the corner.</text><rect class=\"d-lup\" x=\"22\" y=\"108\" width=\"296\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"128\">I do it myself / I like help with</text><text class=\"s\" x=\"34\" y=\"145\">Shaving: myself. Socks: help, please.</text><rect class=\"d-sage\" x=\"22\" y=\"162\" width=\"296\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"182\">Health</text><text class=\"s\" x=\"34\" y=\"199\">Allergies. Where the medicine list is.</text><rect class=\"d-lup\" x=\"22\" y=\"216\" width=\"296\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"236\">Who does what</text><text class=\"s\" x=\"34\" y=\"253\">Mondays: niece. Backup: neighbor.</text><rect class=\"d-rose\" x=\"22\" y=\"270\" width=\"296\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"291\">When to call, and whom</text><text class=\"s\" x=\"34\" y=\"311\">Clinic number. Emergency number.</text></svg>",
@@ -1878,7 +1878,7 @@ ICA.addUnit({
     {
      "h": "When it’s your partner, or someone your own age",
      "body": [
-      "Illness can turn two people into a nurse and a patient. Your life fills up with appointments. So keep one small thing each day that has nothing to do with care: a crossword, a song, bad television under one blanket.",
+      "Illness can turn two people into a nurse and a patient. Your life fills up with appointments. So keep one thing each day that has nothing to do with care: a crossword, a song, bad television under one blanket.",
       "When your partner is upset, ask, **“Do you want ideas, or do you want company?”** The answer is often company.",
       "The person who needs care can still give. They can plan the menu, listen, sing the baby to sleep, or make you laugh. Ask for it. It does both of you good.",
       "This is true for friends, sisters and roommates, too. Not everybody has a partner or children, and many people are cared for by a circle of friends."
@@ -2216,7 +2216,7 @@ ICA.addUnit({
       "t": "Turn one worry into one request",
       "how": [
        "Think of something that is too much for you this week.",
-       "Cut off a small piece, and add a day and an end time.",
+       "Cut off one piece, and add a day and an end time.",
        "Say it aloud once. You decide if you send it."
       ],
       "write": "Could you... on... from... to..."
@@ -2275,7 +2275,7 @@ ICA.addUnit({
      "It quickly shows a harmless page, such as the weather"
     ],
     "answer": 2,
-    "reveal": "**It shows a harmless page.** Someone may walk into the room, and one tap changes the screen. The button doesn’t clean up the browser history, though. That’s a small detail, and it can matter a lot to somebody. By the end of this lesson, you could explain it to a friend."
+    "reveal": "**It shows a harmless page.** Someone may walk into the room, and one tap changes the screen. The button doesn’t clean up the browser history, though. That can matter a lot to somebody. By the end of this lesson, you could explain it to a friend."
    },
    "learn": [
     {
@@ -2320,7 +2320,7 @@ ICA.addUnit({
        ]
       },
       "Rest isn’t a prize for finishing the list. The list doesn’t finish. Rest is a normal part of every day.",
-      "Choose one small thing and give it a fixed place, such as “after lunch” or “when the bus leaves”. If someone shares your home, tell them: “From two to half past, I’m not here.”",
+      "Choose one thing and give it a fixed place, such as “after lunch” or “when the bus leaves”. If someone shares your home, tell them: “From two to half past, I’m not here.”",
       {
        "tip": "The World Health Organization has a free picture guide called *Doing What Matters in Times of Stress*. It comes in many languages, and the exercises take a few minutes."
       }
@@ -2350,7 +2350,7 @@ ICA.addUnit({
      "body": [
       "Now the second half. Every couple and every family has bad days. Abuse is something else. It’s a pattern in which one person uses fear, pressure or harm to have power over another.",
       "It can come from a partner, a former partner, a parent, a grown child, a relative or a carer. It happens to women, men and people of every gender, in rich and poor homes, in every country and faith. The World Health Organization estimates that nearly one in three women has faced violence from a partner, or sexual violence from someone else, in her lifetime. It also estimates that about one in six people aged 60 and over who live in the community are abused in some way in a year. Men are harmed at home, too, and some find it harder to be believed.",
-      "Often the first sign isn’t a bruise. It’s a life that gets smaller. People call this [[life-controlling-behavior|controlling behavior]].",
+      "Often there’s no bruise. The first sign is a life that gets smaller. People call this [[life-controlling-behavior|controlling behavior]].",
       {
        "table": [
         [
@@ -2469,13 +2469,13 @@ ICA.addUnit({
        ]
       },
       "Keep their story private. If you believe that someone’s life is in danger, call the emergency number. If a child is being hurt, tell a child protection service or a child helpline.",
-      "It can take a long time before anything changes. Your steady friendship is worth more than your perfect advice."
+      "It can take a long time before anything changes. Your lasting friendship is worth more than your perfect advice."
      ]
     },
     {
      "h": "Your turn: a message to a friend",
      "body": [
-      "This exercise is about a friend, and it’s fine to skip it. You can do it in your head. If you write, use paper that you can throw away, and leave out real people.",
+      "This exercise is about a friend, and you can skip it. You can do it in your head. If you write, use paper that you can throw away, and leave out real people.",
       "Imagine that a friend has canceled on you four times. Before that, you met every week. Today you get a message: “Sorry, I can’t come. It’s complicated at home. It’s easier if I stay in.” You don’t know what is happening.",
       "Write a short, warm answer. Leave a door open, and don’t guess. Remember that somebody else may read it."
      ]
@@ -2763,7 +2763,7 @@ ICA.addUnit({
       ]
      }
     ],
-    "proof": "One small rest that has a fixed place in the day. Nothing else is needed."
+    "proof": "One rest that has a fixed place in the day. Nothing else is needed."
    },
    "sources": [
     {
@@ -3250,7 +3250,7 @@ ICA.addUnit({
      "id": "h1u14-l6-x6",
      "after": 6,
      "type": "match",
-     "q": "A family tries a new housework plan. Two weeks later, they meet. Match each problem with a small change.",
+     "q": "A family tries a new housework plan. Two weeks later, they meet. Match each problem with a change that helps.",
      "pairs": [
       [
        "Dinner on the nurse’s day off is always late",

@@ -2,7 +2,7 @@
 ICA.addUnit({
   id:"a1u7", track:"a1", n:7, title:"Difficult conversations", icon:"🤝",
   blurb:"How to raise a problem, disagree, say no, apologize, and give and receive feedback without making things worse. You prepare, choose your words, listen, and calm a heated moment, and you learn when a conversation should not be handled alone. You record one short opening at the start and again at the end.",
-  goals:["Explain why some conversations feel hard, and decide whether to talk now, later, or with support","Choose a conflict style on purpose instead of by habit","Prepare a conversation: facts, your story, feelings, wants, and the other person’s view","Describe behavior instead of judging character, using “I” statements and the four parts of Nonviolent Communication","Say no, apologize and give feedback in ways that are clear and respectful","Receive feedback and calm a heated moment, including knowing when to take a break"],
+  goals:["Explain why some conversations feel hard, and decide whether to talk now, later, or with support","Choose a conflict style that fits the situation instead of following your habit","Prepare a conversation: facts, your story, feelings, wants, and the other person’s view","Describe behavior instead of judging character, using “I” statements and the four parts of Nonviolent Communication","Say no, apologize and give feedback in ways that are clear and respectful","Receive feedback and calm a heated moment, including knowing when to take a break"],
   read:[{book:"commprac", where:"Chapter 17 “Conflict”, Sections 17.2 to 17.5", note:"A short, readable chapter: what conflict is, the five conflict styles, what makes conflict worse, and what helps."},{book:"commprac", where:"Chapter 4 “Listening”, Section 4.4 “Becoming A Better Listener”", note:"Listening is the skill under every lesson in this unit."}],
   checkpoint:["a1u7-q04","a1u7-q08","a1u7-q14","a1u7-q16","a1u7-q22","a1u7-q29","a1u7-q33","a1u7-q40","a1u7-q46","a1u7-q51","a1u7-q56","a1u7-q64"],
   cpBank:[
@@ -87,7 +87,7 @@ ICA.addUnit({
     ]},
     {h:"After the recording", body:[
       "Play your take once. Check off only the rubric points you can really hear. Then leave it. You will come back to it at the end of the unit.",
-      "Notice one more thing: how did your body feel just before you pressed Record? You may feel a little tense even when it’s only practice. That is normal, and lesson 10 has ways to work with it.",
+      "Notice one more thing: how did your body feel just before you pressed Record? You may feel a little tense even when it’s only practice. Lesson 10 has ways to work with it.",
       {tip:"Your takes stay in this browser on this device; the Speaking Lab doesn’t upload them. The pace meter is different: in some browsers (Chrome, for example), its speech-to-text sends your voice to the browser maker’s servers. To avoid that, choose **Record** instead of **Pace** on devices that offer that choice. Where there is no such choice, keep real situations out of the lab: use made-up names and details, or your device’s own voice recorder."}
     ]},
     {h:"What makes a conversation difficult", body:[
@@ -218,7 +218,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · Conflict styles ===================== */
   {id:"a1u7-l2", title:"Five ways to handle conflict", minutes:55,
    hook:{q:"Researchers describe five common ways people handle a conflict: competing, accommodating, avoiding, compromising and collaborating. Which one is best?", options:["Collaborating, every time","Compromising, because it is fair to both","It depends on the situation","Avoiding, because it keeps the peace"], answer:2,
-     reveal:"**It depends.** Each style fits some situations and causes problems in others. Collaborating is often ideal for important issues, but it takes time. Avoiding is sometimes the wise choice. The skill is to choose a style on purpose, instead of always using the same one by habit."},
+     reveal:"**It depends.** Each style fits some situations and causes problems in others. Collaborating is often ideal for important issues, but it takes time. Avoiding is sometimes the wise choice. The skill is to choose a style that fits the situation, instead of always using the same one by habit."},
    goals:[
      "Describe the two dimensions behind the five conflict styles",
      "Recognize each style from what people say",
@@ -276,8 +276,8 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       "**Answers to Your turn 2.**",
-      {ol:["Accommodating: it matters more to them than to you.","Competing (said kindly): your car and your safety concern are at stake, and you don’t need to give way.","Collaborating: a big decision that matters to both people deserves time to find what each needs.","Compromising, or simply competing (“I’ll send it”): there is no time for a long discussion."]},
-      "Other answers can be defended. What matters is that you chose on purpose and can say why."
+      {ol:["Accommodating: it matters more to them than to you.","Competing (said politely): your car and your safety concern are at stake, and you don’t need to give way.","Collaborating: a big decision that matters to both people deserves time to find what each needs.","Compromising, or simply competing (“I’ll send it”): there is no time for a long discussion."]},
+      "Other answers can be defended. What matters is that you can say why you chose it."
     ]},
     {h:"What collaborating sounds like", body:[
       "Collaborating is the hardest style to do out loud. It usually has four steps: say your concern, ask about theirs, suggest options, and decide together.",
@@ -399,7 +399,7 @@ ICA.addUnit({
       "Khalid’s strongest opening uses 1, 3 and 5. He can ask about 2 and 6 as questions: “I wasn’t sure why the tasks came to me. Can you tell me?”"
     ]},
     {h:"Feelings and wants", body:[
-      "**Feelings.** Name your feelings honestly in your notes, even the uncomfortable ones: crowded, annoyed, a bit hurt, worried about money. Lesson 4 shows how to say them without turning them into accusations.",
+      "**Feelings.** Name your feelings in your notes, even the uncomfortable ones: crowded, annoyed, a bit hurt, worried about money. Lesson 4 shows how to say them without turning them into accusations.",
       "**Wants.** Roger Fisher and William Ury, in *Getting to Yes* (1981), separate a [[stated-position|position]] (what you ask for) from an [[underlying-interest|interest]] (why you want it). Two people with opposite positions can share interests, or have interests that fit together.",
       {table:[["Ines’s position","Ines’s interests"],["“Maya can’t stay over so much.”","Paying a fair share of the bills"],["","Getting into the bathroom before work"],["","Some quiet evenings at home"]]},
       "Once Ines knows her interests, she can see many solutions: Maya pays part of the bills, a bathroom schedule, two guest-free evenings a week. “Maya can’t stay” is only one of them."
@@ -796,7 +796,7 @@ ICA.addUnit({
    goals:[
      "Tell passive, aggressive, passive-aggressive and assertive replies apart",
      "Build a “Yes! No. Yes?” reply",
-     "Buy time honestly, and repeat a no calmly when pushed",
+     "Buy time honestly, and repeat a no when pushed",
      "Set a limit about your own actions, and make an indirect no clear"
    ],
    learn:[
@@ -804,7 +804,7 @@ ICA.addUnit({
       {lead:"Imagine Wanjiru, a teacher at an elementary school. For the third year in a row, the principal asks her to run the after-school club. She is exhausted, and she has started an evening course."},
       "Many people find it hard to say no. We want to be liked. We feel guilty. We worry about the relationship, or about our job. In some families and workplaces, saying no directly feels rude.",
       "But a yes you don’t mean has costs too. You may do the task badly, feel resentful, or cancel at the last minute. Lesson 2 called this the risk of accommodating while you feel angry.",
-      {key:"An honest, kind no is often better for both people than a resentful yes."}
+      {key:"A clear, polite no is often better for both people than a resentful yes."}
     ]},
     {h:"Four ways to answer", body:[
       {table:[["Style","Wanjiru says…","What happens"],["Passive","“Um… I guess I could, if nobody else can…”","She says yes, and feels resentful"],["Aggressive","“Are you serious? Ask someone else for once.”","The principal feels attacked"],["Passive-aggressive","“Sure, fine.” Then she runs the club half-heartedly","The problem gets hidden"],["[[assertive-communication|Assertive]]","“I can’t run the club this year. I’ve started an evening course. I could help train the next person.”","The answer is clear, honest and respectful"]]},
@@ -815,7 +815,7 @@ ICA.addUnit({
       {list:["**Yes!** Say yes to what matters to you: your interests, values or needs.","**No.** Give a clear, matter-of-fact no to the request.","**Yes?** Make a proposal the other person might say yes to."]},
       "Ury’s short template is: “Because I stand for X, I say No to Y, and I propose Z.”",
       {ex:"Yes!: “My evenings this year are for my course, and I want to do it well.”\nNo.: “So I can’t run the club this year.”\nYes?: “I could spend an hour showing the next person how it works. Would that help?”", label:"Wanjiru’s Positive No"},
-      "The last part is a real offer, not a trick. Only offer what you are willing to do. If you have nothing to offer, a warm closing is enough: “I hope you find someone good.”"
+      "The last part is a real offer. Only offer what you are willing to do. If you have nothing to offer, a warm closing is enough: “I hope you find someone good.”"
     ]},
     {h:"Short and true", body:[
       "Two habits make a no weaker:",
@@ -842,12 +842,12 @@ ICA.addUnit({
     {h:"Limits about your own actions", body:[
       "A [[personal-limit|personal limit]] (often called a boundary) says what **you** will do. It doesn’t try to control what the other person does.",
       {table:[["Trying to control them","A limit about your own action"],["“You can’t call me after 9 p.m.”","“I don’t answer work calls after 9. I’ll reply in the morning.”"],["“Stop yelling at me.”","“If the yelling continues, I’m going to leave and we can talk tomorrow.”"],["“You have to pay me back.”","“I won’t lend more money until the last loan is repaid.”"]]},
-      "A limit is not a threat. The purpose is to protect yourself, not to punish. Say it once, calmly, and then do what you said, without drama.",
+      "The purpose of a limit is to protect yourself, not to punish. Say it once, and then do what you said, without drama.",
       {warn:"If setting a limit with someone makes you afraid of how they will react, don’t do it alone. Lesson 1 lists where to get support first."}
     ]},
     {h:"Indirect no, power and culture", body:[
       "In many workplaces and families, people say no indirectly: “That might be difficult,” “I’ll think about it,” “Let me see.” Among people who share these habits, the meaning is clear. People who expect direct answers may hear a maybe, and keep waiting.",
-      "When you work across these differences, add a short clarity check: “Just to be clear, I can’t take it on this month.” If you hear an unclear answer, ask kindly: “So should I plan without you for this one?”",
+      "When you work across these differences, add a short clarity check: “Just to be clear, I can’t take it on this month.” If you hear an unclear answer, ask: “So should I plan without you for this one?”",
       "Saying no to someone with power over you, such as a manager, is harder. One useful approach is to name the choice instead of refusing: “I can finish the report or the slides by Friday, not both. Which matters more to you?”",
       "At work, what you can refuse also depends on your contract, your workplace’s rules and the law where you work, and these differ a lot between countries. If you aren’t sure, check your contract or ask a staff representative or a local workers’ advice service."
     ]},
@@ -863,7 +863,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: hold your no", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u7-l6-s1", t:"Your turn 3: say no and hold it", prompt:"Your colleague Rafael asks you to swap your Friday off for his Saturday shift. You can’t: you have plans you won’t change. Read each of his three lines on the card silently and answer it in turn, in about 45 seconds in total. Give a clear, kind no with one short reason at most, in a warm, steady voice; acknowledge him when he pushes; repeat your answer; and offer something only if you mean it.", seconds:45, textLabel:"Your card (read Rafael’s lines silently; say only your answers)", text:"**The situation.** You have Friday off, and you have plans you won’t change. Your colleague Rafael comes to your desk.\n\n**Your task (about 45 seconds in total):** answer each of Rafael’s three lines in turn.\n\n**Rafael (1):** “Hey, could you swap your Friday off for my Saturday shift? I really need Friday.”\n\n*Your answer: a clear, kind no.*\n\n**Rafael (2):** “Come on, it’s just one day. I’d do it for you.”\n\n*Your answer: acknowledge him, then repeat your no.*\n\n**Rafael (3):** “Seriously? Nobody else will swap with me.”\n\n*Your answer: acknowledge again, repeat calmly, and offer something only if you mean it.*", rubric:["My first answer contained a clear no","I gave at most one short reason, or none","When Rafael pushed, I acknowledged him before repeating","I repeated my answer without new excuses","My voice stayed warm and steady, not cold or angry","If I offered something, it was something I would really do"], model:"Sorry, Rafael, I can’t swap this Friday. I have plans I can’t move."},
+      {lab:"speak", task:"a1u7-l6-s1", t:"Your turn 3: say no and hold it", prompt:"Your colleague Rafael asks you to swap your Friday off for his Saturday shift. You can’t: you have plans you won’t change. Read each of his three lines on the card silently and answer it in turn, in about 45 seconds in total. Give a clear, polite no with one short reason at most, in a friendly voice; acknowledge him when he pushes; repeat your answer; and offer something only if you mean it.", seconds:45, textLabel:"Your card (read Rafael’s lines silently; say only your answers)", text:"**The situation.** You have Friday off, and you have plans you won’t change. Your colleague Rafael comes to your desk.\n\n**Your task (about 45 seconds in total):** answer each of Rafael’s three lines in turn.\n\n**Rafael (1):** “Hey, could you swap your Friday off for my Saturday shift? I really need Friday.”\n\n*Your answer: a clear, kind no.*\n\n**Rafael (2):** “Come on, it’s just one day. I’d do it for you.”\n\n*Your answer: acknowledge him, then repeat your no.*\n\n**Rafael (3):** “Seriously? Nobody else will swap with me.”\n\n*Your answer: acknowledge again, repeat calmly, and offer something only if you mean it.*", rubric:["My first answer contained a clear no","I gave at most one short reason, or none","When Rafael pushed, I acknowledged him before repeating","I repeated my answer without new excuses","My voice stayed friendly, not cold or angry","If I offered something, it was something I would really do"], model:"Sorry, Rafael, I can’t swap this Friday. I have plans I can’t move."},
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -871,7 +871,7 @@ ICA.addUnit({
       "The model doesn’t get louder or longer as Rafael pushes. Each answer acknowledges him, then repeats the same no."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["A long list of reasons","Give one short, true reason, or none"],["“Maybe” when you mean no","Say a clear no, kindly"],["Offering something you don’t want to do","Offer only what you mean, or just close warmly"],["New excuses each time you are pushed","Acknowledge, then repeat"],["A limit used as a punishment","Set a limit that protects you, say it once, then keep it"]]}
+      {table:[["Mistake","Better"],["A long list of reasons","Give one short, true reason, or none"],["“Maybe” when you mean no","Say a clear no, politely"],["Offering something you don’t want to do","Offer only what you mean, or just end in a friendly way"],["New excuses each time you are pushed","Acknowledge, then repeat"],["A limit used as a punishment","Set a limit that protects you, say it once, then keep it"]]}
     ]},
     {h:"Key words", body:[
       {terms:["assertive-communication","passive-aggressive","positive-no","broken-record","personal-limit"]}
@@ -919,12 +919,12 @@ ICA.addUnit({
       {t:"“I can finish two of the three this week. Which two matter most?”", ok:true, why:"You show that a choice is needed, and your manager decides what matters most."},
       {t:"“Maybe. We’ll see.”", why:"This is unclear, and your manager still doesn’t have a real answer."}]}
    ],
-   apply:{intro:"Practice one honest no this week, on something small. You can come back to the lesson later.",
+   apply:{intro:"Say no to one thing this week. You can come back to the lesson later.",
     tasks:[
      {t:"One small, clear no", how:[
        "Notice a request you would usually accept without wanting to: an extra task, a favor, a late call.",
        "Plan a “Yes! No. Yes?” with one short, true reason.",
-       "Say it warmly. If the person pushes, acknowledge them and repeat.",
+       "Say it in a friendly voice. If the person pushes, acknowledge them and repeat.",
        "Afterward, note how it went and how you felt."],
       write:"The request (short label)… My Yes!… My No.… My Yes?… What happened… How I felt afterward…"}],
     proof:"Replies labeled by style, three Positive No replies, and a recorded no that holds under pressure."},
@@ -1100,7 +1100,7 @@ ICA.addUnit({
       {key:"Behavior is what they did. Impact is what it changed. Neither is a judgment of who they are."}
     ]},
     {h:"Specific praise", body:[
-      "SBI is not only for problems. Specific appreciation tells people what to keep doing.",
+      "SBI works for praise, too. Specific appreciation tells people what to keep doing.",
       {table:[["General","Specific (SBI)"],["“Great job!”","“In this morning’s call (S), when you summarized the two options on one slide (B), the client decided in five minutes (I).”"],["“Thanks for your help.”","“Last week (S), you showed the new intern how to use the booking system (B). She’s already taking bookings alone (I).”"]]},
       "General praise feels nice, but it doesn’t say what worked. Specific praise is also more believable."
     ]},
@@ -1123,7 +1123,7 @@ ICA.addUnit({
     ]},
     {h:"Timing, place and the “sandwich”", body:[
       {list:["**Give it soon.** Feedback about Tuesday is more useful on Wednesday than in a review six months later.","**Give it in private** when it is coaching on a problem. Praise can be public if the person is comfortable with that.","**Ask first.** “Do you have ten minutes for some feedback on the presentation?” lets the person get ready.","**Choose one or two points.** Ten points at once are hard to hear and harder to act on."]},
-      "Many people learned the [[feedback-sandwich|feedback sandwich]]: praise, then criticism, then praise. There is little research on it, but many trainers point to a problem: people learn to hear the first praise as a warning, and the main point can get lost in the middle. A clearer option: give the coaching point kindly and directly, and give praise separately, when it is earned."
+      "Many people learned the [[feedback-sandwich|feedback sandwich]]: praise, then criticism, then praise. There is little research on it, but many trainers point to a problem: people learn to hear the first praise as a warning, and the main point can get lost in the middle. A clearer option: give the coaching point politely and directly, and give praise separately, when it is earned."
     ]},
     {h:"Feedback upward, and across workplaces", body:[
       "Giving feedback to a manager is harder, because of the power difference. Ask first, focus on the impact on the work, and offer an idea instead of a verdict:",
@@ -1142,7 +1142,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: give it out loud", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u7-l8-s1", t:"Your turn 3: feedback to Nia", prompt:"Your teammate Nia made the slides for yesterday’s client presentation. The text was very small, and the client asked twice to zoom in. In about 45 seconds, give Nia coaching feedback: ask if it’s a good time, then say the situation, the behavior and the impact, and end with an open question. Use a kind, clear tone.", seconds:45, textLabel:"Your card (read it silently, then speak to Nia)", text:"**The situation.** Your teammate Nia made the slides for yesterday’s client presentation. On most slides the text was very small. The client asked twice if you could zoom in, and you lost time.\n\n**Your task (about 45 seconds):** give Nia coaching feedback.\n\n1. Ask if it’s a good time.\n\n2. Say the situation.\n\n3. Describe the behavior.\n\n4. Say the impact.\n\n5. Ask an open question.", rubric:["I asked if it was a good time","I named the situation: when and where","I described the behavior specifically, without judging Nia","I said the impact on the client or the meeting","I ended with an open question","My tone was kind and clear"], model:"Nia, do you have a few minutes? I’d like to give some feedback on yesterday’s slides."},
+      {lab:"speak", task:"a1u7-l8-s1", t:"Your turn 3: feedback to Nia", prompt:"Your teammate Nia made the slides for yesterday’s client presentation. The text was very small, and the client asked twice to zoom in. In about 45 seconds, give Nia coaching feedback: ask if it’s a good time, then say the situation, the behavior and the impact, and end with an open question. Use a friendly, clear tone.", seconds:45, textLabel:"Your card (read it silently, then speak to Nia)", text:"**The situation.** Your teammate Nia made the slides for yesterday’s client presentation. On most slides the text was very small. The client asked twice if you could zoom in, and you lost time.\n\n**Your task (about 45 seconds):** give Nia coaching feedback.\n\n1. Ask if it’s a good time.\n\n2. Say the situation.\n\n3. Describe the behavior.\n\n4. Say the impact.\n\n5. Ask an open question.", rubric:["I asked if it was a good time","I named the situation: when and where","I described the behavior specifically, without judging Nia","I said the impact on the client or the meeting","I ended with an open question","My tone was friendly and clear"], model:"Nia, do you have a few minutes? I’d like to give some feedback on yesterday’s slides."},
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1218,7 +1218,7 @@ ICA.addUnit({
      "Recognize the truth, relationship and identity triggers in yourself",
      "Notice switchtracking and keep two topics apart",
      "Ask questions that turn a vague label into something specific",
-     "Disagree with part of the feedback calmly, and ask for feedback yourself"
+     "Disagree with part of the feedback politely, and ask for feedback yourself"
    ],
    learn:[
     {h:"Why feedback is hard to hear", body:[
@@ -1251,16 +1251,16 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.**",
       {ol:["R: it is about who is giving it.","T: the facts seem wrong.","I: one presentation becomes a question about who you are.","R: it is about how it was given.","I: it shakes a long-held picture of yourself (and maybe T too)."]},
-      "Reaction 2 is useful information. If the facts are wrong, say so calmly. Reaction 4 is a fair point. It belongs in a separate conversation, after the feedback itself."
+      "Reaction 2 is useful information. If the facts are wrong, say so politely. Reaction 4 is a fair point. It belongs in a separate conversation, after the feedback itself."
     ]},
     {h:"It shakes you, but it isn’t a verdict", body:[
       "The identity trigger is the hardest. Feedback about one piece of work can feel like a judgment of your whole self. Stone and Heen suggest separating the two: “This email was cold” is about an email, not about you as a person.",
       "Two things help:",
-      {list:["**Take time if you need it.** “Thank you. I’d like to think about this and come back to you tomorrow.” This is honest, and it stops you from reacting in the moment.","**Look for the part you can use.** Even unfair feedback often has a small, useful piece in it."]},
+      {list:["**Take time if you need it.** “Thank you. I’d like to think about this and come back to you tomorrow.” This stops you from reacting in the moment.","**Look for the part you can use.** Even unfair feedback often has a small, useful piece in it."]},
       {tip:"People react to feedback with different strength. Some feel a big wave of emotion that passes fast; others feel it for days. Knowing your own pattern helps you plan when to answer."}
     ]},
     {h:"When you disagree", body:[
-      "After you understand the feedback, you may agree with all of it, part of it, or none of it. You can say so calmly. One useful way is an “and” sentence, which holds both views at once. In *Difficult Conversations*, Stone, Patton and Heen call this the [[and-stance|“And Stance”]].",
+      "After you understand the feedback, you may agree with all of it, part of it, or none of it. You can say so. One useful way is an “and” sentence, which holds both views at once. In *Difficult Conversations*, Stone, Patton and Heen call this the [[and-stance|“And Stance”]].",
       {ex:"“I see that my emails start straight with the answer, **and** I also know many customers want quick replies. Could I try adding a short greeting and a thank-you, and keep the rest short?”", label:"Disagreeing with part of the feedback"},
       "With “but” in the same place (“I see that, but…”), the other person often hears only the second half. Not every “but” is a problem, though. After a limit, “but” can lead to what you **can** do: “I can’t change the price, but I can check for a discount.” The “but” to avoid is the one that cancels agreement, praise or an apology.",
       "If feedback is given in front of others and you want to discuss it, ask for a private talk: “Could we talk about this after the meeting?”",
@@ -1370,7 +1370,7 @@ ICA.addUnit({
     {h:"What happens in a heated moment", body:[
       "Conflict often goes up in a spiral. One person raises their voice; the other answers a little louder; each reply adds heat. Signs include faster speech, a louder voice, interrupting, “always” and “never”, and repeating the same point.",
       "Bodies change too. The Gottman Institute, which studies couples in conflict, uses the word [[flooding|flooding]] for the moment when strong emotion takes over. It says that when your heart rate reaches about 100 beats per minute during a relationship argument, you are flooded. Flooded people find it hard to listen, think clearly or remember what was said.",
-      {key:"When either person is flooded, the goal is not to win the point. It is to lower the heat, or to stop and come back later."}
+      {key:"When either person is flooded, forget about winning the point. Lower the heat, or stop and come back later."}
     ]},
     {h:"Your voice first", body:[
       "The other person hears your voice before your words. Unit 3 of this track (“Your voice”) showed how to control volume and pace. Use it here:",
@@ -1774,7 +1774,7 @@ ICA.addUnit({
    {id:"escalation-spiral", term:"Escalation spiral", def:"A pattern in which each person answers a little louder or harsher than the other, so the conflict keeps rising.", codex:"de-escalation"},
    {id:"flooding", term:"Flooding", def:"The Gottman Institute’s word for being so emotionally stirred up in an argument that listening and clear thinking become hard.", codex:"de-escalation"},
    {id:"acknowledgment", term:"Acknowledgment", def:"Showing that you heard what happened and how the person feels, without agreeing that anyone was wrong.", codex:"de-escalation"},
-   {id:"structured-break", term:"Break (in an argument)", def:"Stopping a heated conversation on purpose: say you need a break, say when you’ll come back, and come back.", codex:"de-escalation"},
+   {id:"structured-break", term:"Break (in an argument)", def:"Stopping a heated conversation for a while: say you need a break, say when you’ll come back, and come back.", codex:"de-escalation"},
    {id:"stonewalling", term:"Stonewalling", def:"Shutting down or walking away in silence during a conflict. Gottman lists it among the “Four Horsemen” that harm relationships.", codex:"de-escalation"},
    {id:"conversation-map", term:"Conversation map", def:"A one-screen plan for a hard conversation: open, what happened and impact, listen, solve, next step, plus lines for pushback and heat.", codex:"difficult-conversations"}
   ],

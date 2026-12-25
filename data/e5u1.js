@@ -7,7 +7,7 @@ ICA.addUnit({
     "Explain how dictionary makers use real examples to decide what is in a dictionary, and read a short concordance",
     "Test five famous “rules” (split infinitives, ending with a preposition, starting with And or But, singular they, double negatives) against the evidence",
     "Tell a real grammar rule from a style choice or a house style, and handle US and UK conventions",
-    "Describe accents, dialects and registers as normal variation, and explain English usage to a learner kindly and accurately"
+    "Describe accents, dialects and registers as normal variation, and explain English usage to a learner politely and accurately"
   ],
   read:[
     {book:"eling", where:"The opening chapter on what linguistics is, the part on descriptive and prescriptive rules; and the chapter on language variation (sociolinguistics)", note:"Cited by topic, not number. Read the first after Lesson 1 and the second after Lesson 5. The book is written for linguistics students, so take it slowly."}
@@ -56,7 +56,7 @@ ICA.addUnit({
       "When someone says “that is wrong,” they can mean three different things. Learning to tell them apart is the most useful skill in this unit.",
       {table:[["Kind","What it means","Example"],["1. Not English","No native speaker would say it, in any variety. It breaks a pattern of the language.","*Cat the black sat.*"],["2. Not standard","Many speakers say it, and it follows a pattern, but standard written English does not use it.","*I ain’t got none.* *We was late.*"],["3. Only disputed","Careful writers use it, but some people say it is wrong. The argument is about taste or tradition.","*to boldly go*; *Who did you meet?*"]]},
       "Kind 1 is a true error. Kind 2 is a matter of **context**: it is fine among friends in some communities and risky in an essay or a job application. Kind 3 is a matter of **opinion**, and Lesson 3 will test five famous cases against the evidence.",
-      {ex:"Toby taught English in the Japanese countryside for two years. He is now a master’s student in Japanese linguistics. One day a student who liked a pop song asked him: “Is *ain’t* wrong?” Toby did not say yes or no. He said: “It’s real English. Lots of people say it, and it follows a pattern. But it isn’t standard, so don’t use it in your exam essay.” That answer is kind 2: not standard, but not “not English.”", label:"Example: a teacher’s answer"}
+      {ex:"Toby taught English in the Japanese countryside for two years. He is now a master’s student in Japanese linguistics. One day a student who liked a pop song asked him: “Is *ain’t* wrong?” Toby did not say yes or no. He said: “It’s real English. Lots of people say it, and it follows a pattern. But it isn’t standard, so don’t use it in your exam essay.” That answer is kind 2: not standard, but still English.", label:"Example: a teacher’s answer"}
     ]},
     {h:"Compared with Japanese", body:[
       {tip:"This note is optional. Skip it if you prefer."},
@@ -68,7 +68,7 @@ ICA.addUnit({
       {terms:["descriptive-grammar","prescriptive-grammar","standard-english"]}
     ]},
     {h:"Why this matters to you", body:[
-      "If you learn or teach English, you will meet people who correct you or your students with great confidence. Some will be right. Many will be repeating an old opinion. If you know the three kinds of “wrong,” you can answer calmly: *Is it not English? Not standard? Or only disputed?*",
+      "If you learn or teach English, you will meet people who correct you or your students with great confidence. Some will be right. Many will be repeating an old opinion. If you know the three kinds of “wrong,” you can ask: *Is it not English? Not standard? Or only disputed?*",
       "It also changes how you judge your own English. A form can be fully natural and still unwelcome in an academic essay. And a “rule” from school may not be a rule at all. The next lesson shows how dictionary editors and researchers find out what people really do."
     ]}
    ],
@@ -124,7 +124,7 @@ ICA.addUnit({
       {t:"A law passed by parliament in 1700 made English follow Latin.", why:"There is no such law. English has no official body or law that controls its grammar."},
       {t:"Native speakers asked for Latin rules to be added.", why:"The rules came from writers and schools, not from ordinary speakers."}
     ]},
-    {id:"e5u1-l1-x8", type:"explain", q:"A learner tells you: “My teacher says *ain’t* is not English, but I hear it in songs all the time.” Explain what is true in both views, using the three kinds of “wrong.”", size:"3–4 sentences", hint:"Is it “not English,” “not standard,” or “disputed”?", model:"The learner is right that *ain’t* is real English: many native speakers say it, and it follows a clear pattern, so it is not “not English.” The teacher is right that it is not standard, so it is a poor choice for an exam essay or a formal email. So the useful label is “non-standard,” which is about the setting, not about whether it makes sense. I would tell the learner that it is fine to understand it and recognize it in songs, but to choose standard forms such as *am not* or *isn’t* in formal writing.", points:["Says that *ain’t* is real English with a clear pattern, not “not English”","Says that it is non-standard, so it is not suitable for formal writing","Explains that “non-standard” is about setting, not about logic","Gives practical advice for when to use or avoid it"]}
+    {id:"e5u1-l1-x8", type:"explain", q:"A learner tells you: “My teacher says *ain’t* is not English, but I hear it in songs all the time.” Explain what is true in both views, using the three kinds of “wrong.”", size:"3–4 sentences", hint:"Is it “not English,” “not standard,” or “disputed”?", model:"The learner is right that *ain’t* is real English: many native speakers say it, and it follows a clear pattern, so it is not “not English.” The teacher is right that it is not standard, so it is a poor choice for an exam essay or a formal email. So the useful label is “non-standard,” which is about the setting. I would tell the learner that it helps to understand it and recognize it in songs, but to choose standard forms such as *am not* or *isn’t* in formal writing.", points:["Says that *ain’t* is real English with a clear pattern, not “not English”","Says that it is non-standard, so it is not suitable for formal writing","Explains that “non-standard” is about setting, not about logic","Gives practical advice for when to use or avoid it"]}
    ],
    apply:{
     intro:"Start noticing the difference between describing and prescribing in the English around you. Keep your notes private unless you choose to share them.",
@@ -152,7 +152,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"e5u1-l2", title:"How dictionaries decide what’s right", minutes:55,
-   hook:{q:"In his 1755 dictionary, Samuel Johnson defined the word lexicographer, meaning the person who writes dictionaries. How did he describe the job?", options:["A judge who decides which words are allowed","A master of grammar and correct speech","A writer of dictionaries; a harmless drudge","A teacher who protects the language from change"], answer:2, reveal:"**“A writer of dictionaries; a harmless drudge.”** Johnson made a joke at his own expense. He saw the job as hard, patient work, not as the work of a judge. In his preface he also admitted that trying to stop a language from changing forever was like trying to “lash the wind.” Most modern dictionary editors agree with him. This lesson shows what they actually do, and how huge collections of real text now help them."},
+   hook:{q:"In his 1755 dictionary, Samuel Johnson defined the word lexicographer, meaning the person who writes dictionaries. How did he describe the job?", options:["A judge who decides which words are allowed","A master of grammar and correct speech","A writer of dictionaries; a harmless drudge","A teacher who protects the language from change"], answer:2, reveal:"**“A writer of dictionaries; a harmless drudge.”** Johnson made a joke at his own expense. He saw the job as long, hard work, not as the work of a judge. In his preface he also admitted that trying to stop a language from changing forever was like trying to “lash the wind.” Most modern dictionary editors agree with him. This lesson shows what they actually do, and how huge collections of real text now help them."},
    goals:[
      "Explain what a lexicographer does and why a dictionary describes rather than commands",
      "Explain what a large collection of real English is, and what it can and cannot tell you",
@@ -289,12 +289,12 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 ===================== */
   {id:"e5u1-l3", title:"Five famous myths, with the evidence", minutes:60,
-   hook:{q:"“Never start a sentence with And.” In the King James Bible of 1611, how does the verse where God first speaks (Genesis 1:3) begin?", options:["“Let there be light”","“And God said, Let there be light”","“God said, Let there be light”","“Then God said, Let there be light”"], answer:1, reveal:"**“And God said, Let there be light.”** The verse is Genesis 1:3. Many sentences in that translation start with *And*. The “rule” against it is a teaching shortcut for children, not a law of English. Next, you test five famous rules against the evidence: where each came from, what good writers do, and what a careful person can safely say."},
+   hook:{q:"“Never start a sentence with And.” In the King James Bible of 1611, how does the verse where God first speaks (Genesis 1:3) begin?", options:["“Let there be light”","“And God said, Let there be light”","“God said, Let there be light”","“Then God said, Let there be light”"], answer:1, reveal:"**“And God said, Let there be light.”** The verse is Genesis 1:3. Many sentences in that translation start with *And*. The “rule” against it is a teaching shortcut for children. Next, you test five famous rules against the evidence: where each came from, what good writers do, and what a careful person can safely say."},
    goals:[
      "Test five famous “rules” (split infinitives, stranded prepositions, And and But at the start, singular they, double negatives) against historical and usage evidence",
      "Explain where each rule came from",
      "Give safe, practical advice for each, including when a house style or teacher still requires the “rule”",
-     "Explain a myth to someone kindly, without making them feel foolish"
+     "Explain a myth to someone without making them feel foolish"
    ],
    learn:[
     {h:"How to test a “rule”", body:[
@@ -320,7 +320,7 @@ ICA.addUnit({
       "*And* and *but* are [[coordinating-conjunction|coordinating conjunctions]]: words that join ideas of equal weight. The rule says they may only join parts *inside* a sentence.",
       "**Where it came from.** Children often overuse *and* and *but*, and they write *And then we went home. And then we ate.* The rule most likely began as a simple teaching shortcut: do not start with them. Over time many people forgot that it was only a shortcut.",
       "**What the evidence shows.** Writers have started sentences this way for centuries. The King James Bible has many examples, including Genesis 1:3 (see the hook). The *Chicago Manual of Style*, a major American style guide, says that starting a sentence with *and* or *but* is acceptable. Good writers use *But* to show contrast quickly and *And* to add one more thing. A passage in which every sentence starts that way would sound repetitive, but that is a problem of style, not of grammar.",
-      {tip:"Safe advice: it is fine in most writing. If a teacher forbids it, replace *But* with *However* or *Yet*, and *And* with *In addition*."}
+      {tip:"Safe advice: you can use it in most writing. If a teacher forbids it, replace *But* with *However* or *Yet*, and *And* with *In addition*."}
     ]},
     {h:"Myth 4: “Singular they is new and wrong”", body:[
       "**Singular they** means using *they, them, their* for one person: *Someone left their umbrella. I hope they come back for it.* You use it when you do not know the person’s gender, when it does not matter, or when the person uses *they*.",
@@ -340,7 +340,7 @@ ICA.addUnit({
       {table:[["“Rule”","What the evidence shows","Kind of “wrong”"],["Never split an infinitive","Used for centuries; good writers use it","3. Only disputed"],["Never end with a preposition","Natural and common; a Latin-based preference","3. Only disputed"],["Never start with And or But","Used for centuries, including in the Bible","3. Only disputed"],["Singular they is new and wrong","In use since at least the 1300s; accepted by major guides","3. Only disputed, mostly settled"],["Double negatives are illogical","Common in many languages and varieties; not standard in writing","2. Not standard (but not illogical)"]]},
       "Notice what these have in common. Each one was repeated for generations, and none had much to do with whether the sentence is clear."
     ]},
-    {h:"Why myths survive, and how to answer them kindly", body:[
+    {h:"Why myths survive, and how to answer them politely", body:[
       "Myths survive because people learn them young and from people they respect. They are short and easy to remember, and correcting others can feel like a sign of education. Often the person correcting you is trying to help.",
       "When you meet a myth, try these three steps. First, **acknowledge** the good intention: “I see why you learned that.” Second, **give one piece of evidence**: “The Bible and many good writers do it.” Third, **offer a practical rule**: “In your exam, follow your teacher’s style. Elsewhere, do what is clear.”",
       {warn:"Do not swing to the other extreme. “It’s a myth” does not mean “do whatever you like.” An editor, a teacher or a company may have a house style that avoids these forms, and a good writer follows it (Lesson 4)."},
@@ -418,13 +418,13 @@ ICA.addUnit({
        "Read ten lines for each and note what kinds of text they come from (spoken, news, fiction, academic).",
        "Write what you found. Is singular *their* used by educated writers? In which kinds of text?"
      ], write:"Phrases I searched… what I saw… kinds of text… my conclusion…"},
-     {t:"Write a kind answer to a myth", how:[
+     {t:"Write a polite answer to a myth", how:[
        "Choose one of the five myths. Imagine a classmate or student who believes it.",
        "Write a reply of three or four sentences. Follow the three steps: acknowledge, give one piece of evidence, offer a practical rule.",
        "Read your reply aloud. Does it sound friendly and clear?"
      ], write:"The myth… my reply…"}
     ],
-    proof:"A list of real examples of at least two of the five “rules” being broken by published writers. A short note on what COCA shows about singular their. A kind, clear reply to someone who believes one myth."
+    proof:"A list of real examples of at least two of the five “rules” being broken by published writers. A short note on what COCA shows about singular their. A polite, clear reply to someone who believes one myth."
    },
    read:[
     {book:"eling", where:"Background reading: the opening chapter on what linguistics is, the part on descriptive and prescriptive rules", note:"It explains why linguists test rules against evidence. The five myths in this lesson are not covered in detail there."}
@@ -432,7 +432,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 ===================== */
   {id:"e5u1-l4", title:"Real rules, style choices and house style", minutes:55,
-   hook:{q:"In 2017 a US appeals court case about delivery drivers’ overtime pay turned on one tiny thing in a state law. What was it?", options:["A missing serial comma in a list","A spelling mistake in a name","A wrong date","A missing period at the end"], answer:0, reveal:"**A missing serial comma.** A Maine law listed activities that did not earn overtime, and one phrase read “packing for shipment or distribution of” with no comma between the two last items. The drivers argued the law was unclear, and the court agreed with them. The case shows two things. A comma can matter. And many “rules” of writing are really choices that a person or an organization makes."},
+   hook:{q:"In 2017 a US appeals court case about delivery drivers’ overtime pay turned on one missing mark in a state law. What was it?", options:["A missing serial comma in a list","A spelling mistake in a name","A wrong date","A missing period at the end"], answer:0, reveal:"**A missing serial comma.** A Maine law listed activities that did not earn overtime, and one phrase read “packing for shipment or distribution of” with no comma between the two last items. The drivers argued the law was unclear, and the court agreed with them. The case shows two things. A comma can matter. And many “rules” of writing are really choices that a person or an organization makes."},
    goals:[
      "Separate real grammar rules from conventions and from style or house-style choices",
      "Choose a suitable register (formal, neutral or informal) for an audience",
@@ -474,7 +474,7 @@ ICA.addUnit({
       "A **[[style-guide]]** is a book or website that makes writing choices for a group of writers: spelling, punctuation, capital letters, numbers, citations, and sometimes word choice and inclusive language. A **[[house-style]]** is one organization’s own set of choices, often a short document called a style sheet. Both exist for **consistency**: readers trust a text more when it does not change its habits.",
       {table:[["Guide","Often used for"],["*Chicago Manual of Style*","Book publishing, history and many humanities subjects"],["APA Publication Manual","Psychology, education and many social sciences"],["MLA Handbook","Language and literature"],["AP Stylebook","News writing in the US"],["*New Hart’s Rules*","Publishing in the UK"]]},
       "Different guides disagree, and that is not a problem. They answer different needs. The golden rule is: **follow the guide that applies to your reader.** If your teacher, journal or employer names a style, it matters more than your own taste or general usage.",
-      {ex:"A company style sheet says: UK spelling, no serial comma, *email* with no hyphen, numbers under ten written as words. Ana, a new writer there, sends a draft with *color*, *a, b, and c* and *e-mail*. Her editor does not say the draft is bad English. It is simply not in the house style, so Ana changes three things and learns the sheet.", label:"Example: house style at work"},
+      {ex:"A company style sheet says: UK spelling, no serial comma, *email* with no hyphen, numbers under ten written as words. Ana, a new writer there, sends a draft with *color*, *a, b, and c* and *e-mail*. Her editor says that the draft is good English but doesn’t follow the house style, so Ana changes three things and learns the sheet.", label:"Example: house style at work"},
       "Style guides are updated from time to time, as usage changes, so check you are using the current edition. And if you write often, keep your own short style sheet, as in the Apply tasks."
     ]},
     {h:"Where careful writers still disagree", body:[
@@ -593,7 +593,7 @@ ICA.addUnit({
       "Japanese has the same idea. There is a standard form, called *hyōjungo* (標準語, “standard language”), which is closely tied to the speech of the Tokyo area. There are also many regional varieties, called *hōgen* (方言, “dialects”), such as Kansai-ben (関西弁). Many Japanese speakers move between them, using *hōgen* at home and *hyōjungo* at work or on TV. That is exactly what many English speakers do."
     ]},
     {h:"Why a language varies", body:[
-      "Variation is not a mistake in the language. It is how a living language works. There are five main causes:",
+      "Variation is how a living language works. There are five main causes:",
       {list:["**Place.** People in different regions develop different words and sounds.","**Social group.** Age, education, work, ethnicity and community all leave marks on speech.","**Situation.** The same person speaks differently to a friend and to a judge (register, Lesson 4).","**Time.** Languages change. *Awful* once meant “full of awe,” and *silly* once meant “happy” or “blessed.”","**Contact.** Where languages meet, they borrow words and patterns."]},
       "Change is a good reason not to treat today’s “mistake” as a permanent mistake. Many forms that people once called wrong are now standard. Remember *you*. It started as plural and polite, and it took over from *thou*."
     ]},
@@ -608,7 +608,7 @@ ICA.addUnit({
     {h:"Other varieties have rules too", body:[
       "A variety that differs from standard English is not a broken form of it. Linguists who study such varieties find regular rules, with forms that cannot be used just anywhere. Three examples:",
       {table:[["Variety","Feature","What it means"],["African American English","Habitual *be*: *She be working.*","She usually works. A single, one-time event does not use *be*."],["Southern United States English","Double modals: *I might could help.*","I might be able to help."],["Irish English","*After* for a recent event: *I’m after eating.*","I have just eaten."]]},
-      "Each of these is a clear, rule-based pattern. Each does something that is hard to say in standard English in as few words. They are non-standard in Lesson 1’s sense, which means they are not used in standard writing. They are not “not English.”",
+      "Each of these is a clear, rule-based pattern. Each does something that is hard to say in standard English in as few words. They are non-standard in Lesson 1’s sense, which means they are not used in standard writing. They are still English.",
       "This also explains why **accent bias** is unfair. People sometimes judge a speaker’s intelligence or education from an accent. Linguistics finds no support for that idea. An accent tells you where a person comes from, not how well they think.",
       {tip:"For a learner or a teacher, understanding many varieties is a real skill. You do not have to speak them, but you should not call them wrong."}
     ]},
@@ -616,10 +616,10 @@ ICA.addUnit({
       "Most people use more than one variety. Linguists call the switch **[[code-switching]]**: moving between languages or varieties depending on the person, the place or the topic. It is a sign of skill, not confusion.",
       {ex:"Cheska, a master’s student in regional disaster and community studies from the Philippines, studies in English on a scholarship. English is one of the official languages of the Philippines, with Filipino, and is used in schools, law and business. Cheska might say: “At home we say *CR* for the bathroom. It stands for *comfort room*. In my seminar I say *restroom* or *bathroom*, because that’s what my classmates know. It is the same me.” She is not mixing up Englishes. She is choosing the one that fits.", label:"Example: one speaker, two choices"},
       "Philippine English is a variety with its own words and norms, used by educated speakers in daily life. Treating it as “mistakes in American English” would miss that.",
-      "A useful rule for your own English: **choose the variety that suits your reader and your goal, and make sure you can be understood.** For many learners, the goal is not to sound like a native speaker. It is to be clear and confident."
+      "A useful rule for your own English: **choose the variety that suits your reader and your goal, and make sure you can be understood.** For many learners, the goal is to be clear and confident, even if they don’t sound like a native speaker."
     ]},
     {h:"What to take from this unit", body:[
-      {list:["Grammar describes. Prescriptive rules are advice, and some of it is old opinion (Lesson 1).","Dictionaries and real examples give evidence. You still choose (Lesson 2).","Famous myths often fail the test of real usage (Lesson 3).","Separate real rules, conventions and style choices, and follow the guide that applies to your reader (Lesson 4).","English varies by place, group and situation, and that is normal (Lesson 5)."]},
+      {list:["Grammar describes. Prescriptive rules are advice, and some of it is old opinion (Lesson 1).","Dictionaries and real examples give evidence. You still choose (Lesson 2).","Famous myths often fail the test of real usage (Lesson 3).","Separate real rules, conventions and style choices, and follow the guide that applies to your reader (Lesson 4).","English varies by place, group and situation (Lesson 5)."]},
       {key:"When someone says “that is wrong,” ask: wrong by what standard, for which reader, and on what evidence?"},
       {terms:["language-variety","dialect","code-switching","mutual-intelligibility","reference-accent"]}
     ]}

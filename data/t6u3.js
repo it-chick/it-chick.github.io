@@ -12,7 +12,7 @@ ICA.addUnit({
     "Turn uptime into hours, and find the single point of failure in a system",
     "Plan a backup around two questions, and prove it with a restore",
     "Read a cloud bill, and explain it to someone who isn’t technical",
-    "Work and communicate calmly when a service that you don’t control stops"
+    "Work and communicate clearly when a service that you don’t control stops"
   ],
   read:[
     {
@@ -35,7 +35,7 @@ ICA.addUnit({
         q:"A server can answer 20 requests a second. For one minute, 26 arrive every second. How many people are waiting at the end of that minute?",
         options:["6", "26", "360", "1,560"],
         answer:2,
-        reveal:"**360.** Six requests a second can’t be answered, and they join a line: 6 × 60 = 360. The server isn’t broken. It is only a little too busy, and still hundreds of people see a page that doesn’t load. This lesson shows what a server does all day, and how to tell which part of it is under pressure."
+        reveal:"**360.** Six requests a second can’t be answered, and they join a line: 6 × 60 = 360. The server is only a little too busy, and still hundreds of people see a page that doesn’t load. This lesson shows what a server does all day, and how to tell which part of it is under pressure."
       },
       goals:[
         "Describe what a server does between a request and an answer",
@@ -100,7 +100,7 @@ ICA.addUnit({
               ]
             },
             "“Access refused” is also good news: step 2 worked. Volunteers have no reason to open the finance folder, and the server said no.",
-            "Perhaps nobody at the center has complained about any of this. That is the point of reading logs. They show trouble while it is still small and quiet."
+            "Perhaps nobody at the center has complained about any of this. That is the point of reading logs. They show trouble while it is still small."
           ]
         },
         {
@@ -306,7 +306,7 @@ ICA.addUnit({
           type:"explain",
           q:"A friend is angry: “The concert site knew thousands of people would come. It worked at 9:59 and died at 10:01. How can a site be so badly made?” Explain what probably happened, without blaming the visitors.",
           size:"3–5 sentences",
-          model:"The site can answer a certain number of requests each second. At 10:00, more arrived than it could answer, so the extra ones formed a line. The line grew every second, even if the site was only a little too busy. When pages didn’t load, people pressed reload, and that added more requests. The owners could have rented extra servers for that morning or used a waiting room. But a site that is fine all year can fail in one minute like this.",
+          model:"The site can answer a certain number of requests each second. At 10:00, more arrived than it could answer, so the extra ones formed a line. The line grew every second, even if the site was only a little too busy. When pages didn’t load, people pressed reload, and that added more requests. The owners could have rented extra servers for that morning or used a waiting room. But a site that works well all year can fail in one minute like this.",
           points:[
             "Says that a server can answer a limited number of requests a second",
             "Explains that the extra requests form a growing line",
@@ -398,7 +398,7 @@ ICA.addUnit({
             "Touch the bottom of a laptop after an hour of video. It is warm, because almost all the electricity that a computer uses ends up as heat. A server is no different, but it runs day and night, in a cabinet with many others.",
             {
               ex:"Six servers use 350 watts each: 6 × 350 = 2,100 watts.\nA small electric room heater uses about 1,500 watts.\nSo the cabinet heats the room like 1.4 heaters that never switch off.",
-              label:"Example: one small cabinet",
+              label:"Example: one cabinet",
               mono:true
             },
             "Now imagine that room with the door closed and no cooling in summer. A computer that gets too hot first slows down. Then it switches itself off to save its parts. Disks may be damaged.",
@@ -751,7 +751,7 @@ ICA.addUnit({
               ]
             },
             "Without the staff time, buying wins by $1,200. With it, renting wins by $3,600. The same facts give two opposite answers, and the difference is one row that is easy to forget.",
-            "Look at that row again. Does the center really save that money? No. The IT manager gets the same salary, but has two hours a month for something else. That is still worth something. It just isn’t money in the bank, and an honest table says so."
+            "Look at that row again. Does the center really save that money? No. The IT manager gets the same salary, but has two hours a month for something else. That is still worth something. It just isn’t money in the bank, and a good table says so."
           ]
         },
         {
@@ -1053,7 +1053,7 @@ ICA.addUnit({
             {lead:"Shortly after half past midnight on March 10, 2021, a fire started in a data center in Strasbourg, France."},
             "The building belonged to OVHcloud, one of Europe’s largest cloud companies. A guard left it within minutes, and the fire service arrived before one o’clock. The building was destroyed, and the one next to it was badly damaged. Reports at the time counted millions of websites offline.",
             "France’s office for industrial accidents investigated. It couldn’t name a certain cause, but it noted signs of moisture near the power equipment. It also described why the fire spread so fast. The site had no automatic system to put out a fire. Air could move freely through the building, and so could smoke and flames. The power was hard to cut off.",
-            "Now compare two customers. One had a copy running in another city. Its visitors may have noticed nothing. The other had its server in the burning building, and its backup in the same place. Both had “put it in the cloud.” The difference was one decision, made on a quiet day, about **where**."
+            "Now compare two customers. One had a copy running in another city. Its visitors may have noticed nothing. The other had its server in the burning building, and its backup in the same place. Both had “put it in the cloud.” The difference was one decision, made long before the fire, about **where**."
           ]
         },
         {
@@ -1203,7 +1203,7 @@ ICA.addUnit({
                 ["“99% sounds excellent”", "It allows more than three days a year"],
                 ["“We have two, so we’re safe”", "Ask what the two have in common"],
                 ["Paying for two regions for the lunch menu", "Match the cost to the harm of an hour offline"],
-                ["Building a failover and never trying it", "Test it on a calm day. An untested spare is a guess"]
+                ["Building a failover and never trying it", "Test it before you need it. An untested spare is a guess"]
               ]
             },
             {h:"Key terms"},
@@ -1340,7 +1340,7 @@ ICA.addUnit({
             write:"The path… Single points… My spare… What the spare still shares with the original…"
           }
         ],
-        proof:"A path with its single points marked, and one spare with an honest limit."
+        proof:"A path with its single points marked, and one spare with its limit."
       },
       read:[
         {book:"ofis", where:"Section 7.3 “Cloud Computing Technologies”"},
@@ -1409,7 +1409,7 @@ ICA.addUnit({
         {
           h:"A backup is a promise. A restore is the proof",
           body:[
-            "In {{backup}}, you can read what a [[backup]] is, and {{rule-321}} explains the 3-2-1 rule: three copies, two kinds of storage, one of them somewhere else. That is enough for one person’s photos. An organization needs one more habit, because the person who set up the backup may have left, and nobody looks at it.",
+            "In {{backup}}, you can read what a [[backup]] is, and {{rule-321}} explains the 3-2-1 rule: three copies, two kinds of storage, one of them somewhere else. That works for one person’s photos. An organization needs one more habit, because the person who set up the backup may have left, and nobody looks at it.",
             "A backup is like a spare tire. You feel safe because it is in the car. Then, on a dark road, you find out that it has no air. The only way to know is to check it before the trip.",
             "Notice what GitLab was missing. It had backup **settings**. It had no one who regularly took a backup, put the data back on a separate computer and looked at it. That is a [[it-restore-drill|restore drill]].",
             {
@@ -1668,12 +1668,12 @@ ICA.addUnit({
           type:"explain",
           q:"Your manager asks, “Why do you want to spend half a day testing the backup? The report is green every morning.” Answer in a friendly way, with one real example.",
           size:"3–5 sentences",
-          model:"The green report tells us that the program did its job. It doesn’t tell us that we can get our files back. In 2017, GitLab found out during an emergency that its daily backup had been failing, and the warnings had never arrived. It lost six hours of data. I’d like to restore five files to a spare laptop, on a quiet day, and see how long it takes. If everything works, we can sleep well. If something is missing, we can still fix it.",
+          model:"The green report tells us that the program did its job. It doesn’t tell us that we can get our files back. In 2017, GitLab found out during an emergency that its daily backup had been failing, and the warnings had never arrived. It lost six hours of data. I’d like to restore five files to a spare laptop, on a day without much work, and see how long it takes. If everything works, we can sleep well. If something is missing, we can still fix it.",
           points:[
             "Explains what the green report does and doesn’t say",
             "Uses a real example correctly",
             "Describes a small test",
-            "Says why a quiet day is the right time"
+            "Says why to test before there is an emergency"
           ]
         }
       ],
@@ -1783,7 +1783,7 @@ ICA.addUnit({
           h:"Serverless: pay only when it runs",
           body:[
             "Some jobs are tiny and rare. Think of a booking system that sends a reminder the day before each class. That takes a few seconds of work. A server that waits all day for those seconds is like a taxi that you pay to stand in front of your house.",
-            "**[[it-serverless|Serverless]]** is like calling a taxi when you need one. The developers give the provider a small piece of code and a rule, for example “run this every evening at six.” The provider finds a server, runs the code and frees the server again. You pay for each run.",
+            "**[[it-serverless|Serverless]]** is like calling a taxi when you need one. The developers give the provider a short piece of code and a rule, for example “run this every evening at six.” The provider finds a server, runs the code and frees the server again. You pay for each run.",
             {
               fig:"<svg viewBox=\"0 0 340 322\"><defs><marker id=\"t6u3f\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"20\" y=\"20\" text-anchor=\"start\">Your own rented server</text><rect class=\"d-rose\" x=\"20\" y=\"34\" width=\"300\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"80\" y=\"34\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"170\" y=\"34\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"236\" y=\"34\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M20 90 L320 90\" stroke-width=\"1.5\" fill=\"none\"/><text class=\"s\" x=\"20\" y=\"108\" text-anchor=\"start\">midnight</text><text class=\"s\" x=\"320\" y=\"108\" text-anchor=\"end\">midnight</text><text x=\"170\" y=\"126\" text-anchor=\"middle\">You pay for all 24 hours.</text><text x=\"20\" y=\"164\" text-anchor=\"start\">Serverless</text><rect class=\"d-sage\" x=\"80\" y=\"178\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"170\" y=\"178\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"236\" y=\"178\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M20 234 L320 234\" stroke-width=\"1.5\" fill=\"none\"/><text class=\"s\" x=\"20\" y=\"252\" text-anchor=\"start\">midnight</text><text class=\"s\" x=\"320\" y=\"252\" text-anchor=\"end\">midnight</text><text x=\"170\" y=\"270\" text-anchor=\"middle\">You pay for the three short runs.</text><rect class=\"d-sage\" x=\"50\" y=\"296\" width=\"14\" height=\"14\" stroke-width=\"1.5\"/><text class=\"s\" x=\"70\" y=\"308\" text-anchor=\"start\">working</text><rect class=\"d-rose\" x=\"170\" y=\"296\" width=\"14\" height=\"14\" stroke-width=\"1.5\"/><text class=\"s\" x=\"190\" y=\"308\" text-anchor=\"start\">paid, but waiting</text></svg>",
               alt:"Two timelines from midnight to midnight. In the first, a rented server is paid for all 24 hours and works during three short moments. In the second, serverless, only the three short moments exist and only they are paid for.",
@@ -2036,7 +2036,7 @@ ICA.addUnit({
             write:"The sentence… Whose machine… Who repairs it… Cost when idle… In plain words…"
           }
         ],
-        proof:"One sentence translated, with three answers or honest gaps."
+        proof:"One sentence translated, with three answers, or a note where you found none."
       },
       read:[
         {
@@ -2086,7 +2086,7 @@ ICA.addUnit({
             {
               lead:"Imagine that you look after the money in a small organization. The cloud bill is usually about ninety dollars. This month, it is three hundred and eighty-six."
             },
-            "You go to the IT manager and ask, “Did we buy something?” Often, the honest answer is, “No. I think I forgot something.”",
+            "You go to the IT manager and ask, “Did we buy something?” Often, the true answer is, “No. I think I forgot something.”",
             "Perhaps every payment above $500 needs the director’s approval. This one is below the limit, so the card pays it, and no one is asked. That is how most cloud surprises work. Nobody decides to spend the money. The system simply doesn’t ask.",
             "**Practice case:** the bill in this lesson belongs to a community center, and it has round prices. Real bills have more lines and stranger names, but they are built in the same way. This one is for the website only. The center’s backups are with another provider and have their own bill."
           ]
@@ -2206,7 +2206,7 @@ ICA.addUnit({
                 "The first two sentences give the main point: how much, and that it is fixed",
                 "I explained each cause in everyday words",
                 "I gave the expected cost from now on",
-                "I said what will be different, not only “we’ll be careful”",
+                "I said what will be different",
                 "Nobody is blamed, and nothing is hidden"
               ]
             },
@@ -2349,7 +2349,7 @@ ICA.addUnit({
           type:"explain",
           q:"A manager at the community center reads the June bill from this lesson and says, “So the cloud is a waste of money. Let’s buy our own server.” Give a fair answer that uses the numbers.",
           size:"3–5 sentences",
-          model:"The June bill was high, but the cloud’s price isn’t the reason. In April, the same website cost $91.96. In June, three things were added that we didn’t need: a forgotten test server, old copies and a large video. Together they were $276 before tax. We have removed them, and we expect about $93 a month. If you’d like to compare that with our own server, we should count the machine, the electricity and our time over five years. Then we can decide calmly.",
+          model:"The June bill was high, but the cloud’s price isn’t the reason. In April, the same website cost $91.96. In June, three things were added that we didn’t need: a forgotten test server, old copies and a large video. Together they were $276 before tax. We have removed them, and we expect about $93 a month. If you’d like to compare that with our own server, we should count the machine, the electricity and our time over five years. Then we can decide.",
           points:[
             "Separates the normal cost from the extra cost",
             "Uses at least one number correctly",
@@ -2519,7 +2519,7 @@ ICA.addUnit({
               ex:"We’re open! Our card machine isn’t working today, so please pay in cash. No cash? Ask us: we’ll write it down, and you can pay next time.",
               label:"One possible answer"
             },
-            "The customer doesn’t need the cause. They need to know if they can have a coffee, and how to pay. “Back soon” is gone, because the café can’t know. If your café can’t give credit, your sign will be different, and that is fine."
+            "The customer needs to know if they can have a coffee, and how to pay. “Back soon” is gone, because the café can’t know. If your café can’t give credit, your sign will be different."
           ]
         },
         {

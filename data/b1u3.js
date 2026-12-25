@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 3,
  "title": "Finding Work",
  "icon": "🔧",
- "blurb": "Find work across a border, check who is allowed to hire you, make your training count, and read an offer calmly before you say yes.",
+ "blurb": "Find work across a border, check who is allowed to hire you, make your training count, and read an offer carefully before you say yes.",
  "goals": [
   "Find jobs abroad and check whether an employer may hire from another country",
   "Find out whether your profession is regulated, and who decides about your training",
@@ -1531,7 +1531,7 @@ ICA.addUnit({
      "h": "What to leave out, and what to explain",
      "body": [
       "A first application needs less than people think. Leave these out: passport number, bank details, ID number, scans of documents, your parents’ names. If an employer really needs a document, it’s usually later, after an interview or an offer, and you can ask why. The International Labour Organization’s guidelines ask recruiters to protect workers’ data. You can help them by sending less.",
-      "**Gaps** are normal in a life that moves. One honest line is enough: “2023 to 2024: cared for a family member.” Or: “2025: moved, language course.” You don’t owe anyone your medical story.",
+      "**Gaps** are normal in a life that moves. One line is enough: “2023 to 2024: cared for a family member.” Or: “2025: moved, language course.” You don’t owe anyone your medical story.",
       "**[[abroad-reference|References]]** need a little care across borders. Ask people first. Tell them which country may call, in which language and at what hour. If your old boss speaks only the language of country A, ask for a short letter and have it translated."
      ]
     },
@@ -1872,7 +1872,7 @@ ICA.addUnit({
     "Explain who should pay for recruitment, and why",
     "Find hidden fees in a friendly message",
     "Ask an agency six good questions",
-    "Know calm first steps if you’ve already paid or feel trapped"
+    "Know the first steps if you’ve already paid or feel trapped"
    ],
    "hook": {
     "q": "An agency writes to the nurse: “You got the job! Please pay 1,200 for the medical check, the language test and our service. It’s normal, everyone pays.” Who should pay these costs, according to the International Labour Organization (ILO)?",
@@ -1970,7 +1970,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "So the honest sentence is: **fair means the worker pays nothing, but the law may allow a small fee.** Look at the rule in both countries, because the one at home may protect you as well. Check again before you act.",
+      "So remember this: **fair means the worker pays nothing, but the law may allow a small fee.** Look at the rule in both countries, because the one at home may protect you as well. Check again before you act.",
       {
        "key": "Before you pay any fee, look for three things: an official page that allows it, a clear price in writing, and a receipt. If one of the three is missing, stop."
       }
@@ -2421,7 +2421,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The lesson “Subscriptions, contracts and your rights as a customer” has seven questions for any contract. They work here too. An empty line isn’t a trap by itself. It’s a question for tomorrow’s email."
+      "The lesson “Subscriptions, contracts and your rights as a customer” has seven questions for any contract. They work here too. An empty line isn’t always a trap, so ask about it in tomorrow’s email."
      ]
     },
     {
@@ -2524,7 +2524,7 @@ ICA.addUnit({
       {
        "h": "Your own small basket"
       },
-      "For your own money left, five real prices beat any average. Look for these in the town where the job is: a room, a week of food you’d really cook, a month of buses, a phone plan, and one small joy, such as a coffee or a swim. Ask someone who lives there, or look at the websites of a supermarket and a bus company."
+      "For your own money left, five real prices beat any average. Look for these in the town where the job is: a room, a week of food you’d really cook, a month of buses, a phone plan, and one thing you enjoy, such as a coffee or a swim. Ask someone who lives there, or look at the websites of a supermarket and a bus company."
      ]
     },
     {
@@ -2854,7 +2854,7 @@ ICA.addUnit({
       "t": "Make a small basket for one town",
       "how": [
        "Choose a town in another country.",
-       "Find five prices: a room, a week of food, a month of buses, a phone plan, one small joy.",
+       "Find five prices: a room, a week of food, a month of buses, a phone plan, one thing you enjoy.",
        "Write the date beside them."
       ],
       "write": "Town… · Room… · Food… · Buses… · Phone… · Joy… · Looked up on…"
@@ -3056,7 +3056,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Six yes, four ask, no stop. So the next step is an email with a few questions, and ten minutes with the official list. The offer isn’t perfect. It’s **checkable**, and that’s the important thing."
+      "Six yes, four ask, no stop. So the next step is an email with a few questions, and ten minutes with the official list. The offer isn’t perfect, but it’s **checkable**, and that’s the important thing."
      ]
     },
     {
@@ -3158,7 +3158,7 @@ ICA.addUnit({
        ]
       },
       "**B is the dangerous one**, and it’s the most polished of the three. It never even says what the job is. Money first, a visitor visa for work, a kept passport and a deadline: each of these alone would be enough to pause.",
-      "**A** is untidy, but it’s open. The restaurant says what it doesn’t know. It may never get permission to hire from abroad, so don’t resign for it. But it deserves a kind answer.",
+      "**A** is untidy, but it’s open. The restaurant says what it doesn’t know. It may never get permission to hire from abroad, so don’t resign for it. But it deserves a polite answer.",
       "**C** looks strong. Check it exactly like the others. Someone could have copied a real clinic’s name, so you still call the clinic.",
       "Did you put a “stop” at point 2 for A? “We don’t know yet” is an “ask”. It becomes a “stop” if they say: “Just come, nobody checks.”"
      ]

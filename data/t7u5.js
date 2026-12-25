@@ -314,7 +314,7 @@ ICA.addUnit({
           type:"explain",
           q:"A friend says, “I don’t mind apps collecting my data. Each thing they know about me is so boring.” Explain the aggregation effect in a friendly way, with an example. You don’t need to change your friend’s mind.",
           size:"3–5 sentences",
-          model:"You’re right that one record is usually boring. The interesting part is what happens when many records are put together. In 2018, a fitness app published a map of its users’ runs without names, and the paths showed the shape of military bases. In the same way, a year of bus trips could show where you work, who you visit and when you’re away. You may still be happy to share them, but it helps to think about the whole pile and not only about one trip.",
+          model:"You’re right that one record is usually boring. The interesting part is what happens when many records are put together. In 2018, a fitness app published a map of its users’ runs without names, and the paths showed the shape of military bases. In the same way, a year of bus trips could show where you work, who you visit and when you’re away. You may still be happy to share them, but it helps to think about the whole pile.",
           points:[
             "Agrees that single records may be harmless",
             "Says that combined records can reveal something new",
@@ -505,7 +505,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Your turn 2: say it kindly",
+          h:"Your turn 2: say it politely",
           body:[
             {h:"Your turn 2"},
             "Imagine that your father is 78 and lives alone. After a small fall, your sister wants to put a camera in his kitchen and not tell him, “because he’d only say no.” You understand the worry. Write a message of three or four sentences to your sister. Agree with the goal, use one of the four checks, and suggest a next step."
@@ -543,7 +543,7 @@ ICA.addUnit({
               table:[
                 ["Misunderstanding", "Closer to the truth"],
                 [
-                  "“They signed the form, so it’s fine.”",
+                  "“They signed the form, so we can do it.”",
                   "In Skellefteå, the parents had agreed, and the authority still said no. Agreement means less when one side has the power."
                 ],
                 ["“If the goal is safety, any method is allowed.”", "The judge in Ohio accepted the goal and still asked whether the method worked."],
@@ -656,7 +656,7 @@ ICA.addUnit({
         {
           id:"t7u5-l2-x7",
           type:"explain",
-          q:"A neighbor says, “My son is 13. I’m going to put a secret tracking app on his phone. It’s for his own good.” Reply kindly in 3–5 sentences. You may agree with tracking or not, but explain why secrecy is a problem.",
+          q:"A neighbor says, “My son is 13. I’m going to put a secret tracking app on his phone. It’s for his own good.” Reply politely in 3–5 sentences. You may agree with tracking or not, but explain why secrecy is a problem.",
           size:"3–5 sentences",
           model:"It’s natural to want to know that he’s safe. I’d tell him about the app, though. If he finds it by himself, he may feel that you don’t trust him, and he may start leaving the phone at a friend’s house. Then you’d know less than before. You could agree together on when you’ll look, for example only if he’s more than half an hour late.",
           points:[
@@ -759,7 +759,7 @@ ICA.addUnit({
         {
           h:"A list and a dial",
           body:[
-            "Two choices decide much of what happens. People make both of them, not the software.",
+            "Two choices decide much of what happens. People make both of them.",
             "The first is the **[[tas-watchlist|watchlist]]**: whose faces are searched for? It could be people wanted for murder. It could also be people who once shouted at a shop worker.",
             "The second is the **[[tas-match-threshold|threshold]]**. The software never says “yes” or “no.” It gives a score for how alike two faces are, and someone decides which score is high enough for an alert.",
             {
@@ -796,7 +796,7 @@ ICA.addUnit({
               ]
             },
             "So this system makes only one mistake in 1,000, and still about nine out of ten people it points to are the wrong person. This happens whenever you search for something rare in a large crowd. You may know the idea from statistics as the [[base-rate|base rate]].",
-            "The London police figures look much better than this example: 16 wrong alerts and 1,781 arrests. That suggests a stricter threshold, better software, or both. It also shows why you should ask for **the number of alerts**, and not only for “99.9% accuracy.”"
+            "The London police figures look much better than this example: 16 wrong alerts and 1,781 arrests. That suggests a stricter threshold, better software, or both. It also shows why you should ask for **the number of alerts** as well as for “99.9% accuracy.”"
           ]
         },
         {
@@ -1420,7 +1420,7 @@ ICA.addUnit({
           type:"explain",
           q:"A colleague says, “After an attack, it’s wrong to worry about privacy. Give the police everything they ask for.” Reply in 4–6 sentences. Take the fear seriously, and explain why limits still matter.",
           size:"4–6 sentences",
-          model:"I understand that. After an attack, people want to know that everything possible is being done, and the police do need strong tools. But powers that are created in a week often stay for twenty years, and other people will use them later for other things. In Singapore, data from a health app turned out to be open to police investigations too, and people were upset because nobody had told them clearly. I’d support strong powers with a judge’s approval and an end date. Then we get the help now, and we have to look at it again when we’re calmer.",
+          model:"I understand that. After an attack, people want to know that everything possible is being done, and the police do need strong tools. But powers that are created in a week often stay for twenty years, and other people will use them later for other things. In Singapore, data from a health app turned out to be open to police investigations too, and people were upset because nobody had told them clearly. I’d support strong powers with a judge’s approval and an end date. Then we get the help now, and we have to look at it again after the emergency.",
           points:[
             "Takes safety and fear seriously",
             "Explains that powers last and can be used for other purposes",
@@ -2316,7 +2316,7 @@ ICA.addUnit({
                 ["3. Contacts", "1", "You can simply say no, and it also protects the people in your list"]
               ]
             },
-            "The second situation shows the limit of “just opt out.” The question isn’t only **can** you say no. It’s also **what happens to you** if you do."
+            "The second situation shows the limit of “just opt out.” Ask two questions: **Can** you say no? And **what happens to you** if you do?"
           ]
         },
         {
@@ -2565,7 +2565,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Finish the project of this unit, and take one small step for yourself.",
+        intro:"Finish the project of this unit, and take one step for yourself.",
         tasks:[
           {
             t:"Finish your camera policy",
@@ -2582,7 +2582,7 @@ ICA.addUnit({
             how:[
               "Choose one thing that watches you and that you’d like to limit.",
               "Write its price: time, money, social life.",
-              "Decide: say no, limit it, or keep it on purpose. All three are good answers."
+              "Decide: say no, limit it, or keep it. All three are good answers."
             ]
           }
         ],

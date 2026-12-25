@@ -292,7 +292,7 @@ ICA.addUnit({
         "done": "Together: **C minor**. Go back and forth between E and E♭ until your ear knows both."
        }
       },
-      "Many people who grew up with Western music hear major as bright and minor as darker or softer. That’s a common impression, not a rule. A fast minor dance can be great fun, and a slow major song can break your heart."
+      "Many people who grew up with Western music hear major as bright and minor as darker or softer. That’s only a common impression. A fast minor dance can be great fun, and a slow major song can break your heart."
      ]
     },
     {
@@ -465,7 +465,7 @@ ICA.addUnit({
         }
        ]
       },
-      "All three are still a C chord. The **set of notes** gives the name, not the order. The lowest note only changes the sound a little, and it often saves your hand a long jump.",
+      "All three are still a C chord. The **set of notes** gives the name, in any order. The lowest note only changes the sound a little, and it often saves your hand a long jump.",
       {
        "h": "Where you’ll see this, and common mix-ups"
       },
@@ -623,7 +623,7 @@ ICA.addUnit({
      "id": "m1u5-l1-x4",
      "after": 3,
      "type": "keys",
-     "q": "Here’s a small change. Build **D minor**, then **D major**.",
+     "q": "Here’s a change. Build **D minor**, then **D major**.",
      "piano": {
       "from": "C4",
       "to": "C6",
@@ -1122,7 +1122,7 @@ ICA.addUnit({
     {
      "h": "The chord that wants to go home",
      "body": [
-      "Play this one, and stop in the middle on purpose.",
+      "Play this one, and stop in the middle.",
       {
        "hear": [
         {
@@ -1251,7 +1251,7 @@ ICA.addUnit({
         "done": "That tiny step is a big part of the pull from V to I."
        }
       },
-      "IV is different. It takes you away from home, but gently, like a walk around the block.",
+      "IV is different. It takes you away from home, but not far, like a walk around the block.",
       {
        "tip": "This pull is a habit of the ear, learned from lots of music that uses it. Many musical traditions don’t work with chords at all, and make you feel “home” in other ways."
       }
@@ -4312,7 +4312,7 @@ ICA.addUnit({
         }
        ]
       },
-      "Clap once on every name, and stay quiet on the slashes. Ready? That’s the rhythm of the chord changes.",
+      "Clap once on every name, and don’t clap on the slashes. Ready? That’s the rhythm of the chord changes.",
       {
        "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB2 B2 | B4 | B2 B2 | B2 B2 |]",
        "alt": "Four bars on one line. Bar 1: two half notes. Bar 2: one whole note. Bars 3 and 4: two half notes each.",
@@ -6597,7 +6597,7 @@ ICA.addUnit({
        "alt": "Six blocks in a row: V, C, V, C, B, C.",
        "cap": "A common plan: verse, chorus, verse, chorus, bridge, chorus."
       },
-      "It’s a habit, not a law. Some songs have no bridge. Some start with the chorus. Many of the world’s songs have only verses, one tune with new words again and again.",
+      "It’s only a habit. Some songs have no bridge. Some start with the chorus. Many of the world’s songs have only verses, one tune with new words again and again.",
       "Listen once more to the chords in the three parts. The verse starts at home, on C. The chorus starts on F. The bridge starts on Am. A new first chord is one of the quickest ways to say, “Now we’re somewhere else.”"
      ]
     },
@@ -9767,13 +9767,13 @@ ICA.addUnit({
        ]
       },
       "Roots alone already sound like music, and one finger can play them. That’s a fine place to start. Whole chords sound fuller and need a steadier hand. Broken chords keep the music moving when the melody holds a long note.",
-      "You can mix them, too: roots the first time, broken chords the second. A small change like that makes the same line feel new."
+      "You can mix them, too: roots the first time, broken chords the second. A change like that makes the same line feel new."
      ]
     },
     {
      "h": "When the melody moves fast",
      "body": [
-      "Not every little note needs its own chord. Here, C, D, E, C goes by over one C chord. The D isn’t in the chord. It’s only passing between two notes that are.",
+      "Not every little note needs its own chord. Here, C, D, E, C goes by over one C chord. The D is only passing between two notes that are in the chord.",
       {
        "hear": [
         {

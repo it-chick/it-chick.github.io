@@ -5,7 +5,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
   "Turn a real problem into a small plan: what the app does, what it doesn’t do, and when it is done",
   "Sketch a screen, and decide which facts the app must remember",
   "Build an app with HTML, CSS and JavaScript, one complete feature at a time",
-  "Save data in the browser, make backups, and handle unexpected input kindly",
+  "Save data in the browser, make backups, and handle unexpected input well",
   "Make the app work offline and on a home screen",
   "Test the app with a person and with code, publish it, and plan version 2"
  ], 
@@ -167,7 +167,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {fig:"<svg viewBox=\"0 0 340 400\"><defs><marker id=\"u12a1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"10\" y=\"8\" width=\"200\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"110\" y=\"32\" text-anchor=\"middle\">Does it happen</text><text x=\"110\" y=\"50\" text-anchor=\"middle\">again and again?</text><rect class=\"d-lup\" x=\"10\" y=\"108\" width=\"200\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"110\" y=\"132\" text-anchor=\"middle\">Is paper or a</text><text x=\"110\" y=\"150\" text-anchor=\"middle\">spreadsheet too slow?</text><rect class=\"d-lup\" x=\"10\" y=\"208\" width=\"200\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"110\" y=\"232\" text-anchor=\"middle\">Can one person use it</text><text x=\"110\" y=\"250\" text-anchor=\"middle\">on one device?</text><rect class=\"d-sage\" x=\"10\" y=\"308\" width=\"200\" height=\"60\" rx=\"8\" stroke-width=\"2\"/><text x=\"110\" y=\"333\" text-anchor=\"middle\">A good first app</text><text class=\"s\" x=\"110\" y=\"353\" text-anchor=\"middle\">Start planning</text><path class=\"d-ink\" d=\"M110 66L110 104\" stroke-width=\"2\" marker-end=\"url(#u12a1)\"/><path class=\"d-ink\" d=\"M110 166L110 204\" stroke-width=\"2\" marker-end=\"url(#u12a1)\"/><path class=\"d-ink\" d=\"M110 266L110 304\" stroke-width=\"2\" marker-end=\"url(#u12a1)\"/><text class=\"s\" x=\"120\" y=\"90\">yes</text><text class=\"s\" x=\"120\" y=\"190\">yes</text><text class=\"s\" x=\"120\" y=\"290\">yes</text><path class=\"d-ink\" d=\"M212 36L242 36\" stroke-width=\"2\" marker-end=\"url(#u12a1)\"/><path class=\"d-ink\" d=\"M212 136L242 136\" stroke-width=\"2\" marker-end=\"url(#u12a1)\"/><path class=\"d-ink\" d=\"M212 236L242 236\" stroke-width=\"2\" marker-end=\"url(#u12a1)\"/><text class=\"s\" x=\"227\" y=\"28\" text-anchor=\"middle\">no</text><text class=\"s\" x=\"227\" y=\"128\" text-anchor=\"middle\">no</text><text class=\"s\" x=\"227\" y=\"228\" text-anchor=\"middle\">no</text><rect class=\"d-gold\" x=\"246\" y=\"10\" width=\"90\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"291\" y=\"32\" text-anchor=\"middle\">Do it once,</text><text class=\"s\" x=\"291\" y=\"48\" text-anchor=\"middle\">by hand</text><rect class=\"d-gold\" x=\"246\" y=\"110\" width=\"90\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"291\" y=\"132\" text-anchor=\"middle\">Keep the</text><text class=\"s\" x=\"291\" y=\"148\" text-anchor=\"middle\">paper</text><rect class=\"d-gold\" x=\"246\" y=\"210\" width=\"90\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"291\" y=\"232\" text-anchor=\"middle\">Not a first</text><text class=\"s\" x=\"291\" y=\"248\" text-anchor=\"middle\">app</text></svg>", 
        alt:"Three questions, one after another. Does it happen again and again? If no, do it once, by hand. Is paper or a spreadsheet too slow? If no, keep the paper. Can one person use it on one device? If no, it is not a first app. Three times yes: a good first app, start planning.", cap:"Three questions before the first line of code."},
       "Our example app passes. People borrow tools every week. Paper gets wet, and it can’t tell you that today is after the due date. And one person, on one phone, keeps the list.",
-      "A spreadsheet would also work here. An honest plan says so. But if you use a phone, with one hand, in a doorway, small cells are hard to use. A button that says “Return Ladder” is easy."
+      "A spreadsheet would also work here. A good plan says so. But if you use a phone, with one hand, in a doorway, small cells are hard to use. A button that says “Return Ladder” is easy."
      ]},
     {h:"Ask about last time", 
      body:[
@@ -202,7 +202,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
         ["One present", "When four friends buy one present, you need to know who has paid, but the messages are mixed up.", "Paper, or one message. It happens once"],
         ["Test results", "When a patient gets a result, the doctor needs to see it safely.", "Not a first app. Health data needs experts"]
        ]},
-      "Your sentences are different, and that is fine. Check that each one has all three parts."
+      "Your sentences can be different. Check that each one has all three parts."
      ]},
     {h:"What not to build alone", 
      body:[
@@ -293,7 +293,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      ]},
     {id:"t2u12-l1-x6", type:"explain", after:3, 
      q:"Suppose a friend says, “I want to make an app for people who like cooking.” Explain in two or three sentences what is missing, and give an example of a better sentence.", size:"2–3 sentences", 
-     model:"There is no single person, no moment and no obstacle, so you can’t decide what the app should do. A better sentence is: “When I stand in the shop, I need to know which ingredients are missing for tonight’s soup, but the recipe card is at home.” Now we know that the app is a list on a phone, not a video channel.", 
+     model:"There is no single person, no moment and no obstacle, so you can’t decide what the app should do. A better sentence is: “When I stand in the shop, I need to know which ingredients are missing for tonight’s soup, but the recipe card is at home.” Now we know that the app is a list on a phone.", 
      points:["Says that a specific person is missing", "Says that a moment or an obstacle is missing", "Gives a new sentence with a person, a moment and an obstacle"]}
    ], 
    apply:{intro:"Find the person and the problem for your own app.", 
@@ -320,7 +320,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     "Write a “does” list and a “doesn’t” list for version 1",
     "Judge each feature by one question: can the person do the job without it?",
     "Write a done sentence that anyone can check",
-    "Say no to a good idea in a kind way, and keep it for later"
+    "Say no politely to a good idea, and keep it for later"
    ], 
    learn:[
     {h:"The app that did too much", 
@@ -405,10 +405,10 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       "“Mark everything as not packed” is a hard one. On the second trip it is very useful. But on the first trip you can do it by hand, so it is the best candidate for version 2. If you put it in version 1, you must take something else out.",
       {ex:"On the evening before a trip, I can see in a few seconds which things are missing, and the list is still there in the morning.", label:"Example: a done sentence"}
      ]},
-    {h:"Saying no kindly", 
+    {h:"Saying no politely", 
      body:[
       "People who love your idea will bring you more ideas. That is a gift, so say thank you. Then ask about the moment, and write the wish down.",
-      {ex:"A friend: Can it show the weather? Then I know if I need the ladder.\nYou: Good thought! When did you last need that?\nA friend: Hmm. Never, really. I look out of the window.\nYou: Then I’ll put it on the later list.", label:"Example: a kind no"},
+      {ex:"A friend: Can it show the weather? Then I know if I need the ladder.\nYou: Good thought! When did you last need that?\nA friend: Hmm. Never, really. I look out of the window.\nYou: Then I’ll put it on the later list.", label:"Example: a polite no"},
       "When small extra wishes keep getting in, a project never ends. Designers call this [[scope-creep|scope creep]]. A visible “later” list is the best protection, because nobody feels ignored."
      ]},
     {h:"Now your own app", 
@@ -426,7 +426,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {h:"Where you’ll see this", 
      body:[
       {list:[
-        "**On software pages:** a public “roadmap” is a later list. “Not planned” is a kind no.",
+        "**On software pages:** a public “roadmap” is a later list. “Not planned” is a polite no.",
         "**In your phone:** look at an app that you like. Can you say its one job in five words?",
         "**At work:** “out of scope” in a contract means “this isn’t in the price”. It protects both sides."
        ]}
@@ -438,7 +438,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
         ["Version 1 with ten features, each half finished", "Four features that work completely"],
         ["A “doesn’t” list that is empty", "Write down at least three real temptations"],
         ["Cutting the part that saves the data", "A list that is gone tomorrow doesn’t help"],
-        ["“It’s only one small field”", "Each field must be explained, checked and saved"]
+        ["“It’s only one field”", "Each field must be explained, checked and saved"]
        ]}
      ]},
     {h:"Key terms", body:[{terms:["app-version-one", "app-done-sentence", "scope-creep"]}]}
@@ -489,7 +489,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {t:"Save the list on this device", flag:false, why:"The app can only show a total for the week if it still has the data from every day."}
      ]},
     {id:"t2u12-l2-x6", type:"explain", after:8, 
-     q:"Suppose a friend likes your packing list and asks, “Can you add a chat, so that we can talk while we pack?” Write a kind answer of two or three sentences.", size:"2–3 sentences", 
+     q:"Suppose a friend likes your packing list and asks, “Can you add a chat, so that we can talk while we pack?” Write a polite answer of two or three sentences.", size:"2–3 sentences", 
      model:"Thanks, I like that you’d use it with a friend! For now the app does one thing: it shows what is still missing. I’ll put the chat on my later list. When did you last want to talk to someone while you were packing?", 
      points:[
       "Thanks the person or takes the idea seriously",
@@ -973,7 +973,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      body:[
       {lead:"Imagine that you write the code for three buttons before you try the first one."},
       "Then you tap a button. Nothing happens. The Console shows an error, and you fix it. Then there is another one. Was the first fix wrong, or was the list never right? You can’t say, because nothing has ever worked.",
-      "There is a calmer way. Start with one word: *Drill*. Type it, tap **Add tool**, see it in the list. When that works, build the second feature. It goes faster, because it follows the same way.",
+      "There is an easier way. Start with one word: *Drill*. Type it, tap **Add tool**, see it in the list. When that works, build the second feature. It goes faster, because it follows the same way.",
       "This is how you build today. One feature, from the first tap to the last pixel. Then the next one."
      ]},
     {h:"The path of the word “Drill”", 
@@ -1044,7 +1044,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
         "Add `Ladder` by pressing [[kbd:Enter]].",
         "Open the drop-down list **Tool to lend**. Both tools are there."
        ]},
-      "One feature works, from start to finish. In the Lab, the list is empty again after every change in your code, because the page starts again. That’s normal: nothing is saved yet.",
+      "One feature works, from start to finish. In the Lab, the list is empty again after every change in your code, because the page starts again. Nothing is saved yet.",
       "If nothing happens, look at the Console. “… is not defined” often means that `rules.js` is missing, or that a name has a typo."
      ]},
     {h:"The same path again: lend and return", 
@@ -1425,7 +1425,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     reveal:"**Fines for other people’s cars**, about $12,000 in total, according to reports from 2019. Tickets with no plate number seem to have been saved as “NULL”, and then they were matched to this car. The program couldn’t tell a word from nothing at all. In this lesson your app learns to look carefully at what comes in."}, 
    goals:[
     "Find inputs that break an app, before other people do",
-    "Write checks that return a kind, useful message",
+    "Write checks that return a useful message",
     "Read a file that somebody chooses, and refuse a wrong one safely",
     "Run tests that check your rules in one second"
    ], 
@@ -1453,7 +1453,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
         ["Drill and drill", "Two drills. Which one is which?", "No code compares the names"],
         ["A borrower of spaces", "The tool stays on the shelf, and the app says that somebody has it", "An empty borrower means “on the shelf”"]
        ]},
-      "`required` helps honest people who forget a field. It doesn’t understand your app. The rules of your app must be in your own code."
+      "`required` helps people who forget a field. It doesn’t understand your app. The rules of your app must be in your own code."
      ]},
     {h:"A check that explains", 
      body:[
@@ -1531,7 +1531,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       "Commit all five files: `index.html`, `rules.js`, `app.js`, `tests.html` and `tests.js`. When the new version is there:",
       {ol:[
         "Open `https://your-username.github.io/tool-library/tests.html`. You read **25 of 25 tests passed**.",
-        "Now break a rule on purpose. In `rules.js`, change `tool.due < today` to `tool.due <= today`, and commit. One line says **FAIL**, and it tells you which rule is broken. Repair it, and commit again.",
+        "Now break a rule. In `rules.js`, change `tool.due < today` to `tool.due <= today`, and commit. One line says **FAIL**, and it tells you which rule is broken. Repair it, and commit again.",
         "In the app, repeat the three tries from Your turn 1. You get three kind messages.",
         "Download a backup. Return or add some tools. Then open the backup. The app asks first, and the old list is back.",
         "Try to open a photo as a backup. The app says no, and your list hasn’t changed."
@@ -1581,7 +1581,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {t:"It removes the spaces and then says that the field is empty", why:"The browser doesn’t remove spaces from a text field."},
       {t:"It sends the form, but it writes a warning in the Console", why:"The browser doesn’t write a warning, because the two spaces look like a normal entry."}
      ]},
-    {id:"t2u12-l7-x2", type:"match", after:4, q:"Match each bad message with a kind one.", 
+    {id:"t2u12-l7-x2", type:"match", after:4, q:"Match each bad message with a better one.", 
      pairs:[
       ["Date invalid", "Please choose the day of your run.", "The new message tells the person what to do."],
       ["Error: duplicate", "“Lentil soup” is already here. Give this one another name, such as “Lentil soup 2”.", "The new message names the problem and suggests a way to fix it."],
@@ -1625,12 +1625,12 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      model:"The check probably allows only the letters A to Z, so it refuses the ë and the apostrophe. But people really have such names, so the check is wrong and not the name. The message also blames the person and doesn’t say what to do. A better check only asks if the field is empty.", 
      points:["Says that the check refuses real letters or signs in names", "Says that the message doesn’t help or blames the person", "Suggests a better check or a better message"]}
    ], 
-   apply:{intro:"Make your own app strong and kind.", 
+   apply:{intro:"Make your own app handle bad input well.", 
     tasks:[
      {t:"Break it, then repair it", 
       how:[
        "Try to break your own app in five ways: empty, spaces, double, very long, wrong kind.",
-       "Write one check, with a kind message, for each real problem.",
+       "Write one check, with a clear message, for each real problem.",
        "Read the messages aloud.",
        "Write at least five tests, and open your tests page."
       ], write:"I tried … and saw …\nNew message: “…”"}
@@ -1663,7 +1663,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      body:[
       {lead:"Your app has one big weakness left: it needs a connection to open."},
       "In a cellar, on a plane or in a building with thick walls, a phone often has no signal. Open your test address there, and the browser only tells you that you are offline.",
-      "The list isn’t lost. It is in the browser’s drawer, as you know from Lesson 6. But the **files** of the app, `index.html` and the others, come from the web each time. Without a connection, there is no app that could show the list.",
+      "The list is still in the browser’s drawer, as you know from Lesson 6. But the **files** of the app, `index.html` and the others, come from the web each time. Without a connection, there is no app that could show the list.",
       "So the files need a copy on the phone too. That is the biggest step today. First, two smaller ones."
      ]},
     {h:"Thumbs and wide screens", 
@@ -2027,7 +2027,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {t:"“Yes, exactly, and after that you only need to choose the date.”", why:"Now you’re giving the instructions, and you won’t learn if the app is clear without you."},
       {t:"“No, that’s wrong, please think about it a little more.”", why:"You’re judging the person and helping at the same time. People may feel that they are being tested."},
       {t:"“Good question. What would you do if I weren’t sitting here?”", ok:true, why:"You’re friendly, and the tester still decides alone. So you see what a user at home would do."},
-      {t:"Nothing at all, and you look out of the window until the test goes on", why:"It’s right to be quiet while a person works, but a direct question needs a kind answer."}
+      {t:"Nothing at all, and you look out of the window until the test goes on", why:"It’s right to be quiet while a person works, but a direct question still needs an answer."}
      ]},
     {id:"t2u12-l9-x4", type:"sort", after:5, q:"Tests of a study log gave these results. Must fix, or later?", 
      buckets:["Must fix", "Later or never"], 
@@ -2062,7 +2062,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {id:"t2u12-l9-x7", type:"explain", after:0, 
      q:"Suppose a friend says, “I tested my app for two hours, and I didn’t find any problems. I don’t need other people.” What do you answer?", size:"2–4 sentences", 
      model:"You built it, so you know what every button means and where it is. You can’t see it for the first time again. Apple’s team didn’t notice that “Do It” looked like “dolt” until someone new sat in front of it. Ask one person to do three tasks, and watch.", 
-     points:["Says that the maker already knows how the app works", "Says that a new person sees other things, perhaps with an example", "Suggests a small test with tasks"]}
+     points:["Says that the maker already knows how the app works", "Says that a new person sees other things, perhaps with an example", "Suggests a test with a few people and tasks"]}
    ], 
    apply:{intro:"Watch one person use your own app.", 
     tasks:[
@@ -2088,7 +2088,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    goals:[
     "Check your app with a short list before other people use it",
     "Write a README for users, with what the app doesn’t do",
-    "Tell a first user about your app in a clear, honest message",
+    "Tell a first user about your app in a clear message",
     "Choose one feature for version 2, build it, and publish it safely"
    ], 
    learn:[
@@ -2109,16 +2109,16 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
         ["It is saved", "Close the browser and open the app again"],
         ["It works offline", "Airplane mode, reload"],
         ["It works with a keyboard", "Tab, Enter and the arrow keys, on a computer"],
-        ["Wrong input gets a kind answer", "Spaces, a double name, a photo as a backup"],
+        ["Wrong input gets a helpful answer", "Spaces, a double name, a photo as a backup"],
         ["No forgotten files", "Look at the file list in the repository"]
        ]},
-      "The last line is about privacy. Everything in a public repository can be read by everyone. The **list** in your app isn’t there: it is only in the visitor’s browser. But a **backup file** in the repository would show the names of real people to the world. Never upload one. If you have done it, delete it, and remember that the history still has it ({{gitignore-secrets}})."
+      "The last line is about privacy. Everything in a public repository can be read by everyone. The **list** in your app is only in the visitor’s browser. But a **backup file** in the repository would show the names of real people to the world. Never upload one. If you have done it, delete it, and remember that the history still has it ({{gitignore-secrets}})."
      ]},
     {h:"Compare your files", 
      body:[
       "Your repository should have these files:",
       {ex:"tool-library/\n  README.md\n  index.html\n  style.css\n  rules.js\n  app.js\n  tests.html\n  tests.js\n  manifest.webmanifest\n  sw.js\n  icons/\n    icon-180.png\n    icon-192.png\n    icon-512.png", label:"The finished project", mono:true},
-      "Is something strange, and you can’t find the reason? The complete `index.html`, `rules.js` and `app.js` are in the Codex: {{app-tool-library-code|The tool library: complete files}}. Compare them with yours, one function at a time. If you want, copy a whole file into your repository. That isn’t cheating. It’s how you find the one line that is different."
+      "Is something strange, and you can’t find the reason? The complete `index.html`, `rules.js` and `app.js` are in the Codex: {{app-tool-library-code|The tool library: complete files}}. Compare them with yours, one function at a time. If you want, copy a whole file into your repository. That’s how you find the one line that is different."
      ]},
     {h:"A README for people", 
      body:[
@@ -2126,17 +2126,17 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {code:"# Tool library\n\nAn example app: a lending list for shared tools.\nWho has which tool, and when is it due back?\n\nOpen it: https://your-username.github.io/tool-library/\n\n## What it does\n\n- Add, lend and return a tool\n- Show overdue tools first\n- Save by itself in your browser\n- Download and open a backup file\n- Work without a connection after the first visit\n\n## What it doesn't do\n\n- No accounts, no reminders\n- No sharing between devices\n\nYour list stays in your browser. It isn't sent to anyone.\n\n## How it was made\n\nA guided project from Making with Code, Unit 12.\n\n## Test\n\nOpen tests.html. Every line should say \"Pass\".\n\n## Ideas for version 2\n\n- Remove a tool", lang:"txt", label:"README.md"},
       "Put your own username in the address. In a README, a line with `#` is a heading, and a line with `-` is a list item.",
       "Look at the part **What it doesn’t do**. It is your list from Lesson 2. It saves a visitor from looking for something that isn’t there, and it saves you from ten questions.",
-      "The part **How it was made** is honest: this app follows a lesson. For your own app, you could write, “My own idea and design. Some functions come from a guided project.”",
+      "The part **How it was made** says that this app follows a lesson. For your own app, you could write, “My own idea and design. Some functions come from a guided project.”",
       "If other people may use your code, add a license. {{software-licenses}} helps you choose."
      ]},
     {h:"Your turn 1", 
      body:[
-      "Write the README for your own app, with the same six parts. Then write a message to your first user. It needs four things: what it does, the address, one honest limit, and one question. Use at most sixty words."
+      "Write the README for your own app, with the same six parts. Then write a message to your first user. It needs four things: what it does, the address, one limit, and one question. Use at most sixty words."
      ]},
     {h:"Check Your turn 1", 
      body:[
       {ex:"Hi! I made the packing list that we talked about: https://your-username.github.io/packing-list/\nIt shows what is still missing, and it works on the plane too. The list stays on your phone, so please download a backup sometimes. After your next trip, could you tell me what you were still looking for?", label:"Example: a message to the first user"},
-      "The limit is honest: the list is only on one phone. And the question asks about a real moment, not “Do you like it?”. You will get a story, and stories help you make good plans.",
+      "The limit is clear: the list is only on one phone. And the question asks about a real moment. “Do you like it?” would tell you less. You will get a story, and stories help you make good plans.",
       "Is your message longer? Look for sentences about how hard you worked. They are true, but your reader needs the address."
      ]},
     {h:"Version 2 starts with a list", 

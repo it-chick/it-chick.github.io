@@ -71,7 +71,7 @@ ICA.addUnit({
     ]},
     {h:"Habits that help people who scan", body:[
       "Nielsen’s 1997 advice is close to what web style guides still say. Two examples are the UK government’s GOV.UK guidance and Section IV of the US Federal Plain Language Guidelines, “Write for the web.”",
-      {ol:["**Put the most important point first.** This is the [[inverted-pyramid|inverted pyramid]] from Unit 5. The main points go in the first two paragraphs.","**Write meaningful headings, not clever ones.** Start each heading with the words that carry the meaning ([[front-loading]]).","**Write one idea per paragraph.** Short paragraphs are easy to skip, so readers can find the one they need.","**Use lists** for steps, options and facts that belong together.","**Make a few key words stand out.** Put in bold a handful of words that a scanner looks for, such as a date or a price. When many words are bold, none of them stand out.","**Write about half as much.** Cut the words the reader doesn’t need, not the facts they need.","**Use plain facts, not sales talk.**"]},
+      {ol:["**Put the most important point first.** This is the [[inverted-pyramid|inverted pyramid]] from Unit 5. The main points go in the first two paragraphs.","**Write meaningful headings, not clever ones.** Start each heading with the words that carry the meaning ([[front-loading]]).","**Write one idea per paragraph.** Short paragraphs are easy to skip, so readers can find the one they need.","**Use lists** for steps, options and facts that belong together.","**Make a few key words stand out.** Put in bold a handful of words that a scanner looks for, such as a date or a price. When many words are bold, none of them stand out.","**Write about half as much.** Cut the words the reader doesn’t need, but keep the facts they need.","**Use plain facts, not sales talk.**"]},
       "Text written with these habits is **[[scannable-text|scannable]]**: a reader can find the part they need without reading the rest."
     ]},
     {h:"Plain facts, not marketese", body:[
@@ -214,7 +214,7 @@ ICA.addUnit({
     ]},
     {h:"Before and after: titles and headlines", body:[
       {table:[["Before","After","Why"],["Our services","Book a bulky waste pickup","The reader’s task, in the reader’s words"],["News","Library hours change from April 1","It says what changed, and when"],["A splash of fun this summer!","Free swimming lessons for children: July and August","Facts instead of a pun"],["Frequently asked questions","Street parties: questions and answers","It names the topic"]]},
-      "The after versions are longer, and that is fine. A title must be short enough to read at a glance, but it must still say something."
+      "The after versions are longer, because they give the reader more information. A title must be short enough to read at a glance, but it must still say something."
     ]},
     {h:"Tell, don’t tease", body:[
       "Some headlines **tell**: they give the news or the topic. Others **tease**: they hide the point to make you click. “You won’t believe what happened at the town meeting” teases. “Town votes to close Main Street to cars on Sundays” tells.",
@@ -484,7 +484,7 @@ ICA.addUnit({
   {id:"w1u11-l4", title:"Social posts, newsletters and blogs", minutes:65,
    hook:{q:"Your neighborhood group posts about a park cleanup on Saturday. In the feed, people see only the first line before “…more.” Which first line works best?", options:["Hi everyone! Hope you’re all having a great week, and see you soon 😊","As many of you know, our group has always cared about the park…","Park cleanup Saturday, 9 a.m., main gate: gloves provided"], answer:2,
      reveal:"**The one with the news.** In a feed, the first line is often all people see before they scroll on. “Hi everyone!” and background waste that line. This lesson applies the point-first habit to social posts, newsletters and blog posts."},
-   goals:["Write a social post with the news in the first line","Use hashtags, emoji and links so that everyone can read them","Plan a newsletter: a subject line that names the main item, the most important item first","Open a blog post with its point, and keep your own voice","Post honestly and safely"],
+   goals:["Write a social post with the news in the first line","Use hashtags, emoji and links so that everyone can read them","Plan a newsletter: a subject line that names the main item, the most important item first","Open a blog post with its point, and keep your own voice","Post accurately and safely"],
    learn:[
     {h:"Short texts in busy places", body:[
       {lead:"Posts, newsletters and blog posts are read in feeds and inboxes, next to dozens of others."},
@@ -517,11 +517,11 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Our free clothes swap is this Sunday, April 14, from 11 a.m. to 2 p.m.\n\nBring up to 10 clean items you don’t wear, and take home what you like. Children’s clothes are welcome. Community Hall, 5 Park Street.\n\nClothes left at the end go to a local thrift store.\n\nAll the details are on our website: (link)\n\n#ClothesSwap", label:"A model post"},
-      {list:["**The first line** gives what, when and the price (free) before the post is cut off.","**The details** answer the next questions: what to bring, how many, where.","**The thrift store line** answers a question many people have: what happens to the rest?","**One CamelCase hashtag,** and no emoji. A post doesn’t need emoji, but one or two at the end are fine.","Your post may be shorter or warmer. Check it against the rubric."]}
+      {list:["**The first line** gives what, when and the price (free) before the post is cut off.","**The details** answer the next questions: what to bring, how many, where.","**The thrift store line** answers a question many people have: what happens to the rest?","**One CamelCase hashtag,** and no emoji. A post doesn’t need emoji, but you can put one or two at the end.","Your post may be shorter or warmer. Check it against the rubric."]}
     ]},
     {h:"Newsletters: one email, several short items", body:[
       "A **[[newsletter]]** is a regular email, or post, to people who asked for it: a club’s monthly news, a store’s updates, a school’s weekly letter. It is read in an inbox, among many other emails.",
-      {list:["**The subject line names the most important item,** not only the newsletter’s name. “Riverside News, May: pool closes May 3 to 9” works better than “Riverside News, Issue 42.” Unit 7 covers {{subject-lines-point-first|subject lines}} and the [[email-preview-line|preview line]].","**The most important item comes first.** Many readers stop after one or two items.","**Each item is short:** a headline that tells, two or three sentences, and a link if there is more.","**One main action.** If you want readers to do one thing, such as sign up or vote, make it the easiest thing to find.","**Say why the reader is getting it, and how to stop.** In many countries, the law requires an easy way to unsubscribe from marketing emails, and it builds trust anyway."]}
+      {list:["**The subject line names the most important item,** as well as the newsletter. “Riverside News, May: pool closes May 3 to 9” works better than “Riverside News, Issue 42.” Unit 7 covers {{subject-lines-point-first|subject lines}} and the [[email-preview-line|preview line]].","**The most important item comes first.** Many readers stop after one or two items.","**Each item is short:** a headline that tells, two or three sentences, and a link if there is more.","**One main action.** If you want readers to do one thing, such as sign up or vote, make it the easiest thing to find.","**Say why the reader is getting it, and how to stop.** In many countries, the law requires an easy way to unsubscribe from marketing emails, and it builds trust anyway."]}
     ]},
     {h:"Plan a newsletter", body:[
       {h:"Your turn 2"},
@@ -555,7 +555,7 @@ ICA.addUnit({
       {ex:"# Growing tomatoes on a small balcony\n\nYou can grow tomatoes on a small balcony, even with only half a day of sun. I’ve grown them in pots for two summers. Here is what worked and what I’d change.\n\n# Choose small plants\nI pick varieties sold for pots or patios. My tall plants fell over in the wind.\n\n# Use big pots\nMy first pots were too small and dried out by noon. Pots of about 20 liters worked much better.\n\n# Water every morning\nIn July I watered every day before work. A saucer under each pot kept the water from running away.\n\n# What I’d do differently\nNext year I’ll start earlier, and grow fewer plants with more space.\n\nTry one plant this spring, and see how it goes.", label:"A model (# marks a heading in the lab)"},
       {list:["**The title** uses the words people search for: “tomatoes,” “small balcony.”","**The opening** says who it is for and what they will get, in three sentences.","**The headings** are advice, so a reader can scan them and get the main points.","**The voice** is personal: “I,” “my first pots,” “before work.”","**The ending** gives a next step. Your post will be about something else. Check it against the rubric."]}
     ]},
-    {h:"Post honestly and safely", body:[
+    {h:"Post accurately and safely", body:[
       {list:["**Ask before you post photos of other people,** and take extra care with children. Many families don’t want their children’s faces or names online.","**Leave out private details:** home addresses, phone numbers, school names, travel dates. Strangers can put small details together and learn a lot.","**Say when a post is paid or sponsored,** or when you have a link to the business. Unit 10 calls this a [[material-connection|material connection]].","**Check before you share.** A post can spread far before anyone checks it. The Digital Foundations track teaches how to check a claim.","**Correct mistakes openly.** If a date or a fact was wrong, edit the post and add “Correction:” or “Update:” with what changed. If you delete a post that people have already shared, the wrong version can keep spreading with no fix."]}
     ]},
     {h:"Common mistakes", body:[
@@ -601,7 +601,7 @@ ICA.addUnit({
       ["The date and the author’s name","Show whether it is current and who is speaking","Readers look at the date and the author to decide whether they can trust the advice."],
       ["The opening","Says what the reader will get","The opening makes the point first, and a long story can come later."],
       ["The headings","Let readers scan for the part they need","Each heading says what readers will find under it."]]},
-    {id:"w1u11-l4-x8", after:12, type:"mcq", q:"Bashir’s group posted the wrong start time for a meeting, and many people shared it. What is the most honest fix?", options:[
+    {id:"w1u11-l4-x8", after:12, type:"mcq", q:"Bashir’s group posted the wrong start time for a meeting, and many people shared it. What is the best fix?", options:[
       {t:"Delete the post and say nothing", why:"People have already shared the post, and those copies still show the wrong time."},
       {t:"Write a new post with the right time, and leave the old post as it is for people who saw it", why:"A new post is better than nothing, but the old one still shows the wrong time."},
       {t:"Edit the post to the right time and add “Correction:” with what changed", ok:true, why:"Readers can see the right time, and people who saw the old post know that it has changed."},
@@ -663,7 +663,7 @@ ICA.addUnit({
       "If you wrote “a picture of a house” for image 2, go back to question 2 of the decision tree. An image in a link or a button needs the action or the destination."
     ]},
     {h:"Captions under pictures", body:[
-      "A **[[caption]]** is the visible text under or next to an image. Everyone sees it, not only screen reader users. Alt text and captions do different jobs:",
+      "A **[[caption]]** is the visible text under or next to an image. Everyone sees it. Alt text and captions do different jobs:",
       {table:[["","Alt text","Caption"],["Who gets it","People who can’t see the image","Everyone"],["What it says","What the image shows, for this page","Something extra: who, where, when, why it matters, the photographer"],["Where it appears","Read aloud, or shown when the image doesn’t load","On the page, near the image"]]},
       "Don’t write the same words in both. If the caption already says what the image shows, the alt text can add a little detail, or stay short, so the reader doesn’t hear the same thing twice.",
       {ex:"Alt text: Volunteers plant young trees along the river path.\nCaption: Forty volunteers planted 120 trees in March. Photo: Lina Haddad.", label:"Practice text: alt text and a caption that work together"}
@@ -702,7 +702,7 @@ ICA.addUnit({
       {list:["**The title** names the event and its main fact, free, in 47 characters.","**The summary** gives what, when, where and the price in the first lines.","**The headings say what is under them,** and one is a question visitors ask.","**The lists** let a visitor check in a second whether their item can be fixed.","**The link text,** “volunteer contact form,” says where it goes. The address in parentheses shows that it is a link.","**The alt text** gives what the photo shows about the event: a volunteer fixing something while its owner watches. Your page may be in a different order. Check it against the rubric, not against this model."]}
     ]},
     {h:"What you might notice", body:[
-      {list:["Your starting page may begin with a welcome or a description. Your final page may start with when and where.","Your starting page may have no headings. Your final page may have three to five.","Your starting page may have no alt text for the photo. Does your final page have it?","The word count may go up a little, because of headings and lists, while each paragraph gets shorter. That is fine: the page is easier to scan."]},
+      {list:["Your starting page may begin with a welcome or a description. Your final page may start with when and where.","Your starting page may have no headings. Your final page may have three to five.","Your starting page may have no alt text for the photo. Does your final page have it?","The word count may go up a little, because of headings and lists, while each paragraph gets shorter. The page is still easier to scan."]},
       "Whatever you found, you can now write for people who scan: the point first, plain facts, clear titles and links, and words for what some readers can’t see or hear. Unit 12 turns to personal essays and memoir, where you write for readers who have chosen to read every word."
     ]},
     {h:"Common mistakes", body:[
@@ -1037,7 +1037,7 @@ ICA.addUnit({
       {t:"In the middle, so the email feels balanced", why:"It’s more important that readers see the deadline than that the email feels balanced."},
       {t:"In a separate attachment", why:"Many people don’t open attachments, especially on phones."},
       {t:"First, and in the subject line", ok:true, why:"Readers have to do something about this item, and there’s a deadline."}]},
-    {id:"w1u11-q28", lesson:"w1u11-l4", level:3, q:"Jae’s club newsletter, already emailed to 300 members, gave the wrong date for the annual meeting. What is the most honest fix?", options:[
+    {id:"w1u11-q28", lesson:"w1u11-l4", level:3, q:"Jae’s club newsletter, already emailed to 300 members, gave the wrong date for the annual meeting. What is the best fix?", options:[
       {t:"A short email with “Correction:” and the right date in the subject line", ok:true, why:"Everyone who got the wrong date also gets the right one, and they can see what changed from the subject line."},
       {t:"Fix the date on the website and say nothing", why:"Members who read the email still have the wrong date."},
       {t:"Wait and fix it quietly in next month’s newsletter, after the meeting", why:"The correction would come too late, and some members would miss the meeting."},

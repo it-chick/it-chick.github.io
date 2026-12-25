@@ -809,7 +809,7 @@ ICA.addUnit({
       "how": [
        "Finish one of these: “I’ll prepare to go…”, “Not yet…”, or “I’m staying…”.",
        "Add the most important reason.",
-       "Add a review date, and one small step before it."
+       "Add a review date, and one step before it."
       ],
       "write": "For now… because… I’ll look again on… Before that, I’ll…"
      }
@@ -1036,7 +1036,7 @@ ICA.addUnit({
     {
      "h": "Who’s telling you?",
      "body": [
-      "Every source sees one side of a place. That’s fine, if you know which side.",
+      "Every source sees one side of a place. Ask yourself which side you’re seeing.",
       {
        "table": [
         [
@@ -2498,7 +2498,7 @@ ICA.addUnit({
         "**Open**: you don’t know yet. Add who can tell you, and by when."
        ]
       },
-      "An **[[abroad-open-question|open question]]** isn’t a weakness of your page. It’s your to-do list."
+      "An **[[abroad-open-question|open question]]** belongs on your to-do list."
      ]
     },
     {

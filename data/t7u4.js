@@ -1194,7 +1194,7 @@ ICA.addUnit({
               ex:"The platform keeps 25% of 600, which is 150, so 450 is left. The costs are 60 + 15 + 35 = 110, so 340 is left. 340 ÷ 40 hours = 8.50 an hour. If I counted only the 28 delivery hours, I would get about 12.14, and that would hide the waiting.",
               label:"Model answer"
             },
-            "Two honest people can report 8.50 and 12.14 for the same week. Always ask: before or after costs, and with or without waiting time?"
+            "Two people can report 8.50 and 12.14 for the same week, and both are right. Always ask: before or after costs, and with or without waiting time?"
           ]
         },
         {
@@ -1458,7 +1458,7 @@ ICA.addUnit({
             "Rules inside software are choices, so people can change them. Here are two examples from different directions.",
             "**China.** Food delivery riders and journalists had criticized apps that gave riders less and less time for each order. The government told platforms to ease the pressure. In 2025, Meituan, one of the largest, said it would end its fines for late deliveries by the end of the year, and other platforms announced similar steps. In October 2026, the government published draft rules for this kind of work and for the algorithms behind it. As of December 2026, we found only the draft.",
             "**United States.** Many stores use software that changes shifts at the last minute to match the number of customers. Researchers tested a different approach in stores of the clothing company Gap. In some stores, workers got more stable and predictable schedules. Those stores did better than the others in sales and in productivity, according to the 2018 report. A paper in *Management Science* came to a similar result in 2022. The company cooperated with the study, and it covered only one chain.",
-            "In the second case, a kinder schedule was also good for business. That won’t always happen. But it shows that “what the software suggests” and “what works best” can be different."
+            "In the second case, a better schedule for the workers was also good for business. That won’t always happen. But it shows that “what the software suggests” and “what works best” can be different."
           ]
         },
         {
@@ -1485,7 +1485,7 @@ ICA.addUnit({
               ex:"Length of calls. Purpose: to plan how many people are needed. Need: the average for the whole team would be enough for that. Time and access: planners need it for some weeks, and nobody needs a daily ranking. Errors: a long call may be a careful one with an elderly customer. Voice: workers should see their own numbers and be able to add a comment. My decision is to change it: team averages only, kept for three months.",
               label:"Model answer"
             },
-            "You may have chosen the voice measure. Software can easily misread tone, for example because of an accent, an illness or a bad line. The same five questions work for it. Somebody else may keep a measure that you drop. Compare your reasons, not only your answers."
+            "You may have chosen the voice measure. Software can easily misread tone, for example because of an accent, an illness or a bad line. The same five questions work for it. Somebody else may keep a measure that you drop. Compare your reasons as well as your answers."
           ]
         },
         {
@@ -1524,7 +1524,7 @@ ICA.addUnit({
             {
               table:[
                 ["Where", "What to notice"],
-                ["“How did we do? Rate your driver from 1 to 5”", "Your rating may affect someone’s income. Rate the person, not the traffic"],
+                ["“How did we do? Rate your driver from 1 to 5”", "Your rating may affect someone’s income. Rate only what the person can control"],
                 ["A green or gray dot next to your name in a work chat", "It shows activity on a screen, not work"],
                 ["A shift app that changes your hours", "Who can say no, and how early do you hear about it?"]
               ]
@@ -1768,7 +1768,7 @@ ICA.addUnit({
             {
               table:[
                 ["Position", "Its strongest case", "Its hardest question"],
-                ["**Help people adapt.** Invest in skills and keep hiring easy", "New work has followed earlier technology. People want a job and a role, not only money. Slowing the tools would make everyone poorer", "What about a 58-year-old whose town has no new jobs?"],
+                ["**Help people adapt.** Invest in skills and keep hiring easy", "New work has followed earlier technology. People want a job and a role as well as money. Slowing the tools would make everyone poorer", "What about a 58-year-old whose town has no new jobs?"],
                 ["**Protect incomes.** Give strong benefits or cash", "Nobody can predict which jobs will go. Income lets people choose, learn and refuse bad work. If machines produce more, everyone should share it", "Who pays, and will enough people still do the hard jobs?"],
                 ["**Shape the technology.** Give workers a say, and set rules or taxes", "Technology isn’t weather. Companies choose whether a tool helps people or replaces them, and the rules influence that choice", "Can one country set limits if its competitors don’t?"]
               ]
@@ -1948,11 +1948,11 @@ ICA.addUnit({
           type:"explain",
           q:"Choose one of the three positions that you **don’t** prefer. Explain its strongest case so that a supporter would say, “Yes, that’s my argument.”",
           size:"4–6 sentences",
-          model:"(For someone who prefers training.) People who want to protect incomes start from an honest fact: nobody knows which jobs will change next. A training plan has to guess, and the workers pay if the guess is wrong. A secure income lets people decide for themselves whether to study, move, care for a parent or wait for a better job. It also gives them the strength to refuse unsafe or badly paid work. If machines help a country to produce more, it seems fair that everyone receives part of it. Supporters point to trials in which most people kept working.",
+          model:"(For someone who prefers training.) People who want to protect incomes start from this fact: nobody knows which jobs will change next. A training plan has to guess, and the workers pay if the guess is wrong. A secure income lets people decide for themselves whether to study, move, care for a parent or wait for a better job. It also gives them the strength to refuse unsafe or badly paid work. If machines help a country to produce more, it seems fair that everyone receives part of it. Supporters point to trials in which most people kept working.",
           points:[
             "Names the position and gives at least two of its real reasons",
             "Uses respectful words that a supporter would accept",
-            "Includes a fact or a study, not only a feeling",
+            "Includes a fact or a study",
             "Doesn’t add “but” and argue against it"
           ]
         }
@@ -2836,7 +2836,7 @@ ICA.addUnit({
       id:"t7u4-q39",
       lesson:"t7u4-l7",
       level:2,
-      q:"Which statement is a **value**, not a finding?",
+      q:"Which statement is a **value**?",
       options:[
         {t:"Employment fell by 2 percentage points", why:"You can measure employment, so this is a finding."},
         {t:"Everyone deserves a basic income", ok:true, why:"People have to decide what others “deserve.” You can’t measure it."},

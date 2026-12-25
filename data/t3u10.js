@@ -51,7 +51,7 @@ ICA.addUnit({
         ["Test","What it means in practice"],
         ["Open license","A license (or public domain status) lets anyone use, change and share the data for any purpose"],
         ["Access","You can get the **whole** dataset, ideally as a free download from the internet"],
-        ["Machine readable","A computer can pick out each value: a CSV file, not a photo of a table"],
+        ["Machine readable","A computer can pick out each value: a CSV file, for example"],
         ["Open format","At least one free program can open it, with no fee for the format"]
       ]},
       "An **[[open-license|open license]]** is a standard text that gives permission in advance. You will meet the common ones in Lesson 5. For now, one is enough: **CC BY 4.0** means “use it for anything, as long as you give credit”.",
@@ -154,7 +154,7 @@ ICA.addUnit({
     ]},
     {h:"Official figures and modeled estimates", body:[
       "A **national statistics office** is the government body that makes a country’s official statistics. Examples are Statistics Canada, IBGE in Brazil and Statistics South Africa. The Codex entry {{open-data-sources|Finding open data}} lists more (in its Builder level), and the UN Statistics Division keeps links to the office of almost every country.",
-      "International organizations mostly **collect** figures from countries and make them comparable. When a country’s own data are missing or don’t fit, some publish a **[[modeled-estimate|modeled estimate]]**: a figure worked out with a statistical model that combines several sources. The WHO says that many figures in its Global Health Observatory are its own estimates, which may differ from a country’s official numbers. That isn’t an error. It is a different method, and Lesson 3 shows how to choose between them.",
+      "International organizations mostly **collect** figures from countries and make them comparable. When a country’s own data are missing or don’t fit, some publish a **[[modeled-estimate|modeled estimate]]**: a figure worked out with a statistical model that combines several sources. The WHO says that many figures in its Global Health Observatory are its own estimates, which may differ from a country’s official numbers. That is a different method, and Lesson 3 shows how to choose between them.",
       {h:"Your turn 1"},
       "In your notes app, write who would most likely have counted each of these. Use the five kinds of producer in the table. The answers are at the start of the next part.",
       {ol:[
@@ -176,7 +176,7 @@ ICA.addUnit({
       "Portals are redesigned and renamed often. If an old link stops working, search for the organization’s name plus “data”, find the same table, and note the new link and the date."
     ]},
     {h:"Searching like a detective", body:[
-      "General web search is poor at finding datasets, because the numbers are inside files, not on web pages. Combine these moves:",
+      "General web search is poor at finding datasets, because the numbers are inside files. Combine these moves:",
       {ol:[
         "**Be clear about what you need:** the measure, the place, the period, and the level of detail (country, region, person).",
         "**Ask who would have had to count it**, and go to that producer’s site or portal first.",
@@ -264,7 +264,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Judging a dataset: six questions ===================== */
   {id:"t3u10-l2", title:"Judging a dataset: six questions", minutes:90,
-   hook:{q:"Two respected sources give different under-five mortality figures for the same country and the same year. What is the most likely explanation?", options:["One of them must be fake","They used different methods: for example, one survey versus a statistical model that combines many sources","Someone made a typing error","Rounding: one source uses whole numbers"], answer:1, reveal:"**Different methods**, most of the time. A national household survey, a birth and death register and a model that combines many sources can all give honest, different numbers for the same thing. Neither is automatically “right”. This lesson gives you six questions that show how a number was made, so you can choose a figure and explain your choice."},
+   hook:{q:"Two respected sources give different under-five mortality figures for the same country and the same year. What is the most likely explanation?", options:["One of them must be fake","They used different methods: for example, one survey versus a statistical model that combines many sources","Someone made a typing error","Rounding: one source uses whole numbers"], answer:1, reveal:"**Different methods**, most of the time. A national household survey, a birth and death register and a model that combines many sources can all give correct but different numbers for the same thing. Neither is automatically “right”. This lesson gives you six questions that show how a number was made, so you can choose a figure and explain your choice."},
    goals:[
      "Ask six questions of any dataset: who made it and why, how, what its words mean, what it covers, how it has changed, and on what terms",
      "Say what a census, a sample survey, administrative records and a modeled estimate each capture and miss",
@@ -288,7 +288,7 @@ ICA.addUnit({
       ]},
       "A **codebook** is a data dictionary for a large survey: it explains every column and every code. You rarely need perfect answers to all six questions. You need **enough** answers to know whether the dataset fits your question, and to describe its limits clearly.",
       {ex:"Suppose Kenji, writing about sugary drinks, finds two datasets.\n\nA: a national nutrition survey by the health ministry’s statistics unit, with a methods report, a codebook and a sample of 6,000 people.\nB: a summary table from a drinks industry group, with no methods note.\n\nB isn’t automatically wrong, and A isn’t automatically right. But A answers the six questions and B answers almost none. So A is the one he can check, explain and cite. If he mentions B, he says who published it and that its methods aren’t stated.", label:"Example: who made it, and why?"},
-      "Purpose matters because it shapes choices. An organization that gains from a result has reasons to define, sample or present things in a certain way. That is a reason to look harder at the methods, not to throw the data away unread.",
+      "Purpose matters because it shapes choices. An organization that gains from a result has reasons to define, sample or present things in a certain way. That is a reason to look harder at the methods. The data may still be useful.",
       {h:"Your turn 1"},
       "Read this practice description. In your notes app, answer the six questions in a few words each. Write “not stated” where the description gives no answer: that is a finding too. A model answer is at the start of the next part.",
       {ex:"City cycling counts, 2025\nPublished by: Riverton City transport team, to plan bike lanes\nMethod: automatic counters at 12 places on main roads\nUnits: bikes passing per day\nLicense: CC BY 4.0", label:"Your turn 1: a dataset description", mono:true}
@@ -318,7 +318,7 @@ ICA.addUnit({
       "A 20% rise in **recorded** thefts. Part or all of it may be people reporting more often, because reporting became easier. A crime survey, which asks people directly, could help check."
     ]},
     {h:"Definitions decide the number", body:[
-      "Two honest datasets can disagree only because they define the same word differently. Always find the definition.",
+      "Two reliable datasets can disagree only because they define the same word differently. Always find the definition.",
       {list:[
         "**Unemployment.** Under the international definition of the ILO (the International Labour Organization), unemployed people are without work, available to start, and actively looking. Someone who has given up looking isn’t counted as unemployed. They are outside the labor force.",
         "**A city.** A city’s population can mean the area inside its legal border (the **municipality**), the built-up area, or the wider **metropolitan area** that people commute from.",
@@ -376,7 +376,7 @@ ICA.addUnit({
       {t:"Average the two figures.", why:"If you average two figures with different definitions, you get a number that doesn’t describe anything real."},
       {t:"Whichever has more decimal places, since it’s more precise.", why:"Decimal places tell you how a number is displayed. They don’t tell you whether it measures what you need."}
     ]},
-    {id:"t3u10-l2-x7", after:5, type:"explain", q:"Two respected sources give different unemployment rates for the same country and year. Explain how both could be honest, and what you would check before using either.", model:"Honest sources can disagree because they define, collect or date things differently. Under the ILO definition, unemployed people are without work, available and actively looking; someone who has given up looking isn’t counted. A source using another definition gives a different number. One figure might come from a sample survey, with sampling error, and another from administrative records, which miss people who don’t use that service. One might be early and later revised. So I’d compare their definitions, methods and dates before deciding which fits my question.", points:["Says the definition of unemployment can differ between sources", "Says collection methods differ (survey or records) and each misses something", "Mentions timing: early figures and revisions", "Says to check definitions, methods and dates before choosing"]}
+    {id:"t3u10-l2-x7", after:5, type:"explain", q:"Two respected sources give different unemployment rates for the same country and year. Explain how both could be right, and what you would check before using either.", model:"Reliable sources can disagree because they define, collect or date things differently. Under the ILO definition, unemployed people are without work, available and actively looking; someone who has given up looking isn’t counted. A source using another definition gives a different number. One figure might come from a sample survey, with sampling error, and another from administrative records, which miss people who don’t use that service. One might be early and later revised. So I’d compare their definitions, methods and dates before deciding which fits my question.", points:["Says the definition of unemployment can differ between sources", "Says collection methods differ (survey or records) and each misses something", "Mentions timing: early figures and revisions", "Says to check definitions, methods and dates before choosing"]}
    ],
    apply:{intro:"Use a real official dataset on a topic you care about, such as the one from Lesson 1’s Apply task. Long methods pages are easier to read on a computer.", tasks:[
      {t:"Write a dataset report card", how:["Open the dataset’s page and any linked “Methodology”, “Metadata” or “About this data” pages.","Answer the six questions from this lesson in one or two lines each.","Where you can’t find an answer, write “not stated”."], write:"1 Who and why… 2 How collected… 3 Definitions… 4 Coverage and gaps… 5 Updates and version… 6 License and citation…"},
@@ -426,11 +426,11 @@ ICA.addUnit({
       "The first mean includes −99. After the change, a plain `mean()` gives `NA`, because one value is unknown. `na.rm = TRUE` leaves it out and gives 862.5. `sum(is.na(income))` counts the missing values: 1. Report that number whenever you leave values out."
     ]},
     {h:"Revisions, versions and breaks", body:[
-      "Official figures change after they are published. That is normal, and good producers say so.",
+      "Official figures change after they are published. Good producers say so.",
       {list:[
         "**Early figures.** Many figures are first published as provisional, which means early and not final. They are **revised** (corrected) when more information arrives. Figures about the whole economy, such as GDP, are revised often.",
         "**Versions.** A dataset may have version numbers, or only a “last updated” date. Next month, the same link may give different numbers. So note the **version** or the **date you downloaded** the data.",
-        "**Breaks in a series.** When a producer changes its method or definition, the numbers can jump. This jump comes from the method, not from the world. It is called a **[[break-in-series|break in the series]]**, and producers flag it in the notes."
+        "**Breaks in a series.** When a producer changes its method or definition, the numbers can jump. This jump comes only from the method. It is called a **[[break-in-series|break in the series]]**, and producers flag it in the notes."
       ]},
       {ex:"Practice yearly rate, %:  2018 5.1  2019 5.3  2020 5.2\n                         2021 6.4  2022 6.5\nNote: new survey method from 2021.\n\n2020 to 2021: +1.2 points, but this crosses the break.\n2021 to 2022: +0.1 points, same method: a fair comparison.", label:"Example: a jump that isn’t real", mono:true},
       "Don’t draw one trend line straight across a break, and don’t report the jump as a real change. Compare only years measured the same way, or use a series the producer has recalculated with the new method for every year.",
@@ -527,7 +527,7 @@ ICA.addUnit({
       "Suppose Kofi makes a chart for a newsletter that people pay for. He uses three datasets: (a) rainfall under CC0, (b) bus stops under CC BY 4.0, (c) footpaths under the ODbL. In your notes app, write what he must do for each one. He only publishes the chart, not changed data. The answer is at the start of the next part."
     ]},
     {h:"Writing the credit line", body:[
-      "**Answer to Your turn 1.** (a) Nothing is required, though a credit is kind. (b) Credit the source, link CC BY 4.0, and say if he changed the data. (c) Credit the source and say the data are under the ODbL. A chart is not changed data, so it doesn’t have to be under the ODbL itself (the next part explains why). A paid newsletter is fine under all three.",
+      "**Answer to Your turn 1.** (a) Nothing is required, though it is good practice to give credit. (b) Credit the source, link CC BY 4.0, and say if he changed the data. (c) Credit the source and say the data are under the ODbL. A chart is not changed data, so it doesn’t have to be under the ODbL itself (the next part explains why). A paid newsletter is fine under all three.",
       "A credit line (also called an attribution) under a chart or in a report usually has four parts. Digital Foundations Unit 5 called them TASL (see {{attribution-tasl}}):",
       {table:[
         ["Part","Example"],
@@ -687,10 +687,10 @@ ICA.addUnit({
       "**Answer to Your turn 3:**",
       {ex:"Statistics Riverland. (n.d.). Monthly unemployment rate by region (Table LAB-0042) [Data set]. Retrieved May 4, 2026, from https://stats.riverland.example/LAB-0042", label:"Answer to Your turn 3", mono:true},
       {list:[
-        "**“Citing the search tool is enough.”** Cite the dataset’s publisher and identifier, not the tool that found it.",
+        "**“Citing the search tool is enough.”** Cite the dataset’s publisher and identifier.",
         "**“The concept DOI is always best.”** It opens the latest version, which may not be the one you analyzed.",
         "**“Today’s date is the publication year.”** Use the real publication date or “n.d.”, and give the retrieval date separately.",
-        "**“CC0 data don’t need citing.”** The license may not require credit, but honest work still says where its data came from."
+        "**“CC0 data don’t need citing.”** The license may not require credit, but good work still says where its data came from."
       ]}
     ]}
    ],
@@ -1083,7 +1083,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use a dataset from this unit, or an app or service that uses data about you.", tasks:[
-     {t:"Run an ethics check", how:["Pick one dataset, or a service that uses data about you, such as a transport app or a school or workplace system.","Answer the seven questions from the part “Questions to ask of any data project”. One short line for each question is enough.","Choose the one Data Feminism principle that would most improve it, and write one concrete change: something a person could actually do, not a general wish.","**Example** for an imaginary city bus app (yours can be this short):\n**Who decided:** the city and the app company. **Who is missing:** riders without smartphones, many of them older. **What is measured instead:** taps in the app, in place of real trips. **Who benefits:** app users and the city; the risk is riders’ location history. **Can people correct it:** no clear way. **Whose work:** drivers who report delays, not credited. **Principle and change:** Examine power. Twice a year, also count riders at stops with a short paper survey."], write:"Dataset… Who decided… Who is missing… What is measured instead… Who benefits… Can people correct it… Whose work… The principle and my change…"},
+     {t:"Run an ethics check", how:["Pick one dataset, or a service that uses data about you, such as a transport app or a school or workplace system.","Answer the seven questions from the part “Questions to ask of any data project”. One short line for each question is enough.","Choose the one Data Feminism principle that would most improve it, and write one concrete change: something a person could actually do.","**Example** for an imaginary city bus app (yours can be this short):\n**Who decided:** the city and the app company. **Who is missing:** riders without smartphones, many of them older. **What is measured instead:** taps in the app, in place of real trips. **Who benefits:** app users and the city; the risk is riders’ location history. **Can people correct it:** no clear way. **Whose work:** drivers who report delays, not credited. **Principle and change:** Examine power. Twice a year, also count riders at stops with a short paper survey."], write:"Dataset… Who decided… Who is missing… What is measured instead… Who benefits… Can people correct it… Whose work… The principle and my change…"},
      {t:"Optional reading: the start of Data Feminism", how:["Open the free online edition of *Data Feminism* (search for “Data Feminism MIT Press open access”).","Read the Introduction, or the opening pages of Chapter 1, “The Power Chapter”.","Write down one example from the book that changed how you think about data, and why."], write:"Example… Why it matters…"}
    ], proof:"An ethics check on one dataset or service, with one concrete improvement."},
    read:[
@@ -1149,8 +1149,8 @@ ICA.addUnit({
     {h:"The end of the Data Literacy track", body:[
       "**Answer to Your turn 3** (yours can differ): (1) Ask the community, through its own leaders, who may hear which recordings; some may be shared openly and others only within the community (Authority to control). (2) Publish a public description and a clear way to ask for access, so the collection is findable even where files are restricted (FAIR). Other good answers: return copies to the community, credit the elders by name if they wish, and agree how any benefits are shared.",
       {lead:"You have reached the end of Data Literacy. That is a real achievement."},
-      "In the ten units before this one, you learned to read numbers critically, keep and clean tidy data, make honest charts, describe distributions, and reason about chance, samples and uncertainty. You learned to work in [[r-language|R]] and [[sql|SQL]]. In this unit you learned to find, judge, license, cite, share and question data. You can take those skills anywhere: to the news, to a club’s accounts, to a workplace dashboard, to a research project.",
-      "A suggestion for keeping your skills alive: pick one question you care about. Find an open dataset that helps answer it. Judge it with the six questions and make one honest chart. Share it with a proper citation. Then ask who that dataset leaves out. Thank you for learning with us."
+      "In the ten units before this one, you learned to read numbers critically, keep and clean tidy data, make clear charts, describe distributions, and reason about chance, samples and uncertainty. You learned to work in [[r-language|R]] and [[sql|SQL]]. In this unit you learned to find, judge, license, cite, share and question data. You can take those skills anywhere: to the news, to a club’s accounts, to a workplace dashboard, to a research project.",
+      "A suggestion for keeping your skills alive: pick one question you care about. Find an open dataset that helps answer it. Judge it with the six questions and make one chart that doesn’t mislead. Share it with a proper citation. Then ask who that dataset leaves out. Thank you for learning with us."
     ]}
    ],
    try:[
@@ -1232,7 +1232,7 @@ ICA.addUnit({
      {t:"Claiming official endorsement", ok:true, why:"The OGL v3.0 says that you mustn’t suggest that the provider endorses your use. You have to give credit, but you can’t claim an endorsement."},
      {t:"Using the data on a site with ads", why:"The OGL v3.0 allows commercial use, so the blogger may show ads."}]},
    {id:"t3u10-cp08", lesson:"t3u10-l3", level:3, q:"Ines, a paid consultant, writes a report for a client. She uses rainfall data (CC0), a council’s road counts (UK OGL v3.0) and a survey table (CC BY-NC 4.0). Which source needs the owner’s permission?", options:[
-     {t:"The rainfall data, because CC0 gives no permission to reuse", why:"CC0 gives up the rights, so anyone may use the data for any purpose, even a commercial one. Credit is kind but not required."},
+     {t:"The rainfall data, because CC0 gives no permission to reuse", why:"CC0 gives up the rights, so anyone may use the data for any purpose, even a commercial one. Credit is not required, but it is good practice."},
      {t:"The road counts, because OGL v3.0 is only for public bodies", why:"The OGL v3.0 lets anyone copy, adapt and use the information, also commercially, if they include the provider’s attribution statement."},
      {t:"The survey table, because a paid report is commercial use", ok:true, why:"A client pays Ines for this report, so it’s commercial work, and the NC term forbids that. She needs the owner’s permission or another source."},
      {t:"None: a report isn’t a product, so NC doesn’t apply", why:"NC looks at the purpose, whatever the format is. If someone pays for a report, it counts as commercial use."}]},
@@ -1549,7 +1549,7 @@ ICA.addUnit({
    {id:"machine-readable", term:"Machine readable", def:"Data that a program can read value by value, such as a CSV file. A scanned page or a photo of a table isn’t machine readable.", codex:"open-data-sources"},
    {id:"modeled-estimate", term:"Modeled estimate", def:"A figure worked out with a statistical model that combines several sources, often to fill gaps where direct counts are missing.", codex:"judging-datasets"},
    {id:"microdata", term:"Microdata", def:"Data with one row per person or household, such as each survey respondent’s answers. Often shared only under a user agreement.", codex:"judging-datasets"},
-   {id:"break-in-series", term:"Break in the series", def:"A jump in a series of figures caused by a change in method or definition, not by a real change in the world.", codex:"judging-datasets"},
+   {id:"break-in-series", term:"Break in the series", def:"A jump in a series of figures caused only by a change in method or definition.", codex:"judging-datasets"},
    {id:"version-doi", term:"Version DOI", def:"A DOI for one particular version of a dataset. Cite it when you analyzed that version.", codex:"citing-data"},
    {id:"direct-identifier", term:"Direct identifier", def:"A detail that points to one person by itself, such as a name, email address, phone number or ID number.", codex:"sharing-your-data"},
    {id:"indirect-identifier", term:"Indirect identifier", def:"A detail that doesn’t identify anyone alone but can in combination with others, such as exact age, a small area or a rare job.", codex:"sharing-your-data"},

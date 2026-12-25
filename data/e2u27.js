@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 7,
  "title": "Personality, Other People and Mental Health",
  "icon": "🫂",
- "blurb": "How children’s minds grow, what a personality test can tell you, why people help, love and get angry, and a calm, respectful look at mental health and the kinds of help that work.",
+ "blurb": "How children’s minds grow, what a personality test can tell you, why people help, love and get angry, and a respectful look at mental health and the kinds of help that work.",
  "goals": [
   "Explain how children’s understanding of things and of other minds grows, and why the way you ask changes the answer",
   "Say which kinds of memory and thinking change across adult life, and how researchers find out",
@@ -113,7 +113,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 372\"><rect class=\"d-panel\" x=\"6\" y=\"6\" width=\"328\" height=\"112\" rx=\"10\"/><text x=\"18\" y=\"28\">1. Nadia puts her keys in the bowl.</text><path class=\"d-lup\" d=\"M50 66 L130 66 Q124 100 90 100 Q56 100 50 66 Z\" stroke-width=\"2\"/><text class=\"s\" x=\"90\" y=\"86\" text-anchor=\"middle\">keys</text><rect class=\"d-soft\" x=\"200\" y=\"62\" width=\"96\" height=\"40\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"248\" y=\"86\" text-anchor=\"middle\">empty drawer</text><rect class=\"d-panel\" x=\"6\" y=\"128\" width=\"328\" height=\"112\" rx=\"10\"/><text x=\"18\" y=\"150\">2. She’s away. Omar moves them.</text><path class=\"d-soft\" d=\"M50 188 L130 188 Q124 222 90 222 Q56 222 50 188 Z\" stroke-width=\"2\"/><text class=\"s\" x=\"90\" y=\"208\" text-anchor=\"middle\">empty</text><path class=\"d-ink\" d=\"M138 200 L186 200\" stroke-width=\"2\" marker-end=\"url(#e2u27-l1-a)\"/><rect class=\"d-gold\" x=\"200\" y=\"184\" width=\"96\" height=\"40\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"248\" y=\"208\" text-anchor=\"middle\">keys</text><rect class=\"d-panel\" x=\"6\" y=\"250\" width=\"328\" height=\"114\" rx=\"10\"/><text x=\"18\" y=\"272\">3. She’s back. Where does she look first?</text><text class=\"s\" x=\"18\" y=\"300\">Many 3-year-olds: “In the drawer.”</text><text class=\"s\" x=\"18\" y=\"317\">(where the keys are)</text><text class=\"s\" x=\"18\" y=\"339\">Most 5-year-olds: “In the bowl.”</text><text class=\"s\" x=\"18\" y=\"356\">(where Nadia thinks they are)</text><defs><marker id=\"e2u27-l1-a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 Z\"/></marker></defs></svg>",
        "alt": "A false-belief story in three pictures. One: Nadia puts her keys in a bowl, and the drawer is empty. Two: while she’s away, Omar moves the keys from the bowl to the drawer. Three: Nadia comes back, and we ask where she will look first. Many three-year-olds say in the drawer, where the keys are. Most five-year-olds say in the bowl, where Nadia thinks they are.",
-       "cap": "The false-belief task. The child has to answer from Nadia’s mind, not from their own."
+       "cap": "The false-belief task. The child has to answer from Nadia’s mind and forget what they know themselves."
       },
       "In 2001, Henry Wellman and his colleagues put 178 studies together. The change between about three and five was clear, and it wasn’t only a matter of confusing questions. Making the task easier helped children of all ages a little. The change with age was still there.",
       "Can babies do some of this without words? In 2005, a study of 15-month-olds suggested that they looked longer when a person searched in a place that didn’t fit the person’s belief. It caused great excitement. Since then, attempts to repeat such results with babies and toddlers have given a mixed picture. In 2018, for example, a team in Germany and Austria tried twice with two-year-olds, and failed both times. So the fair answer today is: we don’t know yet.",
@@ -127,7 +127,7 @@ ICA.addUnit({
      "body": [
       "Around the same time as Piaget, Lev Vygotsky (1896–1934) was working in the Soviet Union. For him, thinking starts *between* people and slowly moves inside. A child does a puzzle with an aunt, who says, “Look for the corners first.” Next month the child says to nobody, “Corners first.”",
       "This talking to oneself is called **private speech**, and you can hear it in any room with a busy four-year-old. Piaget took it as a sign that small children don’t yet talk *for* a listener. Vygotsky saw a tool. The child borrows the aunt’s words to guide her own hands. With time the words become a whisper, and then silent thought. Many adults still say them aloud when it gets difficult: “Keys, phone, wallet.”",
-      "Vygotsky was interested in what a child can almost do: not alone yet, but with a little help. Later researchers called such help [[psych-scaffolding|scaffolding]]. You hold up the building while it’s going up, and you take the poles away again. (You met this in daily life in the lesson *School age and the teenage years*, with a fried egg.)",
+      "Vygotsky was interested in what a child can almost do: with some help, though not alone yet. Later researchers called such help [[psych-scaffolding|scaffolding]]. You hold up the building while it’s going up, and you take the poles away again. (You met this in daily life in the lesson *School age and the teenage years*, with a fried egg.)",
       "So surroundings should matter. Do they?",
       {
        "list": [
@@ -392,10 +392,10 @@ ICA.addUnit({
      "type": "explain",
      "q": "Your friend’s son is three. He told his grandmother about her surprise party, and he couldn’t understand why everyone groaned. Your friend asks: “Does he do it to annoy us?” Answer in your own words.",
      "size": "3–5 sentences",
-     "model": "Probably not. At three, many children don’t yet keep track of what another person knows and doesn’t know. He knows about the party, so it may feel to him as if she knows too. Most children get better at this between about three and five. Until then, tell him about surprises when it’s time for them, and enjoy his honest face.",
+     "model": "Probably not. At three, many children don’t yet keep track of what another person knows and doesn’t know. He knows about the party, so it may feel to him as if she knows too. Most children get better at this between about three and five. Until then, tell him about surprises when it’s time for them, and enjoy the look on his face.",
      "points": [
       "Says that he may not see the difference between his knowledge and hers",
-      "Gives a rough age range, not an exact date",
+      "Gives a rough age range",
       "Doesn’t call him naughty or slow",
       "Offers something kind and practical"
      ]
@@ -555,8 +555,8 @@ ICA.addUnit({
       },
       "Look at the first row more closely. A review of 90 studies found that age changes memory for *connections* more than memory for single things. You remember the joke, and you remember Ines. That it was Ines who told the joke is the part that slips away.",
       "It also matters how you’re asked. “What was on the list?” means that you have to search. “Was *bread* on the list?” only asks you to recognize. In a 2019 review of 36 articles, the gap between younger and older adults was larger for searching than for recognizing. That’s why a photo, a first letter or a walk back into the kitchen helps so often. You no longer have to search. You only have to recognize it.",
-      "And plans? At home, people can use habits, calendars and a note on the door. That may be one reason why older adults do so well there. It isn’t cheating. It’s skill.",
-      "How strong the change is differs greatly from person to person. Health, sleep, hearing, schooling, stress and plain luck all play a part. And a disease such as dementia is something else, not simply “more aging”: see {{life-aging-well|Growing older well}} for what it is, and when to ask for a check-up."
+      "And plans? At home, people can use habits, calendars and a note on the door. That may be one reason why older adults do so well there. Using such tools well is a skill.",
+      "How strong the change is differs greatly from person to person. Health, sleep, hearing, schooling, stress and plain luck all play a part. And a disease such as dementia is something else: see {{life-aging-well|Growing older well}} for what it is, and when to ask for a check-up."
      ]
     },
     {
@@ -853,11 +853,11 @@ ICA.addUnit({
      "id": "e2u27-l2-x7",
      "after": 2,
      "type": "explain",
-     "q": "Your neighbor is 68 and says: “I needed a list for three things at the shop. I’m losing my mind!” Answer in your own words, kindly and correctly.",
+     "q": "Your neighbor is 68 and says: “I needed a list for three things at the shop. I’m losing my mind!” Answer in your own words. Be friendly and correct.",
      "size": "3–5 sentences",
      "model": "A list isn’t a sign that your mind is going. Remembering small plans gets harder for many people, and people who use notes often do very well. Your words, your knowledge and your skills usually hold for a long time. If something starts to disturb your daily life, for example getting lost on a way you know well, ask your doctor. Otherwise, write down the milk and enjoy the walk.",
      "points": [
-      "Says that notes are useful, not a weakness",
+      "Says that notes are useful",
       "Names something that usually holds or grows",
       "Doesn’t give a diagnosis or a promise",
       "Says when it’s wise to ask a doctor"
@@ -1012,7 +1012,7 @@ ICA.addUnit({
        "alt": "A bell-shaped curve over a scale from quieter to more outgoing, with most people in the middle. A dashed line cuts the scale into two boxes, introvert and extravert. Person A is just left of the line, person B just right of it, and person C far to the right. A and B are almost the same, but the boxes separate them and put B together with C.",
        "cap": "What happens when you cut a scale into two types."
       },
-      "Cut the scale in the middle, and two nearly equal people get different letters. B gets the same letter as C, who’s far away. A small change on another day can move you across the line. How often does it happen? In 1991, a committee of the US National Research Council looked at the numbers. In 11 groups that took the test twice, between 24 and 61 percent of people got the same type again. The middle value was 40 percent. In another study, with five weeks between the two tests, it was 47 percent. The scores on each *scale* are steadier. It’s the type that changes suddenly.",
+      "Cut the scale in the middle, and two nearly equal people get different letters. B gets the same letter as C, who’s far away. A slightly different result on another day can move you across the line. How often does it happen? In 1991, a committee of the US National Research Council looked at the numbers. In 11 groups that took the test twice, between 24 and 61 percent of people got the same type again. The middle value was 40 percent. In another study, with five weeks between the two tests, it was 47 percent. The scores on each *scale* are steadier. It’s the type that changes suddenly.",
       "Does that make it useless? As a friendly way to start talking about differences, it can be pleasant. As a basis for hiring, or for choosing a partner, it isn’t good enough.",
       {
        "key": "A type says which side of a line you’re on. A scale says how far."
@@ -1032,7 +1032,7 @@ ICA.addUnit({
      "h": "Where does it come from, and can it change?",
      "body": [
       "Studies of families, twins and adoptees suggest that genetic differences are linked to [[psych-heritability|about 40 percent]] of the differences between people in such traits. That’s a statement about a *group*, not about how much of **you** is inherited. (The lesson *Genes and surroundings: what twins can and can’t tell us* in Unit 5 explains why.) No single “gene for shyness” does the job. Very many genes each play a tiny part.",
-      "And change? Large reviews of long studies show two things at once. If you’re more outgoing than your classmates at 30, you’ll probably still be so at 50. At the same time, whole groups move. On average, people become calmer through adult life. Many also become a bit more reliable and a bit kinder, most of all in young adulthood. Can you change on purpose? In 2021, a team from Switzerland and the United States tested a three-month phone program with about 1,500 adults. Those who wanted more of a trait reported a small to medium change, and friends and relatives noticed some of it. It was still there three months later. Nobody knows yet what remains after years."
+      "And change? Large reviews of long studies show two things at once. If you’re more outgoing than your classmates at 30, you’ll probably still be so at 50. At the same time, whole groups move. On average, people become calmer through adult life. Many also become a bit more reliable and a bit friendlier, most of all in young adulthood. Can you change if you want to? In 2021, a team from Switzerland and the United States tested a three-month phone program with about 1,500 adults. Those who wanted more of a trait reported a small to medium change, and friends and relatives noticed some of it. It was still there three months later. Nobody knows yet what remains after years."
      ]
     },
     {
@@ -1431,7 +1431,7 @@ ICA.addUnit({
       "In 1967, Harold Kelley described how a careful person might decide. His idea fits into three questions. Say that Marta is annoyed during the online meeting.",
       {
        "fig": "<svg viewBox=\"0 0 340 344\"><rect class=\"d-panel\" x=\"6\" y=\"6\" width=\"328\" height=\"34\" rx=\"8\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Marta is annoyed in the meeting.</text><rect class=\"d-lup\" x=\"6\" y=\"54\" width=\"328\" height=\"62\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"76\">1. Are others annoyed there, too?</text><text class=\"s\" x=\"18\" y=\"98\">Yes: look at the meeting. No: look at Marta.</text><rect class=\"d-gold\" x=\"6\" y=\"130\" width=\"328\" height=\"62\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"152\">2. Is she like this in other places?</text><text class=\"s\" x=\"18\" y=\"174\">Yes: look at Marta. No: something about here.</text><rect class=\"d-sage\" x=\"6\" y=\"206\" width=\"328\" height=\"62\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"228\">3. Is it like this every time?</text><text class=\"s\" x=\"18\" y=\"250\">Yes: a steady cause. No: look at today.</text><rect class=\"d-panel\" x=\"6\" y=\"282\" width=\"328\" height=\"54\" rx=\"8\"/><text class=\"s\" x=\"18\" y=\"304\">Don’t know the answers yet?</text><text class=\"s\" x=\"18\" y=\"322\">Then you have a guess, not an explanation.</text></svg>",
-       "alt": "Three questions in boxes, about Marta, who is annoyed in a meeting. One: are others annoyed there, too? If yes, look at the meeting, if no, look at Marta. Two: is she like this in other places? If yes, look at Marta, if no, something about here. Three: is it like this every time? If yes, a steady cause, if no, look at today. Last box: if you don’t know the answers, you have a guess, not an explanation.",
+       "alt": "Three questions in boxes, about Marta, who is annoyed in a meeting. One: are others annoyed there, too? If yes, look at the meeting, if no, look at Marta. Two: is she like this in other places? If yes, look at Marta, if no, something about here. Three: is it like this every time? If yes, a lasting cause, if no, look at today. Last box: if you don’t know the answers, you only have a guess.",
        "cap": "Kelley’s idea as three questions for daily life."
       },
       {
@@ -1904,7 +1904,7 @@ ICA.addUnit({
        "label": "Example: a little arithmetic"
       },
       "Darley and Latané did this kind of sum in their own article. They added one warning: in the first minute, help came sooner from a person alone than from a group. In real life, people also see each other, so the sum is only a sketch. But the camera study points the same way. Richard Philpot and his colleagues published it in 2020. In 91 percent of the 219 conflicts, at least one bystander did something, and often several did: a calming hand, a step between two people, a word. The *more* people were there, the *more* likely it was that somebody helped.",
-      "And the older finding? In 2011, Peter Fischer and his team put together studies with more than 7,000 people. The bystander effect was there. It was clearly **weaker when the situation was dangerous**. Real danger is easier to recognize, and then others can be a support, not only a crowd.",
+      "And the older finding? In 2011, Peter Fischer and his team put together studies with more than 7,000 people. The bystander effect was there. It was clearly **weaker when the situation was dangerous**. Real danger is easier to recognize, and then others can be a support.",
       {
        "key": "More people can make each one slower. They don’t make a crowd heartless."
       }
@@ -2227,7 +2227,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Prepare yourself in calm times. Please don’t stage an emergency or test people.",
+    "intro": "Prepare yourself before you need it. Please don’t stage an emergency or test people.",
     "tasks": [
      {
       "t": "Your emergency card",
@@ -2387,7 +2387,7 @@ ICA.addUnit({
       "**Three parts.** Robert Sternberg drew love as a triangle in 1986.",
       {
        "fig": "<svg viewBox=\"0 0 340 300\"><path class=\"d-rose\" d=\"M170 58 L286 226 L54 226 Z\" stroke-width=\"2\"/><text x=\"170\" y=\"24\" text-anchor=\"middle\">Intimacy</text><text class=\"s\" x=\"170\" y=\"44\" text-anchor=\"middle\">feeling close, sharing</text><text x=\"58\" y=\"248\" text-anchor=\"middle\">Passion</text><text class=\"s\" x=\"58\" y=\"266\" text-anchor=\"middle\">longing, desire</text><text x=\"272\" y=\"248\" text-anchor=\"middle\">Commitment</text><text class=\"s\" x=\"272\" y=\"266\" text-anchor=\"middle\">“I’m staying”</text><text class=\"s\" x=\"170\" y=\"150\" text-anchor=\"middle\">all three:</text><text class=\"s\" x=\"170\" y=\"167\" text-anchor=\"middle\">Sternberg’s</text><text class=\"s\" x=\"170\" y=\"184\" text-anchor=\"middle\">“consummate”</text><text class=\"s\" x=\"170\" y=\"201\" text-anchor=\"middle\">(complete) love</text><text class=\"s\" x=\"170\" y=\"292\" text-anchor=\"middle\">A model: a way of looking, not a test.</text></svg>",
-       "alt": "A triangle. At the top, intimacy: feeling close, sharing. At the lower left, passion: longing, desire. At the lower right, commitment: I’m staying. In the middle: all three together, which Sternberg called consummate, or complete, love. A note says that it’s a model, a way of looking, not a test.",
+       "alt": "A triangle. At the top, intimacy: feeling close, sharing. At the lower left, passion: longing, desire. At the lower right, commitment: I’m staying. In the middle: all three together, which Sternberg called consummate, or complete, love. A note says that it’s a model, a way of looking at love.",
        "cap": "Sternberg’s three parts of love. Each one can be there without the others."
       },
       "Old friends may have intimacy and commitment without passion. A summer romance may have passion and closeness, and no plan. In 2021, Piotr Sorokowski and a large team asked more than 7,000 people in 25 countries about these three parts. The parts could be told apart in all of the countries. How *much* of each people reported differed.",
@@ -2420,7 +2420,7 @@ ICA.addUnit({
        "ol": [
         "Which two of the four things in the table are already working for Wen?",
         "What does the liking gap suggest?",
-        "Write one small step of self-disclosure for Wen, not too big.",
+        "Write one step of self-disclosure for Wen that isn’t too big.",
         "Write one responsive answer that Wen could give when a player says: “I had a terrible week.”"
        ]
       }
@@ -2432,7 +2432,7 @@ ICA.addUnit({
       {
        "ol": [
         "Nearness and familiarity: same room, same evening, five times. Similarity may be there as well, because they all like chess.",
-        "That Wen is probably liked more than Wen thinks. It’s an average, not a promise, but it’s a good reason to go again.",
+        "That Wen is probably liked more than Wen thinks. It’s only an average, but it’s a good reason to go again.",
         "For example: “I learned chess from my grandfather. He cheated.” It’s personal, light, and it invites a story back.",
         "For example: “Oh no. What happened?” And then listen. It beats “Me too, listen to this.”"
        ]
@@ -2766,7 +2766,7 @@ ICA.addUnit({
      "h": "The punching bag",
      "body": [
       {
-       "lead": "In a study published in 2002, the psychologist Brad Bushman made about 600 students in the United States angry, on purpose."
+       "lead": "In a study published in 2002, the psychologist Brad Bushman made about 600 students in the United States angry for an experiment."
       },
       "Each student wrote a short essay. It came back with insulting comments, which seemed to be from another student. Then some of them could hit a punching bag for as long as they liked, while they thought about the person who had insulted them. Others hit the bag and thought about getting fit. A third group sat quietly for a few minutes and did nothing.",
       "Later, everybody had a chance to blast that person with loud noise. In fact, no other person was there to hear it. Who chose the loudest and longest blasts?",
@@ -2865,7 +2865,7 @@ ICA.addUnit({
       "Calming methods worked in a group or alone, with a teacher or an app, in the lab or outside it. They can be learned. Two of them, slow breathing and [[cognitive-reappraisal|reappraisal]], are explained step by step in the Articulation lesson *Managing nerves: methods with evidence*.",
       "**Talking** can go either way. Talking to understand what happened can help. Telling the same story again and again, to get angry about it again, works like the punching bag. A good question for a friend is, “Do you want to calm down first, or work out what to do?”",
       {
-       "tip": "Calm first, then speak. Calming down doesn’t mean that you were wrong to be angry, or that the problem is solved. It means that you’re ready to solve it. The Articulation unit on hard conversations shows how."
+       "tip": "Calm first, then speak. You may be right to be angry, and the problem is still there. When you’re calm, you’re ready to solve it. The Articulation unit on hard conversations shows how."
       },
       {
        "warn": "Abuse isn’t the same as losing one’s temper. Some people use fear to control a partner or a relative, and they may be very calm. If you’re afraid of somebody at home, {{life-safe-at-home}} lists places that can help."
@@ -2875,7 +2875,7 @@ ICA.addUnit({
     {
      "h": "Schools and cities can change, too",
      "body": [
-      "Aggression isn’t only a matter for one person and their breathing. In 2021, researchers put together 100 studies of **school programs against bullying**. On average, bullying of others fell by about 18 or 19 percent, and being bullied fell by about 15 or 16 percent. That isn’t a cure, but it helps many children.",
+      "Aggression isn’t only a matter for one person and their breathing. In 2021, researchers put together 100 studies of **school programs against bullying**. On average, bullying of others fell by about 18 or 19 percent, and being bullied fell by about 15 or 16 percent. That doesn’t end bullying, but it helps many children.",
       "One of the most interesting studies comes from Monrovia, the capital of **Liberia**, after its civil wars. Christopher Blattman and colleagues worked with 999 men who were involved in street crime and violence. By lot, some got eight weeks of group sessions based on [[cognitive-behavioral-therapy|cognitive behavioral therapy]]. They practiced calming down and thinking before acting. Some got a cash grant of 200 US dollars. Some got both, and some got neither.",
       "At first, each part helped on its own, but after a year that had mostly faded. The men who’d had both were clearly less violent and committed fewer crimes than the men who’d had neither. Then came a surprise. The researchers returned after **ten years**, and robbery, drug selling and similar acts were lower in both groups that had had the sessions, with or without the money. The change was largest among the men who’d been at the highest risk at the start.",
       {
@@ -3117,7 +3117,7 @@ ICA.addUnit({
      "id": "e2u27-l7-x7",
      "after": 6,
      "type": "explain",
-     "q": "A friend says, “When I’m angry, I smash old plates in the yard. It gets the anger out.” Explain kindly what research suggests, and offer something else to try.",
+     "q": "A friend says, “When I’m angry, I smash old plates in the yard. It gets the anger out.” Explain what research suggests, and offer something else to try.",
      "size": "3–5 sentences",
      "model": "Many people believe that, and it can feel good for a moment. But studies that compared groups found that hitting things doesn’t lower anger on average. It keeps the body excited, especially if you think about the person at the same time. Things that calm the body work better, such as slow breathing or a quiet break. When you feel calmer, you could talk to the person about what happened.",
      "points": [
@@ -3134,10 +3134,10 @@ ICA.addUnit({
      {
       "t": "Three other readings",
       "how": [
-       "For a day or two, notice one small moment when somebody annoys you: a slow line, a short message, a closed door.",
+       "For a day or two, notice one moment when somebody annoys you: a slow line, a short message, a closed door.",
        "Write what happened as a camera would see it, without any guess about the reason.",
        "Write your first reading. Then write three others that fit the same facts.",
-       "Decide which one you’d bet on, now that you’re calm."
+       "Decide which one you’d bet on, now that you’re no longer annoyed."
       ],
       "write": "What a camera would see… my first reading… three other readings… my best guess now…"
      },
@@ -3151,7 +3151,7 @@ ICA.addUnit({
       "write": "Place… sparks that I noticed… two cheap changes…"
      }
     ],
-    "proof": "One small event with four readings, and one place with a list of sparks and two changes."
+    "proof": "One event with four readings, and one place with a list of sparks and two changes."
    },
    "read": [
     {
@@ -3634,7 +3634,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Two gentle tasks. Choose something small, not the hardest thing in your life. You don’t have to write anything that you want to keep private.",
+    "intro": "Two tasks. Choose something small. Leave the hardest thing in your life for another time. You don’t have to write anything that you want to keep private.",
     "tasks": [
      {
       "t": "Where are the breaks?",
@@ -3746,7 +3746,7 @@ ICA.addUnit({
       "They also say what a disorder **isn’t**. Sadness after a death isn’t one. Neither is an unusual opinion, a religious belief that a community shares, or a conflict between a person and the government. Being different isn’t enough.",
       {
        "fig": "<svg viewBox=\"0 0 340 300\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">Three questions, no sharp border</text><text x=\"14\" y=\"56\">How long has it lasted?</text><rect class=\"d-lup\" x=\"14\" y=\"66\" width=\"312\" height=\"16\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"14\" y=\"100\">a bad day</text><text class=\"s\" x=\"326\" y=\"100\" text-anchor=\"end\">weeks, months, longer</text><text x=\"14\" y=\"134\">How strong is it?</text><rect class=\"d-lup\" x=\"14\" y=\"144\" width=\"312\" height=\"16\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"14\" y=\"178\">it comes and goes</text><text class=\"s\" x=\"326\" y=\"178\" text-anchor=\"end\">it fills most of the day</text><text x=\"14\" y=\"212\">How much does it disturb life?</text><rect class=\"d-lup\" x=\"14\" y=\"222\" width=\"312\" height=\"16\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"14\" y=\"256\">a little</text><text class=\"s\" x=\"326\" y=\"256\" text-anchor=\"end\">work, family, daily care</text><text class=\"s\" x=\"170\" y=\"288\" text-anchor=\"middle\">For understanding, not for testing yourself</text></svg>",
-       "alt": "Three horizontal bars, one for each question. How long has it lasted: from a bad day to weeks, months or longer. How strong is it: from something that comes and goes to something that fills most of the day. How much does it disturb life: from a little to work, family and daily care. No bar has a mark where a disorder begins. A note says that the picture is for understanding, not for testing yourself.",
+       "alt": "Three horizontal bars, one for each question. How long has it lasted: from a bad day to weeks, months or longer. How strong is it: from something that comes and goes to something that fills most of the day. How much does it disturb life: from a little to work, family and daily care. No bar has a mark where a disorder begins. A note says that the picture is for understanding. You can’t test yourself with it.",
        "cap": "Everyday feelings and disorders are on the same lines. A trained person weighs all three questions together, and looks at the person’s whole situation."
       },
       "Compare this with blood pressure. It rises smoothly from low to high, and experts have to agree on where “high” begins. The pressure is real. The border is a decision. Many mental disorders are like that, too."
@@ -3790,7 +3790,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Groups of specialists write drafts, look at studies, test the text in clinics, argue and vote. For ICD-11, clinicians from many countries took part in the tests. So the honest answer to “who decides?” is: **committees of experts, with evidence, under public eyes, for now**. Critics watch these groups closely. Some ask whether members have ties to drug companies. Others ask whose cultures are represented.",
+      "Groups of specialists write drafts, look at studies, test the text in clinics, argue and vote. For ICD-11, clinicians from many countries took part in the tests. So the answer to “who decides?” is: **committees of experts, with evidence, under public eyes, for now**. Critics watch these groups closely. Some ask whether members have ties to drug companies. Others ask whose cultures are represented.",
       "A classification describes. It doesn’t explain. Suppose somebody asks, “Why is she so sad?” and hears, “Because she has depression.” And how do we know that? “Because she’s so sad.” We’ve gone around in a circle. The name tells us what often goes together, and what has helped others. The causes are a different question."
      ]
     },
@@ -4182,7 +4182,7 @@ ICA.addUnit({
      "h": "OCD and PTSD: more than a joke, more than a memory",
      "body": [
       "**[[psych-ocd|Obsessive-compulsive disorder]] (OCD)** has two parts. Unwanted thoughts, pictures or urges come back again and again and cause great distress. To calm the fear, the person feels forced to do something: wash, check, count, repeat a sentence. The relief is short, and then the loop begins again. People often say, “I’m a bit OCD,” when they mean that they like a tidy desk. Liking order is pleasant. OCD isn’t pleasant at all, and it can take hours of a day. Good treatments exist.",
-      "**[[psych-ptsd|Post-traumatic stress disorder]] (PTSD)** can follow an event of extreme threat or horror. The memory doesn’t stay in the past. It comes back as if it were happening now. The person avoids reminders, and the body stays on guard. It can happen to anyone, not only to soldiers.",
+      "**[[psych-ptsd|Post-traumatic stress disorder]] (PTSD)** can follow an event of extreme threat or horror. The memory comes back as if it were happening now. The person avoids reminders, and the body stays on guard. It can happen to anyone.",
       "Here’s a fact that surprises many people. WHO estimates that most people go through something like this in their lives, and that only a small part of them, about 1 in 18, develop PTSD. Many others feel terrible at first, and then slowly better. Support from other people afterward is one of the things that help. A person who does develop PTSD hasn’t failed. The kind of event, earlier hardship and chance all count."
      ]
     },
@@ -4190,7 +4190,7 @@ ICA.addUnit({
      "h": "Depression",
      "body": [
       "Everybody has gray days. [[psych-depression|Depression]] is something else. The low mood, or the loss of interest in things that used to matter, is there for most of the day, nearly every day, for **at least two weeks**, and often for much longer. Sleep, energy, appetite and concentration can change. So can the way that a person thinks about themselves. Everything seems to say, “It’s my fault, and it’ll stay like this.”",
-      "WHO estimates that about 322 million people have it. It’s found in every country, at every age, and more often in women than in men. Some women have it during pregnancy or after a birth, and they need help and kindness, not blame. In some people it looks more like anger, pain or exhaustion than like sadness.",
+      "WHO estimates that about 322 million people have it. It’s found in every country, at every age, and more often in women than in men. Some women have it during pregnancy or after a birth, and they need help without blame. In some people it looks more like anger, pain or exhaustion than like sadness.",
       "Depression has a loop, too. When you have no energy, you see fewer friends and do fewer things that you like. Then there’s less in the day that could lift your mood, so you have less energy still. One treatment works on exactly this point. The person and the helper plan small activities, one at a time, before the wish to do them comes back.",
       "“Pull yourself together” doesn’t work, just as it doesn’t work for asthma. Treatment and time do work, for most people.",
       {
@@ -4242,7 +4242,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "They often come together. Many people with depression also have strong anxiety. Dependence on alcohol or another substance can be part of the picture, and it’s an illness, not a weak character. Eating disorders are serious illnesses that can happen to anyone, and they can be treated.",
+      "They often come together. Many people with depression also have strong anxiety. Dependence on alcohol or another substance can be part of the picture, and it’s an illness. It has nothing to do with a weak character. Eating disorders are serious illnesses that can happen to anyone, and they can be treated.",
       "And they often go untreated. WHO estimates that only about 1 in 4 people with an anxiety disorder get any treatment. Often no service is near, or it costs too much, or people are afraid of what others will say.",
       {
        "key": "These conditions grow out of things that every mind does: fear, memory, sorrow, unwanted thoughts. They’re common, nobody chooses them, and they can be treated."
@@ -4267,7 +4267,7 @@ ICA.addUnit({
        "ex": "1. Fear: “I’ll faint in front of everybody.” Staying away: no choir. Quick relief: a quiet evening at home. No new facts: she never sees that a concert can go well.\n2. He wants her there, and that’s kind. But “There’s nothing to be afraid of” tells her that her fear is silly.\n3. “We miss you. Would you like to sit at the back with me for one song? We can leave whenever you want. And if it’s getting hard in other places, too, shall we find somebody to ask?”",
        "label": "One possible answer"
       },
-      "Did you give her a small step and a way out? That’s the important part. The dizziness is also a reason to see a doctor, because it can have bodily causes.",
+      "Did you give her an easy step and a way out? That’s the important part. The dizziness is also a reason to see a doctor, because it can have bodily causes.",
       {
        "table": [
         [
@@ -4502,14 +4502,14 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Two quiet tasks. Neither is about your own health, and you don’t need to write anything private.",
+    "intro": "Two tasks. Neither is about your own health, and you don’t need to write anything private.",
     "tasks": [
      {
       "t": "Find the loop in a story",
       "how": [
        "Think of a character in a book, a film or a series who’s afraid of something ordinary.",
        "Write the four steps of the avoidance loop for this character.",
-       "What breaks the loop in the story? Is it a small step, a friend, or something less realistic?"
+       "What breaks the loop in the story? Is it an easy step, a friend, or something less realistic?"
       ],
       "write": "Character and fear… the four steps… what broke the loop, and how realistic it was…"
      },
@@ -4926,7 +4926,7 @@ ICA.addUnit({
      "id": "e2u27-l11-x7",
      "after": 6,
      "type": "explain",
-     "q": "A friend refuses to rent a room to a man with schizophrenia: “It’s not safe. Those people are violent.” Reply calmly, with facts.",
+     "q": "A friend refuses to rent a room to a man with schizophrenia: “It’s not safe. Those people are violent.” Reply with facts.",
      "size": "3–5 sentences",
      "model": "I understand that you want to be safe, but the facts are different. Most people with schizophrenia are never violent, and they’re at a higher risk than most people of being harmed by others. Films show the rare cases, so we remember those. A safe home is also one of the things that help people stay well. Why don’t you meet him first, and decide as you would with anyone else?",
      "points": [
@@ -5024,7 +5024,7 @@ ICA.addUnit({
     "Compare the main kinds of treatment and what each one is for",
     "Read simple results from treatment trials, including their limits",
     "Explain why many people get no treatment, and what some countries do about it",
-    "Support someone kindly, without becoming their therapist"
+    "Support someone without becoming their therapist"
    ],
    "learn": [
     {
@@ -5033,7 +5033,7 @@ ICA.addUnit({
       {
        "lead": "Outside a clinic in Harare, a woman who hasn’t slept properly for weeks sits down on a wooden bench, next to somebody who could be her grandmother."
       },
-      "“I’m thinking too much,” she says. *Kufungisisa*. You met this word in the lesson on what a disorder is. The older woman listens. Together they write down the problems, choose **one**, and find a small step for this week. In Shona, the first part is called *kuvhura pfungwa*, “opening the mind”. The woman comes back for a few more visits.",
+      "“I’m thinking too much,” she says. *Kufungisisa*. You met this word in the lesson on what a disorder is. The older woman listens. Together they write down the problems, choose **one**, and find one step for this week. In Shona, the first part is called *kuvhura pfungwa*, “opening the mind”. The woman comes back for a few more visits.",
       "Is it only kindness? Dixon Chibanda and his colleagues tested it with 24 clinics and 573 people who had clear signs of depression or anxiety. In half of the clinics, chosen by lot, people got the bench. In the others, they got the usual care and some information. The result came out in 2016. Six months later, about 14 percent of the bench group still had clear signs of depression. In the other group, it was about 50 percent.",
       "The trial had limits. Most of the people were women, and it doesn’t tell us how they were years later. Still, the idea has traveled to other countries. The bench has what this lesson is about: a trained person, a clear method, respect, and a place that people dare to go to."
      ]
@@ -5081,7 +5081,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Who does what? It depends on the country. A **psychiatrist** is a medical doctor, and can prescribe medicines. A **clinical psychologist** is trained in assessment and therapy. Counselors, nurses and social workers help many people, too. In some places, anyone may use the title “therapist”. So it’s fine to ask, “What training do you have?”"
+      "Who does what? It depends on the country. A **psychiatrist** is a medical doctor, and can prescribe medicines. A **clinical psychologist** is trained in assessment and therapy. Counselors, nurses and social workers help many people, too. In some places, anyone may use the title “therapist”. So you can ask, “What training do you have?”"
      ]
     },
     {
@@ -5140,7 +5140,7 @@ ICA.addUnit({
          "This can make it harder"
         ],
         [
-         "“You’ve been quiet lately. How are you, really?”",
+         "“You haven’t said much lately. How are you, really?”",
          "“You have to think positively.”"
         ],
         [
@@ -5172,7 +5172,7 @@ ICA.addUnit({
       {
        "ol": [
         "Write your first sentence. It should be warm, and it shouldn’t name an illness.",
-        "Think of one small, exact offer.",
+        "Think of one exact offer.",
         "He says, “Doctors are for people who are really ill.” What could you answer?"
        ]
       }
@@ -5452,7 +5452,7 @@ ICA.addUnit({
       "write": "What surprised me… what I see in another way… my open question…"
      }
     ],
-    "proof": "One small, exact offer, and three sentences to a beginner with one question that you’ll take with you."
+    "proof": "One exact offer, and three sentences to a beginner with one question that you’ll take with you."
    },
    "read": [
     {
@@ -6975,7 +6975,7 @@ ICA.addUnit({
   {
    "id": "psych-cohort-effect",
    "term": "Cohort effect",
-   "def": "A difference between age groups that comes from when people were born and how they grew up, not from age itself.",
+   "def": "A difference between age groups that comes from when people were born and how they grew up. Age itself is not the cause.",
    "codex": "psych-adult-thinking"
   },
   {
@@ -7083,7 +7083,7 @@ ICA.addUnit({
   {
    "id": "psych-companionate-love",
    "term": "Companionate love",
-   "def": "Warm, steady affection with trust and care, between partners, friends or relatives.",
+   "def": "Warm, lasting affection with trust and care, between partners, friends or relatives.",
    "codex": "psych-liking-and-love"
   },
   {
@@ -7598,7 +7598,7 @@ ICA.addUnit({
    "id": "e2u27-q15",
    "lesson": "e2u27-l3",
    "level": 2,
-   "q": "Joy reads in an app: “You’re strong, but at times you feel unsure. You value honest friends.” She says: “How do they know me so well?” What explains her feeling best?",
+   "q": "Joy reads in an app: “You’re strong, but at times you feel unsure. You value friends who tell the truth.” She says: “How do they know me so well?” What explains her feeling best?",
    "options": [
     {
      "t": "The app has measured her Big Five scores",
@@ -8690,7 +8690,7 @@ ICA.addUnit({
     {
      "t": "Offer a short visit, and to go with him to a doctor.",
      "ok": true,
-     "why": "A short visit is a small and kind step, and it can help Marek to get real help."
+     "why": "A short visit is a small step, and it can help Marek to get real help."
     }
    ]
   },

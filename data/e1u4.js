@@ -5,7 +5,7 @@ ICA.addUnit({
   goals:[
     "Follow a lecture by recognizing its signposts, predicting what comes next and taking fast notes with abbreviations and symbols",
     "Join seminar discussions: take turns, agree, disagree and build on points politely, soften where it helps and ask for clarification",
-    "Use the language of each stage of an academic presentation, describe charts accurately and handle questions calmly",
+    "Use the language of each stage of an academic presentation, describe charts accurately and handle questions",
     "Improve intelligibility, not “native-likeness”, by working on word stress, sentence stress, chunking, pausing and intonation",
     "Make good use of office hours, explain English as a lingua franca and World Englishes, and build a free listening practice plan"
   ],
@@ -57,7 +57,7 @@ ICA.addUnit({
       {warn:"Signposts help, but not every lecturer uses them, and some use them loosely. Use the slides, pauses and changes in the speaker’s voice as extra clues."}
     ]},
     {h:"How speakers show what matters", body:[
-      {lead:"Lecturers also show importance with their voice and their actions, not only with their words."},
+      {lead:"Lecturers show importance with their voice and their actions as well as with their words."},
       {list:[
         "**Slowing down and stressing words**: “the MAIN reason is…”. The stressed word is often the key word.",
         "**Repeating and rephrasing**: saying an idea twice in different words, often with “in other words…” or “that is…”.",
@@ -111,7 +111,7 @@ ICA.addUnit({
     ]},
     {h:"Recordings, captions and missed bits", body:[
       {list:[
-        "**Recordings** are best for checking the parts you missed, not for listening to everything twice. When something confuses you, write the time (for example “12:40 ?”) so you can find it later.",
+        "**Recordings** are best for checking the parts you missed. You don’t need to listen to everything twice. When something confuses you, write the time (for example “12:40 ?”) so you can find it later.",
         "**Automatic captions** help many listeners, but they make mistakes, especially with names, technical terms, numbers and accents the software has heard less often. Check important words against the slides or the reading.",
         "**Don’t try to write every word.** Copying sentences leaves no attention for understanding them.",
         "**Compare notes** with a classmate after the lecture. Each of you will have caught different things.",
@@ -242,7 +242,7 @@ ICA.addUnit({
         "**Small qualifiers**: “a bit”, “slightly”, “perhaps”, “maybe”.",
         "**Recognizing the other view first**: “I can see why you’d say that, but…”"
       ]},
-      "Softening isn’t only politeness. It is also accuracy: if you’re not sure, “I think” or “it seems” says exactly that.",
+      "Softening is polite, and it is also accurate: if you’re not sure, “I think” or “it seems” says exactly that.",
       {warn:"Don’t over-soften. “Sorry, this is probably wrong, but maybe it could possibly be…” makes listeners doubt your point before they hear it. One or two softeners is usually enough."}
     ]},
     {h:"Asking for clarification", body:[
@@ -259,7 +259,7 @@ ICA.addUnit({
     ]},
     {h:"Different norms, and what silence means", body:[
       "Norms for discussion vary: between countries, but also between universities, fields, generations and personalities. In some classrooms students speak mainly when the teacher invites them, and challenging a teacher in public would be rude. In others, students are expected to jump in and challenge each other and the tutor. Neither is better: each makes sense in its setting, and many students move between both.",
-      "So silence can mean many things: thinking before speaking, respect for the speaker, waiting to be invited, needing a moment to put a thought into another language, or just a quiet personality. **It isn’t always disengagement.** Avoid stereotypes about any nationality. Within every country, people vary a lot.",
+      "So silence can mean many things: thinking before speaking, respect for the speaker, waiting to be invited, needing a moment to put a thought into another language, or simply being someone who doesn’t talk much. **It isn’t always disengagement.** Avoid stereotypes about any nationality. Within every country, people vary a lot.",
       {h:"If you find it hard to get in"},
       {list:[
         "Prepare one point with its first sentence written down, and use it early.",
@@ -270,7 +270,7 @@ ICA.addUnit({
       {h:"If you lead or share a discussion"},
       {list:[
         "After asking a question, wait a few seconds before filling the silence.",
-        "Invite people by name, gently, and accept a pass.",
+        "Invite people by name, and accept a pass.",
         "Let people talk in pairs first, so everyone has something ready to say."
       ]},
       {key:"A good discussion has room for different rhythms. Learn the local norms, and help others into the conversation too."}
@@ -385,7 +385,7 @@ ICA.addUnit({
         ["Concluding","“To sum up…” · “The main point I’d like you to take away is…”"],
         ["Inviting questions","“Thank you for listening. I’m happy to take any questions.”"]
       ]},
-      {warn:"You don’t need to begin with “Sorry for my English.” It asks the audience to listen for problems instead of ideas. If something comes out wrong, correct it calmly and keep going: speakers do this in every language."}
+      {warn:"You don’t need to begin with “Sorry for my English.” It asks the audience to listen for problems instead of ideas. If something comes out wrong, correct it and keep going: speakers do this in every language."}
     ]},
     {h:"Describing charts and change", body:[
       "Talks with data need precise language for trends, and small words make big differences.",
@@ -432,9 +432,9 @@ ICA.addUnit({
       {tip:"List the five questions you most expect, or most fear. Write the first sentence of each answer."}
     ]},
     {h:"Confidence and your accent", body:[
-      "You don’t need a “native” accent to present well. Audiences at universities and conferences are international, and many listeners use English as an additional language themselves. What helps them most is a clear structure, stressed key words, sensible pauses, a steady pace and good slides. Lesson 4 explains each one.",
-      "If you can’t think of a word, describe it: “the… the process where cells divide.” Paraphrasing in the moment is a skill, not a failure.",
-      {key:"A clear structure delivered at a calm pace does more for your audience than any particular accent."}
+      "You don’t need a “native” accent to present well. Audiences at universities and conferences are international, and many listeners use English as an additional language themselves. What helps them most is a clear structure, stressed key words, sensible pauses, an even pace and good slides. Lesson 4 explains each one.",
+      "If you can’t think of a word, describe it: “the… the process where cells divide.” Paraphrasing in the moment is a skill.",
+      {key:"A clear structure delivered at a comfortable pace does more for your audience than any particular accent."}
     ]}
    ],
    try:[
@@ -528,7 +528,7 @@ ICA.addUnit({
         ["The difference between long and short vowels (“sheep” and “ship”)","Weak forms, such as “to” said as /tə/"],
         ["Main stress in a phrase, especially for contrast","Word stress, pitch patterns and rhythm"]
       ]},
-      "The core is a guide, not a rulebook. It came from a particular set of data. Jenkins presented it as something to test further, and parts of it are debated. For example, Jenkins put word stress outside the core. But John Field (2005) found that misplaced word stress can seriously reduce intelligibility, especially when the stress moves to a later syllable than expected.",
+      "The core is a guide that came from a particular set of data. Jenkins presented it as something to test further, and parts of it are debated. For example, Jenkins put word stress outside the core. But John Field (2005) found that misplaced word stress can seriously reduce intelligibility, especially when the stress moves to a later syllable than expected.",
       "So a sensible plan is to prioritize the core features **and** to learn the stress of the key words in your field.",
       {warn:"You don’t have to master “th” before you speak in public. Many established varieties of English use other sounds for it. For example, many speakers in Ireland, the Caribbean, India and Nigeria use sounds close to t and d, and many in London use f and v. Listeners understand them."}
     ]},
@@ -575,7 +575,7 @@ ICA.addUnit({
     {h:"How to practice", body:[
       {list:[
         "**Use a learner dictionary with audio**, such as the Cambridge Dictionary or Oxford Learner’s Dictionaries, for the key words in your field. Note the stress mark and listen to the UK or US recording, whichever you hear more.",
-        "**Record yourself privately** reading a paragraph. Mark it up first (pauses, main stresses), then listen back for chunks, stress and pace, not for accent.",
+        "**Record yourself privately** reading a paragraph. Mark it up first (pauses, main stresses), then listen back for chunks, stress and pace. Ignore your accent.",
         "**Shadow**: play a short clip with a transcript, and speak along just behind the speaker, copying their rhythm, stress and pauses. The aim is rhythm, not their accent.",
         "**Practice long and short vowels** in pairs where length changes the word: ship/sheep, full/fool, live/leave.",
         "**Ask for feedback on clarity**: “Was anything hard to follow?” A listener with a different first language from yours is especially useful."
@@ -649,7 +649,7 @@ ICA.addUnit({
    apply:{intro:"You need a phone or computer that can record audio, and a learner dictionary with audio. Your recordings are for you only: you don’t need to share them.", tasks:[
     {t:"Mark up, record and review a paragraph", how:["Choose a paragraph of about 80–100 words from your field.","Mark it: / for short pauses, // for longer ones, CAPITALS for the main stress in each chunk.","Record yourself reading it. On iPhone, use Voice Memos. On Android, use the built-in recorder app, such as Recorder on Pixel phones or Voice Recorder on Samsung phones (names vary by maker). On Windows, use Sound Recorder. On Mac, use Voice Memos.","Listen back. Did your pauses and stresses match your marks? Re-record once, then delete the files if you like."], write:"My marked paragraph… What I noticed… What I changed in the second recording…"},
     {t:"Build a stress list for your field", how:["List 15 words you will often say in your subject.","Look each one up in a learner dictionary and note the stressed syllable (the mark ˈ comes before it).","Say each word three times, then inside a short phrase.","Star any word whose stress surprised you."], write:"Word → STRESSED syllable (★ = surprised me)…"},
-    {t:"Shadow a short clip", how:["Pick one minute of a talk or lecture with a transcript (TED or Open Yale Courses, for example).","Listen once while reading the transcript, and mark the main stresses and pauses.","Play it again and speak along just behind the speaker, copying rhythm and pauses, not the accent.","Do this on three different days and note what gets easier."], write:"Clip… Stresses and pauses I marked… What got easier…"}
+    {t:"Shadow a short clip", how:["Pick one minute of a talk or lecture with a transcript (TED or Open Yale Courses, for example).","Listen once while reading the transcript, and mark the main stresses and pauses.","Play it again and speak along just behind the speaker, copying the rhythm and pauses. You don’t need to copy the accent.","Do this on three different days and note what gets easier."], write:"Clip… Stresses and pauses I marked… What got easier…"}
    ], proof:"A marked-up paragraph with notes from two private recordings, a stress list of 15 words from your field, and notes from three shadowing sessions."},
    read:[{book:"eling", where:"Chapter 3, section 3.11 “Stress”", note:"How linguists describe word stress. More technical than the lesson."}, 
      {book:"uefap", where:"“Speaking” section", note:"Look for the pages on pronunciation, for extra practice with stress and intonation."}
@@ -713,7 +713,7 @@ ICA.addUnit({
       {tip:"These strategies are for everyone. First-language speakers of English often need them most, because they have had less practice adjusting."}
     ]},
     {h:"World Englishes and Kachru’s circles", body:[
-      "[[world-englishes|World Englishes]] are the many established varieties of English around the world. Each has its own pronunciation, vocabulary and grammar. Examples are Indian, Nigerian, Singapore, Jamaican, Kenyan, Philippine, as well as Australian, British, American, Irish and many more. Each is a full variety, not a broken version of another.",
+      "[[world-englishes|World Englishes]] are the many established varieties of English around the world. Each has its own pronunciation, vocabulary and grammar. Examples are Indian, Nigerian, Singapore, Jamaican, Kenyan, Philippine, as well as Australian, British, American, Irish and many more. Each is a full variety with its own patterns.",
       "The linguist Braj Kachru (1985) described the spread of English with three circles:",
       {fig:'<svg viewBox="0 0 340 400"><circle class="d-soft" cx="170" cy="175" r="165" stroke-width="2"/><circle class="d-lup" cx="170" cy="175" r="110" stroke-width="2"/><circle class="d-gold" cx="170" cy="175" r="58" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Expanding circle</text><text class="s" x="170" y="47" text-anchor="middle">e.g. China, Egypt, Japan</text><text x="170" y="84" text-anchor="middle">Outer circle</text><text class="s" x="170" y="100" text-anchor="middle">e.g. India, Nigeria,</text><text class="s" x="170" y="114" text-anchor="middle">Singapore</text><text x="170" y="170" text-anchor="middle">Inner circle</text><text class="s" x="170" y="187" text-anchor="middle">e.g. Australia,</text><text class="s" x="170" y="201" text-anchor="middle">UK, US</text><text class="s" x="170" y="366" text-anchor="middle">Kachru (1985). The borders are much</text><text class="s" x="170" y="384" text-anchor="middle">debated: see the critiques below.</text></svg>', alt:"Three concentric circles. Inner circle, for example Australia, UK, US. Outer circle, for example India, Nigeria, Singapore. Expanding circle, for example China, Egypt, Japan. Note: Kachru 1985; the borders are much debated.", cap:"Kachru’s three circles of English. The model groups countries, not individual speakers."},
       {table:[
@@ -722,7 +722,7 @@ ICA.addUnit({
         ["Outer","an official or widely used additional language, often from colonial history, with its own norms (“norm-developing”)","India, Kenya, Nigeria, the Philippines, Singapore"],
         ["Expanding","learned mainly as a foreign language for international use, traditionally following outside norms (“norm-dependent”)","China, Egypt, Indonesia, Japan, South Korea"]
       ]},
-      "The model mattered because it treated outer-circle Englishes as legitimate varieties with their own norms, not as mistakes. It has also been widely criticized:",
+      "The model mattered because it treated outer-circle Englishes as legitimate varieties with their own norms. It has also been widely criticized:",
       {list:[
         "**It sorts countries, not people.** A child in Singapore may grow up with English as a first language; a researcher in Japan may use English every day at an expert level.",
         "**The borders blur.** Many countries are multilingual, and the status of English changes over time.",
@@ -747,7 +747,7 @@ ICA.addUnit({
         ["Online course platforms (e.g. Coursera, edX, FutureLearn)","University courses; free access options differ by platform and course, and change","A whole course in your field"]
       ]},
       "Many universities also publish public lectures and podcasts. Look for ones with transcripts or captions, and vary the speakers so you hear many accents.",
-      {tip:"Captions and transcripts are often generated automatically and can contain mistakes, especially with names and technical terms. Use them to check, not as the final word."}
+      {tip:"Captions and transcripts are often generated automatically and can contain mistakes, especially with names and technical terms. Use them only to check."}
     ]},
     {h:"Next in this elective: Academic Japanese", body:[
       "You have now finished **Academic English**: reading academic texts, building sentences and paragraphs, writing academic texts, and, in this unit, listening and speaking for study. The skills travel with you. They are signposting, hedging and softening, note-making, clear presentation structure, and the habit of adjusting to your listeners.",
@@ -1327,7 +1327,7 @@ ICA.addUnit({
      {t:"“With respect to crop changes among the farmer interviewees, the principal reason was water-related.”", why:"This is dense, like written English, and “water-related” is vague."}
    ]},
    {id:"e1u4-q26", lesson:"e1u4-l3", level:3, q:"Ana is presenting in English for the first time and plans to begin with “Sorry, my English is not very good.” What is the best advice?", options:[
-     {t:"Skip the apology and start with a clear greeting and topic", ok:true, why:"If Ana apologizes, the audience listens for problems and not for her ideas. If she makes a slip, she can calmly correct it. All speakers do this."},
+     {t:"Skip the apology and start with a clear greeting and topic", ok:true, why:"If Ana apologizes, the audience listens for problems and not for her ideas. If she makes a slip, she can correct it. All speakers do this."},
      {t:"Keep it, and repeat it before every slide", why:"Every time Ana repeats it, she draws attention away from her ideas again."},
      {t:"Avoid presenting until her accent sounds native", why:"Ana doesn’t need a native-like accent. Clear structure and a good pace matter more."},
      {t:"Speak as fast as possible so that any mistakes go unnoticed", why:"When you speak fast, everyone finds the talk harder to follow."}

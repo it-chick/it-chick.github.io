@@ -80,7 +80,7 @@ ICA.addUnit({
       "A quick way to make a character round is to give them a **contradiction**: two true things that pull against each other.",
       {list:["A fearless firefighter who can’t make a phone call to a stranger.","A strict teacher who keeps every drawing her students ever gave her.","A cheerful tour guide who has never been to the city he dreams about."]},
       "Your characters can come from any background, and so can your readers. Some simple habits help you write people well.",
-      {list:["**A person first.** Give every character a want of their own. A character who exists only to teach the hero a lesson, or to be the “foreign friend,” is a type, not a person.","**Ordinary wants.** People from every culture want ordinary things: rent money, a good night’s sleep, a grandmother’s recipe done right. Write those wants, not only their differences.","**Names that fit the world.** Choose names that belong to the place and time of your story. A story set in Lagos or Lima will have names from there.","**Details you know or have checked.** If you write about a culture that is not yours, read, listen and ask. Small wrong details break the reader’s trust."]},
+      {list:["**A person first.** Give every character a want of their own. A character who exists only to teach the hero a lesson, or to be the “foreign friend,” is only a type.","**Ordinary wants.** People from every culture want ordinary things: rent money, a good night’s sleep, a grandmother’s recipe done right. Write those wants as well as their differences.","**Names that fit the world.** Choose names that belong to the place and time of your story. A story set in Lagos or Lima will have names from there.","**Details you know or have checked.** If you write about a culture that is not yours, read, listen and ask. Small wrong details break the reader’s trust."]},
       {warn:"Don’t use a real person you know as a character without changing them a lot. A story can hurt real people, even when it is “only fiction.” Unit 12 looks at writing about real people fairly."}
     ]},
     {h:"Write a character in action", body:[
@@ -94,7 +94,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"The first drops hit the tarp at four. Comfort pulled the crates of tomatoes under cover, then stopped with one bag of mangoes still in her hand.\n\n“Last one,” she called to the street. “Sweet as sugar. Half price.”\n\nTwo schoolgirls ran past with their bags over their heads. A man in a suit slowed down, looked at the sky, and kept walking.\n\nComfort counted the coins in her apron without looking at them. Bus fare, and a little more. She tied the mango bag closed, then opened it again and polished the top mango on her sleeve, so it would shine.\n\nAcross the road, old Mr. Adeyemi was locking his store. He had no umbrella.\n\nComfort looked at the mangoes, at the coins, at the rain. Then she crossed the road and held out the bag.\n\n“For your wife,” she said. “Tell her I said they are the last good ones this week.”", label:"A model scene (154 words)"},
-      {list:["**The want** is clear in the first lines: to sell the last bag before the rain.","**Actions show her:** she counts coins without looking, which shows practice, and she polishes the mango, which shows pride in her work.","**The choice** at the end changes the want. She gives the mangoes away, and the reader learns more about her than any label could say.","**No labels:** the scene never says *hardworking* or *kind*.","Your scene may be quieter or funnier. Check it against the rubric, not against this model."]}
+      {list:["**The want** is clear in the first lines: to sell the last bag before the rain.","**Actions show her:** she counts coins without looking, which shows practice, and she polishes the mango, which shows pride in her work.","**The choice** at the end changes the want. She gives the mangoes away, and the reader learns more about her than any label could say.","**No labels:** the scene never says *hardworking* or *kind*.","Your scene may be quieter or funnier. Check it against the rubric."]}
     ]},
     {h:"Find the labels", body:[
       {h:"Your turn 3"},
@@ -113,7 +113,7 @@ ICA.addUnit({
     {h:"Key words", body:[{terms:["protagonist","character-want","flat-character","round-character","showing-and-telling"]}]}
    ],
    try:[
-    {id:"w1u13-l1-x1", after:0, type:"mcq", q:"Which of these is the start of a story, not only a description?", options:[
+    {id:"w1u13-l1-x1", after:0, type:"mcq", q:"Which of these is the start of a story?", options:[
       {t:"The old harbor has blue boats, white walls and a long stone pier.", why:"The sentence describes a place, but nobody in it wants anything yet, so nothing can change."},
       {t:"Rosa is a fisherman’s daughter with dark hair and a loud laugh.", why:"We learn what Rosa is like, but she isn’t trying to do anything yet."},
       {t:"Rosa has until sunset to repaint her father’s boat before the buyer comes.", ok:true, why:"Rosa wants something specific, and she has a deadline. Now something can happen and change."},
@@ -214,7 +214,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {list:["**Selin:** Outside: the bride’s mother has already asked a professional singer. Inside: Selin hasn’t sung in public since her voice broke at school. Stakes: if she doesn’t sing, she breaks a promise she made to her cousin when they were children.","**Mr. Lungu:** Outside: the landlord will double the rent in June. Inside: he won’t ask his daughter for help, because she told him to close years ago. Stakes: the store is the last place where he still feels useful.","**Pita:** Outside: the dog has no tag, and the shelter is closed for the holiday. Inside: Pita already wants to keep the dog. Stakes: if he finds the owner, he loses the first friend he has made in this town."]},
-      "Your answers will be different. Check that each inside obstacle belongs to the character’s own mind, and that each set of stakes matters to that character, not only to the world."
+      "Check that each inside obstacle belongs to the character’s own mind, and that each set of stakes matters to that character."
     ]},
     {h:"Story shapes from many traditions", body:[
       "The rising line is one shape. Storytellers around the world have used many others, and you can borrow them.",
@@ -240,7 +240,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"1. Want: Selin wants to sing at her cousin Derya’s wedding on Saturday. As children they promised to sing for each other’s weddings.\n\n2. First try: She asks the bride’s mother, **but** the mother has already booked a professional singer.\n\n3. Worse: **So** Selin practices anyway and asks the singer to share one song. **But** at the rehearsal her voice cracks on the high note, the same note that broke at school, and she hides in the kitchen.\n\n4. Turning point: Derya finds her there. Selin can say she is sick and go home, or sing the song in a lower key, in front of everyone, without the high note. She chooses the lower key.\n\n5. Change: At the wedding she sings it low and plain. It is not perfect. Derya cries anyway, and Selin realizes the promise was never about the high note.", label:"A model outline"},
-      {list:["**Step 1** gives the want and the stakes (a childhood promise) with a deadline.","**Each step causes the next:** a closed door leads to a new try, and the new try leads to a worse failure.","**Outside and inside obstacles:** the outside one is the booked singer, and the inside one is Selin’s old fear.","**The turning point is a choice** between two real options, and it costs her something.","**The change** is in Selin’s understanding, not only in the events."]}
+      {list:["**Step 1** gives the want and the stakes (a childhood promise) with a deadline.","**Each step causes the next:** a closed door leads to a new try, and the new try leads to a worse failure.","**Outside and inside obstacles:** the outside one is the booked singer, and the inside one is Selin’s old fear.","**The turning point is a choice** between two real options, and it costs her something.","**The change** is in Selin’s understanding."]}
     ]},
     {h:"Put a tale in order", body:[
       {h:"Your turn 3"},
@@ -281,7 +281,7 @@ ICA.addUnit({
       {t:"She tries a modern recipe, but the judges taste it and look bored.", why:"She tries again in a different way, and things get worse."},
       {t:"On the final morning she must choose: the safe modern loaf, or her mother’s recipe, done her own way.", why:"At the turning point, Ana has to make a choice that she can’t undo."},
       {t:"She loses the contest, but an old judge asks her for the recipe.", why:"At the end something has changed. Ana loses the contest, but she wins in a new way."}]},
-    {id:"w1u13-l2-x5", after:3, type:"mcq", q:"Which outline is a chain of causes, not a list of events?", options:[
+    {id:"w1u13-l2-x5", after:3, type:"mcq", q:"Which outline is a chain of causes?", options:[
       {t:"Kofi missed his train, and then he waited at the station, and then he met a woman with a cello.", why:"The events are joined by “and then.” None of them causes the next one, and Kofi doesn’t make any choices."},
       {t:"Kofi missed his train, so he took the night bus. But the bus broke down by a farm, so he knocked on the only lit window.", ok:true, why:"The words “so” and “but” show that each event leads to the next one, and Kofi keeps making choices."},
       {t:"Kofi missed his train. It was raining. The station was cold. He was tired.", why:"These are only facts. None of them leads to the next one, so the story doesn’t move forward."},
@@ -318,11 +318,11 @@ ICA.addUnit({
   {id:"w1u13-l3", title:"Point of view and setting: whose eyes?", minutes:70,
    hook:{q:"Which kind of narrator can tell readers what every person in a room is thinking?", options:["A narrator outside the story who can go into any character’s mind","A character telling their own story as “I”","A narrator who follows one character closely, using “she” or “he”"], answer:0,
      reveal:"**The narrator who can go into any mind.** An “I” narrator knows only their own thoughts, and can only guess at other people’s. A narrator who follows one character closely knows that one character’s mind. Only a narrator who stands above the whole story can move between minds. Each choice gives the reader something and takes something away. This lesson shows how to choose, and how the same choice shapes what your characters notice about the place around them."},
-   goals:["Name the main points of view in fiction: first person, close third person and omniscient","Stay in one character’s head, and change point of view only on purpose","Use what a narrator does and doesn’t know, including an unreliable narrator","Show a setting through the senses and wants of the point-of-view character"],
+   goals:["Name the main points of view in fiction: first person, close third person and omniscient","Stay in one character’s head, and change point of view only for a reason","Use what a narrator does and doesn’t know, including an unreliable narrator","Show a setting through the senses and wants of the point-of-view character"],
    learn:[
     {h:"Who tells the story, and from how close?", body:[
       {lead:"Every story is told from somewhere. The **[[point-of-view|point of view]]** is the position the story is told from: whose eyes, whose mind, and how close."},
-      "The narrator is the voice telling the story. It is not the same as the author. A gentle author can write a cruel narrator, and a young author can write a narrator of eighty.",
+      "The narrator is the voice telling the story. It is not the same as the author. A friendly author can write a cruel narrator, and a young author can write a narrator of eighty.",
       {table:[["Point of view","Pronoun","What the reader gets"],["First person","I, we","One character’s voice and mind, from the inside"],["Close third person","she, he, they","One character’s mind, with a little distance"],["Omniscient","she, he, they","Any mind, and a narrator who can comment"],["Second person","you","The reader placed inside the story; rare, and usually short"]]},
       {fig:'<svg viewBox="0 0 340 292"><rect class="d-panel" x="6" y="6" width="328" height="86" rx="10" stroke-width="2"/><circle class="d-lup" cx="58" cy="36" r="14" stroke-width="2"/><path class="d-lup" d="M36 82 Q58 52 80 82 Z" stroke-width="2"/><ellipse class="d-gold" cx="58" cy="36" rx="9" ry="5" stroke-width="2"/><circle class="d-inkf" cx="58" cy="36" r="2.5"/><text x="112" y="40" font-weight="bold">First person</text><text class="s" x="112" y="60">inside one character: “I”</text><rect class="d-panel" x="6" y="102" width="328" height="86" rx="10" stroke-width="2"/><circle class="d-lup" cx="70" cy="132" r="14" stroke-width="2"/><path class="d-lup" d="M48 178 Q70 148 92 178 Z" stroke-width="2"/><ellipse class="d-gold" cx="34" cy="126" rx="9" ry="5" stroke-width="2"/><circle class="d-inkf" cx="37" cy="126" r="2.5"/><text x="112" y="136" font-weight="bold">Close third person</text><text class="s" x="112" y="156">just behind one character</text><rect class="d-panel" x="6" y="198" width="328" height="88" rx="10" stroke-width="2"/><ellipse class="d-gold" cx="60" cy="214" rx="9" ry="5" stroke-width="2"/><circle class="d-inkf" cx="60" cy="216" r="2.5"/><circle class="d-lup" cx="30" cy="246" r="9" stroke-width="2"/><path class="d-lup" d="M16 278 Q30 258 44 278 Z" stroke-width="2"/><circle class="d-sage" cx="60" cy="246" r="9" stroke-width="2"/><path class="d-sage" d="M46 278 Q60 258 74 278 Z" stroke-width="2"/><circle class="d-soft" cx="90" cy="246" r="9" stroke-width="2"/><path class="d-soft" d="M76 278 Q90 258 104 278 Z" stroke-width="2"/><text x="122" y="234" font-weight="bold">Omniscient</text><text class="s" x="122" y="254">above everyone; any mind</text></svg>', alt:"Three panels. First person: an eye drawn inside one character’s head, labeled inside one character, I. Close third person: an eye just behind one character’s head, labeled just behind one character. Omniscient: an eye above three characters, labeled above everyone, any mind.", cap:"Three common points of view, from closest to farthest."},
       "Much short fiction today uses first person or close third person. Both keep the reader near one character’s want, which makes them easy to follow in a short story."
@@ -339,7 +339,7 @@ ICA.addUnit({
       {ex:"Priya walked into the interview room, hoping her hands weren’t shaking. The manager thought she looked too young for the job. Priya noticed the empty chair by the window. The assistant wondered if he had locked his car.", label:"Before: head-hopping"},
       {ex:"Priya walked into the interview room, hoping her hands weren’t shaking. The manager looked at her, then at her papers, then at her again, a little too long. Priya noticed the empty chair by the window and wondered who else was supposed to be there.", label:"After: one head (Priya)"},
       "In the second version we still learn something about the manager. Priya **sees** his long look and can guess what it means. We stay in her head and get the information through her eyes.",
-      "Changing point of view is not a mistake in itself. Many novels move between characters. The common rule is to change only at a clear break: a new section, a new chapter, or a blank line. An omniscient narrator can move between minds within a scene, but it works best with a steady narrator’s voice that guides the reader."
+      "Changing point of view is not a mistake in itself. Many novels move between characters. The common rule is to change only at a clear break: a new section, a new chapter, or a blank line. An omniscient narrator can move between minds within a scene, but it works best when one narrator’s voice guides the reader all the way through."
     ]},
     {h:"What the narrator knows", body:[
       "A first-person or close-third narrator only knows what that character knows. That limit is useful. It keeps secrets from the reader in a natural way, and it lets the reader notice things the character misses.",
@@ -347,7 +347,7 @@ ICA.addUnit({
       {ex:"I am not a jealous person. I only looked at her phone because the screen lit up. Twice. And the second time, it was practically in my hand.", label:"An unreliable narrator"},
       "The narrator says one thing; the actions say another. The reader enjoys catching the gap.",
       {h:"Past or present?"},
-      "Most fiction is written in the past tense (“she opened the door”), but the present tense (“she opens the door”) is also common, especially in short fiction. Neither is more correct. Choose one, and stay in it, unless you move in time on purpose, for example into a memory. The Codex entry {{tense-and-time-english|Tense and time in English}} explains how English tenses work."
+      "Most fiction is written in the past tense (“she opened the door”), but the present tense (“she opens the door”) is also common, especially in short fiction. Neither is more correct. Choose one, and stay in it, unless you have a reason to move in time, for example into a memory. The Codex entry {{tense-and-time-english|Tense and time in English}} explains how English tenses work."
     ]},
     {h:"Stay with one character", body:[
       {h:"Your turn 1"},
@@ -394,7 +394,7 @@ ICA.addUnit({
       "“Chidi watched the clock above her head” is fine: he can see it. Reading aloud helps here, because each detail that he can’t know sounds like the camera suddenly jumping away from Chidi."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Jumping into another character’s thoughts mid-scene","Show what your point-of-view character sees or hears, or change point of view at a break"],["A close-third narrator who knows things the character can’t","Keep to what the character can see, hear, remember or guess"],["Moving between past and present tense by accident","Choose one tense and stay in it, unless you move in time on purpose"],["Setting as a list of objects","A few details the character would notice, from more than one sense"],["Setting that has no effect on the story","Let the place press on the want: a deadline, a crowd, the weather"],["Describing someone else’s home place as “exotic”","Write it the way a local character would see an ordinary day there"]]}
+      {table:[["Mistake","Better"],["Jumping into another character’s thoughts mid-scene","Show what your point-of-view character sees or hears, or change point of view at a break"],["A close-third narrator who knows things the character can’t","Keep to what the character can see, hear, remember or guess"],["Moving between past and present tense by accident","Choose one tense and stay in it, unless you have a reason to move in time"],["Setting as a list of objects","A few details the character would notice, from more than one sense"],["Setting that has no effect on the story","Let the place press on the want: a deadline, a crowd, the weather"],["Describing someone else’s home place as “exotic”","Write it the way a local character would see an ordinary day there"]]}
     ]},
     {h:"Key words", body:[{terms:["point-of-view","first-person-narrator","close-third-person","omniscient-narrator","head-hopping","unreliable-narrator","story-setting"]}]}
    ],
@@ -525,7 +525,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       {ex:"“You’re not hungry?” Grandma Zofia lifted the lid, and steam filled the kitchen.\n\n“I ate at school.” Tomek pulled on one shoe.\n\n“At school they give you a sandwich. A sandwich is not dinner. A sandwich is bread with plans.”\n\n“It was a big sandwich, Babcia.”\n\n“I made pierogi. The cabbage ones, with fried onions on top.”\n\nHe stopped with the second shoe in his hand. “The ones with the burned edges?”\n\n“Only a little burned. The way your grandfather liked them. He used to say the burned ones were the cook’s mistake, so they belonged to him.”\n\n“I remember. He took them off my plate.”", label:"A model scene (179 words, about 70% dialogue)"},
       {ex:"“Every Sunday. Forty years, and he never once asked first.” She turned the gas down low. “But you’re busy. Your friends are waiting. Go, go. I’ll put some in a box for tomorrow.”\n\nHis phone buzzed in his pocket. He didn’t look at it.\n\n“Are there any burned ones left?”\n\n“There are always burned ones left.”\n\n“Then ten minutes,” he said.\n\n“Ten minutes,” she said, and put the burned ones on his plate.", label:"The model scene, continued"},
-      {list:["**The want and the resistance:** she wants him to stay; he wants to go. Neither says so.","**Subtext:** the pierogi, the burned edges and the grandfather carry the real meaning: she misses her husband and is lonely, and Tomek understands. (*Babcia* is Polish for grandma.)","**Beats:** she lifts the lid, he pulls on his shoes, she turns the gas down, and he doesn’t look at his phone. Each one shows a feeling.","**“Said” is the only tag.** It appears twice, at the end, where the repeated words matter.","**The turn:** “Ten minutes” is a small change, shown, not explained. The burned ones now go on his plate, so he takes his grandfather’s place."]}
+      {list:["**The want and the resistance:** she wants him to stay; he wants to go. Neither says so.","**Subtext:** the pierogi, the burned edges and the grandfather carry the real meaning: she misses her husband and is lonely, and Tomek understands. (*Babcia* is Polish for grandma.)","**Beats:** she lifts the lid, he pulls on his shoes, she turns the gas down, and he doesn’t look at his phone. Each one shows a feeling.","**“Said” is the only tag.** It appears twice, at the end, where the repeated words matter.","**The turn:** “Ten minutes” shows a small change without explaining it. The burned ones now go on his plate, so he takes his grandfather’s place."]}
     ]},
     {h:"Listen to your dialogue", body:[
       {h:"Your turn 3"},
@@ -595,7 +595,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your reading, listening and writing this week. You can do it at any time and come back to the lesson later. Don’t record people or write down private conversations.",
      tasks:[
-      {t:"Listen like a writer", how:["When you hear people talk in public, notice the shape of speech, not the content: how often people interrupt, repeat or leave sentences unfinished.","Don’t write down what strangers say. Note only patterns, such as “People answered questions with questions.”"]},
+      {t:"Listen like a writer", how:["When you hear people talk in public, notice the shape of speech: how often people interrupt, repeat or leave sentences unfinished.","Don’t write down what strangers say. Note only patterns, such as “People answered questions with questions.”"]},
       {t:"Study one scene", how:["Choose a page of dialogue from a novel, a story or a TV script you like.","Count the tags. How many are “said” or “asked”? How many lines have no tag at all?","Find one line with subtext. What does the character mean but not say?"]},
       {t:"Reflect", how:["Was punctuation or subtext harder for you?","Which line in your own scene sounds most like a real person? Why?"]}
      ],
@@ -674,7 +674,7 @@ ICA.addUnit({
       {h:"Compare your own stories"},
       "Now compare your own two stories. In the lab, tap **⇄ Before and after**: **Both texts** shows them side by side, and **Changes marked** shows every word you added or cut. Ask:",
       {list:["Which story has a clearer want? Where does the reader first see it?","Which one has a real choice at the turning point?","Did the point of view change by accident in either version?","What did you cut or start later in the second story?","Which last line do you like more, and why?"]},
-      "Your second story may not feel better in every way. First stories often have energy that careful ones lose. Notice what you can now do on purpose."
+      "Your second story may not feel better in every way. First stories often have energy that careful ones lose. Notice what you can do now."
     ]},
     {h:"A 50-word story", body:[
       {h:"Your turn 3"},
@@ -683,7 +683,7 @@ ICA.addUnit({
       "Two models are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"**Crumbs**\n\nEvery evening old Grandpa Felipe fed the pigeons in the plaza, and every evening the guard told him to stop. On Tuesday the guard wasn’t there. Felipe waited an hour, crumbs in his fist. On Wednesday he carried two cheese sandwiches to the guardhouse, and one small bag of crumbs.", label:"Model 1 (50 words)"},
+      {ex:"**Crumbs**\n\nEvery evening old Grandpa Felipe fed the pigeons in the plaza, and every evening the guard told him to stop. On Tuesday the guard wasn’t there. Felipe waited an hour, crumbs in his fist. On Wednesday he carried two cheese sandwiches to the guardhouse, and a bag of crumbs.", label:"Model 1 (50 words)"},
       {ex:"**Floor Six**\n\nThe elevator in Block C had been broken for three weeks. Every morning Mrs. Okafor climbed nine floors with her shopping, resting on the sixth. Today a boy from the seventh floor was waiting there with a small folding chair. “For the rest,” he said, and carried her bags home.", label:"Model 2 (50 words)"},
       {list:["**Each has a want:** Felipe wants to feed the pigeons; Mrs. Okafor wants to get home with her shopping.","**Each has an obstacle and a change:** the guard becomes a friend; a stranger becomes a helper.","**The titles add something:** “Crumbs” points to the last line; “Floor Six” names the place where the turn happens."]},
       "If your story is 49 or 52 words, keep cutting and adding until it is exactly 50. The last few words you change are often the most important ones."
@@ -762,7 +762,7 @@ ICA.addUnit({
       {t:"“Everyone agreed that Mrs. Kim was stingy.”", why:"The sentence tells us other people’s opinion. We still don’t see what Mrs. Kim does."},
       {t:"“Mrs. Kim believed that saving every coin was the most important thing.”", why:"We learn what Mrs. Kim believes, but she doesn’t do anything."},
       {t:"“Mrs. Kim used each tea bag for three days.”", ok:true, why:"Readers can see what Mrs. Kim does with the tea bag, and they work out for themselves that she’s stingy."}]},
-    {id:"w1u13-cp03", lesson:"w1u13-l2", level:2, q:"Which outline is joined by causes, not by “and then”?", options:[
+    {id:"w1u13-cp03", lesson:"w1u13-l2", level:2, q:"Which outline is joined by causes?", options:[
       {t:"Lina lost her job, and then it was spring, and then she visited her aunt by the sea, and then she came home.", why:"The events are only listed one after the other. None of them causes the next one."},
       {t:"Lina lost her job, so she sold her car. But the check bounced, so she went to find the buyer.", ok:true, why:"Each step follows from the one before, and Lina keeps making choices."},
       {t:"Lina lost her job. She felt sad and tired. It was raining, and the bus was late again.", why:"These are facts and feelings. They don’t lead from one event to the next."},

@@ -699,7 +699,7 @@ ICA.addUnit({
      "id": "t8u2-l1-x7",
      "after": 4,
      "type": "explain",
-     "q": "A colleague says, “I never put the marks on names in our visitor list. Our keyboard doesn’t have them.” Answer kindly in three or four sentences, with one practical idea.",
+     "q": "A colleague says, “I never put the marks on names in our visitor list. Our keyboard doesn’t have them.” Answer politely in three or four sentences, with one practical idea.",
      "size": "3–4 sentences",
      "model": "I know, they’re hard to find! Most of them are there, though: on the phone you can hold the letter, and on the computer we can add another layout. For the person, the mark is part of the name, just as the letters are. Shall we make a small card with the ones that we need most?",
      "points": [
@@ -726,7 +726,7 @@ ICA.addUnit({
       "how": [
        "Look at one shared keyboard: in a library, an office, a hotel, or at home.",
        "Which layout is it? Who uses it, and in which languages do they write?",
-       "Suggest one small change. You don’t have to change anything yourself."
+       "Suggest one change. You don’t have to change anything yourself."
       ],
       "write": "The keyboard: … Its layout: … The people and their languages: … One change: …"
      }
@@ -1168,7 +1168,7 @@ ICA.addUnit({
      "points": [
       "Explains that a keyboard can see all typed text",
       "Offers a safer way, such as the built-in keyboard or the official store",
-      "Stays calm"
+      "Stays polite"
      ]
     }
    ],
@@ -1353,7 +1353,7 @@ ICA.addUnit({
         "You’ll write “Dear Ms. Book.” The name is one slip away from your most common word, and it isn’t on your list."
        ]
       },
-      "You followed the rule each time, and the fourth result is still wrong. Bok is a real family name. The rule has no way to say, “I don’t know this word, and that’s fine.”"
+      "You followed the rule each time, and the fourth result is still wrong. Bok is a real family name. The rule has no way to say, “I don’t know this word, but it may be right.”"
      ]
     },
     {
@@ -1377,7 +1377,7 @@ ICA.addUnit({
      "body": [
       "Your phone learns from your messages: names, places, the way you greet your sister. Where does this learning happen? A Google team described one way in 2018. The phone does the training itself, and sends back only what changed in the model, and not the messages. Other keyboards work in other ways. You can look in the settings, turn the learning off, and delete what has been learned.",
       "The influence also runs in the other direction. In a study from 2023, 1,506 people wrote about whether social media is good for society. Some had a writing helper that had been set up to argue for one side. You could see the helper’s opinion in their texts. It also showed later, when they were asked for their own opinion.",
-      "So let the phone offer words, and ask one small question before you tap: *is this what I wanted to say?*"
+      "So let the phone offer words, and ask one question before you tap: *is this what I wanted to say?*"
      ]
     },
     {
@@ -1738,7 +1738,7 @@ ICA.addUnit({
        "mono": true
       },
       "The correct line has 23 characters. The machine wrote the number 1 for the first *l*, an *l* for the *i* in *until*, and left out the last *e*. That’s 3 mistakes: 3 ÷ 23 = 0.13, or 13%.",
-      "Now count words. Three of the four words have a mistake, so the *word* error rate is 75%. Both numbers are honest. When somebody tells you a rate, ask: of characters or of words? And on what kind of page?"
+      "Now count words. Three of the four words have a mistake, so the *word* error rate is 75%. Both numbers are correct. When somebody tells you a rate, ask: of characters or of words? And on what kind of page?"
      ]
     },
     {
@@ -2110,7 +2110,7 @@ ICA.addUnit({
       "write": "How this text was made: …"
      }
     ],
-    "proof": "Two error rates, or one honest sentence for readers."
+    "proof": "Two error rates, or one sentence for readers."
    },
    "sources": [
     {
@@ -2707,7 +2707,7 @@ ICA.addUnit({
         "**Automatic capitals.** *McNamara* becomes *Mcnamara*, and *van der Meer* becomes *Van Der Meer*."
        ]
       },
-      "None of these rules catches a liar. Someone who wants to give a false name simply types *John Smith*. The rules only stop honest people with other names."
+      "None of these rules catches a liar. Someone who wants to give a false name simply types *John Smith*. The rules only stop real people with other names."
      ]
     },
     {
@@ -2722,7 +2722,7 @@ ICA.addUnit({
     {
      "h": "When a government writes the rule",
      "body": [
-      "Sometimes the rule isn’t in a form. It’s in a regulation. Since April 21, 2022, Indonesia has had one for names on new population documents. It asks for at least two words and at most 60 characters, spaces included. Digits and punctuation marks aren’t allowed. The authority says that this makes administration easier.",
+      "Sometimes the rule is in a regulation. Since April 21, 2022, Indonesia has had one for names on new population documents. It asks for at least two words and at most 60 characters, spaces included. Digits and punctuation marks aren’t allowed. The authority says that this makes administration easier.",
       "How strict is it about the two words? In May 2022, the head of the authority called that part a recommendation. Parents who insisted on one word could have it. In July 2025, the authority sounded stricter: officials may refuse a name that doesn’t follow the rules. If you need to know what counts today, ask the office itself.",
       "You can find such a rule sensible or not. For everybody else’s forms, one thing follows: a rule for *new* documents doesn’t change the names that people already have. Many adults in Indonesia have one name, and they travel, study and work all over the world. A library in another country still needs a form that they can fill in."
      ]
@@ -2778,7 +2778,7 @@ ICA.addUnit({
         "**Separate parts only for a reason.** If a list must be sorted, ask: “Under which letter should we file your card?”",
         "**No check for spelling.** Accept marks, spaces, hyphens, apostrophes and one letter. Check only that the field isn’t empty.",
         "**Keep what was typed,** with its capitals and marks, in the database and on the card.",
-        "**A message that blames the form, not the person.** “Our card has room for 40 characters. How would you like us to shorten your name?” sounds very different from “invalid”."
+        "**A message that doesn’t blame the person.** “Our card has room for 40 characters. How would you like us to shorten your name?” sounds very different from “invalid”."
        ]
       },
       "Sometimes you do need a name exactly as it is on a passport, for a flight or for an exam. Then say so, and say why.",

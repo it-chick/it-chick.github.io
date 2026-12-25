@@ -1503,7 +1503,7 @@ ICA.addUnit({
               ]
             },
             {h:"Your turn 2"},
-            "Under the `walks` lines in the scratchpad, write the `reshape()` call yourself (from the table above, not by copying), store it as `long`, and check `nrow(long)`. Then find each person’s **total** km and the **mean** km for each **week** with `tapply()` (Unit 8).",
+            "Under the `walks` lines in the scratchpad, write the `reshape()` call yourself (use the table above, but don’t copy), store it as `long`, and check `nrow(long)`. Then find each person’s **total** km and the **mean** km for each **week** with `tapply()` (Unit 8).",
             {
               ex:"[1] 9\nAmara Kenji Lucía \n   36    28    45 \n       1        2        3 \n11.66667 11.66667 13.00000 ",
               label:"Expected output (after nrow, the two tapply lines)",
@@ -1790,7 +1790,7 @@ ICA.addUnit({
           h:"When rows multiply",
           body:[
             "**Answer to Your turn 3.** `merge(staff, shifts, by = \"id\", all.x = TRUE)`. Then `tot <- aggregate(hours ~ id, data = shifts, FUN = sum)` and `merge(staff, tot, by = \"id\", all.x = TRUE)`.",
-            "A join gives one row **per match**. When a key appears several times on one side, the other side’s values are copied onto each of those rows. That is fine for listing visits. It is a trap for summaries:",
+            "A join gives one row **per match**. When a key appears several times on one side, the other side’s values are copied onto each of those rows. That works for listing visits. It is a trap for summaries:",
             {code:"m <- merge(people, visits, by = \"id\")\nmean(m$age)\nmean(people$age)", lang:"r", label:"Base R"},
             {ex:"[1] 35.66667\n[1] 32.25", label:"Output", mono:true},
             "The “mean age” from the joined table is wrong for people. It counts Amara’s age twice and Mei’s three times, and it leaves out Tomas. The true mean age of the four people is 32.25. No error, no warning: just a wrong number. Lesson 10 calls this a **silent failure**.",
@@ -2027,7 +2027,7 @@ ICA.addUnit({
               lang:"r",
               label:"Type this"
             },
-            "**Expected:** one scatterplot. Group A’s six people are orange dots and group B’s six are blue triangles (`pch = 17`). A legend in the top-left corner explains both. Then try the setting mistake on purpose: change `col = cols[survey$group]` to `col = \"red\"` and run. Every point turns red, and the legend no longer matches."
+            "**Expected:** one scatterplot. Group A’s six people are orange dots and group B’s six are blue triangles (`pch = 17`). A legend in the top-left corner explains both. Then make the setting mistake: change `col = cols[survey$group]` to `col = \"red\"` and run. Every point turns red, and the legend no longer matches."
           ]
         },
         {
@@ -2085,7 +2085,7 @@ ICA.addUnit({
               lang:"txt",
               label:"The key lines of R’s error (ggplot2 3.5 or later; the wording can differ a little)"
             },
-            "It is fine to pipe data **into** `ggplot()` and then switch to `+`. Put the `|>` or the `+` at the end of each line:",
+            "You can pipe data **into** `ggplot()` and then switch to `+`. Put the `|>` or the `+` at the end of each line:",
             {
               code:"survey |>\n  filter(group == \"B\") |>\n  ggplot(aes(x = hours, y = score)) +\n  geom_point()",
               lang:"r",
@@ -2213,7 +2213,7 @@ ICA.addUnit({
               "In RStudio, load the tidyverse and make `survey` as in Lesson 1’s Apply task 3.",
               "Make the scatterplot of score against hours, colored and shaped by group. Add `geom_smooth(method = \"lm\")`. Then try `facet_wrap(~ group)` instead of color.",
               "Make a histogram of hours with `binwidth = 1`, then `binwidth = 3`. Does the story change?",
-              "Break it on purpose: put `color = \"blue\"` inside `aes()` and look at the legend; move a `+` to the start of a line and read the error. Fix both."
+              "Break it: put `color = \"blue\"` inside `aes()` and look at the legend; move a `+` to the start of a line and read the error. Fix both."
             ]
           }
         ],
@@ -2349,7 +2349,7 @@ ICA.addUnit({
             {
               list:[
                 "**PNG** is a **pixel** image: a grid of colored dots, for web pages, slides and documents. **[[dpi]]** means “dots per inch”: how many pixels go into each inch. So the width in pixels is inches × dpi. 16 cm is 16 ÷ 2.54 = 6.3 inches, and 6.3 × 300 ≈ 1,890 pixels.",
-                "**PDF** and **SVG** are **vector** formats: they store shapes, not dots, so they stay sharp at any size. They are good for print. (SVG needs the svglite package.)",
+                "**PDF** and **SVG** are **vector** formats: they store shapes instead of dots, so they stay sharp at any size. They are good for print. (SVG needs the svglite package.)",
                 "Without `plot =`, `ggsave()` saves the last chart you looked at. Naming the chart is safer in scripts.",
                 "Without `width` and `height`, the size comes from your plot window, so it changes from day to day. Set them, and you get the same file every time."
               ]
@@ -2380,7 +2380,7 @@ ICA.addUnit({
               ]
             },
             {
-              key:"Finishing a chart well is also part of being honest: a title that states the point, labels with units, safe colors and a zero baseline for bars. In ggplot2 use `labs()`, a scale, a theme and `ggsave()`; in base R, `main`, `xlab`, `ylab`, `palette.colors()` and `par()`."
+              key:"A well-finished chart helps readers to understand it correctly: a title that states the point, labels with units, safe colors and a zero baseline for bars. In ggplot2 use `labs()`, a scale, a theme and `ggsave()`; in base R, `main`, `xlab`, `ylab`, `palette.colors()` and `par()`."
             }
           ]
         }
@@ -2771,7 +2771,7 @@ ICA.addUnit({
           h:"What AI assistants do well, and badly, with data",
           body:[
             {lead:"AI assistants are fast, fluent helpers for data work. They’re also confident when they’re wrong, and they never see your data the way you do."},
-            "Chatbots and coding assistants run on [[large-language-model|large language models]] (Track 1, Unit 6 explains how in {{ai-chatbot-accuracy}}). Some only write text. Others can also **run code** in a sandbox and show you the code and its output. Either way, what comes back is a draft to check, not a result to quote.",
+            "Chatbots and coding assistants run on [[large-language-model|large language models]] (Track 1, Unit 6 explains how in {{ai-chatbot-accuracy}}). Some only write text. Others can also **run code** in a sandbox and show you the code and its output. Either way, what comes back is a draft to check.",
             {
               table:[
                 ["Usually helpful", "Check every time"],
@@ -2828,7 +2828,7 @@ ICA.addUnit({
         {
           h:"Silent failures: missing values, joins and translations",
           body:[
-            "Code can pass a small, neat test and still fail on real data, often as a **[[silent-failure|silent failure]]**: no error, wrong answer. After each step, check the rows (`nrow()`), the missing values (`colSums(is.na(survey))`) and the ranges (`range()`). Suppose person 5 left their score blank. Nobody did in our practice survey, so the second line below makes it blank on purpose:",
+            "Code can pass a neat test and still fail on real data, often as a **[[silent-failure|silent failure]]**: no error, wrong answer. After each step, check the rows (`nrow()`), the missing values (`colSums(is.na(survey))`) and the ranges (`range()`). Suppose person 5 left their score blank. Nobody did in our practice survey, so the second line below makes it blank as a test:",
             {
               code:"survey$score[survey$id == 5] <- NA\nnrow(survey)\ncolSums(is.na(survey))\nmean(survey$score)\nmean(survey$score, na.omit = TRUE)\nmean(survey$score, na.rm = TRUE)",
               lang:"r",

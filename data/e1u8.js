@@ -1,10 +1,10 @@
 /* Academic Language · Academic Japanese Unit 8 · Presentations, seminars and keigo with professors (the last unit of the Academic Language elective) */
 ICA.addUnit({
   id:"e1u8", track:"e1", n:8, title:"Presentations, seminars and keigo with professors", icon:"🎤",
-  blurb:"How to give a 発表 in a ゼミ or at a conference, answer questions calmly and take part in discussion. How keigo works, through the five categories of 敬語の指針 (2007), and how to avoid the common mistakes. How to write to and visit professors with confidence. The unit, and the Academic Language elective, ends with a goodbye.",
+  blurb:"How to give a 発表 in a ゼミ or at a conference, answer questions and take part in discussion. How keigo works, through the five categories of 敬語の指針 (2007), and how to avoid the common mistakes. How to write to and visit professors with confidence. The unit, and the Academic Language elective, ends with a goodbye.",
   goals:[
     "Prepare a レジュメ and give a short 発表 in a ゼミ or at a conference, using the stock phrases for each stage and for describing figures",
-    "Handle 質疑応答 politely: thank, check the question, buy time, say honestly when you don’t know and offer to follow up",
+    "Handle 質疑応答 politely: thank, check the question, buy time, say so when you don’t know and offer to follow up",
     "Take part in ゼミ discussion: give opinions, agree, disagree with クッション言葉, add points and ask questions",
     "Explain the five categories of keigo in 敬語の指針 (2007) and choose the right 尊敬語, 謙譲語Ⅰ, 謙譲語Ⅱ, 丁寧語 or 美化語 form",
     "Avoid common keigo mistakes, including 二重敬語 and using 謙譲語 for a professor’s actions, and apply ウチ・ソト",
@@ -27,7 +27,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Where you’ll give a 発表", body:[
-      {lead:"At a Japanese university, a [発表]{はっぴょう} (*happyō*, a presentation) is part of ordinary study, not a rare event."},
+      {lead:"At a Japanese university, a [発表]{はっぴょう} (*happyō*, a presentation) is part of ordinary study."},
       "Much of it happens in a [[zemi|ゼミ]] (*zemi*, from the German *Seminar*): a small class led by one teacher, where students take turns presenting and then discuss. In many humanities and social science programs, students join a ゼミ, often from the third year (sometimes earlier), and stay with it until they finish their graduation thesis. Science and engineering students usually join a [研究室]{けんきゅうしつ} (a lab), which holds similar meetings. Arrangements vary by university and field.",
       {table:[
         ["Kind of 発表","What you do"],
@@ -38,7 +38,7 @@ ICA.addUnit({
         ["[学会]{がっかい}発表","A conference talk: [口頭]{こうとう}発表 (oral) or ポスター発表 (poster)"]
       ]},
       "At a [学会]{がっかい} (an academic society’s conference), each session has a [座長]{ざちょう} (the chair), who introduces speakers, keeps time and runs the questions. In a ゼミ the teacher, or a student acting as [[shikai|[司会]{しかい}]] (the chair or host), does this job.",
-      {tip:"If presenting in Japanese makes you nervous, you are not alone: many Japanese first-year students find their first ゼミ発表 hard too, because academic speaking is new for everyone. It is a skill you build with practice, not a test of your Japanese."}
+      {tip:"If presenting in Japanese makes you nervous, you are not alone: many Japanese first-year students find their first ゼミ発表 hard too, because academic speaking is new for everyone. It is a skill you build with practice."}
     ]},
     {h:"The レジュメ: a handout, not a résumé", body:[
       "The [[rejume|レジュメ]] (*rejume*, also written レジメ, or called ハンドアウト or [配布]{はいふ}資料) is the handout that goes with your talk. Listeners use it to follow you, take notes on it and come back to it in the discussion. Your teacher decides its size and length; one or two A4 pages is common.",
@@ -61,7 +61,7 @@ ICA.addUnit({
       {lead:"Japanese academic talks rely on set phrases. Learn them as chunks: they are expected, they sound right, and they give you a moment to think."},
       {table:[
         ["Stage","Phrase","Note"],
-        ["Start","「それでは、発表を始めます。」","Wait until the room is quiet"],
+        ["Start","「それでは、発表を始めます。」","Wait until people stop talking"],
         ["Name","「経済学部3年のチェン・ウェイです。」","Give your faculty and year in a ゼミ, and your university at a 学会"],
         ["Topic","「本日は、大学生のアルバイトについて発表いたします。よろしくお願いいたします。」","いたします is polite for your own action"],
         ["Outline","「本発表の構成は、次のとおりです。」","Then: まず…、次に…、最後に…"],
@@ -185,10 +185,10 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"e1u8-l2", title:"質疑応答 and ゼミ discussion", minutes:55,
-   hook:{q:"At the end of your [発表]{はっぴょう}, someone asks about a study you haven’t read. Which reply is usually best?", options:["Stay silent and wait for the next question","Answer confidently as if you had read it","「[勉強]{べんきょう}[不足]{ぶそく}で[申]{もう}し[訳]{わけ}ありませんが、その[研究]{けんきゅう}はまだ[読]{よ}んでおりません。[確認]{かくにん}いたします。」","「その[質問]{しつもん}は[関係]{かんけい}ありません。」"], answer:2, reveal:"**Say so honestly, and offer to check.** Not knowing something is normal, even for professors, and Japanese has a set, polite way to say it. Inventing an answer is far riskier: someone in the room may know the study. This lesson covers how [質疑応答]{しつぎおうとう} works, answering in four moves, buying time, asking questions yourself, and taking part in ゼミ discussion with softening phrases."},
+   hook:{q:"At the end of your [発表]{はっぴょう}, someone asks about a study you haven’t read. Which reply is usually best?", options:["Stay silent and wait for the next question","Answer confidently as if you had read it","「[勉強]{べんきょう}[不足]{ぶそく}で[申]{もう}し[訳]{わけ}ありませんが、その[研究]{けんきゅう}はまだ[読]{よ}んでおりません。[確認]{かくにん}いたします。」","「その[質問]{しつもん}は[関係]{かんけい}ありません。」"], answer:2, reveal:"**Say so, and offer to check.** Not knowing something is normal, even for professors, and Japanese has a set, polite way to say it. Inventing an answer is far riskier: someone in the room may know the study. This lesson covers how [質疑応答]{しつぎおうとう} works, answering in four moves, buying time, asking questions yourself, and taking part in ゼミ discussion with softening phrases."},
    goals:[
      "Answer questions in four moves: thank, check, answer, check again",
-     "Buy time, admit what you don’t know and offer to follow up, politely and honestly",
+     "Buy time, admit what you don’t know and offer to follow up, politely",
      "Ask a clear, polite question after someone else’s talk",
      "Give opinions, agree, disagree, add points and build on others in a ゼミ",
      "Use クッション言葉 and the 「確かに〜が、〜ではないでしょうか」 pattern to soften"
@@ -201,7 +201,7 @@ ICA.addUnit({
       {tip:"A question is a sign that someone listened. Treat even a tough 指摘 as a gift of free advice on your research, and thank the person for it."}
     ]},
     {h:"Answering in four moves", body:[
-      {fig:'<svg viewBox="0 0 340 470"><defs><marker id="e1u8a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="18" text-anchor="middle">Answering a question</text><rect class="d-lup" x="20" y="30" width="300" height="52" rx="6" stroke-width="2"/><text x="170" y="51" text-anchor="middle">1 お礼 (thank)</text><text class="s" x="170" y="70" text-anchor="middle">「ご質問ありがとうございます」</text><path class="d-ink" d="M170,82 L170,96" stroke-width="2" marker-end="url(#e1u8a2)"/><rect class="d-soft" x="20" y="98" width="300" height="52" rx="6" stroke-width="2"/><text x="170" y="119" text-anchor="middle">2 確認 (check the question)</text><text class="s" x="170" y="138" text-anchor="middle">「〜ということでしょうか」</text><path class="d-ink" d="M170,150 L90,180" stroke-width="2" marker-end="url(#e1u8a2)"/><path class="d-ink" d="M170,150 L250,180" stroke-width="2" marker-end="url(#e1u8a2)"/><text class="s" x="92" y="172" text-anchor="middle">I know</text><text class="s" x="250" y="168" text-anchor="middle">I don’t know</text><rect class="d-sage" x="10" y="184" width="155" height="120" rx="6" stroke-width="2"/><text x="87" y="206" text-anchor="middle">3 答える</text><text class="s" x="87" y="228" text-anchor="middle">Conclusion first:</text><text class="s" x="87" y="246" text-anchor="middle">「結論から</text><text class="s" x="87" y="262" text-anchor="middle">申し上げますと」</text><text class="s" x="87" y="284" text-anchor="middle">then the reason</text><rect class="d-gold" x="175" y="184" width="155" height="120" rx="6" stroke-width="2"/><text x="252" y="206" text-anchor="middle">3 正直に言う</text><text class="s" x="252" y="228" text-anchor="middle">「勉強不足で</text><text class="s" x="252" y="244" text-anchor="middle">申し訳ありませんが」</text><text class="s" x="252" y="266" text-anchor="middle">+ offer to check:</text><text class="s" x="252" y="284" text-anchor="middle">「確認いたします」</text><path class="d-ink" d="M87,304 L160,334" stroke-width="2" marker-end="url(#e1u8a2)"/><path class="d-ink" d="M252,304 L180,334" stroke-width="2" marker-end="url(#e1u8a2)"/><rect class="d-lup" x="20" y="338" width="300" height="52" rx="6" stroke-width="2"/><text x="170" y="359" text-anchor="middle">4 確認 (check you answered)</text><text class="s" x="170" y="378" text-anchor="middle">「以上ですが、よろしいでしょうか」</text><text class="s" x="170" y="418" text-anchor="middle">Thanking and checking cost a few seconds</text><text class="s" x="170" y="436" text-anchor="middle">and give you time to think.</text></svg>', alt:"A flow for answering a question: 1 thank (ご質問ありがとうございます); 2 check the question (〜ということでしょうか); then it branches. If you know, 3 answer with the conclusion first (結論から申し上げますと) and then the reason. If you don’t, 3 say so honestly (勉強不足で申し訳ありませんが) and offer to check (確認いたします). Both branches lead to 4, checking you answered (以上ですが、よろしいでしょうか).", cap:"The first two moves are polite, and they also buy you thinking time."},
+      {fig:'<svg viewBox="0 0 340 470"><defs><marker id="e1u8a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="18" text-anchor="middle">Answering a question</text><rect class="d-lup" x="20" y="30" width="300" height="52" rx="6" stroke-width="2"/><text x="170" y="51" text-anchor="middle">1 お礼 (thank)</text><text class="s" x="170" y="70" text-anchor="middle">「ご質問ありがとうございます」</text><path class="d-ink" d="M170,82 L170,96" stroke-width="2" marker-end="url(#e1u8a2)"/><rect class="d-soft" x="20" y="98" width="300" height="52" rx="6" stroke-width="2"/><text x="170" y="119" text-anchor="middle">2 確認 (check the question)</text><text class="s" x="170" y="138" text-anchor="middle">「〜ということでしょうか」</text><path class="d-ink" d="M170,150 L90,180" stroke-width="2" marker-end="url(#e1u8a2)"/><path class="d-ink" d="M170,150 L250,180" stroke-width="2" marker-end="url(#e1u8a2)"/><text class="s" x="92" y="172" text-anchor="middle">I know</text><text class="s" x="250" y="168" text-anchor="middle">I don’t know</text><rect class="d-sage" x="10" y="184" width="155" height="120" rx="6" stroke-width="2"/><text x="87" y="206" text-anchor="middle">3 答える</text><text class="s" x="87" y="228" text-anchor="middle">Conclusion first:</text><text class="s" x="87" y="246" text-anchor="middle">「結論から</text><text class="s" x="87" y="262" text-anchor="middle">申し上げますと」</text><text class="s" x="87" y="284" text-anchor="middle">then the reason</text><rect class="d-gold" x="175" y="184" width="155" height="120" rx="6" stroke-width="2"/><text x="252" y="206" text-anchor="middle">3 正直に言う</text><text class="s" x="252" y="228" text-anchor="middle">「勉強不足で</text><text class="s" x="252" y="244" text-anchor="middle">申し訳ありませんが」</text><text class="s" x="252" y="266" text-anchor="middle">+ offer to check:</text><text class="s" x="252" y="284" text-anchor="middle">「確認いたします」</text><path class="d-ink" d="M87,304 L160,334" stroke-width="2" marker-end="url(#e1u8a2)"/><path class="d-ink" d="M252,304 L180,334" stroke-width="2" marker-end="url(#e1u8a2)"/><rect class="d-lup" x="20" y="338" width="300" height="52" rx="6" stroke-width="2"/><text x="170" y="359" text-anchor="middle">4 確認 (check you answered)</text><text class="s" x="170" y="378" text-anchor="middle">「以上ですが、よろしいでしょうか」</text><text class="s" x="170" y="418" text-anchor="middle">Thanking and checking cost a few seconds</text><text class="s" x="170" y="436" text-anchor="middle">and give you time to think.</text></svg>', alt:"A flow for answering a question: 1 thank (ご質問ありがとうございます); 2 check the question (〜ということでしょうか); then it branches. If you know, 3 answer with the conclusion first (結論から申し上げますと) and then the reason. If you don’t, 3 say so (勉強不足で申し訳ありませんが) and offer to check (確認いたします). Both branches lead to 4, checking you answered (以上ですが、よろしいでしょうか).", cap:"The first two moves are polite, and they also buy you thinking time."},
       {table:[
         ["Move","Phrase"],
         ["1 Thank","「ご質問ありがとうございます。」 For a critical point: 「ご指摘ありがとうございます。」"],
@@ -210,7 +210,7 @@ ICA.addUnit({
         ["4 Check again","「以上ですが、よろしいでしょうか。」"]
       ]},
       "Move 2 matters more than it looks. Questions in a second language are easy to mishear, and questioners sometimes ask two things at once. Repeating the question in your own words fixes both problems, and it shows the room you are taking it seriously.",
-      "When a 指摘 is right, accept it: 「ご指摘のとおりです。今後、検討いたします。」 When you disagree, thank first, then explain your choice calmly: 「ご指摘ありがとうございます。ただ、本研究では〜という理由で、〜としました。」"
+      "When a 指摘 is right, accept it: 「ご指摘のとおりです。今後、検討いたします。」 When you disagree, thank first, then explain your choice: 「ご指摘ありがとうございます。ただ、本研究では〜という理由で、〜としました。」"
     ]},
     {h:"Buying time, not knowing and following up", body:[
       {table:[
@@ -222,9 +222,9 @@ ICA.addUnit({
         ["You’ll check later","「確認して、後日ご報告いたします。」"],
         ["Outside your study","「その点は、今後の課題とさせていただきます。」"]
       ]},
-      "勉強不足 (*benkyō busoku*, “not enough study”) is the set phrase for “I don’t know that yet”. It is humble without being self-punishing, and nobody will think less of you for using it. If you can give a reasoned guess, label it clearly as a guess with 推測になりますが.",
-      "「今後の課題とさせていただきます」 (“I’ll treat that as a task for future work”) is very common at conferences. Use it for points that really are beyond your current study, not as a way to avoid every hard question: listeners notice.",
-      {warn:"Never invent a source, a number or a result to fill a silence. An honest 「まだ調べておりません」 costs nothing. A made-up answer can damage your credibility for the rest of the course."}
+      "勉強不足 (*benkyō busoku*, “not enough study”) is the set phrase for “I don’t know that yet”. It is humble, and nobody will think less of you for using it. If you can give a reasoned guess, label it clearly as a guess with 推測になりますが.",
+      "「今後の課題とさせていただきます」 (“I’ll treat that as a task for future work”) is very common at conferences. Use it only for points that really are beyond your current study. Listeners notice when you use it to avoid every hard question.",
+      {warn:"Never invent a source, a number or a result to fill a silence. Saying 「まだ調べておりません」 costs nothing. A made-up answer can damage your credibility for the rest of the course."}
     ]},
     {h:"Asking a question yourself", body:[
       "Asking good questions is part of taking part, and in many ゼミ it is expected of everyone. A clear question has four parts:",
@@ -259,7 +259,7 @@ ICA.addUnit({
         ["[差]{さ}し[支]{つか}えなければ","Asking for something they might prefer not to give"],
         ["お[手数]{てすう}をおかけしますが","Asking someone to do extra work for you"],
         ["申し訳ありませんが","Before an inconvenient request or bad news"],
-        ["せっかくですが","Declining an offer kindly"]
+        ["せっかくですが","Declining an offer politely"]
       ]},
       "For disagreement, the most useful pattern is concession, then turn, then a soft claim:",
       {ex:"確かに、都市部ではそう言えると思います。（concede）\nただ、（turn）\n地方では状況が異なるのではないでしょうか。（soft claim）", label:"Example: 確かに〜。ただ、〜ではないでしょうか"},
@@ -274,7 +274,7 @@ ICA.addUnit({
         "**Watch first.** Every ゼミ has its own habits: some are lively debates, others wait for the teacher to call on people. Silence while people think is normal and doesn’t mean nobody is engaged.",
         "**Ask a 先輩** how discussion works in this ゼミ and what the teacher values."
       ]},
-      {key:"In 質疑応答 and discussion, the polite move and the useful move are the same: thank, check you understood, say your point clearly with a cushion, and be honest about what you don’t know."}
+      {key:"In 質疑応答 and discussion, the polite move and the useful move are the same: thank, check you understood, say your point clearly with a cushion, and say what you don’t know."}
     ]}
    ],
    try:[
@@ -369,7 +369,7 @@ ICA.addUnit({
         ["[[teineigo|[丁寧語]{ていねいご}]]","Polite to the listener","です、ます、（で）ございます"],
         ["[[bikago|[美化語]{びかご}]]","Makes the word itself more refined","お茶、お酒、ご飯"]
       ]},
-      "The Japanese names are *sonkeigo*, *kenjōgo* Ⅰ and Ⅱ, *teichōgo*, *teineigo* and *bikago*. Many textbooks and teachers still use the three-way system, which is fine: the five categories are a finer description of the same language, not a new language."
+      "The Japanese names are *sonkeigo*, *kenjōgo* Ⅰ and Ⅱ, *teichōgo*, *teineigo* and *bikago*. Many textbooks and teachers still use the three-way system, which is fine: the five categories are a finer description of the same language."
     ]},
     {h:"尊敬語: raising the other person", body:[
       "尊敬語 is used for the actions, states and things of the person you respect (or a third person you respect). The professor is the subject of the sentence.",
@@ -508,7 +508,7 @@ ICA.addUnit({
     {t:"Collect keigo from real life", how:["For a week, notice keigo in announcements, what store staff say, university emails or TV.","Write down five examples.","Label each with its category, and say whose action it is and who is raised."], write:"Example… category… whose action… who is raised…"},
     {t:"Explain the five categories in your own words", how:["Without looking, write one sentence explaining each of the five categories.","Add one example for each.","Then check against the lesson and the guidelines, and correct anything you got wrong."], write:"尊敬語… 謙譲語Ⅰ… 謙譲語Ⅱ… 丁寧語… 美化語…"}
    ], proof:"You have three things. Ten keigo verb cards with example sentences. Five real-life examples, classified. Your own explanation of the five categories."},
-   read:[{book:"taekim", where:"Chapter 5, section 5.2 “Honorific and Humble Forms”", note:"Verb tables and patterns. It uses the simple split into honorific and humble, not the five categories."}, 
+   read:[{book:"taekim", where:"Chapter 5, section 5.2 “Honorific and Humble Forms”", note:"Verb tables and patterns. It uses the simple split into honorific and humble."}, 
      {book:"keigo", where:"第2章「敬語の仕組み」: the sections on each of the five categories", note:"The definitions and examples behind this lesson. Read one category at a time."}
    ]
   },
@@ -524,7 +524,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Mistake 1: the right verb in the wrong direction", body:[
-      {lead:"The most common keigo mistake isn’t a wrong form. It is a correct form pointed at the wrong person."},
+      {lead:"The most common keigo mistake is a correct form pointed at the wrong person."},
       "Lesson 3’s rule: 尊敬語 for the professor’s actions, 謙譲語 for yours. Under pressure, people mix them up, especially with verbs that sound polite, such as 申す, 参る and 拝見する. Each of these sentences lowers the professor by mistake, or raises the speaker:",
       {table:[
         ["✗ Wrong direction","✓ Fixed","Why"],
@@ -565,7 +565,7 @@ ICA.addUnit({
       {tip:"A good habit: write いたします or the plain polite form first. Use させていただく only when you are really asking for, or thanking for, permission."}
     ]},
     {h:"Set phrases that teachers notice", body:[
-      "Some phrases are not grammar errors at all. But many people, including many teachers, consider them unsuitable when speaking to someone senior. Most business-etiquette and university guides advise the following. Treat them as widely held expectations, not as rules of grammar.",
+      "Some phrases are not grammar errors at all. But many people, including many teachers, consider them unsuitable when speaking to someone senior. Most business-etiquette and university guides advise the following. They are widely held expectations.",
       {table:[
         ["Often advised against","Usually advised instead","Why"],
         ["ご苦労さまです","お疲れさまです","ご苦労さま is felt to be said by seniors to juniors (a few guides question お疲れさま to seniors too)"],
@@ -721,7 +721,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Replying and thanking", body:[
-      "Professors often reply briefly and plainly. That is normal and not a sign they are annoyed. Keep your own reply polite, and reply promptly, ideally the same day.",
+      "Professors often reply briefly and plainly. It doesn’t mean that they are annoyed. Keep your own reply polite, and reply promptly, ideally the same day.",
       {ex:"件名：Re: 卒業論文のテーマについてのご相談（経済学部3年　レイラ・ハサン）\n\nハサンさん\n\n連絡ありがとう。水曜日の11時に研究室で話しましょう。\n関連する先行研究を2、3本読んで、簡単なメモを持ってきてください。\n\n山田", mono:true, label:"The professor’s reply"},
       {ex:"件名：Re: 卒業論文のテーマについてのご相談（経済学部3年　レイラ・ハサン）\n\n山田先生\n\nご返信いただき、ありがとうございます。\n承知いたしました。水曜日の11時に研究室へ伺います。\n先行研究のメモを準備して、持参いたします。\n\nどうぞよろしくお願いいたします。\n\nレイラ・ハサン（経済学部3年）", mono:true, label:"Leila’s reply"},
       "After the meeting, a short thank-you the same day is appreciated and gives you a written record of what was agreed:",
@@ -740,7 +740,7 @@ ICA.addUnit({
         ["「了解です」 in a reply","「承知いたしました」"],
         ["A file attached without a word","「〜を添付いたしましたので、ご確認ください。」"]
       ]},
-      "If something is urgent, check the university’s official procedure first. An example is being ill on the day of an exam. The procedure may require you to contact the office, not only the professor."
+      "If something is urgent, check the university’s official procedure first. An example is being ill on the day of an exam. The procedure may require you to contact the office as well as the professor."
     ]},
     {h:"Visiting a professor: アポ, オフィスアワー and the 研究室", body:[
       "A professor’s office is called their [[kenkyuushitsu|[研究室]{けんきゅうしつ}]] (*kenkyūshitsu*). The same word also means their research group or lab. Many professors hold [[office-hours|オフィスアワー]]. These are set times when students can come without an appointment. Otherwise, make an appointment (アポ, short for アポイントメント) by email, as Leila did. [研究室訪問]{けんきゅうしつほうもん} also has a special meaning: visiting a professor’s lab before applying to their graduate program, which is common in Japan.",
@@ -779,7 +779,7 @@ ICA.addUnit({
         ["🕹️ The Arcade","Quick games and flashcards that bring back what you studied"]
       ]},
       "The Codex keeps every reference entry in one place, and the Labs are always open for practice. Skills fade without use and grow with it, so come back, redo an exercise, try a new Lab challenge, or open a unit you skipped.",
-      "Wherever you go next (a degree, a job, a research project, or your own curiosity), keep learning and keep asking questions. Be kind to yourself when something is hard. Hard things are how you grow.",
+      "Wherever you go next (a degree, a job, a research project, or your own curiosity), keep learning and keep asking questions. Hard things are how you grow.",
       {key:"最後まで学んでくださり、ありがとうございました。これからも、どうぞ学び続けてください。 Thank you for learning with us all the way to the end. Please keep learning."}
     ]}
    ],
@@ -869,7 +869,7 @@ ICA.addUnit({
      {t:"Stay completely silent, because 相槌 interrupt the speaker", why:"In a Japanese conversation, people expect 相槌, because they show that you’re following."},
      {t:"Say 「了解です」 after each point, to sound more formal", why:"Many people feel that 了解 is casual. Also, 相槌 are short signals such as はい."},
      {t:"Use はい or そうなんですね instead of a bare なるほど", ok:true, why:"A bare なるほど can sound as if Hana is judging the professor’s point. With teachers, はい and そうなんですね are safe 相槌."}]},
-   {id:"e1u8-cp04", lesson:"e1u8-l2", level:2, q:"In 質疑応答, a teacher points out that Ana interviewed only eight people. Ana chose a small number on purpose, to interview each person in depth. Which reply is best?", options:[
+   {id:"e1u8-cp04", lesson:"e1u8-l2", level:2, q:"In 質疑応答, a teacher points out that Ana interviewed only eight people. Ana chose a small number so that she could interview each person in depth. Which reply is best?", options:[
      {t:"「それは違います。8名で十分だと思います。」", why:"Ana disagrees bluntly, without a thank-you or a reason. She should thank the teacher first, then explain her choice calmly."},
      {t:"「勉強不足で申し訳ありませんが、まだ調べておりません。」", why:"You say this when you don’t know something yet. Ana knows why she chose eight people, so she should explain."},
      {t:"「ご指摘ありがとうございます。ただ、本研究では一人ひとりに詳しく話を聞くため、対象者を8名としました。」", ok:true, why:"Ana thanks the teacher for the 指摘, then turns with ただ and calmly gives the reason for her choice."},

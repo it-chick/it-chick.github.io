@@ -168,7 +168,7 @@ ICA.addUnit({
         "**Pass 2 (up to an hour).** Read the paper with care but skip fine detail such as proofs. Look closely at figures and tables, and mark references you want to follow up. Afterwards you should be able to summarize the main point, with supporting evidence, to someone else.",
         "**Pass 3 (several hours for a beginner).** Try to rebuild the work in your head: if you had the same question, how would you have done it? Where does your version differ? This exposes hidden assumptions and weak spots."
       ]},
-      {tip:"Keshav wrote for computer science. The same idea works in any field, but the reading speeds won’t be the same: a dense economics paper or a paper in your second language can take several times longer. That’s normal, not a failing."}
+      {tip:"Keshav wrote for computer science. The same idea works in any field, but the reading speeds won’t be the same: a dense economics paper or a paper in your second language can take several times longer."}
     ]},
     {h:"A practical reading order", body:[
       "For an IMRaD paper, many researchers read in this order during the first two passes:",
@@ -303,7 +303,7 @@ ICA.addUnit({
       {ex:"Suppose an observational study finds that people who drink more tea have fewer heart problems. Before concluding tea protects the heart, ask: do tea drinkers also differ in smoking, income or diet? Each of those could be a confounder. The authors may adjust for some of them statistically, but they can only adjust for what they measured.", label:"Example"}
     ]},
     {h:"Effect size: how big is the difference?", body:[
-      "The most important number in most quantitative results is the [[effect-size|effect size]]: how big the difference or relationship is. It answers the question you actually care about, “how much?”, not just “is there anything?”.",
+      "The most important number in most quantitative results is the [[effect-size|effect size]]: how big the difference or relationship is. It answers the question you actually care about: “how much?”",
       "Effect sizes come in two main forms.",
       {list:[
         "**Raw (unstandardized):** in the study’s own units, such as “4 points higher on a 100-point test”, “2.5 kg lighter” or “11 minutes more sleep”. These are the easiest to judge if you know the scale.",
@@ -433,7 +433,7 @@ ICA.addUnit({
     {h:"Reading p-values in practice", body:[
       {ol:[
         "Find the effect size and its confidence interval first. Ask: how big, and how sure?",
-        "Then read the p-value as one more clue about how well the data fit the null model, not as a verdict.",
+        "Then read the p-value as one more clue about how well the data fit the null model.",
         "Ask whether the main outcome was stated in advance, and how many tests were run.",
         "Treat ‘not significant’ as ‘not shown’, not ‘shown not to exist’, unless the interval is narrow around zero.",
         "Look for other studies. One p-value from one study rarely settles a question."
@@ -673,14 +673,14 @@ ICA.addUnit({
     {h:"What critical appraisal is", body:[
       {lead:"Reading critically doesn’t mean looking for reasons to reject a paper. It means deciding, fairly and for stated reasons, how much to trust it and for what."},
       "[[critical-appraisal-term|Critical appraisal]] is a structured judgment of how far you can trust a study, what its results are, and how relevant it is. Compare it with a building survey before you buy a house. The surveyor doesn’t refuse every house with a crack. The surveyor notes which cracks matter, how much, and what they mean for you. Every study has limitations. The question is whether they’re serious enough to change the conclusion you would draw.",
-      "Appraisal also depends on your purpose. A small, honest pilot study can be perfectly good for “is this worth investigating?” and useless for “should every hospital do this?”.",
+      "Appraisal also depends on your purpose. A small pilot study can work well for “is this worth investigating?” and useless for “should every hospital do this?”.",
       "Appraisal has two sides. One is internal: is the study itself sound? The other is external: does it apply to your situation? A flawless trial in one country’s hospitals may not transfer to a very different health system. A modest study done in a setting like yours may tell you more than a perfect one done elsewhere."
     ]},
     {h:"The core questions", body:[
       "Different checklists word them differently, but most ask the same things, in roughly the order a paper presents them.",
       {fig:'<svg viewBox="0 0 340 400"><defs><marker id="t4u3a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-lup" x="30" y="8" width="280" height="44" rx="8" stroke-width="2"/><text x="170" y="28" text-anchor="middle">1 · Question</text><text class="s" x="170" y="45" text-anchor="middle">clear and worth asking?</text><path class="d-ink" d="M170 52 V62" stroke-width="2" marker-end="url(#t4u3a5)"/><rect class="d-lup" x="30" y="66" width="280" height="44" rx="8" stroke-width="2"/><text x="170" y="86" text-anchor="middle">2 · Design</text><text class="s" x="170" y="103" text-anchor="middle">able to answer that question?</text><path class="d-ink" d="M170 110 V120" stroke-width="2" marker-end="url(#t4u3a5)"/><rect class="d-soft" x="30" y="124" width="280" height="44" rx="8" stroke-width="2"/><text x="170" y="144" text-anchor="middle">3 · Sample</text><text class="s" x="170" y="161" text-anchor="middle">who, how chosen, who dropped out?</text><path class="d-ink" d="M170 168 V178" stroke-width="2" marker-end="url(#t4u3a5)"/><rect class="d-soft" x="30" y="182" width="280" height="44" rx="8" stroke-width="2"/><text x="170" y="202" text-anchor="middle">4 · Measures</text><text class="s" x="170" y="219" text-anchor="middle">valid and reliable?</text><path class="d-ink" d="M170 226 V236" stroke-width="2" marker-end="url(#t4u3a5)"/><rect class="d-gold" x="30" y="240" width="280" height="44" rx="8" stroke-width="2"/><text x="170" y="260" text-anchor="middle">5 · Results</text><text class="s" x="170" y="277" text-anchor="middle">size, interval, all outcomes shown?</text><path class="d-ink" d="M170 284 V294" stroke-width="2" marker-end="url(#t4u3a5)"/><rect class="d-sage" x="30" y="298" width="280" height="44" rx="8" stroke-width="2"/><text x="170" y="318" text-anchor="middle">6 · Conclusions</text><text class="s" x="170" y="335" text-anchor="middle">do they match the results?</text><text class="s" x="170" y="370" text-anchor="middle">Throughout: funding, interests,</text><text class="s" x="170" y="390" text-anchor="middle">and what other studies show</text></svg>', alt:"Six stacked boxes joined by arrows: 1 Question, clear and worth asking? 2 Design, able to answer it? 3 Sample, who, how chosen, who dropped out? 4 Measures, valid and reliable? 5 Results, size, interval, all outcomes shown? 6 Conclusions, do they match the results? A note underneath says to consider funding, interests and other studies throughout.", cap:"A weakness early in the chain (a design that can’t answer the question) matters more than polish later on."},
       {table:[["Ask","Warning signs"],["Does the design fit the question?","Causal claims from a single survey; no comparison group"],["Who was studied?","Volunteers only; many dropouts; groups unlike the people you care about"],["Were the measures sound?","Questionnaires that were not validated. Outcomes that were self-reported when they could have been measured (see [[validity]] and [[reliability]])"],["Are the results complete?","Only significant outcomes reported; effect sizes without intervals"],["Do the conclusions follow?","Stronger words in the abstract than the results support"]]},
-      "Finally, the Discussion should state the [[study-limitations|limitations]]. Honest, specific limitations are a good sign. If you can spot a serious problem the authors don’t mention, note it."
+      "Finally, the Discussion should state the [[study-limitations|limitations]]. Specific limitations are a good sign. If you can spot a serious problem the authors don’t mention, note it."
     ]},
     {h:"Spotting spin", body:[
       "[[spin-research|Spin]] is reporting that makes results look more favorable or certain than they are. It is usually subtle, and often unintentional.",
@@ -719,7 +719,7 @@ ICA.addUnit({
     {h:"Using AI without being misled", body:[
       "AI summaries fail in predictable ways. They can [[hallucination|invent]] details or citations. They can mix up numbers from different tables, drop the limitations, or turn “associated with” into “causes”. They may summarize only the abstract, or describe a different paper with a similar title. Tools that cite passages are easier to check, but even a cited passage can be misread (see {{ai-chatbot-accuracy}}).",
       {ol:[
-        "Use the AI output as a map, not a source: it tells you where to look.",
+        "Use the AI output only to find out where to look.",
         "For every claim you might use, find the exact place in the paper (page, section, table) that supports it.",
         "Check every number against the table or figure it came from.",
         "Check that limitations, uncertainty and design caveats survived the summary.",

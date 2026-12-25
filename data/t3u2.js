@@ -257,7 +257,7 @@ ICA.addUnit({
       {key:"If you’re not sure, store data in long format. When people need to read it, show it wide."}
     ]},
     {h:"Long tables make formulas simple", body:[
-      "In a long table, one SUMIF answers “how much in February?” or “how much at station B?”. In the wide table, “February” is a column name, not a value, so no condition can pick it out. You would need a different formula for each question.",
+      "In a long table, one SUMIF answers “how much in February?” or “how much at station B?”. In the wide table, “February” is a column name, so no condition can pick it out. You would need a different formula for each question.",
       {ex:"=SUMIF(B2:B10, \"feb\", C2:C10)   → 101   (62 + 30 + 9)\n=SUMIF(A2:A10, \"C\", C2:C10)     → 41    (12 + 9 + 20)", label:"Example: two questions, one pattern", mono:true},
       {h:"Your turn 2"},
       "Open the Formula Lab challenge “SUMIF: one person’s hours”. Its table is long: one row per person per day. Solve the challenge: in C10, add up Amara’s hours with `=SUMIF(A2:A9, \"Amara\", C2:C9)`. If the formula bar already holds a formula, delete it first. Expected: **11**, and the lab says the answer is right. Then use your browser’s Back button.",
@@ -323,7 +323,7 @@ ICA.addUnit({
      "Use one code for each category and one form for each ID",
      "Choose column names that work in analysis programs",
      "Keep units, notes and comments out of the value cells",
-     "Record decisions in columns, not in color, and fill every row"
+     "Record decisions in columns instead of colors, and fill every row"
    ],
    learn:[
     {h:"The first rule: be consistent", body:[
@@ -339,7 +339,7 @@ ICA.addUnit({
       "Digital Foundations Unit 9, lesson “Tidy data”, showed that COUNTIF ignores capital letters but not spaces. Programs such as R and Python are stricter: they treat `Male` and `male` as two different categories. So a column that looks fine in a spreadsheet can split into extra categories later.",
       "One quick test: count each allowed value with COUNTIF and add the counts. If the sum equals the number of filled cells, every entry is one of the allowed values.",
       {h:"Your turn 1"},
-      "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. A status column should hold only Done, Waiting or In progress. Tap A1, type `status` and tap **Enter**; the cell below is selected next. In A2:A7 type `Done`, `Waiting`, `In progress`, `done`, `Wating`, `Done`. (Yes, `Wating` is a typo on purpose.) Then tap C1 and type:",
+      "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. A status column should hold only Done, Waiting or In progress. Tap A1, type `status` and tap **Enter**; the cell below is selected next. In A2:A7 type `Done`, `Waiting`, `In progress`, `done`, `Wating`, `Done`. (Yes, the typo `Wating` belongs here.) Then tap C1 and type:",
       {ex:"=COUNTIF(A2:A7,\"Done\")+COUNTIF(A2:A7,\"Waiting\")+COUNTIF(A2:A7,\"In progress\")", label:"Type this in C1", mono:true},
       "Expected: **5**. (`done` is counted with Done, because COUNTIF ignores capitals.) In C2 type `=COUNTA(A2:A7)`, which counts every filled cell. Expected: **6**. The numbers don’t match, so one entry isn’t an allowed value. Fix A6 to `Waiting`. Expected: C1 becomes **6**, the same as C2. Use your browser’s Back button to return.",
       {lab:"practice", t:"Your turn 1: check that every entry is an allowed value (practice sheet)"}
@@ -352,7 +352,7 @@ ICA.addUnit({
         ["`longitude`","`gps_longitude`","`gps:Longitude` (symbol)"],
         ["`informant_01`","`first_informant`","`1st Inf` (starts with a digit)"],
         ["`weight_kg`","`weight` (unit in the dictionary)","`Weight (kg)` (parentheses, space)"],
-        ["`sex`","`respondent_sex`","`M/F` (a slash, and these are values, not a name)"]
+        ["`sex`","`respondent_sex`","`M/F` (a slash, and these are values)"]
       ]},
       "The table is adapted from Data Carpentry’s examples. The guidance behind it:",
       {list:[
@@ -367,7 +367,7 @@ ICA.addUnit({
       "Rename these four headers so they follow the guidance: `Weight (kg)`, `Date of visit`, `#children`, `1st language`. Type them into a sheet, or write them on paper. The answer is at the start of the next part, after a Try question."
     ]},
     {h:"Units, notes and comments have their own place", body:[
-      "**Answer to Your turn 2:** for example `weight_kg`, `visit_date`, `n_children` (or `children`) and `first_language`. Any answer with no spaces or symbols, not starting with a digit, and still clear to a stranger is fine.",
+      "**Answer to Your turn 2:** for example `weight_kg`, `visit_date`, `n_children` (or `children`) and `first_language`. Any answer works if it has no spaces or symbols, doesn’t start with a digit, and is still clear to a stranger.",
       "A value cell should hold just the value. Three common habits break this:",
       {table:[
         ["Habit","Problem","Instead"],
@@ -495,7 +495,7 @@ ICA.addUnit({
         "Numbers: **Edit → Paste and Match Style**."
       ]},
       {h:"Your turn 3"},
-      "In the sheet from Your turn 2, type `=TRIM(SUBSTITUTE(A2, CHAR(160), \" \"))` in F2. It shows Lima. Copy F2 and paste it into G2 **as values only**. Expected: when you select G2, the formula bar shows the text **Lima**, not a formula, and `=LEN(G2)` gives **4**. An ordinary paste would copy the formula instead."
+      "In the sheet from Your turn 2, type `=TRIM(SUBSTITUTE(A2, CHAR(160), \" \"))` in F2. It shows Lima. Copy F2 and paste it into G2 **as values only**. Expected: when you select G2, the formula bar shows the text **Lima** instead of a formula, and `=LEN(G2)` gives **4**. An ordinary paste would copy the formula instead."
     ]},
     {h:"Finding variants in a column", body:[
       "You don’t have to read every row to find odd entries. Two checks work in every app:",
@@ -620,7 +620,7 @@ ICA.addUnit({
       "Missing isn’t one thing. A blank income could mean the person refused, didn’t know, wasn’t asked (skipped on purpose), or that the answer sheet was lost. These mean different things. “Not asked, because they have no paid work” is an answer. “Refused” is information about the survey.",
       "Broman and Woo’s advice: don’t write the explanation **in** the value cell. Keep the value cell for the value (or the missing code), and add a column for the reason:",
       {ex:"hh_id  income  income_missing_reason\nH01    1200\nH02    NA      refused\nH03    NA      not asked (no paid work)\nH04    850", label:"A value column and a reason column", mono:true},
-      "Large surveys often use numbered reason codes instead (for example 1 = refused, 2 = don’t know). That is fine in a **separate** column described in the dictionary. Putting those numbers in the income column itself is what causes −999-style accidents."
+      "Large surveys often use numbered reason codes instead (for example 1 = refused, 2 = don’t know). You can do that in a **separate** column described in the dictionary. Putting those numbers in the income column itself is what causes −999-style accidents."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -793,7 +793,7 @@ ICA.addUnit({
     ]},
     {h:"Day first or month first?", body:[
       "Type `7/12/88`. Someone in the UK reads 7 December 1988. Someone in the US reads July 12, 1988. Your spreadsheet decides using its [[locale]]: the regional settings of the file or computer. Google Sheets: **File → Settings → Locale**. LibreOffice Calc: **Tools → Options → Language Settings → Languages**. Excel follows your computer’s region settings.",
-      "The worst case isn’t a column where every date is wrong. It is a column that is **half wrong, silently**. Here are day-first dates typed into a sheet that reads month first:",
+      "The worst case is a column that is **half wrong** without any warning. Here are day-first dates typed into a sheet that reads month first:",
       {table:[
         ["Typed (meant day first)","What a month-first sheet stores","Alignment"],
         ["`12/07/2026` (July 12)","December 7, 2026: a real date, but the wrong one","Right"],
@@ -886,7 +886,7 @@ ICA.addUnit({
    apply:{intro:"See how your own app reads dates, then record partial dates safely. Some settings are only in desktop apps.", tasks:[
      {t:"Find your date settings", app:{
        ms:["Open a blank workbook. Type `7/12/88` in A1 and press [[kbd:Enter]]. Format it as a long date (**Home → Number Format → Long Date**) to see which date Excel chose.","Desktop Excel for Windows 10 or 11: open **File → Options → Advanced** and scroll to **When calculating this workbook**. Make sure **Use 1904 date system** is not checked."],
-       google:["Open a blank spreadsheet. Type `7/12/88` in A1. Choose **Format → Number → Custom date and time** and pick a style that writes the month as a word, to see which date Sheets chose.","Open **File → Settings** and look at **Locale**. The setting belongs to this spreadsheet. It is only in Sheets in a browser on a computer, not in the phone app."],
+       google:["Open a blank spreadsheet. Type `7/12/88` in A1. Choose **Format → Number → Custom date and time** and pick a style that writes the month as a word, to see which date Sheets chose.","Open **File → Settings** and look at **Locale**. The setting belongs to this spreadsheet. It is only in Sheets in a browser on a computer."],
        libre:["Open a new spreadsheet. Type `7/12/88` in A1. Use **Format → Cells → Numbers**, category **Date**, and pick a long style to see which date Calc chose.","Open **Tools → Options → Language Settings → Languages** and look at **Locale setting**."],
        apple:["Open a blank spreadsheet. Type `7/12/88` in a cell. In the **Format** sidebar, click **Cell**, set **Data Format** to **Date & Time**, and choose a style that writes the month as a word.","New spreadsheets follow your device’s region (on a Mac, **System Settings → General → Language & Region**; on an iPhone or iPad, **Settings → General → Language & Region**)."]
      }, write:"Which date did 7/12/88 become in your app: December 7 or July 12?"},
@@ -971,9 +971,9 @@ ICA.addUnit({
        win:["Windows 10 or 11: make a folder called `raw` and save your original workbook there.","In File Explorer, right-click the file, choose **Properties**, check **Read-only** and click **OK**.","Open the file and try to save a change. Expected: the app says the file is read-only and offers to save a copy. Make your copy in a folder called `working`."],
        mac:["Make a folder called `raw` and save your original workbook there.","Select it in Finder, choose **File → Get Info**, and check **Locked**.","Duplicate it (**File → Duplicate**), move the copy to a folder called `working`, and do all further work there."],
        chromeos:["Open the original in Google Sheets and choose **File → Make a copy**; add `_working` to the name.","In the original, choose **Data → Protect sheets and ranges**, add the sheet, and set who can edit it to only you (or **Show a warning when editing this range**).","Do all further work in the copy."],
-       phone:["In the Google Sheets app, open the original, tap **⋮** and choose **Share & export → Make a copy**. Add `_working` to the name.","Protecting a sheet (**Data → Protect sheets and ranges**) needs a browser. Until then, never edit the original.","**Phone only?** That is enough for now: the copy is where all changes go."]
+       phone:["In the Google Sheets app, open the original, tap **⋮** and choose **Share & export → Make a copy**. Add `_working` to the name.","Protecting a sheet (**Data → Protect sheets and ranges**) needs a browser. Until then, never edit the original.","**Phone only?** For now, the copy is all you need. Make all changes there."]
      }},
-     {t:"Set up a project folder", how:["In Google Drive (or File Explorer on a computer), make a folder for one small project with three folders inside: `raw`, `working`, `output`.","Put the original in `raw`, the working copy in `working`, and leave `output` empty for Lesson 11.","Add your README from Lesson 7 at the top of the project folder."], write:"Your folder names, and which file is in each"}
+     {t:"Set up a project folder", how:["In Google Drive (or File Explorer on a computer), make a folder for one project with three folders inside: `raw`, `working`, `output`.","Put the original in `raw`, the working copy in `working`, and leave `output` empty for Lesson 11.","Add your README from Lesson 7 at the top of the project folder."], write:"Your folder names, and which file is in each"}
    ], proof:"A read-only (or untouched) original, a working copy, an EXACT comparison that found 3 changes, and a three-line cleaning log."},
    read:[
     {book:"dcss", where:"Data Organization in Spreadsheets for Social Scientists → “Formatting Data Tables in Spreadsheets”, section “Keeping track of your analyses”"}
@@ -1037,7 +1037,7 @@ ICA.addUnit({
       "On a new sheet, type `members` in C1 and these values in C2:C6: `7`, `45`, `2.5`, (leave C5 empty), `12`. No rule this time: this is data that arrived some other way. In D2 type the check formula above and fill it down to D6 (on a phone: copy D2, select D3:D6 and paste). Expected: **TRUE, FALSE, FALSE, FALSE, TRUE**. Then `=COUNTIF(D2:D6, FALSE)` should give **3** rows to check.",
       "**Extra practice.** Open the practice sheet (link below) and clear it if needed. Type `7`, `45`, `2.5`, `12` and `30` in A1:A5. In B1 type `=COUNTIF(A1:A5,\">30\")`. Expected: **1** (only 45 is above the limit). In B2 type `=COUNTIF(A1:A5,\">=30\")`. Expected: **2**, because 30 itself now counts. Your rule allows 30, so `\">30\"` is the right test.",
       {lab:"practice", t:"Extra practice: count values above a limit (practice sheet)"},
-      {key:"Validation is a seatbelt, not a guarantee. Set rules before entry, and check after every paste or import."}
+      {key:"Validation helps, but it can’t catch every mistake. Set rules before entry, and check after every paste or import."}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1087,7 +1087,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 11 · Exporting a CSV that says what you mean ===================== */
   {id:"t3u2-l11", title:"Exporting a CSV that says what you mean", minutes:85,
-   hook:{q:"A cell holds 1.26 but is formatted to show one decimal place, so it shows 1.3. You save the sheet as a CSV file in LibreOffice Calc with the default settings. What number is written in the file?", options:["1.26","1.3","1","Both, separated by a space"], answer:1, reveal:"**1.3.** LibreOffice’s CSV export has an option, “Save cell content as shown”, that is on by default, so it writes what the cell shows, not the full value. Excel’s CSV export also writes values as they are shown. The precision you hid is gone from the file. This lesson shows how to export a CSV that contains exactly what you mean, and how to check it."},
+   hook:{q:"A cell holds 1.26 but is formatted to show one decimal place, so it shows 1.3. You save the sheet as a CSV file in LibreOffice Calc with the default settings. What number is written in the file?", options:["1.26","1.3","1","Both, separated by a space"], answer:1, reveal:"**1.3.** LibreOffice’s CSV export has an option, “Save cell content as shown”, that is on by default, so it writes only what the cell shows. Excel’s CSV export also writes values as they are shown. The precision you hid is gone from the file. This lesson shows how to export a CSV that contains exactly what you mean, and how to check it."},
    goals:[
      "Explain why a CSV file holds what the cells show",
      "Set number, date and code columns before exporting",
@@ -1109,7 +1109,7 @@ ICA.addUnit({
     {h:"The file holds what the cell shows", body:[
       "A CSV holds **text**. When an app writes one, it turns each value into characters, and the usual choice is the text the cell **shows**. LibreOffice Calc calls this **Save cell content as shown**, and it is on by default. Excel’s CSV export also writes values as they are shown. So the format you chose for the screen becomes the data:",
       {ex:"Cell holds    Shown as        CSV contains\n1.26          1.3             1.3\n2026-04-03    03/04/2026      03/04/2026\n2026-04-03    2026-04-03      2026-04-03\n0412555019    0412555019      0412555019   (stored as text)", label:"Exported with LibreOffice Calc’s default settings", mono:true},
-      "Digital Foundations Unit 9, lesson “Formats, rounding and codes”, showed that a format changes only the look, while ROUND changes the value. For export, decide on purpose: show all the decimals that were measured, or round the value itself.",
+      "Digital Foundations Unit 9, lesson “Formats, rounding and codes”, showed that a format changes only the look, while ROUND changes the value. Before an export, decide: show all the decimals that were measured, or round the value itself.",
       {h:"Your turn 1"},
       "Open the Formula Lab challenge “Round, don’t just hide”. If the formula bar already holds a formula, empty it first (tap ⌫ until it is empty, or touch and hold the text, choose **Select all** and tap ⌫ once). Type `=AVERAGE(B2:B7)` and tap **Check**. The lab says “Not quite”, because the challenge wants a rounded value. That is expected: read the answer cell, **4.166666667**. Empty the bar again, then solve the challenge with `=ROUND(AVERAGE(B2:B7),1)`. Expected: **4.2**, and the lab says it works. A CSV written from the first cell holds whatever the cell shows; from the second, it holds 4.2 because the value itself is 4.2. Use your browser’s Back button to return.",
       {lab:"fl-round", t:"Your turn 1: round the value itself"},
@@ -1151,7 +1151,7 @@ ICA.addUnit({
         "**“A CSV stores the real value, whatever the cell shows.”** Spreadsheet exports usually write what is shown. Set formats before exporting.",
         "**“A semicolon CSV is broken.”** It is the normal output where the decimal mark is a comma. Import it with the right separator.",
         "**“Garbled names mean the data is lost.”** Usually the file was read with the wrong encoding. Import it again as UTF-8.",
-        "**“Saving as .xlsx is the safest way to share data.”** It is fine for working. For sharing and archiving, plain text plus a dictionary can be read by everyone."
+        "**“Saving as .xlsx is the safest way to share data.”** It works well while you are editing. For sharing and archiving, plain text plus a dictionary can be read by everyone."
       ]}
     ]}
    ],

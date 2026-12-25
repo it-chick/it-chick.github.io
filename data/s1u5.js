@@ -8,10 +8,10 @@ ICA.addUnit({
  "blurb": "How to get better at something you do: cooking, typing, speaking, sewing, driving, music. Small parts, clear goals, useful feedback, and what to do when progress stops for a while.",
  "goals": [
   "Tell the difference between knowing about a skill and being able to do it",
-  "Plan practice with one small part and one clear goal",
+  "Plan practice with one part and one clear goal",
   "Find feedback, even when you learn alone",
   "Keep a short error log, and choose the next practice from it",
-  "Stay steady when progress can’t be seen, and choose a sensible change",
+  "Keep going when progress can’t be seen, and choose a sensible change",
   "Design four practice sessions for one small skill"
  ],
  "read": [],
@@ -284,7 +284,7 @@ ICA.addUnit({
    "id": "s1u5-cp11",
    "lesson": "s1u5-l5",
    "level": 3,
-   "q": "A swimmer’s times haven’t changed for two months. They now breathe calmly and can swim after a day at work. What’s the fairest conclusion?",
+   "q": "A swimmer’s times haven’t changed for two months. They now breathe easily and can swim after a day at work. What’s the fairest conclusion?",
    "options": [
     {
      "t": "The practice did nothing, because only the time counts in swimming",
@@ -376,7 +376,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 250\"><rect class=\"d-lup\" x=\"66\" y=\"34\" width=\"130\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><rect class=\"d-sage\" x=\"202\" y=\"34\" width=\"130\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><rect class=\"d-panel\" x=\"66\" y=\"128\" width=\"130\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"202\" y=\"128\" width=\"130\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><text x=\"131\" y=\"70\" text-anchor=\"middle\">Has read the</text><text x=\"131\" y=\"90\" text-anchor=\"middle\">bread books</text><text x=\"267\" y=\"70\" text-anchor=\"middle\">Bakes, and can</text><text x=\"267\" y=\"90\" text-anchor=\"middle\">teach a friend</text><text x=\"131\" y=\"164\" text-anchor=\"middle\">Hasn’t started</text><text x=\"131\" y=\"184\" text-anchor=\"middle\">yet</text><text x=\"267\" y=\"164\" text-anchor=\"middle\">Bakes well, says</text><text x=\"267\" y=\"184\" text-anchor=\"middle\">“Enough water”</text><text class=\"s\" x=\"32\" y=\"74\" text-anchor=\"middle\">Can</text><text class=\"s\" x=\"32\" y=\"90\" text-anchor=\"middle\">explain</text><text class=\"s\" x=\"32\" y=\"160\" text-anchor=\"middle\">Can’t</text><text class=\"s\" x=\"32\" y=\"176\" text-anchor=\"middle\">explain</text><text class=\"s\" x=\"32\" y=\"192\" text-anchor=\"middle\">yet</text><text class=\"s\" x=\"131\" y=\"22\" text-anchor=\"middle\">Can’t do it yet</text><text class=\"s\" x=\"267\" y=\"22\" text-anchor=\"middle\">Can do it</text><text class=\"s\" x=\"170\" y=\"239\" text-anchor=\"middle\">You can move in any direction.</text></svg>",
        "alt": "A square with four boxes. Top left: can explain but can’t do it yet, like someone who has read the bread books. Top right: can do both, and can teach a friend. Bottom left: hasn’t started yet. Bottom right: can do it but can’t explain it, like a baker who says “Enough water”.",
-       "cap": "Two kinds of knowing. It’s fine to be in any of these boxes. Your box only tells you what to do next."
+       "cap": "Two kinds of knowing. You can start in any of these boxes. Your box only tells you what to do next."
       }
      ]
     },
@@ -447,7 +447,7 @@ ICA.addUnit({
       {
        "ol": [
         "**Make it small.** One greeting, one seam on an old cloth, one line of a song.",
-        "**Make it safe.** Use scraps, a quiet room, a parked car, a patient friend. If a mistake could hurt someone, learn that part with a trained person beside you.",
+        "**Make it safe.** Use scraps, an empty room, a parked car, a patient friend. If a mistake could hurt someone, learn that part with a trained person beside you.",
         "**Make it real.** Do the thing itself. To speak, speak. To type, type."
        ]
       },
@@ -749,7 +749,7 @@ ICA.addUnit({
      {
       "t": "Do the first try",
       "how": [
-       "Watch or read about one small part. Stop as soon as you know what it should look like.",
+       "Watch or read about one part. Stop as soon as you know what it should look like.",
        "Do it: small, safe and real. Three tries are enough.",
        "Write down one thing that surprised your hands, your voice or your ears."
       ],
@@ -832,7 +832,7 @@ ICA.addUnit({
        "lead": "Think of something you’ve done a thousand times, such as washing dishes or writing your name. Are you still getting better at it?"
       },
       "Probably not, and there’s nothing wrong with that. Your way is good enough, so you do it without thinking and can enjoy some music while you do it. Doing something again keeps a skill alive. It doesn’t always improve it.",
-      "Practice with a purpose is different. For a short time, you pay close attention to one part that doesn’t work yet. It’s a little uncomfortable, because you’ve chosen the hard part.",
+      "Practice with a purpose is different. For a short time, you pay close attention to one part that doesn’t work yet. It’s uncomfortable, because you’ve chosen the hard part.",
       {
        "table": [
         [
@@ -962,7 +962,7 @@ ICA.addUnit({
       },
       "Read these numbers with care. They compare *people*. They don’t say that 21% of your guitar playing comes from practice.",
       "In 2019, Ericsson and a colleague answered. They said that the review had counted many kinds of practice that weren’t deliberate practice at all. With the strict meaning, they found a larger share. The debate is still open.",
-      "Both sides agree that practice helps. They argue about how much of the difference between people it can explain. And the popular rule that 10,000 hours will make you an expert? That’s a catchy number, not a research finding. You don’t need it to cook a good soup or to chat with your neighbor."
+      "Both sides agree that practice helps. They argue about how much of the difference between people it can explain. And the popular rule that 10,000 hours will make you an expert? That’s a catchy number, but research doesn’t support it as a rule. You don’t need it to cook a good soup or to chat with your neighbor."
      ]
     },
     {
@@ -1226,7 +1226,7 @@ ICA.addUnit({
      "points": [
       "Says that doing it again keeps a skill alive",
       "Says that improvement needs attention to one part",
-      "Suggests one small part and a way to check it"
+      "Suggests one part and a way to check it"
      ]
     }
    ],
@@ -1280,7 +1280,7 @@ ICA.addUnit({
      "“I couldn’t hear your name. Say it more slowly.”"
     ],
     "answer": 2,
-    "reveal": "**The one about your name.** A review of 435 studies found that feedback helps on average, but that the effect changes a lot from case to case. Feedback with more information in it tended to help more. The first comment is kind, and kindness keeps people going. The second is a number. Only the third tells you what to do in the next ten seconds."
+    "reveal": "**The one about your name.** A review of 435 studies found that feedback helps on average, but that the effect changes a lot from case to case. Feedback with more information in it tended to help more. The first comment is friendly, and friendly words keep people going. The second is a number. Only the third tells you what to do in the next ten seconds."
    },
    "learn": [
     {
@@ -1316,7 +1316,7 @@ ICA.addUnit({
      "body": [
       "In 2020, Benedikt Wisniewski and his colleagues published a review of 435 studies of feedback in learning. On average, feedback helped, with an effect of medium size.",
       "But the average hides a lot, because the effect changed from study to study. Feedback that carried more information tended to help more. A bare “right” or “wrong” carries very little. The review was about students, so a kitchen or a workshop may be a little different.",
-      "So the useful question isn’t “Did I get feedback?” It’s “**What do I know now that I didn’t know before?**” If the answer is “nothing”, thank the person warmly, and look for another source as well."
+      "So the useful question isn’t “Did I get feedback?” It’s “**What do I know now that I didn’t know before?**” If the answer is “nothing”, thank the person, and look for another source as well."
      ]
     },
     {
@@ -1366,7 +1366,7 @@ ICA.addUnit({
      "body": [
       "Here is a habit that costs nothing. After a try, wait for a moment before you look at the answer, the recording or the teacher’s face. Say to yourself: *I think that my start was good, and the last part was too quick.* Then check.",
       "You learn two things. You learn how the try went. You also learn how good your own judgment is, and one day you’ll have to work without the teacher.",
-      "It’s the same idea as closing the page before you check, in Unit 2. If the answer is always in front of you, you may depend on it. A person who only parks with the camera on may learn to follow the camera, not the street.",
+      "It’s the same idea as closing the page before you check, in Unit 2. If the answer is always in front of you, you may depend on it. A person who only parks with the camera on may learn to follow the camera and forget the street.",
       "**How often should you check?** At the start, often, because a wrong movement that you repeat a hundred times becomes a habit. Later, try three or four times, and then check them together. If the skill can hurt you or somebody else, a trained person should watch from the beginning."
      ]
     },
@@ -1682,7 +1682,7 @@ ICA.addUnit({
      "id": "s1u5-l3-x7",
      "after": 6,
      "type": "explain",
-     "q": "A friend shows you a small bag they sewed and asks, “Be honest, is it good?” Write three or four sentences that are kind and that they can use.",
+     "q": "A friend shows you a small bag they sewed and asks, “Be honest, is it good?” Write three or four friendly sentences that they can use.",
      "size": "3–4 sentences",
      "model": "I like the color, and the handles feel strong. One side is a little longer than the other, so the bag leans. Next time, you could pin both sides together before you sew. Would you like to show me how you did the handles?",
      "points": [
@@ -1848,9 +1848,9 @@ ICA.addUnit({
         ]
        ]
       },
-      "Read the last column again. It never says “be more careful” or “concentrate”. Those are wishes. A good last column has a small action that you can do, at a moment that you can name.",
+      "Read the last column again. It never says “be more careful” or “concentrate”. Those are wishes. A good last column has an action that you can do, at a moment that you can name.",
       {
-       "h": "Keep it small and kind"
+       "h": "Keep it short and friendly"
       },
       {
        "list": [
@@ -1866,7 +1866,7 @@ ICA.addUnit({
      "body": [
       "The log works when you read it. Before each session, look at the last few lines, and cover the second column. Can you still say the right way? That’s [[study-recall-practice|recall practice]], with questions made by you, for you.",
       "Once a week, look for a pattern. Do the slips come late in the evening? Do most of the mix-ups belong to one pair of signs? Then you know what your next small part is.",
-      "Cross a line out when you’ve got it right on three different days. The number three isn’t magic. It’s simply a way to make sure that it wasn’t luck, or only fresh in your mind. Crossed-out lines are lovely to look at. They’re things that you couldn’t do a few weeks ago.",
+      "Cross a line out when you’ve got it right on three different days. Three days make sure that it wasn’t luck, or only fresh in your mind. Crossed-out lines are lovely to look at. They’re things that you couldn’t do a few weeks ago.",
       {
        "warn": "Some mistakes are too costly to learn from in real life. For driving, sharp tools, gas, medicine and heights, practice the risky part with a trained person, or in a safe copy of the situation, before you do it alone."
       },
@@ -1933,7 +1933,7 @@ ICA.addUnit({
       {
        "list": [
         "**In workshops and hospitals:** teams write down near misses, so that the next person is safer.",
-        "**In sports:** a player watches the lost point again, not the whole match.",
+        "**In sports:** a player watches only the lost point again.",
         "**In a family cookbook:** a note in the margin says “less water!”"
        ]
       },
@@ -2318,7 +2318,7 @@ ICA.addUnit({
        ]
       },
       "So it can help some people, in some places, a little. It isn’t magic, and nobody should be told that they failed because they didn’t believe enough.",
-      "For adults who practice at a kitchen table, there’s a calmer way to use it. Don’t ask, “Do I believe in myself?” Ask, “**What would I change in the next session?**” Belief may help you to sit down again. A good method, useful feedback, time and rest do the rest of the work."
+      "For adults who practice at a kitchen table, there’s a more useful way to use it. Don’t ask, “Do I believe in myself?” Ask, “**What would I change in the next session?**” Belief may help you to sit down again. A good method, useful feedback, time and rest do the rest of the work."
      ]
     },
     {
@@ -2326,7 +2326,7 @@ ICA.addUnit({
      "body": [
       "You don’t have to climb all the time. Perhaps your cooking is good enough for the people at your table. Perhaps this is a year with a new baby, night shifts or a sick parent, and keeping what you have is already a success.",
       "Keeping a skill usually takes less than building it: one song on Sunday, one phone call in Spanish, one row of knitting. Write it down as a decision: *This winter, I’m keeping it.* A decision feels very different from being stuck.",
-      "And you may stop, too. If you’ve given it a fair try and it no longer gives you anything, put it down kindly. What you learned about practicing will come with you."
+      "And you may stop, too. If you’ve given it a fair try and it no longer gives you anything, put it down. What you learned about practicing will come with you."
      ]
     },
     {
@@ -2619,7 +2619,7 @@ ICA.addUnit({
       "write": "What I see: … The likely reason: … Until … , I’ll…"
      }
     ],
-    "proof": "One honest comparison, and one change or one decision with a date."
+    "proof": "One comparison, and one change or one decision with a date."
    },
    "sources": [
     {
@@ -2793,7 +2793,7 @@ ICA.addUnit({
        "ex": "The last cuts were crooked. / Keep the knife straight up and down. / Slip, I was hurrying. / Next time: when I turn the onion, I’ll stop and breathe once.\nThe small onion slipped. / Put the flat side on the board first. / Gap. / Next time: cut it in half before I do anything else.",
        "label": "From the log"
       },
-      "Look at what they *didn’t* do. They didn’t try to become a chef. They didn’t cook extra food, because every onion went into dinner. Speed isn’t in the plan either. With a sharp knife, it’s more important to cut evenly and calmly."
+      "Look at what they *didn’t* do. They didn’t try to become a chef, and they didn’t cook extra food, because every onion went into dinner. Speed isn’t in the plan either. With a sharp knife, it’s more important to cut evenly and without rushing."
      ]
     },
     {
@@ -2816,7 +2816,7 @@ ICA.addUnit({
         [
          "Explaining a delay to a customer",
          "The first sentence only",
-         "A calm caller and an angry one, played by a coworker",
+         "A friendly caller and an angry one, played by a coworker",
          "A full practice call with someone new"
         ],
         [
@@ -3082,7 +3082,7 @@ ICA.addUnit({
      "size": "3–4 sentences",
      "model": "I’d like to say who I am and why I’m calling in Turkish. The hardest part will be starting without a long pause. In the first three sessions, I’ll record myself and practice with my neighbor. On the eleventh day, I’ll do it without notes and compare it with my first recording.",
      "points": [
-      "Names one small skill",
+      "Names one skill",
       "Names the part that will need the most work",
       "Says how and when the skill will be tested after a gap"
      ]

@@ -313,7 +313,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Version A: “Who has used a supermarket checkout? This machine is the same, but for books, and it’s free! First, scan your library card, like a ticket. Next, put your book on the pad, one at a time, and wait for the beep. Last, take the little paper: it tells you when to bring the book back. Now go and choose a book and try it!”\n\nVersion B: “Welcome to the library. You don’t need to wait in line at the desk. You can use this machine. It works like a self-service checkout at a supermarket. First, scan your library card. Then place one book at a time on the pad. Finally, take your receipt. It shows the date when the book is due back. Try it today with one book.”", label:"Model answer to Your turn 3 (about 60 seconds)"},
-      "Both versions have the same three steps. Version A is warmer and simpler, with a question to start. Version B is calm and clear, and it uses a few useful words for adult learners, like “receipt” and “due back”, with their meaning shown by the context."
+      "Both versions have the same three steps. Version A is warmer and simpler, with a question to start. Version B is clear, and it uses a few useful words for adult learners, like “receipt” and “due back”, with their meaning shown by the context."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Planning only from what you want to say","Start from what listeners know, need and feel"],["Treating age, job or culture as answers","Use them as questions, then check"],["Using the words of your own team","Replace or explain jargon and short forms"],["Ignoring a worried or angry audience","Answer the worry first, then explain"],["Using all the time you were given, whatever happens","Fit the real situation: tired listeners need less"]]}
@@ -410,7 +410,7 @@ ICA.addUnit({
         "**Questions.** Who? What? When? Where? Why? How? What went wrong? What changed? What do people often get wrong about it?"
       ]},
       {ex:"Broad topic given: “our neighborhood”.\nList: the new bike lanes · the night market · the old movie theater · the flood two years ago · the community fridge · why the bus is always late · the oldest store · where to find free Wi-Fi.\nQuestion that helped: “What do newcomers always ask me?” Answer: where to find cheap, fresh food. That led to the community fridge and the night market.", label:"Example: Thandiwe’s five-minute list"},
-      "Thandiwe’s best idea came from a question about her listeners, not from the topic itself."
+      "Thandiwe’s best idea came from a question about her listeners."
     ]},
     {h:"Narrowing: the topic ladder", body:[
       "A broad topic is a large area. A talk needs a small, clear piece of it. [[topic-narrowing|Narrowing]] means going down a ladder, one step at a time, until the topic fits your time and your listeners.",
@@ -543,7 +543,7 @@ ICA.addUnit({
     {h:"Group, label, order", body:[
       "*Exploring Public Speaking* (Chapter 6) describes organizing as three steps: **grouping** similar ideas, **labeling** each group clearly, and **ordering** the groups. Here is the method with a real pile of notes.",
       {ex:"Central idea: “If you are starting to run after 40, three habits will keep you running and free of injury.”\nNotes (in the order they came): good shoes · start with walk–run intervals · rest days · warm-up walk · join a group · run slowly enough to talk · sleep · app to track runs · stretch after · friend to run with.\nGroup 1 (pace): walk–run intervals · run slowly enough to talk · warm-up walk.\nGroup 2 (recovery): rest days · sleep · stretch after.\nGroup 3 (company): join a group · friend to run with.\nLeft out: good shoes, the app (useful, but they don’t fit the three habits).\nLabels: 1. Start slower than you think. 2. Rest is part of training. 3. Run with other people.\nOrder: the first run, then the first week, then the long term.", label:"Example: Ren’s notes for a running club talk"},
-      "Ren left out two good ideas. That is normal. *Exploring Public Speaking* notes that information that fits no group may not belong in the talk at all."
+      "Ren left out two good ideas. *Exploring Public Speaking* notes that information that fits no group may not belong in the talk at all."
     ]},
     {h:"What makes a good main point", body:[
       "A [[main-point|main point]] is one of the two or three big ideas that support your central idea. Good main points share four features.",
@@ -721,7 +721,7 @@ ICA.addUnit({
       "Your reasons may differ, especially for (d). Any pattern works if it fits the purpose and the listeners can follow it."
     ]},
     {h:"Answer with PREP", body:[
-      "Now use PREP out loud. Choose a side, even if you could argue both. This is practice, not a vote.",
+      "Now use PREP out loud. Choose a side, even if you could argue both. This is only practice.",
       {h:"Your turn 3"},
       {lab:"speak", task:"a1u8-l5-s1", textLabel:"Your card", t:"Your turn 3: a PREP answer", prompt:"Choose one question from the card and answer it with PREP in about 45 seconds: your point first, one reason, one example, then your point again.", seconds:45, text:"**Choose one question and answer it with PREP.**\n\n**A.** “Should our club meet online or in person this winter?”\n\n**B.** “Should students put their phones away during lunch breaks at school?”\n\n**C.** “Is it better to learn a language with an app or in a class?”\n\n**P**oint: your answer first.\n\n**R**eason: say why.\n\n**E**xample: one example, story or fact.\n\n**P**oint: your answer again, with a next step if you can.\n\nSpeak for about 45 seconds.", rubric:["My first sentence gave my point","I gave one clear reason","I gave one example, story or fact","My last sentence repeated my point","The answer was about 45 seconds"], model:"I think our club should meet in person this winter, at least twice a month."},
       "Play it back. Could a listener say your point after hearing only your first sentence? A model is at the start of the next part."
@@ -1206,11 +1206,11 @@ ICA.addUnit({
     {h:"Example: from page to voice", body:[
       "Imagine Hana has written a report about a survey of her housing cooperative. Now she must present the results at the members’ meeting.",
       {ex:"Written: “Of the 1,947 households surveyed, 24.6% reported that the frequency of maintenance responses was unsatisfactory, while the most frequently cited priority for future investment was the replacement of the laundry facilities.”\n\nSpoken: “We heard from almost two thousand households. Thank you! Two things stood out. First, about one in four of you are unhappy with how long repairs take. Second, your top wish is clear: new washing machines.”", label:"Example: Hana’s survey results (practice figures)"},
-      "The spoken version has more sentences but fewer words in each. It rounds the numbers honestly, uses “you”, signposts the two findings and ends each sentence on its key words: “repairs take”, “new washing machines”."
+      "The spoken version has more sentences but fewer words in each. It rounds the numbers, uses “you”, signposts the two findings and ends each sentence on its key words: “repairs take”, “new washing machines”."
     ]},
     {h:"Rewrite for the ear", body:[
       {h:"Your turn 1"},
-      "Rewrite this paragraph so that it is easy to follow when heard once. Use three to five short sentences. Round the numbers honestly and use “we” or “you”.",
+      "Rewrite this paragraph so that it is easy to follow when heard once. Use three to five short sentences. Round the numbers and use “we” or “you”.",
       {ex:"“In accordance with the findings of the residents’ survey, which received 312 responses (a response rate of 41.6%), the installation of additional lighting in the parking lot was identified as the highest priority, followed by improvements to the playground equipment.”", label:"Your turn 1: a written paragraph"},
       "A model is at the start of the next part."
     ]},
@@ -1218,8 +1218,8 @@ ICA.addUnit({
       {ex:"“Thank you to everyone who answered the survey. We had 312 replies. That’s about two homes in every five. Your top wish was more lights in the parking lot. Second on the list was better playground equipment.”", label:"Model answer to Your turn 1"},
       "The model keeps 312 because it is easy to say and people like to hear it. It turns 41.6% into “about two homes in every five”. Each sentence has one idea, and the two priorities each get their own sentence."
     ]},
-    {h:"Repetition on purpose", body:[
-      "In writing, saying the same thing three times is padding. In a talk, it is a handrail. *Exploring Public Speaking* calls this [[planned-redundancy|planned redundancy]]: repeating and restating parts of a talk on purpose, so that listeners can follow and remember.",
+    {h:"Planned repetition", body:[
+      "In writing, saying the same thing three times is padding. In a talk, it is a handrail. *Exploring Public Speaking* calls this [[planned-redundancy|planned redundancy]]: deliberately repeating and restating parts of a talk, so that listeners can follow and remember.",
       "You have already met its tools in this unit:",
       {list:["the **central idea** near the start, restated at the end;","the **preview** and the **summary** (lessons 6 and 8);","**connectives** between points (lesson 7);","a **key phrase** that comes back, like Rafael’s drill in lesson 8."]},
       {tip:"Choose one short phrase for your central idea, such as “one tool, one shelf”, and use the same words each time. Listeners notice a phrase that comes back. Changing the words each time makes it harder to recognize."}
@@ -1250,7 +1250,7 @@ ICA.addUnit({
       "The model’s first sentence is the fact listeners must know: no water, when, where. There is no lead-in such as “Here’s something to plan for” before it. It drops “pursuant” and “aforementioned”, turns “09:00” into “nine in the morning”, and gives a simple action: fill some bottles."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Long sentences with clauses in the middle","Use one idea per sentence"],["Many exact numbers","Use one or two, rounded honestly or made human"],["Page words: “above”, “i.e.”, “the aforementioned”","Say what you mean in everyday words"],["“It has been decided…”","Say who decided, or use “we”"],["Saying the main point only once","Plan to say it at the start, in the body and at the end"],["Never reading the draft aloud","Read it aloud; fix stumbles and long breaths"]]}
+      {table:[["Mistake","Better"],["Long sentences with clauses in the middle","Use one idea per sentence"],["Many exact numbers","Use one or two, rounded or made human"],["Page words: “above”, “i.e.”, “the aforementioned”","Say what you mean in everyday words"],["“It has been decided…”","Say who decided, or use “we”"],["Saying the main point only once","Plan to say it at the start, in the body and at the end"],["Never reading the draft aloud","Read it aloud; fix stumbles and long breaths"]]}
     ]},
     {h:"Key words", body:[
       {terms:["oral-style","planned-redundancy"]}
@@ -1297,7 +1297,7 @@ ICA.addUnit({
       {t:"Nothing: written drafts always sound like that", why:"You can find these sentences by reading aloud, and then you can fix them."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Turn one written text into speech", how:["Choose an email, notice or report you have to tell people about.","Rewrite it for the ear: the main fact first, short sentences, “you” or “we”, and numbers rounded honestly.","Say it aloud once before you use it."]},
+     {t:"Turn one written text into speech", how:["Choose an email, notice or report you have to tell people about.","Rewrite it for the ear: the main fact first, short sentences, “you” or “we”, and rounded numbers.","Say it aloud once before you use it."]},
      {t:"Read a draft aloud", how:["Before your next talk or voice message, read your notes or draft aloud.","Mark every stumble and every place you run out of breath, and fix them."]},
      {t:"Reflect", how:["Did my sentences have one idea each?","Did I use fewer, simpler numbers?","Did my central idea come back at the end in the same key words?"]}
    ], proof:"One written text and its spoken version, with the changes you made after reading it aloud."},
@@ -1359,13 +1359,13 @@ ICA.addUnit({
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {list:["**a) Impromptu.** There is no time to prepare. A quick PREP answer works well.","**b) Manuscript.** Safety wording must be exact and the same every time.","**c) Extemporaneous.** You have time to plan and practice, and listeners will ask questions.","**d) Manuscript,** or a very full outline. Strong emotion can make you lose your words, and a written page is a safety net. It is fine to look down.","**e) Extemporaneous.** Use a short card with the guest’s name, two facts and the title of the talk. Check the name’s pronunciation first."]},
+      {list:["**a) Impromptu.** There is no time to prepare. A quick PREP answer works well.","**b) Manuscript.** Safety wording must be exact and the same every time.","**c) Extemporaneous.** You have time to plan and practice, and listeners will ask questions.","**d) Manuscript,** or a very full outline. Strong emotion can make you lose your words, and a written page is a safety net. You may look down.","**e) Extemporaneous.** Use a short card with the guest’s name, two facts and the title of the talk. Check the name’s pronunciation first."]},
       "Situation (d) shows that the choice depends on the speaker as well as the event. Some people give tributes from brief notes. Choose what lets you speak calmly."
     ]},
     {h:"Rehearse with your notes", body:[
       "*Exploring Public Speaking* (Chapter 11) gives practical advice for practice. Practice the talk:",
       {list:["**out loud,** not in your head;","**standing up,** if you will stand for the real talk;","**with your real notes,** so you know where everything is on the card;","**for time,** with a timer;","**with a listener,** if you can find one;","**recorded,** so you can hear what listeners will hear."]},
-      "Practice the ideas, not the exact sentences. Each run will sound a little different, and that is normal for extemporaneous speaking. As you learn the talk, you may need fewer key words.",
+      "Practice the ideas, not the exact sentences. In extemporaneous speaking, each run sounds a little different. As you learn the talk, you may need fewer key words.",
       "**The Speaking Lab records sound only.** Record your practice first. Then check your eyes with a mirror, a friend or a second device: look down at the card, look up, and then speak. Try not to speak while you are looking down (see {{eye-contact}})."
     ]},
     {h:"Speak from a card", body:[
@@ -1503,7 +1503,7 @@ ICA.addUnit({
       "Play your starting recording, then your final one. In your notes, answer for **each** take:",
       {ol:["What was your first sentence?","Could a listener repeat your advice in one sentence?","Did you preview or signpost your reasons?","What was your last sentence? Did you signal the end once?","How long was it?","What is the one planning habit you most want to keep?"]},
       {ex:"Start: first sentence “Okay, so, my advice is… um… try the market.” No preview. The reasons ran together with “and also”. Last line: “So yeah, that’s it.” 72 seconds.\nFinal: started with a story about getting lost on my first day. Advice in one sentence: “Walk to work for your first two weeks.” Then “Two reasons” with “First” and “Second”. Closing: “So, two weeks on foot, and you’ll know this town better than people who have lived here for years.” 88 seconds.\nThe habit I want to keep: planning the last line before I start.", label:"Model: Zainab’s comparison"},
-      "If your two takes sound similar, that is useful information too. You’ll see your planning habits most clearly in real talks that you prepare for. Choose one habit and use it on purpose the next time you speak to a group."
+      "If your two takes sound similar, that is useful information too. You’ll see your planning habits most clearly in real talks that you prepare for. Choose one habit and use it the next time you speak to a group."
     ]},
     {h:"Keep it going", body:[
       "Three small habits keep these skills growing after the unit:",
@@ -1801,7 +1801,7 @@ ICA.addUnit({
    {id:"false-ending", term:"False ending", def:"Signaling the end of a talk and then going on, often more than once: “Finally… and one last thing…”.", codex:"speech-closings"},
    {id:"clincher", term:"Clincher", def:"The strong last line of a talk, such as a call to action, a return to the opening, or a picture of the future.", codex:"speech-closings"},
    {id:"oral-style", term:"Oral style", def:"Language planned for listeners: short sentences with one idea each, everyday words, “you” and “we”, few numbers and planned repetition.", codex:"writing-for-the-ear"},
-   {id:"planned-redundancy", term:"Planned redundancy", def:"Repeating and restating key parts of a talk on purpose, through the preview, connectives and summary, so listeners can follow and remember.", codex:"writing-for-the-ear"},
+   {id:"planned-redundancy", term:"Planned redundancy", def:"Deliberately repeating and restating key parts of a talk through the preview, connectives and summary, so listeners can follow and remember.", codex:"writing-for-the-ear"},
    {id:"preparation-outline", term:"Preparation outline", def:"The full plan of a talk in sentences: purpose, opening, central idea and preview, main points with support, connectives and closing.", codex:"notes-outline-script"},
    {id:"speaking-outline", term:"Speaking notes (speaking outline)", def:"The short notes you hold while you speak: key words in large letters, the first and last lines, and cues such as PAUSE.", codex:"notes-outline-script"},
    {id:"extemporaneous-delivery", term:"Extemporaneous speaking", def:"Giving a planned, practiced talk from brief notes, choosing the exact words as you speak.", codex:"notes-outline-script"},

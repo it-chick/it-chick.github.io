@@ -5,7 +5,7 @@ ICA.addUnit({
   n:7,
   title:"IT support, and working in IT",
   icon:"🛟",
-  blurb:"The help desk from both sides. You sort and write tickets, ask questions that find the cause, explain technology with respect, and pass a problem on without losing the facts. You look at honest work with other people’s data and at dated job figures from several countries. Then you answer five tickets from people in five different moods.",
+  blurb:"The help desk from both sides. You sort and write tickets, ask questions that find the cause, explain technology with respect, and pass a problem on without losing the facts. You look at how to handle other people’s data correctly and at dated job figures from several countries. Then you answer five tickets from people in five different moods.",
   goals:[
     "Sort help requests by impact and urgency, and write a ticket that someone can act on",
     "Ask questions that find a cause without blaming anyone",
@@ -431,7 +431,7 @@ ICA.addUnit({
             "Neither of you did anything terrible. The system failed: there was no record. Next time, have an answer ready:",
             {
               ex:"“Oh no, stripes. I want to get that right, and I’ll forget it if I don’t write it down. Could you send it to the help desk with a photo of a badge? Then my manager can see it too, if I’m out.”",
-              label:"Example: a kind way to ask for a ticket"
+              label:"Example: a friendly way to ask for a ticket"
             },
             "This gives a reason, and the reason is about helping your coworker. “You have to submit a ticket” is also true, but it sounds like you’re refusing to help."
           ]
@@ -442,7 +442,7 @@ ICA.addUnit({
             {
               table:[
                 ["Where", "The same idea"],
-                ["A hospital emergency room", "The sickest person goes first, not the first to arrive"],
+                ["A hospital emergency room", "The sickest person goes first"],
                 ["A landlord’s repair line", "No heating in winter comes before a scratched door"],
                 ["An online shop’s help page", "A case number, and a status that you can check"],
                 ["Your own family’s “tech person”", "They need a list, an order and some patience too"]
@@ -591,7 +591,7 @@ ICA.addUnit({
           id:"t6u7-l1-x7",
           after:8,
           type:"explain",
-          q:"A coworker says, “Why must I send a ticket? I can tell you now, it’s faster.” Explain kindly why the ticket helps them.",
+          q:"A coworker says, “Why must I send a ticket? I can tell you now, it’s faster.” Explain politely why the ticket helps them.",
           size:"3–4 sentences",
           model:"You’re right, telling me is quick. The trouble is that I may forget it on the way to the next job, and then you wait for nothing. With a ticket, there’s a record: if I’m out tomorrow, my manager can see your problem and what we’ve tried. You can also check how it’s going without looking for me.",
           points:[
@@ -769,7 +769,7 @@ ICA.addUnit({
               table:[
                 ["Look for", "Example", "What to do with it"],
                 ["**Facts:** things someone saw", "“The page is white after I sign in.”", "Work with these"],
-                ["**Feelings:** how they are", "“I’m so fed up with this.”", "Answer them once, kindly and briefly"],
+                ["**Feelings:** how they are", "“I’m so fed up with this.”", "Answer them once, politely and briefly"],
                 ["**Guesses:** what they think the cause is", "“The server is down.”", "Keep it as a clue. Don’t treat it as true"]
               ]
             },
@@ -785,7 +785,7 @@ ICA.addUnit({
             {h:"Your turn 2"},
             "Find two facts, one feeling and one guess in this message. Then write the one question that you would ask first.",
             {
-              ex:"I am honestly losing patience. Somebody clearly deleted my photos of the summer party. The folder is there but it’s EMPTY. I opened it last Friday and everything was fine. I promised the pictures to the families.",
+              ex:"I am really losing patience. Somebody clearly deleted my photos of the summer party. The folder is there but it’s EMPTY. I opened it last Friday and everything was fine. I promised the pictures to the families.",
               label:"Example: an angry message"
             }
           ]
@@ -811,7 +811,7 @@ ICA.addUnit({
             "Many people can read a ticket, sometimes for years. Before you send one, check for these:",
             {
               list:[
-                "**Passwords and codes.** No honest help desk needs yours. If someone asks for it in a ticket, that is a reason to stop.",
+                "**Passwords and codes.** No real help desk needs yours. If someone asks for it in a ticket, that is a reason to stop.",
                 "**Other people’s details.** A screenshot of a class list can show names, phone numbers and birthdays. Crop it, or cover the names.",
                 "**Private reasons.** “I need it by noon” is enough. You don’t have to explain a medical appointment.",
                 "**A second problem.** Two problems in one ticket often means that one is forgotten. Send two."
@@ -1031,7 +1031,7 @@ ICA.addUnit({
               lead:"Trey Harris ran the email system at the University of North Carolina at Chapel Hill. One day in the mid-1990s, as he remembers it, the head of the statistics department called him with an impossible problem."
             },
             "The department couldn’t send mail farther than about 500 miles, or 800 kilometers. The caller had evidence. Specialists in the department had tested it and made a map.",
-            "Email doesn’t normally work that way, and Harris said so. But he stayed calm and asked if something had changed. A consultant had updated the department’s server a few days earlier. The consultant had said, honestly, that he hadn’t touched the email system. So Harris sent his own test messages.",
+            "Email doesn’t normally work that way, and Harris said so. But he stayed calm and asked if something had changed. A consultant had updated the department’s server a few days earlier. The consultant had said, truthfully, that he hadn’t touched the email system. So Harris sent his own test messages.",
             {
               table:[
                 ["Destination", "Distance", "Result"],
@@ -1056,7 +1056,7 @@ ICA.addUnit({
                 [
                   "Harris",
                   "Asked about changes, and then looked at the server himself",
-                  "“I didn’t touch the email” was honest, and the update still caused the fault"
+                  "“I didn’t touch the email” was true, and the update still caused the fault"
                 ]
               ]
             },
@@ -1260,7 +1260,7 @@ ICA.addUnit({
           id:"t6u7-l3-x4",
           after:4,
           type:"mcq",
-          q:"A folder of photos is missing. Which question is most likely to get a useful, honest answer?",
+          q:"A folder of photos is missing. Which question is most likely to get a useful, true answer?",
           options:[
             {t:"“You didn’t delete it by accident, did you?”", why:"The question pushes the person to say no, even if they aren’t sure."},
             {t:"“Who was careless with the shared folder?”", why:"The question looks for a guilty person, so people will try to protect themselves."},
@@ -1442,7 +1442,7 @@ ICA.addUnit({
         {
           h:"Small words that sting",
           body:[
-            "You can choose the right facts and still make a person feel small. Usually one little word does it.",
+            "You can choose the right facts and still make a person feel small. Usually one word does it.",
             {
               table:[
                 ["The sentence", "What the person hears", "Better"],
@@ -1494,7 +1494,7 @@ ICA.addUnit({
         {
           h:"When the person is upset",
           body:[
-            "People contact a help desk on bad days. Most aren’t angry with you. They are afraid of being late, of losing work or of looking foolish.",
+            "People contact a help desk on bad days. Most are afraid of being late, of losing work or of looking foolish.",
             {
               table:[
                 ["How they sound", "What may be behind it", "A first sentence"],
@@ -2085,7 +2085,7 @@ ICA.addUnit({
             "Says what the goal of the job is",
             "Gives a reason or an example",
             "Mentions clear notes or results",
-            "Answers the worry kindly"
+            "Answers the worry"
           ]
         }
       ],
@@ -2197,7 +2197,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 308\"><defs><marker id=\"t6f-u7l6\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">Who opened this staff record?</text><rect class=\"d-sage\" x=\"8\" y=\"30\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"49\" text-anchor=\"start\">Mon 9:12  finance</text><text class=\"s\" x=\"18\" y=\"67\" text-anchor=\"start\">changed the address</text><text class=\"s\" x=\"322\" y=\"49\" text-anchor=\"end\">ticket 0231</text><rect class=\"d-sage\" x=\"8\" y=\"84\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"103\" text-anchor=\"start\">Tue 14:05  help desk</text><text class=\"s\" x=\"18\" y=\"121\" text-anchor=\"start\">repaired the account</text><text class=\"s\" x=\"322\" y=\"103\" text-anchor=\"end\">ticket 0240</text><rect class=\"d-rose\" x=\"8\" y=\"138\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"157\" text-anchor=\"start\">Tue 21:47  front desk 2</text><text class=\"s\" x=\"18\" y=\"175\" text-anchor=\"start\">viewed only</text><text class=\"s\" x=\"322\" y=\"157\" text-anchor=\"end\">no ticket</text><rect class=\"d-sage\" x=\"8\" y=\"192\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"211\" text-anchor=\"start\">Thu 10:30  finance</text><text class=\"s\" x=\"18\" y=\"229\" text-anchor=\"start\">viewed the contract date</text><text class=\"s\" x=\"322\" y=\"211\" text-anchor=\"end\">ticket 0252</text><text class=\"s\" x=\"170\" y=\"262\" text-anchor=\"middle\">The line with no ticket needs a question:</text><text class=\"s\" x=\"170\" y=\"280\" text-anchor=\"middle\">“What was this for?”</text><text class=\"s\" x=\"170\" y=\"298\" text-anchor=\"middle\">There may be a good answer. The log lets you ask.</text></svg>",
               alt:"An access log with four lines for one staff record. Monday 9:12, finance changed the address, ticket 0231. Tuesday 14:05, the help desk repaired the account, ticket 0240. Tuesday 21:47, front desk 2, viewed only, no ticket. Thursday 10:30, finance viewed the contract date, ticket 0252. A note says that the line with no ticket needs a question: what was this for?",
-              cap:"A sample log. A log like this protects the person in the record, and it protects honest staff too."
+              cap:"A sample log. A log like this protects the person in the record, and it protects staff who did nothing wrong, too."
             },
             "At the help desk, you’ll be glad to have the log. If someone asks why you opened that account, the ticket number answers for you."
           ]
@@ -2205,7 +2205,7 @@ ICA.addUnit({
         {
           h:"Seven small habits",
           body:[
-            "Support workers see a lot by accident: an open email, a family photo, a list of debts. These habits make it easier to be honest.",
+            "Support workers see a lot by accident: an open email, a family photo, a list of debts. These habits make it easier to say what happened.",
             {
               ol:[
                 "**Ask first.** “May I look at your screen now?” Wait for the yes.",
@@ -2272,7 +2272,7 @@ ICA.addUnit({
             },
             {
               ex:"“I believe you, and I do this with everyone, including the director. I’m going to hang up and call you on the number in our list. It takes one minute, and it keeps your account safe.”",
-              label:"Example: a kind way to say no for now"
+              label:"Example: a polite way to say no for now"
             },
             "The rule needs to be the same for important people. An attacker may say that they are important, and that there’s no time."
           ]
@@ -2494,7 +2494,7 @@ ICA.addUnit({
           id:"t6u7-l6-x7",
           after:6,
           type:"explain",
-          q:"A coworker is annoyed: “You’ve known me for a year. Why must you call me back before you reset my password?” Explain the reason kindly.",
+          q:"A coworker is annoyed: “You’ve known me for a year. Why must you call me back before you reset my password?” Explain the reason politely.",
           size:"3–4 sentences",
           model:"You’re right, and I do recognize your voice. But a voice can be copied, and people who steal accounts often pretend to be a coworker in a hurry. If I make an exception for you, someone could use your name to get the same exception. I call everyone back, the director too, and it takes about a minute.",
           points:[
@@ -2643,7 +2643,7 @@ ICA.addUnit({
                 ["Work", "A normal day", "It may suit you if…"],
                 ["**Support**", "Talks with people, solves problems, writes notes", "You like people and variety"],
                 ["**Networks and servers**", "Plans, repairs and watches systems that must not stop", "You like to know how things fit together"],
-                ["**Security**", "Looks for signs of trouble, sets rules, trains staff", "You notice small things and stay calm"],
+                ["**Security**", "Looks for signs of trouble, sets rules, trains staff", "You notice details and don’t panic"],
                 ["**Software**", "Designs, writes and tests programs with a team", "You enjoy long puzzles"],
                 ["**Data**", "Keeps numbers correct and makes them useful", "You ask, “Is that figure right?”"],
                 ["**Projects, training, writing**", "Organizes work, teaches people, writes guides", "You explain well"]
@@ -2652,7 +2652,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 372\"><defs><marker id=\"t6f-u7l7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"85\" y=\"8\" width=\"170\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"26\" text-anchor=\"middle\">Help desk</text><text class=\"s\" x=\"170\" y=\"43\" text-anchor=\"middle\">people + problems</text><path class=\"d-ink\" d=\"M110 54 L84 92\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l7)\"/><path class=\"d-ink\" d=\"M230 54 L256 92\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l7)\"/><rect class=\"d-lup\" x=\"8\" y=\"96\" width=\"156\" height=\"58\" rx=\"9\" stroke-width=\"2\"/><text x=\"86\" y=\"121\" text-anchor=\"middle\">Networks, servers</text><text class=\"s\" x=\"86\" y=\"138\" text-anchor=\"middle\">from Units 2 and 3</text><rect class=\"d-lup\" x=\"176\" y=\"96\" width=\"156\" height=\"58\" rx=\"9\" stroke-width=\"2\"/><text x=\"254\" y=\"121\" text-anchor=\"middle\">Security</text><text class=\"s\" x=\"254\" y=\"138\" text-anchor=\"middle\">from Unit 5</text><path class=\"d-ink\" d=\"M170 54 L170 164 L86 164 L86 174\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l7)\"/><path class=\"d-ink\" d=\"M170 54 L170 164 L254 164 L254 174\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l7)\"/><rect class=\"d-sage\" x=\"8\" y=\"178\" width=\"156\" height=\"58\" rx=\"9\" stroke-width=\"2\"/><text x=\"86\" y=\"203\" text-anchor=\"middle\">Software: building,</text><text x=\"86\" y=\"220\" text-anchor=\"middle\">testing, planning</text><rect class=\"d-sage\" x=\"176\" y=\"178\" width=\"156\" height=\"58\" rx=\"9\" stroke-width=\"2\"/><text x=\"254\" y=\"203\" text-anchor=\"middle\">Training, writing,</text><text x=\"254\" y=\"220\" text-anchor=\"middle\">leading a team</text><rect class=\"d-soft\" x=\"8\" y=\"262\" width=\"324\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"288.5\" text-anchor=\"middle\">Many people stay in support, and like it</text><text class=\"s\" x=\"170\" y=\"330\" text-anchor=\"middle\">People also start in any of these boxes,</text><text class=\"s\" x=\"170\" y=\"348\" text-anchor=\"middle\">or come to them from a different job.</text></svg>",
               alt:"A map of paths from the help desk. Arrows lead from help desk, people and problems, to four boxes: networks and servers; security; software, building, testing and planning; and training, writing and leading a team. A box below says that many people stay in support, and like it. People also start in any of these boxes, or come from a different job.",
-              cap:"Common moves, and not steps on a ladder. Help desk work is a real job, not just a place to wait for another one."
+              cap:"Common moves. You can make them in any order or stay where you are: help desk work is a real job."
             },
             "The US bureau names security, network administration and software development as possible next steps from support."
           ]
@@ -2686,7 +2686,7 @@ ICA.addUnit({
                 ],
                 ["An industry certificate", "Showing a set of basics", "Whether *local* job ads name it, the exam fee, how soon it ends"],
                 ["An apprenticeship or trainee job", "Learning while you earn", "What you’ll be taught, and by whom"],
-                ["A move inside your workplace", "People who already know the organization", "Helping the IT team with one small project first"],
+                ["A move inside your workplace", "People who already know the organization", "Helping the IT team with one project first"],
                 [
                   "Helping a club, school or charity",
                   "Practice, and a real example to talk about",
@@ -2758,7 +2758,7 @@ ICA.addUnit({
                 "The teacher’s reply takes “third time” seriously",
                 "The finance worker’s reply has no blame and acts at once",
                 "The director gets one or two easy questions",
-                "The volunteer’s reply is kind and includes an identity check",
+                "The volunteer’s reply is polite and includes an identity check",
                 "No reply asks for a password"
               ]
             },
@@ -2920,12 +2920,12 @@ ICA.addUnit({
           id:"t6u7-l7-x7",
           after:4,
           type:"explain",
-          q:"A friend, 45, has worked in a restaurant for 20 years and says, “I’d like to try IT support, but I have nothing to offer.” Answer honestly: give one real strength, one limit and one small first step.",
+          q:"A friend, 45, has worked in a restaurant for 20 years and says, “I’d like to try IT support, but I have nothing to offer.” Answer with one real strength, one limit and one first step.",
           size:"4–6 sentences",
           model:"You have more to offer than you think. You’ve calmed hungry customers for 20 years, and support is full of people having a bad day. You’ll still need to learn the technical basics, and I can’t promise that you’ll find a job quickly, because it depends on where you live. As a first step, read ten local ads for support jobs and count what they ask for. You could also offer to help a club with its computers for a month, and see if you like the work.",
           points:[
             "Names a real strength from restaurant work",
-            "Is honest about a limit, such as skills to learn or an uncertain market",
+            "Names a limit, such as skills to learn or an uncertain market",
             "Suggests a small, cheap first step",
             "Makes no promise about getting a job"
           ]
@@ -2941,12 +2941,12 @@ ICA.addUnit({
               "Find one official figure from a statistics office or a government job site. Write the date and who is counted.",
               "Read five to ten job ads. Count what they call essential.",
               "Write one thing that you like about the work, and one that you wouldn’t.",
-              "Write one small step that costs nothing. “This isn’t for me” is also a good result."
+              "Write one step that costs nothing. “This isn’t for me” is also a good result."
             ],
-            write:"The work, and the place… An official figure, its date, who is counted… The ads ask most often for… I’d like… I wouldn’t like… One small step…"
+            write:"The work, and the place… An official figure, its date, who is counted… The ads ask most often for… I’d like… I wouldn’t like… One step…"
           }
         ],
-        proof:"One page with a dated figure, a count from real ads and a small next step."
+        proof:"One page with a dated figure, a count from real ads and a next step."
       },
       read:[
         {
@@ -3235,7 +3235,7 @@ ICA.addUnit({
       id:"t6u7-q16",
       lesson:"t6u7-l3",
       level:2,
-      q:"Which question asks “Did you forget to charge it?” in a kinder way?",
+      q:"Which question asks “Did you forget to charge it?” in a friendlier way?",
       options:[
         {t:"“Are you sure you know how to charge this model?”", why:"You’d sound as if you doubt that the person can do it."},
         {t:"“Could you leave it on the charger for ten minutes?”", ok:true, why:"You find out whether the battery was empty, and nobody has to admit anything."},

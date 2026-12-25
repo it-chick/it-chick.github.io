@@ -45,7 +45,7 @@ ICA.addUnit({
         ]},
         {fig:'<svg viewBox="0 0 340 250"><defs><marker id="t1u1-l1-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="9.4" y="12" width="170" height="54" rx="10" stroke-width="2"/><text x="94.4" y="35" text-anchor="middle">Input</text><text class="s" x="94.4" y="54" text-anchor="middle">keyboard, mic, camera</text><path class="d-ink" d="M94.4,67 L94.4,94" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><rect class="d-rose" x="9.4" y="98" width="170" height="54" rx="10" stroke-width="2"/><text x="94.4" y="121" text-anchor="middle">Processing</text><text class="s" x="94.4" y="140" text-anchor="middle">CPU follows the program</text><path class="d-ink" d="M94.4,153 L94.4,180" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><rect class="d-sage" x="9.4" y="184" width="170" height="54" rx="10" stroke-width="2"/><text x="94.4" y="207" text-anchor="middle">Output</text><text class="s" x="94.4" y="226" text-anchor="middle">screen, speaker, printer</text><rect class="d-gold" x="222.9" y="80" width="107.7" height="90" rx="10" stroke-width="2"/><text x="276.7" y="106" text-anchor="middle">Storage</text><text class="s" x="276.7" y="128" text-anchor="middle">keeps files</text><text class="s" x="276.7" y="144" text-anchor="middle">with the</text><text class="s" x="276.7" y="160" text-anchor="middle">power off</text><path class="d-ink" d="M181.3,114 L219.1,114" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><path class="d-ink" d="M221,136 L183.2,136" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><text class="s" x="201.2" y="106" text-anchor="middle">save</text><text class="s" x="201.2" y="154" text-anchor="middle">open</text></svg>', alt:"Diagram: Input flows down into Processing, and Processing flows down to Output. Beside Processing is Storage: Processing saves to Storage and opens from Storage, shown by two arrows in opposite directions.", cap:"The four jobs. Processing is in the middle: it takes input, saves to and opens from storage, and sends results to output."},
         {ex:"Amara takes a photo of a receipt for her small business.\n**Input:** the camera sensor captures light. Her tap on the shutter button is input too.\n**Processing:** the phone’s processor turns the sensor readings into a picture, sharpens it and makes the file smaller.\n**Storage:** the photo is saved to the phone’s storage, so it is still there tomorrow.\n**Output:** the photo appears on the screen. Later she sends it by email, which is output to another computer.", label:"Example"},
-        "Some parts do two jobs. A **touchscreen** is both input (it senses your finger) and output (it shows the picture). A **network connection** is both: messages come in and go out. That is normal. The four jobs describe what is happening, not which box a part is in.",
+        "Some parts do two jobs. A **touchscreen** is both input (it senses your finger) and output (it shows the picture). A **network connection** is both: messages come in and go out. The four jobs describe what is happening, so one part can do more than one job.",
         {h:"Your turn 1"},
         "Watch the four jobs happen on your own device.",
         {ol:[
@@ -325,7 +325,7 @@ ICA.addUnit({
       {h:"Two kinds of storage drive", body:[
         {lead:"Storage comes in two main kinds: drives with spinning disks, and drives made of memory chips."},
         {list:[
-          "A [[hdd|hard disk drive (HDD)]] stores data on spinning metal disks. A tiny arm moves across them to read and write, a little like a record player. The moving parts make it slower and easier to damage. But it gives a lot of space for the price.",
+          "A [[hdd|hard disk drive (HDD)]] stores data on spinning metal disks. An arm moves across them to read and write, a little like a record player. The moving parts make it slower and easier to damage. But it gives a lot of space for the price.",
           "A [[ssd|solid-state drive (SSD)]] stores data in **flash memory** chips with no moving parts. USB sticks and phone storage use the same kind of chips. An SSD is much faster and silent, and it survives bumps better."
         ]},
         {table:[
@@ -445,7 +445,7 @@ ICA.addUnit({
           ["Headphone jack","Small round hole","Wired headphones and microphones"],
           ["Ethernet","Like a wide telephone plug with a clip","A wired network connection to a router"]
         ]},
-        {fig:'<svg viewBox="0 0 340 330"><rect class="d-rose" x="120" y="10" width="100" height="36" rx="18" stroke-width="2"/><text x="170" y="33" text-anchor="middle">USB-C</text><text class="s" x="170" y="66" text-anchor="middle">the same plug on every cable</text><rect class="d-panel" x="10" y="80" width="320" height="44" rx="8" stroke-width="1.5"/><text x="24" y="100">Cable 1</text><text class="s" x="24" y="116">charging only</text><rect class="d-panel" x="10" y="134" width="320" height="44" rx="8" stroke-width="1.5"/><text x="24" y="154">Cable 2</text><text class="s" x="24" y="170">charging + data</text><rect class="d-sage" x="10" y="188" width="320" height="44" rx="8" stroke-width="2"/><text x="24" y="208">Cable 3</text><text class="s" x="24" y="224">charging + data + video</text><rect class="d-gold" x="10" y="246" width="320" height="76" rx="8" stroke-width="2"/><text x="170" y="270" text-anchor="middle">Video works only if</text><text class="s" x="170" y="290" text-anchor="middle">the port, the cable and the screen</text><text class="s" x="170" y="308" text-anchor="middle">all support it</text></svg>', alt:"Diagram: one USB-C plug at the top, with three cables below it that look the same. The first carries charging only, the second charging and data, the third charging, data and video. A note says video works only if the port, the cable and the screen all support it.", cap:"USB-C is a shape, not a promise. The same plug can carry different things, depending on the cable and the port."},
+        {fig:'<svg viewBox="0 0 340 330"><rect class="d-rose" x="120" y="10" width="100" height="36" rx="18" stroke-width="2"/><text x="170" y="33" text-anchor="middle">USB-C</text><text class="s" x="170" y="66" text-anchor="middle">the same plug on every cable</text><rect class="d-panel" x="10" y="80" width="320" height="44" rx="8" stroke-width="1.5"/><text x="24" y="100">Cable 1</text><text class="s" x="24" y="116">charging only</text><rect class="d-panel" x="10" y="134" width="320" height="44" rx="8" stroke-width="1.5"/><text x="24" y="154">Cable 2</text><text class="s" x="24" y="170">charging + data</text><rect class="d-sage" x="10" y="188" width="320" height="44" rx="8" stroke-width="2"/><text x="24" y="208">Cable 3</text><text class="s" x="24" y="224">charging + data + video</text><rect class="d-gold" x="10" y="246" width="320" height="76" rx="8" stroke-width="2"/><text x="170" y="270" text-anchor="middle">Video works only if</text><text class="s" x="170" y="290" text-anchor="middle">the port, the cable and the screen</text><text class="s" x="170" y="308" text-anchor="middle">all support it</text></svg>', alt:"Diagram: one USB-C plug at the top, with three cables below it that look the same. The first carries charging only, the second charging and data, the third charging, data and video. A note says video works only if the port, the cable and the screen all support it.", cap:"USB-C tells you only the shape. The same plug can carry different things, depending on the cable and the port."},
         {warn:"The same oval plug can also carry slow or fast data, and small or large amounts of charging power. A small phone charger may charge a laptop very slowly, or not at all. To know what a port can do, look for small symbols next to it, or check the maker’s spec sheet."},
         "Some USB-C ports are also labeled **Thunderbolt** (with a lightning-bolt symbol). They have the same shape and add extra speed and features. A Thunderbolt port also works with ordinary USB-C devices.",
         {h:"Your turn 1"},
@@ -490,12 +490,12 @@ ICA.addUnit({
           "**Check the operating system first.** It decides which apps you can run. If your course, workplace or favorite app needs a particular one, that settles it.",
           "**RAM:** more RAM lets you keep more open at once. If you use many tabs plus video calls, extra RAM is often what you notice most.",
           "**Storage type and size:** choose an SSD (or flash storage), not a hard disk. Leave room to grow, because many devices can’t be upgraded later.",
-          "**Processor:** for everyday tasks, almost any current processor is fine. Compare model generations, not only GHz.",
+          "**Processor:** for everyday tasks, almost any current processor will do. Compare model generations as well as GHz.",
           "**Ports:** check you can plug in what you already own (monitor, USB stick, headset) without extra adapters.",
           "**Battery, screen, weight:** battery figures are the maker’s best case. Real use is usually shorter. Read independent reviews.",
           "**Updates:** check how many years the maker promises security updates. A cheap device that stops getting updates soon is a security risk (Unit 3)."
         ]},
-        {tip:"**A rule of thumb for late 2026** (this course’s advice, not an official standard). For a Windows laptop: 8 GB of RAM is workable and 16 GB is comfortable, with an SSD of 256 GB or more. Microsoft’s official **minimum** for Windows 11 is only 4 GB of RAM and 64 GB of storage: enough to start, not enough to be comfortable. Almost any current processor with 4 or more cores is fine for everyday work, and Wi-Fi 6 and Bluetooth 5 or newer are recent enough. For a Chromebook: 8 GB of RAM and 128 GB of storage. For a phone: 128 GB of storage, or 256 GB if you film a lot of video. Always check the **recommended** (not minimum) requirements of any app you must use."},
+        {tip:"**A rule of thumb for late 2026** (this course’s advice). For a Windows laptop: 8 GB of RAM is workable and 16 GB is comfortable, with an SSD of 256 GB or more. Microsoft’s official **minimum** for Windows 11 is only 4 GB of RAM and 64 GB of storage: enough to start, not enough to be comfortable. Almost any current processor with 4 or more cores is fine for everyday work, and Wi-Fi 6 and Bluetooth 5 or newer are recent enough. For a Chromebook: 8 GB of RAM and 128 GB of storage. For a phone: 128 GB of storage, or 256 GB if you film a lot of video. Always check the **recommended** (not minimum) requirements of any app you must use."},
         {key:"For everyday work, the usual order is: the right operating system, enough RAM, an SSD with room to spare, and the ports you need. The processor’s GHz is rarely the deciding number."},
         {h:"Your turn 3"},
         "First read how Amara judges a laptop. Then judge one yourself.",
@@ -674,7 +674,7 @@ ICA.addUnit({
   /* ================= LESSON 6 · Sizes on screen and internet speeds (new, split from the old Lesson 3) ================= */
   {
     id:"t1u1-l8", title:"Sizes on screen and internet speeds", minutes:95,
-    hook:{q:"Your internet plan says **100 Mbps**. In perfect conditions, roughly how long does a **100 MB** file take to download?", options:["About 1 second","About 8 seconds","About 100 seconds","About 13 minutes"], answer:1, reveal:"About **8 seconds**. Internet speeds use **megabits** (small b) and file sizes use **megabytes** (big B), and one byte is 8 bits. So 100 MB is 800 megabits, and 800 ÷ 100 = 8 seconds. Don’t worry if you guessed 1 second: that is the most common answer, and this lesson shows the step that fixes it."},
+    hook:{q:"Your internet plan says **100 Mbps**. In perfect conditions, roughly how long does a **100 MB** file take to download?", options:["About 1 second","About 8 seconds","About 100 seconds","About 13 minutes"], answer:1, reveal:"About **8 seconds**. Internet speeds use **megabits** (small b) and file sizes use **megabytes** (big B), and one byte is 8 bits. So 100 MB is 800 megabits, and 800 ÷ 100 = 8 seconds. If you guessed 1 second, you gave the most common answer, and this lesson shows the step that fixes it."},
     goals:[
       "Explain why a “512 GB” drive shows less space in Windows",
       "Know when 1,000 or 1,024 is meant, and what GiB means",
@@ -872,7 +872,7 @@ ICA.addUnit({
         "**What you should find:** either “up to date” or an update waiting, and on Android a date. A security update date from the last two or three months is good. If it is more than a year old, check for an update: on Android, **Settings → System → Software updates** (Samsung: **Settings → Software update**). If you can’t find it, type “update” in the search box at the top of Settings. If none comes, your phone may no longer be supported. Don’t install a big update now: Lesson 10 shows how to do it safely."
       ]},
       {h:"Drivers and firmware", body:[
-        "A [[driver]] is a small piece of software that lets the operating system talk to one particular piece of hardware: a printer, a graphics chip, a webcam. Think of it as an interpreter between the OS’s general language and the device’s own. Without the right driver, a device may not work at all.",
+        "A [[driver]] is a piece of software that lets the operating system talk to one particular piece of hardware: a printer, a graphics chip, a webcam. Think of it as an interpreter between the OS’s general language and the device’s own. Without the right driver, a device may not work at all.",
         "Modern systems find and install most drivers by themselves, often through their normal update tools. For example, Windows Update delivers many drivers. If you do need one, get it from the device maker’s official support site. Never get it from a “driver updater” program advertised online.",
         "[[firmware|Firmware]] is software that is stored inside a piece of hardware and controls it at the lowest level. It is a layer between the hardware and the operating system. A computer’s start-up firmware runs before the operating system. It checks the hardware and then loads the operating system. This whole start-up is called the [[boot|boot]], and starting a device is called **booting** it. Routers, printers, earbuds, smart TVs and even keyboards have firmware. Makers release firmware updates to fix bugs and security holes.",
         {warn:"During a firmware update, keep the device plugged in and don’t turn it off. Interrupting a firmware update can leave a device unable to start."}
@@ -1075,13 +1075,13 @@ ICA.addUnit({
     id:"t1u1-l5", title:"First aid: close, restart, unfreeze", minutes:75,
     hook:{q:"Your phone has frozen and the screen won’t respond to your touch. What should you try first?", options:["A factory reset","Force it to restart, using its buttons","Take it to a repair shop","Delete some apps"], answer:1, reveal:"**Force a restart with the buttons.** A normal restart needs the screen, but every phone and computer also has a button method for when the screen is stuck. A restart clears working memory and stops whatever got stuck. It fixes a surprising number of problems without losing your files. A factory reset erases everything, so it comes last, after a backup. This lesson gives you the first steps of device first aid."},
     goals:[
-      "Follow a calm first-aid routine, changing one thing at a time",
+      "Follow a first-aid routine, changing one thing at a time",
       "Close an app properly on a phone and on a computer, including a frozen one",
       "Restart any device, and know how sleep, shut down and restart differ",
       "Force a restart when the screen doesn’t respond"
     ],
     learn:[
-      {h:"A calm first-aid mindset", body:[
+      {h:"A first-aid mindset", body:[
         {lead:"Most device problems are small, temporary and easy for you to fix, if you go step by step."},
         "Your turn 2 restarts your device, so read the note before it.",
         "First aid for people follows a routine: stay calm, make things safe, try the simple things, and know when to call a professional. Device first aid is the same.",
@@ -1096,7 +1096,7 @@ ICA.addUnit({
         "This lesson covers the first two fixes: closing an app and restarting. Lesson 10 covers the rest."
       ]},
       {h:"Close an app properly", body:[
-        "On a phone, going back to the Home Screen does **not** close an app. It only puts the app in the background, ready for next time. That is normal and saves time. Apple says you only need to close an app if it isn’t responding. But when an app misbehaves, closing it and opening it again gives it a fresh start.",
+        "On a phone, going back to the Home Screen does **not** close an app. It only puts the app in the background, ready for next time. That saves time. Apple says you only need to close an app if it isn’t responding. But when an app misbehaves, closing it and opening it again gives it a fresh start.",
         {table:[
           ["Device","Close an app","If it is frozen"],
           ["iPhone","Swipe up from the bottom edge and pause in the middle of the screen. Find the app’s card, then swipe it up. (With a Home button: double-click Home, then swipe the card up.)","Same steps. If the whole phone is stuck, force a restart (below)."],
@@ -1303,7 +1303,7 @@ ICA.addUnit({
       ]},
       {h:"Fake warnings and when to stop", body:[
         "Some web pages pretend to be warnings from Microsoft or Apple. They fill the screen, may beep, and give a phone number to call. This is a [[tech-support-scam|tech support scam]]. Microsoft says its error and warning messages never include a phone number, and that it doesn’t make support calls you didn’t ask for. Never call the number, and never let a stranger control your device. Close the browser tab or window. If it won’t close, end the browser with Task Manager or Force Quit (Lesson 9).",
-        "Knowing when to stop is a skill, not a failure. Stop and get help when:",
+        "Knowing when to stop is a skill. Stop and get help when:",
         {list:[
           "**There is a physical danger:** smoke, a burning smell, sparks, a swollen or bulging battery, a device too hot to hold, or liquid inside. Unplug it if it is safe to, don’t charge it, and contact the maker or an authorized repair shop.",
           "**Your data is at risk:** clicking or grinding noises from a hard disk, warnings about drive failure, or files disappearing. Stop using the device so you don’t make recovery harder.",
@@ -2032,7 +2032,7 @@ ICA.addUnit({
     {id:"app", term:"app", def:"An application or program that does a task for you, such as writing, messaging or editing photos.", codex:"installing-apps"},
     {id:"web-app", term:"web app", def:"An app that runs inside a web browser, loaded from a server, with nothing to install.", codex:"installing-apps"},
     {id:"app-store", term:"app store", def:"An operating system’s official place to get apps, such as the Microsoft Store, Apple’s App Store or Google Play. Apps there are checked before listing.", codex:"installing-apps"},
-    {id:"driver", term:"driver", def:"A small piece of software that lets the operating system control a particular piece of hardware, such as a printer or graphics chip.", codex:"operating-system"},
+    {id:"driver", term:"driver", def:"A piece of software that lets the operating system control a particular piece of hardware, such as a printer or graphics chip.", codex:"operating-system"},
     {id:"firmware", term:"firmware", def:"Software stored inside a piece of hardware to control it at a low level, such as a computer’s start-up firmware (UEFI or BIOS) or a router’s software.", codex:"hardware-software"},
     {id:"boot", term:"boot (start up)", def:"The process of starting a computer: firmware checks the hardware, then loads the operating system from storage into memory.", codex:"operating-system"},
     {id:"user-account", term:"user account", def:"Your identity on a device: your sign-in, files and settings, plus the rights that decide what you can change.", codex:"user-accounts"},

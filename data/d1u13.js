@@ -132,7 +132,7 @@ ICA.addUnit({
       {lab:"design", tool:"poster", task:"d1u13-l1-s3", start:"app-screen", textLabel:"Your brief", t:"Your turn 3: three keyframes for a button",
        prompt:"Plan the feedback for a Reserve button as three keyframes: ready, pressed and booked. Save each one as a named version, then compare the first and the last.",
        text:"**Three keyframes for a button.**\n\nThe lab opens a booking screen for another practice client, Lantern Noodle Bar. When someone taps **Reserve**, the button should react, then show that the table is booked.\n\n1. **Key 1, Ready.** Select the gray Reserve pill and set its **Fill** to #1F5F5B. Tap the pill again to select its word, and make the word white (#FFFFFF). Tap **☆ Save** and name the version **Key 1 Ready**.\n2. **Key 2, Pressed.** Select the pill again. Set its **Fill** to a darker #174845, its **Width** to 330 and then its **X** to 30, so it looks pressed in a little. (Type them in this order: the word on the pill then stays centered.) Save as **Key 2 Pressed**.\n3. **Key 3, Booked.** Set the pill’s **Fill** to #2E7D4F and its **Width** and **X** back to 350 and 20. Tap the word on the pill (if the pill is still selected, one more tap selects the word), and change it to **Booked for 7:30 p.m.** Save as **Key 3 Booked**.\n4. Under **Saved versions**, use **Compare with…** to compare Key 1 with Key 3.\n\nOn paper, write one line under each key: what moves, and why.",
-       rubric:["I saved three versions named Key 1 Ready, Key 2 Pressed and Key 3 Booked","The pressed key changes only a little (shade and size), not a big jump","The last key says what happened in words, not only with a color","The words on the button show ✓ for contrast in every key","I wrote what moves and why under each key"]},
+       rubric:["I saved three versions named Key 1 Ready, Key 2 Pressed and Key 3 Booked","The pressed key changes only a little (shade and size)","The last key says what happened in words, not only with a color","The words on the button show ✓ for contrast in every key","I wrote what moves and why under each key"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -288,7 +288,7 @@ ICA.addUnit({
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"1. Heart: about 100 ms, ease-out. Small feedback must be quick, and it reacts at once.\n2. Side menu: about 250 ms, ease-out. It enters the screen, so it starts fast and settles.\n3. Photo viewer closing: about 200 ms, ease-in. It leaves, so it can speed away, a little faster than things that enter.\n4. Card to the top: about 300 ms, ease-in-out. It moves from one place to another on the screen.\n5. Upload bar: linear, for as long as the upload really takes. It shows steady progress, so one speed is honest.", label:"Model answer to Your turn 3"},
+      {ex:"1. Heart: about 100 ms, ease-out. Small feedback must be quick, and it reacts at once.\n2. Side menu: about 250 ms, ease-out. It enters the screen, so it starts fast and settles.\n3. Photo viewer closing: about 200 ms, ease-in. It leaves, so it can speed away, a little faster than things that enter.\n4. Card to the top: about 300 ms, ease-in-out. It moves from one place to another on the screen.\n5. Upload bar: linear, for as long as the upload really takes. It shows steady progress, so one speed fits.", label:"Model answer to Your turn 3"},
       "Your numbers may differ a little. What matters is the pattern: short for small and frequent things, ease-out for arriving, ease-in for leaving, ease-in-out for moving across, and linear only for things that really move at one speed."
     ]},
     {h:"Common mistakes", body:[
@@ -644,7 +644,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Animate your beats", how:["Take your beat script from Your turn 1.","Make it move: as a phone story with text stickers, as slides with one gentle transition, or frame by frame in ibisPaint X.","Ask someone to watch once and tell you the message. Did they catch it all?"]},
+     {t:"Animate your beats", how:["Take your beat script from Your turn 1.","Make it move: as a phone story with text stickers, as slides with one simple transition, or frame by frame in ibisPaint X.","Ask someone to watch once and tell you the message. Did they catch it all?"]},
      {t:"Reflect", how:["Which beat was hardest to keep short?","Did your hold times feel too long or too short when you watched?"]}
    ], proof:"A beat script with hold times, three saved beats in the lab, and notes on one kinetic type example."},
    read:[{book:"gdppf", where:"Chapter 3, Section 3.4 “Organizational Principles”", note:"Optional background. Hierarchy and order decide which word people meet first, still or moving."}],
@@ -719,7 +719,7 @@ ICA.addUnit({
       "Slide apps offer [[transition|transitions]] between slides and [[animation|animations]] for the parts of a slide. Here is the designer’s view, using lessons 1 to 3:",
       {list:[
         "**[[progressive-reveal|Progressive reveal]].** Show the parts of a diagram or list one at a time, as you talk about them. People can’t read ahead, and their eyes go to the newest part. This uses the signaling principle.",
-        "**One gentle transition** for the whole deck, such as a short fade. A new effect on every slide draws eyes to the effect.",
+        "**One simple transition** for the whole deck, such as a short fade. A new effect on every slide draws eyes to the effect.",
         "**Motion that means something.** A bar that grows to show an increase, or an arrow that moves along a process, can explain. Spinning titles can’t.",
         "**Short timing.** Builds should take well under a second, like interface motion. You, not the animation, set the pace."
       ]}
@@ -767,7 +767,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["A topic title such as “Results”","A headline sentence that states the point"],["Reading bullet points aloud","Speak the details; show the evidence"],["A new layout on every slide","A few slide types on one grid"],["Pretty pictures that prove nothing","Visual evidence for the claim"],["Spinning, flying builds","Reveal parts as you speak, with one gentle transition"]]}
+      {table:[["Mistake","Better"],["A topic title such as “Results”","A headline sentence that states the point"],["Reading bullet points aloud","Speak the details; show the evidence"],["A new layout on every slide","A few slide types on one grid"],["Pretty pictures that prove nothing","Visual evidence for the claim"],["Spinning, flying builds","Reveal parts as you speak, with one simple transition"]]}
     ]},
     {h:"Key words", body:[
       {terms:["assertion-evidence","glance-test","progressive-reveal","slide-grid","section-divider","seductive-details"]}
@@ -1336,7 +1336,7 @@ ICA.addUnit({
         "**Spinning, swirling or bouncing** areas, and motion that keeps going.",
         "**Movement in a different direction from the scroll**, such as things sliding sideways while you scroll down."
       ]},
-      {tip:"People with vestibular disorders are not fragile users to be protected from design. They are adults who choose how their devices behave. Your job is to respect that choice."}
+      {tip:"People with vestibular disorders are adults who choose how their devices behave. Your job is to respect that choice."}
     ]},
     {h:"The reduce-motion setting", body:[
       "Phones and computers have a setting that asks apps and websites to use less motion. MDN lists where to find it:",
@@ -1517,7 +1517,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       {ex:"Beats:\n1 “Broken lamp?” (2 words on screen: 2 ÷ 3 + 1, so about 2 s)\n2 “Bring it. We’ll fix it together.” (6 words on screen: 6 ÷ 3 + 1 = 3 s)\n3 Whole message: “Repair Café is back”, “Bring something broken. Leave with it fixed.” and “Sunday, June 7 · 1 to 4 p.m. · Library hall · Free” (21 words on screen: 21 ÷ 3 + 1 = 8 s, then hold to the end)\nKeyframes: 1 a big lamp symbol and the question on dark green; 2 the question gone, the promise in the same place; 3 photo at the top, name, promise, gold date line.\nMoves: question fades in, 300 ms, ease-out. Promise replaces it with a short slide up from 60 px below, 300 ms, ease-out. Beat 3: photo fades in, then name, promise and date in a short stagger, 100 ms apart.\nAccess: nothing flashes; all words between the safe-zone bands; for reduced motion, every move becomes a 200 ms fade; the still version is beat 3.", label:"Model plan"},
       {fig:'<svg viewBox="0 0 340 236"><defs><marker id="m13d" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L6 3 L0 6 Z"/></marker></defs><rect class="d-inkf" x="10" y="10" width="86" height="153" rx="8"/><circle class="d-gold" cx="53" cy="62" r="20" stroke-width="2"/><text x="53" y="118" text-anchor="middle" class="d-panel" stroke-width="0" font-weight="bold">Broken</text><text x="53" y="134" text-anchor="middle" class="d-panel" stroke-width="0" font-weight="bold">lamp?</text><rect class="d-inkf" x="127" y="10" width="86" height="153" rx="8"/><text x="170" y="102" text-anchor="middle" class="d-panel" stroke-width="0" font-weight="bold">Bring it.</text><text x="170" y="118" text-anchor="middle" class="d-panel" stroke-width="0" font-weight="bold">We’ll fix it</text><text x="170" y="134" text-anchor="middle" class="d-panel" stroke-width="0" font-weight="bold">together.</text><rect class="d-inkf" x="244" y="10" width="86" height="153" rx="8"/><rect class="d-soft" x="244" y="10" width="86" height="52" stroke-width="0"/><text x="287" y="84" text-anchor="middle" class="d-panel" stroke-width="0" font-weight="bold">Repair Café</text><text x="287" y="104" text-anchor="middle" class="d-panel" stroke-width="0">Bring it…</text><rect class="d-gold" x="252" y="114" width="70" height="20" stroke-width="0"/><text x="287" y="128" text-anchor="middle" class="s">Sun June 7</text><path class="d-ink" d="M99 86 H122" stroke-width="2" marker-end="url(#m13d)"/><path class="d-ink" d="M216 86 H239" stroke-width="2" marker-end="url(#m13d)"/><text x="53" y="184" text-anchor="middle" class="s">fade in</text><text x="53" y="200" text-anchor="middle" class="s">hold 2 s</text><text x="170" y="184" text-anchor="middle" class="s">slide up</text><text x="170" y="200" text-anchor="middle" class="s">hold 3 s</text><text x="287" y="184" text-anchor="middle" class="s">stagger in</text><text x="287" y="200" text-anchor="middle" class="s">hold 8 s +</text><text x="170" y="228" text-anchor="middle" class="s">The last frame is also the still version.</text></svg>', alt:"Three tall dark frames joined by arrows. Frame 1: a gold lamp circle and Broken lamp?, fade in, hold 2 seconds. Frame 2: Bring it. We’ll fix it together., slide up, hold 3 seconds. Frame 3: a photo area at the top, Repair Café, the promise and a gold date line, stagger in, hold 8 seconds or more.", cap:"The model plan as a motion storyboard."},
-      "Notice that the plan has only one kind of slide, used once, and everything else fades. A calm plan is easier to read, and it already works for reduced motion."
+      "Notice that the plan has only one kind of slide, used once, and everything else fades. A simple plan is easier to read, and it already works for reduced motion."
     ]},
     {h:"Make the frames again", body:[
       "Now return to the task from the very start of this unit. Use your plan. The lab will show your starting frame beside your new one.",
@@ -1613,7 +1613,7 @@ ICA.addUnit({
       "Turn the keyframes from lesson 10 into a real animation. Keep your timing sheet next to you. Choose one way:",
       {list:[
         "**ibisPaint X (phone or tablet).** Create an **Animation** canvas at 12 frames per second, as in lesson 3. Draw or rebuild each beat as a frame, and use each frame’s **Duration** to hold it. Add in-between frames for fades or slides if you like. Save with **Save Animation Video**.",
-        "**A slide app.** Export each lab frame with **⤓ Export PNG**. Put one picture on each slide of a tall (9:16) deck, add one gentle fade transition, and set each slide to advance after its hold time. Many slide apps can save a deck as a video; if yours can’t, play it and use your phone’s screen recorder.",
+        "**A slide app.** Export each lab frame with **⤓ Export PNG**. Put one picture on each slide of a tall (9:16) deck, add one fade transition, and set each slide to advance after its hold time. Many slide apps can save a deck as a video; if yours can’t, play it and use your phone’s screen recorder.",
         "**A free computer app** (needs a computer): Krita or Pencil2D, both with a timeline and onion skin. In Krita, **File → Render Animation** saves the frames as a video, a GIF or a row of images."
       ]},
       "Then play it twice with the sound off. Does every beat hold long enough to read? Does anything flash? If so, remove it. Pause on the last frame: is it the whole message?",
@@ -1658,7 +1658,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Test: the viewer remembered “Repair Café” and “Sunday”, but not the place.\nChange: the date line split into two lines with a line break: “Sunday, June 7 · 1 to 4 p.m.” and “Library hall · Free”, both #F2B84B, 56 px, at y 1240. The words now end near y 1390, still above the bottom band at 1536.\nContrast: 6.75 : 1 on #1D3B3A.\nRetest: a second viewer named the place.", label:"Model answer to Your turn 3"},
-      "One small change, then a new test, is how designers work. If you change five things at once, you can’t tell which one helped."
+      "One change, then a new test, is how designers work. If you change five things at once, you can’t tell which one helped."
     ]},
     {h:"Before you share anything that moves", body:[
       {table:[["Question","If not…"],["Does every movement have a job?","Remove it"],["Is each beat one idea, held long enough?","Split it, or hold it longer"],["Are key words out of the covered areas?","Move them to the clear middle"],["Does anything flash more than three times a second?","Remove the flashing"],["Is there a still frame with the whole message?","Make one"],["If there is speech, are there captions?","Add and check them"],["Is the thumbnail or cover honest?","Show what is really there"]]}

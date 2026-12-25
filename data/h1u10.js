@@ -10,7 +10,7 @@ ICA.addUnit({
   "Thread a needle, and sew running stitch, backstitch, slip stitch and blanket stitch",
   "Fix a button, a hem and a split seam",
   "Patch and darn, and know some of the mending traditions behind these stitches",
-  "Plan and finish a small project by hand"
+  "Plan and finish a project by hand"
  ],
  "read": [
   {
@@ -1753,7 +1753,7 @@ ICA.addUnit({
        "alt": "Bright pink, orange and blue pieces of cloth, covered with lines of tiny yellow and red running stitches.",
        "cap": "A modern stole in kantha stitch: many small running stitches through layers of cloth."
       },
-      "**Bengal: kantha.** In today’s Bangladesh and in West Bengal, India, women made quilts from layers of soft, used family cloth. Lines of running stitch hold the layers and give the surface a gentle ripple. Between about 1870 and 1930, many were also embroidered with household things, scenes from daily life and sacred figures.",
+      "**Bengal: kantha.** In today’s Bangladesh and in West Bengal, India, women made quilts from layers of soft, used family cloth. Lines of running stitch hold the layers and give the surface a soft ripple. Between about 1870 and 1930, many were also embroidered with household things, scenes from daily life and sacred figures.",
       "**Uganda: barkcloth.** Makers beat the inner bark of the mutuba tree into large cloths. They cut out weak places and sewed in new pieces with plantain fiber. On the front, the patches are almost invisible. On the back, you see a map of fine, raised stitches.",
       {
        "fig": "<svg viewBox=\"0 0 340 338\"><g class=\"mirror\"><image href=\"../shared/photos/h1/u10-darnsampler.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"338\"/></g></svg>",
@@ -2170,7 +2170,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Go slowly here. Mending on a quiet evening is a big part of the fun.",
+    "intro": "Go slowly here. Mending on a free evening is a big part of the fun.",
     "tasks": [
      {
       "t": "A small patch or a small darn",
@@ -2826,7 +2826,7 @@ ICA.addUnit({
     {
      "h": "Path 1: a plan for one garment",
      "body": [
-      "Good menders look before they sew. Lay the garment on a table, and go through it like a kind doctor.",
+      "Good menders look before they sew. Lay the garment on a table, and go through it like a doctor.",
       {
        "ol": [
         "**Wash and dry it.** Clean cloth is nicer to sew, and it has already done its shrinking.",
@@ -2908,7 +2908,7 @@ ICA.addUnit({
        "list": [
         "The cushion is firm, so that the pins stand up.",
         "No filling comes out at the seams.",
-        "The closed gap is hard to find. If you can find it, that’s fine. It shows that you made it."
+        "The closed gap is hard to find. If you can find it, that’s good enough. It shows that you made it."
        ]
       },
       {

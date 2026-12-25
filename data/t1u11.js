@@ -19,7 +19,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · Emails that get answered ===================== */
   {id:"t1u11-l1", title:"Emails that get answered", minutes:80,
-   hook:{q:"You need a quick answer from someone busy. Which change to your email makes a reply most likely?", options:["Making it longer, to show the effort you put in","Putting one clear ask and a deadline near the top","Writing URGENT in capitals in the subject line","Copying in as many people as possible"], answer:1, reveal:"**One clear ask and a deadline near the top.** This lesson starts from the view that most unanswered emails aren’t ignored on purpose: the reader opened them, couldn’t tell what was needed, and moved on. You will write subject lines, a whole short email and a polite follow-up, and check each one against a model answer."},
+   hook:{q:"You need a quick answer from someone busy. Which change to your email makes a reply most likely?", options:["Making it longer, to show the effort you put in","Putting one clear ask and a deadline near the top","Writing URGENT in capitals in the subject line","Copying in as many people as possible"], answer:1, reveal:"**One clear ask and a deadline near the top.** This lesson starts from the view that most unanswered emails aren’t ignored deliberately: the reader opened them, couldn’t tell what was needed, and moved on. You will write subject lines, a whole short email and a polite follow-up, and check each one against a model answer."},
    goals:[
      "Write a subject line and an opening that tell the reader what you need",
      "Structure an email around one clear ask, in a tone that fits the reader",
@@ -28,7 +28,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Why some emails get answered", body:[
-      {lead:"Most unanswered emails aren’t ignored on purpose. The reader opened them, couldn’t tell what was needed, and moved on."},
+      {lead:"Most unanswered emails aren’t ignored deliberately. The reader opened them, couldn’t tell what was needed, and moved on."},
       "Email is closer to a letter than to a chat. The reader may open it hours later, on a phone, between other tasks. They may also forward it to people you never meant to write to.",
       "You read and write email in an [[email-client]]: an app or website such as Gmail, Outlook, Apple Mail or Thunderbird (a free email app from Mozilla). The client is only the window. Your address and your messages are kept by an [[email-provider]], the company that runs your email account. That is why you can see the same inbox on a laptop and on a phone.",
       "Think about what the reader sees first in the inbox: the sender’s name, the subject line and the first line or two. If those answer “What is this, and what do you need from me?”, the email usually gets a reply.",
@@ -97,18 +97,18 @@ ICA.addUnit({
         "**When you don’t know the reader, start a little more formal**, then **mirror** them. If they reply “Hi Kenji” and sign with a first name, you can do the same.",
         "**Use the name the person uses** in their own signature, spelled exactly as they spell it. If you don’t know someone’s title, write their full name (“Dear Sam Okafor”) or a role (“Dear admissions team”) rather than guessing “Sir” or “Madam”.",
         "**Write plainly for readers who may use a second language** (and for translation tools). Use short sentences. Avoid idioms (“touch base”, “ballpark figure”), sarcasm, and jokes that need a shared culture.",
-        "**Polite but direct is kind.** “Could you send the form by Friday?” is clearer than three sentences of hinting.",
+        "**Be polite but direct.** “Could you send the form by Friday?” is clearer than three sentences of hinting.",
         "**Capitals and exclamation marks read as shouting** in many places. Emoji can be friendly with people you know, but leave them out of a first contact or a complaint."
       ]},
       "Email has no tone of voice. A reply that feels efficient to you may feel cold to the reader. Read anything tense as if you were the receiver, on a bad day.",
-      {tip:"If an email conversation is getting heated, stop writing and suggest a short call. Text strips out the warmth and pauses that keep a disagreement calm."}
+      {tip:"If an email conversation is getting heated, stop writing and suggest a short call. Text strips out the tone of voice and pauses that keep a disagreement friendly."}
     ]},
     {h:"When nobody answers: a polite follow-up", body:[
       "Sometimes a clear email still gets no reply. The reader may be away, busy, or may have seen it on a phone and forgotten. A short, friendly reminder is normal and usually welcome.",
       {list:[
         "**Wait a fair time.** If you gave a deadline, wait until it has passed. If you didn’t, two or three working days is usual for a work email.",
         "**Reply to your own email** rather than starting a new one. Then your reminder stays in the same [[thread]]: an email and all the replies to it, shown together. The reader can see your first message underneath.",
-        "**Keep it short and kind.** Don’t blame (“You didn’t answer…”). Repeat the ask and, if needed, a new deadline.",
+        "**Keep it short and polite.** Don’t blame (“You didn’t answer…”). Repeat the ask and, if needed, a new deadline.",
         "**After a second reminder, change the channel.** Phone, send a chat message, or ask someone else who can help."
       ]},
       {ex:"Subject: Re: Invoice 0147: is the delivery charge correct?\n\nHi Mei,\n\nJust checking whether you saw my email below. Could you confirm the delivery charge by Friday, December 11? Then I can pay the invoice on time.\n\nThanks,\nTomás", label:"Example: a follow-up in the same thread"},
@@ -335,7 +335,7 @@ ICA.addUnit({
     {h:"A big inbox isn’t a failure", body:[
       {lead:"If your inbox has 4,000 unread emails, you are not bad at email. You are receiving more than anyone can read."},
       "One Apply task needs a computer, and it is optional.",
-      "An inbox is a to-do list that other people write for you. Newsletters, receipts, notifications from apps, group emails and real requests all arrive in the same place. The aim isn’t an empty inbox. It is simpler: **don’t miss the emails that matter, and don’t spend your day on the ones that don’t.**",
+      "An inbox is a to-do list that other people write for you. Newsletters, receipts, notifications from apps, group emails and real requests all arrive in the same place. You don’t need an empty inbox. The aim is simpler: **don’t miss the emails that matter, and don’t spend your day on the ones that don’t.**",
       "Some people clear their inbox to zero every day. Others leave thousands of messages and use search. Both can work. What matters is that you can answer three questions quickly: What needs my reply? Where is that email from March? What can I safely ignore?",
       {key:"An inbox is for things that still need you. Everything else can be archived and found again by search."}
     ]},
@@ -382,7 +382,7 @@ ICA.addUnit({
       ]},
       "You can combine operators: `from:landlord has:attachment after:2026/01/01` finds every attachment your landlord sent this year.",
       "Other apps do the same job in other ways. **Outlook** has a **Filters** button next to the search box (From, Subject, dates, a **Has attachments** box). **Apple Mail** offers suggestions as you type, such as “From: Mei” or “Subject contains: invoice”. **Thunderbird** has a Quick Filter bar for the current folder. If you use one of these, try the same searches with its own buttons.",
-      {ex:"Dmitri needs the receipt for a kettle that has broken. He bought it sometime between March and May this year.\nHe doesn’t remember the store, but he remembers the receipt was a PDF.\n\nHe searches: kettle filename:pdf after:2026/03/01 before:2026/06/01\n\nTwo results. The second is the receipt. It takes him about 20 seconds, and he needs no folders.", label:"Example: finding instead of filing"},
+      {ex:"Dmitri needs the receipt for a kettle that has broken. He bought it sometime between March and May this year.\nHe has forgotten the store, but he remembers the receipt was a PDF.\n\nHe searches: kettle filename:pdf after:2026/03/01 before:2026/06/01\n\nTwo results. The second is the receipt. It takes him about 20 seconds, and he needs no folders.", label:"Example: finding instead of filing"},
       {h:"Your turn 3"},
       "In your email app’s search box, run two searches and write down how many results each one gives:",
       {ol:[
@@ -456,7 +456,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 (id l7) · Filters, unwanted mail and time away ===================== */
   {id:"t1u11-l7", title:"Filters, unwanted mail and time away", minutes:75,
-   hook:{q:"You once signed up for a store’s newsletter and now you don’t want it. Which button is the right one?", options:["Report spam","Unsubscribe","Block","Delete each one as it arrives"], answer:1, reveal:"**Unsubscribe.** You joined the list, so asking the sender to stop is the honest fix. Report spam is for mail you never asked for. This lesson sorts out the four buttons for unwanted mail, then shows filters that sort mail for you, out-of-office replies and a short daily routine."},
+   hook:{q:"You once signed up for a store’s newsletter and now you don’t want it. Which button is the right one?", options:["Report spam","Unsubscribe","Block","Delete each one as it arrives"], answer:1, reveal:"**Unsubscribe.** You joined the list, so asking the sender to stop is the right fix. Report spam is for mail you never asked for. This lesson sorts out the four buttons for unwanted mail, then shows filters that sort mail for you, out-of-office replies and a short daily routine."},
    goals:[
      "Describe a filter (rule) as a condition and an action, and create one",
      "Choose between Unsubscribe, Report spam, Report phishing and Block, and rescue real mail from Spam",
@@ -534,7 +534,7 @@ ICA.addUnit({
         ["Delegate it","Someone else should handle it","Forward with a clear one-line ask"],
         ["Drop it","Nothing to do","Archive (or delete, or unsubscribe)"]
       ]},
-      "To **snooze** an email is to hide it until a time you choose, when it comes back to the top of your inbox. Gmail and Outlook offer it in the email’s **⋮** or **⋯** menu, on a phone and a computer. The “two minutes” is a popular rule of thumb, not a law: adjust it to your work. The point is to stop re-reading the same emails.",
+      "To **snooze** an email is to hide it until a time you choose, when it comes back to the top of your inbox. Gmail and Outlook offer it in the email’s **⋮** or **⋯** menu, on a phone and a computer. The “two minutes” is a popular rule of thumb: adjust it to your work. The point is to stop re-reading the same emails.",
       {h:"Common misconceptions"},
       {list:[
         "**“Marking newsletters as spam is the fastest way to unsubscribe.”** It hides the mail but doesn’t ask the sender to stop, and it teaches the spam filter the wrong thing.",
@@ -930,7 +930,7 @@ ICA.addUnit({
       "On a **phone**, the controls are buttons on the screen, usually along the bottom. They may hide after a few seconds: tap the screen to show them again. Less common ones, such as captions, are often under **More** (**⋯**). The first time you join, the app asks for permission to use the microphone and camera. Choose **Allow**, or nobody will hear you.",
       {list:[
         "**[[mute|Mute]]** (a microphone icon) when you’re not speaking, especially in larger calls. Unmute before you talk.",
-        "**Camera** (a camera icon). Some teams expect cameras on; in big presentations the organizer may ask you to turn them off. It’s fine to say if you need yours off for a while.",
+        "**Camera** (a camera icon). Some teams expect cameras on; in big presentations the organizer may ask you to turn them off. You can say if you need yours off for a while.",
         "**[[screen-share|Share]]** your screen. On a computer, share one window, not your whole screen, so other windows and notifications stay private. Close private tabs and turn on Do Not Disturb first. On a phone, sharing often shows your whole screen, including notifications, so silence them before you start.",
         "**[[captions|Captions]]** (often **CC**): live text of what people say. Captions help people who are Deaf or hard of hearing, people listening in a second language, and anyone on a bad connection.",
         "**Raise hand** and the **chat** help people take turns in larger calls. On audio only, say your name before you speak."
@@ -1209,7 +1209,7 @@ ICA.addUnit({
       ]},
       "That last row is the safest home for group files. A [[shared-drive]] is storage that belongs to a team or organization, not one person.",
       {ex:"Imagine a neighborhood group that keeps its member list, accounts and grant forms in the treasurer’s personal Google Drive. The treasurer moves away. Months later, she closes the account. The files, and every link to them, disappear.\n\nBetter: before handing over, the treasurer transfers ownership of each file to the new treasurer, who accepts. Or the group keeps its files in an account or shared drive that belongs to the group, with at least two people able to manage it.", label:"Example: when the owner leaves"},
-      "So for anything a group depends on, ask early: **whose account is this in, and what happens if they leave?** Work files belong in your organization’s shared spaces, not a personal account.",
+      "So for anything a group depends on, ask early: **whose account is this in, and what happens if they leave?** Work files belong in your organization’s shared spaces.",
       {h:"Your turn 3"},
       "List two or three files your household, team or group depends on. For each one, find the owner. In the Google Drive app, tap **⋮** next to the file → **Details** (on some versions **Details & activity**) and look for **Owner**. In OneDrive, a file is always stored in its owner’s account. If the file is in your own **Files** list, you own it. If someone shared it with you, tap **Shared** at the bottom of the OneDrive app. Each file there shows who shared it, and that is usually the owner. Names vary by version. If you can’t see a name, tap **⋯ → Details** or **Manage access** and look for the owner. Write a line for each: file, owner, what happens if they leave, and one safer step."
     ]},
@@ -1223,7 +1223,7 @@ ICA.addUnit({
       "This is an example. Your files and owners will differ. If a file is in your own account and others depend on it, the safer step is usually a second manager or a shared space."
     ]},
     {h:"Editing together politely", body:[
-      "Editing at the same time can feel like several people writing on one whiteboard. A few shared habits keep it calm:",
+      "Editing at the same time can feel like several people writing on one whiteboard. A few shared habits help:",
       {list:[
         "**Look for other people’s cursors** before you rearrange a section someone is typing in.",
         "**Suggest, don’t overwrite**, when it’s someone else’s text, and don’t delete other people’s comments.",
@@ -1286,7 +1286,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 (id l5) · Choosing the channel, and chat basics ===================== */
   {id:"t1u11-l5", title:"Choosing the channel, and chat basics", minutes:75,
-   hook:{q:"A message can be clearly written and still cause trouble. What’s a common reason?", options:["It was too polite","It was sent through the wrong channel: chat, email, meeting or document","Slow internet connections","Too many emoji"], answer:1, reveal:"**The wrong channel.** This lesson argues that many communication problems come from the channel, not the writing: a decision lost in chat, a quick question turned into a meeting, a policy lost in an email thread. It helps you choose the right tool, and use chat channels, threads and @mentions so people can find things later."},
+   hook:{q:"A message can be clearly written and still cause trouble. What’s a common reason?", options:["It was too polite","It was sent through the wrong channel: chat, email, meeting or document","Slow internet connections","Too many emoji"], answer:1, reveal:"**The wrong channel.** This lesson argues that many communication problems come from the channel: a decision lost in chat, a quick question turned into a meeting, a policy lost in an email thread. It helps you choose the right tool, and use chat channels, threads and @mentions so people can find things later."},
    goals:[
      "Choose between email, chat, a meeting and a shared document for a given message",
      "Use channels, threads and @mentions so conversations stay findable",
@@ -1294,7 +1294,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Email, chat, meeting or document?", body:[
-      {lead:"Many communication problems aren’t about writing badly. They’re about using the wrong channel."},
+      {lead:"Many communication problems come from using the wrong channel."},
       "One Your turn in this lesson uses a group chat: your team’s chat tool, or a messaging app such as WhatsApp or Signal.",
       "Each kind of tool is good at something different:",
       {table:[
@@ -1304,7 +1304,7 @@ ICA.addUnit({
         ["Meeting or call","Discussion, disagreement, sensitive topics, relationships","Simple information; it takes everyone’s time at once"],
         ["Shared document","Things many people build or keep: plans, policies, schedules, notes","Urgent questions"]
       ]},
-      {fig:'<svg viewBox="0 0 340 352"><defs><marker id="m115" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="10" y="10" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="34" text-anchor="middle">Disagreement, sensitive,</text><text class="s" x="104" y="52" text-anchor="middle">or needs live discussion?</text><path class="d-ink" d="M199,39 L240,39" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="31" text-anchor="middle">yes</text><rect class="d-rose" x="244" y="14" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="35" text-anchor="middle">Call or</text><text class="s" x="287" y="52" text-anchor="middle">meeting</text><path class="d-ink" d="M104,69 L104,92" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="85">no</text><rect class="d-gold" x="10" y="94" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="118" text-anchor="middle">Quick question or update</text><text class="s" x="104" y="136" text-anchor="middle">for your team?</text><path class="d-ink" d="M199,123 L240,123" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="115" text-anchor="middle">yes</text><rect class="d-lup" x="244" y="98" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="119" text-anchor="middle">Chat, in</text><text class="s" x="287" y="136" text-anchor="middle">a thread</text><path class="d-ink" d="M104,153 L104,176" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="169">no</text><rect class="d-gold" x="10" y="178" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="202" text-anchor="middle">Needs a record, or goes</text><text class="s" x="104" y="220" text-anchor="middle">outside your group?</text><path class="d-ink" d="M199,207 L240,207" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="199" text-anchor="middle">yes</text><rect class="d-panel" x="244" y="182" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="211" text-anchor="middle">Email</text><path class="d-ink" d="M104,237 L104,260" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="253">no</text><rect class="d-gold" x="10" y="262" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="286" text-anchor="middle">Will many people build</text><text class="s" x="104" y="304" text-anchor="middle">or keep it?</text><path class="d-ink" d="M199,291 L240,291" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="283" text-anchor="middle">yes</text><rect class="d-sage" x="244" y="266" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="287" text-anchor="middle">Shared</text><text class="s" x="287" y="304" text-anchor="middle">document</text><text class="s" x="170" y="344" text-anchor="middle">A rule of thumb, not a law: teams agree their own.</text></svg>', alt:"A decision ladder. Is it a disagreement or a sensitive topic, or does it need live discussion? Yes: call or meeting. No: is it a quick question or update for your team? Yes: chat, in a thread. No: does it need a record, or go outside your group? Yes: email. No: will many people build or keep it? Yes: shared document. A note says this is a rule of thumb, not a law; teams agree their own.", cap:"Ask the questions in order. Many messages move between tools: a chat question can end in a decision recorded in a document."},
+      {fig:'<svg viewBox="0 0 340 352"><defs><marker id="m115" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="10" y="10" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="34" text-anchor="middle">Disagreement, sensitive,</text><text class="s" x="104" y="52" text-anchor="middle">or needs live discussion?</text><path class="d-ink" d="M199,39 L240,39" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="31" text-anchor="middle">yes</text><rect class="d-rose" x="244" y="14" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="35" text-anchor="middle">Call or</text><text class="s" x="287" y="52" text-anchor="middle">meeting</text><path class="d-ink" d="M104,69 L104,92" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="85">no</text><rect class="d-gold" x="10" y="94" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="118" text-anchor="middle">Quick question or update</text><text class="s" x="104" y="136" text-anchor="middle">for your team?</text><path class="d-ink" d="M199,123 L240,123" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="115" text-anchor="middle">yes</text><rect class="d-lup" x="244" y="98" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="119" text-anchor="middle">Chat, in</text><text class="s" x="287" y="136" text-anchor="middle">a thread</text><path class="d-ink" d="M104,153 L104,176" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="169">no</text><rect class="d-gold" x="10" y="178" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="202" text-anchor="middle">Needs a record, or goes</text><text class="s" x="104" y="220" text-anchor="middle">outside your group?</text><path class="d-ink" d="M199,207 L240,207" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="199" text-anchor="middle">yes</text><rect class="d-panel" x="244" y="182" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="211" text-anchor="middle">Email</text><path class="d-ink" d="M104,237 L104,260" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="253">no</text><rect class="d-gold" x="10" y="262" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="286" text-anchor="middle">Will many people build</text><text class="s" x="104" y="304" text-anchor="middle">or keep it?</text><path class="d-ink" d="M199,291 L240,291" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="283" text-anchor="middle">yes</text><rect class="d-sage" x="244" y="266" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="287" text-anchor="middle">Shared</text><text class="s" x="287" y="304" text-anchor="middle">document</text><text class="s" x="170" y="344" text-anchor="middle">A rule of thumb, not a law: teams agree their own.</text></svg>', alt:"A decision ladder. Is it a disagreement or a sensitive topic, or does it need live discussion? Yes: call or meeting. No: is it a quick question or update for your team? Yes: chat, in a thread. No: does it need a record, or go outside your group? Yes: email. No: will many people build or keep it? Yes: shared document. A note says this is a rule of thumb; teams agree their own.", cap:"Ask the questions in order. Many messages move between tools: a chat question can end in a decision recorded in a document."},
       "Often the answer is a combination. A chat discussion reaches a decision; someone records it in the shared plan; an email tells the funder. Moving information to the right place is part of the job.",
       {h:"Your turn 1"},
       "Tomás posted this in his volunteer team’s chat channel: “To the furniture company: you delivered the wrong table on December 3 and nobody answers the phone. I want a refund.” The company isn’t in the chat. Decide which tool he should have used, and write its **subject line** and **first line** in your notes."
@@ -1410,7 +1410,7 @@ ICA.addUnit({
    learn:[
     {h:"Messages people can answer later", body:[
       {lead:"Chat feels instant, but much teamwork happens with people replying when they can."},
-      "In [[async-communication|asynchronous communication]], people read and reply when they can, not at the same moment. Email, chat threads and document comments all work this way. That is normal when people work different hours, live in different time zones, have caring duties, or are concentrating. A call or a meeting is the opposite: **synchronous**, everyone at the same time.",
+      "In [[async-communication|asynchronous communication]], people read and reply when they can. Email, chat threads and document comments all work this way. That is normal when people work different hours, live in different time zones, have caring duties, or are concentrating. A call or a meeting is the opposite: **synchronous**, everyone at the same time.",
       "Write each message so the reader can act on it **without having to ask you anything**, even if they read it eight hours later. These habits help.",
       {list:[
         "**Skip the lone “Hi!” or “Got a minute?”** It makes the other person reply and wait before they know what you want. Put the greeting and the question in the same message.",
@@ -1446,13 +1446,13 @@ ICA.addUnit({
         "**iPhone Mail:** touch and hold the send arrow to choose **Send Later** options.",
         "**Slack and Teams:** many versions have a schedule option next to the send button."
       ]},
-      "Scheduling is a small kindness across time zones: the message arrives in the reader’s morning, and the conversation still moves.",
+      "Scheduling helps across time zones: the message arrives in the reader’s morning, and the conversation still moves.",
       {h:"Your turn 2"},
       "Write an email to yourself (subject: “Scheduled test”) and schedule it for 08:00 tomorrow. Then open the folder of scheduled emails and check it is waiting there. Gmail: **☰ → Scheduled**. iPhone Mail: tap **Mailboxes** (top left) and open **Send Later** (it appears once you have scheduled an email). Outlook: look for a **Scheduled** folder in the folder list. Tomorrow, check that it arrived at 08:00."
     ]},
     {h:"Answer to Your turn 2", body:[
       "Your email should be in the **Scheduled** folder (iPhone Mail: **Send Later**) with tomorrow’s date and 08:00. Until then you can open it, change it, or cancel the scheduling.",
-      "If your app had no schedule option, that is fine: not every app has one. Write the message as a draft, and send it in the morning."
+      "If your app had no schedule option, skip this step: not every app has one. Write the message as a draft, and send it in the morning."
     ]},
     {h:"Status, notifications and quiet hours", body:[
       "Chat tools show an [[availability-status]]: a colored dot or label such as Available, Busy, Away or Do not disturb. It helps others guess whether you’ll reply soon. Microsoft Teams, for example, offers Available, Busy, Do not disturb, Be right back, Appear away and Appear offline, and lets you set how long a status lasts. Teams also sets some statuses by itself, such as Busy during a call.",
@@ -1467,14 +1467,14 @@ ICA.addUnit({
     ]},
     {h:"Answer to Your turn 3", body:[
       "You should now have a schedule that turns Do Not Disturb (or Focus) on and off by itself, with a few people allowed through. Names vary between phones; if you couldn’t find **Schedules**, search for “Do Not Disturb” in the Settings search box.",
-      "Tomorrow evening, check that the schedule turned on. If someone keeps messaging you late, it’s reasonable to say so kindly: “I’ve set quiet hours, so I’ll see messages after 7:00. For emergencies, please call.”"
+      "Tomorrow evening, check that the schedule turned on. If someone keeps messaging you late, it’s reasonable to say so politely: “I’ve set quiet hours, so I’ll see messages after 7:00. For emergencies, please call.”"
     ]},
     {h:"Agree on how your team communicates", body:[
       "Most chat frustration comes from expectations nobody said out loud: one person expects replies within minutes, another checks twice a day. A short written agreement, made together and kept in a shared document, prevents a lot of it.",
-      {ex:"How our volunteer team communicates\n· Chat (#volunteers): quick questions and updates. Reply within a day.\n· Email: anything for funders, partners or the public.\n· Shared drive: schedules, minutes, policies. The latest version is kept there, not in chat.\n· Monthly call: decisions and planning, with an agenda.\n· Urgent on the day (closures, safety): phone the coordinator.\n· Quiet hours: no reply expected 20:00–08:00 or on weekends unless it’s urgent.", label:"A team communication agreement", mono:true},
+      {ex:"How our volunteer team communicates\n· Chat (#volunteers): quick questions and updates. Reply within a day.\n· Email: anything for funders, partners or the public.\n· Shared drive: schedules, minutes, policies. The latest version is kept there.\n· Monthly call: decisions and planning, with an agenda.\n· Urgent on the day (closures, safety): phone the coordinator.\n· Quiet hours: no reply expected 20:00–08:00 or on weekends unless it’s urgent.", label:"A team communication agreement", mono:true},
       {h:"Common misconceptions"},
       {list:[
-        "**“A green dot means they should reply now.”** Status is a hint, not a promise; replying later is normal.",
+        "**“A green dot means they should reply now.”** Status is only a hint, and people often reply later.",
         "**“Do not disturb blocks people from writing to me.”** Messages still arrive; only the alerts are silenced.",
         "**“Asynchronous means slow.”** A complete message answered once is often faster than a quick “Hi?” that takes three rounds of messages."
       ]}
@@ -2265,7 +2265,7 @@ ICA.addUnit({
      {t:"PLEASE ANSWER", why:"Capitals feel like shouting, and the landlord still doesn’t know the topic."}
    ]},
    {id:"t1u11-q47", lesson:"t1u11-l1", level:3, q:"Lucía asked a supplier for a price by Wednesday. It is Friday, with no reply. Which follow-up is best?", options:[
-     {t:"A short reply to her own email: “Just checking. Could you send it by Tuesday?”", ok:true, why:"This reply stays in the same thread, so the supplier can see her first email underneath. It’s short and kind, and it gives a new deadline."},
+     {t:"A short reply to her own email: “Just checking. Could you send it by Tuesday?”", ok:true, why:"This reply stays in the same thread, so the supplier can see her first email underneath. It’s short and polite, and it gives a new deadline."},
      {t:"A new email: “Why haven’t you answered me?”", why:"This sounds as if she’s blaming the supplier. A new email also separates the reminder from her first request."},
      {t:"The same email again, sent ten times in a row, so that it can’t possibly be missed", why:"Ten copies annoy the reader, and a spam filter may catch them."},
      {t:"Nothing: if they wanted to answer, they would have", why:"People miss emails for many reasons. One polite reminder is normal, and most people are glad to get it."}

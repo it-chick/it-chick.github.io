@@ -40,7 +40,7 @@ ICA.addUnit({
       ]},
       "Most people belong to several cultures at once: a national culture, a regional one, perhaps a religious one, and the culture of their workplace or school.",
       "Some features appear in every known society. They are called **[[cultural-universal|cultural universals]]**: language, personal names, jokes, family arrangements and funeral rites, for example. The category is universal, but its content varies widely.",
-      {ex:"Every society marks death. In parts of Ghana, a coffin may be carved in a shape that reflects the person’s life, such as a fish for a fisher. A Buddhist funeral in Japan is usually quiet and formal. In Mexico, families welcome the dead home each year on the Day of the Dead, with home altars and marigolds. One universal, three very different forms.", label:"Example: one universal, many forms"},
+      {ex:"Every society marks death. In parts of Ghana, a coffin may be carved in a shape that reflects the person’s life, such as a fish for a fisher. A Buddhist funeral in Japan is usually solemn and formal. In Mexico, families welcome the dead home each year on the Day of the Dead, with home altars and marigolds. One universal, three very different forms.", label:"Example: one universal, many forms"},
       {key:"Culture is a group’s learned, shared way of life. Society is the group of people who share it."}
     ]},
     {h:"Material and nonmaterial culture", body:[
@@ -49,7 +49,7 @@ ICA.addUnit({
         "**[[material-culture|Material culture]]** is the physical things a group makes and uses: tools, clothes, buildings, food, phones.",
         "**[[nonmaterial-culture|Nonmaterial culture]]** is the ideas: values, beliefs, rules, symbols, language, and the meanings people attach to things."
       ]},
-      "The two sides go together. A wedding ring is a small piece of metal: material culture. What it **means**, a promise between two people, is nonmaterial culture. Chopsticks are material culture. The rules for using them politely, such as not pointing them at people, are nonmaterial.",
+      "The two sides go together. A wedding ring is a piece of metal: material culture. What it **means**, a promise between two people, is nonmaterial culture. Chopsticks are material culture. The rules for using them politely, such as not pointing them at people, are nonmaterial.",
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u2-l1-mc1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-sage" x="20" y="10" width="300" height="96" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Material culture</text><text class="s" x="170" y="60" text-anchor="middle">things people make and use</text><text class="s" x="170" y="82" text-anchor="middle">a ring, chopsticks, a flag</text><path class="d-ink" d="M110 108 L110 150" stroke-width="2" fill="none" marker-end="url(#e2u2-l1-mc1)"/><text class="s" x="124" y="134">people attach meanings</text><rect class="d-rose" x="20" y="154" width="300" height="136" rx="10" stroke-width="2"/><text x="170" y="180" text-anchor="middle">Nonmaterial culture</text><text class="s" x="170" y="204" text-anchor="middle">values: what matters</text><text class="s" x="170" y="226" text-anchor="middle">beliefs: what is true</text><text class="s" x="170" y="248" text-anchor="middle">norms: how to behave</text><text class="s" x="170" y="270" text-anchor="middle">symbols and language</text></svg>', alt:"Two stacked boxes. The top box, material culture, lists things people make and use: a ring, chopsticks, a flag. An arrow labeled “people attach meanings” points down to the bottom box, nonmaterial culture, which lists values, beliefs, norms, and symbols and language.", cap:"The same object belongs to both sides: the thing itself is material, and what it means is nonmaterial."},
       {h:"Your turn 1"},
       "Open your notes app. Here are six parts of a New Year celebration. Write **M** (material) or **N** (nonmaterial) for each. The answers are on the next card.",
@@ -123,7 +123,7 @@ ICA.addUnit({
         "**“Culture means a country’s customs.”** Nations are one level. Regions, religions, generations and workplaces have cultures too, and most people belong to several.",
         "**“People in culture X all believe Y.”** Cultures are shared unevenly. Say “many people in X, especially in these groups, tend to…”, and give evidence.",
         "**“The meaning is in the object.”** A flag is cloth. Its meaning is learned and shared, and it can change.",
-        "**“No word for it means no idea of it.”** The evidence supports only small effects of language on thought, not a wall around what people can think."
+        "**“No word for it means no idea of it.”** The evidence supports only small effects of language on thought."
       ]},
       {tip:"When you describe a culture, use the words from this lesson: material or nonmaterial, value or belief, ideal or real. Lesson 2 adds the rules people follow: norms."}
     ]}
@@ -188,7 +188,7 @@ ICA.addUnit({
    learn:[
     {h:"Norms: rules people share", body:[
       {lead:"Wait your turn. Don’t shout in a hospital. Say hello when you arrive. Most of the rules you follow every day were never written down."},
-      "A **[[norm]]** is a shared expectation about how people should behave in a group or a situation. People learn most norms by watching, copying and being gently corrected, usually as children.",
+      "A **[[norm]]** is a shared expectation about how people should behave in a group or a situation. People learn most norms by watching, copying and being corrected, usually as children.",
       "Norms differ in how official they are:",
       {list:[
         "A **[[formal-norm|formal norm]]** is written down and enforced by an organization or the state: a law, a school rule, a sign on a train that says “No eating”.",
@@ -231,7 +231,7 @@ ICA.addUnit({
     {h:"Norms inside us, and norms that change", body:[
       "**Answer to Your turn 2.** (1) Positive and formal: an official award. (2) Positive and informal: friendly approval. (3) Negative and formal: a penalty under the league’s rules. (4) Negative and informal: teasing from the group.",
       "Most people follow most norms without thinking. Sociologists say norms become **internalized**: they become part of how we feel. So people feel embarrassed or guilty even when nobody is watching. That inner sanction is often stronger than any outside one.",
-      "You often notice a norm only when someone breaks it. In the 1960s the sociologist Harold Garfinkel described how he asked students to break small everyday norms on purpose. In one task, students acted like polite boarders (people who rent a room) in their own family homes. Families were confused and upset, even angry, which showed how strong these unwritten rules are. Today such exercises must be harmless and approved by an ethics committee, and teachers often use them as thought experiments instead.",
+      "You often notice a norm only when someone breaks it. In the 1960s the sociologist Harold Garfinkel described how he asked students to break small everyday norms. In one task, students acted like polite boarders (people who rent a room) in their own family homes. Families were confused and upset, even angry, which showed how strong these unwritten rules are. Today such exercises must be harmless and approved by an ethics committee, and teachers often use them as thought experiments instead.",
       "Norms also change. In many countries, smoking indoors, driving without a seat belt and fathers doing little childcare were once normal. Laws and informal norms often change at different speeds.",
       {h:"Your turn 3"},
       "A student watches people on 40 train rides where a sign bans eating. She sees 25 people eat anyway. Of those 25: 20 get no reaction, 4 get annoyed looks, and 1 gets a fine from a staff member.",
@@ -377,7 +377,7 @@ ICA.addUnit({
         "**“Relativism means every practice is equally good.”** It is a method for understanding first. Evaluation can follow, based on evidence.",
         "**“Only foreigners are ethnocentric.”** Everyone learns to see their own culture as normal. Noticing it in yourself is the first step.",
         "**“Admiring other cultures is always open-minded.”** Assuming another culture is better, without looking closely, is xenocentrism: another way of ranking instead of understanding.",
-        "**“Culture shock follows a fixed schedule.”** The phases are a common pattern, not a fixed schedule."
+        "**“Culture shock follows a fixed schedule.”** The phases are only a common pattern."
       ]}
     ]}
    ],
@@ -412,7 +412,7 @@ ICA.addUnit({
     {id:"e2u2-l1-x8", after:5, type:"explain", q:"Ana is staying with a family in another country. They leave a little food on their plates, and she thinks, ‘How wasteful. At home we do it properly.’ Explain her reaction using ethnocentrism, and describe what a culturally relativist response would look like.", size:"3–5 sentences", model:"Ana’s reaction is ethnocentrism, William Graham Sumner’s term for judging another culture by the standards of your own. It is a common part of culture shock, when unfamiliar norms cause stress and thoughts like ‘at home we do it properly’. Cultural relativism means trying to understand a practice within its own setting. Here, leaving a little food may be a polite signal that the host has given more than enough. A relativist response would be to watch or ask what the practice means before judging it. That differs from xenocentrism, which would assume the other culture is simply better.", points:["Identifies Ana’s reaction as ethnocentrism", "Defines cultural relativism as understanding a practice in its own setting", "Describes a relativist response, such as asking what the practice means", "Links the reaction to culture shock or tells relativism apart from xenocentrism"]}
    ],
    apply:{intro:"Practice cultural relativism on a custom you once found strange.", tasks:[
-     {t:"Recall a time you found another group’s custom strange. Rewrite your first reaction using cultural relativism.", how:["Write your honest first reaction in one or two sentences.","Then ask: what circumstances, values or beliefs might make this custom sensible to the people who practice it? Look it up in a reliable source if you can, such as an encyclopedia or a museum website.","Finally, note whether your view changed, and whether any real concerns remain after understanding it."], write:"The custom… My first reaction… What might make it sensible… What I think now…"}
+     {t:"Recall a time you found another group’s custom strange. Rewrite your first reaction using cultural relativism.", how:["Write your real first reaction in one or two sentences.","Then ask: what circumstances, values or beliefs might make this custom sensible to the people who practice it? Look it up in a reliable source if you can, such as an encyclopedia or a museum website.","Finally, note whether your view changed, and whether any real concerns remain after understanding it."], write:"The custom… My first reaction… What might make it sensible… What I think now…"}
    ], proof:"A before-and-after note: your first reaction to a custom, a relativist explanation of it, and what you think now."},
    read:[
      {book:"soc", where:"Chapter 3 “Culture”, Section 3.1 “What Is Culture?” (ethnocentrism, cultural relativism, culture shock)"}
@@ -552,7 +552,7 @@ ICA.addUnit({
       "Diffusion is rarely exact copying. People choose what to borrow and rework it to fit local tastes. Material culture, like a phone, usually spreads faster than nonmaterial culture, like the norms for using it."
     ]},
     {h:"Who takes up new things first?", body:[
-      "The sociologist Everett Rogers studied how new ideas and products spread. He divided the people who take them up (the **adopters**) into five groups. His model is an idealized pattern, not an exact count, but it is widely used:",
+      "The sociologist Everett Rogers studied how new ideas and products spread. He divided the people who take them up (the **adopters**) into five groups. His model is an idealized pattern, but it is widely used:",
       {table:[
         ["Adopter group","Share of people"],
         ["Innovators (the very first)","2.5%"],
@@ -578,7 +578,7 @@ ICA.addUnit({
       "In 1922 the sociologist William F. Ogburn described **[[cultural-lag|cultural lag]]**: the gap when material culture, such as a new technology, changes faster than the norms and laws that govern it. He introduced the term in his book *Social Change*.",
       {fig:'<svg viewBox="0 0 340 298"><defs><marker id="e2u2-l2-cl1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><path class="d-ink" d="M24 262 L334 262" stroke-width="2" fill="none" marker-end="url(#e2u2-l2-cl1)"/><path class="d-ink" d="M24 262 L24 30" stroke-width="2" fill="none" marker-end="url(#e2u2-l2-cl1)"/><text x="170" y="288" text-anchor="middle">time →</text><text class="s" x="34" y="22">how much has changed</text><path class="d-soft" d="M150 82 L150 214" stroke-width="2" fill="none" stroke-dasharray="3 4" marker-end="url(#e2u2-l2-cl1)"/><path class="d-ink" d="M40 240 C 92 236 116 80 168 60 L 326 52" stroke-width="3" fill="none"/><path class="d-ink" d="M40 240 C 145 238 190 210 236 120 C 262 74 288 60 326 56" stroke-width="3" fill="none" stroke-dasharray="8 6"/><text x="158" y="124">cultural lag</text><text class="s" x="158" y="142">the gap</text><text x="250" y="42" text-anchor="middle">technology (material)</text><text x="272" y="180" text-anchor="middle">norms and laws</text><text x="272" y="198" text-anchor="middle">(nonmaterial)</text></svg>', alt:"A chart over time. A solid line for technology rises steeply early. A dashed line for norms and laws rises later. The gap between them is labeled cultural lag, and the lines meet again near the end.", cap:"Ogburn’s idea: technology changes first and norms and laws catch up later. The period in between is cultural lag."},
       "Examples: ride-hailing apps spread before taxi laws covered them; cheap drones spread before rules on where they may fly; families are still working out norms about phones at the dinner table. During the lag, there is confusion and conflict. The lag closes as new norms and laws settle.",
-      "Cultural lag is a useful pattern, not a law of nature. Sometimes values change first and push technology, as concern for the environment pushed solar power.",
+      "Cultural lag is a useful pattern with exceptions. Sometimes values change first and push technology, as concern for the environment pushed solar power.",
       {h:"Your turn 2"},
       "Shared electric scooters appear in a city almost overnight. Riders leave them on sidewalks, and some ride them on sidewalks too. Walkers complain, and there are no clear rules yet. In your notes, name (1) the new material culture, (2) one norm or law that is lagging, and (3) one conflict during the gap. The answers are on the next card."
     ]},
@@ -598,7 +598,7 @@ ICA.addUnit({
         "name at least two of the three views;",
         "give one example as evidence for each view you name;",
         "say which aspect of culture you mean (food, music, language…) or for whom;",
-        "end with a careful conclusion, not a yes-or-no."
+        "end with a careful conclusion instead of a yes or no."
       ]},
       "A model answer is on the next card."
     ]},
@@ -824,7 +824,7 @@ ICA.addUnit({
     ]},
     {h:"The Thomas theorem", body:[
       "**Answer to Your turn 1 (a model).** (1) Teachers began writing letters or numbers to sum up students’ work, and the habit spread. (2) Schools wrote the scale into official rules, report cards and university entry requirements. (3) Today students treat “an A” or “a 7” as a natural measure of ability, though the scale was made by people and differs between countries.",
-      "In 1928 the sociologists W. I. Thomas and Dorothy Swaine Thomas wrote: “If men define situations as real, they are real in their consequences.” This is called the **[[thomas-theorem|Thomas theorem]]**. In plain words: people react to what they **believe** a situation is, not only to the facts. And their reactions have real effects.",
+      "In 1928 the sociologists W. I. Thomas and Dorothy Swaine Thomas wrote: “If men define situations as real, they are real in their consequences.” This is called the **[[thomas-theorem|Thomas theorem]]**. In plain words: people react to what they **believe** about a situation, whether it is true or not. And their reactions have real effects.",
       {ex:"A rumor says a bank is about to fail. Even if the bank is healthy, people who believe the rumor rush to take out their money. Banks don’t keep all deposits as cash, so a rush like this can make the bank run out. The definition (“the bank is failing”) produced a real result.", label:"Example: a rush on a bank"},
       "Not everyone has an equal say in defining a situation. Governments, the media, experts and employers often have more power to get their definition accepted. So sociologists ask **whose** definition becomes accepted.",
       {h:"Your turn 2"},
@@ -875,7 +875,7 @@ ICA.addUnit({
       {t:"The store’s sales fall sharply.", why:"The customers’ actions change the real situation, and the store starts to do badly."},
       {t:"The store closes, and people say the rumor was right.", why:"The false belief has now come true, and the result seems to prove it."}
     ]},
-    {id:"e2u2-l3-x8", after:3, type:"explain", q:"A rumor spreads on social media that gas will run out next week. Thousands of drivers rush to fill their tanks, and stations run dry. Explain what happened using the Thomas theorem and Merton’s self-fulfilling prophecy.", size:"3–4 sentences", model:"The Thomas theorem says that situations defined as real are real in their consequences. At first there was no shortage, but because people defined the situation as one, they acted on that belief: they rushed to fill up and bought extra. Their actions created the shortage they feared. This is Robert K. Merton’s self-fulfilling prophecy: a false belief that makes itself come true, like a rumor that empties a sound bank. It shows that what people believe about a situation, not only the facts, shapes what happens.", points:["States the Thomas theorem", "Explains that people acted on their definition of the situation", "Names the self-fulfilling prophecy as a false belief that makes itself true", "Concludes that shared beliefs shape real outcomes"]}
+    {id:"e2u2-l3-x8", after:3, type:"explain", q:"A rumor spreads on social media that gas will run out next week. Thousands of drivers rush to fill their tanks, and stations run dry. Explain what happened using the Thomas theorem and Merton’s self-fulfilling prophecy.", size:"3–4 sentences", model:"The Thomas theorem says that situations defined as real are real in their consequences. At first there was no shortage, but because people defined the situation as one, they acted on that belief: they rushed to fill up and bought extra. Their actions created the shortage they feared. This is Robert K. Merton’s self-fulfilling prophecy: a false belief that makes itself come true, like a rumor that empties a sound bank. It shows that what people believe about a situation can shape what happens, even when it is false.", points:["States the Thomas theorem", "Explains that people acted on their definition of the situation", "Names the self-fulfilling prophecy as a false belief that makes itself true", "Concludes that shared beliefs shape real outcomes"]}
    ],
    apply:{intro:"Look for social construction in your own day.", tasks:[
      {t:"Find something socially constructed that you rely on every day.", how:["Choose an everyday thing that only works because people agree on it. Examples are money, a schedule, a number in line, a grade or a national holiday.","Explain in three sentences how it depends on shared agreement.","Then describe one real consequence it has for you, showing that constructed does not mean unreal."], write:"The constructed thing… How it depends on agreement… One real consequence for me…"}
@@ -936,7 +936,7 @@ ICA.addUnit({
         "The **[[front-stage|front stage]]** is where a person performs for an audience: a server smiling at diners, a student answering in class.",
         "The **[[back-stage|back stage]]** is where people prepare, relax and stop performing: the kitchen, the staff room, the walk home."
       ]},
-      {ex:"Lucía works at a restaurant.\nFront stage: she greets diners warmly and apologizes politely when a dish is late.\nProps: a clean apron, a notepad, a menu she knows by heart.\nBack stage: in the kitchen she leans on the counter, complains about her feet, and checks her hair before going back out.", label:"Example: one shift, two stages"},
+      {ex:"Lucía works at a restaurant.\nFront stage: she greets diners with a smile and apologizes politely when a dish is late.\nProps: a clean apron, a notepad, a menu she knows by heart.\nBack stage: in the kitchen she leans on the counter, complains about her feet, and checks her hair before going back out.", label:"Example: one shift, two stages"},
       "Goffman wasn’t saying people are fake. Performing a role well is a normal part of social life, and it helps interaction run smoothly. His point is that the self we show depends on the audience.",
       {h:"Your turn 3"},
       "In your notes app, write 3 to 5 sentences about the front stage and back stage of a job or role you know: your own, or one you have watched closely. Check that you:",
@@ -949,7 +949,7 @@ ICA.addUnit({
       "A model answer is on the next card."
     ]},
     {h:"Common mistakes", body:[
-      "**Answer to Your turn 3 (a model).** “A pharmacist’s audience is the customers at the counter. Front stage, she speaks calmly, explains doses clearly and never shows that she is in a hurry. Back stage, in the room behind the shelves, she eats a quick snack, jokes with a colleague and checks her messages. Her white coat and name badge are props that help customers trust her.”",
+      "**Answer to Your turn 3 (a model).** “A pharmacist’s audience is the customers at the counter. Front stage, she speaks slowly, explains doses clearly and never shows that she is in a hurry. Back stage, in the room behind the shelves, she eats a quick snack, jokes with a colleague and checks her messages. Her white coat and name badge are props that help customers trust her.”",
       {list:[
         "**“Status means high rank.”** In sociology, every position is a status, including child, customer and patient.",
         "**“Achieved means good, ascribed means bad.”** Neither kind is better. An achieved status can be negative too, such as a criminal record.",
@@ -1004,7 +1004,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 9 · Becoming a self ===================== */
   {id:"e2u2-l4", title:"Becoming a self", minutes:90,
-   hook:{q:"In Harry Harlow’s experiments, baby monkeys had two artificial “mothers”. One was made of bare wire and gave milk; the other was soft cloth and gave none. Which did they spend most of their time with?", options:["The wire mother, because it fed them","The cloth mother","Neither: they kept away from both","They split their time evenly"], answer:1, reveal:"**The soft cloth mother.** The infants clung to it for most of the day and went to the wire one mainly to feed. Harlow’s work is now widely criticized for the distress it caused the animals. It showed that young primates need comfort and contact, not only food. This lesson follows how early care grows into a [[self]] through [[socialization]], which starts in the family and never really stops."},
+   hook:{q:"In Harry Harlow’s experiments, baby monkeys had two artificial “mothers”. One was made of bare wire and gave milk; the other was soft cloth and gave none. Which did they spend most of their time with?", options:["The wire mother, because it fed them","The cloth mother","Neither: they kept away from both","They split their time evenly"], answer:1, reveal:"**The soft cloth mother.** The infants clung to it for most of the day and went to the wire one mainly to feed. Harlow’s work is now widely criticized for the distress it caused the animals. It showed that young primates need comfort and contact as well as food. This lesson follows how early care grows into a [[self]] through [[socialization]], which starts in the family and never really stops."},
    goals:[
      "Explain what socialization does for individuals and for society",
      "Weigh different kinds of evidence on nature and nurture, including their limits",
@@ -1102,7 +1102,7 @@ ICA.addUnit({
       {t:"Role conflict", why:"Role conflict is a clash between two statuses. Fatima has only one status here, employee, and she’s worried about how she thinks she is seen."},
       {t:"Cultural relativism", why:"Cultural relativism means understanding another culture by its own standards. It has nothing to do with how Fatima sees herself."}
     ]},
-    {id:"e2u2-l4-x8", after:2, type:"explain", q:"A teacher sighs while marking Kwabena’s math homework. Over the term, Kwabena starts saying he is ‘just bad at math’. Use Cooley’s looking-glass self to explain how this could happen, even if the teacher meant nothing by the sigh.", size:"3–5 sentences", model:"Cooley’s looking-glass self has three steps. First, Kwabena imagines how he appears to the teacher: as someone who gets math wrong. Second, he imagines her judgment: ‘she thinks I’m bad at math’. Third, he feels something as a result, such as doubt or shame, and that feeling shapes how he sees himself. The ‘mirror’ is his imagination of the teacher’s view, which may be wrong: she may simply have been tired. So the self grows from how we think others see us, not only from how they really do.", points:["Describes imagining how one appears to others", "Describes imagining their judgment", "Describes the feeling that results and its effect on self-image", "Notes that the imagined view may be wrong"]},
+    {id:"e2u2-l4-x8", after:2, type:"explain", q:"A teacher sighs while marking Kwabena’s math homework. Over the term, Kwabena starts saying he is ‘just bad at math’. Use Cooley’s looking-glass self to explain how this could happen, even if the teacher meant nothing by the sigh.", size:"3–5 sentences", model:"Cooley’s looking-glass self has three steps. First, Kwabena imagines how he appears to the teacher: as someone who gets math wrong. Second, he imagines her judgment: ‘she thinks I’m bad at math’. Third, he feels something as a result, such as doubt or shame, and that feeling shapes how he sees himself. The ‘mirror’ is his imagination of the teacher’s view, which may be wrong: she may simply have been tired. So the self grows from how we think others see us, even when we are wrong.", points:["Describes imagining how one appears to others", "Describes imagining their judgment", "Describes the feeling that results and its effect on self-image", "Notes that the imagined view may be wrong"]},
     {id:"e2u2-l4-x1", after:3, type:"order", q:"Put Mead’s stages of self-development in order.", items:[
       {t:"Preparatory stage: the child imitates the people around them without understanding", why:"In Mead’s first stage, children only imitate, for example by copying a parent who is sweeping the floor."},
       {t:"Play stage: the child pretends to be one particular other person", why:"Next, the child takes the role of one other person at a time, such as playing “doctor” or “parent”."},
@@ -1178,7 +1178,7 @@ ICA.addUnit({
       "The answers are on the next card."
     ]},
     {h:"Resocialization and total institutions", body:[
-      "**Answer to Your turn 2.** (1) 30 + 28 + 20 + 12 = **90 hours**. (2) 28 ÷ 90 × 100 = 31.1, so about **31%**. (3) No: an hour with a parent during a crisis may teach more than many hours of scrolling. Influence depends on how close and how important the agent is, not only on time.",
+      "**Answer to Your turn 2.** (1) 30 + 28 + 20 + 12 = **90 hours**. (2) 28 ÷ 90 × 100 = 31.1, so about **31%**. (3) No: an hour with a parent during a crisis may teach more than many hours of scrolling. Influence depends on more than time: it also matters how close and how important the agent is.",
       "Sometimes people must unlearn old norms and learn new ones. This is **[[resocialization]]**. It happens after migrating to a new country, leaving prison, starting life with a new disability, or joining the army.",
       "Resocialization is most intense in a **[[total-institution|total institution]]**. The sociologist Erving Goffman (1961) used this term for a place where people live cut off from wider society, and one authority controls their whole daily life. Prisons, military training camps, some psychiatric hospitals and some monasteries are examples.",
       "Entry into a total institution often begins with a **[[degradation-ceremony|degradation ceremony]]**: people lose their own clothes, belongings and sometimes their names, and get a uniform, a haircut or a number. This strips away the old identity so a new one can be built.",
@@ -1397,7 +1397,7 @@ ICA.addUnit({
         "**One ally:** when just one other person gave the right answer, most people felt free to give it too.",
         "**Private answers:** when people wrote their answers instead of saying them aloud, conformity dropped."
       ]},
-      "So much of the conformity came from social pressure, not from people really believing the wrong answer. Later studies in many countries found conformity in this task in many places, at different levels. A 1996 review by Rod Bond and Peter Smith found it tended to be higher in societies that value the group over the individual.",
+      "So much of the conformity came from social pressure. Many people didn’t really believe the wrong answer. Later studies in many countries found conformity in this task in many places, at different levels. A 1996 review by Rod Bond and Peter Smith found it tended to be higher in societies that value the group over the individual.",
       {h:"Your turn 1"},
       "A class runs a harmless version of the line task with 20 volunteers. 7 of them give at least one wrong answer to match the group. What percentage is that? How does it compare with Asch’s 37 of 50? The answer is on the next card.",
       "Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Tap A1, type `=7/20*100` and tap **Enter**. Expected: **35**. In A2 type `=37/50*100`. Expected: **74**. Always start with `=`. Tap **Back to the lesson** to return.",
@@ -1423,7 +1423,7 @@ ICA.addUnit({
         "**Simple, negative views of outsiders,** such as rivals being “too stupid to react”.",
         "**False agreement:** silence is taken to mean everyone agrees."
       ]},
-      "Janis also suggested remedies: invite outside advisers, ask one member to argue the other side on purpose, and have leaders give their own view **last**, after others have spoken.",
+      "Janis also suggested remedies: invite outside advisers, ask one member to argue the other side, and have leaders give their own view **last**, after others have spoken.",
       {h:"Your turn 3"},
       "A five-person committee must choose a new supplier. The chair always opens with her own choice, and nobody has ever disagreed with her. In your notes, list **three changes** to how the meeting runs that could reduce groupthink. A model answer is on the next card."
     ]},
@@ -1490,7 +1490,7 @@ ICA.addUnit({
    learn:[
     {h:"Formal organizations: why people join", body:[
       {lead:"Schools, hospitals, companies, charities, prisons and armies are all large, planned groups with goals."},
-      "A **[[formal-organization|formal organization]]** is a large secondary group organized on purpose to reach goals. The sociologist Amitai Etzioni (1961) sorted them into three types by why people are there:",
+      "A **[[formal-organization|formal organization]]** is a large secondary group set up to reach goals. The sociologist Amitai Etzioni (1961) sorted them into three types by why people are there:",
       {table:[
         ["Type","Why people are there","Examples"],
         ["Normative","They share the organization’s values; the rewards aren’t material","A community choir, a volunteer charity"],
@@ -1509,7 +1509,7 @@ ICA.addUnit({
         "**A hierarchy of authority:** each person reports to someone above them.",
         "**A clear division of labor:** each job is specialized.",
         "**Written rules:** procedures are set down and followed.",
-        "**Impersonality:** people are treated by the rules, not by who they know.",
+        "**Impersonality:** people are treated by the rules, whoever they know.",
         "**Jobs based on qualifications:** people are hired and promoted for their skills."
       ]},
       {ex:"Mei applies for a passport. She fills in a standard form (written rules). A clerk checks it, and a supervisor signs off on unusual cases (hierarchy). Photo checks, payments and printing are each done by different staff (division of labor). Every applicant is treated the same way, whoever they are (impersonality).", label:"Example: a passport office as a bureaucracy"},

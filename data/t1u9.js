@@ -1,14 +1,14 @@
 /* Track 1 · Unit 9 · Spreadsheets from scratch */
 ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon:"📊",
   apps:{ms:"Excel", google:"Google Sheets", libre:"LibreOffice Calc", apple:"Numbers"},
-  blurb:"How a spreadsheet really works, from the first tap. You learn what a cell holds, how formulas and references work when you copy them, and the functions people use every day. Then you keep data tidy enough to sort and filter safely, chart it honestly and share it without losing anything. For almost everything, the Formula Lab and the free Google Sheets or Excel app are enough.",
+  blurb:"How a spreadsheet really works, from the first tap. You learn what a cell holds, how formulas and references work when you copy them, and the functions people use every day. Then you keep data tidy enough to sort and filter safely, chart it accurately and share it without losing anything. For almost everything, the Formula Lab and the free Google Sheets or Excel app are enough.",
   goals:[
     "Find your way around a spreadsheet on a phone or a computer: cells, addresses, ranges and the formula bar",
     "Write formulas that follow the order of operations, and use relative, absolute and mixed references so that copies stay correct",
     "Tell numbers, text, dates and blanks apart, and keep codes such as phone numbers and postal codes from being changed",
     "Use SUM, AVERAGE, COUNT, COUNTA, MIN, MAX, ROUND, IF, COUNTIF, SUMIF, XLOOKUP and VLOOKUP, and read the error values they produce",
     "Organize data as a tidy table, then sort, filter, freeze headers and add data validation without scrambling rows",
-    "Choose a chart that answers the question honestly, and share data as CSV or as a live sheet without losing anything"
+    "Choose a chart that answers the question without misleading anyone, and share data as CSV or as a live sheet without losing anything"
   ],
   read:[
     {book:"wss",
@@ -49,7 +49,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               lead:"A spreadsheet is squared paper where every square can hold a value, or a small calculation that updates itself when the values change."
             },
-            "Typing on a phone is slower than on a keyboard. That’s fine: go at your own pace.",
+            "Typing on a phone is slower than on a keyboard. Go at your own pace.",
             "This unit teaches spreadsheets from the first tap. Each lesson has short **Your turn** tasks. You do most of them in the **Formula Lab**, a practice spreadsheet inside this app that checks your work. You do the others in a real spreadsheet app on your phone or computer.",
             "A [[spreadsheet]] app (Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers are the common ones) stores information in a grid. People use spreadsheets for household budgets, class scores, a bakery’s price list, a sports club’s membership, research data and much more.",
             {h:"Words you will see"},
@@ -145,7 +145,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         },
         {h:"Meet the Formula Lab",
           body:[
-            "The **Formula Lab** is a small practice spreadsheet inside this app. It needs no account and checks your work. Here is how to use it:",
+            "The **Formula Lab** is a practice spreadsheet inside this app. It needs no account and checks your work. Here is how to use it:",
             {
               ol:[
                 "Tap a **Practice in the Formula Lab** link. A challenge opens with a small sheet. The gold cell is where your answer goes.",
@@ -287,7 +287,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         q:"You type 2+2 into an empty spreadsheet cell and press Enter. What does the cell show?",
         options:["4", "2+2", "An error message", "22"],
         answer:1,
-        reveal:"**2+2.** Without an equals sign at the start, the app treats what you typed as plain text, not a calculation. Type `=2+2` and you get 4. This lesson starts there. Then it shows the order calculations follow, and how a formula that points at cells updates by itself when those cells change."
+        reveal:"**2+2.** Without an equals sign at the start, the app treats what you typed as plain text. Type `=2+2` and you get 4. This lesson starts there. Then it shows the order calculations follow, and how a formula that points at cells updates by itself when those cells change."
       },
       goals:[
         "Write formulas that start with = and use the operators + - * / and ^",
@@ -387,7 +387,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               list:[
                 "**“Spreadsheets calculate left to right.”** They multiply and divide before they add and subtract. Use parentheses to be sure.",
-                "**“No error message means the formula is right.”** A missing pair of parentheses gives a wrong number, not an error. Check one result by hand.",
+                "**“No error message means the formula is right.”** A missing pair of parentheses gives a wrong number without any error. Check one result by hand.",
                 "**“Typing numbers into formulas is faster.”** It is, once. Inputs in their own cells are faster every time something changes.",
                 "**“A cell showing 15% holds the number 15.”** It holds 0.15. Don’t divide by 100 again."
               ]
@@ -597,7 +597,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               list:[
                 "**“A formula remembers exact cells.”** Ordinary references are directions, such as “two cells to my left”. Copies adjust unless you lock them with $.",
-                "**“No error message means the copies are right.”** A missing $ usually gives wrong numbers or zeros, not an error. Check the last copy by hand.",
+                "**“No error message means the copies are right.”** A missing $ usually gives wrong numbers or zeros without any error. Check the last copy by hand.",
                 "**“$ has something to do with money.”** In a reference, $ only means “don’t move this part”. It works the same in any currency.",
                 "**“On a phone I can’t fill a column.”** Copy and paste adjusts references exactly as the fill handle does."
               ]
@@ -680,7 +680,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Build a small budget that uses relative and absolute references, then break it on purpose to see what a missing $ does. Where a step says drag, copy and paste instead. The F4 key needs a keyboard; on a phone, type the $ signs yourself.",
+        intro:"Build a small budget that uses relative and absolute references, then break it to see what a missing $ does. Where a step says drag, copy and paste instead. The F4 key needs a keyboard; on a phone, type the $ signs yourself.",
         tasks:[
           {
             t:"Build a budget and fill a formula down",
@@ -894,7 +894,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {id:"t1u9-l3-x8", after:1, type:"explain",
           q:"A teacher’s quiz scores include one blank cell for a student who was absent. Explain how `AVERAGE` treats that blank, what changes if someone types 0 there, and which is right.",
           hint:"AVERAGE is SUM ÷ COUNT. What does COUNT count?",
-          model:"`AVERAGE` adds up the numbers and divides by how many numbers there are, and blanks and text are left out of both. So with the blank, the result is the average of the students who took the quiz. If someone types 0, the cell now holds a number: it is counted, and it pulls the average down, as if the student had scored nothing. A blank means “no result” and 0 means “scored zero”, so for an absent student the blank is honest. Type 0 only for a real zero.",
+          model:"`AVERAGE` adds up the numbers and divides by how many numbers there are, and blanks and text are left out of both. So with the blank, the result is the average of the students who took the quiz. If someone types 0, the cell now holds a number: it is counted, and it pulls the average down, as if the student had scored nothing. A blank means “no result” and 0 means “scored zero”, so for an absent student, leave the cell blank. Type 0 only for a real zero.",
           points:[
             "Says AVERAGE leaves blanks out (it divides by the count of numbers)",
             "Says typing 0 makes it count and lowers the average",
@@ -965,7 +965,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"The alignment clue",
           body:[
             "Unless someone changed the alignment by hand, every app lines **text up on the left** of its cell (in left-to-right languages) and **numbers and dates up on the right**. Suppose a column of prices has one value on the left. That value is probably text that only looks like a number, and calculations treat it differently. The part “Numbers stored as text” below shows what goes wrong.",
-            "You can make a number into text on purpose: type an apostrophe first, as in `'15`. Excel, Google Sheets and LibreOffice Calc then store the text 15 and don’t show the apostrophe in the cell.",
+            "To make a number into text, type an apostrophe first, as in `'15`. Excel, Google Sheets and LibreOffice Calc then store the text 15 and don’t show the apostrophe in the cell.",
             {h:"Your turn 1"},
             "In your practice sheet, in an empty column, type these four entries in four cells, one under another: `Ana`, `42`, `2026-03-02` and `'15` (with the apostrophe).",
             "Expected: **Ana** and **15** are on the left (text). **42** and the date are on the right (a number and a date). Tap each cell and compare what it shows with the formula bar."
@@ -986,7 +986,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               warn:"`03/04/2026` means 3 April in most of the world and March 4 in the United States. A spreadsheet reads typed dates using its locale (Lesson 4), so the same keystrokes can become different dates. Typing dates as year-month-day, such as `2026-04-03` (the ISO 8601 style from Unit 2), is unambiguous and recognized as a date by the major apps."
             },
             {h:"Your turn 2"},
-            "The lab has its own list of library loans, with dates in October, not the March dates of the example above. The method is the same. In D2, work out how many days the first loan lasted: returned date minus borrowed date. The lab repeats your formula in the rows below, as Lesson 3 showed. Expected: **21, 1, 28**.",
+            "The lab has its own list of library loans, with dates in October instead of March. The method is the same. In D2, work out how many days the first loan lasted: returned date minus borrowed date. The lab repeats your formula in the rows below, as Lesson 3 showed. Expected: **21, 1, 28**.",
             {lab:"fl-days", t:"Your turn 2: subtract two dates to get the days between them"},
             "If you also want to count the first day, you would add 1 (`=C2-B2+1` gives 22). This task asks for the gap between the dates, so the lab expects 21.",
             {h:"Your turn 3"},
@@ -1163,7 +1163,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         q:"You type the postal code `02134` into a new, empty spreadsheet cell and confirm. What does the cell show?",
         options:["02134", "2134", "An error message", "2,134"],
         answer:1,
-        reveal:"**2134.** The app decides that 02134 is a number, and a number has no leading zero, so the zero is dropped. A postal code is a label, not an amount. This lesson shows how formats change the look of a value, how ROUND changes the value itself, and how to keep codes such as postal codes and phone numbers safe."
+        reveal:"**2134.** The app decides that 02134 is a number, and a number has no leading zero, so the zero is dropped. A postal code is only a label. This lesson shows how formats change the look of a value, how ROUND changes the value itself, and how to keep codes such as postal codes and phone numbers safe."
       },
       goals:[
         "Change how a number looks with a number format, and read scientific notation",
@@ -1216,7 +1216,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "Open the practice sheet (B3 holds 30). Type each formula and tap Check. (a) `=B3/7` (b) `=ROUND(B3/7,2)` (c) `=ROUND(B3/7,0)`. The gold cell shows **4.29**, **4.29** and **4.00**, because this column is set to show two decimal places. The lab’s message shows the real values: **4.285714286**, **4.29** and **4**. The first one only looks rounded; ROUND really changed the other two.",
             {lab:"fl-add", t:"Your turn 2: ROUND on the practice sheet"},
             {h:"Your turn 3"},
-            "Give the average rating rounded to 1 decimal place. A function can go inside another one: `ROUND(AVERAGE(…), 1)`. Expected: **4.2**. If you try ROUNDUP, the lab’s message mentions 4.33. That number comes from one of its hidden test copies, not from the sheet you see.",
+            "Give the average rating rounded to 1 decimal place. A function can go inside another one: `ROUND(AVERAGE(…), 1)`. Expected: **4.2**. If you try ROUNDUP, the lab’s message mentions 4.33. That number comes from one of its hidden test copies.",
             {lab:"fl-round", t:"Your turn 3: round, don’t just hide"}
           ]
         },
@@ -1305,7 +1305,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Cells B2 and B3 both show 0.3. B4 holds `=B2+B3` and shows 0.5, not 0.6. Explain what is going on, and how you could check.",
           size:"2–3 sentences",
           hint:"What does a number format change: the value or the look?",
-          model:"A number format changes only how a value looks, not the value the cell holds. Here B2 and B3 probably each hold 0.25, set to show one decimal place, so they display 0.3. The formula adds the real values, 0.25 + 0.25 = 0.5, which displays as 0.5. Nothing is broken: the display is rounded, the values are not. Tapping a cell and looking at the formula bar shows the real value.",
+          model:"A number format changes only how a value looks. The cell still holds the same value. Here B2 and B3 probably each hold 0.25, set to show one decimal place, so they display 0.3. The formula adds the real values, 0.25 + 0.25 = 0.5, which displays as 0.5. Nothing is broken: the display is rounded, the values are not. Tapping a cell and looking at the formula bar shows the real value.",
           points:[
             "Says a format changes the look, not the stored value",
             "Says the cells hold more decimals than they show (such as 0.25)",
@@ -1601,7 +1601,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             write:"Which boundary did you choose for a reorder, and why?"
           }
         ],
-        proof:"A stock list where IF shows Reorder or OK and how many to order, and a boundary you chose on purpose."
+        proof:"A stock list where IF shows Reorder or OK and how many to order, and a boundary you chose."
       },
       read:[{book:"wss", where:"Chapter 10, Section 10.3 “Using Arithmetic, Statistical, and Logical Functions”: “Logical Functions” (IF)"}]
     },
@@ -1826,7 +1826,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         "Explain what a lookup does, and write one with XLOOKUP",
         "Show your own message when a lookup finds nothing",
         "Write VLOOKUP with the right column number and FALSE for an exact match",
-        "Explain what an approximate match returns, and use one for bands on purpose"
+        "Explain what an approximate match returns, and use one for bands"
       ],
       learn:[
         {h:"What a lookup does",
@@ -1898,10 +1898,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "Without FALSE (or with TRUE), VLOOKUP does an [[approximate-match|approximate match]]. It expects the first column to be sorted from smallest to largest. It then returns the row with the **largest value that is not bigger than** the value you look for.",
             {
               ex:"Band table (sorted):\n  From  Band\n     0  Not yet\n    50  Pass\n    65  Merit\n    80  Distinction\n\nScore 72 → largest From not above 72 is 65 → Merit\nScore 49 → 0  → Not yet\nScore 80 → 80 → Distinction",
-              label:"Example: an approximate match on purpose",
+              label:"Example: an approximate match for bands",
               mono:true
             },
-            "That is exactly what you want for bands, tax brackets and price breaks. With a list of names or codes, it is dangerous: on an unsorted list it can return the wrong row, with no error. So end VLOOKUP with FALSE, **unless** you want bands on purpose. (XLOOKUP can do bands too, with an extra argument; the Codex entry shows how.)",
+            "That is exactly what you want for bands, tax brackets and price breaks. With a list of names or codes, it is dangerous: on an unsorted list it can return the wrong row, with no error. So end VLOOKUP with FALSE, **unless** you want bands. (XLOOKUP can do bands too, with an extra argument; the Codex entry shows how.)",
             {h:"Your turn 4 · a stretch"},
             "Find the band for each score with VLOOKUP and TRUE. The band table is D2:E5, and your formula is copied down to B6, so lock the table with $ (Lesson 3). Expected: **Merit, Not yet, Merit, Distinction, Distinction**.",
             {lab:"fl-bands", t:"Your turn 4 (stretch): approximate match for grade bands"}
@@ -2028,7 +2028,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           body:[
             {lead:"When a formula can’t produce an answer, the cell tells you why, in a short code."},
             {h:"The error values"},
-            "An [[error-value|error value]] is the app’s way of saying “I couldn’t calculate this”. It isn’t a judgment of you; it’s a clue. Each one points to a different cause:",
+            "An [[error-value|error value]] is the app’s way of saying “I couldn’t calculate this”. It’s a clue to the problem. Each one points to a different cause:",
             {
               table:[
                 ["You see", "What it means", "Typical cause and fix"],
@@ -2170,12 +2170,12 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Make each error value appear on purpose, so you recognize it later.",
+        intro:"Make each error value appear, so you recognize it later.",
         tasks:[
           {t:"Meet the error values",
             app:{
               all:[
-                'Make each error on purpose in empty cells: `=5/0` (#DIV/0!), `=SUMM(1,2)` (#NAME?), `="abc"+1` (#VALUE!). Also make a VLOOKUP that asks for column 4 of a 3-column table. It shows #REF! in Excel and Google Sheets. LibreOffice Calc shows Err:502, an invalid argument.',
+                "Make each error in empty cells: `=5/0` (#DIV/0!), `=SUMM(1,2)` (#NAME?), `=\"abc\"+1` (#VALUE!). Also make a VLOOKUP that asks for column 4 of a 3-column table. It shows #REF! in Excel and Google Sheets. LibreOffice Calc shows Err:502, an invalid argument.",
                 "Tap or click each error cell and read the hint the app gives. Excel shows a warning icon to click. LibreOffice shows the message in the status bar at the bottom. Google Sheets shows it when you hover on a computer, or when you tap the cell on a phone. Numbers shows a warning triangle to click.",
                 "Fix each one and note the fix."
               ]
@@ -2230,7 +2230,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               label:"The same harvest, tidy",
               mono:true
             },
-            'It looks longer and plainer, but that is what makes it work. Now `=SUMIF(C2:C5, "Beans", D2:D5)` gives 7 kg of beans, a filter shows only June, and a sort puts the biggest harvests first. Units go in the header (“Kg”), not in every cell. “Sold” becomes its own column with Yes or No, instead of a color.',
+            "It looks longer and plainer, but that is what makes it work. Now `=SUMIF(C2:C5, \"Beans\", D2:D5)` gives 7 kg of beans, a filter shows only June, and a sort puts the biggest harvests first. Units go in the header (“Kg”). “Sold” becomes its own column with Yes or No, instead of a color.",
             {
               table:[
                 ["Habit", "Instead"],
@@ -2261,7 +2261,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         },
         {h:"No merged cells, no meaning in color",
           body:[
-            "**Avoid merged cells inside data.** Merging joins several cells into one big one. It’s fine for a title on a printout, but in a data range it breaks sorting, filtering and copying. Apple’s Numbers help says plainly that you can’t sort rows with merged cells, and filtering may be unavailable until you unmerge them. Other apps refuse or behave unpredictably too.",
+            "**Avoid merged cells inside data.** Merging joins several cells into one big one. It works for a title on a printout, but in a data range it breaks sorting, filtering and copying. Apple’s Numbers help says plainly that you can’t sort rows with merged cells, and filtering may be unavailable until you unmerge them. Other apps refuse or behave unpredictably too.",
             {
               tip:"Want a title centered over several columns without merging? Excel has **Center Across Selection**, a horizontal alignment option in the Format Cells dialog. In any app you can simply put the title in A1, left-aligned, with a blank row between it and the headers."
             },
@@ -2497,7 +2497,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
                 "Numbers has no general validation rules. But you can turn cells into a **Pop-Up Menu** (**Format** sidebar → **Cell** → **Data Format**). It limits entries to the choices you list."
               ]
             },
-            "Validation guards new typing. It doesn’t fix data that was already there. In some apps, pasting over a cell can bring in values that break the rule. So it’s a seatbelt, not a guarantee.",
+            "Validation guards new typing. It doesn’t fix data that was already there. In some apps, pasting over a cell can bring in values that break the rule. So check the data anyway.",
             {h:"Your turn 3"},
             "In the Category column of your table (C2:C7), add a dropdown list with the items `Food`, `Bus`, `Rent` and `Other`. Then type `Fod` into one of those cells. Expected: the app refuses it or shows a warning, depending on the app and its settings. Choose Food from the list instead."
           ]
@@ -2690,7 +2690,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           "Only if the axes start at zero"
         ],
         answer:1,
-        reveal:"**No.** A scatter chart shows whether two measures move together. A pattern shows a relationship, not that one causes the other. (Here, as Unit 6 showed with a similar example, hot sunny days could drive both.) This lesson is about choosing the right chart for your question and reading it honestly. It covers bar and line charts, and axes that tell the truth."
+        reveal:"**No.** A scatter chart shows whether two measures move together. A pattern shows a relationship, not that one causes the other. (Here, as Unit 6 showed with a similar example, hot sunny days could drive both.) This lesson is about choosing the right chart for your question and reading it carefully. It covers bar and line charts, and axes that tell the truth."
       },
       goals:[
         "Choose a chart type that answers the question being asked",
@@ -2872,7 +2872,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Make an honest column chart and a line chart from small tables. Checking and changing the axis is easier on a computer.",
+        intro:"Make a column chart that starts at zero and a line chart from small tables. Checking and changing the axis is easier on a computer.",
         tasks:[
           {
             t:"Make a column chart and check its axis",
@@ -2973,7 +2973,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"Encoding: why names turn into gibberish",
           body:[
             "A text file is stored as bytes, and a **text encoding** is the code that says which bytes mean which letters. Plain English letters are the same in almost every encoding, but accented letters and other scripts are not. The modern standard, used across the web, is [[utf-8|UTF-8]], which can store every script: é, ñ, ø, ü, Arabic, Chinese, Devanagari, emoji.",
-            "Sometimes a file saved in UTF-8 is opened as if it were in an older encoding. Then names are garbled: “José” becomes “JosÃ©”. This happens because the two bytes that make é in UTF-8 are read as two separate letters. The data isn’t lost. It is being read with the wrong code.",
+            "Sometimes a file saved in UTF-8 is opened as if it were in an older encoding. Then names are garbled: “José” becomes “JosÃ©”. This happens because the two bytes that make é in UTF-8 are read as two separate letters. The data is still there, but it is being read with the wrong code.",
             {
               list:[
                 "When saving, choose a UTF-8 option where you see one. Desktop Excel lists **CSV UTF-8 (Comma delimited)** among its file types. LibreOffice Calc’s CSV export lets you pick **Unicode (UTF-8)** as the character set. Numbers has the text encoding under **Advanced Options** when you export.",
@@ -4156,7 +4156,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       codex:"spreadsheet-basics"
     },
     {id:"formula-bar", term:"Formula bar",
-      def:"The strip above the grid that shows what the selected cell really contains: the value or formula, not the formatted result.",
+      def:"The strip above the grid that shows what the selected cell really contains: the value or formula, without the formatting.",
       codex:"spreadsheet-basics"
     },
     {id:"formula", term:"Formula",
@@ -4671,7 +4671,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       ]
     },
     {id:"t1u9-q39", lesson:"t1u9-l5", level:3,
-      q:"Priya’s sales were 200 last month and 205 this month. She wants to show this small rise honestly. Which is the best choice?",
+      q:"Priya’s sales were 200 last month and 205 this month. She wants to show this small rise without exaggerating it. Which is the best choice?",
       options:[
         {t:"A bar chart with the axis starting at zero, plus the words “up 2.5%”", ok:true,
           why:"When the bars start at zero, readers see how small the difference really is, and the words make the change clear."

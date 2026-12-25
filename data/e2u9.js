@@ -61,7 +61,7 @@ ICA.addUnit({
       "The last step matters most. A good history book tells you where every important claim comes from. That is how history differs from a story someone simply tells you."
     ]},
     {h:"What history is not", body:[
-      "People often meet history at school as a list of names and dates to remember. Dates matter, because order matters. But a list of dates is a **chronology**, not an explanation. History asks *why* and *how*, and it argues from evidence.",
+      "People often meet history at school as a list of names and dates to remember. Dates matter, because order matters. But a list of dates is only a **chronology**. History asks *why* and *how*, and it argues from evidence.",
       {table:[["History is not…","Because…"],["A list of dates to memorize","Dates are the frame. History explains how and why things happened."],["One fixed, finished story","New evidence and new questions change our accounts (Lesson 10)."],["The same as memory","Memory is what groups remember and celebrate. History tests memory against evidence (Lesson 11)."],["A way to predict the future","History helps us understand patterns and choices. It does not repeat exactly."],["Only about kings and wars","Historians also study farmers, workers, women, children, ideas, disease and the weather."]]},
       {warn:"A popular saying claims that people who don’t learn from history are “doomed to repeat it”. Historians are careful with this idea. Situations are never exactly the same, so lessons from the past need careful thought, not simple copying."}
     ]},
@@ -407,7 +407,7 @@ ICA.addUnit({
       "Historians also ask about a source’s [[provenance]]: where it has been since it was made. Has it been copied, translated or edited? Is it what it claims to be?",
       "Provenance was the weak point of the diaries in the opening scene. *Stern* had only Heidemann’s word, passed on from Kujau, about where they had been since 1945. Tests on the materials finally exposed them.",
       {h:"A museum checks its own collection"},
-      "Provenance problems are not only old news. In 2017 the Museum of the Bible opened in Washington, D.C. It displayed fragments said to be pieces of the Dead Sea Scrolls, ancient Jewish texts found in caves near the Dead Sea between 1947 and 1956.",
+      "Provenance problems still happen today. In 2017 the Museum of the Bible opened in Washington, D.C. It displayed fragments said to be pieces of the Dead Sea Scrolls, ancient Jewish texts found in caves near the Dead Sea between 1947 and 1956.",
       "Doubts grew. In 2018 the museum said that tests showed five of its 16 fragments were probably modern forgeries. By March 2020, experts had found that all 16 fragments were modern forgeries.",
       "The fragments were part of a group of about 70 that appeared on the antiquities market in 2002, with no clear record of where they had been before.",
       "Notice that the museum published the result. Checking provenance is part of a museum’s job."
@@ -553,7 +553,7 @@ ICA.addUnit({
     {h:"Reading dates in old sources", body:[
       "Old documents often give dates in a calendar other than the Gregorian one. A historian notes the calendar first, then converts.",
       {ex:"Say a trade letter is dated in the year 1300 of the Islamic (Hijri) calendar. Roughly when was it written?\nA rough rule: CE year ≈ (Hijri year × 0.97) + 622.\nStep 1: 1300 × 0.97 = 1261.\nStep 2: 1261 + 622 = 1883.\nSo the letter was written around 1882–1883 CE.\nCheck with a known date: 1448 × 0.97 + 622 is about 2026.6, and 1448 AH did begin in June 2026.\nFor an exact day, use a conversion table, because Hijri years begin on different Gregorian dates each year.", label:"Example: a rough Hijri conversion"},
-      "The same care applies to dates written in words. “The third century BCE” means 300 to 201 BCE. “The early 1800s” usually means about 1800 to 1830. “The turn of the century” depends on which century the writer meant. When a source is vague, a historian writes the date as a range, not as a single year.",
+      "The same care applies to dates written in words. “The third century BCE” means 300 to 201 BCE. “The early 1800s” usually means about 1800 to 1830. “The turn of the century” depends on which century the writer meant. When a source is vague, a historian writes the date as a range.",
       {h:"Same date, different days"},
       "UNESCO marks World Book and Copyright Day on April 23. It chose the date in 1995, partly because it is the anniversary of the deaths of William Shakespeare and the writer Inca Garcilaso de la Vega. Shakespeare in England and Miguel de Cervantes in Spain are both recorded as dying on April 23, 1616. But they did not die on the same day.",
       {table:[["","Shakespeare","Cervantes"],["Where","Stratford-upon-Avon, England","Madrid, Spain"],["Calendar in use there","Julian (England kept it until 1752)","Gregorian (Spain adopted it in 1582)"],["Date in the records","Died April 23, 1616","Died April 22, 1616, and buried April 23"],["The same day in the Gregorian calendar","May 3, 1616","April 22, 1616"]]},
@@ -652,12 +652,12 @@ ICA.addUnit({
         "Plants take in carbon from the air. Animals and people eat plants. So every living thing contains carbon.",
         "A tiny part of that carbon is a radioactive kind called **carbon-14**.",
         "While a plant or animal is alive, it keeps taking in fresh carbon-14. When it dies, it stops.",
-        "After death, carbon-14 slowly breaks down at a steady rate. About half of it is gone after roughly 5,700 years, half of the rest after another 5,700 years, and so on.",
+        "After death, carbon-14 slowly breaks down at a constant rate. About half of it is gone after roughly 5,700 years, half of the rest after another 5,700 years, and so on.",
         "Scientists measure how much carbon-14 is left, and work out how long ago the living thing died."
       ]},
       "That is [[radiocarbon-dating|radiocarbon dating]]. It works only on things that were once alive: wood, charcoal, seeds, bone, shell, leather, cloth. It reaches back about 50,000 years. After that, too little carbon-14 is left to measure.",
-      "The amount of carbon-14 in the air has not been perfectly steady over time. So raw results must be **calibrated**: compared with samples of known age, such as tree rings. The international calibration curves published in 2020 include one called IntCal20. They combine many thousands of measurements on samples of known age, such as tree rings, cave formations, corals and lake and sea sediments.",
-      {ex:"Say a lab reports that a charred seed is “about 3,000 years old”, as a calibrated range of about 1260–1110 BCE, with 95% probability.\nThis does **not** mean the seed burned in exactly 1185 BCE, the middle of the range.\nIt means the seed very probably died somewhere in those 150 years.\nNotice also what is dated: the death of the plant, not the building it was found in.", label:"Example: reading a radiocarbon result"}
+      "The amount of carbon-14 in the air has not been perfectly constant over time. So raw results must be **calibrated**: compared with samples of known age, such as tree rings. The international calibration curves published in 2020 include one called IntCal20. They combine many thousands of measurements on samples of known age, such as tree rings, cave formations, corals and lake and sea sediments.",
+      {ex:"Say a lab reports that a charred seed is “about 3,000 years old”, as a calibrated range of about 1260–1110 BCE, with 95% probability.\nThis does **not** mean the seed burned in exactly 1185 BCE, the middle of the range.\nIt means the seed very probably died somewhere in those 150 years.\nNotice also what is dated: the death of the plant. The building it was found in may be older or younger.", label:"Example: reading a radiocarbon result"}
     ]},
     {h:"Methods working together: a Norse site in Canada", body:[
       "At L’Anse aux Meadows in Newfoundland, Canada, a site of Norse (Viking) houses was found in 1960. UNESCO describes it as an 11th-century Norse settlement. For decades, its exact date was uncertain.",
@@ -720,7 +720,7 @@ ICA.addUnit({
       {t:"They found a solar-storm carbon-14 spike in the rings, then counted rings to the bark.", ok:true, why:"The spike marked a year that scientists already knew, 993 CE. They counted the rings from there out to the bark and got 1021, the year when the wood was cut."},
       {t:"They used the law of superposition alone.", why:"Layers show the order in which things happened. They can’t give you a single calendar year."},
       {t:"They guessed from the style of the houses.", why:"The style of the houses suggested Norse builders and a date in the 11th century, but it couldn’t give an exact year."}]},
-    {id:"e2u9-l6-x7", after:7, type:"explain", q:"A news story says, “Scientists have dated this ancient city to exactly 1185 BCE using carbon dating.” Explain what is probably wrong or missing in this claim.", size:"3–5 sentences", model:"Radiocarbon dating gives a range with a probability, not one exact year, so “exactly 1185 BCE” is probably the middle of a range. It also dates the death of a plant or animal, such as a seed or a piece of wood, not the city itself. The material could be older than the building, for example charcoal from an old tree. A careful report would give the calibrated range, say what was dated, and explain which layer it came from.", points:["Says radiocarbon gives a range, not an exact year","Says it dates once-living material, not the city itself","Mentions a limit such as old wood, contamination or context","Says what a careful report would include"]}
+    {id:"e2u9-l6-x7", after:7, type:"explain", q:"A news story says, “Scientists have dated this ancient city to exactly 1185 BCE using carbon dating.” Explain what is probably wrong or missing in this claim.", size:"3–5 sentences", model:"Radiocarbon dating gives a range with a probability, so “exactly 1185 BCE” is probably the middle of a range. It also dates the death of a plant or animal, such as a seed or a piece of wood, not the city itself. The material could be older than the building, for example charcoal from an old tree. A careful report would give the calibrated range, say what was dated, and explain which layer it came from.", points:["Says radiocarbon gives a range","Says it dates once-living material, not the city itself","Mentions a limit such as old wood, contamination or context","Says what a careful report would include"]}
    ],
    apply:{intro:"These tasks help you notice dating evidence. Never dig at a historic site: that destroys the evidence and is illegal in many places.",
     tasks:[
@@ -797,7 +797,7 @@ ICA.addUnit({
     {h:"Contingency: it didn’t have to happen", body:[
       "**[[contingency|Contingency]]** means that events depend on many things that could have turned out differently: a choice, an accident, the weather, an illness. History is not a machine that had to produce the world we know.",
       {ex:"In 1274 and 1281, the Yuan dynasty of Kublai Khan sent two invasion fleets against Japan. Both failed.\nIn 1281, a typhoon struck the fleet and destroyed much of it. The storms were later called *kamikaze*, “divine wind”.\nBut the storms were not the whole story. After 1274, Japan’s military government had built a stone wall about 20 km long and up to about 3 meters high along Hakata Bay, and in 1281 defenders kept part of the invading army from landing.\nHistorians weigh the storms (chance) against the defenses (human choices). Both mattered.", label:"Example: weather and choices"},
-      "To think about contingency, historians sometimes ask a [[counterfactual]] question: what if this one thing had been different? Used carefully, a counterfactual helps you see which causes really mattered. Used carelessly, it becomes fiction. Good counterfactuals change one small thing and stay close to the evidence."
+      "To think about contingency, historians sometimes ask a [[counterfactual]] question: what if this one thing had been different? Used carefully, a counterfactual helps you see which causes really mattered. Used carelessly, it becomes fiction. Good counterfactuals change one thing and stay close to the evidence."
     ]},
     {h:"Weighing causes", body:[
       "Historians rarely stop at a list of causes. They argue about which mattered most. To do this, they ask:",
@@ -806,8 +806,8 @@ ICA.addUnit({
         "Did this cause make other causes possible? Deep causes often feed short-term ones.",
         "What does the evidence say about the actors’ own reasons?"
       ]},
-      "Two historians can agree on all the causes and still disagree on their weight. That is normal. What matters is that each argument shows its evidence.",
-      {key:"Explaining an event means ranking and connecting causes, not just listing them."}
+      "Two historians can agree on all the causes and still disagree on their weight. That happens often. What matters is that each argument shows its evidence.",
+      {key:"Explaining an event means ranking and connecting causes."}
     ]},
     {h:"Testing a cause: back to the railway", body:[
       "Go back to the hook. A railway station opened in 1870, and the town grew fast from 1871. How would a historian test whether the railway caused the growth?",
@@ -1016,7 +1016,7 @@ ICA.addUnit({
       "The archive showed that the records had existed all along. This lesson is about whose voices survive in the record, and who decides. The archive comes back in the section on silences."
     ]},
     {h:"Where you stand shapes what you see", body:[
-      {lead:"Two people at the same event can describe it in very different ways, and both can be honest."},
+      {lead:"Two people at the same event can describe it in very different ways, and both can be telling the truth."},
       "**[[historical-perspective|Perspective]]** is the position from which someone sees an event: their place, role, interests, beliefs and what they could know. A general on a hill, a soldier in a trench and a farmer whose field became a battlefield each saw a different battle.",
       "In May 1520, in Tenochtitlan, Spanish soldiers under Pedro de Alvarado attacked Mexica nobles and others who had gathered in the Great Temple courtyard for the festival of Toxcatl. The soldiers killed many of them. Spanish accounts later claimed that the Mexica had been planning an uprising, so the attack was meant to prevent it. Nahua accounts, recorded in Book 12 of the *Florentine Codex*, describe an attack on unarmed people during a religious celebration. The OpenStax companion book compares these accounts in its “Dueling Voices” box.",
       "Notice what both sides agree on: Alvarado’s soldiers attacked the people at the festival. What they disagree about is **why**. A historian keeps that line clear. The actor is named; the reason is debated, and the evidence for each claimed reason is weighed.",
@@ -1028,7 +1028,7 @@ ICA.addUnit({
       "Historians reduce bias in practical ways:",
       {list:[
         "**State their sources** so others can check them.",
-        "**Look for evidence against** their own argument, not only for it.",
+        "**Look for evidence against** their own argument as well as for it.",
         "**Compare sources** from different sides and groups.",
         "**Submit work to review** by other historians, including those who disagree."
       ]},
@@ -1057,7 +1057,7 @@ ICA.addUnit({
       "Wording can hide responsibility. Compare:",
       {table:[["Hides the actor","Names the actor"],["“The villages were burned.”","“The governor’s troops burned the villages.”"],["“Mistakes were made.”","“The ministry ignored the engineers’ warnings.”"],["“Thousands died in the famine.”","“Thousands died after the government kept exporting grain during the crop failure.” (if the record shows it)"],["“The archaeologists were pressured.”","“The government pressured the archaeologists.”"]]},
       "Sentences like “the villages were burned” are in the **passive voice**. The passive is not wrong in itself, and sometimes nobody knows who the actor was. But when the record shows who acted, a good history says so. Historians name the states, rulers, armies, companies and officials responsible for conquests, enslavement, forced removals, killings and policies that made famines worse.",
-      {ex:"Great Zimbabwe is a stone city built by the ancestors of the Shona people between about 1100 and 1450 CE (Lesson 10 tells its full story). Rhodesia was the colonial-era name of today’s Zimbabwe. In the 1960s and 1970s, its white-minority government insisted on an official version: the city had not been built by Black Africans.\nIn 1970 the government told its employees that official publications could not say Africans had built the city. State employees were also barred from discussing the radiocarbon dates of the ruins, and a government minister censored the guidebooks. Two archaeologists, Roger Summers and Peter Garlake, left the country that year because they could not work honestly under these rules. Garlake could return only after independence.\n**Hiding the actor:** “For years, the true builders were ignored.”\n**Naming the actor:** “In 1970 the Rhodesian government barred official publications from saying that Africans had built the city.”", label:"Example: rewriting to name the actor"},
+      {ex:"Great Zimbabwe is a stone city built by the ancestors of the Shona people between about 1100 and 1450 CE (Lesson 10 tells its full story). Rhodesia was the colonial-era name of today’s Zimbabwe. In the 1960s and 1970s, its white-minority government insisted on an official version: the city had not been built by Black Africans.\nIn 1970 the government told its employees that official publications could not say Africans had built the city. State employees were also barred from discussing the radiocarbon dates of the ruins, and a government minister censored the guidebooks. Two archaeologists, Roger Summers and Peter Garlake, left the country that year because they could not work truthfully under these rules. Garlake could return only after independence.\n**Hiding the actor:** “For years, the true builders were ignored.”\n**Naming the actor:** “In 1970 the Rhodesian government barred official publications from saying that Africans had built the city.”", label:"Example: rewriting to name the actor"},
       "Naming actors also means naming them **precisely**. A government, an army, a company or a movement acted, at a particular time. Blaming “the British”, “the Mongols” or any whole people for everything done in their name, across all time, is not accurate. It hides the real decision-makers, and it ignores people in the same group who disagreed or resisted. Where historians disagree about who was responsible, or how much, a good account gives the debate and the evidence on each side.",
       {key:"Neutral does not mean vague. Say who did what, when the evidence shows it, and say where the evidence is debated."}
     ]},
@@ -1150,7 +1150,7 @@ ICA.addUnit({
     {h:"Facts and interpretations", body:[
       {lead:"Historians agree on a great many facts. They often disagree about what the facts mean."},
       "A **fact** is something the evidence clearly shows: Constantinople fell to Mehmed II’s army in 1453. An **[[historical-interpretation|interpretation]]** is an explanation or judgment built on facts: why it fell, what mattered most, whether it was a turning point.",
-      "Facts are not small or unimportant. Interpretations must fit them. An interpretation that ignores well-established facts is not a different view; it is a weak one. But many facts can support more than one interpretation, and that is where historians argue.",
+      "Facts matter. Interpretations must fit them. An interpretation that ignores well-established facts is a weak one. But many facts can support more than one interpretation, and that is where historians argue.",
       {table:[["Statement","Fact or interpretation?"],["Great Zimbabwe’s Great Enclosure is built of stone without mortar.","Fact: anyone can check it at the site."],["Great Zimbabwe was the center of a powerful state that grew rich from trade in gold.","Interpretation, supported by strong evidence."],["Great Zimbabwe declined mainly because its land was worn out.","Interpretation, one of several debated explanations."]]}
     ]},
     {h:"Why interpretations differ", body:[
@@ -1165,8 +1165,8 @@ ICA.addUnit({
       {h:"How old is Mungo Man?"},
       "Mungo Man, from the opening scene, shows how new methods and new samples can change an answer.",
       {table:[["When","Estimate","Based on"],["1970s","About 30,000 years","Early dates from the layers near the burials"],["1999","About 62,000 years","Several dating methods, used by another team"],["2003","About 40,000 years","A study by Bowler and others that matched the layers around the burials with care and compared several dating methods"]]},
-      "The National Museum of Australia now gives an age of about 40,000 to 42,000 years, in line with the 2003 study. Notice what changed: not the bones, but the methods, the samples and how carefully the layers were matched. That is ordinary revision.",
-      "The study of how historians have interpreted a subject, and how those interpretations changed, is called [[historiography]]. International Studies uses it to trace debates about the Cold War. Here it helps you see that history is an ongoing conversation, not a closed book.",
+      "The National Museum of Australia now gives an age of about 40,000 to 42,000 years, in line with the 2003 study. Notice what changed: the methods, the samples and how carefully the layers were matched. That is ordinary revision.",
+      "The study of how historians have interpreted a subject, and how those interpretations changed, is called [[historiography]]. International Studies uses it to trace debates about the Cold War. Here it helps you see that history is an ongoing conversation.",
       {key:"Changing interpretations are a sign that history is working. New evidence and new questions should change what we think."}
     ]},
     {h:"A revised interpretation: Great Zimbabwe", body:[
@@ -1429,7 +1429,7 @@ ICA.addUnit({
       {ex:"**Claim:** “In the Middle Ages, people died at about 30.”\n**The problem:** this mixes up *average* life expectancy at birth with a normal adult lifespan. Many babies and young children died, which pulls the average down a lot. People who survived childhood could expect to live well past 30.\n**Imagine a small village:** 10 people are born. 3 die as babies, at age 1. 7 live to 60.\nAverage age at death = (3 × 1 + 7 × 60) ÷ 10 = (3 + 420) ÷ 10 = 42.3.\nNobody in this village died at 42. The average hides two very different groups.", label:"Myth 3: “everyone died at 30”"}
     ]},
     {h:"Misusing history", body:[
-      "Myths are often honest mistakes. History can also be misused on purpose. Common forms:",
+      "Myths are often simple mistakes. But some people misuse history deliberately. Common forms:",
       {list:[
         "**Forgery:** making a fake document or object. A **[[historical-forgery|forgery]]** can be exposed by the methods of this unit. The *Donation of Constantine* claimed that the Roman emperor Constantine, in the 300s, had given the popes power over the western empire. In 1440 the Italian scholar Lorenzo Valla showed that its Latin used words and forms that did not exist in Constantine’s time. Historians now think it was written in the 700s or 800s. Governments have forged evidence too. Under Stalin, Soviet officials removed people who had been arrested and shot from official photographs. One was the former secret-police chief Nikolai Yezhov. The edited photos made it seem that these people had never been there.",
         "**[[cherry-picking|Cherry-picking]]:** choosing only the evidence that supports a point and hiding the rest.",
@@ -1464,7 +1464,7 @@ ICA.addUnit({
         "Read monuments, museums and textbooks as evidence, and check a claim before you believe it."
       ]},
       "**Unit 13, “Big changes: farming, cities and empires”**, uses these tools on the deep past. You will see radiocarbon dates for the first farming, in several parts of the world that started farming on their own. You will meet the first cities and the first writing, invented more than once. You will look at early empires and the roads, taxes, armies and beliefs that held them together, from Africa, Asia, the Americas, Europe and the Middle East. Each time, ask the questions from this unit: How do we know? Who made this source? Whose voices are missing? Who did what?",
-      {key:"History is not a list to memorize. It is a way of asking questions about the past, and of checking the answers."}
+      {key:"History is a way of asking questions about the past, and of checking the answers."}
     ]},
     {h:"Where you’ll see this", body:[
       "Free tools make myth-checking easier.",

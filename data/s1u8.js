@@ -363,7 +363,7 @@ ICA.addUnit({
       {
        "lead": "This project takes about two weeks, and most of those days ask nothing of you."
       },
-      "That’s on purpose. In Unit 2, *Spread it out: why four short sessions beat one long one*, you saw that short sessions with gaps usually beat one long session. The evidence for that is strong. Here you’ll use it for something of your own.",
+      "There’s a reason for that. In Unit 2, *Spread it out: why four short sessions beat one long one*, you saw that short sessions with gaps usually beat one long session. The evidence for that is strong. Here you’ll use it for something of your own.",
       {
        "fig": "<svg viewBox=\"0 0 340 134\"><rect class=\"d-gold\" x=\"16\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"37\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">1</text><text class=\"s\" x=\"37\" y=\"51\" text-anchor=\"middle\">start</text><rect class=\"d-sage\" x=\"60\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"81\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">2</text><text class=\"s\" x=\"81\" y=\"51\" text-anchor=\"middle\">learn</text><rect class=\"d-sage\" x=\"104\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"125\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">3</text><text class=\"s\" x=\"125\" y=\"51\" text-anchor=\"middle\">learn</text><rect class=\"d-panel\" x=\"148\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"169\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">4</text><text class=\"s\" x=\"169\" y=\"51\" text-anchor=\"middle\">free</text><rect class=\"d-sage\" x=\"192\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"213\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">5</text><text class=\"s\" x=\"213\" y=\"51\" text-anchor=\"middle\">learn</text><rect class=\"d-panel\" x=\"236\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"257\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">6</text><text class=\"s\" x=\"257\" y=\"51\" text-anchor=\"middle\">free</text><rect class=\"d-panel\" x=\"280\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"301\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">7</text><text class=\"s\" x=\"301\" y=\"51\" text-anchor=\"middle\">free</text><rect class=\"d-sage\" x=\"16\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"37\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">8</text><text class=\"s\" x=\"37\" y=\"113\" text-anchor=\"middle\">learn</text><rect class=\"d-panel\" x=\"60\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"81\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">9</text><text class=\"s\" x=\"81\" y=\"113\" text-anchor=\"middle\">free</text><rect class=\"d-sage\" x=\"104\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"125\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">10</text><text class=\"s\" x=\"125\" y=\"113\" text-anchor=\"middle\">learn</text><rect class=\"d-lup\" x=\"148\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"169\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">11</text><text class=\"s\" x=\"169\" y=\"113\" text-anchor=\"middle\">wait</text><rect class=\"d-lup\" x=\"192\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"213\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">12</text><text class=\"s\" x=\"213\" y=\"113\" text-anchor=\"middle\">wait</text><rect class=\"d-lup\" x=\"236\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"257\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">13</text><text class=\"s\" x=\"257\" y=\"113\" text-anchor=\"middle\">wait</text><rect class=\"d-rose\" x=\"280\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"301\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">14</text><text class=\"s\" x=\"301\" y=\"113\" text-anchor=\"middle\">check</text></svg>",
        "alt": "A calendar of 14 days. Day 1: start. Days 2, 3, 5, 8 and 10: learn. Days 4, 6, 7 and 9: free. Days 11, 12 and 13: wait. Day 14: check.",
@@ -494,7 +494,7 @@ ICA.addUnit({
     {
      "h": "The starting record: before you look anything up",
      "body": [
-      "A **[[study-starting-record|starting record]]** is a short, honest note about what you can do today. Without it, you’d have nothing to compare Day 14 with. It’s easy to forget what it was like not to know something.",
+      "A **[[study-starting-record|starting record]]** is a short note about what you can do today. Without it, you’d have nothing to compare Day 14 with. It’s easy to forget what it was like not to know something.",
       {
        "ol": [
         "Write down how many you **think** you’ll get right.",
@@ -796,7 +796,7 @@ ICA.addUnit({
      "size": "2–3 sentences",
      "model": "A free Sunday is great for making the cards and the plan. But a few short sessions with days between them usually help you remember longer than one long day does. You could do the first part on Sunday, and ten minutes on some other days.",
      "points": [
-      "Is kind about the free Sunday",
+      "Is friendly about the free Sunday",
       "Says that gaps between sessions help things last",
       "Offers something that the friend can do"
      ]
@@ -871,7 +871,7 @@ ICA.addUnit({
      "A list of five good reasons to learn this"
     ],
     "answer": 1,
-    "reveal": "**The kettle.** The line names a moment that comes anyway, and one small action. You met these if-then plans in Unit 4, *Why we put things off, and how to make starting easier*. Good reasons help you choose a project. The kettle helps you start on an ordinary, busy day."
+    "reveal": "**The kettle.** The line names a moment that comes anyway, and one action. You met these if-then plans in Unit 4, *Why we put things off, and how to make starting easier*. Good reasons help you choose a project. The kettle helps you start on an ordinary, busy day."
    },
    "learn": [
     {
@@ -1336,7 +1336,7 @@ ICA.addUnit({
    "goals": [
     "Run a short session in three parts",
     "Keep a log with one line for each session",
-    "Turn each mistake into a small change",
+    "Turn each mistake into a change",
     "Carry on after a missed day without doubling the work"
    ],
    "hook": {
@@ -1460,7 +1460,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Do your numbers go up more slowly, or down for a day? That’s normal. These two logs are examples, not a race."
+      "Do your numbers go up more slowly, or down for a day? That happens to many people. These two logs are only examples."
      ]
     },
     {
@@ -1471,7 +1471,7 @@ ICA.addUnit({
        "table": [
         [
          "What happened",
-         "A small change for next time"
+         "A change for next time"
         ],
         [
          "Two things get mixed up",
@@ -1785,7 +1785,7 @@ ICA.addUnit({
      "points": [
       "Gives the day and the number",
       "Says exactly where it stopped",
-      "Names one small change for next time"
+      "Names one change for next time"
      ]
     }
    ],
@@ -1853,7 +1853,7 @@ ICA.addUnit({
      "Day 14 was a bad day, so the test should be done again tomorrow"
     ],
     "answer": 1,
-    "reveal": "**Trust the 10.** On Day 10 the last session was only two days old. Day 14 shows what’s there after a rest. Losing a little is normal. And look back at the start: on Day 1 there were 4."
+    "reveal": "**Trust the 10.** On Day 10 the last session was only two days old. Day 14 shows what’s there after a rest. Nearly everyone loses a little. And look back at the start: on Day 1 there were 4."
    },
    "learn": [
     {
@@ -1964,7 +1964,7 @@ ICA.addUnit({
         ],
         [
          "**You’re close**",
-         "It’s growing, but it isn’t steady yet",
+         "It’s growing, but it isn’t secure yet",
          "Two more short sessions on the weak part, then wait and check again"
         ],
         [
@@ -1975,7 +1975,7 @@ ICA.addUnit({
         [
          "**About the same as Day 1**",
          "Life was full, or the method didn’t fit",
-         "Keep the record. Choose a smaller piece when things are calmer"
+         "Keep the record. Choose a smaller piece when you have more time"
         ]
        ]
       },
@@ -2241,7 +2241,7 @@ ICA.addUnit({
      "model": "You had 1 on Day 1, and now you have 5, even after days without practice. The test shows how these two weeks went, not what you can or can’t learn. Shall we look at your log together, and choose one thing to change?",
      "points": [
       "Compares with Day 1",
-      "Says that the result is about the plan, not the person",
+      "Says that the result is about the plan",
       "Offers one next step"
      ]
     }
@@ -2376,7 +2376,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Did you notice the word *me*? “Two or three at a time” is not a law of memory. It’s what one log showed, with one kind of card."
+      "Did you notice the word *me*? “Two or three at a time” is only what one log showed, with one kind of card."
      ]
     },
     {
@@ -2415,7 +2415,7 @@ ICA.addUnit({
        "ex": "**How I learn best, so far** (January, after two small projects)\n\n**1 What I did.** 12 capitals: from 4 to 10. One knot: from 0 of 5 to 4 of 5\n**2 What helps me remember.** I answer before I look. Two or three new things at a time. Pairs that look alike go side by side\n**3 What helps me do things.** I practice the hard part alone and say the steps aloud. Then I try it in a second place\n**4 When and where.** Short sessions, after something that happens anyway: the kettle, my shoes\n**5 What gets in the way.** Too many new cards at once. Looking “only quickly” before I try\n**6 On a hard day.** Four cards, or one small loop. It counts\n**7 I think, but I’m not sure.** Evenings may suit me better than mornings. Next time I’ll try both\n**8 Next.** Oman and Fiji, on paper by the kettle. Both projects again in a month. Then: the names of eight trees on my street",
        "label": "Example: the finished page"
       },
-      "Line 7 is the most interesting one. It turns a feeling into a small experiment."
+      "Line 7 is the most interesting one. It turns a feeling into an experiment."
      ]
     },
     {
@@ -2796,7 +2796,7 @@ ICA.addUnit({
        "Show or tell somebody your small thing, or teach them one part of it.",
        "Then write a date about a month from now, for one more cold try."
       ],
-      "write": "I showed… to… In a month, on …, I’ll try it again. My next small thing may be…"
+      "write": "I showed… to… In a month, on …, I’ll try it again. My next thing may be…"
      }
     ],
     "proof": "One page with at least three lines from your own log, a date, and one next step."
@@ -3916,7 +3916,7 @@ ICA.addUnit({
   {
    "id": "study-starting-record",
    "term": "Starting record",
-   "def": "A short, honest note of what you can do before you begin. Researchers call it a baseline.",
+   "def": "A short note of what you can do before you begin. Researchers call it a baseline.",
    "codex": "study-small-project"
   },
   {

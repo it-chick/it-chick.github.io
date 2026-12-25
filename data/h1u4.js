@@ -9,7 +9,7 @@ ICA.addUnit({
  "goals": [
   "Choose and control heat, and know when food is cooked",
   "Fix a dull dish by tasting and changing one thing",
-  "Cut food calmly and safely, with either hand",
+  "Cut food safely, without rushing, with either hand",
   "Cook soups, stir-fries and bowls without a recipe",
   "Swap ingredients for guests and for an empty fridge",
   "Turn leftovers into a plan that you’d follow"
@@ -369,7 +369,7 @@ ICA.addUnit({
        "alt": "A pan with fewer onions. They are golden brown, and there are brown marks on the metal.",
        "cap": "After about four hours on low heat."
       },
-      "The brown didn’t come from a sauce. It came from time and gentle heat. What changed first is the **water**. It had to leave, and only then could the color come.",
+      "The brown came from time and gentle heat. What changed first is the **water**. It had to leave, and only then could the color come.",
       "That one idea explains most of cooking. Is the food wet, or is its surface dry? Once you can see that, you can choose your heat."
      ]
     },
@@ -1417,7 +1417,7 @@ ICA.addUnit({
         "Clear a space as wide as your two elbows. Put a bowl beside the board for peels."
        ]
       },
-      "No counter? A steady table works just as well. Cut on a board, not on a plate or in your hand.",
+      "No counter? A table that doesn’t wobble works just as well. Cut on a board, not on a plate or in your hand.",
       "You need one knife that feels comfortable, with a blade of about 15 to 20 cm (6 to 8 in). A small paring knife is good for small jobs. That’s enough for this whole unit.",
       {
        "tip": "Are you left-handed? Tap **Left-handed? Flip the pictures** under a hand photo, and all of them turn around. This lesson says “knife hand” and “guiding hand”, so the words fit everybody."
@@ -1604,11 +1604,11 @@ ICA.addUnit({
        "alt": "Two hands above a cutting board. One hand cuts a bunch of green onions with kitchen scissors, and the small rings fall on the board.",
        "cap": "Kitchen scissors cut green onions, herbs and dried chili."
       },
-      "A box grater makes “chopped” onion and carrot. Frozen chopped onion is real onion. You can also sit down to cut, if the table is steady."
+      "A box grater makes “chopped” onion and carrot. Frozen chopped onion is real onion. You can also sit down to cut, if the table doesn’t wobble."
      ]
     },
     {
-     "h": "A calm order for a small kitchen",
+     "h": "A simple order for a small kitchen",
      "body": [
       "With one board and one knife, the **order** of the jobs keeps you safe.",
       {
@@ -1623,7 +1623,7 @@ ICA.addUnit({
       {
        "warn": "Don’t wash raw chicken, meat or fish. It’s a loving habit in many families, but food agencies advise against it. Water can’t remove the germs, and it splashes them onto the sink, your hands and the salad. Cooking all the way through kills them. If you want to, pat the meat dry with a paper towel, throw the towel away, and wash your hands."
       },
-      "A few more small habits:",
+      "A few more habits:",
       {
        "list": [
         "Turn pan handles inward, away from the edge and from other flames.",
@@ -1866,7 +1866,7 @@ ICA.addUnit({
      "q": "A friend says, “I cut slowly, and my pieces are uneven, so I’m not a cook.” What would you answer?",
      "model": "Slow is exactly right. Your fingers learn the claw first, and speed comes later by itself. Uneven pieces taste the same. They only cook at different speeds, so put the bigger ones in the pan first. Next time, start with a flat side down, and make your first cuts a bit closer together. Your onion is already dinner!",
      "points": [
-      "Is kind, and says that slow is good",
+      "Is friendly, and says that slow is good",
       "Explains what uneven pieces change: the cooking time",
       "Gives one practical tip"
      ],
@@ -1874,7 +1874,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Ten quiet minutes are enough. Stop when your hands are tired.",
+    "intro": "Ten minutes are enough. Stop when your hands are tired.",
     "tasks": [
      {
       "t": "Practice the two hands",
@@ -2481,7 +2481,7 @@ ICA.addUnit({
       "Three situations look alike in the kitchen, but they need different care.",
       {
        "fig": "<svg viewBox=\"0 0 340 352\"><defs><marker id=\"h1u4l5a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"50\" y=\"6\" width=\"240\" height=\"36\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"29\" text-anchor=\"middle\" font-weight=\"700\">Why are you swapping?</text><path class=\"d-ink\" d=\"M22 24 H48 M22 24 V312 M22 98 H38 M22 206 H38 M22 312 H38\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M30 98 H40\" stroke-width=\"2\" marker-end=\"url(#h1u4l5a)\"/><path class=\"d-ink\" d=\"M30 206 H40\" stroke-width=\"2\" marker-end=\"url(#h1u4l5a)\"/><path class=\"d-ink\" d=\"M30 312 H40\" stroke-width=\"2\" marker-end=\"url(#h1u4l5a)\"/><rect class=\"d-rose\" x=\"44\" y=\"54\" width=\"290\" height=\"92\" rx=\"9\" stroke-width=\"2\"/><text x=\"189\" y=\"75\" text-anchor=\"middle\" font-weight=\"700\">An allergy</text><text class=\"s\" x=\"189\" y=\"95\" text-anchor=\"middle\">Leave it out completely.</text><text class=\"s\" x=\"189\" y=\"113\" text-anchor=\"middle\">Read every label. Use clean tools.</text><text class=\"s\" x=\"189\" y=\"131\" text-anchor=\"middle\">Agree on the swap with the person.</text><rect class=\"d-lup\" x=\"44\" y=\"160\" width=\"290\" height=\"92\" rx=\"9\" stroke-width=\"2\"/><text x=\"189\" y=\"181\" text-anchor=\"middle\" font-weight=\"700\">A belief or a choice</text><text class=\"s\" x=\"189\" y=\"201\" text-anchor=\"middle\">Ask what the person eats today.</text><text class=\"s\" x=\"189\" y=\"219\" text-anchor=\"middle\">Look for hidden ingredients.</text><text class=\"s\" x=\"189\" y=\"237\" text-anchor=\"middle\">Say honestly what’s in the food.</text><rect class=\"d-sage\" x=\"44\" y=\"266\" width=\"290\" height=\"80\" rx=\"9\" stroke-width=\"2\"/><text x=\"189\" y=\"287\" text-anchor=\"middle\" font-weight=\"700\">An empty fridge</text><text class=\"s\" x=\"189\" y=\"307\" text-anchor=\"middle\">What’s the ingredient’s job?</text><text class=\"s\" x=\"189\" y=\"325\" text-anchor=\"middle\">Find something with the same job.</text></svg>",
-       "alt": "A decision picture. Why are you swapping? For an allergy, leave the food out completely, read every label, use clean tools, and agree on the swap with the person. For a belief or a choice, ask what the person eats today, look for hidden ingredients, and say honestly what is in the food. For an empty fridge, ask what the ingredient’s job is, and find something with the same job.",
+       "alt": "A decision picture. Why are you swapping? For an allergy, leave the food out completely, read every label, use clean tools, and agree on the swap with the person. For a belief or a choice, ask what the person eats today, look for hidden ingredients, and say exactly what is in the food. For an empty fridge, ask what the ingredient’s job is, and find something with the same job.",
        "cap": "Start with the reason. It decides how careful you need to be."
       }
      ]
@@ -2545,7 +2545,7 @@ ICA.addUnit({
       {
        "warn": "Trouble breathing, a swollen tongue or throat, or sudden faintness after eating can be a severe reaction. If the person has an adrenaline injector, it should be used at once, as they’ve been taught. Then call your emergency number. The person should lie down, or sit up a little if breathing is hard. They shouldn’t stand or walk, even if they feel better."
       },
-      "A **vegan** label isn’t an allergy promise. It says that no animal ingredients were used on purpose. Traces of milk or egg can still get in at the factory."
+      "A **vegan** label isn’t an allergy promise. It only says that the maker didn’t add any animal ingredients. Traces of milk or egg can still get in at the factory."
      ]
     },
     {
@@ -2677,7 +2677,7 @@ ICA.addUnit({
        "table": [
         [
          "Mistake",
-         "Kinder or safer"
+         "More polite or safer"
         ],
         [
          "“A little won’t hurt you.”",
@@ -3002,7 +3002,7 @@ ICA.addUnit({
      "Both need three days to cook"
     ],
     "answer": 1,
-    "reveal": "**Both give dry bread or tortillas a second life.** Flatbread dries out quickly, so cooks toasted it and put it in a salad. Dry corn tortillas are cut up, fried and softened in salsa. Yesterday’s food became something that people now order on purpose."
+    "reveal": "**Both give dry bread or tortillas a second life.** Flatbread dries out quickly, so cooks toasted it and put it in a salad. Dry corn tortillas are cut up, fried and softened in salsa. Yesterday’s food became something that people now order in restaurants."
    },
    "learn": [
     {

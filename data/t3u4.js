@@ -2,7 +2,7 @@
 ICA.addUnit({
   id:"t3u4", track:"t3", n:4, title:"Charts that tell the truth", icon:"📈",
   apps:{ms:"Excel", google:"Google Sheets", libre:"LibreOffice Calc", apple:"Numbers"},
-  blurb:"Twelve short lessons on making and reading honest charts. Choose a chart for the question, set axes and scales honestly, use color that everyone can see, spot and fix chart tricks, show uncertainty, and add the words that let a chart stand on its own. You build text charts in the Python Lab and palettes in the Web Lab.",
+  blurb:"Twelve short lessons on making and reading charts that don’t mislead. Choose a chart for the question, set the right axes and scales, use color that everyone can see, spot and fix chart tricks, show uncertainty, and add the words that let a chart stand on its own. You build text charts in the Python Lab and palettes in the Web Lab.",
   goals:[
     "Choose a chart for the question, knowing why positions on a shared scale are read more accurately than angles, areas or shades",
     "Decide when an axis must start at zero, read log scales, and compare growth with an index instead of two y axes",
@@ -365,7 +365,7 @@ ICA.addUnit({
     {h:"Common misconceptions", body:[
       {list:[
         "**“A histogram is a bar chart.”** Its bars count values in bins along the number line. Keep them in number order and let them touch.",
-        "**“The app’s default bins are fine.”** They come from a general rule, not from knowing your data. Try several widths and report the one you use.",
+        "**“The app’s default bins are fine.”** They come from a general rule that knows nothing about your data. Try several widths and report the one you use.",
         "**“Narrower bins always show more.”** Too narrow, and random noise looks like real peaks.",
         "**“The chart explains the groups.”** It shows that two groups exist. Finding out why takes more questions."
       ]}
@@ -434,7 +434,7 @@ ICA.addUnit({
     {h:"Change over time: when to join the dots", body:[
       "A [[line-chart|line chart]] puts time, or another ordered quantity, along the bottom. The line says: “these points come in order, and values in between exist and change smoothly.” That is true of months, years and ages.",
       "It is not true of towns, cake types or survey answers listed in alphabetical order. A line through them invents a trend, as the guess at the start of this lesson showed. Use sorted bars or dots for those.",
-      "The shape of a line chart matters too. Stretch it wide and flat, and every change looks gentle. Squash it tall and narrow, and the same change looks steep. Pick a shape that neither flattens nor exaggerates the change. Keep the same shape for charts that will be compared.",
+      "The shape of a line chart matters too. Stretch it wide and flat, and every change looks slight. Squash it tall and narrow, and the same change looks steep. Pick a shape that neither flattens nor exaggerates the change. Keep the same shape for charts that will be compared.",
       {tip:"More than about five lines on one chart? Readers have to match each color to a legend. Try small multiples (next part), or color the line that matters and make the rest gray (Lesson 7)."}
     ]},
     {h:"Many groups: small multiples", body:[
@@ -463,7 +463,7 @@ ICA.addUnit({
       "One shared top value, one shared scale. Now the panels tell the truth: by August, Riverside has more than three times Old Mill’s visitors (7.9 against 2.2 thousand)."
     ]},
     {h:"A question-first workflow", body:[
-      "You now know the main chart families. Here is a way to choose among them that starts from the question, not from the app’s menu:",
+      "You now know the main chart families. Here is a way to choose among them that starts from the question:",
       {ol:[
         "Write the question as a sentence: “Did meals served change after the move in June?”",
         "List the variables and their kinds (quantitative, categorical, ordered).",
@@ -486,7 +486,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l8-x1", after:1, type:"mcq", q:"Which of these may honestly be drawn as a line chart?", options:[
+    {id:"t3u4-l8-x1", after:1, type:"mcq", q:"Which of these can be drawn as a line chart without misleading readers?", options:[
       {t:"A city’s rainfall in each month of one year, January to December", ok:true, why:"Months have a real order, and the rainfall changes from one month to the next, so a line fits."},
       {t:"Average rent in eight towns, in alphabetical order", why:"Towns have no real order, so a line between them would invent a trend. Use sorted bars or dots."},
       {t:"Sales of five cake types", why:"Cake types are categories without an order. Use bars, sorted by value."},
@@ -505,7 +505,7 @@ ICA.addUnit({
       ["Do taller trees have wider trunks?","Scatterplot","The question is about two quantitative variables, height and trunk width. Each tree becomes one dot."],
       ["Monthly rainfall in eight cities","Small multiples with shared axes","Eight lines on one chart get tangled. One panel for each city, with the same axes, is easier to read."]
     ]},
-    {id:"t3u4-l1-x6", after:3, type:"spot", q:"Lucía drafted this plan for the charts in her neighborhood report. Tap each choice that will make a chart harder to read honestly.", ask:"makes it harder to read", parts:[
+    {id:"t3u4-l1-x6", after:3, type:"spot", q:"Lucía drafted this plan for the charts in her neighborhood report. Tap each choice that will make a chart harder to read correctly.", ask:"makes it harder to read", parts:[
       "Chart 1: ", {t:"a bar chart of library loans in 9 neighborhoods", flag:false, why:"The chart shows an amount for each neighborhood, so bars are a good choice."},
       ", with ", {t:"the bars in alphabetical order", flag:true, why:"Alphabetical order hides the ranking. Neighborhoods have no natural order, so sort them by value."},
       ", ", {t:"the value axis starting at 0", flag:false, why:"Bars show values by their length, so it’s right to start at zero."},
@@ -534,11 +534,11 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 · Where the axis starts ===================== */
   {id:"t3u4-l2", title:"Where the axis starts", minutes:80,
-   hook:{q:"A guess before you start. A chart of one person’s body temperature over a day has a value axis from 36 °C to 39 °C, not from 0. Is that dishonest?", options:["Yes: every axis must start at zero","No: a line chart can start near the data, as long as the axis is labeled","Only if the line goes up","Yes, unless it is a bar chart"], answer:1, reveal:"**No.** A line shows each value by its position, not by a length, and 0 °C means nothing for a human body. Starting at zero would flatten a fever into a straight line. Bars are different: a bar shows its value by its length, so it must start at zero. This lesson gives the rule behind both cases."},
+   hook:{q:"A guess before you start. A chart of one person’s body temperature over a day has a value axis from 36 °C to 39 °C. It doesn’t start at 0. Is that dishonest?", options:["Yes: every axis must start at zero","No: a line chart can start near the data, as long as the axis is labeled","Only if the line goes up","Yes, unless it is a bar chart"], answer:1, reveal:"**No.** A line shows each value by its position, not by a length, and 0 °C means nothing for a human body. Starting at zero would flatten a fever into a straight line. Bars are different: a bar shows its value by its length, so it must start at zero. This lesson gives the rule behind both cases."},
    goals:[
      "State the principle of proportional ink and use it to decide when an axis must start at zero",
      "Measure how much a cut-off axis exaggerates a difference",
-     "Draw a dot plot whose axis honestly starts near the data",
+     "Draw a dot plot whose axis starts near the data",
      "Choose a sensible range for a line chart, and label it"
    ],
    learn:[
@@ -561,7 +561,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       "Try `start = 9000`. Before you run it, guess: will March look more or less than 4.5 times as big? Then run it. Expected: `Looks 1.44 times as big`. The closer the start is to the data, the bigger the exaggeration.",
       {h:"Show the change itself"},
-      "Proportional ink doesn’t stop you showing a small change. If the change is the story, chart the change: one bar of +350, starting at zero. Wilke charts the change in median income between two years this way, with bars going down from zero for decreases. Every bar is honest, because what it measures is the change."
+      "Proportional ink doesn’t stop you showing a small change. If the change is the story, chart the change: one bar of +350, starting at zero. Wilke charts the change in median income between two years this way, with bars going down from zero for decreases. Every bar is correct, because what it measures is the change."
     ]},
     {h:"Dot plots can start near the data", body:[
       "Sometimes the differences are the point, and bars from zero hide them. In Wilke’s example of life expectancy, the bars are long and nearly identical, so the eye drifts to the middle of the bars instead of their ends.",
@@ -577,7 +577,7 @@ ICA.addUnit({
       {code:['on_time = {"A": 93, "B": 91, "C": 88, "D": 86, "E": 84, "F": 81}','print("  80        85        90        95")','for route in on_time:','    gap = (on_time[route] - 80) * 2','    print(route, " " * gap + "o", on_time[route])'].join("\n"), lang:"py", label:"Type this: dots.py"},
       "`gap` is how many spaces go before the dot: 2 spaces for each point above 80. So 80 is at the left edge, and every route’s dot is on the same scale. Run it. Expected:",
       {ex:"  80        85        90        95\nA                           o 93\nB                       o 91\nC                 o 88\nD             o 86\nE         o 84\nF   o 81", label:"Expected output", mono:true},
-      "The axis honestly starts at 80, and the label line says so. If a dot is in the wrong place, count the spaces in the label line: there should be 8 between `80` and `85`."
+      "The axis starts at 80, and the label line says so. If a dot is in the wrong place, count the spaces in the label line: there should be 8 between `80` and `85`."
     ]},
     {h:"Line charts: zero is optional", body:[
       "A [[line-chart|line chart]] shows values by position and change by slope. No length or area claims to be the value. So its axis may start near the data, and often should, so that changes that matter are visible.",
@@ -591,15 +591,15 @@ ICA.addUnit({
       ]},
       "One thing means you can’t zoom in: shading. Wilke shows a share price that fell by about $15 and looked like a collapse. The axis started at $110, and the area under the line was shaded. The shading turned the line into an area, and an area must start at zero. Drop the fill, or use a wider range.",
       "The UK Government Analysis Function’s chart guidance agrees. It calls breaking the axis of a bar chart “problematic” and suggests a different chart instead. Breaking a line chart’s axis is acceptable when necessary, if the break is obvious and the text mentions it.",
-      {tip:"Whatever range you choose, say it: “Note: the axis starts at 36 °C.” If you zoom in honestly, you label it."},
+      {tip:"Whatever range you choose, say it: “Note: the axis starts at 36 °C.” If you zoom in, label it."},
       {h:"Your app chooses an axis for you"},
       "Spreadsheet apps choose the axis range from the data. When all the values are large and close, some apps start a bar chart’s axis above zero by themselves. Check the lowest number on the value axis every time. On a computer, every major app lets you type the minimum yourself (the steps are in the Apply task). The phone apps have fewer axis settings."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
         "**“Every axis must start at zero.”** Only when length or area shows the value: bars and filled areas. Lines and dots may start near the data, clearly labeled.",
-        "**“Starting a line chart above zero is cheating.”** It’s often the honest choice. The dishonest moves are hiding the range or picking it to create drama.",
-        "**“A small change can’t be shown honestly.”** Chart the change itself, as a bar from zero, or use dots or a line with a labeled range.",
+        "**“Starting a line chart above zero is cheating.”** It’s often the best choice. The dishonest moves are hiding the range or picking it to create drama.",
+        "**“A small change can’t be shown without misleading people.”** Chart the change itself, as a bar from zero, or use dots or a line with a labeled range.",
         "**“The app’s automatic axis is neutral.”** Apps choose ranges from the data. Check the axis every time."
       ]}
     ]}
@@ -624,16 +624,16 @@ ICA.addUnit({
       {t:"Dot plot of exam averages between 62 and 78", b:1, why:"Dots only show position, so the axis can start near 60 if it’s labeled."},
       {t:"Scatterplot of rainfall against crop yield", b:1, why:"Both axes of a scatterplot show positions. Choose ranges that show the data, and label them."}
     ]},
-    {id:"t3u4-l2-x8", after:3, type:"explain", q:"Explain why a bar chart’s value axis must start at zero, but a line chart of a patient’s temperature over a day can start at 36 °C.", model:"Under the principle of proportional ink, shaded areas must be in proportion to the values they show. A bar shows its value by its length, so if the axis starts above zero, the lengths show only the part above the cut-off and differences look exaggerated. A line shows values by position and change by slope; no length or area claims to be the value. Since 0 °C means nothing for a human body, an axis from about 36 to 39 °C makes a fever visible. The axis start should still be labeled.", points:["States the principle of proportional ink", "Explains that a bar’s length is read as its value", "Explains that a line shows values by position and slope, not length", "Says zero is meaningless for body temperature, so zooming in is honest if labeled"]}
+    {id:"t3u4-l2-x8", after:3, type:"explain", q:"Explain why a bar chart’s value axis must start at zero, but a line chart of a patient’s temperature over a day can start at 36 °C.", model:"Under the principle of proportional ink, shaded areas must be in proportion to the values they show. A bar shows its value by its length, so if the axis starts above zero, the lengths show only the part above the cut-off and differences look exaggerated. A line shows values by position and change by slope; no length or area claims to be the value. Since 0 °C means nothing for a human body, an axis from about 36 to 39 °C makes a fever visible. The axis start should still be labeled.", points:["States the principle of proportional ink", "Explains that a bar’s length is read as its value", "Explains that a line shows values by position and slope, not length", "Says zero is meaningless for body temperature, so zooming in doesn’t mislead if it is labeled"]}
    ],
    apply:{intro:"Use the bus-route numbers from this lesson (routes A to F: 93, 91, 88, 86, 84, 81) or data of your own. The first task **needs a computer**: the phone apps have few axis settings. **Phone only?** Use `looks.py` from this lesson instead: set `feb` and `mar` to 81 and 93 (routes F and A) and try `start = 80` and `start = 0`. It measures the same exaggeration.", tasks:[
      {t:"Set the axis start yourself, then put it back to zero (needs a computer)", app:{
-       ms:["Type the routes and percentages in A1:B7 (headings `Route` and `On time %`) and insert a **Clustered Bar** chart.","Right-click the value axis and choose **Format Axis**. Under **Axis Options**, find **Bounds** and type 80 in **Minimum**.","Notice how much bigger the differences look. Then set **Minimum** back to 0 (or click **Reset**).","For a version that may honestly start at 80, make a dot plot. Change the chart type to **Line with Markers**. Then in **Format Data Series → Fill & Line**, set the line to **No line**, so only the dots remain. Set the minimum to 80 and add an axis title that says where it starts. (These steps are for desktop Excel. Excel for the web has fewer axis options.)"],
-       google:["Type the routes and percentages in A1:B7 and choose **Insert → Chart**, then **Bar chart**.","Double-click the chart. In the **Chart editor**, open **Customize** and find the value axis (for a bar chart it may be listed as the horizontal axis). Type 80 in **Min**.","Notice how much bigger the differences look. Then clear **Min** or set it back to 0.","For a version that may honestly start at 80, change the chart type to **Scatter chart** or a **Line chart** with points and no line. Set **Min** to 80 and add an axis title that says where it starts."],
-       libre:["Type the routes and percentages in A1:B7 and insert a **Bar** chart.","Double-click the chart to edit it, right-click the value axis and choose **Format Axis**.","On the **Scale** tab, uncheck **Automatic** next to **Minimum** and type 80. Notice how the differences grow.","Set the minimum back to 0 (or check **Automatic** again). For a version that may honestly start at 80, change the chart type to **Line → Points Only** (a dot plot). Set the minimum to 80 and add an axis title that says so."],
+       ms:["Type the routes and percentages in A1:B7 (headings `Route` and `On time %`) and insert a **Clustered Bar** chart.","Right-click the value axis and choose **Format Axis**. Under **Axis Options**, find **Bounds** and type 80 in **Minimum**.","Notice how much bigger the differences look. Then set **Minimum** back to 0 (or click **Reset**).","For a version that can start at 80, make a dot plot. Change the chart type to **Line with Markers**. Then in **Format Data Series → Fill & Line**, set the line to **No line**, so only the dots remain. Set the minimum to 80 and add an axis title that says where it starts. (These steps are for desktop Excel. Excel for the web has fewer axis options.)"],
+       google:["Type the routes and percentages in A1:B7 and choose **Insert → Chart**, then **Bar chart**.","Double-click the chart. In the **Chart editor**, open **Customize** and find the value axis (for a bar chart it may be listed as the horizontal axis). Type 80 in **Min**.","Notice how much bigger the differences look. Then clear **Min** or set it back to 0.","For a version that can start at 80, change the chart type to **Scatter chart** or a **Line chart** with points and no line. Set **Min** to 80 and add an axis title that says where it starts."],
+       libre:["Type the routes and percentages in A1:B7 and insert a **Bar** chart.","Double-click the chart to edit it, right-click the value axis and choose **Format Axis**.","On the **Scale** tab, uncheck **Automatic** next to **Minimum** and type 80. Notice how the differences grow.","Set the minimum back to 0 (or check **Automatic** again). For a version that can start at 80, change the chart type to **Line → Points Only** (a dot plot). Set the minimum to 80 and add an axis title that says so."],
        apple:["Type the routes and percentages in a table and add a **2D** bar chart.","With the chart selected, open the **Format** sidebar, click **Axis**, then the **Value** button.","In the **Axis Scale** section, type 80 as the minimum. Notice how the differences grow.","Set the minimum back to 0. Numbers has no simple dot-plot setting, so for the dot-plot version use `dots.py` from Your turn 3."]
      }, appNote:"Phone only? Use `looks.py` from this lesson instead: set `feb` and `mar` to 81 and 93 (routes F and A) and try `start = 80` and `start = 0`. It measures the same exaggeration.", write:"How many times longer did Route A’s bar look than Route F’s with the axis at 80? With it at 0?"},
-     {t:"Check the axis of three real charts", how:["Find three charts with a value axis: in the news, a bank or fitness app, or a report.","For each, find the lowest number on the value axis and say whether the chart uses bars, a filled area, a line or dots.","If bars or a filled area start above zero, work out how many times bigger the biggest bar looks than the smallest, and how many times bigger it really is."], write:"Three charts, where each axis starts, and whether that is honest."}
+     {t:"Check the axis of three real charts", how:["Find three charts with a value axis: in the news, a bank or fitness app, or a report.","For each, find the lowest number on the value axis and say whether the chart uses bars, a filled area, a line or dots.","If bars or a filled area start above zero, work out how many times bigger the biggest bar looks than the smallest, and how many times bigger it really is."], write:"Three charts, where each axis starts, and whether that could mislead a reader."}
    ], proof:"A bar chart you cut off at 80 and then fixed (or the same measurement in Python), and three real charts with their axis starts checked."},
    read:[
      {book:"wilke", where:"Chapter 17, “The principle of proportional ink” (Section 17.1 “Visualizations along linear axes”)"},
@@ -695,7 +695,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 460"><text x="170" y="18" text-anchor="middle">A bakery: loaves sold and website visits</text><text class="s" x="170" y="34" text-anchor="middle">per week (practice data)</text><text class="s" x="170" y="60" text-anchor="middle">Two y axes: they seem to grow together</text><path class="d-soft" d="M50,210 L290,210" stroke-width="1"/><text class="s" x="44" y="214" text-anchor="end">395</text><text class="s" x="296" y="214">900</text><path class="d-soft" d="M50,150 L290,150" stroke-width="1"/><text class="s" x="44" y="154" text-anchor="end">420</text><text class="s" x="296" y="154">2,000</text><path class="d-soft" d="M50,90 L290,90" stroke-width="1"/><text class="s" x="44" y="94" text-anchor="end">445</text><text class="s" x="296" y="94">3,100</text><path class="d-rose" d="M50,198 L84.3,186 L118.6,169.2 L152.9,154.8 L187.1,140.4 L221.4,126 L255.7,111.6 L290,102" fill-opacity="0" stroke-width="2.5"/><path class="d-lup" d="M50,204.5 L84.3,190.9 L118.6,177.3 L152.9,160.9 L187.1,144.5 L221.4,128.2 L255.7,111.8 L290,95.5" fill-opacity="0" stroke-width="2.5" stroke-dasharray="7 4"/><path class="d-ink" d="M50,86 L50,210 L290,210 L290,86" fill="none" stroke-width="1.5"/><text class="s" x="50" y="78" text-anchor="middle">loaves</text><text class="s" x="290" y="78" text-anchor="middle">visits</text><text class="s" x="50" y="230" text-anchor="middle">Week 1</text><text class="s" x="290" y="230" text-anchor="middle">Week 8</text><text class="s" x="120" y="108">solid: loaves</text><text class="s" x="120" y="123">dashed: visits</text><text class="s" x="170" y="270" text-anchor="middle">Both indexed to 100 in week 1</text><path class="d-soft" d="M50,399.5 L262,399.5" stroke-width="1"/><text class="s" x="44" y="403.5" text-anchor="end">100</text><path class="d-soft" d="M50,347 L262,347" stroke-width="1"/><text class="s" x="44" y="351" text-anchor="end">200</text><path class="d-soft" d="M50,294.5 L262,294.5" stroke-width="1"/><text class="s" x="44" y="298.5" text-anchor="end">300</text><path class="d-rose" d="M50,399.5 L80.3,398.9 L110.6,397.9 L140.9,397.1 L171.1,396.4 L201.4,395.6 L231.7,394.8 L262,394.2" fill-opacity="0" stroke-width="2.5"/><path class="d-lup" d="M50,399.5 L80.3,386.4 L110.6,373.2 L140.9,357.5 L171.1,341.8 L201.4,326 L231.7,310.2 L262,294.5" fill-opacity="0" stroke-width="2.5" stroke-dasharray="7 4"/><path class="d-ink" d="M50,280 L50,410 L262,410" fill="none" stroke-width="1.5"/><text class="s" x="268" y="298.5">visits 300</text><text class="s" x="268" y="398.2">loaves 110</text><text class="s" x="50" y="426" text-anchor="middle">Week 1</text><text class="s" x="262" y="426" text-anchor="middle">Week 8</text><text class="s" x="170" y="450" text-anchor="middle">Visits tripled (+200%); loaves rose 10%.</text></svg>', alt:"Weekly practice figures for a bakery over 8 weeks: loaves sold rise from 400 to 440, website visits from 1,000 to 3,000. In the top chart, a left axis from 395 to 445 and a right axis from 900 to 3,100 make the two lines look parallel. In the bottom chart both are indexed to 100 in week 1: visits reach 300 and loaves 110.", cap:"The two axes suggest the two grew alike. Indexing shows visits tripled while loaves rose 10%."},
       "The UK Government Analysis Function does not recommend dual-axis charts, because people easily misread them. Better options:",
       {list:[
-        "**Index both series to 100** at a shared start (next part). Both then show change compared with the start, on one honest axis.",
+        "**Index both series to 100** at a shared start (next part). Both then show change compared with the start, on one shared axis.",
         "**Two charts, one above the other**, with the time axes lined up and each y-axis clearly labeled.",
         "**One against the other**: a scatterplot, when the question is how the two quantities relate."
       ]}
@@ -791,7 +791,7 @@ ICA.addUnit({
       "Highlighting is the job people forget most. If your story is about one line among twenty, color that line and make the rest gray. Wilke’s tip: the other colors must be dull, or they compete with the accent."
     ]},
     {h:"Colors as numbers: hue, saturation and lightness", body:[
-      "To choose colors on purpose, it helps to describe them with three numbers:",
+      "To choose your own colors, it helps to describe them with three numbers:",
       {table:[
         ["Part","What it is","Range"],
         ["**Hue**","Which color: red, orange, green, blue…","0 to 360, around a color wheel: 0 red, 120 green, 240 blue"],
@@ -882,7 +882,7 @@ ICA.addUnit({
      "Explain color-vision deficiency and avoid color pairs that many readers confuse",
      "Tell color-blind safety and contrast apart, and check contrast against the 3:1 and 4.5:1 rules",
      "Calculate contrast ratios with a Python function",
-     "Make color a bonus, not a requirement: shapes, line styles, direct labels and the grayscale test"
+     "Design charts that work without color: shapes, line styles, direct labels and the grayscale test"
    ],
    learn:[
     {h:"Color-vision deficiency", body:[
@@ -950,7 +950,7 @@ ICA.addUnit({
         "**Legend order that matches the data.** If the lines run top to bottom as Riverside, Hilltop, Old Mill, list them in that order. Software usually sorts legends alphabetically."
       ]},
       "Color meanings vary by culture and context, too. Red often signals danger or loss, but on mainland China’s stock markets, red marks prices going up. Say what each color means in a label or legend.",
-      {key:"Design so the chart works in grayscale. Then color is a bonus, not a requirement."}
+      {key:"Design so the chart works in grayscale. Then color is a bonus."}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1019,11 +1019,11 @@ ICA.addUnit({
   },
   /* ===================== LESSON 9 · Chart tricks and how to fix them ===================== */
   {id:"t3u4-l4", title:"Chart tricks and how to fix them", minutes:85,
-   hook:{q:"A guess before you start. A designer shows a value that doubled by drawing a circle twice as wide. How many times bigger is the new circle’s area?", options:["Twice as big","About 1.4 times as big","Four times as big","Exactly the same, if the numbers are labeled"], answer:2, reveal:"**Four times as big.** Area grows with the width times itself: 2 × 2 = 4. Readers judge circles by their area, so the doubling is drawn as four times the ink. The honest circle is only about 1.41 times as wide. This lesson collects tricks like this one, each with its fix."},
+   hook:{q:"A guess before you start. A designer shows a value that doubled by drawing a circle twice as wide. How many times bigger is the new circle’s area?", options:["Twice as big","About 1.4 times as big","Four times as big","Exactly the same, if the numbers are labeled"], answer:2, reveal:"**Four times as big.** Area grows with the width times itself: 2 × 2 = 4. Readers judge circles by their area, so the doubling is drawn as four times the ink. The correct circle is only about 1.41 times as wide. This lesson collects tricks like this one, each with its fix."},
    goals:[
      "Spot the common chart tricks: cut-off axes, areas scaled by width, 3D, chosen time windows, running totals and totals on maps",
      "Work out a square root on a phone, in Python and in a spreadsheet",
-     "Size circles honestly, so that their area matches the value",
+     "Size circles so that their area matches the value",
      "Turn a running total back into the values for each period"
    ],
    learn:[
@@ -1031,7 +1031,7 @@ ICA.addUnit({
       {lead:"Most misleading charts don’t get the numbers wrong. They make choices about how the numbers are drawn."},
       "Digital Foundations Unit 6 showed how true numbers can give false impressions ({{misleading-numbers}}), and Unit 1 of this track covered the number side: rates, and start dates picked to tell a story ([[cherry-picking]]). Here are the tricks that belong to the drawing, each with its fix:",
       {table:[
-        ["Trick","What it does","Honest fix"],
+        ["Trick","What it does","Fix"],
         ["Bar axis not at zero","Exaggerates differences","Start at 0, or use dots (Lesson 5)"],
         ["Circles or icons scaled by width","Doubling looks like ×4","Scale the area, or use bars"],
         ["3D and perspective","Front parts look bigger","Flat 2D"],
@@ -1058,11 +1058,11 @@ ICA.addUnit({
     ]},
     {h:"Circles and pictures: area grows faster than width", body:[
       "Circles, squares and icons are read by their area, and area grows with the width times itself. Double a circle’s radius (the distance from its center to its edge), and its area is 2 × 2 = 4 times bigger. A value that doubled is then drawn twice as big as it should be.",
-      {fig:'<svg viewBox="0 0 340 254"><text x="170" y="18" text-anchor="middle">Showing 10 and 20 with circles</text><circle class="d-sage" cx="52" cy="120" r="30" stroke-width="2"/><circle class="d-sage" cx="160" cy="120" r="42.4" stroke-width="2"/><circle class="d-rose" cx="270" cy="120" r="60" stroke-width="2"/><text x="52" y="124" text-anchor="middle">10</text><text x="160" y="124" text-anchor="middle">20</text><text x="270" y="124" text-anchor="middle">20?</text><text class="s" x="52" y="210" text-anchor="middle">r = 30</text><text class="s" x="160" y="210" text-anchor="middle">r = 42 (×1.41)</text><text class="s" x="270" y="210" text-anchor="middle">r = 60 (×2)</text><text class="s" x="160" y="228" text-anchor="middle">Area ×2: honest</text><text class="s" x="270" y="228" text-anchor="middle">Area ×4: drawn</text><text class="s" x="270" y="243" text-anchor="middle">four times as big</text></svg>', alt:"Three circles. A green circle of radius 30 labeled 10. A green circle of radius 42, 1.41 times wider, labeled 20 and marked area times 2, honest. A rose circle of radius 60, twice as wide, labeled 20 with a question mark and marked area times 4, drawn four times as big.", cap:"To double the area, multiply the radius by √2 ≈ 1.41, not by 2."},
-      {ex:"To show 10 and 20 honestly, the area must double.\nSo the radius grows by √2 ≈ 1.41: from 30 to 30 × 1.41 ≈ 42.4.\n\nIn general:\nnew radius = old radius × √(new value ÷ old value)", label:"Example: sizing circles honestly", mono:true},
+      {fig:'<svg viewBox="0 0 340 254"><text x="170" y="18" text-anchor="middle">Showing 10 and 20 with circles</text><circle class="d-sage" cx="52" cy="120" r="30" stroke-width="2"/><circle class="d-sage" cx="160" cy="120" r="42.4" stroke-width="2"/><circle class="d-rose" cx="270" cy="120" r="60" stroke-width="2"/><text x="52" y="124" text-anchor="middle">10</text><text x="160" y="124" text-anchor="middle">20</text><text x="270" y="124" text-anchor="middle">20?</text><text class="s" x="52" y="210" text-anchor="middle">r = 30</text><text class="s" x="160" y="210" text-anchor="middle">r = 42 (×1.41)</text><text class="s" x="270" y="210" text-anchor="middle">r = 60 (×2)</text><text class="s" x="160" y="228" text-anchor="middle">Area ×2: honest</text><text class="s" x="270" y="228" text-anchor="middle">Area ×4: drawn</text><text class="s" x="270" y="243" text-anchor="middle">four times as big</text></svg>', alt:"Three circles. A green circle of radius 30 labeled 10. A green circle of radius 42, 1.41 times wider, labeled 20 and marked area times 2, correct. A rose circle of radius 60, twice as wide, labeled 20 with a question mark and marked area times 4, drawn four times as big.", cap:"To double the area, multiply the radius by √2 ≈ 1.41, not by 2."},
+      {ex:"To show 10 and 20 correctly, the area must double.\nSo the radius grows by √2 ≈ 1.41: from 30 to 30 × 1.41 ≈ 42.4.\n\nIn general:\nnew radius = old radius × √(new value ÷ old value)", label:"Example: sizing circles by area", mono:true},
       {h:"Your turn 2"},
       "A club with 25 members is drawn as a circle of radius 10 mm. How big should the circle for a club of 64 members be? In the Scratchpad, type `print(10 * (64 / 25) ** 0.5)` and run it. Expected: **16.0**. Check: 64 ÷ 25 = 2.56, and √2.56 = 1.6, so the radius grows by 1.6, not by 2.56.",
-      "Many chart tools scale bubbles by area automatically. But a picture resized by hand is easy to get wrong. And even honest areas are harder to compare than lengths (Lesson 1). So for precise comparisons, use bars or dots."
+      "Many chart tools scale bubbles by area automatically. But a picture resized by hand is easy to get wrong. And even correct areas are harder to compare than lengths (Lesson 1). So for precise comparisons, use bars or dots."
     ]},
     {h:"3D makes it worse", body:[
       "Wilke tilts a pie of 25% and 75% in 3D, and the slice nearer the viewer looks bigger than it is. In a 3D bar chart of Titanic passengers, the bars stand away from the gridlines at the back and look shorter than they are: 322 first-class passengers looked like fewer than 300.",
@@ -1074,7 +1074,7 @@ ICA.addUnit({
         "**Running totals.** A running total (also called a **cumulative** total) adds each period to all the ones before. A running total of positive numbers can only rise, so it always looks like growth, even when each month’s figure is shrinking.",
         "**Totals on maps.** A choropleth map (Lesson 7) of total burglaries mostly shows where people live. Color by a rate, such as burglaries per 1,000 homes, and say so.",
         "**Bins and color classes.** Histograms (Lesson 3) and choropleth maps group values. Moving the boundaries can create or hide patterns. Try a few, and report what you used.",
-        "**Smoothing.** A smoothed trend line is a summary, not the data. Wilke warns that the same data can be smoothed in many different ways, so show the points too."
+        "**Smoothing.** A smoothed trend line is only a summary of the data. Wilke warns that the same data can be smoothed in many different ways, so show the points too."
       ]},
       {ex:"New choir members per month: 40, 30, 20, 10\nRunning total:               40, 70, 90, 100\n\nThe running total climbs every month, while sign-ups have fallen by three quarters (from 40 to 10).", label:"Example: a running total hides a slowdown", mono:true},
       {h:"Your turn 3"},
@@ -1090,7 +1090,7 @@ ICA.addUnit({
     ]},
     {h:"Common misconceptions", body:[
       {list:[
-        "**“If every number is right, the chart is honest.”** The drawing can still mislead: the axis, the areas, 3D, the time window, totals or rates.",
+        "**“If every number is right, the chart can’t mislead.”** The drawing can still mislead: the axis, the areas, 3D, the time window, totals or rates.",
         "**“A circle twice as wide shows twice as much.”** It shows four times as much area. Multiply the radius by √2 for a doubling.",
         "**“A rising running total means things are getting better.”** It rises whenever each period adds something. Look at each period’s value.",
         "**“The darkest region on a map has the biggest problem.”** On a map of totals, it may just have the most people."
@@ -1098,7 +1098,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l4-x1", after:2, type:"number", q:"A bubble chart shows a town of 10,000 people as a circle of radius 20 mm. To draw a town of 30,000 honestly (area in proportion to population), by what factor should the radius grow? (Two decimal places.)", answer:1.73, tol:0.01, unit:"times", why:"The area must be 3 times as big. Area grows with the radius times itself, so the radius grows by √3 ≈ **1.73** (to about 34.6 mm).", wrongs:[
+    {id:"t3u4-l4-x1", after:2, type:"number", q:"A bubble chart shows a town of 10,000 people as a circle of radius 20 mm. To draw a town of 30,000 (area in proportion to population), by what factor should the radius grow? (Two decimal places.)", answer:1.73, tol:0.01, unit:"times", why:"The area must be 3 times as big. Area grows with the radius times itself, so the radius grows by √3 ≈ **1.73** (to about 34.6 mm).", wrongs:[
       {v:3, tol:0, why:"If you triple the radius, the area gets 3 × 3 = 9 times as big, so the town would look nine times the size."},
       {v:9, tol:0, why:"The area would grow by 9 if the radius tripled. It should only grow by 3."},
       {v:1.5, tol:0.01, why:"1.5 is half of 3. You need the square root of 3, which is about 1.73."}
@@ -1134,7 +1134,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · Showing uncertainty ===================== */
   {id:"t3u4-l11", title:"Showing uncertainty", minutes:90,
-   hook:{q:"A guess before you start. A poll chart shows Plan A at 48% and Plan B at 51%, as two dots. Each figure has a margin of error of about 3 points. What does the chart hide?", options:["Nothing: B is clearly ahead","That the two plans could easily be level, or A ahead","That the poll is wrong","That the numbers should be bars"], answer:1, reveal:"**That the two plans could easily be level, or A ahead.** A dot drawn in one place looks exact. But each figure could be about 3 points higher or lower by chance alone. Unit 1 of this track showed how to read numbers like these. This lesson shows how to draw them honestly."},
+   hook:{q:"A guess before you start. A poll chart shows Plan A at 48% and Plan B at 51%, as two dots. Each figure has a margin of error of about 3 points. What does the chart hide?", options:["Nothing: B is clearly ahead","That the two plans could easily be level, or A ahead","That the poll is wrong","That the numbers should be bars"], answer:1, reveal:"**That the two plans could easily be level, or A ahead.** A dot drawn in one place looks exact. But each figure could be about 3 points higher or lower by chance alone. Unit 1 of this track showed how to read numbers like these. This lesson shows how to draw them clearly."},
    goals:[
      "Explain why leaving out uncertainty can mislead",
      "Tell apart error bars that show the spread of people (standard deviation) and the precision of an average (standard error or a confidence interval)",
@@ -1183,7 +1183,7 @@ ICA.addUnit({
       "Experts read error bars quickly, but many readers see them as strict limits: “the true value can’t be outside”. For general readers, Wilke suggests other displays:",
       {list:[
         "**[[frequency-framing|Frequency framing]]**: show a chance as counts, such as 13 filled squares out of 100 for a 13% chance.",
-        "**Graded error bars**: several confidence levels at once, darker for the narrower ones. The range then reads as “more and less likely”, not as a strict limit.",
+        "**Graded error bars**: several confidence levels at once, darker for the narrower ones. The range then reads as “more and less likely”.",
         "**Words with the numbers**: “between 6.6 and 7.4 hours, most likely around 7”.",
         "**Animations online**: one equally likely result after another, so readers see the outcome change."
       ]},
@@ -1210,7 +1210,7 @@ ICA.addUnit({
       {v:48, tol:0.2, why:"48 is the average minus 1 SE. A 95% interval reaches about 2 SE in each direction."},
       {v:26, tol:0.2, why:"26 is the average minus 2 SD. That describes individual people, not how precisely we know the average."}
     ], hint2:"First find the SE: 12 ÷ √36."},
-    {id:"t3u4-l4-x8", after:1, type:"explain", q:"A study of 100 commuters finds an average journey of 40 minutes with a standard deviation of 10 minutes. One chart’s error bar runs from 30 to 50 minutes; another’s runs from 39 to 41. Explain how both can be honest, and what each caption must say.", model:"The first bar is the average ± 1 standard deviation. It describes individuals: most commuters’ journeys take roughly 30 to 50 minutes. The second is the average ± 1 standard error, SD ÷ √n = 10 ÷ √100 = 1 minute. It describes how precisely the average is known, not how journeys vary. Same data, different questions. Because bars that look alike can mean very different things, each caption must say what the bars show, such as “±1 SD” or “±1 SE”, or which confidence interval.", points:["Identifies the wide bar as ±1 standard deviation", "Identifies the narrow bar as ±1 standard error and calculates it (10 ÷ √100 = 1)", "Says SD describes individuals and SE the precision of the average", "Says the caption must state what the error bars show"]},
+    {id:"t3u4-l4-x8", after:1, type:"explain", q:"A study of 100 commuters finds an average journey of 40 minutes with a standard deviation of 10 minutes. One chart’s error bar runs from 30 to 50 minutes; another’s runs from 39 to 41. Explain how both can be right, and what each caption must say.", model:"The first bar is the average ± 1 standard deviation. It describes individuals: most commuters’ journeys take roughly 30 to 50 minutes. The second is the average ± 1 standard error, SD ÷ √n = 10 ÷ √100 = 1 minute. It describes how precisely the average is known, not how journeys vary. Same data, different questions. Because bars that look alike can mean very different things, each caption must say what the bars show, such as “±1 SD” or “±1 SE”, or which confidence interval.", points:["Identifies the wide bar as ±1 standard deviation", "Identifies the narrow bar as ±1 standard error and calculates it (10 ÷ √100 = 1)", "Says SD describes individuals and SE the precision of the average", "Says the caption must state what the error bars show"]},
     {id:"t3u4-l4-x7", after:1, type:"mcq", q:"Oluwaseun’s bar chart of average test scores by class has error bars, but the caption says nothing about them. What should the caption add?", options:[
       {t:"What the bars show, and how many students are in each class", ok:true, why:"The caption should say if the bars show SD, SE or a confidence interval, and at which level. Wilke’s rule is to always say what error bars show. With SE-based bars, readers also need the sample size to judge them."},
       {t:"Nothing: all error bars mean the same thing, so no note is needed", why:"For the same data, the bars can have very different lengths, depending on whether they show SD, SE or an interval."},
@@ -1258,7 +1258,7 @@ ICA.addUnit({
       {lead:"Readers look at the title first. Make it tell them what to see."},
       "The checklist in Digital Foundations Unit 9 (“Charts that tell the truth”) asked for a title that says what the chart shows, such as “Cake sales by type, October 2026”, rather than “Chart 1”. That is a good start. This lesson goes one step further.",
       "Wilke: every figure needs a title, and its job is to say what the figure is about **and the point it makes**. It doesn’t have to be a full sentence, but short sentences that make a clear claim work well. Don’t begin with “This figure shows…”.",
-      "The UK Government Analysis Function recommends **two titles**. The main title states the point: a **statement title**. The **subtitle** says what the data are, where and when. It also advises putting titles in the text of the page, not only inside the chart image, so that screen readers and search tools can use them (Lesson 12).",
+      "The UK Government Analysis Function recommends **two titles**. The main title states the point: a **statement title**. The **subtitle** says what the data are, where and when. It also advises putting titles in the text of the page as well as inside the chart image, so that screen readers and search tools can use them (Lesson 12).",
       {ex:"Weak:    “Library visits”\nBetter:  “Library visits per month, 2025”\nBest, as two titles:\n  Visits bounced back after the summer closure\n  and ended the year at a high\n  Library visits per month, thousands, 2025", label:"Example: from label to statement", mono:true},
       "Wilke adds a layout rule: a figure has one title. Either it is built into the chart, or it is the first line of the caption underneath, but not both.",
       {warn:"A statement title must be true of the chart. If two things rose together, write “Ice-cream sales and sunburn cases rose together”, not “Ice cream causes sunburn” ([[correlation-claim]]). If the change is small or uncertain, the title should say so: “Support for the plan is about the same as last year”."}
@@ -1291,7 +1291,7 @@ ICA.addUnit({
       {ex:"Repairs\n\nCentral  ################### 950\nHarbor   ############ 620\nHill     ######### 480\nMarket   ###### 300\nSource: practice data", label:"What it prints", mono:true},
       "The empty line under the title is the empty subtitle, `\"\"`. Each `#` stands for 50 repairs.",
       {h:"Your turn 1"},
-      "Tap **Try in Python Lab** above `chart.py` and run it. “Repairs” is a label, not a point, and the subtitle is empty. Change the last line so that it gives a statement title and a subtitle. For example:",
+      "Tap **Try in Python Lab** above `chart.py` and run it. “Repairs” is only a label, and the subtitle is empty. Change the last line so that it gives a statement title and a subtitle. For example:",
       {code:'chart("Central fixed more bikes than any other workshop", "Bike repairs in March 2026, four workshops", repairs, "practice data")', lang:"py", label:"A new last line"},
       "Run it. Expected: your two titles on the first two lines, then the same bars and source.",
       {h:"Your turn 2"},
@@ -1311,7 +1311,7 @@ ICA.addUnit({
     {h:"Common misconceptions", body:[
       {list:[
         "**“The chart speaks for itself.”** It speaks much more clearly with a title that says the point.",
-        "**“A statement title is biased.”** It is honest as long as the chart supports it. Hedge it when the data are uncertain.",
+        "**“A statement title is biased.”** You can use one as long as the chart supports it. Hedge it when the data are uncertain.",
         "**“More annotation is more helpful.”** One to three well-placed notes beat a crowded chart.",
         "**“The source note is optional.”** Without it, readers can’t check or trust the numbers."
       ]}
@@ -1344,7 +1344,7 @@ ICA.addUnit({
       {t:"“Solar”", why:"“Solar” names the topic, but it doesn’t say what is measured or in which units."},
       {t:"No title: the numbers explain themselves", why:"Readers need units with the numbers, and here it’s especially easy to mix up two kinds of change."}
     ]},
-    {id:"t3u4-l5-x8", after:2, type:"explain", q:"A chart of the share of buses running on time each month in 2025 is titled “Bus punctuality”. Punctuality rose after a new schedule in April. Explain why the title is weak and what a better title and subtitle would do.", model:"“Bus punctuality” only names the topic, so readers, especially busy ones, must work out the point for themselves. A statement title says what to see, for example “More buses ran on time after the April schedule change”, and it must be true of the chart. A subtitle then gives the details: what was measured, where, when and in what units, such as “Share of buses within 5 minutes of schedule, by month, 2025”. Both belong in the page text too, not only inside the image.", points:["Says the title names the topic but not the point", "Gives a statement title that says what readers should see", "Says the subtitle gives what, where, when and units", "Notes that the title must be supported by the chart (or should be in the text, not only the image)"]}
+    {id:"t3u4-l5-x8", after:2, type:"explain", q:"A chart of the share of buses running on time each month in 2025 is titled “Bus punctuality”. Punctuality rose after a new schedule in April. Explain why the title is weak and what a better title and subtitle would do.", model:"“Bus punctuality” only names the topic, so readers, especially busy ones, must work out the point for themselves. A statement title says what to see, for example “More buses ran on time after the April schedule change”, and it must be true of the chart. A subtitle then gives the details: what was measured, where, when and in what units, such as “Share of buses within 5 minutes of schedule, by month, 2025”. Both belong in the page text too.", points:["Says the title names the topic but not the point", "Gives a statement title that says what readers should see", "Says the subtitle gives what, where, when and units", "Notes that the title must be supported by the chart (or should be in the text as well as the image)"]}
    ],
    apply:{intro:"Finish one chart properly with titles and notes. Use a chart from earlier lessons, or the library data: January to December 2025 visits (thousands) 4.2, 4.4, 4.6, 4.5, 4.8, 2.9, 1.6, 4.9, 5.4, 5.6, 5.8, 6.1. The task **needs a computer** for full control of titles; the phone apps have fewer settings. **Phone only?** Use `chart2.py` from Your turn 3 (its **Try in Python Lab** button). Replace the `repairs = {…}` line with the library data as whole numbers of hundreds: `repairs = {\"Jan\": 42, \"Feb\": 44, \"Mar\": 46, \"Apr\": 45, \"May\": 48, \"Jun\": 29, \"Jul\": 16, \"Aug\": 49, \"Sep\": 54, \"Oct\": 56, \"Nov\": 58, \"Dec\": 61}`. Change `// 50` to `// 4` so the bars fit on a phone. To put the note on the summer closure, change `max` to `min` and `busiest` to `summer closure`. Then change the last line: a statement title, a subtitle with the units (“hundreds”) and a source. Expected: 12 bars, with `<- summer closure` after Jul’s bar of 16.", tasks:[
      {t:"Give a chart a statement title, a subtitle and axis titles (needs a computer)", app:{
@@ -1505,7 +1505,7 @@ ICA.addUnit({
      {t:"One pie per region, split into 2024 and 2025", why:"The two years aren’t parts of one whole, and people judge angles less accurately than the ends of bars."},
      {t:"Grouped bars: two bars side by side for each region", ok:true, why:"Both bars start from the same baseline, so readers can compare the two years in each region by length."},
      {t:"A line joining the four regions, one line per year", why:"Regions have no natural order, so a line between them would invent a trend."}]},
-   {id:"t3u4-cp03", lesson:"t3u4-l2", level:2, q:"Six schools’ pass rates range from 84% to 91%. Bars from zero look almost identical. A colleague suggests starting the bar axis at 80%. What is the most honest option?", options:[
+   {id:"t3u4-cp03", lesson:"t3u4-l2", level:2, q:"Six schools’ pass rates range from 84% to 91%. Bars from zero look almost identical. A colleague suggests starting the bar axis at 80%. Which option misleads readers least?", options:[
      {t:"Start the bars at 80%: it shows the differences clearly", why:"The length of a bar would then show “distance above 80”, so a school at 88% would look twice as good as one at 84%."},
      {t:"Keep bars from zero; small differences don’t matter", why:"Sometimes the small differences are the story, and another kind of chart can show them honestly."},
      {t:"Use a 3D bar chart so the differences stand out", why:"3D distorts the lengths and doesn’t fix the problem with the baseline. People read flat charts more accurately."},
@@ -1535,7 +1535,7 @@ ICA.addUnit({
      {t:"Put the title in page text, plus short alt text and a data table", ok:true, why:"Screen readers can read text in the page aloud, and people can search it. The alt text gives the message, and the table gives the details."},
      {t:"Add more colors so the lines are easier to tell apart", why:"Color doesn’t help someone who can’t see the image. They need the information as text."},
      {t:"Write alt text that lists every single value in the chart", why:"Alt text should give the chart type, what it shows and the main message. All the details belong in a table."}]},
-   {id:"t3u4-cp09", lesson:"t3u4-l4", level:2, q:"An infographic shows a club with 4,000 members as a circle of radius 10 mm. What radius shows a club with 9,000 members honestly, and is this the best encoding?", options:[
+   {id:"t3u4-cp09", lesson:"t3u4-l4", level:2, q:"An infographic shows a club with 4,000 members as a circle of radius 10 mm. What radius is correct for a club with 9,000 members, and is this the best encoding?", options:[
      {t:"22.5 mm; circles are as easy to compare as bars", why:"If you multiply the radius by 2.25, the area gets about 5 times as big. People also judge areas less accurately than lengths."},
      {t:"15 mm; circles are as easy to compare as bars", why:"15 mm is right, but people read areas less accurately than lengths, so bars or dots would be better."},
      {t:"22.5 mm; though bars would be compared more accurately", why:"Bars would be better, but with 22.5 mm you scale the radius, not the area. The area would be about 5 times as big, not 2.25."},
@@ -1550,7 +1550,7 @@ ICA.addUnit({
      {t:"Donations held steady at about 75 a month", why:"75 is the average (300 ÷ 4), but the monthly amounts were 120, 90, 60 and 30. They weren’t steady at all."},
      {t:"Each month raised less: 120, 90, 60, then 30", ok:true, why:"Subtract each total from the next one: 210 − 120 = 90, 270 − 210 = 60, 300 − 270 = 30. You can’t easily see this slowdown in a cumulative line."},
      {t:"Monthly donations rose 150%, from 120 to 300", why:"300 is the total of all four months, not one month’s donations. The monthly amounts fell from 120 to 30."}]},
-   {id:"t3u4-cp12", lesson:"t3u4-l5", level:3, q:"A chart shows a poll: 48% back Plan A and 51% back Plan B. Each figure has a margin of error of about 3 points. Which main title is most honest?", options:[
+   {id:"t3u4-cp12", lesson:"t3u4-l5", level:3, q:"A chart shows a poll: 48% back Plan A and 51% back Plan B. Each figure has a margin of error of about 3 points. Which main title fits the data best?", options:[
      {t:"Plan B has a clear lead over Plan A", why:"The gap is 3 points, and each figure has a margin of ±3, so the lead isn’t clear. The title must be true of the chart, with its uncertainty."},
      {t:"Plan B wins majority support", why:"51% ± 3 could be below 50%. A statement title shouldn’t claim more than the data can support."},
      {t:"Figure 1: poll results for Plans A and B", why:"This title only names the topic. A title should say what readers can see, and here the point is that the race is close."},
@@ -1977,7 +1977,7 @@ ICA.addUnit({
      {t:"One category, such as a class", why:"Bars are better for categories. A scatterplot shows two quantities for each record."},
      {t:"A change from one year to the next", why:"For a change over time, you’d use a line chart."}
    ]},
-   {id:"t3u4-q54", lesson:"t3u4-l8", level:2, q:"Suppose a scatterplot shows that towns with more parks have fewer hospital visits per person. What can you honestly say?", options:[
+   {id:"t3u4-q54", lesson:"t3u4-l8", level:2, q:"Suppose a scatterplot shows that towns with more parks have fewer hospital visits per person. What can you say?", options:[
      {t:"Towns with more parks tend to have fewer hospital visits per person", ok:true, why:"You only describe what the dots show, that the two go together. You don’t claim that the parks cause the difference."},
      {t:"Building parks reduces hospital visits", why:"This sentence claims a cause. Something else, such as income, might affect both."},
      {t:"Parks and hospital visits are unrelated", why:"The dots show a pattern, so the two are related in this data."},
@@ -1996,7 +1996,7 @@ ICA.addUnit({
      {t:"Each color should cover the same area", why:"The principle says that areas should match the values, not that every color needs the same area."},
      {t:"Axes should be drawn in proportion to the size of the page", why:"Proportional ink is about shaded marks, not about the layout of the page."}
    ]},
-   {id:"t3u4-q10", lesson:"t3u4-l2", level:2, q:"Which chart may honestly use a value axis that starts well above zero?", options:[
+   {id:"t3u4-q10", lesson:"t3u4-l2", level:2, q:"Which chart can use a value axis that starts well above zero without misleading readers?", options:[
      {t:"A line chart of a runner’s best 5 km time, between 24 and 27 minutes, over a year", ok:true, why:"A line shows a value by its position, and this runner could never have a time near 0 minutes. Label the range."},
      {t:"A bar chart of liters of water used by five households", why:"Bars show a value by their length, so they need to start at zero."},
      {t:"An area chart of the money in a club’s account", why:"Readers take the filled area as the value, so it must start at zero."},
@@ -2014,7 +2014,7 @@ ICA.addUnit({
      {t:"It looks and is 1.25 times as big", why:"You’d be right if the axis started at zero. From 20, the visible lengths are 10 and 4."},
      {t:"It looks 6 times as long", why:"6 is the difference between the values, not the ratio."}
    ]},
-   {id:"t3u4-q57", lesson:"t3u4-l2", level:2, q:"A store’s sales rose from 20,000 to 20,600, a 3% rise. The owner wants a chart that shows the rise honestly. Which is best?", options:[
+   {id:"t3u4-q57", lesson:"t3u4-l2", level:2, q:"A store’s sales rose from 20,000 to 20,600, a 3% rise. The owner wants a chart that shows the rise without exaggerating it. Which is best?", options:[
      {t:"A single bar of the change, +600, starting at zero", ok:true, why:"If the change is the story, draw the change. A bar of +600 that starts at zero follows proportional ink."},
      {t:"Two bars on an axis starting at 19,900", why:"From 19,900, the bars are 100 and 700 long, so the new sales look seven times as big."},
      {t:"Two 3D bars, so the difference stands out", why:"3D distorts the lengths, and it doesn’t fix the baseline."},
@@ -2039,7 +2039,7 @@ ICA.addUnit({
      {t:"A value of 1,000,000", why:"Log scales handle very large values well."},
      {t:"A value of 1", why:"A log scale can show 1. For ratios, 1 means “no change”, and 2 and 0.5 are the same distance on either side of it."}
    ]},
-   {id:"t3u4-q13", lesson:"t3u4-l9", level:3, q:"Tomás’s chart has café visits on the left axis and rainfall in mm on the right. The lines move almost together, and his caption says rain brings customers. What would make the chart more honest?", options:[
+   {id:"t3u4-q13", lesson:"t3u4-l9", level:3, q:"Tomás’s chart has café visits on the left axis and rainfall in mm on the right. The lines move almost together, and his caption says rain brings customers. What would make the chart less misleading?", options:[
      {t:"Use separate aligned charts, and don’t claim cause", ok:true, why:"Tomás could also use a scatterplot. With two axes, the position of the lines depends on the ranges he chose. And when two things move together, that doesn’t prove that one causes the other."},
      {t:"Start both axes at zero, and then keep the caption as it is", why:"Even if both axes start at zero, he can still choose where the right one ends. The chart also doesn’t support his claim of a cause."},
      {t:"Use a log scale for both axes", why:"On log scales, Tomás would still choose how the two axes line up."},
@@ -2162,7 +2162,7 @@ ICA.addUnit({
      {t:"2,401", why:"You worked out 49 × 49. The square root goes the other way."},
      {t:"9", why:"9 × 9 = 81, not 49."}
    ]},
-   {id:"t3u4-q66", lesson:"t3u4-l4", level:2, q:"A circle of radius 12 mm shows 100 visitors. Which radius shows 400 visitors honestly?", options:[
+   {id:"t3u4-q66", lesson:"t3u4-l4", level:2, q:"A circle of radius 12 mm shows 100 visitors. Which radius is correct for 400 visitors?", options:[
      {t:"24 mm", ok:true, why:"400 ÷ 100 = 4, and √4 = 2, so the radius doubles: 12 × 2 = 24 mm. The area is then 4 times as big, like the value."},
      {t:"48 mm", why:"If you multiply the radius by 4, the area gets 16 times as big."},
      {t:"16 mm", why:"You added 4 mm. Multiply the radius by √4 = 2 instead."},
@@ -2205,7 +2205,7 @@ ICA.addUnit({
      {t:"Error bars only work on line charts", why:"You can use error bars on bar charts too."},
      {t:"His groups must all have the same average", why:"The averages don’t matter here. The bars are equal because of how the button calculates them."}
    ]},
-   {id:"t3u4-q68", lesson:"t3u4-l11", level:2, q:"Suppose a survey finds people walk 6,200 steps a day on average, with a 95% margin of ±400. Which caption gives general readers the most honest picture?", options:[
+   {id:"t3u4-q68", lesson:"t3u4-l11", level:2, q:"Suppose a survey finds people walk 6,200 steps a day on average, with a 95% margin of ±400. Which caption gives general readers the most accurate picture?", options:[
      {t:"“Between about 5,800 and 6,600 steps a day, most likely around 6,200”", ok:true, why:"6,200 − 400 = 5,800 and 6,200 + 400 = 6,600. With a range in words, readers understand that the figure is an estimate."},
      {t:"“People walk exactly 6,200 steps a day”", why:"The survey only estimates the average, and the word “exactly” hides the uncertainty."},
      {t:"“People walk between 5,800 and 6,600 steps every day”", why:"The range is for the average, not for every person or every day. Individual people vary much more."},

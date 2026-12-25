@@ -1179,11 +1179,11 @@ ICA.addUnit({
      "id": "c1u5-l2-x7",
      "after": 6,
      "type": "explain",
-     "q": "Write a script of about 60 words for an audio clip that teaches one small thing. Include one question and a silence.",
+     "q": "Write a script of about 60 words for an audio clip that teaches one thing. Include one question and a silence.",
      "size": "about 60 words",
      "model": "“In one minute, you’ll know which months are long. Make a fist. Touch the first knuckle, and say *January*. Now the gap beside it: *February*. Next knuckle: *March*. Months on a knuckle have 31 days. Months in a gap are shorter. So, is April long or short? … (three seconds) … Short. It falls in a gap.”",
      "points": [
-      "One small aim, said at the start",
+      "One aim, said at the start",
       "No words that need a picture, such as “here” or “this one”",
       "A question, then silence, then the answer"
      ]
@@ -1195,7 +1195,7 @@ ICA.addUnit({
      {
       "t": "Record one idea",
       "how": [
-       "Choose one small thing that you can explain in a minute.",
+       "Choose one thing that you can explain in a minute.",
        "Decide: does it move, does it sound, or is it better on a card?",
        "Write the first sentence, the stop and the last sentence.",
        "Record it once: your own hands, or your own voice. Or read it to one person and wait at the stop."
@@ -2265,7 +2265,7 @@ ICA.addUnit({
      "body": [
       "Sharing your own lesson can be as simple as one sentence under it. Before you write that sentence, ask three things.",
       "**Is it all mine to give?** Pieces by others keep their terms. Material that you made for an employer may belong to the employer, so ask. Photos of people need their permission.",
-      "**What would I be glad to see?** With *BY*, somebody in another country may translate your page and even sell it in a book, with your name. With *NC*, a small private school may not dare to use it. With *ND*, nobody may share a translation without asking you. With *SA*, all versions stay open. None of these is the good one. Creative Commons licenses can’t be taken back from people who already have the work, so choose calmly.",
+      "**What would I be glad to see?** With *BY*, somebody in another country may translate your page and even sell it in a book, with your name. With *NC*, a small private school may not dare to use it. With *ND*, nobody may share a translation without asking you. With *SA*, all versions stay open. None of these is the good one. Creative Commons licenses can’t be taken back from people who already have the work, so take your time before you choose.",
       "**Can others really change it?** A locked PDF with an open license is a gift in a closed box. Add the text file or the slides.",
       {
        "ex": "“Clean your chain in ten minutes” by [your name], CC BY-SA 4.0. The text file is here: [address]. It uses “Parts of a chain” by [author], CC BY 4.0. Please tell me if you translate it. I’d love to see it.",
@@ -2542,7 +2542,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Borrow one thing properly, and give one small thing.",
+    "intro": "Borrow one thing properly, and give one thing back.",
     "tasks": [
      {
       "t": "Find, check, credit",

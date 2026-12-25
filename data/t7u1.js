@@ -1266,7 +1266,7 @@ ICA.addUnit({
               lead:"In 1965 in Japan, Seiichi Miyake was thinking about a friend who was going blind. How could a person feel danger with their feet?"
             },
             "His answer was a block with raised dots. In March 1967, the first of these blocks were laid at a street crossing near a school for blind students in the city of Okayama. Later they spread through Japan’s railway stations and then to many other countries. In Japanese they are called *tenji* blocks.",
-            "The same decades saw a fight over another small piece of street: the edge of the sidewalk. For a wheelchair user, a high curb is a wall. In Kalamazoo, a city in the US state of Michigan, disabled veterans and others won some early curb ramps in the 1940s. In Berkeley, California, disabled students and activists pushed the city to build a network of ramps from the early 1970s.",
+            "The same decades saw a fight over another piece of street: the edge of the sidewalk. For a wheelchair user, a high curb is a wall. In Kalamazoo, a city in the US state of Michigan, disabled veterans and others won some early curb ramps in the 1940s. In Berkeley, California, disabled students and activists pushed the city to build a network of ramps from the early 1970s.",
             "Then other people started to use the ramps: parents with strollers, travelers with suitcases, workers with carts. This is often called the **[[tas-curb-cut-effect|curb-cut effect]]**: a design made for people who were left out turns out to help many more."
           ]
         },
@@ -1638,7 +1638,7 @@ ICA.addUnit({
                 ["Wanting the result too much", "We need it now, so we don’t look further", "Who loses if this goes wrong?"]
               ]
             },
-            "Economists add a fourth: the person who profits isn’t the person who pays. This is an [[externality]]. A driver enjoyed a smooth engine, and a child near the road breathed the lead."
+            "Economists add a fourth: one person profits and another person pays. This is an [[externality]]. A driver enjoyed a smooth engine, and a child near the road breathed the lead."
           ]
         },
         {
@@ -1652,7 +1652,7 @@ ICA.addUnit({
                   "Those who earn from a product are in the best place to test it and to pay for repairs"
                 ],
                 ["Hindsight is unfair: after the event, every sign looks clear", "If “we didn’t know” is always enough, people gain by not looking"],
-                ["Honest makers report problems sooner when they aren’t afraid", "The people who were harmed need help, whoever was at fault"]
+                ["Makers report problems sooner when they aren’t afraid", "The people who were harmed need help, whoever was at fault"]
               ]
             },
             "Laws in many countries mix the two. Facts can move your view in a real case: Was there a warning? Who received it, and when? What would a test have cost?",
@@ -1948,7 +1948,7 @@ ICA.addUnit({
                 ["**5. Repair.** What if it goes wrong?", "Who will notice? Can we stop, change it or go back?", "Lesson 5"]
               ]
             },
-            "They have no “correct” final answer. Two honest people can agree on every fact here and still decide differently, because one cares more about safety and the other more about cost or freedom. That is a disagreement about values. The questions help you to see where it begins.",
+            "They have no “correct” final answer. Two people can agree on every fact here and still decide differently, because one cares more about safety and the other more about cost or freedom. That is a disagreement about values. The questions help you to see where it begins.",
             {tip:"Short on time? Ask questions 2 and 5. Who is left out, and can we go back?"}
           ]
         },

@@ -273,7 +273,7 @@ ICA.addUnit({
         ["Someone stops the café’s music", "1", "1", "1"]
        ]
       },
-      "The numbers aren’t measurements. They are a way to make people talk: “Why did you give that a 3?” When two problems have the same score, start with the one that is cheap to fix. Here, that is the callback rule. It can start the same afternoon, because it needs one sentence and a phone.",
+      "The numbers are a way to make people talk: “Why did you give that a 3?” When two problems have the same score, start with the one that is cheap to fix. Here, that is the callback rule. It can start the same afternoon, because it needs one sentence and a phone.",
       {tip:"Give a “How bad?” of 3 to anything that could harm a person, for example a child’s address or a medical note. Money can be paid back. Some harm can’t."}
      ]
     },
@@ -419,10 +419,10 @@ ICA.addUnit({
      id:"t6u5-l1-x7",
      after:10,
      type:"explain",
-     q:"A friend runs a flower shop and says, “Nobody would attack a flower shop.” Explain kindly why it could happen, and suggest one habit.",
+     q:"A friend runs a flower shop and says, “Nobody would attack a flower shop.” Explain why it could happen, and suggest one habit.",
      size:"3–5 sentences",
      model:"You’re right that nobody is thinking about your shop in particular. Most attackers send the same attempt to thousands of places and see where it works. Your shop pays suppliers, keeps customers’ addresses and has an email address that people trust, so there is something to take. One habit would help a lot: if a supplier tells you about a new bank account, call them on the number you already have before you pay.",
-     points:["Says that most attacks aren’t aimed at one name", "Names something the shop has, such as payments, addresses or trust", "Suggests one cheap habit", "Is kind, and doesn’t frighten the friend"]
+     points:["Says that most attacks aren’t aimed at one name", "Names something the shop has, such as payments, addresses or trust", "Suggests one cheap habit", "Doesn’t frighten the friend"]
     }
    ],
    apply:{
@@ -593,7 +593,7 @@ ICA.addUnit({
         ["3. White page", "Availability", "Take a sheet of paper, ask people for their names and times, and call support"]
        ]
       },
-      "The assistant in number 2 needs a kind answer. If people are shouted at, the next one will wait before they tell anyone. Lesson 4 is about this."
+      "The assistant in number 2 needs a friendly answer. If people are shouted at, the next one will wait before they tell anyone. Lesson 4 is about this."
      ]
     },
     {
@@ -800,7 +800,7 @@ ICA.addUnit({
      ]
     },
     {
-     h:"A wheel, not a staircase",
+     h:"A wheel that keeps turning",
      body:[
       "NIST draws the six jobs as a wheel. The five jobs on the outside happen all the time and at the same time. You don’t finish Identify and then forget it, because new laptops, apps and people arrive every month.",
       {
@@ -843,7 +843,7 @@ ICA.addUnit({
         ["Recover", "Nightly copies, and a restore test in February", "Green"]
        ]
       },
-      "The green lines are the technical ones, and that is common: people do the parts that they enjoy. The next thing this center needs isn’t a product. It is a half-hour with the director, and one person who opens the mailbox every morning.",
+      "The green lines are the technical ones, and that is common: people do the parts that they enjoy. The next thing this center needs is a half-hour with the director, and one person who opens the mailbox every morning.",
       {tip:"Red isn’t a bad mark for a person. It shows where one hour of work changes the most."}
      ]
     },
@@ -885,7 +885,7 @@ ICA.addUnit({
      h:"Your turn 2: find the empty job",
      body:[
       {h:"Your turn 2"},
-      "Imagine a language school that describes its security like this. Which job is missing? Write one sentence about what could happen, and one small action for next week.",
+      "Imagine a language school that describes its security like this. Which job is missing? Write one sentence about what could happen, and one action for next week.",
       {
        ex:"“The director approved a security plan and a small budget. We keep a list of all computers and apps. Everyone has two-step sign-in, and updates are automatic. We have a printed plan with phone numbers for emergencies. We make copies every night, and we test them each term.”",
        label:"Example: the school’s description"
@@ -1024,7 +1024,7 @@ ICA.addUnit({
      q:"A shop owner says, “I bought the best security program, so I’m finished.” What would you answer?",
      size:"3–5 sentences",
      model:"A good program helps, and it covers part of one job: making problems less likely. But who reads its warnings, and what happens if it stops working? Equifax had a device that could have shown the attackers, and it was blind for months because a certificate had expired. I would also write down what you have, who to call in an emergency, and how you’d bring your data back. That takes an afternoon, and it costs nothing.",
-     points:["Says that protecting is only one of the jobs", "Mentions at least two others, such as noticing, acting or recovering", "Gives an example or a reason", "Suggests a small next step"]
+     points:["Says that protecting is only one of the jobs", "Mentions at least two others, such as noticing, acting or recovering", "Gives an example or a reason", "Suggests a next step"]
     }
    ],
    apply:{
@@ -1042,7 +1042,7 @@ ICA.addUnit({
       write:"Govern… Identify… Protect… Detect… Respond… Recover… One action of less than an hour…"
      }
     ],
-    proof:"Six lines with colors, and one small action with a person’s role next to it."
+    proof:"Six lines with colors, and one action with a person’s role next to it."
    },
    read:[
     {book:"ofis", where:"Section 5.3 “Information Security and Risk Management Strategies”", note:"How organizations plan security, with frameworks such as NIST’s."},
@@ -1125,7 +1125,7 @@ ICA.addUnit({
        ]
       },
       "Another team tested more than 19,500 employees of a health system in California for eight months, and published in 2025. The yearly security course made no clear difference. A lesson shown right after a click lowered the chance of clicking by only about 2%. The message mattered much more: the least convincing test fooled fewer than 2% of people, and the most convincing one about 31%.",
-      "These are two organizations, not the whole world, and they tested common types of training. They don’t show that teaching is useless. They do suggest that training alone is a weak protection, and that a **report button** is worth having."
+      "These are only two organizations, and they tested common types of training. They don’t show that teaching is useless. They do suggest that training alone is a weak protection, and that a **report button** is worth having."
      ]
     },
     {
@@ -1161,7 +1161,7 @@ ICA.addUnit({
        ]
       },
       "This is called **[[it-blame-free-reporting|blame-free reporting]]**. It doesn’t mean that nothing matters. You still change the password, write down what happened and find out how the message got through. Ask, “What made this easy to believe?” Don’t ask, “Who was so careless?”",
-      "There is a hard reason for the kindness. An attacker needs time. Shame gives it to them, because people wait until lunch, or until Monday."
+      "There is a practical reason to be polite. An attacker needs time. Shame gives it to them, because people wait until lunch, or until Monday."
      ]
     },
     {
@@ -1211,7 +1211,7 @@ ICA.addUnit({
         ["3. Gift cards", "“Good that you called before buying. Please don’t answer it.”", "Ask the director by phone or in person, and collect the message as a report"]
        ]
       },
-      "Two days is late in call 1, and you may be upset about that. You can ask later, calmly, what would make it easier to call. Perhaps nobody knew the number."
+      "Two days is late in call 1, and you may be upset about that. You can ask later what would make it easier to call. Perhaps nobody knew the number."
      ]
     },
     {
@@ -1468,7 +1468,7 @@ ICA.addUnit({
         ["3. Room calendar", "Yes", "Events need rooms every week"],
         ["4. All home addresses", "No", "12,000 people’s data would be open through one account"],
         ["5. Install programs", "No", "This is a strong right. A thief could use it on every computer"],
-        ["6. Events page", "Yes", "Only that page, not the whole website"]
+        ["6. Events page", "Yes", "Only that page"]
        ]
       },
       "Nobody did anything wrong here. Rights grow slowly when people are helpful. Unit 1 called this [[it-access-creep|access creep]]. That is why a good workplace looks through them once or twice a year, and always when someone changes jobs. Tell the person first, and thank them. A right that disappears without a word feels like an accusation."
@@ -1524,7 +1524,7 @@ ICA.addUnit({
        list:[
         "**On your phone:** an app asks to use your location “only while using the app”. That is least privilege with an end.",
         "**On a shared document:** “can view”, “can comment” and “can edit” are three sizes of the same key.",
-        "**At work:** a program asks you to sign in again before you change bank details. It checks the request, not your honesty.",
+        "**At work:** a program asks you to sign in again before you change bank details. It doesn’t mean that anyone suspects you.",
         "**In a hotel, a gym or a hospital:** cards that open some doors, at some hours."
        ]
       }
@@ -1803,7 +1803,7 @@ ICA.addUnit({
         ["They fear that private data will be published", "Payment supports the next attack, on someone else"]
        ]
       },
-      "In some cases, paying can also break the law. Europol and its partners offer free keys for some older kinds of ransomware through a project called No More Ransom. So a victim should talk to the police and experts before any decision. The best time to discuss it is on a calm day, with a plan (Lesson 8)."
+      "In some cases, paying can also break the law. Europol and its partners offer free keys for some older kinds of ransomware through a project called No More Ransom. So a victim should talk to the police and experts before any decision. The best time to discuss it is before an attack, with a plan (Lesson 8)."
      ]
     },
     {
@@ -1968,7 +1968,7 @@ ICA.addUnit({
     reveal:"**It was a part inside other parts.** Thousands of programs contained it, and most of their users had never heard of it. When a serious weakness was found, the first question was simple, and few could answer it: “Do we have this?” In this lesson, you’ll learn how to ask that question before the bad day."
    },
    goals:[
-    "Explain how one small piece of software can affect thousands of organizations",
+    "Explain how one piece of software can affect thousands of organizations",
     "Read a simple list of software parts and find a weak one",
     "Ask a supplier useful security questions",
     "Say why updates still matter, although an update has carried an attack"
@@ -2246,7 +2246,7 @@ ICA.addUnit({
    goals:[
     "Name the seven parts of a short incident plan",
     "Turn vague lines into lines that someone can follow under stress",
-    "Write a first message that is true, useful and calm",
+    "Write a first message that is true, useful and clear",
     "Write a one-page plan for a small organization"
    ],
    learn:[
@@ -2406,7 +2406,7 @@ ICA.addUnit({
        list:[
         "**On the wall:** the fire plan at work has the same shape: signs, first steps, a meeting place, a person to call.",
         "**On a company’s status page:** look for the four parts of a first message.",
-        "**At a school or a clinic:** ask kindly, “What do you do when the computers are down?” A good answer comes quickly.",
+        "**At a school or a clinic:** ask politely, “What do you do when the computers are down?” A good answer comes quickly.",
         "**At home:** your bank’s number and a backup contact on paper are a tiny incident plan."
        ]
       }
@@ -2579,7 +2579,7 @@ ICA.addUnit({
       {lead:"On Friday, May 7, 2021, the day began badly in a control room of Colonial Pipeline."},
       "The company’s pipelines bring fuel to the east of the United States. Its president, Joseph Blount, later told a Senate committee what had happened. An employee saw the ransom note shortly before 5 a.m. and told the control center. Nobody knew if the attack could reach the systems that control the pipes, so the supervisor gave the order to stop. By 6:10, all the pipelines were shut.",
       "Blount said that everyone in the company, from the president to the workers in the field, has this **stop-work authority**. The stop had a price: worried drivers bought extra, and fuel ran short on the East Coast. The company began to start the lines again on the evening of May 12. Blount also decided to pay the ransom, and he had to explain that choice in public.",
-      "Think about the first decision only. A person at a desk, early in the morning, was **allowed** to act. Give that permission on a quiet day, and then practice."
+      "Think about the first decision only. A person at a desk, early in the morning, was **allowed** to act. Give that permission before you need it, and then practice."
      ]
     },
     {
@@ -2632,7 +2632,7 @@ ICA.addUnit({
         ["D. USB drive", "The drive is locked too, with the files on it. 4 more computers follow", "+2"]
        ]
       },
-      "B isn’t free: the front desk loses its internet on a big day. You choose a small, certain loss to prevent a large one. Were you unsure that it was an attack? That is normal. If you’re wrong, you plug two cables in again.",
+      "B isn’t free: the front desk loses its internet on a big day. You choose a small, certain loss to prevent a large one. You may not be sure that it is an attack. If you’re wrong, you plug two cables in again.",
       "In the game, we continue as if the cables are out."
      ]
     },
@@ -2697,7 +2697,7 @@ ICA.addUnit({
         ["D. Photo and calls", "The police give you a case number and one person to talk to. The experts look for a free key. There is none this time", "+0"]
        ]
       },
-      "The director’s question was fair, and you can answer it kindly: “Even if we paid, the machines would need days. And the Open Day doesn’t need them.” Paper name tags and a printed list will do.",
+      "The director’s question was fair, and you can answer it politely: “Even if we paid, the machines would need days. And the Open Day doesn’t need them.” Paper name tags and a printed list will do.",
       "The threat in the note is there to keep the victim away from help. Police and experts have seen many like it."
      ]
     },
@@ -2777,7 +2777,7 @@ ICA.addUnit({
         ["10–14", "You found the weak points on a day when nothing was burning. Practice is for this"]
        ]
       },
-      "The numbers belong to this game, not to real life. But notice that each good choice had been **prepared**. Somebody had labeled the cables, printed the numbers and made a copy that couldn’t be deleted."
+      "The numbers belong only to this game. But notice that each good choice had been **prepared**. Somebody had labeled the cables, printed the numbers and made a copy that couldn’t be deleted."
      ]
     },
     {

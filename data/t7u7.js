@@ -298,7 +298,7 @@ ICA.addUnit({
         ["(d) Thin phone", "Newest", "Denser chips do more work with less battery"]
        ]
       },
-      "If you gave another answer with a good reason, that’s fine. Ask what the job needs before you ask what is newest. The same question helps when someone says that a country “can’t make chips”: **which chips, and for what?**"
+      "Another answer works too if you gave a good reason. Ask what the job needs before you ask what is newest. The same question helps when someone says that a country “can’t make chips”: **which chips, and for what?**"
      ]
     },
     {
@@ -408,7 +408,7 @@ ICA.addUnit({
      id:"t7u7-l1-x7",
      after:8,
      type:"explain",
-     q:"A friend says, “Silicon comes from sand. Why can’t every country just make its own chips?” Explain it kindly in plain words.",
+     q:"A friend says, “Silicon comes from sand. Why can’t every country just make its own chips?” Explain it in plain words.",
      size:"3–5 sentences",
      model:"You’re right that silicon is common. The hard part is what comes after. The silicon must be extremely pure, and then a factory adds dozens of layers, each one printed with light and placed exactly on top of the last. One speck of dust can ruin a chip. The best machines cost hundreds of millions of dollars, and teams need years to learn how to get enough good chips from each slice. More countries can make simpler chips, and those are useful for cars and machines.",
      points:["Agrees that silicon is common", "Names at least two hard parts, such as purity, layers, machines or experience", "Says that not all chips are the same", "Uses no unexplained technical word"]
@@ -609,7 +609,7 @@ ICA.addUnit({
         ["(c)", "A value", "Ask what the person would give up for it, and which things they mean"]
        ]
       },
-      "Two people can agree on every fact and still disagree about (c). That’s normal. It helps to say, “We agree on the numbers. We care about different things.”"
+      "Two people can agree on every fact and still disagree about (c). It helps to say, “We agree on the numbers. We care about different things.”"
      ]
     },
     {
@@ -721,8 +721,8 @@ ICA.addUnit({
      type:"explain",
      q:"Choose the side on chip subsidies that you agree with **less**. Write its best argument in three to five sentences, so that its supporters would say, “Yes, that’s what we mean.”",
      size:"3–5 sentences",
-     model:"Supporters of public money for chip factories say that some goods are too important to leave to chance. Hospitals, cars and power stations stop without chips, and a large share of the best ones come from one small region. A storm, an earthquake or a conflict could cut that supply for months. They see the money as insurance: it costs something every year, and its value shows only in a crisis. They also point out that other governments already pay, so a country that does nothing will lose its factories.",
-     points:["Names the main reason, not a weak or silly one", "Uses words that the other side would accept", "Gives a concrete example or fact", "Doesn’t add “but they’re wrong”"]
+     model:"Supporters of public money for chip factories say that some goods are too important to leave to chance. Hospitals, cars and power stations stop without chips, and a large share of the best ones come from one region. A storm, an earthquake or a conflict could cut that supply for months. They see the money as insurance: it costs something every year, and its value shows only in a crisis. They also point out that other governments already pay, so a country that does nothing will lose its factories.",
+     points:["Names the main reason", "Uses words that the other side would accept", "Gives a concrete example or fact", "Doesn’t add “but they’re wrong”"]
     }
    ],
    apply:{
@@ -856,7 +856,7 @@ ICA.addUnit({
        ]
       },
       "Each finding has limits. We can’t see the world in which there were no controls. Companies and governments also have reasons to make progress look larger or smaller than it is.",
-      "**What could change a mind?** For supporters: signs that China now makes equal chips in large numbers. For critics: signs that the delay really slowed the military use of AI. Much of that evidence is secret, and an honest speaker on either side will say so."
+      "**What could change a mind?** For supporters: signs that China now makes equal chips in large numbers. For critics: signs that the delay really slowed the military use of AI. Much of that evidence is secret, and a good speaker on either side will say so."
      ]
     },
     {
@@ -1510,7 +1510,7 @@ ICA.addUnit({
        ol:["Step 1: something broke, and we know when.", "Step 2: a likely ship. The time and the net fit.", "This claims step 4, with no evidence.", "It helps with step 3. If they were warned and went on, an accident is less likely."]
       },
       {ex:"Fishing boat suspected after island’s cable breaks; crew had been warned by radio", label:"Model headline"},
-      "The word “suspected” does honest work here. It tells the reader that the case is open."
+      "The word “suspected” matters here. It tells the reader that the case is open."
      ]
     },
     {
@@ -1669,7 +1669,7 @@ ICA.addUnit({
      id:"t7u7-l5-x7",
      after:1,
      type:"explain",
-     q:"A relative sends you a message: “Another cable cut! It’s obviously an attack by a foreign government.” Write a kind reply that uses the steps of evidence.",
+     q:"A relative sends you a message: “Another cable cut! It’s obviously an attack by a foreign government.” Write a polite reply that uses the steps of evidence.",
      size:"3–5 sentences",
      model:"I saw that too, and it’s worrying. So far, we know that the cable broke and that a ship was nearby. More than a hundred cables are damaged every year, mostly by anchors and fishing. In some recent cases, courts found that a crew did it on purpose, and in one case it was an accident. I’d wait until investigators say which it was, and showing that a government ordered it would need even more evidence.",
      points:["Takes the worry seriously", "Says what is known now", "Mentions that most damage is accidental", "Separates “on purpose” from “ordered by a government”"]
@@ -1764,7 +1764,7 @@ ICA.addUnit({
       {
        fig:"<svg viewBox='0 0 340 318'><defs><marker id='t7u7l6-a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path class='d-inkf' d='M0 0L10 5L0 10z'/></marker></defs><rect class='d-sage' x='30' y='8' width='280' height='56' rx='8' stroke-width='2'/><text x='170' y='32' text-anchor='middle'>Technical: which computers?</text><text class='s' x='170' y='49' text-anchor='middle'>tools, times, addresses</text><path class='d-ink' d='M170 66V86' fill='none' stroke-width='2' marker-end='url(#t7u7l6-a)'/><rect class='d-gold' x='30' y='90' width='280' height='56' rx='8' stroke-width='2'/><text x='170' y='114' text-anchor='middle'>Human: which group?</text><text class='s' x='170' y='131' text-anchor='middle'>habits, targets, mistakes, sources</text><path class='d-ink' d='M170 148V168' fill='none' stroke-width='2' marker-end='url(#t7u7l6-a)'/><rect class='d-rose' x='30' y='172' width='280' height='56' rx='8' stroke-width='2'/><text x='170' y='196' text-anchor='middle'>Political: say it in public?</text><text class='s' x='170' y='213' text-anchor='middle'>which state, how sure, what next</text><text x='170' y='254' text-anchor='middle'>At every step, ask:</text><text class='s' x='170' y='274' text-anchor='middle'>How sure are they, what can we see,</text><text class='s' x='170' y='291' text-anchor='middle'>and who else agrees?</text></svg>",
        alt:"Three steps from top to bottom. Technical: which computers? Clues are tools, times and addresses. Human: which group? Clues are habits, targets, mistakes and secret sources. Political: should we say it in public? This includes which state, how sure, and what comes next. At every step, ask how sure they are, what we can see, and who else agrees.",
-       cap:"The last step is a decision, not a discovery."
+       cap:"The last step is a decision."
       },
       "An example of the first layer: in August 2022, a senior US politician visited Taiwan. According to a study by a scholar of cybercrime, Taiwan’s government counted 23 times more cyberattacks than usual on one day. Many came from addresses in Russia and China. That shows where the messages came from. It doesn’t show who sent them, or why.",
       "The second layer often uses secret sources. A government may say, “We’re sure, but we can’t show you why.” That can be true: showing the evidence may tell the other side how to hide better. It also means that you’re asked to trust someone."
@@ -1810,7 +1810,7 @@ ICA.addUnit({
         ["What’s missing?", "The officials’ evidence, and a view from someone who has no part in the dispute"]
        ]
       },
-      "Also ask who the security company works for. A company may be careful and correct, and still have customers on one side. That isn’t a reason to ignore it. It’s a reason to look for a second one."
+      "Also ask who the security company works for. A company may be careful and correct, and still have customers on one side. That’s a reason to look for a second one."
      ]
     },
     {
@@ -2086,7 +2086,7 @@ ICA.addUnit({
       {
        fig:"<svg viewBox='0 0 340 352'><defs><marker id='t7u7l7-a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path class='d-inkf' d='M0 0L10 5L0 10z'/></marker></defs><text class='s' x='170' y='18' text-anchor='middle'>More freedom to leave, more work and cost</text><rect class='d-sage' x='110' y='30' width='222' height='56' rx='8' stroke-width='2'/><text x='221' y='54' text-anchor='middle'>Run it yourself</text><text class='s' x='221' y='71' text-anchor='middle'>your staff, your machines</text><rect class='d-sage' x='76' y='98' width='222' height='56' rx='8' stroke-width='2'/><text x='187' y='122' text-anchor='middle'>Open software, local help</text><text class='s' x='187' y='139' text-anchor='middle'>many firms can do the work</text><rect class='d-gold' x='42' y='166' width='222' height='56' rx='8' stroke-width='2'/><text x='153' y='190' text-anchor='middle'>One supplier, tested exit</text><text class='s' x='153' y='207' text-anchor='middle'>your data can move</text><rect class='d-rose' x='8' y='234' width='222' height='56' rx='8' stroke-width='2'/><text x='119' y='258' text-anchor='middle'>One supplier, no exit</text><text class='s' x='119' y='275' text-anchor='middle'>if it stops, you stop</text><path class='d-ink' d='M22 228V40' fill='none' stroke-width='2' marker-end='url(#t7u7l7-a)'/><text class='s' x='170' y='316' text-anchor='middle'>Less work and cost, less freedom to leave</text><text class='s' x='170' y='338' text-anchor='middle'>No step is right for everything.</text></svg>",
        alt:"A staircase with four steps. At the bottom: one supplier and no exit; if it stops, you stop. Next: one supplier with a tested exit; your data can move. Next: open software with local help; many firms can do the work. At the top: run it yourself, with your own staff and machines. Going up gives more freedom to leave, and more work and cost. No step is right for everything.",
-       cap:"A choice for each system, not for a whole country at once."
+       cap:"A separate choice for each system."
       }
      ]
     },
@@ -2415,7 +2415,7 @@ ICA.addUnit({
     {
      h:"What each side leaves out",
      body:[
-      "A strong story often has a quiet corner. A fair reader looks there, on **every** side.",
+      "A strong story often avoids one topic. A fair reader looks there, on **every** side.",
       {
        list:[
         "The Dutch side speaks less about how the step surprised carmakers, and what it cost them.",
@@ -2468,7 +2468,7 @@ ICA.addUnit({
         "**Name the sides.** At least three. Who isn’t in the headline, but pays the price?",
         "**Best case for each.** Would its supporters say, “Yes, that’s it”?",
         "**Sort.** Facts, claims, values, open questions.",
-        "**Quiet corners.** What does each side avoid?",
+        "**Missing topics.** What does each side avoid?",
         "**Your view, with a condition.** “At the moment, I think… I’d change my mind if…”"
        ]
       },

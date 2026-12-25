@@ -389,7 +389,7 @@ ICA.addUnit({
       },
       "It will come back in pieces. You may stop halfway and think, “There was something about cold…” Stay with that feeling for a few more seconds. Then guess if you have to. Spelling and nice sentences don’t matter here.",
       {
-       "tip": "Is your mind empty? Start with one question: what does the knife do? One small piece often brings the next."
+       "tip": "Is your mind empty? Start with one question: what does the knife do? One piece often brings the next."
       }
      ]
     },
@@ -407,7 +407,7 @@ ICA.addUnit({
         "Cold makes the reaction slower."
        ]
       },
-      "Did you find three? Two? All six? Any number is fine, because the number isn’t a grade. It’s a map. The ideas that you missed are the only ones that you need to read again. Do that now, and then say those missing ideas once more without looking.",
+      "Did you find three? Two? All six? The number isn’t a grade. It only shows you where to start. The ideas that you missed are the only ones that you need to read again. Do that now, and then say those missing ideas once more without looking.",
       "You have just done one full round of **[[study-recall-practice|recall practice]]**: read, close, remember, check, repair."
      ]
     },
@@ -756,7 +756,7 @@ ICA.addUnit({
      "size": "3–4 sentences",
      "model": "Reading again makes the pages feel familiar, but the questions ask you to find the answer without the page. Tomorrow, read one short section, close the book, and say the rules out loud. Then open it and check. Read again only the rules that you missed or got wrong.",
      "points": [
-      "Says kindly why reading four times didn’t prepare them",
+      "Says why reading four times didn’t prepare them",
       "Gives the steps: a small part, close, remember",
       "Includes checking the answer"
      ]
@@ -882,7 +882,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "What about two months, or half a year? Choose something in between: a week or two is a sensible guess. These numbers are a guide, not a rule. They come from facts and a single review. In real life, you’ll usually review more than once.",
+      "What about two months, or half a year? Choose something in between: a week or two is a sensible guess. These numbers are only a guide. They come from facts and a single review. In real life, you’ll usually review more than once.",
       {
        "key": "Next week: wait a day or two. Next year: wait a few weeks. If you’re not sure, some gap is usually better than none."
       },
@@ -919,7 +919,7 @@ ICA.addUnit({
         ],
         [
          "Your shifts change every week",
-         "Count how many times you’ve slept, not the dates: “after one sleep, after three, after seven”"
+         "Count how many times you’ve slept: “after one sleep, after three, after seven”"
         ],
         [
          "You miss a day",
@@ -943,7 +943,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Your turn: four sessions for one small thing",
+     "h": "Your turn: four sessions for one thing",
      "body": [
       "Choose something small that you’d like to know in a month. It could be ten words, the rules of a game, a form at work, or how to fix a bicycle tube. Take a calendar or a piece of paper, and write:",
       {
@@ -1276,7 +1276,7 @@ ICA.addUnit({
      "They couldn’t tell"
     ],
     "answer": 1,
-    "reveal": "**The pictures in a row.** Most people chose the way that had worked less well for them, even after their own test. One painter at a time feels clear and calm. Mixing feels messy. So this lesson asks you to trust your results a little more than your feelings."
+    "reveal": "**The pictures in a row.** Most people chose the way that had worked less well for them, even after their own test. One painter at a time feels clear and easy. Mixing feels messy. So this lesson asks you to trust your results more than your feelings."
    },
    "learn": [
     {
@@ -1501,7 +1501,7 @@ ICA.addUnit({
         "**Driving tests:** the questions on signs, speed and parking come in any order.",
         "**At work:** a pharmacy worker, a mechanic or a teacher meets a new kind of question every few minutes.",
         "**In music and sport:** a coach calls out different moves, so nobody knows the next one.",
-        "**Here:** the exercises below are mixed on purpose. Some come from Lessons 1 and 2. Before you answer, ask which idea the question is about."
+        "**Here:** the exercises below are mixed. Some come from Lessons 1 and 2. Before you answer, ask which idea the question is about."
        ]
       },
       "You can read more in {{study-mixing}}.",
@@ -1716,7 +1716,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Mix one small thing this week.",
+    "intro": "Mix one thing this week.",
     "tasks": [
      {
       "t": "Make a mixed set",
@@ -1888,7 +1888,7 @@ ICA.addUnit({
     {
      "h": "Check Your turn",
      "body": [
-      "Here’s one model for each question. Compare the *reasons*, not the words.",
+      "Here’s one model for each question. Compare the *reasons*. Your words can be different.",
       {
        "list": [
         "**The onion:** The chemicals react more slowly when they’re cold, because cold slows the reaction. So less gas forms in the time that I need for cutting.",
@@ -2204,7 +2204,7 @@ ICA.addUnit({
     "Draw a quick sketch that explains, even if you can’t draw"
    ],
    "hook": {
-    "q": "A list of seven things to buy, the meaning of a rental contract, and calm nerves before a speech. A famous old memory trick uses a walk through your home. Which of the three does it help with most?",
+    "q": "A list of seven things to buy, the meaning of a rental contract, and how to be less nervous before a speech. A famous old memory trick uses a walk through your home. Which of the three does it help with most?",
     "options": [
      "The meaning of the contract",
      "The shopping list",
@@ -2735,7 +2735,7 @@ ICA.addUnit({
        "ol": [
         "**Read the question, and answer it first.** Say it aloud, or write a word. No answer in your head yet? Wait a little, and then guess.",
         "**Turn the card over and compare.**",
-        "**Be honest.** Right means right *before* you saw it. “I almost had it” goes on the pile for tomorrow.",
+        "**Don’t cheat.** Right means right *before* you saw it. “I almost had it” goes on the pile for tomorrow.",
         "**Put the card on its pile.** Right: it moves to the next pile. From pile 3, it can come back in a month. Wrong: it goes back to pile 1.",
         "**Shuffle** before the next round, so that the order doesn’t give you the answer."
        ]
@@ -2749,7 +2749,7 @@ ICA.addUnit({
     {
      "h": "Don’t throw a card away too soon",
      "body": [
-      "The study in the opening question is by Jeffrey Karpicke and Henry Roediger, from 2008. Its message for card users is simple: getting a word right once is a beginning, not an end. Keep testing it.",
+      "The study in the opening question is by Jeffrey Karpicke and Henry Roediger, from 2008. Its message for card users is simple: getting a word right once is only a beginning. Keep testing it.",
       "In another study from 2008, Nate Kornell and Robert Bjork let some people drop the cards that they felt they knew. Dropping them had a small cost, but the cost appeared again and again. People tend to stop practicing a card a little too early.",
       "The first study was done with students, and with words. Still, the advice costs you very little: **don’t drop a card after one good answer. Give it a longer gap.** Let it come back in three days, in a week, in a month. After several right answers with long gaps, it can go into a box called “old friends”."
      ]
@@ -3194,7 +3194,7 @@ ICA.addUnit({
     {
      "h": "Step 1: choose something small and real",
      "body": [
-      "The best topic is one that you’ll use soon. Ten cards are enough for *one small part* of it.",
+      "The best topic is one that you’ll use soon. Ten cards are enough for *one part* of it.",
       {
        "table": [
         [

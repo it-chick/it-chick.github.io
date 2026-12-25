@@ -3,7 +3,7 @@ ICA.addUnit({
   id:"t4u1", track:"t4", n:1, title:"How research works", icon:"🔬",
   blurb:"Learn what research is and what kinds of sources it produces. See how journals and peer review work, why some papers are free and others cost money, and how to judge whether a scholarly source deserves your trust.",
   goals:[
-    "Explain what makes research systematic. Recognize research in many fields, not only laboratories",
+    "Explain what makes research systematic. Recognize research in many fields",
     "Classify sources as primary, secondary or tertiary for a given question. Also classify them as scholarly, popular, trade or gray literature",
     "Describe the path of a paper from submission to publication, what peer review checks and what it can’t",
     "Tell the open access routes and the versions of a paper apart, and find legal free copies",
@@ -39,11 +39,11 @@ ICA.addUnit({
       "The two are linked. Every researcher starts with everyday research (finding out what has already been done), and every careful reader of research needs to understand how it was made."
     ]},
     {h:"What makes research systematic", body:[
-      "Research isn’t defined by lab coats or equipment. It’s defined by **how** the answer is reached. Four features show up across fields:",
+      "What makes something research is **how** the answer is reached. Four features show up across fields:",
       {list:[
         "**A clear question.** Not “I want to learn about rivers” but “Has the dry-season flow of this river changed since the dam was built?”",
         "**A method chosen to fit the question,** described so someone else could follow or repeat it. Measuring, interviewing, reading archives and building a prototype are all methods.",
-        "**Evidence handled honestly.** Results that don’t fit are reported, not hidden; limits are stated.",
+        "**Evidence handled honestly.** Results that don’t fit are reported, and limits are stated.",
         "**Sharing for scrutiny.** The work is made public so other people can check, challenge and build on it. Research that nobody can examine is hard to trust, however clever it is."
       ]},
       "Sociology has its own version of this, with [[hypothesis|hypotheses]], [[variable|variables]] and [[empirical-evidence|empirical evidence]]. You can read about it in {{scientific-method-sociology|Thinking sociologically}}. The same pattern works in many fields beyond the social sciences.",
@@ -70,7 +70,7 @@ ICA.addUnit({
       {key:"No method is “the scientific one” for every question. A good method is one that can actually answer the question being asked."}
     ]},
     {h:"Who does research, and where it ends up", body:[
-      "Research happens in many places, not only universities:",
+      "Research happens in many places:",
       {list:[
         "**Universities and research institutes**, funded by governments, charities and companies.",
         "**Government agencies and national statistics offices.** They run censuses and surveys, monitor health and the environment, and check how well policies work.",
@@ -157,7 +157,7 @@ ICA.addUnit({
       {t:"Once results are published, that makes them true and final", why:"Publishing doesn’t make anything true. It lets other people check the work, and they may still find mistakes."},
       {t:"Only published work is protected by copyright", why:"In most countries, unpublished work is protected by copyright too. Researchers share their work for a different reason."}
     ]},
-    {id:"t4u1-l1-x7", type:"explain", q:"A friend sends you a headline: “New study proves this teaching method works: the debate is over.” Using the idea of scholarship as a conversation, explain what you would tell them.", size:"3–4 sentences", hint:"Think about where one paper fits among others, and what makes a finding reliable.", model:"One study is one turn in a long conversation, not a verdict. Research gives evidence that supports a claim; it doesn’t “prove” it. Findings become reliable when other teams, in other places and with other methods, get similar results, and later studies may find a smaller effect or a different explanation. So I’d look for what other studies say, ideally a review that combines many of them, before treating the question as settled.", points:["Says a single study is one turn in a conversation, not the final word", "Replaces “proves” with “gives evidence for” or similar", "Says findings become reliable when other teams get similar results", "Suggests looking for a review or other studies"]}
+    {id:"t4u1-l1-x7", type:"explain", q:"A friend sends you a headline: “New study proves this teaching method works: the debate is over.” Using the idea of scholarship as a conversation, explain what you would tell them.", size:"3–4 sentences", hint:"Think about where one paper fits among others, and what makes a finding reliable.", model:"One study is one turn in a long conversation. Research gives evidence that supports a claim; it doesn’t “prove” it. Findings become reliable when other teams, in other places and with other methods, get similar results, and later studies may find a smaller effect or a different explanation. So I’d look for what other studies say, ideally a review that combines many of them, before treating the question as settled.", points:["Says a single study is one turn in a conversation", "Replaces “proves” with “gives evidence for” or similar", "Says findings become reliable when other teams get similar results", "Suggests looking for a review or other studies"]}
    ],
    apply:{intro:"Try the research mindset on topics you care about. These are reading and thinking tasks; nobody else is involved.", tasks:[
      {t:"Turn a curiosity into a research question", how:["Pick something you’ve wondered about: at work, at home, in your community or in the news.","Write it as a broad topic (“traffic near schools”).","Rewrite it as a focused question that evidence could answer (“Did the 30 km/h limit near our schools change how many children walk to school?”).","Note what kind of method might answer it: records, a survey, interviews, archives, an experiment, a proof."], write:"Topic… Focused question… A method that could answer it… What I’d need access to…"},
@@ -310,7 +310,7 @@ ICA.addUnit({
       " ",
       {t:"An encyclopedia entry: a tertiary source for getting a first overview.", flag:false, why:"Amara’s description is right. Encyclopedias are tertiary sources, and they’re good for getting to know a topic."}
     ]},
-    {id:"t4u1-l2-x7", type:"explain", q:"Take a 1985 television ad for cigarettes. Explain how it could be a primary source for one research question and a poor source for another.", size:"3–4 sentences", hint:"Finish the sentence “My question is about…” for two different questions.", model:"Whether a source is primary depends on the question, not the source. If my question is “How did tobacco companies market cigarettes in the 1980s?”, the ad is a primary source: it is original evidence of exactly what I’m studying. If my question is “Does smoking cause lung disease?”, the ad is a poor source, because it tells me what a company wanted people to believe, not what the health evidence shows; I’d need research articles or reviews instead.", points:["States that the label depends on the question", "Gives a question for which the ad is primary, and says why", "Gives a question for which it is weak or irrelevant, and says why", "Names a better kind of source for the second question"]}
+    {id:"t4u1-l2-x7", type:"explain", q:"Take a 1985 television ad for cigarettes. Explain how it could be a primary source for one research question and a poor source for another.", size:"3–4 sentences", hint:"Finish the sentence “My question is about…” for two different questions.", model:"Whether a source is primary depends on the question. If my question is “How did tobacco companies market cigarettes in the 1980s?”, the ad is a primary source: it is original evidence of exactly what I’m studying. If my question is “Does smoking cause lung disease?”, the ad is a poor source, because it tells me what a company wanted people to believe, not what the health evidence shows; I’d need research articles or reviews instead.", points:["States that the label depends on the question", "Gives a question for which the ad is primary, and says why", "Gives a question for which it is weak or irrelevant, and says why", "Names a better kind of source for the second question"]}
    ],
    apply:{intro:"Practice classifying real sources on a topic you choose. Free sources are fine; you don’t need a library login.", tasks:[
      {t:"One topic, four kinds of source", how:["Choose a topic you care about (for example, school meals, coral bleaching, remote work).","Find four sources. Find a scholarly article (use Google Scholar or a free database). Find a popular article. Find a trade or professional publication. Find a piece of gray literature (a government, UN or NGO report).","For each, note who wrote it, for whom, and how it was checked."], write:"Topic… Scholarly… Popular… Trade… Gray literature… Who checked each…"},
@@ -401,7 +401,7 @@ ICA.addUnit({
     ]},
     {h:"Being indexed", body:[
       "Journals are also listed (indexed) in databases that researchers search. If a selective database indexes a journal, someone checked the journal against criteria. **Web of Science** and **Scopus** are subscription databases with selection criteria. **PubMed/MEDLINE** covers biomedicine and **ERIC** covers education. **SciELO** lists open access journals mainly from Latin America and the Caribbean, Portugal, Spain and South Africa. The **DOAJ** lists open access journals that meet its criteria. Unit 2 shows how to search them.",
-      "Indexing is a useful signal, not a guarantee. Some good journals aren’t in a given index, and indexes occasionally remove journals that stop meeting standards. A journal’s own website claiming “indexed in…” should be checked against the index itself."
+      "Indexing is a useful signal, but it doesn’t guarantee quality. Some good journals aren’t in a given index, and indexes occasionally remove journals that stop meeting standards. A journal’s own website claiming “indexed in…” should be checked against the index itself."
     ]}
    ],
    try:[
@@ -466,7 +466,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 ===================== */
   {id:"t4u1-l4", title:"Open access, preprints and paywalls", minutes:50,
-   hook:{q:"A researcher publishes an article in a traditional subscription journal, and readers pay to read it. How much is the author usually paid for the article?", options:["Nothing","A flat fee per article","A share of each sale","A fee based on citations"], answer:0, reveal:"**Nothing.** Journal authors are normally paid by their employer or funder to do research, not by the journal for the article, and reviewers are usually unpaid too. Readers or their libraries pay the publisher. Who pays, who profits and who can read is the subject of this lesson, and the ACRL Framework sums it up in one frame: “Information Has Value”."},
+   hook:{q:"A researcher publishes an article in a traditional subscription journal, and readers pay to read it. How much is the author usually paid for the article?", options:["Nothing","A flat fee per article","A share of each sale","A fee based on citations"], answer:0, reveal:"**Nothing.** Journal authors are normally paid by their employer or funder to do research. The journal pays them nothing for the article, and reviewers are usually unpaid too. Readers or their libraries pay the publisher. Who pays, who profits and who can read is the subject of this lesson, and the ACRL Framework sums it up in one frame: “Information Has Value”."},
    goals:[
      "Explain how the subscription model creates paywalls",
      "Tell gold, green, hybrid, diamond and bronze open access apart",
@@ -623,7 +623,7 @@ ICA.addUnit({
       {tip:"This is why [[lateral-reading|lateral reading]] works for scholarly sources too. You find out what the relevant community says about an author, a journal or a claim. You don’t just trust how the source describes itself."}
     ]},
     {h:"Questions to ask of a scholarly source", body:[
-      "Lesson 3 showed that peer review is a filter, not a guarantee. These questions help you judge a specific article. You won’t need all of them every time; the more important the decision, the more you ask.",
+      "Lesson 3 showed that peer review is a filter that can miss things. These questions help you judge a specific article. You won’t need all of them every time; the more important the decision, the more you ask.",
       {table:[
         ["Ask","Look for"],
         ["Who wrote it?","Relevant expertise, affiliations and other work on the topic. An author profile or [[orcid-id|ORCID]] record helps."],
@@ -672,7 +672,7 @@ ICA.addUnit({
         ["[[retraction|Retraction]]","The findings can’t be relied on, or the work breached research or publication ethics","Stays visible but clearly marked as retracted"]
       ]},
       "COPE (the Committee on Publication Ethics) publishes retraction guidelines that many journals follow. It updated them in 2025. They treat retraction as a way to correct the record, not to punish authors. Editors should consider retraction when the findings can’t be relied on. This can be because of [[research-misconduct|misconduct]] (such as fabricated data) or **honest error** (such as a major miscalculation). It also applies to problems such as plagiarism, unethical research and manipulated peer review. The retraction notice should explain clearly why the article is being retracted and be linked to the article.",
-      {key:"A retraction for honest error is the system working. Researchers who retract their own flawed work deserve credit, not suspicion."},
+      {key:"A retraction for honest error is the system working. Researchers who retract their own flawed work deserve credit."},
       "Problems also come from organized fraud. **[[paper-mill|Paper mills]]** are businesses that produce fake or low-quality manuscripts and sell authorship on them; publishers have retracted large batches of such papers in recent years. Unit 9 covers research integrity in more depth ({{research-integrity}})."
     ]},
     {h:"Checking whether a paper still stands", body:[

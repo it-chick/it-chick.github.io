@@ -235,7 +235,7 @@ ICA.addUnit({
       {
        "key": "The **beat** is the steady pulse. The **tempo** is how fast that pulse goes."
       },
-      "Which one did you like better? Many people hear the slow one as calm and the quick one as playful. You may hear something else, and that’s fine."
+      "Which one did you like better? Many people hear the slow one as calm and the quick one as playful. You may hear something else."
      ]
     },
     {
@@ -1328,7 +1328,7 @@ ICA.addUnit({
     {
      "h": "The half note: two beats",
      "body": [
-      "Now take away the ink from the middle. A hollow oval with a stem is a **[[music-half-note|half note]]**. It lasts **two beats**: you start it on one beat, and hold it through the next. The long line of the music runs right through the hollow part. That’s normal, so look for the white around it.",
+      "Now take away the ink from the middle. A hollow oval with a stem is a **[[music-half-note|half note]]**. It lasts **two beats**: you start it on one beat, and hold it through the next. The long line of the music runs right through the hollow part. Look for the white around it.",
       {
        "score": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\n\"_1\"B2 \"_3\"B2|\"_1\"B \"_2\"B \"_3\"B2|]",
        "alt": "Bar 1: two half notes. Bar 2: two quarter notes, a half note. The number under each note is the beat where it starts.",
@@ -1548,8 +1548,8 @@ ICA.addUnit({
       {
        "key": "The more ink, the shorter the note. Hollow is long, filled is short, and a bare hollow oval is the longest of the three."
       },
-      "Two things don’t matter. A stem can point **up or down**: it’s the same note. And a wide space on the page doesn’t make a note longer. Trust the shape, not the space.",
-      "A quarter note isn’t always one beat. It’s the most common choice, and we’ll use it in every lesson of this unit. In some music, another note gets the beat, but the family stays the same: a half note always lasts as long as two quarter notes."
+      "Two things don’t matter. A stem can point **up or down**: it’s the same note. And a wide space on the page doesn’t make a note longer. Trust the shape.",
+      "One beat is the most common choice for a quarter note, but not the only one. It’s the choice that we’ll use in every lesson of this unit. In some music, another note gets the beat, but the family stays the same: a half note always lasts as long as two quarter notes."
      ]
     },
     {
@@ -5001,7 +5001,7 @@ ICA.addUnit({
     {
      "h": "Where you’ll see this, and common mix-ups",
      "body": [
-      "Two, three and four are only the start. Many dances in Bulgaria, for example, mix short and long steps in bars of five, seven or more quick counts. And some music around the world isn’t counted in bars at all. This is one way to organize time, not the only one.",
+      "Two, three and four are only the start. Many dances in Bulgaria, for example, mix short and long steps in bars of five, seven or more quick counts. And some music around the world isn’t counted in bars at all. This is only one way to organize time.",
       {
        "table": [
         [
@@ -5474,7 +5474,7 @@ ICA.addUnit({
         }
        ]
       },
-      "Three beats. But a half note has 2, and a whole note has 4. What about 3? The answer is one tiny **dot** after the note.",
+      "Three beats. But a half note has 2, and a whole note has 4. What about 3? The answer is one **dot** after the note.",
       {
        "score": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\n\"_1\"B3 \"_4\"B|\"_1\"B3 \"_4\"B|]",
        "alt": "Bar 1: a dotted half note, a quarter note. Bar 2: a dotted half note, a quarter note.",
@@ -6372,7 +6372,7 @@ ICA.addUnit({
        "bpm": 72,
        "cap": "Three taps in each bar. If counting gets in your way, just say “long, long, short”."
       },
-      "You may hear this pattern in the bass, in a drum, in handclaps or in the left hand of a piano. Most people who play it learned it by ear and by dancing, not from a page. The page is only one way to learn it."
+      "You may hear this pattern in the bass, in a drum, in handclaps or in the left hand of a piano. Most people who play it learned it by ear and by dancing. The page is only one way to learn it."
      ]
     },
     {
@@ -6951,7 +6951,7 @@ ICA.addUnit({
        "bpm": 69,
        "cap": "Seven taps. When this works, you also know bars 5 and 6."
       },
-      "Look at the end of bar 2. The half note is held through beat 2, and beat 4 is silent. So your hand has two quiet moments in this bar, for two different reasons.",
+      "Look at the end of bar 2. The half note is held through beat 2, and beat 4 is silent. So there are two moments in this bar when your hand doesn’t clap, for two different reasons.",
       "Was it right twice in a row? Then go on. If not, do it more slowly without the machine: tap on your knee, and count aloud."
      ]
     },
@@ -6992,7 +6992,7 @@ ICA.addUnit({
        "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB3/ B/ B B|B B B2|]",
        "alt": "Bars 7 and 8 of the rhythm. Bar 1: a dotted quarter note, an eighth note, two quarter notes. Bar 2: two quarter notes, a half note.",
        "bpm": 63,
-       "cap": "Slower than before, on purpose. Foot on 2, hand on “and”."
+       "cap": "Slower than before, so that you can follow. Foot on 2, hand on “and”."
       },
       "Why start with the hard bar, and not wait until it comes? Because each run from the beginning gives you six bars that you already know, and only one that you don’t. Ten minutes later, you’ve practiced the wrong thing. Go straight to the place that needs practice.",
       {

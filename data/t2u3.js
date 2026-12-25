@@ -77,7 +77,7 @@ ICA.addUnit({
       "Colors like `teal` and `crimson` are **named colors**. CSS knows more than 140 names, from `black` to `papayawhip`. Lesson 6 shows other ways to write colors.",
       "A rule can hold as many declarations as you like, and a stylesheet can hold as many rules as you like:",
       {code:"h1 {\n  color: teal;\n  background-color: lightyellow;\n  text-align: center;\n}\n\np {\n  font-size: 20px;\n  font-style: italic;\n}", lang:"css", cap:"The heading is teal on a pale yellow band and centered. Every paragraph is 20px and italic."},
-      "The heading’s yellow band reaches across the whole width of the page. That is normal: a heading’s box is as wide as the page, even if its words are short. Lesson 8 explains these boxes.",
+      "The heading’s yellow band reaches across the whole width of the page. A heading’s box is as wide as the page, even if its words are short. Lesson 8 explains these boxes.",
       {h:"Your turn 2"},
       {ol:[
         "Stay on your Blank page, in the **HTML** tab. Inside the `h1` rule, after `color: teal;`, add two new lines: `background-color: lightyellow;` and `text-align: center;`.",
@@ -105,7 +105,7 @@ ICA.addUnit({
         "**“HTML decides how text looks.”** HTML says what each part is. The browser’s built-in styles give the first look, and your CSS changes it.",
         "**“A rule can style only one element.”** A type selector such as `p` styles every paragraph on the page at once.",
         "**“The spaces and line breaks are part of the rule.”** The browser ignores them. They are there to help people read the code.",
-        "**“British spellings work too.”** CSS only understands `color` and `center`. (Color names are one small exception: `grey` and `gray` both work.)",
+        "**“British spellings work too.”** CSS only understands `color` and `center`. (Color names are one exception: `grey` and `gray` both work.)",
         "**“I need to install something to write CSS.”** You just wrote CSS in the Web Lab, in a browser."
       ]}
     ]}
@@ -292,7 +292,7 @@ ICA.addUnit({
       {t:"`font-size` can’t be used with a class selector", why:"You can use any property with any selector. The problem is that this selector doesn’t match the element."},
       {t:"Classes only work on `div` elements", why:"Any element can have a class, and that includes paragraphs."}
     ]},
-    {id:"t2u3-l1-x3", type:"mcq", q:"Mei wants to style only the links inside her site’s `<nav>`, not the links in the rest of the page. Which selector does that?", after:3, options:[
+    {id:"t2u3-l1-x3", type:"mcq", q:"Mei wants to style only the links inside her site’s `<nav>`. Which selector does that?", after:3, options:[
       {t:"`nav a`", ok:true, why:"The space makes this a descendant selector, so it matches any `a` that is somewhere inside a `nav`."},
       {t:"`nav, a`", why:"The comma makes a group, so this rule styles the `nav` itself **and** every link on the whole page."},
       {t:"`nav.a`", why:"Without a space, this means a `nav` element that has the class `a`. It doesn’t select any links."},
@@ -666,8 +666,8 @@ ICA.addUnit({
         "Delete the whole `p` rule. Now nothing targets the paragraph directly, so it inherits navy from the `div`."
       ]}
     ]},
-    {h:"Links, and inheriting on purpose", body:[
-      "That’s why links stay blue when you change the body’s color. The browser’s own stylesheet has a rule aimed straight at `a` elements, and it beats inheritance. To make links follow their surroundings, ask for inheritance on purpose:",
+    {h:"Links, and asking for inheritance", body:[
+      "That’s why links stay blue when you change the body’s color. The browser’s own stylesheet has a rule aimed straight at `a` elements, and it beats inheritance. To make links follow their surroundings, ask for inheritance:",
       {code:"a {\n  color: inherit;\n}", lang:"css", cap:"`inherit` works with any property. It means “use my parent’s value”."},
       {h:"Your turn 3"},
       {ol:[
@@ -1157,7 +1157,7 @@ ICA.addUnit({
       {v:268, tol:0, why:"You subtracted the padding, but you forgot the 2 px border on each side."},
       {v:282, tol:0, why:"You subtracted the padding and the border on one side only. Take them off both sides: 300 − 32 − 4."}
     ]},
-    {id:"t2u3-l4-x9", type:"explain", q:"A box has `width: 300px; padding: 16px; border: 2px solid`. Explain how wide it appears by default, and what `box-sizing: border-box` changes.", after:3, hint:"By default, which layer does `width` set?", model:"By default (`box-sizing: content-box`), `width` sets only the content. Padding and border are added outside it, so the visible width is 300 + 16 + 16 + 2 + 2 = 336 px. Margin isn’t part of that width; it is space outside the border. With `box-sizing: border-box`, `width` includes the padding and the border, so the box is exactly 300 px wide and the content shrinks to 264 px to make room. That makes sizes much easier to plan, which is why many developers set it for every element.", points:["Says by default `width` sets the content only", "Adds padding and border on both sides to get 336 px", "Says with border-box the whole box is 300 px", "Says the content shrinks (to 264 px) to make room"]}
+    {id:"t2u3-l4-x9", type:"explain", q:"A box has `width: 300px; padding: 16px; border: 2px solid`. Explain how wide it appears by default, and what `box-sizing: border-box` changes.", after:3, hint:"By default, which layer does `width` set?", model:"By default (`box-sizing: content-box`), `width` sets only the content. Padding and border are added outside it, so the visible width is 300 + 16 + 16 + 2 + 2 = 336 px. Margin is space outside the border, so it doesn’t count. With `box-sizing: border-box`, `width` includes the padding and the border, so the box is exactly 300 px wide and the content shrinks to 264 px to make room. That makes sizes much easier to plan, which is why many developers set it for every element.", points:["Says by default `width` sets the content only", "Adds padding and border on both sides to get 336 px", "Says with border-box the whole box is 300 px", "Says the content shrinks (to 264 px) to make room"]}
    ],
    apply:{intro:"Build and measure boxes until the math feels natural. The second task needs a computer and is optional.", tasks:[
      {t:"Predict a card’s size", how:["On your Blank page, keep the red ruler from Your turn 2, but set its width to the size you predict.","Give `.card` your own width, padding and border. Before you look, work out how wide it will be on screen, and set the ruler to that number.","Look: do the ruler and the frame end at the same point? Then add `box-sizing: border-box` to the card, predict again, and change the ruler."], write:"Your two predictions and what you saw."},

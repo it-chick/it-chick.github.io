@@ -25,7 +25,7 @@ ICA.addUnit({
     id:"w1u1-l1", title:"Reader, purpose and context", minutes:75,
     goals:["Write a short starting piece to compare with later","Name the reader, purpose and context of a text","Write one sentence that says what a text is for","Change a text so it fits its reader and purpose"],
     hook:{q:"Fatima writes, “The meeting is moved to Thursday.” Which reader will find this message clearest?", options:["A coworker who was in the room when the change was made","A new coworker who started today and hasn’t met the team yet","Her manager, who is on vacation this week"], answer:0,
-      reveal:"**The coworker who was in the room.** That reader already knows which meeting, what time and why. The new coworker doesn’t know which meeting. The manager may want the reason. The same sentence is clear for one reader and unclear for another. Clear writing starts with the reader, not with the sentence."},
+      reveal:"**The coworker who was in the room.** That reader already knows which meeting, what time and why. The new coworker doesn’t know which meeting. The manager may want the reason. The same sentence is clear for one reader and unclear for another. Clear writing starts with the reader."},
     learn:[
       {h:"Writing for someone who isn’t there", body:[
         {lead:"When you talk, you can see the person in front of you. When you write, you have to imagine them."},
@@ -71,7 +71,7 @@ ICA.addUnit({
       {h:"Shapes readers expect", body:[
         "Readers also expect certain shapes. A **[[text-genre|genre]]** is a kind of text with a familiar purpose and form: a recipe, a notice, a job ad, a review, a text message, an invitation.",
         {list:["A recipe lists the ingredients before the steps.","A notice puts what, when and where near the top.","An invitation says who is invited, to what, when, where, and how to reply."]},
-        "Following the expected shape helps readers find things fast, because they know where to look. You can break the shape, but do it on purpose: a funny recipe still lists the ingredients.",
+        "Following the expected shape helps readers find things fast, because they know where to look. You can break the shape if you have a reason: a funny recipe still lists the ingredients.",
         {key:"Before you write, ask: Who will read this? What should it do? Where and how will they read it?"}
       ]},
       {h:"A notice for its readers", body:[
@@ -87,7 +87,7 @@ ICA.addUnit({
       ]},
       {h:"Context: where and how it is read", body:[
         "**[[writing-context|Context]]** is everything around the reading: the place, the time, the device, the reader’s mood and the channel (email, chat, paper, a sign).",
-        {list:["A message read on a phone while walking needs the point in the first line.","A sign read from across the street needs very few words.","A complaint read by someone who is already upset needs calm, exact facts.","A report read in a meeting next month needs dates and names, because nobody will remember the details."]},
+        {list:["A message read on a phone while walking needs the point in the first line.","A sign read from across the street needs very few words.","A complaint read by someone who is already upset needs exact facts and no blame.","A report read in a meeting next month needs dates and names, because nobody will remember the details."]},
         "Context also includes the relationship. You write differently to a close friend, a teacher and a company you have never contacted. That choice of formal or casual language is **[[speech-register|register]]**. Unit 3 covers tone and register in writing.",
         {ex:"Before (a long post in a neighborhood chat): “Hello all, I hope everyone is well. I wanted to let you know about something I noticed this morning when I was walking my dog near the corner of Lime Street, which is that the traffic light there seems to be broken.”\n\nAfter: “Heads up: the traffic light at Lime Street and 2nd Avenue is out this morning. Drive carefully. I’ve reported it to the city.”", label:"Before and after: same facts, new context"},
         "In a busy chat, people read the first line and scroll on. The second version gives them the place and the danger first."
@@ -102,7 +102,7 @@ ICA.addUnit({
         {ex:"Reader: the office that manages my building (I have emailed them once).\nWhat they already know: my apartment number; nothing about the problem.\nWhat they need: what is wrong, since when, and when someone can come in.\nPurpose sentence: After reading this, the office will send someone to fix the bathroom fan this week.\nGenre: a short request email.\nContext: read at a desk by someone who handles many requests a day.", label:"A model situation card"},
         "Look at the purpose sentence: it names one action. A card like this is quick to write and can save a second email.",
         {h:"Common mistakes"},
-        {table:[["Mistake","Better"],["Writing with words only you understand","Imagine a reader who knows less than you"],["“My reader is everyone”","Name the main reader, then check that a second reader can follow"],["Starting with the background","Start with what the reader needs, then explain"],["No clear purpose","Finish “After reading this, my reader will…” first"],["Ignoring the genre","Use the shape readers expect, or break it on purpose"]]}
+        {table:[["Mistake","Better"],["Writing with words only you understand","Imagine a reader who knows less than you"],["“My reader is everyone”","Name the main reader, then check that a second reader can follow"],["Starting with the background","Start with what the reader needs, then explain"],["No clear purpose","Finish “After reading this, my reader will…” first"],["Ignoring the genre","Use the shape readers expect, or break it for a reason"]]}
       ]},
       {h:"Key words", body:[
         {terms:["writing-situation","primary-reader","secondary-reader","writing-purpose","writing-context","text-genre"]}
@@ -212,7 +212,7 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 2", body:[
         {ex:"1. “Hi Hana, I don’t think your file came through. Could you send it again? Thanks!”\n\n2. “Sorry, everyone: tonight’s meeting is canceled because Rosa is sick. See you on the 20th.”\n\n3. “Yes, happy to! What time should I come by on Sunday?”", label:"Model answers to Your turn 2"},
-        "In message 1, “I don’t think it came through” blames the technology, not the person. In message 2, the reason and the next date replace the annoyed “Again.” In message 3, “Ok” is replaced by a warm yes and a practical question, so the friend knows you are really helping."
+        "In message 1, “I don’t think it came through” blames the technology. In message 2, the reason and the next date replace the annoyed “Again.” In message 3, “Ok” is replaced by a warm yes and a practical question, so the friend knows you are really helping."
       ]},
       {h:"Chat, email and everything between", body:[
         "Not all writing is far from talk. Chat messages are **[[written-conversation|written conversation]]**: typed, but quick and back-and-forth. Short lines, half sentences and emoji are normal there. The more your reader shares your situation, the more you can leave out. The less they share, the more the text must stand alone.",
@@ -312,7 +312,7 @@ ICA.addUnit({
         "**[[prewriting|Prewriting]]** means planning. It is everything you do before the first sentence: thinking about the writing situation (lesson 1), gathering ideas (lesson 4) and choosing an order.",
         "For a short message, planning takes ten seconds in your head. For a report, it can take an hour on paper. Either way, a few lines are often enough:",
         {ex:"Reader: Ms. Osei, my son’s teacher (we have met once).\nPurpose: she agrees to a short meeting next week.\nPoints: 1) the request, 2) the reason (he finds the new math homework very hard), 3) two times I can come.\nOrder: request first, then reason, then times, then thanks.", label:"A plan in four lines", mono:true},
-        "Plans change. If you find a better order while drafting, use it. The plan is there to help you start, not to control you."
+        "Plans change. If you find a better order while drafting, use it. The plan is there to help you start."
       ]},
       {h:"Plan an email", body:[
         {h:"Your turn 1"},
@@ -325,7 +325,7 @@ ICA.addUnit({
         {ex:"Reader: Ms. Haddad, the coach. She knows me and the new schedule, but not about my classes.\nPurpose: she agrees that I can train with the Saturday group for four weeks.\nPoints: 1) the request, 2) the reason (evening classes on Wednesdays until the 28th), 3) I’ll come back to Wednesdays after that, 4) I want to stay fit for the tournament.\nOrder: request, reason, return date, thanks.", label:"Model answer to Your turn 1", mono:true},
         "Now the next stage. **[[drafting|Drafting]]** means turning the plan into sentences. Your **[[first-draft|first draft]]** is allowed to be rough. Its job is to exist, so you have something to improve.",
         {list:["Write quickly. Don’t stop to fix spelling or find the perfect word.","Leave a note in square brackets where you are unsure, such as [check date], and keep going.","Start with any part. You don’t have to start at the beginning."]},
-        {key:"Myth: good writers get it right the first time. Most texts that read easily were rewritten, often several times. A rough first draft is a normal stage, not a sign that you are bad at writing."}
+        {key:"Myth: good writers get it right the first time. Most texts that read easily were rewritten, often several times. A rough first draft is a normal stage."}
       ]},
       {h:"Draft the email", body:[
         {h:"Your turn 2"},
@@ -334,7 +334,7 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 2", body:[
         {ex:"Subject: Saturday training for four weeks?\n\nHi Ms. Haddad,\n\nCould I train with the Saturday group for the next four weeks? I have evening classes on Wednesdays this month [until the 28th, check]. I don’t want to lose fitness before the tournament. I’ll be back on Wednesdays from [date].\n\nThank you,\nTomás", label:"Model answer to Your turn 2: a rough first draft"},
-        "It is rough, and that is fine. The request comes first, and the square brackets show what to check later."
+        "It is rough, as a first draft should be. The request comes first, and the square brackets show what to check later."
       ]},
       {h:"Revise", body:[
         "**[[revising|Revising]]** means looking again at the whole text. Does it do its job for its reader? Is anything missing, extra, or in the wrong order? Writing centers often call these **[[higher-order-concerns|higher-order concerns]]**: the big things that decide whether a text works at all.",
@@ -436,8 +436,8 @@ ICA.addUnit({
       {h:"Freewriting", body:[
         "**[[freewriting|Freewriting]]** means writing without stopping for a set time, often five or ten minutes. You don’t fix, delete or judge. If you get stuck, you write “I don’t know what to say” until something comes. The writing teacher Peter Elbow made the method popular in the 1970s.",
         "In **[[focused-freewriting|focused freewriting]]**, you stay on one topic or question. Afterwards, you read what you wrote, mark the best sentence or idea, and start your real draft from there.",
-        {ex:"bus station. noisy. what else. the smell of diesel and fried dough, there’s a man who sells fried dough by gate 4 every morning, he shouts the price in two languages. the clock is always five minutes fast and everyone knows it. I don’t know what else. people sleep on their bags. the announcements echo so you can’t hear the platform number, you have to watch the board. Best line: the clock is always five minutes fast and everyone knows it.", label:"A five-minute freewrite (messy on purpose)"},
-        "Most of this freewrite won’t go into the final text, and that is fine. It found three exact details (the fried dough, the fast clock, the echo) that a first draft written from a blank page might never find.",
+        {ex:"bus station. noisy. what else. the smell of diesel and fried dough, there’s a man who sells fried dough by gate 4 every morning, he shouts the price in two languages. the clock is always five minutes fast and everyone knows it. I don’t know what else. people sleep on their bags. the announcements echo so you can’t hear the platform number, you have to watch the board. Best line: the clock is always five minutes fast and everyone knows it.", label:"A five-minute freewrite (messy)"},
+        "Most of this freewrite won’t go into the final text. It found three exact details (the fried dough, the fast clock, the echo) that a first draft written from a blank page might never find.",
         {fig:'<svg viewBox="0 0 340 196"><rect class="d-sage" x="6" y="8" width="160" height="86" rx="10" stroke-width="2"/><text x="86" y="36" text-anchor="middle" font-weight="bold">Freewrite</text><text class="s" x="86" y="58" text-anchor="middle">write without</text><text class="s" x="86" y="76" text-anchor="middle">stopping</text><rect class="d-gold" x="174" y="8" width="160" height="86" rx="10" stroke-width="2"/><text x="254" y="36" text-anchor="middle" font-weight="bold">List</text><text class="s" x="254" y="58" text-anchor="middle">every idea,</text><text class="s" x="254" y="76" text-anchor="middle">one per line</text><rect class="d-rose" x="6" y="102" width="160" height="86" rx="10" stroke-width="2"/><text x="86" y="130" text-anchor="middle" font-weight="bold">Ask</text><text class="s" x="86" y="152" text-anchor="middle">who, what, when,</text><text class="s" x="86" y="170" text-anchor="middle">where, why, how</text><rect class="d-lup" x="174" y="102" width="160" height="86" rx="10" stroke-width="2"/><text x="254" y="130" text-anchor="middle" font-weight="bold">Map</text><text class="s" x="254" y="152" text-anchor="middle">topic in the middle,</text><text class="s" x="254" y="170" text-anchor="middle">ideas on branches</text></svg>', alt:"Four boxes: Freewrite (write without stopping), List (every idea, one per line), Ask (who, what, when, where, why, how), Map (topic in the middle, ideas on branches).", cap:"Four ways to find ideas before you draft."}
       ]},
       {h:"Five minutes, no stopping", body:[
@@ -447,7 +447,7 @@ ICA.addUnit({
         "What you might notice is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
-        "**What you might notice in Your turn 1:** the first minute can be the hardest. After that, details may appear that you had forgotten: a sound, a smell, a person who is always there. Your best sentence may come in the last two minutes. If you wrote less than you hoped, that is normal too; the habit gets easier with practice. To compare, look again at the bus-station freewrite earlier in this lesson: it is messy, but it found three exact details."
+        "**What you might notice in Your turn 1:** the first minute can be the hardest. After that, details may appear that you had forgotten: a sound, a smell, a person who is always there. Your best sentence may come in the last two minutes. If you wrote less than you hoped, keep going. The habit gets easier with practice. To compare, look again at the bus-station freewrite earlier in this lesson: it is messy, but it found three exact details."
       ]},
       {h:"More ways to start", body:[
         "Freewriting is one way to start. Here are others:",
@@ -465,7 +465,7 @@ ICA.addUnit({
         {ex:"Who: anyone in the neighborhood; run by the neighborhood group (with the laundromat owner’s OK).\nWhat: a free book exchange shelf.\nWhen: from the 1st of next month; every day, 7 a.m. to 10 p.m.\nWhere: the laundromat on Pine Street.\nWhy: ? (to share books, meet neighbors? ask the group)\nHow: leave a book you’ve finished, take one you want. Books in good condition only. ? (Are there limits? Children’s books?)", label:"Model answer to Your turn 2", mono:true},
         "The “?” marks are useful: they show what to ask before you write. Notice that “why” is missing from the facts. Readers often want a reason, so try to find it.",
         "When you are stuck in the middle of a text, match the fix to the cause:",
-        {table:[["If…","Try…"],["The first sentence must be perfect","Write a bad first sentence on purpose. Fix it later."],["You don’t know what you think","Freewrite, or explain it aloud."],["The task is too big","Write one small part, such as one paragraph, or write for 15 minutes."],["You don’t have enough material","Stop and gather notes and examples, and check the facts."],["You keep rewriting the opening","Type [opening here] and start with the part you know best."],["You are tired","Stop. Write the next step as a note for tomorrow."]]}
+        {table:[["If…","Try…"],["The first sentence must be perfect","Write a bad first sentence and go on. Fix it later."],["You don’t know what you think","Freewrite, or explain it aloud."],["The task is too big","Write one part, such as one paragraph, or write for 15 minutes."],["You don’t have enough material","Stop and gather notes and examples, and check the facts."],["You keep rewriting the opening","Type [opening here] and start with the part you know best."],["You are tired","Stop. Write the next step as a note for tomorrow."]]}
       ]},
       {h:"Habits and routines", body:[
         "Starting is easier when it is a habit. A **[[writing-routine|writing routine]]** is a plan for when, where and how long you write.",
@@ -549,7 +549,7 @@ ICA.addUnit({
         "Don’t reread your starting piece yet. You will compare the two versions at the end."
       ]},
       {h:"A model: before and after", body:[
-        "Imagine that Aroha wrote her piece about a weekend market. Here is how she changed it. These are short extracts, not the full 200 words.",
+        "Imagine that Aroha wrote her piece about a weekend market. Here is how she changed it. These are short extracts from the 200 words.",
         {ex:"The market near my house is a very nice place. There are a lot of things there and many people go there. It is very busy and noisy but I like it. You can buy many things like food and clothes. It is open on weekends. It is my favorite place in the city because it is very special for me.", label:"Before (extract)"},
         {ex:"Every Saturday from 6 a.m., the parking lot behind the train station turns into a market. By eight, you have to turn sideways to pass between the stalls. On the left, an older man sells ten kinds of chili, each in its own basket. On the right, a family fries banana fritters and sells them in paper cones. Under all the voices, you can still hear the trains. Go early, bring cash, and eat a fritter while it is hot.", label:"After (extract)"},
         {list:["**Reader:** Aroha named one, a friend visiting the city for the first time. So the after version ends with advice.","**Details:** “a lot of things” became chili in baskets and fritters in paper cones. The reader can see them.","**Order:** she leads the reader into the market. First comes the time, then the place, then the stalls on the left and right, and last a sound.","**Length:** the after version is only a little longer. It uses its words better."]},

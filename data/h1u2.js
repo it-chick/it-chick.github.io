@@ -348,7 +348,7 @@ ICA.addUnit({
      "Put a bowl of water in each corner, and leave the windows open"
     ],
     "answer": 1,
-    "reveal": "**Close and shade first.** Open windows would let in air that’s hotter than your room. Later, when the outside air is cooler than the inside air, open everything and let the night do the work. A window isn’t always “open for fresh, closed for stuffy”. It’s a tool, and timing matters."
+    "reveal": "**Close and shade first.** Open windows would let in air that’s hotter than your room. Later, when the outside air is cooler than the inside air, open everything and let the night do the work. A window is a tool, and timing matters."
    },
    "learn": [
     {
@@ -373,7 +373,7 @@ ICA.addUnit({
         "**Give the brightest place to the thing you do most by day:** reading, sewing, homework or drinking tea.",
         "**Clear the glass.** Take tall things away from the window. Wipe the pane, inside at least.",
         "**Help the light travel.** A pale wall, a pale cloth or a mirror across from the window sends some light back into the room.",
-        "**At night, use small lamps low down.** Two gentle lamps feel calmer than one bright light in the middle of the ceiling."
+        "**At night, use small lamps low down.** Two small lamps feel calmer than one bright light in the middle of the ceiling."
        ]
       },
       "No window, or one that faces a wall? Then make one good “sunny place” with a lamp beside your chair. Take your tea or your phone calls outdoors when you can.",
@@ -463,9 +463,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Quiet: soft things and kind habits",
+     "h": "Quiet: soft things and good habits",
      "body": [
-      "WHO’s office for Europe says that good sleep needs a bedroom with less than **30 decibels** of noise at night. That’s about as loud as a whisper. Many city bedrooms are louder, so don’t worry about the exact number. Just make your room a bit quieter.",
+      "WHO’s office for Europe says that good sleep needs a bedroom with less than **30 decibels** of noise at night. That’s about as loud as a whisper. Many city bedrooms are louder, so the exact number isn’t important. Just make your room a bit quieter.",
       {
        "list": [
         "**Close the gaps.** Sound comes in where air comes in. A cloth strip around a loose window or a rolled towel at the door can help.",
@@ -480,7 +480,7 @@ ICA.addUnit({
     {
      "h": "Your turn",
      "body": [
-      "Now walk through one room. You need your phone or a piece of paper, a thin strip of tissue, and a few quiet minutes.",
+      "Now walk through one room. You need your phone or a piece of paper, a thin strip of tissue, and a few minutes.",
       {
        "ol": [
         "**Light:** Turn off the lamps. Find the brightest spot and the darkest spot.",
@@ -501,7 +501,7 @@ ICA.addUnit({
         [
          "What",
          "What I noticed",
-         "One small change"
+         "One change"
         ],
         [
          "Light",
@@ -526,7 +526,7 @@ ICA.addUnit({
        ]
       },
       "Look at the last line. The street is too big to fix tonight, but the fridge isn’t. Start with the sound that you can reach.",
-      "Your notes don’t need to be this neat. Do they name **a place** and **one small change**? Then they’re ready to use."
+      "Your notes don’t need to be this neat. Do they name **a place** and **one change**? Then they’re ready to use."
      ]
     },
     {
@@ -769,13 +769,13 @@ ICA.addUnit({
       "Gives the air a way in and a way out",
       "Says when to open the window",
       "Suggests something that a renter can do for free",
-      "Is kind"
+      "Is friendly"
      ],
      "size": "3–5 sentences"
     }
    ],
    "apply": {
-    "intro": "Pick one room. You’ll make one small change, and then find out if you like it.",
+    "intro": "Pick one room. You’ll make one change, and then find out if you like it.",
     "tasks": [
      {
       "t": "Change one thing",
@@ -914,7 +914,7 @@ ICA.addUnit({
        ]
       },
       "Two jobs in one spot are fine if they happen at **different times**. A desk can be a dinner table. The change must be quick, though. If you have to move nine things before dinner, you’ll soon eat on the bed. A tray or a basket helps here: lift it, and the desk is a table.",
-      "Leave one surface empty on purpose. Designers call empty space *white space*, and it’s what makes a page easy to read. A room works in the same way. You can see how in the Visual Design lesson “White space as structure”."
+      "Leave one surface empty. Designers call empty space *white space*, and it’s what makes a page easy to read. A room works in the same way. You can see how in the Visual Design lesson “White space as structure”."
      ]
     },
     {
@@ -929,7 +929,7 @@ ICA.addUnit({
       {
        "list": [
         "**Look up and under.** The space above a door, under a bed and on the back of a door is often free.",
-        "**Use fewer kinds of boxes.** Three equal boxes look calmer than seven different ones. Shoe boxes are fine. Write on the short side what’s inside.",
+        "**Use fewer kinds of boxes.** Three equal boxes look tidier than seven different ones. Shoe boxes are fine. Write on the short side what’s inside.",
         "**Keep a hand’s width behind a big wardrobe** on an outside wall. Air can pass there, and that helps to prevent mold.",
         "**One home for keys.** A bowl or a hook by the door. You’ll thank yourself tomorrow morning."
        ]
@@ -966,7 +966,7 @@ ICA.addUnit({
         [
          "A rail or rack that stands on the floor",
          "Clothes",
-         "It’s steady when you pull something off"
+         "It doesn’t move when you pull something off"
         ],
         [
          "Magnets",
@@ -1338,7 +1338,7 @@ ICA.addUnit({
       },
       "She filled a sink with a bleach mix, vinegar and hot water, and put everything in to soak. Soon it was hard to breathe, and she was taken to a hospital.",
       "The US health agency CDC told her story in a report. From January to March 2020, poison centers in the country had 45,550 calls about cleaners and disinfectants. That was about 20 percent more than the year before. Two ordinary bottles can do this to a careful person. (And cleaners never belong on food.)",
-      "So here’s the calm version. **Most of your home needs only soap, water and a cloth.** Stronger products are sometimes useful. They work best one at a time."
+      "So here’s the simple version. **Most of your home needs only soap, water and a cloth.** Stronger products are sometimes useful. They work best one at a time."
      ]
     },
     {
@@ -1778,7 +1778,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "You only need one shelf and ten calm breaths. You’re only reading labels today.",
+    "intro": "You only need one shelf and ten breaths. You’re only reading labels today.",
     "tasks": [
      {
       "t": "Meet your bottles",
@@ -1957,7 +1957,7 @@ ICA.addUnit({
     {
      "h": "Pests: be a boring place to visit",
      "body": [
-      "An ant, a cockroach or a mouse isn’t a judgment on your housekeeping. It’s looking for three things: **food, water and a place to hide**. Take those away, close the gaps, and it goes somewhere more interesting. This is called **[[life-pest-proofing|pest-proofing]]**.",
+      "An ant, a cockroach or a mouse is looking for three things: **food, water and a place to hide**. Take those away, close the gaps, and it goes somewhere more interesting. This is called **[[life-pest-proofing|pest-proofing]]**.",
       {
        "table": [
         [
@@ -1987,7 +1987,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Your turn, and a gentle week",
+     "h": "Your turn, and an easy week",
      "body": [
       "Big cleaning days are hard to love. Four tiny ones are easier. Here’s an example:",
       {
@@ -2294,13 +2294,13 @@ ICA.addUnit({
      {
       "t": "Choose one weekly habit",
       "how": [
-       "Take one line from the gentle week, or make your own.",
+       "Take one line from the easy week, or make your own.",
        "Tie it to something that you already do, such as making tea on Sunday."
       ],
       "write": "Every… after I…, I’ll…"
      }
     ],
-    "proof": "Notes from five places, and one small habit with a day."
+    "proof": "Notes from five places, and one habit with a day."
    },
    "sources": [
     {
@@ -2377,7 +2377,7 @@ ICA.addUnit({
        ]
       },
       "That last step comes straight from fixing computers. The Digital Skills lesson “Test one change at a time, then write it down” explains why it works so well.",
-      "A tiny tool kit is enough: a cross-shaped (Phillips) and a flat screwdriver, a plunger, wood glue, a few wooden toothpicks, a cloth, and a flashlight. You can often borrow the rest from a neighbor, a tool library or a Repair Café."
+      "A few tools are enough: a cross-shaped (Phillips) and a flat screwdriver, a plunger, wood glue, a few wooden toothpicks, a cloth, and a flashlight. You can often borrow the rest from a neighbor, a tool library or a Repair Café."
      ]
     },
     {
@@ -2433,7 +2433,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Repair 3: does the toilet leak quietly?",
+     "h": "Repair 3: does the toilet leak without a sound?",
      "body": [
       "Some toilets leak from the tank into the bowl, day and night, without a sound. This test finds out. It works for toilets with a water tank.",
       {
@@ -2821,7 +2821,7 @@ ICA.addUnit({
       "write": "It was… I… Now it…"
      }
     ],
-    "proof": "A note with your “off” places, or one small thing that works again."
+    "proof": "A note with your “off” places, or one thing that works again."
    },
    "sources": [
     {
@@ -3011,7 +3011,7 @@ ICA.addUnit({
     {
      "h": "Calm is something you can see",
      "body": [
-      "The room now works. Calm comes from the last small things, and most of them are free.",
+      "The room now works. A calm look comes from the last few details, and most of them are free.",
       {
        "list": [
         "**Look from the pillow.** What’s the first thing you see in the morning? Make it something you like: a plant, a picture, the sky.",
@@ -3043,7 +3043,7 @@ ICA.addUnit({
         ],
         [
          "**Shared by a family**",
-         "Give each person one small place of their own, even one box or one shelf. Use a curtain or a shelf as a soft wall"
+         "Give each person one place of their own, even one box or one shelf. Use a curtain or a shelf as a soft wall"
         ],
         [
          "**A studio with a kitchen**",

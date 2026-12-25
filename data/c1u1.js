@@ -1692,7 +1692,7 @@ ICA.addUnit({
       },
       "A teacher might think: *careless*. Another might think: *I explained it badly*. In the glasses study, published in a medical journal in 2014, the answer was much simpler for many children. The board was a blur.",
       "The gain in math was small. At the final visit, fewer than half of these children were seen wearing their glasses, so the study can’t tell us how much they’d gain if all of them did. But the idea is a good one to keep near you as a teacher. **Before you judge the lesson or the learner, ask what else is going on.**",
-      "This whole track is about teaching well. So it’s fair to begin with an honest look at what teaching can do, and at what it can’t."
+      "This whole track is about teaching well. So let’s begin with a look at what teaching can do, and at what it can’t."
      ]
     },
     {
@@ -1835,7 +1835,7 @@ ICA.addUnit({
        "list": [
         "**At work:** a safety course is over, and the machine still has no guard. The missing part isn’t a course.",
         "**At home:** a teenager can’t do the homework at ten at night. The missing part may be sleep.",
-        "**In an ad:** “Speak fluently in 30 days, guaranteed.” No teacher can honestly promise that."
+        "**In an ad:** “Speak fluently in 30 days, guaranteed.” No teacher can promise that."
        ]
       },
       {
@@ -2107,7 +2107,7 @@ ICA.addUnit({
     "Read a room: what does it expect people to do?",
     "Match ideas about learning with the places they built",
     "Say what research supports in “learning by finding out”, and what it doesn’t",
-    "Borrow one small thing from a tradition without copying the whole"
+    "Borrow one thing from a tradition without copying the whole"
    ],
    "hook": {
     "q": "In the 1890s, the American philosopher John Dewey looked for school desks in the shops of Chicago. Nothing seemed right. At last, one dealer understood the problem. What did he say about his own desks?",
@@ -2215,7 +2215,7 @@ ICA.addUnit({
      "body": [
       "Can you prove that one of them was right? No. They had different aims: a good citizen, a good reader, a free mind. Research can only test smaller questions. One of them has been tested often: **should people find things out for themselves, or should somebody explain?**",
       "In 2011, Louis Alfieri and his colleagues combined 164 studies. When people were left to find out everything alone, they usually learned less than people who got a clear explanation. This second way is called **[[teach-explicit-teaching|explicit teaching]]**. But when the finding out came with help, such as feedback, solved examples or questions to explain, it did better than other kinds of teaching. This is **[[teach-guided-discovery|guided discovery]]**.",
-      "So the old quarrel, “explain or explore”, has a rather practical answer. It isn’t the exploring that fails. It’s being left alone with it, above all as a beginner.",
+      "So the old quarrel, “explain or explore”, has a rather practical answer. Exploring fails when people are left alone with it, above all as beginners.",
       "And Montessori schools? A 2023 review of 32 studies found somewhat better results on average than in traditional schools, in school subjects and in skills such as planning and self-control. It only used studies that had checked whether the groups were alike at the start. The evidence was strong for language and math, and weaker for science and social skills. And an average can’t tell you about the one school down the street."
      ]
     },
@@ -2229,7 +2229,7 @@ ICA.addUnit({
         "What can they touch, and who’s allowed to?",
         "Whose words are used?",
         "Which idea about learning does the room seem to have?",
-        "What one small change would bring in a second idea?"
+        "What change would bring in a second idea?"
        ]
       },
       {
@@ -2689,7 +2689,7 @@ ICA.addUnit({
       "The nurse has five new colleagues on Monday. The topic is the handover: what one shift tells the next about each patient. Two of the five have worked in other hospitals. Two are new to the job. One worked abroad in another language. There are fifteen minutes before the first ward visit.",
       {
        "ol": [
-        "Write **one small thing** that all five can do, so that the nurse sees where they are.",
+        "Write **one quick thing** that all five can do, so that the nurse sees where they are.",
         "Write one question about what they **want**, and one about **taking part**.",
         "Name one common wrong idea that the nurse should listen for."
        ]
@@ -2986,7 +2986,7 @@ ICA.addUnit({
       "t": "Design a three-minute starting check",
       "how": [
        "Decide what you want to find out.",
-       "Write one small thing that people can do to show it.",
+       "Write one quick thing that people can do to show it.",
        "Try it with one person, and don’t correct them. No one there? Write two different answers that you might see, and what you’d change for each."
       ],
       "write": "The check: … If I see this: … I’ll start with… If I see that: … I’ll start with…"

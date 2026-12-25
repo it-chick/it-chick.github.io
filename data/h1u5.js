@@ -489,7 +489,7 @@ ICA.addUnit({
       "Says that small amounts can cause harm",
       "Asks the person what they need",
       "Names clean tools or separate food",
-      "Is kind"
+      "Is friendly"
      ],
      "size": "3–5 sentences"
     }
@@ -642,7 +642,7 @@ ICA.addUnit({
         ],
         [
          "26–29 °C (80–85 °F)",
-         "Works at a normal, steady speed"
+         "Works at a normal, even speed"
         ],
         [
          "32–38 °C (90–100 °F)",
@@ -1225,7 +1225,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Add eggs one at a time to creamed butter, and beat after each one. If the mixture looks curdled, like cottage cheese, don’t worry. Add a spoon of the flour, and keep going. It comes together again.",
+      "Add eggs one at a time to creamed butter, and beat after each one. If the mixture looks curdled, like cottage cheese, that’s no problem. Add a spoon of the flour, and keep going. It comes together again.",
       "**No eggs?** People bake without them for many reasons, such as allergies, faith, price or a vegan kitchen. For one egg in muffins or pancakes, many bakers use 60 g of mashed banana or applesauce. Another way is 1 tablespoon of ground flaxseed with 3 tablespoons of water, left for 5 minutes until it’s thick. These bind and moisten. They don’t hold air as an egg does, so choose recipes with baking powder, not a tall sponge.",
       "If you bake for someone with a food allergy, take it seriously. Eggs, milk, wheat, nuts and sesame can all cause dangerous reactions, even in tiny amounts. Ask first, read every label, and use clean tools.",
       {
@@ -2534,7 +2534,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Be a kind detective",
+     "h": "Be a detective",
      "body": [
       {
        "h": "Common mistakes"
@@ -2797,7 +2797,7 @@ ICA.addUnit({
       "Explains that too much powder can cause sinking",
       "Asks a question or looks for evidence",
       "Suggests one change",
-      "Is kind"
+      "Is friendly"
      ],
      "size": "4–6 sentences"
     }
@@ -2934,7 +2934,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "These are habits, not laws. A ciabatta with 75% water is fine, because its baker wanted that. A number outside the range is only a question: did you mean this?"
+      "These are only habits. A ciabatta with 75% water is fine, because its baker wanted that. A number outside the range is only a question: did you mean this?"
      ]
     },
     {
@@ -3026,7 +3026,7 @@ ICA.addUnit({
         "**Fix.** Weigh 500 g of flour, or spoon it lightly: 500 ÷ 120 is a bit more than 4 cups. And wait until the dough has doubled."
        ]
       },
-      "That’s two causes. So what about “change one thing”? Start with the flour, because the number is clearly wrong. And “until doubled” isn’t really a change. It’s what the recipe meant.",
+      "That’s two causes. So what about “change one thing”? Start with the flour, because the number is clearly wrong. And “until doubled” is what the recipe meant from the start.",
       {
        "h": "What if the dough is still in the bowl?"
       },
@@ -3036,7 +3036,7 @@ ICA.addUnit({
     {
      "h": "Your own baking log",
      "body": [
-      "Good bakers don’t have better memories. They have a notebook with butter stains. One line per bake is enough.",
+      "Good bakers have a notebook with butter stains. One line per bake is enough.",
       {
        "table": [
         [
@@ -3320,7 +3320,7 @@ ICA.addUnit({
       "Names the extra flour, with a number",
       "Mentions the cool kitchen or the short rise",
       "Gives one clear next step",
-      "Is kind"
+      "Is friendly"
      ],
      "size": "4–6 sentences"
     }

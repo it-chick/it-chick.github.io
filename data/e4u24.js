@@ -607,7 +607,7 @@ ICA.addUnit({
       {warn:"Attribute each claim about the past to its source and give scholarly consensus where it exists. Do not rank nations’ suffering or virtue."}
     ]},
     {h:"Comparing East Asia with Europe", body:[
-      "Seminars often ask why East Asia has no EU. Comparison helps, as long as Europe is a point of reference, not the standard of success.",
+      "Seminars often ask why East Asia has no EU. Comparison helps, as long as you don’t treat Europe as the standard of success.",
       {table:[
         ["Feature","European Union","East Asia"],
         ["Institutions","Supranational: a Commission, a Court, pooled sovereignty","Intergovernmental and informal; secretariats are small"],
@@ -616,7 +616,7 @@ ICA.addUnit({
         ["Membership","One union with clear borders","Overlapping groups: APT, EAS, RCEP, the trilateral process"],
         ["Reconciliation","Franco-German reconciliation after 1945","Disputes over history remain live"]
       ]},
-      "Explanations differ. Christopher Hemmer and Peter Katzenstein (2002) stressed US choices and identity. Others point to huge differences in size and regime type, a power transition in progress, and unresolved territorial disputes. Acharya and other Global IR scholars (Unit 2) warn against the “EU as model” bias. In their view, the ASEAN way’s informality may suit the region, and lack of an EU is not proof of failure. Lind adds that the Franco-German model was not built on apology alone, but also on alliance and shared threat.",
+      "Explanations differ. Christopher Hemmer and Peter Katzenstein (2002) stressed US choices and identity. Others point to huge differences in size and regime type, a power transition in progress, and unresolved territorial disputes. Acharya and other Global IR scholars (Unit 2) warn against the “EU as model” bias. In their view, the ASEAN way’s informality may suit the region, and lack of an EU is not proof of failure. Lind adds that the Franco-German model was built on alliance and shared threat as well as on apology.",
       {ex:"Question: “Why has East Asia not built an EU?” 1) Define the outcome: which features of the EU are you comparing? 2) Choose two or three explanations (power, interdependence, identity, history). 3) Compare evidence across cases, perhaps adding ASEAN or Mercosur. 4) Say what the comparison cannot show.", label:"Example: a comparative paper"},
       {terms:["east-asian-peace","asean-plus-three","chiang-mai-initiative","trilateral-cooperation-secretariat","memory-politics","history-problem","century-of-humiliation","patriotic-education","victimhood-nationalism"]}
     ]}
@@ -681,7 +681,7 @@ ICA.addUnit({
     proof:"Notes comparing how two or three places mark one anniversary. A short evaluation of one regional institution, with a counter-view. A seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"ospol", where:"Chapter 15, section 15.4 “How Do Regional IGOs Contribute to Global Governance?”", note:"A gentle textbook overview of regional organizations, to set beside this lesson’s comparison."},
+    {book:"ospol", where:"Chapter 15, section 15.4 “How Do Regional IGOs Contribute to Global Governance?”", note:"A textbook overview of regional organizations, to set beside this lesson’s comparison."},
     {book:"dbb", where:"Chapter 2, section 2 “Asia and Oceania”", note:"Japan’s government’s own account of its relations in the region in 2024: read it as one government’s position."}
    ]
   }

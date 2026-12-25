@@ -649,7 +649,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Teach one small thing with your hands or on a screen. A person at your kitchen table is enough. If nobody’s there, write the plan.",
+        intro:"Teach one thing with your hands or on a screen. A person at your kitchen table is enough. If nobody’s there, write the plan.",
         tasks:[
           {
             t:"Show it, and then step back",
@@ -759,7 +759,7 @@ ICA.addUnit({
             },
             "A **[[teach-cold-call|cold call]]** goes to someone who hasn’t volunteered. The study in our opening question, by Elise Dallimore and her colleagues, supports it. But in 2018, Katelyn Cooper and two colleagues reported on interviews with 52 students in large science classes. Clicker questions and group work made some people more anxious and others less. Being picked in public only made them more anxious. The main reason was the fear of being judged.",
             "Both can be true. Much depends on what happens after a mistake. That’s why the **[[teach-warm-call|warm call]]** is such a useful middle way: people get time, a note or a talk with a neighbor first. They also know what’s coming.",
-            "Three rules make any call kinder. Tell the group early that you’ll invite people by name, and why. Let anybody say “Come back to me,” and then do come back. And never use a question to catch somebody who isn’t listening. That turns every later question into a trap."
+            "Three rules make any call more comfortable. Tell the group early that you’ll invite people by name, and why. Let anybody say “Come back to me,” and then do come back. And never use a question to catch somebody who isn’t listening. That turns every later question into a trap."
           ]
         },
         {
@@ -1448,7 +1448,7 @@ ICA.addUnit({
           h:"Online, you see fewer signs",
           body:[
             "In a room, you see pens stop, eyebrows go up, someone turn to a neighbor. Online, most of that is gone. You talk, and nothing comes back. So you have to *build in* the signs that a room gives you for free.",
-            "After each short part, let everybody do one small thing. You don’t need a magic number of minutes. You need a rule: **never explain two new things in a row without an action between them.**",
+            "After each short part, let everybody do something with it. You don’t need a magic number of minutes. You need a rule: **never explain two new things in a row without an action between them.**",
             {
               list:[
                 "**Type and hold.** “Write your answer in the chat, but don’t send it yet… Now send!” All the answers arrive together, and nobody copies the first one. This is [[teach-hold-send|type and hold]].",
@@ -1503,7 +1503,7 @@ ICA.addUnit({
                 "A helper can watch the chat and let people in. If you’re alone, plan pauses for the chat, and say when they come."
               ]
             },
-            "A recording is kind to those who couldn’t come, but it catches faces and voices. Ask first. How to do that is in *Meetings and video calls*, in Tech Foundations."
+            "A recording helps those who couldn’t come, but it catches faces and voices. Ask first. How to do that is in *Meetings and video calls*, in Tech Foundations."
           ]
         },
         {
@@ -1720,7 +1720,7 @@ ICA.addUnit({
           {
             t:"Ten live minutes",
             how:[
-              "Choose one small thing to teach. Send one picture or a few lines beforehand.",
+              "Choose one thing to teach. Send one picture or a few lines beforehand.",
               "Plan two short parts. After each one, the other person does something.",
               "Teach for a minute with your own camera off. What must you now *say*?",
               "Ask your friend which moment was the clearest."
@@ -1768,7 +1768,7 @@ ICA.addUnit({
         q:"In chemistry classes, students pressed a button when they noticed that their attention had slipped. How long were the lapses that they reported most often?",
         options:["A minute or less", "Five to ten minutes", "The rest of the lesson"],
         answer:0,
-        reveal:"**A minute or less.** Attention came and went, and it changed faster and faster as a lecture went on. During demonstrations and questions that everybody answered, students reported fewer lapses. The effect lasted into the lecture that followed. This was what students noticed themselves, in three chemistry courses, in a study from 2010. So a wandering look isn’t a disaster. It’s normal, and you can do something about it."
+        reveal:"**A minute or less.** Attention came and went, and it changed faster and faster as a lecture went on. During demonstrations and questions that everybody answered, students reported fewer lapses. The effect lasted into the lecture that followed. This was what students noticed themselves, in three chemistry courses, in a study from 2010. So a wandering look is normal, and you can do something about it."
       },
       learn:[
         {
@@ -1873,7 +1873,7 @@ ICA.addUnit({
         {
           h:"When it’s about a person",
           body:[
-            "Sometimes the plan is fine, and one person isn’t. Somebody talks through everything, makes fun of others or walks out. Start with the smallest thing: come a little closer, say the name kindly, and point to the task. If that isn’t enough, talk in private, about what you saw: “You’ve left three times today. Is something going on?”",
+            "Sometimes the plan is fine, and one person isn’t. Somebody talks through everything, makes fun of others or walks out. Start with the smallest thing: come a little closer, say the name in a friendly voice, and point to the task. If that isn’t enough, talk in private, about what you saw: “You’ve left three times today. Is something going on?”",
             "Protect the group, too. An insult needs a calm answer at once, in front of the people who heard it: “We don’t talk about each other like that here.” Then go on.",
             "Some things are bigger than a lesson: fear, violence, illness, a child who seems to be in danger. You aren’t alone with these, and you shouldn’t be. Know before your first lesson whom to tell, and follow the rules of your school or organization. If no one is in charge, find the local service in advance."
           ]
@@ -2077,7 +2077,7 @@ ICA.addUnit({
               "Choose a topic that you teach or could teach.",
               "Write the goal in one sentence. That’s what you’ll hold on to.",
               "Write three pocket tasks with words for this topic. Try one on a friend.",
-              "Write one honest sentence that you could say when the plan changes."
+              "Write one sentence that you could say when the plan changes."
             ],
             write:"My goal: … Pocket task 1: … 2: … 3: … When the plan changes, I’ll say: …"
           },

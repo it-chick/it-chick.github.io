@@ -75,7 +75,7 @@ ICA.addUnit({
         "The **[[user-experience|user experience]] (UX)** is the whole experience of using a product, from finding it to getting help when something goes wrong. A beautiful interface can still give a bad experience if the booking fails.",
         "**[[usability|Usability]]** is how well specific people can reach their goals with a product. The international standard ISO 9241-11 describes it with three qualities: **effectiveness** (can they do it?), **efficiency** (how much time and effort does it take?) and **satisfaction** (how does it feel?)."
       ]},
-      "Notice “specific people” and “their goals”. A screen is not usable in general. It is usable for someone, doing something, in a certain situation: a nurse on a night shift, a visitor in a noisy station, a grandparent with large text turned on.",
+      "Notice “specific people” and “their goals”. A screen is usable for someone, doing something, in a certain situation: a nurse on a night shift, a visitor in a noisy station, a grandparent with large text turned on.",
       {tip:"Every screen should answer one question at a glance: **what can I do here?** Usually there is one main action, like Reserve, Pay or Send. Unit 3’s {{visual-hierarchy-guide|hierarchy}} decides whether people see it."}
     ]},
     {h:"Scrolling and the fold", body:[
@@ -262,7 +262,7 @@ ICA.addUnit({
       "In number 2, both buttons now make sense without the question. A person who reads only the buttons, which many people do, can still choose safely. In number 4, the amount on the button prevents surprises."
     ]},
     {h:"Buttons change: states", body:[
-      "A button is not one picture. It is a small set of pictures, one for each **[[interface-state|state]]**. The six most common are:",
+      "A button is a set of pictures, one for each **[[interface-state|state]]**. The six most common are:",
       {fig:'<svg viewBox="0 0 340 208"><rect class="d-inkf" x="14" y="14" width="96" height="36" rx="18"/><text class="d-panel" stroke-width="0" x="62" y="37" text-anchor="middle" font-weight="bold">Reserve</text><text x="62" y="68" text-anchor="middle" class="s">default</text><rect class="d-inkf" x="122" y="14" width="96" height="36" rx="18" opacity="0.8"/><text class="d-panel" stroke-width="0" x="170" y="37" text-anchor="middle" font-weight="bold">Reserve</text><path class="d-ink" d="M198 40 l8 8 l-3 1 l2 5 l-2 1 l-2 -5 l-3 2 Z" stroke-width="1.2"/><text x="170" y="68" text-anchor="middle" class="s">hover (mouse)</text><rect class="d-inkf" x="234" y="18" width="88" height="30" rx="15"/><text class="d-panel" stroke-width="0" x="278" y="38" text-anchor="middle" font-weight="bold">Reserve</text><text x="278" y="68" text-anchor="middle" class="s">pressed</text><rect class="d-ink" x="8" y="96" width="108" height="48" rx="24" stroke-width="2.5"/><rect class="d-inkf" x="14" y="102" width="96" height="36" rx="18"/><text class="d-panel" stroke-width="0" x="62" y="125" text-anchor="middle" font-weight="bold">Reserve</text><text x="62" y="162" text-anchor="middle" class="s">focus (keyboard)</text><rect class="d-inkf" x="122" y="102" width="96" height="36" rx="18"/><circle class="d-panel" stroke-width="0" cx="156" cy="120" r="4"/><circle class="d-panel" stroke-width="0" cx="170" cy="120" r="4"/><circle class="d-panel" stroke-width="0" cx="184" cy="120" r="4"/><text x="170" y="162" text-anchor="middle" class="s">loading</text><rect class="d-softf" x="230" y="102" width="96" height="36" rx="18" opacity="0.35"/><text x="278" y="125" text-anchor="middle" class="s">Reserve</text><text x="278" y="162" text-anchor="middle" class="s">disabled</text><text x="170" y="196" text-anchor="middle" class="s">Each state needs its own design.</text></svg>', alt:"Six versions of a Reserve button. Default: a dark pill. Hover: slightly lighter, with a mouse pointer on it. Pressed: a little smaller. Focus: the pill with a ring around it. Loading: the pill with three dots instead of the word. Disabled: a faded pale pill with gray words.", cap:"One button, six states."},
       {list:[
         "**Default:** how it looks when nothing is happening.",
@@ -290,7 +290,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Reserve: pill moved up to X 20, Y 680, 350 × 56, Fill #1F5F5B. Words “Reserve table”, Inter 600, 18 px, #FFFFFF, centered at Y 696 (7.38 : 1 ✓).\nBack: pill X 20, Y 748, 350 × 48, Fill #E7F2F1. Words “Back”, Inter 600, 16 px, #1F5F5B, centered at Y 762 (6.45 : 1 ✓).\nGap between the two pills: 12 px.\nThe bottom 48 px of the screen stay empty, so neither button is too close to the edge.\nSquint test: the dark Reserve pill is the strongest shape after the photo.", label:"Model answer to Your turn 2"},
-      "The pale Back pill is clearly a button but much quieter than Reserve. Its color is only 1.14 : 1 against the white page; that is fine, because the word Back already shows that it is a button (lesson 7 explains the rule). Some designers would make Back a plain text button instead; that is fine too, as long as its tap area is still about 44 px tall."
+      "The pale Back pill is clearly a button but much quieter than Reserve. Its color is only 1.14 : 1 against the white page, but the word Back already shows that it is a button (lesson 7 explains the rule). Some designers would make Back a plain text button instead; that is fine too, as long as its tap area is still about 44 px tall."
     ]},
     {h:"Draw the states", body:[
       {h:"Your turn 3"},
@@ -437,7 +437,7 @@ ICA.addUnit({
         "**Never use color alone.** A red outline is invisible to some people with color vision deficiency (Unit 4). Add words and an icon.",
         "**Keep what people typed.** Never empty the form because one field is wrong.",
         "**Check at the right time.** **[[inline-validation|Inline validation]]** checks a field when people leave it, so they can fix it at once. Don’t shout “Invalid!” while they are still typing.",
-        "Write calmly, and don’t blame: “Enter a date after today”, not “You entered an illegal date”."
+        "Write politely, and don’t blame: “Enter a date after today”, not “You entered an illegal date”."
       ]}
     ]},
     {h:"Where to type: fields people can see", body:[
@@ -454,7 +454,7 @@ ICA.addUnit({
       {lab:"design", tool:"poster", task:"d1u12-l3-s1", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: a field with a hint and an error",
        prompt:"Add a “Name for the booking” field to the booking screen, with a label, a hint, a clear edge and a helpful error message. Then save.",
        text:"**A field with a hint and an error.**\n\nImagine that Lantern Noodle Bar needs a name for each booking. Add a field for it between the details and Reserve. There is already room there.\n\n1. Make sure **Grid** is on.\n2. **Label:** tap **＋ Text** and type **Name for the booking**. Set **X** 20, **Y** 516, **Width** 350, **Size** 15, **Weight** 600, color #222222.\n3. **Hint:** add another text: **So the staff can find your table**. X 20, Y 540, Width 350, Size 14, color #555555.\n4. **The field:** tap **＋ Shape** and choose **Box**: X 20, Y 568, Width 350, **Height** 48, **Fill** #F4F4F4. Then tap **＋ Shape** again and choose **Line** (↔ Across) for the field’s bottom edge: **Length** 350, **Thickness** 2, color #767676, at X 20, Y 614.\n5. **The error:** imagine that someone tapped Reserve with the field empty. Make the line #B3261E. Tap **＋ Symbol**, choose **Warning**, **Size** 20, color #B3261E, at X 20, Y 628. Next to it, add a text: **Add a name so the staff can find your table**, X 48, Y 628, Width 322, Size 14, color #B3261E.\n6. Select each text and check that it shows ✓ for contrast. Save.",
-       rubric:["The label is above the field, where it stays visible","A short hint comes between the label and the field","The field has a clear bottom edge in a dark color, not a faint line","The field is at least 44 px tall","The error is next to the field, in words with an icon, and says how to fix it","Every text shows ✓ for contrast, and I saved a version"]},
+       rubric:["The label is above the field, where it stays visible","A short hint comes between the label and the field","The field has a clear bottom edge in a dark color","The field is at least 44 px tall","The error is next to the field, in words with an icon, and says how to fix it","Every text shows ✓ for contrast, and I saved a version"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -701,7 +701,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Rules of thumb", body:[
-      {lead:"A heuristic is a rule of thumb: not a law, but a reliable guide."},
+      {lead:"A heuristic is a rule of thumb, a guide that is usually reliable."},
       "In 1990 the usability researchers **Jakob Nielsen** and **Rolf Molich** described a way to find problems in an interface by inspecting it against a short list of principles. In 1994 Nielsen refined the list to ten, after studying 249 real usability problems and grouping them. The Nielsen Norman Group still publishes these **[[usability-heuristics|usability heuristics]]**. In 2020 it added explanations and examples and slightly refined the wording, but the ten rules have not changed since 1994.",
       "Checking a design against them is called a **[[heuristic-evaluation|heuristic evaluation]]**, or heuristic review. It is quick and cheap, and you can do it alone."
     ]},
@@ -740,7 +740,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"1 Visibility of system status (1): no feedback after Buy.\n2 Match between the system and the real world (2): people say “tickets”.\n3 User control and freedom (3): no way to undo a choice.\n4 Consistency and standards (4): the same button looks different, and gray looks disabled.\n5 Recognition rather than recall (6): people must remember a number instead of choosing from a list.\n6 Help users recognize, diagnose and recover from errors (9): “Error 402” says nothing useful.", label:"Answers to Your turn 1"},
-      "Some problems break more than one heuristic. Number 5 is also a missed chance for error prevention (5): a list of stops prevents typing mistakes. That is normal. Choose the one that explains the problem best."
+      "Some problems break more than one heuristic. Number 5 is also a missed chance for error prevention (5): a list of stops prevents typing mistakes. Choose the one that explains the problem best."
     ]},
     {h:"Run a heuristic review", body:[
       {ol:[
@@ -929,7 +929,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Top bar: 0–96 px, with “Book a table” at Y 56 and a white Arrow left at X 16, Y 54 (below the status bar).\nPhoto: X 20, Y 112, 350 × 150.\nName: Y 278. Information line: Y 308, #555555.\nCancel: moved up under the information line as a quiet text link, renamed “Not now” because nothing is booked yet, Y 352, #1F5F5B. In the lab it is just words; the handoff note asks for a tap area about 44 px tall around them (lesson 12).\nDetails: three rows from Y 560 to 680.\nReserve: pill X 20, Y 744, 350 × 56, #1F5F5B, white words. Its bottom edge is at 800, leaving 44 px below it.", label:"Model answer to Your turn 2"},
-      "The model moves Cancel well away from Reserve. In lesson 2, Back was under Reserve with a 12-px gap, which is common for a harmless choice; a thumb that slips while reaching for the bottom of the screen is the reason to keep Cancel elsewhere. Some designers would leave only the back arrow at the top and remove Cancel; that is fine too. The point is that the most used action is the easiest to reach, and the risky one is the hardest to hit by accident."
+      "The model moves Cancel well away from Reserve. In lesson 2, Back was under Reserve with a 12-px gap, which is common for a harmless choice; a thumb that slips while reaching for the bottom of the screen is the reason to keep Cancel elsewhere. Some designers would leave only the back arrow at the top and remove Cancel. That works, too. The point is that the most used action is the easiest to reach, and the risky one is the hardest to hit by accident."
     ]},
     {h:"Plan navigation for both", body:[
       {h:"Your turn 3"},
@@ -1009,7 +1009,7 @@ ICA.addUnit({
   /* ===================== LESSON 6 · Accessibility in practice ===================== */
   {id:"d1u12-l6", title:"Accessibility in practice: WCAG on screens", minutes:80,
    hook:{q:"Who benefits from big buttons, captions and clear labels?", options:["Nearly everyone, at some time","Only blind people","Only people over 80"], answer:0,
-     reveal:"**Nearly everyone.** A person with one arm, a person with a broken wrist and a parent holding a baby all need to use a phone with one hand. Captions help deaf people, and also everyone on a noisy train. Accessibility is part of good design, not an extra. This lesson turns WCAG, the web’s accessibility standard, into checks you can do on any screen."},
+     reveal:"**Nearly everyone.** A person with one arm, a person with a broken wrist and a parent holding a baby all need to use a phone with one hand. Captions help deaf people, and also everyone on a noisy train. Accessibility is part of good design. This lesson turns WCAG, the web’s accessibility standard, into checks you can do on any screen."},
    goals:[
      "Explain WCAG’s four principles and its levels A, AA and AAA",
      "Check a screen against ten common WCAG 2.2 success criteria",
@@ -1228,7 +1228,7 @@ ICA.addUnit({
     {h:"Using tokens well", body:[
       {list:[
         "**Name by purpose, not by look.** “color-primary” still makes sense if the brand changes from teal to purple; “teal-dark” doesn’t.",
-        "**Use a small scale.** A few spacing steps, such as 8, 16, 24 and 32, keep layouts calm. Unit 7 called this a [[spacing-scale|spacing scale]].",
+        "**Use a small scale.** A few spacing steps, such as 8, 16, 24 and 32, keep layouts tidy. Unit 7 called this a [[spacing-scale|spacing scale]].",
         "**Check pairs once.** If color-on-primary on color-primary passes contrast, every primary button passes."
       ]},
       "In code, tokens often become CSS variables ([[custom-property|custom properties]]), so one change updates every screen. In October 2025, the W3C Design Tokens Community Group published the first stable version of a shared file format for tokens, so that design tools and code can exchange them."
@@ -1405,7 +1405,7 @@ ICA.addUnit({
     {h:"Five is a start, not a guarantee", body:[
       "Nielsen himself said the model holds only for people who are similar and use the design in similar ways. For two very different groups, such as students and teachers, he suggested three or four people from each. Studies that measure numbers, such as how long a task takes, need far more people; his follow-up advice was about 20.",
       "In 2003 the researcher Laura Faulkner put the five-user idea to a test. A large group of people used the same software, and she then looked at many random groups of five from them. On average, a group of five found **85%** of the problems, just as Nielsen’s model predicts. But single groups found anywhere from **55%** to almost **100%**, depending on who happened to be in the group.",
-      {key:"Five people are a good small start, not a guarantee. Several small rounds, with different people, find more."}
+      {key:"Five people are a good start, not a guarantee. Several small rounds, with different people, find more."}
     ]},
     {h:"Plan a small test", body:[
       {ol:[
@@ -1442,7 +1442,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Reserve: pill X 20, Y 740, 350 × 56, #1F5F5B. “Reserve table”, Inter 600, 18 px, white, centered, Y 756 (7.38 : 1 ✓). Its bottom edge is at 796, 48 px above the bottom.\nInformation line: #555555 (7.46 : 1 ✓).\nBack: Arrow left, white, Size 28, X 16, Y 50; “Book a table” at X 56, Width 314.\nCancel: deleted, because the back arrow does its job.\nDate, time and people: left as plain text on purpose. The test will show whether people find out how to change them.", label:"Model answer to Your turn 2"},
-      "A test screen doesn’t need to be finished. It needs to be good enough for people to try the real task, so that you learn from what they do."
+      "A test screen only needs to be good enough for people to try the real task, so that you learn from what they do."
     ]},
     {h:"Write the test plan", body:[
       {h:"Your turn 3"},
@@ -1459,7 +1459,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Goal: can people book a table for a given day and time, and get back if they opened the screen by mistake?\nPeople: a neighbor in her sixties who usually books by phone, a colleague who orders food in apps, and my nephew, 17. All of them eat out sometimes.\nTasks: 1 book for Friday at 7:30; 2 change the time to 8:15; 3 get back to where you were.\nPrototype: my exported booking screen, then the confirmation screen I will make in the next lesson, in order in the photo app on my phone.\nAt the start: “Thanks for helping. We’re testing the screen, not you. Please say what you’re looking at and thinking. May I take notes? You can stop at any time.”\nNotes: one page per person, with the task, what they did and what they said.", label:"Model plan"},
-      "A short plan like this keeps the session calm. Notice the mix of people: different ages and habits, but all of them could be customers."
+      "A short plan like this keeps the session organized. Notice the mix of people: different ages and habits, but all of them could be customers."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Asking “Do you like it?”","Give real tasks and watch"],["Tasks that name the buttons","Scenarios with a goal, in everyday words"],["Testing only with designer friends","Find people like your real users"],["Believing that five people find everything","Five is a start; test again after fixes"],["Recording without asking","Explain, get a clear yes, collect only what you need"]]}
@@ -1523,7 +1523,7 @@ ICA.addUnit({
   /* ===================== LESSON 13 (shown 10th) · User testing: run ===================== */
   {id:"d1u12-l13", title:"Running a test and using what you learn", minutes:75,
    hook:{q:"During a test, a participant stops and says, “Sorry, I’m being slow.” What is the most helpful thing to say?", options:["“You’re helping. We’re testing the screen, not you.”","“Don’t worry, the button is at the bottom.”","“Yes, most people are faster.”"], answer:0,
-     reveal:"**Remind them that the design is being tested.** People often blame themselves when a screen is hard to use. A calm reminder keeps them talking, while a hint would hide the very problem you came to find. This lesson is about the session itself: what to say, what to write down, and how to turn what you saw into fixes."},
+     reveal:"**Remind them that the design is being tested.** People often blame themselves when a screen is hard to use. A neutral reminder keeps them talking, while a hint would hide the very problem you came to find. This lesson is about the session itself: what to say, what to write down, and how to turn what you saw into fixes."},
    goals:[
      "Run a session without leading: think-aloud, neutral questions, no help",
      "Make a confirmation screen to complete the prototype",
@@ -1533,7 +1533,7 @@ ICA.addUnit({
    learn:[
     {h:"During the session", body:[
       {list:[
-        "**Start kindly.** “We are testing the design, not you. If something is hard, that is the design’s fault, and it helps us.”",
+        "**Start in a friendly way.** “We are testing the design, not you. If something is hard, that is the design’s fault, and it helps us.”",
         "**Ask people to think aloud.** In a **[[think-aloud-test|think-aloud test]]**, people say what they are looking at, expecting and trying, while they work.",
         "**Don’t help, and don’t explain.** When someone is stuck, wait. Then ask a neutral question: “What are you looking for?” or “What do you expect to happen?” Avoid [[leading-question|leading questions]] such as “Did you see the green button?”",
         "**Write what you see, not what you think.** “Tapped the photo twice, then scrolled down” is more useful than “confused”.",
@@ -1706,7 +1706,7 @@ ICA.addUnit({
     ]},
     {h:"Honest alternatives", body:[
       {table:[["Deceptive","Honest"],["Confirmshaming: “No, I prefer paying more”","Neutral: “No thanks”"],["A box checked for the person","Unchecked, with the benefit explained"],["Extra items added without asking","Offer them; add only if chosen"],["Cancel by phone only","Cancel where you signed up, in about as many steps"],["A countdown that restarts","A real deadline, or none"],["“Accept” bright, “Reject” hidden","Equal buttons for equal choices"],["Double negatives","One plain question: “Email me news?”"]]},
-      "Honest design is not boring design. It still uses hierarchy to make the next step easy. It only refuses to use hierarchy against the person."
+      "Honest design still uses hierarchy to make the next step easy. It only refuses to use hierarchy against the person."
     ]},
     {h:"An honest choice in the lab", body:[
       {h:"Your turn 2"},
@@ -1810,7 +1810,7 @@ ICA.addUnit({
      {t:"Unsubscribe test", how:["Pick two marketing emails you get. Try to unsubscribe from each.","Count the steps. Which patterns, if any, did you meet?"]},
      {t:"Fix one of your own", how:["Look at something you made that asks people to choose: a form, a sign-up, a poll.","Is any choice made for them, or hidden? Make the choices fair."]},
      {t:"Reflect", how:["Which pattern annoys you most as a user?","What would you say if asked to build it?"]}
-   ], proof:"Two named examples with honest versions, a saved screen with an honest choice, and an honest three-step canceling flow."},
+   ], proof:"Two named examples with honest versions, a saved screen with an honest choice, and a three-step canceling flow."},
    sources:[
      {t:"Mozilla: What are deceptive design patterns?", url:"https://blog.mozilla.org/en/internet-culture/deceptive-design-patterns/"},
      {t:"US Federal Trade Commission: Bringing Dark Patterns to Light (staff report, 2022)", url:"https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf"}

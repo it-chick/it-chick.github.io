@@ -9,7 +9,7 @@ ICA.addUnit({
     "Answer an unexpected question with a simple framework instead of starting at random",
     "Give a short toast, thank-you or tribute that fits the occasion and the customs of the people there",
     "Describe what the stress response does in your body, and use methods with evidence to manage speaking nerves",
-    "Rehearse in a way that builds memory and confidence, and recover calmly when your mind goes blank"
+    "Rehearse in a way that builds memory and confidence, and recover when your mind goes blank"
   ],
   read:[
     {book:"commprac", where:"Chapter 11 “Storytelling”, Sections 11.2 to 11.6", note:"Why stories work, their downsides, the parts of a good story, a model story and five common mistakes."},
@@ -21,7 +21,7 @@ ICA.addUnit({
   /* ===================== LESSON 1 · Why stories work ===================== */
   {id:"a1u12-l1", title:"Why stories work", minutes:65,
    hook:{q:"Many talks and blog posts say that “stories are 22 times more memorable than facts.” Where does the number 22 come from?", options:["A 2010 brain-scan study at Princeton","A memory test with 1,000 students at several universities","Nobody has found a study that gives this number","A survey of business leaders by a consulting firm"], answer:2,
-     reveal:"**Nobody has found a study that gives it.** The number is often credited to the psychologist Jerome Bruner, but people who searched his work could not find it. Stories do help listeners, and this lesson shows what the research really says. It also shows how to use that help honestly."},
+     reveal:"**Nobody has found a study that gives it.** The number is often credited to the psychologist Jerome Bruner, but people who searched his work could not find it. Stories do help listeners, and this lesson shows what the research really says. It also shows how to use that help without misleading anyone."},
    goals:[
      "Record a short impromptu story to compare with at the end of the unit",
      "Tell a story apart from a list of facts or a general example",
@@ -32,7 +32,7 @@ ICA.addUnit({
     {h:"Your starting recording", body:[
       {lead:"This unit is about three things that often come together: stories, speaking without preparation, and nerves."},
       "Before you learn anything new, record how you answer an unexpected question today. You will do the same task in lesson 11 and compare the two takes. Read the card, think for up to 30 seconds, then record once.",
-      {lab:"speak", task:"a1u12-l1-s0", t:"Starting recording: a plan that changed", prompt:"Answer the question on the card in about 60 seconds. Think for up to 30 seconds first. Tell what happened, include one specific detail, and end clearly with what you took from it. Do it once, without practicing.", seconds:60, textLabel:"Your card", text:"**The question:** “Tell us about a time a plan didn’t go the way you expected. What happened, and what did you take from it?”\n\nAny plan works: a trip, a recipe, a work task, a party, a move, a game.\n\nYou can change names and places, and you don’t need to share anything private.\n\n**Your task:** think for up to 30 seconds, then speak for about 60 seconds.", rubric:["I started speaking after no more than 30 seconds of thinking","I told what happened in order, with a time or a place","I included at least one specific detail","I ended with what I took from it","I stopped on purpose, not by trailing off","The answer took about 60 seconds (45 to 75)"]},
+      {lab:"speak", task:"a1u12-l1-s0", t:"Starting recording: a plan that changed", prompt:"Answer the question on the card in about 60 seconds. Think for up to 30 seconds first. Tell what happened, include one specific detail, and end clearly with what you took from it. Do it once, without practicing.", seconds:60, textLabel:"Your card", text:"**The question:** “Tell us about a time a plan didn’t go the way you expected. What happened, and what did you take from it?”\n\nAny plan works: a trip, a recipe, a work task, a party, a move, a game.\n\nYou can change names and places, and you don’t need to share anything private.\n\n**Your task:** think for up to 30 seconds, then speak for about 60 seconds.", rubric:["I started speaking after no more than 30 seconds of thinking","I told what happened in order, with a time or a place","I included at least one specific detail","I ended with what I took from it","I ended with a clear stop and didn’t trail off","The answer took about 60 seconds (45 to 75)"]},
       "Play your take once. Check off only the points you can really hear. Notice, too, how nervous you felt, from 0 to 10. Keep the take: you will need it in lesson 11."
     ]},
     {h:"What counts as a story", body:[
@@ -54,12 +54,12 @@ ICA.addUnit({
     ]},
     {h:"A popular number with no source", body:[
       "You may hear that stories are “22 times more memorable than facts.” Writers who tried to trace the number back to Jerome Bruner, the psychologist it is usually credited to, could not find it in his work. No study is known to give this exact figure.",
-      "What can you safely say? Stories can hold attention, help listeners picture an idea and help them understand it. That is enough. You don’t need an invented number.",
+      "What can you safely say? Stories can hold attention, help listeners picture an idea and help them understand it. You don’t need an invented number.",
       {tip:"When a talk quotes an exact number about communication, ask: who measured it, and how? You met this habit as [[critical-listening|critical listening]] in Unit 2."}
     ]},
     {h:"Stories can mislead", body:[
       "A story shows that something happened once. It doesn’t show how often it happens. Jeremy Rose’s textbook *Communication in Practice* lists this as one of the downsides of stories: a vivid case can push out the numbers that matter.",
-      "Use a story honestly:",
+      "Use a story fairly:",
       {list:["**Make it true, or say that it isn’t.** “Imagine a nurse at the end of a night shift…” is fine. A made-up story presented as real is not.","**Make it typical, or say that it isn’t.** “This was unusual, but it shows the risk.”","**Pair it with the bigger picture when it matters.** One customer’s story, then: “And she is one of about forty who wrote to us.”"]},
       "Unit 10, lesson 6 (“Stories, examples and numbers”) covers how to combine a story with numbers in a persuasive talk."
     ]},
@@ -172,7 +172,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · Story shape ===================== */
   {id:"a1u12-l2", title:"The shape of a spoken story", minutes:60,
    hook:{q:"In the 1960s, the linguists William Labov and Joshua Waletzky recorded ordinary people, of different ages and backgrounds, telling stories about their own lives. What did they find?", options:["Only practiced storytellers, such as teachers and actors, gave their stories a clear shape","Most of the stories had no ending","The stories shared the same basic parts, even though nobody had been taught them","People told the same events in a different order each time they retold the story"], answer:2,
-     reveal:"**The stories shared the same basic parts.** Labov and Waletzky (1967), and Labov’s later work, described them: a short summary, the setting, the events, why it mattered, what finally happened, and a return to the present. This lesson teaches those six parts, so you can use on purpose what good storytellers do by habit."},
+     reveal:"**The stories shared the same basic parts.** Labov and Waletzky (1967), and Labov’s later work, described them: a short summary, the setting, the events, why it mattered, what finally happened, and a return to the present. This lesson teaches those six parts, so you can plan what good storytellers do by habit."},
    goals:[
      "Name the six parts of a spoken story and the question each one answers",
      "Find the turning point of a story and build toward it",
@@ -510,10 +510,10 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.**",
-      {ol:["U: it puts down the speaker’s accent and country. Accents are part of how people speak; they are nothing to apologize for. Better: “If I speak too fast, wave at me.”","K: a shared situation, and harmless.","U: it could embarrass a real person. Leave it out, or check with Daniel first and make it about the projector, not him.","U: a stereotype about age. Leave it out.","K: light self-deprecation.","K: a list of three with a gentle twist."]}
+      {ol:["U: it puts down the speaker’s accent and country. Accents are part of how people speak; they are nothing to apologize for. Better: “If I speak too fast, wave at me.”","K: a shared situation, and harmless.","U: it could embarrass a real person. Leave it out, or check with Daniel first and make it about the projector, not him.","U: a stereotype about age. Leave it out.","K: light self-deprecation.","K: a list of three with a twist."]}
     ]},
     {h:"Delivering a light line", body:[
-      {list:["**Don’t announce it.** “Here’s a funny one…” raises expectations. Just say it.","**Put the surprise at the end.** “…and find out who keeps taking the last coffee.” The twist is the last few words.","**Pause after it.** Give people a second to smile or laugh.","**If nobody laughs, move on.** *Exploring Public Speaking* advises not to repeat or explain the joke. Go straight to your next sentence.","**One or two lines is enough.** Humor in a talk is a side dish, not the main course."]},
+      {list:["**Don’t announce it.** “Here’s a funny one…” raises expectations. Just say it.","**Put the surprise at the end.** “…and find out who keeps taking the last coffee.” The twist is the last few words.","**Pause after it.** Give people a second to smile or laugh.","**If nobody laughs, move on.** *Exploring Public Speaking* advises not to repeat or explain the joke. Go straight to your next sentence.","**Use one or two lines.** Humor in a talk is a side dish."]},
       {tip:"A smile is a good result. Many audiences, especially in formal settings or in a second language, smile rather than laugh out loud."}
     ]},
     {h:"Your turn 2: a light line for the situation", body:[
@@ -525,7 +525,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**Model lines for Your turn 2.** Check that yours is about a shared situation and leads to the topic.",
       {ol:["“Last year, I saw more of sports day through my phone screen than with my own eyes. This year, let’s try the eyes.”","“Good news: the new floor has windows. Bad news: we have to carry our plants up three flights of stairs.”","“For three weeks, the corner of Pine Street has been the darkest place in town. Even the cats carry flashlights.”"]},
-      "Line 3 uses a gentle exaggeration. Nobody believes the cats part, so it stays harmless."
+      "Line 3 uses exaggeration. Nobody believes the cats part, so it stays harmless."
     ]},
     {h:"Your turn 3: open with a light line", body:[
       {h:"Your turn 3"},
@@ -535,7 +535,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“Raise your hand if you’ve ever had to jump on a recycling bin to close the lid. [pause] Me too. Good news: from next month, that should stop. Paper will be collected on Tuesdays, and plastic on Fridays, instead of everything on Monday. So the recycling bins fill up more slowly. Let me show you the new calendar.”", label:"Model answer (about 30 seconds)"},
-      "Your line will be different. Check the rubric. If nobody smiles when you use a line like this in real life, that is fine: go on to the point, as the model does."
+      "Your line will be different. Check the rubric. If nobody smiles when you use a line like this in real life, just go on to the point, as the model does."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["A joke about a group or an accent","Humor about a shared situation"],["Announcing “Here’s a funny one”","Just say the line, with the twist at the end"],["Explaining a joke that nobody laughed at","Move on to the next sentence"],["A string of jokes with no point","One or two light lines that lead to the point"],["Wordplay in a mixed-language group","Observation of something everyone saw"]]}
@@ -622,7 +622,7 @@ ICA.addUnit({
     ]},
     {h:"The first three seconds", body:[
       "Before you start, you can:",
-      {list:["**Pause and breathe.** One or two seconds of silence look like thinking.","**Repeat or rephrase the question.** “What do I think of the new schedule?” This checks that you understood and gives you time.","**Use a short [[holding-phrase|holding phrase]].** It gives you a few seconds to think, in an honest way."]},
+      {list:["**Pause and breathe.** One or two seconds of silence look like thinking.","**Repeat or rephrase the question.** “What do I think of the new schedule?” This checks that you understood and gives you time.","**Use a short [[holding-phrase|holding phrase]].** It gives you a few seconds to think."]},
       {table:[["Holding phrase","Use it when…"],["“Good question. Let me think for a second.”","You need a moment"],["“There are two sides to that.”","You will compare"],["“I can tell you what happened, and what I’d do next.”","You will report"],["“Short answer: yes. Here’s why.”","You know your view"]]},
       {warn:"One holding phrase is enough. Three in a row (“That’s a great question, really interesting, thanks for asking…”) sounds like stalling."}
     ]},
@@ -644,7 +644,7 @@ ICA.addUnit({
     {h:"Choosing a framework", body:[
       "Listen for the kind of question:",
       {table:[["The question asks for…","Try"],["Your opinion or a decision","PREP"],["Change over time, or about you","Past, present, future"],["An update, a problem or news","What, so what, now what"]]},
-      "Many questions fit more than one. That is fine. Choose quickly and commit. A clear shape matters more than the perfect choice.",
+      "Many questions fit more than one. Choose one quickly and commit. A clear shape matters more than the perfect choice.",
       {tip:"If you can’t decide in two seconds, use PREP. It works for almost anything."}
     ]},
     {h:"Example: one question, three answers", body:[
@@ -688,7 +688,7 @@ ICA.addUnit({
     {h:"Check Your turn 3: questions 3 and 4", body:[
       {ex:"“The town has closed the main park for repairs for two months. That matters, because it’s where the kids play after school and where the Saturday market is. Without it, families have nowhere close to go, and the market sellers lose two months of business. So I’d ask the town for two things: open the small field on River Road for the kids, and move the market to the school parking lot until the park opens again. The repairs are needed, but these two steps would make the wait much easier.”", label:"Model answer to question 3 (what, so what, now what, about 45 seconds)"},
       {ex:"“What makes a good neighbor? For me, it’s someone who notices, but doesn’t get in your way. The reason is simple: you don’t need a best friend next door, but you do need someone who sees when something is wrong. When I had the flu last winter, my neighbor Mrs. Okafor saw that my curtains were closed all day. She knocked, asked if I was OK, and left soup on the step. She didn’t stay or ask questions. So that’s my answer: a good neighbor notices, helps a little, and then gives you your space.”", label:"Model answer to question 4 (PREP, about 45 seconds)"},
-      "Each model takes about 45 seconds at a calm pace. If yours was much shorter, add a reason or an example next time."
+      "Each model takes about 45 seconds at a normal pace. If yours was much shorter, add a reason or an example next time."
     ]},
     {h:"More practice: random topics", body:[
       "The Speaking Lab has an “Impromptu topic” card. It gives you a random everyday topic. You plan for 30 seconds, then speak for one or two minutes. Use it a few times a week with the three frameworks.",
@@ -971,7 +971,7 @@ ICA.addUnit({
     {h:"Your turn 3: explain it to a friend", body:[
       {h:"Your turn 3"},
       "Explaining an idea out loud helps you remember it. Read the card and answer the friend.",
-      {lab:"speak", task:"a1u12-l7-s1", t:"Your turn 3: what your body is doing", prompt:"Answer your friend on the card in about 45 seconds. Explain that the feelings are the stress response, link two of the feelings to what the body is doing, and suggest one practical plan for each. Speak kindly and calmly, as you would to a friend.", seconds:45, textLabel:"Your card", text:"**Your friend says:** “I have to speak at the team meeting tomorrow. Every time I think about it, my heart races and my mouth goes dry. Something must be wrong with me.”\n\n**Your answer (about 45 seconds):** say what the feelings are, link two of them to what the body is doing, and suggest one practical plan for each.", rubric:["I said that the feelings are the body’s normal stress response","I linked the racing heart to adrenaline or getting ready for action","I linked the dry mouth to the body making less saliva","I suggested one practical plan for each feeling (for example, slow breaths for the heart, water for the dry mouth)","I spoke kindly and calmly","The answer took about 45 seconds (35 to 55)"], model:"Nothing is wrong with you. That’s your body’s alarm system getting you ready for something that matters."},
+      {lab:"speak", task:"a1u12-l7-s1", t:"Your turn 3: what your body is doing", prompt:"Answer your friend on the card in about 45 seconds. Explain that the feelings are the stress response, link two of the feelings to what the body is doing, and suggest one practical plan for each. Speak as you would to a friend.", seconds:45, textLabel:"Your card", text:"**Your friend says:** “I have to speak at the team meeting tomorrow. Every time I think about it, my heart races and my mouth goes dry. Something must be wrong with me.”\n\n**Your answer (about 45 seconds):** say what the feelings are, link two of them to what the body is doing, and suggest one practical plan for each.", rubric:["I said that the feelings are the body’s normal stress response","I linked the racing heart to adrenaline or getting ready for action","I linked the dry mouth to the body making less saliva","I suggested one practical plan for each feeling (for example, slow breaths for the heart, water for the dry mouth)","I spoke in a friendly way","The answer took about 45 seconds (35 to 55)"], model:"Nothing is wrong with you. That’s your body’s alarm system getting you ready for something that matters."},
       "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1270,7 +1270,7 @@ ICA.addUnit({
       {tip:"Watching yourself again and again, looking for every flaw, can make nerves worse. One review with a checklist, then a better take, is enough."}
     ]},
     {h:"Practice for problems", body:[
-      "Rose says being prepared also means being prepared for things to go wrong. In one practice run, plan a problem on purpose:",
+      "Rose says being prepared also means being prepared for things to go wrong. In one practice run, plan a problem:",
       {list:["Stop in the middle for three seconds, then continue (lesson 10 shows how).","Ask your listener to interrupt you with a question.","Turn off your slides and give the talk without them."]},
       "If you have practiced a problem, it feels much smaller when it happens for real."
     ]},
@@ -1391,8 +1391,8 @@ ICA.addUnit({
     ]},
     {h:"What the audience sees", body:[
       "To you, three seconds of silence feel like a minute. To the audience, a pause of a few seconds usually looks like thinking. They don’t know what you planned to say next, so they don’t know that anything is missing.",
-      "Lesson 8 showed the [[illusion-of-transparency|illusion of transparency]]: people overestimate how much others can see of their feelings. A blank is the same. The audience sees a calm pause unless you tell them it is a disaster.",
-      {key:"Your first job in a blank is not to find the words. It is to stay calm and quiet for a moment."}
+      "Lesson 8 showed the [[illusion-of-transparency|illusion of transparency]]: people overestimate how much others can see of their feelings. A blank is the same. The audience sees a pause unless you tell them it is a disaster.",
+      {key:"When your mind goes blank, first stay calm and quiet for a moment."}
     ]},
     {h:"The recovery moves (1)", body:[
       "Try these in order. Most blanks end after the first or second move.",
@@ -1400,7 +1400,7 @@ ICA.addUnit({
     ]},
     {h:"The recovery moves (2)", body:[
       "If the first moves don’t work:",
-      {ol:["**Check your notes calmly.** This is what keyword notes are for. Unit 8 called them your [[speaking-outline|speaking notes]]. Look down, find your place, look up, continue.","**Skip ahead.** Go on to the next point you remember. If the missing part comes back, add it later: “One more thing about the cost…”","**Ask the audience.** “Has anyone here tried this?” A question gives you a few seconds and makes the talk more lively.","**Say it simply.** “I’ve lost my thread. Give me a second.” Most audiences are kind about this, especially if you say it once, calmly."]},
+      {ol:["**Check your notes.** This is what keyword notes are for. Unit 8 called them your [[speaking-outline|speaking notes]]. Look down, find your place, look up, continue.","**Skip ahead.** Go on to the next point you remember. If the missing part comes back, add it later: “One more thing about the cost…”","**Ask the audience.** “Has anyone here tried this?” A question gives you a few seconds and makes the talk more lively.","**Say it simply.** “I’ve lost my thread. Give me a second.” Most audiences are kind about this, especially if you say it once, calmly."]},
       {warn:"Avoid long apologies: “Oh no, I’m so sorry, I’m terrible at this, I knew this would happen…” They turn a short pause into a big event."}
     ]},
     {h:"Phrases to keep ready", body:[
@@ -1410,13 +1410,13 @@ ICA.addUnit({
     {h:"A word that won’t come", body:[
       "Sometimes you know the idea, but one word is missing. The word feels very close. Psychologists call this a [[tip-of-the-tongue|tip-of-the-tongue]] moment. It happens to everyone, in every language, and more when you are tired or stressed.",
       "Don’t stop and search. Go around the word:",
-      {list:["**Describe it:** “the… the machine that checks your bags at the airport.”","**Use a simpler word:** “a big meeting” instead of “a symposium.”","**Give an example:** “things like apples and pears.”","**Ask:** “What’s the word? The one for…” Listeners often help, and that is fine."]},
-      "Speakers in a second language do this all the time. It is a skill, not a failure. The goal is to be understood, not to find the perfect word."
+      {list:["**Describe it:** “the… the machine that checks your bags at the airport.”","**Use a simpler word:** “a big meeting” instead of “a symposium.”","**Give an example:** “things like apples and pears.”","**Ask:** “What’s the word? The one for…” Listeners often help."]},
+      "Speakers in a second language do this all the time. It is a skill. The goal is to be understood, not to find the perfect word."
     ]},
     {h:"Example: Ji-woo’s update", body:[
       "Ji-woo gives a two-minute update at a parents’ meeting at her son’s school. Halfway through, her mind goes blank.",
       {ex:"“…so the bake sale raised $620, which is great. And the next thing is… [pause, breathes] So, the bake sale raised $620. [pause] Let me sum up where we are: we have the money, and we have the date. [looks at her card] Right, the third thing: we need volunteers. We need six people for the afternoon of the trip. Does anyone have a free Friday afternoon?”", label:"Ji-woo’s update, with a blank"},
-      "She uses four moves: a pause and a breath, a repeat, a backtrack summary and a calm look at her notes. She ends with a question to the audience. She doesn’t apologize once. Most people in the room probably didn’t notice."
+      "She uses four moves: a pause and a breath, a repeat, a backtrack summary and a look at her notes. She ends with a question to the audience. She doesn’t apologize once. Most people in the room probably didn’t notice."
     ]},
     {h:"Your turn 1: spot the moves", body:[
       {h:"Your turn 1"},
@@ -1434,7 +1434,7 @@ ICA.addUnit({
       "Learning a talk word by word can make blanks worse. If one word goes, the whole chain can break. A route with keywords is easier to find your way back to."
     ]},
     {h:"When something else goes wrong", body:[
-      "Blanks aren’t the only problem. The same calm habits work for others:",
+      "Blanks aren’t the only problem. The same habits work for others:",
       {table:[["Problem","What to do"],["The slides stop working","“Let’s carry on without them.” Speak from your notes."],["Someone interrupts","“Good question. Can I answer it at the end?” Or answer briefly and say where you were."],["A phone rings, or a door bangs","Pause, smile, wait for it to stop, then repeat your last sentence."],["You say something wrong","“Sorry, I mean Tuesday, not Thursday.” Correct it and go on."],["You cough and can’t stop","“Excuse me.” Take a sip of water, then continue."]]}
     ]},
     {h:"Your turn 2: your own phrases", body:[
@@ -1449,8 +1449,8 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: a planned blank", body:[
       {h:"Your turn 3"},
-      "In this task you practice a blank on purpose, so that a real one feels familiar.",
-      {lab:"speak", task:"a1u12-l10-s1", t:"Your turn 3: recover from a planned pause", prompt:"Give the talk on the card in about 60 seconds. After the second point, stop for about three seconds on purpose. Then recover with a backtrack summary, find your place, and continue to the end without apologizing.", seconds:60, textLabel:"Your card", text:"**The talk:** three tips for a first visit to a new city.\n\n**Your notes:**\n\n1. map offline before you go\n\n2. learn three local phrases\n\n**→ Stop here for about three seconds. Then recover.**\n\n3. one slow day with no plans\n\n**Close:** “Plan less, notice more.”\n\n**Your talk (about 60 seconds):** after point 2, pause on purpose, then use a backtrack summary (“So far…”) and carry on.", rubric:["I paused on purpose after the second point, for about three seconds","I recovered with a backtrack summary of what I had said so far","I didn’t apologize for the pause","I covered all three points","I ended with the closing line","The talk took about 60 seconds (45 to 75)"], model:"Let me sum up where we are. So far: save your map offline, and learn three local phrases."},
+      "In this task you practice a blank, so that a real one feels familiar.",
+      {lab:"speak", task:"a1u12-l10-s1", t:"Your turn 3: recover from a planned pause", prompt:"Give the talk on the card in about 60 seconds. After the second point, stop for about three seconds. Then recover with a backtrack summary, find your place, and continue to the end without apologizing.", seconds:60, textLabel:"Your card", text:"**The talk:** three tips for a first visit to a new city.\n\n**Your notes:**\n\n1. map offline before you go\n\n2. learn three local phrases\n\n**→ Stop here for about three seconds. Then recover.**\n\n3. one slow day with no plans\n\n**Close:** “Plan less, notice more.”\n\n**Your talk (about 60 seconds):** after point 2, pause on purpose, then use a backtrack summary (“So far…”) and carry on.", rubric:["I paused for about three seconds after the second point","I recovered with a backtrack summary of what I had said so far","I didn’t apologize for the pause","I covered all three points","I ended with the closing line","The talk took about 60 seconds (45 to 75)"], model:"Let me sum up where we are. So far: save your map offline, and learn three local phrases."},
       "Play it back. Listen to your pause. Did it sound as long as it felt? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1510,11 +1510,11 @@ ICA.addUnit({
     tasks:[
      {t:"Practice recovery on purpose", how:[
        "Choose two recovery phrases from this lesson that sound natural to you.",
-       "In a practice run of any talk, stop on purpose for three seconds and use one of them.",
+       "In a practice run of any talk, stop for three seconds and use one of them.",
        "In real conversations, when you can’t find a word, describe it instead of stopping.",
        "Note what happened. Keep your notes private."],
       write:"My two phrases… When I used one… A word I described instead of stopping… How it went…"}],
-    proof:"A recorded talk with a planned pause and a calm recovery, and one real moment when you recovered from a lost word or thread."},
+    proof:"A recorded talk with a planned pause and a recovery, and one real moment when you recovered from a lost word or thread."},
    read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.3 “Anxiety-Reducing Techniques”", note:"The train and the car: preparing to adjust when something goes wrong."},{book:"susso", where:"Chapter 3 “Speaking Confidently”, Section 3.4 “Coping with the Unexpected”", note:"Optional. What to do when you forget your place, the technology fails or something distracts the room."}]
   },
   /* ===================== LESSON 11 · Practice: five impromptu topics ===================== */
@@ -1535,7 +1535,7 @@ ICA.addUnit({
     {h:"How the practice works", body:[
       "You will answer five topics, each of a different kind. For each one:",
       {ol:["Read only that topic. Don’t look ahead to the next one.","Rate your nerves from 0 to 10, in your head or in your notes.","Take up to 20 seconds to choose a story or a framework and two or three keywords.","Take one slow breath and say to yourself, “I’m excited.”","Record your answer."]},
-      "Toastmasters asks Table Topics speakers to talk for one to two minutes. Your answers here are shorter: 45 to 60 seconds. Short is fine. A clear minute is better than a messy three.",
+      "Toastmasters asks Table Topics speakers to talk for one to two minutes. Your answers here are shorter: 45 to 60 seconds. A clear minute is better than a messy three.",
       {tip:"Feeling nervous is part of the practice. The goal is to speak with the nerves, not to wait until they are gone."}
     ]},
     {h:"Your turn 1: plan all five, fast", body:[
@@ -1580,7 +1580,7 @@ ICA.addUnit({
     {h:"Your turn 3: the same task, again", body:[
       {h:"Your turn 3"},
       "Now repeat the starting task from lesson 1. The card and the task are the same: a plan that didn’t go as expected, in about 60 seconds, with up to 30 seconds to think. This time, use what you’ve learned: a framework or a story shape, a detail, a clear ending, and your plan for nerves.",
-      {lab:"speak", task:"a1u12-l1-s0-after", t:"Final recording: a plan that changed", prompt:"Answer the question on the card in about 60 seconds. Think for up to 30 seconds first. Tell what happened, include one specific detail, and end clearly with what you took from it. This is the same task as your starting recording in lesson 1.", seconds:60, textLabel:"Your card", text:"**The question:** “Tell us about a time a plan didn’t go the way you expected. What happened, and what did you take from it?”\n\nAny plan works: a trip, a recipe, a work task, a party, a move, a game.\n\nYou can change names and places, and you don’t need to share anything private.\n\n**Your task:** think for up to 30 seconds, then speak for about 60 seconds.", rubric:["I started speaking after no more than 30 seconds of thinking","I told what happened in order, with a time or a place","I included at least one specific detail","I ended with what I took from it","I stopped on purpose, not by trailing off","The answer took about 60 seconds (45 to 75)"]},
+      {lab:"speak", task:"a1u12-l1-s0-after", t:"Final recording: a plan that changed", prompt:"Answer the question on the card in about 60 seconds. Think for up to 30 seconds first. Tell what happened, include one specific detail, and end clearly with what you took from it. This is the same task as your starting recording in lesson 1.", seconds:60, textLabel:"Your card", text:"**The question:** “Tell us about a time a plan didn’t go the way you expected. What happened, and what did you take from it?”\n\nAny plan works: a trip, a recipe, a work task, a party, a move, a game.\n\nYou can change names and places, and you don’t need to share anything private.\n\n**Your task:** think for up to 30 seconds, then speak for about 60 seconds.", rubric:["I started speaking after no more than 30 seconds of thinking","I told what happened in order, with a time or a place","I included at least one specific detail","I ended with what I took from it","I ended with a clear stop and didn’t trail off","The answer took about 60 seconds (45 to 75)"]},
       "Play both takes, the start and this one, one after the other. A model and a model comparison are at the start of the next part."
     ]},
     {h:"Compare the two takes", body:[
@@ -1885,10 +1885,10 @@ ICA.addUnit({
    {id:"benign-violation", term:"Benign violation", def:"An idea from McGraw and Warren (2010): something is funny when it breaks a rule or expectation and also feels harmless, at the same time.", codex:"humor-in-speaking"},
    {id:"affiliative-humor", term:"Affiliative humor", def:"Humor that brings people together and eases tension, such as a light comment about a situation everyone shares.", codex:"humor-in-speaking"},
    {id:"aggressive-humor", term:"Aggressive humor", def:"Humor at other people’s expense: put-downs, sarcasm and mocking teasing.", codex:"humor-in-speaking"},
-   {id:"self-deprecating-humor", term:"Self-deprecating humor", def:"Gently making fun of yourself. A light line can help; heavy, repeated self-put-downs usually don’t.", codex:"humor-in-speaking"},
+   {id:"self-deprecating-humor", term:"Self-deprecating humor", def:"Making fun of yourself. A light line can help; heavy, repeated self-put-downs usually don’t.", codex:"humor-in-speaking"},
    {id:"callback-humor", term:"Callback (humor)", def:"A short return to something funny that happened or was said earlier in the same talk or event.", codex:"humor-in-speaking"},
    {id:"impromptu-speaking", term:"Impromptu speaking", def:"Speaking with little or no time to prepare, such as answering an unexpected question in a meeting.", codex:"impromptu-frameworks"},
-   {id:"holding-phrase", term:"Holding phrase", def:"A short, honest phrase that gives you a few seconds to think: “Good question. Let me think for a second.”", codex:"impromptu-frameworks"},
+   {id:"holding-phrase", term:"Holding phrase", def:"A short phrase that gives you a few seconds to think: “Good question. Let me think for a second.”", codex:"impromptu-frameworks"},
    {id:"past-present-future", term:"Past, present, future", def:"An impromptu framework that answers in time order: how things were, how they are now, and what comes next.", codex:"impromptu-frameworks"},
    {id:"what-so-what-now-what", term:"What, so what, now what", def:"An impromptu framework for updates and news: the facts, why they matter, and what to do next.", codex:"impromptu-frameworks"},
    {id:"toast-speech", term:"Toast", def:"A short speech that congratulates, thanks or remembers someone and invites everyone to share the wish, often by raising a glass.", codex:"toasts-and-tributes"},

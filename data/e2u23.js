@@ -12,7 +12,7 @@ ICA.addUnit({
   ],
   read:[
     {book:"eir", where:"Chapter 5 “International Law” (Knut Traisbach), Chapter 6 “International Organisations” (Shazelina Z. Abidin), Chapter 8 “Global Political Economy” (Günter Walzenbach), Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby) and Chapter 11 “Protecting People” (Alex J. Bellamy)", note:"Short chapters that assume some background. Read each one after the matching lesson: the lessons build the basics first. The reading is extra."},
-    {book:"ospol", where:"Chapter 15 “International Law and International Organizations” and Chapter 16 “International Political Economy”", note:"A gentler textbook treatment with many examples. Section numbers are given in each lesson."}
+    {book:"ospol", where:"Chapter 15 “International Law and International Organizations” and Chapter 16 “International Political Economy”", note:"A simpler textbook treatment with many examples. Section numbers are given in each lesson."}
   ],
   lessons:[
   /* ===================== LESSON 1 · The UN: a club with a rulebook ===================== */
@@ -70,7 +70,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"The Court and the Trusteeship Council", body:[
-      "The ICJ’s **judgments** bind the states in the case. Its **advisory opinions** answer legal questions from UN bodies. They are not binding as such, but they carry great legal weight. Lesson 6 looks at the Court more closely.",
+      "The ICJ’s **judgments** bind the states in the case. Its **advisory opinions** answer legal questions from UN bodies. Though not binding as such, they carry great legal weight. Lesson 6 looks at the Court more closely.",
       "The Trusteeship Council oversaw “trust territories” such as Tanganyika, Togoland and Western Samoa as they moved toward self-rule. When Palau, the last one, became independent in 1994, the council suspended its work. Its story is part of {{decolonization}}."
     ]},
     {h:"The General Assembly: one state, one vote", body:[
@@ -102,7 +102,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Common misconceptions", body:[
-      "**Answers to Your turn 3.** (1) WHO, a specialized agency: advice. (2) The Security Council: binding (Lesson 2 explains Chapter VII). (3) The General Assembly: a recommendation. (4) The Secretary-General, using Article 99: a warning, not a decision.",
+      "**Answers to Your turn 3.** (1) WHO, a specialized agency: advice. (2) The Security Council: binding (Lesson 2 explains Chapter VII). (3) The General Assembly: a recommendation. (4) The Secretary-General, using Article 99: a warning.",
       {list:[
         "“**The UN ordered…**” Usually only the Security Council can order. The Assembly and the agencies recommend, advise or help.",
         "“**The Secretary-General runs the world.**” The Secretary-General runs the UN’s staff and has moral authority. But the Secretary-General can’t give orders to states.",
@@ -154,7 +154,7 @@ ICA.addUnit({
    ], proof:"Three UN agencies linked to your daily life. One news story where you named the part of the UN that acted and said whether its decision binds."},
    read:[
      {book:"eir", where:"Chapter 6 “International Organisations” (Shazelina Z. Abidin)", note:"Read it after Lesson 2: it adds why states create international organizations and how much independence they have."},
-     {book:"ospol", where:"Section 15.1 “The Problem of Global Governance” and Section 15.3 “The United Nations and Global Intergovernmental Organizations (IGOs)”", note:"A gentle overview of the UN’s structure with more examples."}
+     {book:"ospol", where:"Section 15.1 “The Problem of Global Governance” and Section 15.3 “The United Nations and Global Intergovernmental Organizations (IGOs)”", note:"A beginner’s overview of the UN’s structure with more examples."}
    ]
   },
   /* ===================== LESSON 2 · The Security Council, the veto and reform ===================== */
@@ -630,7 +630,7 @@ ICA.addUnit({
         "a general and consistent **state practice**: many states act the same way, over time;",
         "**[[opinio-juris|opinio juris]]** (Latin for “opinion of law”): states act that way because they believe the law requires it. They don’t do it just to be polite or because it is easy."
       ]},
-      "Custom binds all states, not only those that helped form it (with narrow exceptions).",
+      "Custom binds all states, even those that did not help form it (with narrow exceptions).",
       {ex:"For centuries, states treated foreign ambassadors as immune from arrest, and they did so because they believed they had to. That was customary law long before the 1961 Vienna Convention on Diplomatic Relations wrote it down.\nBy contrast, ships dipping their flags to salute each other is a courtesy. States do it, but nobody thinks it is legally required, so it is not custom.", label:"Example: custom or courtesy?"},
       {h:"Your turn 2"},
       "In your notes, write **custom**, **courtesy** or **not clear** for each imaginary practice, with the reason. The answers are at the start of the next part.",
@@ -735,7 +735,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 6 · Making the rules stick: compliance and courts ===================== */
   {id:"e2u23-l8", title:"Making the rules stick: compliance and the courts", minutes:85,
-   hook:{q:"Louis Henkin, a leading 20th-century scholar of international law, wrote one sentence about how often states obey it. People still quote it. What did it say?", options:["Almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time","International law is not really law, because nobody can enforce it","States obey international law only when a great power is watching","International law is whatever the strongest state says it is"], answer:0, reveal:"**“Almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time.”** It comes from his book *How Nations Behave* (first published in 1968). It is an observation, not a measurement, and critics point out that the rules broken can be the most important ones. But it captures something easy to miss. Violations make headlines, while everyday compliance (on mail, flights, borders, embassies, the sea) goes unnoticed. This lesson asks why states mostly follow the rules, and what courts can do when they don’t."},
+   hook:{q:"Louis Henkin, a leading 20th-century scholar of international law, wrote one sentence about how often states obey it. People still quote it. What did it say?", options:["Almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time","International law is not really law, because nobody can enforce it","States obey international law only when a great power is watching","International law is whatever the strongest state says it is"], answer:0, reveal:"**“Almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time.”** It comes from his book *How Nations Behave* (first published in 1968). It is an observation that nobody has measured, and critics point out that the rules broken can be the most important ones. But it captures something easy to miss. Violations make headlines, while everyday compliance (on mail, flights, borders, embassies, the sea) goes unnoticed. This lesson asks why states mostly follow the rules, and what courts can do when they don’t."},
    goals:[
      "Give five reasons states usually comply without a world police",
      "Describe how rule-breaking is answered, and how each IR lens sees compliance",
@@ -1265,7 +1265,7 @@ ICA.addUnit({
      {t:"Read a trade story through both sides", how:["Find one news story about a tariff, a quota or a trade dispute.","List who says they gain and who says they lose.","Note which arguments from this lesson each side uses."], write:"The story… Who gains, and their argument… Who loses, and their argument…"}
    ], proof:"One country’s average tariffs and one protected product group. One trade story with the winners’ and losers’ arguments listed."},
    read:[
-     {book:"ospol", where:"Chapter 16, Sections 16.1 “The Origins of International Political Economy” and 16.2 “The Advent of the Liberal Economy”", note:"A gentle history of the ideas in this lesson."},
+     {book:"ospol", where:"Chapter 16, Sections 16.1 “The Origins of International Political Economy” and 16.2 “The Advent of the Liberal Economy”", note:"A simple history of the ideas in this lesson."},
      {book:"eir", where:"Chapter 8 “Global Political Economy” (Günter Walzenbach)", note:"Read it after Lesson 10."}
    ]
   },
@@ -1504,7 +1504,7 @@ ICA.addUnit({
      {t:"One story, three readings", how:["Find one news story about a tariff, a trade deal, an export ban or industrial policy.","Write one sentence each on how a mercantilist, a liberal and a structuralist would read it.","Note whose voices the story includes. Look for governments, businesses, workers, and people in the countries affected."], write:"The story… How a mercantilist reads it… How a liberal reads it… How a structuralist reads it… Whose voices are in it, and whose are missing…"}
    ], proof:"One economic news story read through all three views, with notes on whose voices it includes."},
    read:[
-     {book:"ospol", where:"Section 16.1 “The Origins of International Political Economy”", note:"A gentle introduction to the three views."},
+     {book:"ospol", where:"Section 16.1 “The Origins of International Political Economy”", note:"A beginner’s introduction to the three views."},
      {book:"eir", where:"Chapter 8 “Global Political Economy” (Günter Walzenbach)", note:"It places the views in recent debates."}
    ]
   },
@@ -1630,7 +1630,7 @@ ICA.addUnit({
    ], proof:"One SDG indicator with its source and year. One donor’s aid share compared with the 0.7% target."},
    read:[
      {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"Read it after this lesson: it adds the debates about measuring poverty."},
-     {book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"A gentle overview of poverty and development."}
+     {book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"A beginner’s overview of poverty and development."}
    ]
   }
   ],
@@ -2086,7 +2086,7 @@ ICA.addUnit({
    {id:"crimes-against-humanity", term:"crimes against humanity", def:"Serious acts such as murder, enslavement, torture or persecution committed as part of a widespread or systematic attack on a civilian population.", codex:"international-courts"},
    {id:"war-crimes", term:"war crimes", def:"Serious violations of the laws of armed conflict, such as deliberately attacking civilians or mistreating prisoners.", codex:"international-courts"},
    {id:"human-rights", term:"human rights", def:"Rights every person holds simply by being human, which states must respect, protect and fulfill.", codex:"human-rights-regime"},
-   {id:"universal-declaration-human-rights", term:"Universal Declaration of Human Rights (UDHR)", def:"The declaration of 30 articles adopted by the UN General Assembly in Paris on December 10, 1948. It is not a treaty, but it is the foundation of later human rights law.", codex:"human-rights-regime"},
+   {id:"universal-declaration-human-rights", term:"Universal Declaration of Human Rights (UDHR)", def:"The declaration of 30 articles adopted by the UN General Assembly in Paris on December 10, 1948. Though not a treaty, it is the foundation of later human rights law.", codex:"human-rights-regime"},
    {id:"treaty-body", term:"treaty body", def:"A committee of independent experts that monitors how states carry out a UN human rights treaty, reviewing reports and sometimes individual complaints.", codex:"human-rights-regime"},
    {id:"human-rights-council", term:"Human Rights Council", def:"The UN body of 47 elected states, created in 2006, that debates human rights and runs the Universal Periodic Review.", codex:"human-rights-regime"},
    {id:"universal-periodic-review", term:"Universal Periodic Review", def:"A process in which other states review every UN member’s human rights record every few years. They make recommendations, which the state accepts or notes.", codex:"human-rights-regime"},

@@ -1,12 +1,12 @@
 /* Writing Craft · Unit 4 · Paragraphs and flow */
 ICA.addUnit({
   id:"w1u4", track:"w1", n:4, title:"Paragraphs and flow", icon:"🧵",
-  blurb:"Good sentences can still make a bumpy text. This unit is about what happens between sentences. You give each paragraph one job and put the point first. You start sentences with what the reader already knows, choose transitions that tell the truth and keep key words steady. Then you make paragraphs the right length for a phone or a page. You start and finish with the same short paragraph, so you can see what changed.",
+  blurb:"Good sentences can still make a bumpy text. This unit is about what happens between sentences. You give each paragraph one job and put the point first. You start sentences with what the reader already knows, choose transitions that tell the truth and repeat key words. Then you make paragraphs the right length for a phone or a page. You start and finish with the same short paragraph, so you can see what changed.",
   goals:[
     "Give each paragraph one job, and state that job in a clear topic sentence",
     "Order information from old to new, so each sentence links to the one before",
     "Choose transitions by the relationship they show, and cut the ones that add nothing",
-    "Hold a text together with steady key words, clear pronouns and “this” plus a noun",
+    "Hold a text together with repeated key words, clear pronouns and “this” plus a noun",
     "Check that a text makes sense as a whole, not only sentence by sentence",
     "Choose paragraph lengths that suit a phone screen, a printed page, a message or a story"
   ],
@@ -34,7 +34,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"What a paragraph is for", body:[
-      {lead:"A new paragraph is a small promise to the reader: these sentences belong together."},
+      {lead:"A new paragraph is a promise to the reader: these sentences belong together."},
       "A new paragraph starts with white space. That space tells the reader: here comes a new step, a new point or a new part of the story. Inside the paragraph, each sentence should lead to the next. When that works, readers say the text **flows**. When it doesn’t, they say it is “choppy” or “hard to follow,” even if every sentence is correct.",
       "This unit is about the space between sentences. It has five lessons:",
       {ol:[
@@ -94,7 +94,7 @@ ICA.addUnit({
         "A paragraph can be one sentence long, for emphasis or for a single step. Lesson 5 looks at length."
       ]},
       "One useful check works for any text: read **only the first sentence of each paragraph**. Together, those sentences should tell a reader what the whole text says. The Writing Lab’s **Outline** tool shows the first sentence of each paragraph, so you can do this check quickly. Unit 5 uses the same idea to plan whole texts.",
-      {key:"In practical writing, put the point first. In stories and essays, the point can wait, if you choose that on purpose."}
+      {key:"In practical writing, put the point first. In stories and essays, the point can wait, if you have a reason."}
     ]},
     {h:"Write a one-job paragraph", body:[
       {h:"Your turn 2"},
@@ -202,7 +202,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · Old before new ===================== */
   {id:"w1u4-l2", title:"Old before new", minutes:60,
    hook:{q:"Which second sentence reads more easily? First sentence: “The meeting is on Monday.”", options:["“Room 4 is where it will be held.”","“It will be held in Room 4.”","They are equally easy"], answer:1,
-     reveal:"**“It will be held in Room 4.”** It starts with *it*, which means the meeting: something the reader already knows. Then it ends with the new fact, Room 4. The other version starts with the new fact, so for a moment the reader doesn’t know how it connects. This small habit, old first and new last, is what this lesson is about."},
+     reveal:"**“It will be held in Room 4.”** It starts with *it*, which means the meeting: something the reader already knows. Then it ends with the new fact, Room 4. The other version starts with the new fact, so for a moment the reader doesn’t know how it connects. This habit, old first and new last, is what this lesson is about."},
    goals:[
      "Start sentences with information the reader already has, and end them with what is new",
      "Use two patterns: the chain and the same start",
@@ -349,7 +349,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later. Don’t paste private or work-confidential text into online tools.", tasks:[
      {t:"Fix one bumpy paragraph", how:["Choose one paragraph you need to write this week: an email, a note, a post.","Write its topic string in a column.","Rewrite any sentence that starts with something new to the reader."]},
      {t:"Move the news to the end", how:["Find one sentence where the deadline, number or request is at the start.","Move it to the end and read both versions aloud."]},
-     {t:"Reflect", how:["Did your topic string look like one family, or did it jump?","Did you use the passive on purpose anywhere?"]}
+     {t:"Reflect", how:["Did your topic string look like one family, or did it jump?","Did you choose the passive anywhere?"]}
    ], proof:"A smoothed tool-library paragraph, a process paragraph in the Writing Lab, and its topic string."},
    read:[
      {book:"wfs", where:"Section 9.2 “Writing Body Paragraphs”", note:"Optional. See how the examples link each sentence to the one before."}
@@ -386,7 +386,7 @@ ICA.addUnit({
     {h:"Everyday or formal?", body:[
       "The two columns above mean nearly the same, but they sound different. In emails, messages, notices and most web pages, the everyday words are usually better: *but* rather than *however*, *so* rather than *therefore*, *also* rather than *furthermore*. Formal transitions suit reports, essays and legal texts, where readers expect them.",
       {ex:"Formal: “The venue is available on Friday. However, it is considerably more expensive. Therefore, we recommend Saturday.”\nEveryday: “The venue is open on Friday, but it costs much more. So we suggest Saturday.”", label:"Same message, two registers"},
-      "**A myth: “Never start a sentence with *and* or *but*.”** Many people learned this at school. It is a classroom rule, not a rule of English grammar. Good writers have started sentences with *and* and *but* for centuries, and modern usage guides generally accept it. Use it when you want a short, clear change of direction. Don’t do it in every sentence.",
+      "**A myth: “Never start a sentence with *and* or *but*.”** Many people learned this at school. It is only a classroom rule. Good writers have started sentences with *and* and *but* for centuries, and modern usage guides generally accept it. Use it when you want a short, clear change of direction. Don’t do it in every sentence.",
       {tip:"*However* at the start of a sentence needs a comma after it: “However, it costs more.” *But* doesn’t: “But it costs more.”"}
     ]},
     {h:"Too many transitions", body:[
@@ -427,7 +427,7 @@ ICA.addUnit({
       {lab:"write", tool:"outline", task:"w1u4-l3-s1", start:"instructions-jumbled", textLabel:"Your brief", t:"Your turn 2: put the steps in order and link them",
        prompt:"Put the cold brew paragraphs in the order a reader would do them. Then add time transitions where they help the reader follow the steps. Keep each step as its own paragraph, and keep every fact.",
        text:"**Order the steps and link them.**\n\nThe text in the editor explains how to make cold brew coffee, but the paragraphs are in the wrong order.\n\n**Your task:**\n1. In **Outline**, move the paragraphs into the order a reader would do them. Use the up and down buttons, or drag.\n2. Go back to **Draft** and add time transitions such as *First*, *Next*, *Then*, *After that* or *Finally* where they help.\n3. Fix any transition that no longer fits after the move.\n\nDon’t put a transition at the start of every paragraph. Some steps already link back, for example “When it has steeped….”",
-       rubric:["The steps are in the order a reader would do them","The paragraph about what you need comes first","I added time words where they help, not on every paragraph","No transition is left in the wrong place after the move","Every fact from the starting text is still there"]},
+       rubric:["The steps are in the order a reader would do them","The paragraph about what you need comes first","I added time words only where they help","No transition is left in the wrong place after the move","Every fact from the starting text is still there"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -529,7 +529,7 @@ ICA.addUnit({
      reveal:"**That these are three different things.** In a recipe, batter and dough really are different. A reader who follows instructions closely may stop and look for a second bowl. Many of us learned at school to change words so a text doesn’t repeat itself. In practical writing, that habit can confuse readers. This lesson shows what really holds a text together."},
    goals:[
      "Tell cohesion (links in the words) from coherence (sense in the reader’s mind)",
-     "Use one term for one thing, and repeat key words on purpose",
+     "Use one term for one thing, and repeat key words",
      "Make every *it*, *they* and *this* point clearly to one thing",
      "Check that a whole text makes sense to its reader"
    ],
@@ -539,7 +539,7 @@ ICA.addUnit({
       "**[[cohesion|Cohesion]]** is the links you can see in the words. Examples are a repeated key word, a pronoun such as *it*, a phrase such as *this change* and a transition such as *but*. **[[coherence|Coherence]]** is the sense the reader builds: one clear point, an order they can follow, and no missing steps.",
       "You need both, and one doesn’t guarantee the other. Read this:",
       {ex:"Bus routes in our town are changing in May. Change can be hard for older people. Many older people use the library. The library has opened a new café.", label:"Linked, but where is it going?"},
-      "Every sentence links to the one before it: *changing* leads to *change*, then to *older people*, then to *the library*. It is a perfect chain, like those in lesson 2. But the paragraph makes no sense as a whole, because it has no point. The researcher Patricia Carrell made this point in 1982: readers make sense of a text from what they already know, not only from the links on the page.",
+      "Every sentence links to the one before it: *changing* leads to *change*, then to *older people*, then to *the library*. It is a perfect chain, like those in lesson 2. But the paragraph makes no sense as a whole, because it has no point. The researcher Patricia Carrell made this point in 1982: readers make sense of a text from what they already know as well as from the links on the page.",
       {key:"Cohesion is in the text. Coherence is in the reader’s head. Write for both."}
     ]},
     {h:"Keep key words the same", body:[
@@ -547,8 +547,8 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 250"><text x="85" y="22" text-anchor="middle" font-weight="bold">One word</text><text x="255" y="22" text-anchor="middle" font-weight="bold">Four words</text><path class="d-sage" d="M58 46 V206" stroke-width="3"/><rect class="d-panel" x="14" y="34" width="142" height="30" rx="4" stroke-width="1.5"/><rect class="d-sage" x="22" y="39" width="72" height="20" rx="10" stroke-width="1.5"/><text class="s" x="58" y="54" text-anchor="middle">the form</text><rect class="d-panel" x="14" y="84" width="142" height="30" rx="4" stroke-width="1.5"/><rect class="d-sage" x="22" y="89" width="72" height="20" rx="10" stroke-width="1.5"/><text class="s" x="58" y="104" text-anchor="middle">the form</text><rect class="d-panel" x="14" y="134" width="142" height="30" rx="4" stroke-width="1.5"/><rect class="d-sage" x="22" y="139" width="72" height="20" rx="10" stroke-width="1.5"/><text class="s" x="58" y="154" text-anchor="middle">it</text><rect class="d-panel" x="14" y="184" width="142" height="30" rx="4" stroke-width="1.5"/><rect class="d-sage" x="22" y="189" width="72" height="20" rx="10" stroke-width="1.5"/><text class="s" x="58" y="204" text-anchor="middle">the form</text><rect class="d-panel" x="184" y="34" width="142" height="30" rx="4" stroke-width="1.5"/><rect class="d-rose" x="192" y="39" width="88" height="20" rx="10" stroke-width="1.5"/><text class="s" x="236" y="54" text-anchor="middle">application</text><rect class="d-panel" x="184" y="84" width="142" height="30" rx="4" stroke-width="1.5"/><rect class="d-gold" x="192" y="89" width="88" height="20" rx="10" stroke-width="1.5"/><text class="s" x="236" y="104" text-anchor="middle">the form</text><rect class="d-panel" x="184" y="134" width="142" height="30" rx="4" stroke-width="1.5"/><rect class="d-lup" x="192" y="139" width="88" height="20" rx="10" stroke-width="1.5"/><text class="s" x="236" y="154" text-anchor="middle">request</text><rect class="d-panel" x="184" y="184" width="142" height="30" rx="4" stroke-width="1.5"/><rect class="d-soft" x="192" y="189" width="88" height="20" rx="10" stroke-width="1.5"/><text class="s" x="236" y="204" text-anchor="middle">submission</text><text x="304" y="104" text-anchor="middle" font-weight="bold">?</text><text x="304" y="154" text-anchor="middle" font-weight="bold">?</text><text x="304" y="204" text-anchor="middle" font-weight="bold">?</text><text class="s" x="85" y="238" text-anchor="middle">one thread</text><text class="s" x="255" y="238" text-anchor="middle">one thing, or four?</text></svg>', alt:"Two columns of four sentence bars. Left, titled one word: each sentence has a green chip reading the form, the form, it, the form, joined by one green line. Right, titled four words: chips of different colors read application, the form, request, submission, with question marks beside three of them.", cap:"Repeating a key term makes one clear thread. Changing it can make readers think there are several things."},
       "The Federal Plain Language Guidelines say: “Use the same term consistently for a specific thought or object” (Section III.a.3.iv). Compare:",
       {ex:"Before: “Fill out the application by May 1. Send the form to the office. Once we receive your request, we will check the submission within a week.”\nAfter: “Fill out the form and send it to the office by May 1. We will check your form within a week of receiving it.”", label:"Before and after"},
-      "Repeating a **key term** is not a mistake. It is one of the strongest links you have. Change other words that repeat by accident (*really… really*, *good… good*), but keep the key term steady.",
-      {tip:"The Writing Lab’s **Check** tool marks words that repeat close together. That mark is a guess, not a rule. If the word is your key term, keep it."}
+      "Repeating a **key term** is one of the strongest links you have. Change other words that repeat by accident (*really… really*, *good… good*), but keep the key term.",
+      {tip:"The Writing Lab’s **Check** tool marks words that repeat close together. That mark is only a guess. If the word is your key term, keep it."}
     ]},
     {h:"Clear pointers: it, they, this", body:[
       "Words like *it*, *they*, *she*, *this* and *these* point back to something. Each must point to **one** thing the reader can find at once. Problems with this are called problems of **[[pronoun-reference|pronoun reference]]**.",
@@ -669,7 +669,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later. Don’t paste private or work-confidential text into online tools.", tasks:[
      {t:"One term for one thing", how:["Choose a text you are writing that explains something: instructions, a policy, a long email.","List every name you used for its main thing.","Choose one, and use it all the way through."]},
      {t:"A tell-back test", how:["Ask a friend or coworker to read a short text you wrote (nothing private).","Ask them: “What does this say, and what would you do next?”","Fix any place where their answer differs from what you meant."]},
-     {t:"Reflect", how:["Did you find any *it* or *this* that could point to two things?","How did it feel to repeat a key term on purpose?"]}
+     {t:"Reflect", how:["Did you find any *it* or *this* that could point to two things?","How did it feel to repeat a key term?"]}
    ], proof:"A fixed climbing wall email, a community fridge paragraph in the Writing Lab, and notes on one public text."},
    read:[
      {book:"fplg", where:"Section III.a.3.iv “Use the same term consistently for a specific thought or object”"},
@@ -710,7 +710,7 @@ ICA.addUnit({
         "**Split** when a new job starts: a new step, a new point, the move from problem to solution, a new speaker in a story.",
         "**Keep together** sentences that explain, give an example or give a reason for the point just made. Splitting them breaks the link.",
         "**Make a list** when you have three or more items of the same kind: things to bring, steps, options. Unit 5 covers lists and headings.",
-        "**Use a [[one-sentence-paragraph|one-sentence paragraph]]** on purpose, for one key fact or an important change of direction. Once or twice in a text is plenty."
+        "**Use a [[one-sentence-paragraph|one-sentence paragraph]]** for one key fact or an important change of direction. Once or twice in a text is plenty."
       ]},
       "A page made only of one-sentence paragraphs looks like a list, and the reader loses the links between ideas. The running club text from lesson 1 had a similar problem: nine short sentences with no links between them.",
       {ex:"Short and linked: “The pool closes for repairs from August 4 to 18. During those two weeks, members can swim free at the Northside pool. Bring your card.”\nChopped:\n“The pool closes for repairs.\n\nIt will be from August 4 to 18.\n\nThere is another pool.\n\nIt is the Northside pool.”", label:"One short paragraph, or four tiny ones"},
@@ -763,7 +763,7 @@ ICA.addUnit({
         "Which transitions did I add, cut or change? Does each one tell the truth?",
         "Which version would I rather read on a phone?"
       ]},
-      "If your first version was already good, that is fine. Look for one small thing you would now do differently."
+      "If your first version was already good, look for one thing you would now do differently."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Paper-length paragraphs on a web page or in an email","Short paragraphs, one idea each, point first"],["Chopping every sentence into its own paragraph","Keep a point and its reasons and examples together"],["A paragraph of five items joined by commas","Use a list"],["One-sentence paragraphs all through a text","Use them once or twice, for emphasis"],["Two speakers in one paragraph of a story","A new paragraph for each new speaker"]]}
@@ -994,7 +994,7 @@ ICA.addUnit({
    {id:"pronoun-reference", term:"Pronoun reference", def:"Which word a pronoun such as *it*, *they* or *this* points back to. Clear reference means it can point to only one thing.", codex:"information-flow"},
    {id:"elegant-variation", term:"Elegant variation", def:"Using different words for the same thing to avoid repeating yourself. In practical writing, it can make readers think you mean different things.", codex:"information-flow"},
    {id:"wall-of-text", term:"Wall of text", def:"A long block of text with no breaks, which is hard to scan and tiring to read, especially on a phone.", codex:"paragraph-craft"},
-   {id:"one-sentence-paragraph", term:"One-sentence paragraph", def:"A paragraph of a single sentence, used on purpose for one key fact or an important change of direction. Too many make a text look like a list.", codex:"paragraph-craft"}
+   {id:"one-sentence-paragraph", term:"One-sentence paragraph", def:"A paragraph of a single sentence, used for one key fact or an important change of direction. Too many make a text look like a list.", codex:"paragraph-craft"}
   ],
   bank:[
    /* ---- Lesson 1 ---- */

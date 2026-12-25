@@ -756,8 +756,8 @@ ICA.addUnit({
      type:"explain",
      q:"A friend says, “Pay or consent is simple blackmail.” Another says, “Nobody forces you to use it.” Explain to both what the other side’s best argument is.",
      size:"4–5 sentences",
-     model:"To the first friend: running a service costs money, and some people would rather see ads than pay. The other side says that a clear offer with two options is more honest than hidden tracking. To the second friend: many people have their family, club or school on the service, so leaving has a real cost. The other side says that consent isn’t free if the only other option costs money each month. You could both agree to look at how many people choose each option when there is a third one with less data.",
-     points:["Gives the best argument for the offer", "Gives the best argument against it", "Keeps the same calm tone for both", "Doesn’t say who is right"]
+     model:"To the first friend: running a service costs money, and some people would rather see ads than pay. The other side says that a clear offer with two options is more open than hidden tracking. To the second friend: many people have their family, club or school on the service, so leaving has a real cost. The other side says that consent isn’t free if the only other option costs money each month. You could both agree to look at how many people choose each option when there is a third one with less data.",
+     points:["Gives the best argument for the offer", "Gives the best argument against it", "Keeps the same neutral tone for both", "Doesn’t say who is right"]
     }
    ],
    apply:{
@@ -1422,9 +1422,9 @@ ICA.addUnit({
        "List what you would lose: people, files, reviews, habits.",
        "Write which of these you could take with you.",
        "Name the strongest reason why you stay. Use the words from this lesson.",
-       "Write one small step that would make leaving easier, such as a copy of your files."
+       "Write one step that would make leaving easier, such as a copy of your files."
       ],
-      write:"Service… I would lose… I could take… The main reason I stay… One small step…"
+      write:"Service… I would lose… I could take… The main reason I stay… One step…"
      }
     ],
     proof:"A list of what holds you there, and one step you could do this week."
@@ -1751,7 +1751,7 @@ ICA.addUnit({
      id:"t7u3-l5-x7",
      after:6,
      type:"explain",
-     q:"A member writes to you: “You removed my post, but you kept a similar one yesterday. That’s unfair!” Write a kind and honest answer. You may choose the details.",
+     q:"A member writes to you: “You removed my post, but you kept a similar one yesterday. That’s unfair!” Write a polite and true answer. You may choose the details.",
      size:"3–5 sentences",
      model:"Thank you for writing, and I understand why this looks unfair. Yesterday’s post was about a gift, and yours was a sale, so rule 3 applied to yours. But I can see that the rule doesn’t explain the difference, and we’ll add a line about it. You’re welcome to post it again on Saturday. If you still think that we’re wrong, another moderator can take a fresh look.",
      points:["Takes the complaint seriously", "Names the rule and the difference between the cases", "Admits what was unclear", "Offers a next step, such as an appeal"]
@@ -1922,7 +1922,7 @@ ICA.addUnit({
      body:[
       "Practice text: the words of a 40-second video.",
       {
-       ex:"“Hi everyone! The city is closing ALL its swimming pools forever. A friend who works there told me. Honestly, who needs a pool when you have the new AquaFit band? I’ve used it for a week, and my back pain is gone. The link is below, and you get 20% off with my code. Share this before they delete it!”",
+       ex:"“Hi everyone! The city is closing ALL its swimming pools forever. A friend who works there told me. Really, who needs a pool when you have the new AquaFit band? I’ve used it for a week, and my back pain is gone. The link is below, and you get 20% off with my code. Share this before they delete it!”",
        label:"Practice text"
       },
       "Answer four questions with a few words each:",
@@ -2286,7 +2286,7 @@ ICA.addUnit({
        ]
       },
       "UNICEF wrote in December 2025 that age limits **alone** won’t keep children safe online. It asked for safer design and for young people to be heard.",
-      "That points to a third way: change the product. In March 2026, a jury in Los Angeles found Meta and YouTube negligent in the case of a young woman who said that their design had harmed her as a child. It awarded her 6 million dollars. The companies rejected the verdict and appealed. In August 2026, Meta agreed to pay US states up to about 17 billion dollars and to change parts of Instagram and Facebook. A settlement ends a case without a court’s decision on who was right. In such cases, the question isn’t who may enter. It is how the place is built."
+      "That points to a third way: change the product. In March 2026, a jury in Los Angeles found Meta and YouTube negligent in the case of a young woman who said that their design had harmed her as a child. It awarded her 6 million dollars. The companies rejected the verdict and appealed. In August 2026, Meta agreed to pay US states up to about 17 billion dollars and to change parts of Instagram and Facebook. A settlement ends a case without a court’s decision on who was right. In such cases, the question is how the place is built."
      ]
     },
     {
@@ -2302,7 +2302,7 @@ ICA.addUnit({
        ex:"**Parent:** “What happens at home in the evening?” **Teacher:** “When in the day does it cause problems?” **Students:** “What would you lose, and what would you be glad to lose?” **Fact:** the number of conflicts in one normal week, so that we can compare after three months.",
        label:"Model answer"
       },
-      "The question to the students has two halves on purpose. If you ask only about the harm, you’ll hear only about the harm."
+      "The question to the students has two halves for a reason. If you ask only about the harm, you’ll hear only about the harm."
      ]
     },
     {
@@ -2448,7 +2448,7 @@ ICA.addUnit({
        "Write one sentence on what is known, and one on what isn’t known.",
        "Write the best argument for a limit, and the best one against it.",
        "Write two questions for the young people themselves.",
-       "Suggest one small change that can be tested for a month, and how you’d see if it helped."
+       "Suggest one change that can be tested for a month, and how you’d see if it helped."
       ],
       write:"We know… We don’t know… For a limit… Against a limit… Questions for young people… A test for one month…"
      }

@@ -254,7 +254,7 @@ ICA.addUnit({
         "**A definition can move the number.** In 2026, the report started using a new UN way of deciding what is a city. Many towns that were “rural” became “urban.” If you compare rural figures from two different editions, part of the change comes only from the new definition."
        ]
       },
-      {key:"An estimate isn’t a guess. It has a method, and an honest report tells you what the method can’t see."}
+      {key:"An estimate is more than a guess: it has a method, and a good report tells you what the method can’t see."}
      ]
     },
     {
@@ -295,7 +295,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       "Imagine two countries. In **Country A**, 95% of 200 million people are online. In **Country B**, 40% of 10 million people are online.",
       {
-       ol:["How many people are offline in each country?", "Which country has the bigger gap? Give two honest answers."]
+       ol:["How many people are offline in each country?", "Which country has the bigger gap? Give two true answers."]
       }
      ]
     },
@@ -433,7 +433,7 @@ ICA.addUnit({
      id:"t7u8-l1-x7",
      after:9,
      type:"explain",
-     q:"A friend says, “One report says 2 billion people are offline and another says 3 billion. These people just make up numbers.” Answer kindly and clearly.",
+     q:"A friend says, “One report says 2 billion people are offline and another says 3 billion. These people just make up numbers.” Answer politely and clearly.",
      size:"3–5 sentences",
      model:"I can see why that looks strange. The two reports asked different questions. The UN agency counts anyone who used the internet in the last three months, on any device. The phone companies’ group counts people who use it on a cell phone, so someone who only uses a computer at school is missing. If you want the total, use the first number. If you want to know who has a signal but doesn’t use it on a phone, the second one helps more.",
      points:[
@@ -460,7 +460,7 @@ ICA.addUnit({
     proof:"Five short answers and one better sentence."
    },
    read:[
-    {book:"ituff26", where:"“Internet use” and “Internet use in urban and rural areas”", note:"The figures in this lesson. Read the page on methods too: it is honest about gaps."},
+    {book:"ituff26", where:"“Internet use” and “Internet use in urban and rural areas”", note:"The figures in this lesson. Read the page on methods too: it says where the gaps are."},
     {book:"datafem", where:"Chapter 6 “The Numbers Don’t Speak for Themselves”, Section 6.3 “Communicating Context”"}
    ],
    sources:[
@@ -1100,7 +1100,7 @@ ICA.addUnit({
      ]
     },
     {
-     h:"One gap, two honest numbers",
+     h:"One gap, two numbers",
      body:[
       "In 2026, 79% of men and 74% of women in the world were online, the ITU estimates. How big is the gap? You can say it in two ways.",
       {ex:"In points:   79 − 74 = 5 percentage points\nAs a ratio:  74 ÷ 79 = 0.94", label:"Example: the same gap twice", mono:true},
@@ -1153,7 +1153,7 @@ ICA.addUnit({
      body:[
       {ex:"Points: 60 − 24 = 36 percentage points\nRatio:  24 ÷ 60 = 0.4", label:"Check Your turn 1", mono:true},
       "In words: people with a disability are 60% less likely to be online. (The ratio is 0.4, so 0.6 is missing.)",
-      "Both numbers are honest. A headline with both real shares is the safest: “60% are online, but only 24% of disabled people.” Then nobody has to guess what “less likely” means."
+      "Both numbers are correct. A headline with both real shares is the safest: “60% are online, but only 24% of disabled people.” Then nobody has to guess what “less likely” means."
      ]
     },
     {
@@ -1327,7 +1327,7 @@ ICA.addUnit({
      q:"A colleague says, “We have no blind customers, so we don’t need an accessible website.” What do you answer?",
      size:"3–5 sentences",
      model:"Maybe we don’t see them because the site stops them before they can buy anything. A person using a screen reader would hear “button, button” and go to another shop, and we would never know. The same fixes help other people too, like older customers or someone reading in the sun. We could start small this week: stronger colors, a label on each form field, and a description for each product photo.",
-     points:["Explains why missing customers may be invisible", "Names one concrete barrier", "Says who else gains", "Suggests a small first step"]
+     points:["Explains why missing customers may be invisible", "Names one concrete barrier", "Says who else gains", "Suggests a first step"]
     }
    ],
    apply:{
@@ -1520,7 +1520,7 @@ ICA.addUnit({
        list:[
         "**At work:** a new program arrives with a party and a login. Ask who tested it, on which day of the month.",
         "**In a school:** screens on every wall, and one afternoon of training.",
-        "**In a donation ad:** look for what users say a year later, not on the day of delivery.",
+        "**In a donation ad:** look for what users say a year later, long after the day of delivery.",
         "**At home:** the clever kitchen machine at the back of the cupboard. Which of the six questions did you skip?"
        ]
       }
@@ -2066,7 +2066,7 @@ ICA.addUnit({
         ["**Price**", "The new screen costs 70% of a new phone"]
        ]
       },
-      "The last two are the newest. A repairer may put in a perfectly good part, and the software doesn’t accept it. This is called **[[tas-parts-pairing|parts pairing]]**. Makers say that it protects you against stolen or unsafe parts. Repairers say that it protects sales."
+      "The last two are the newest. A repairer may put in a good part, and the software doesn’t accept it. This is called **[[tas-parts-pairing|parts pairing]]**. Makers say that it protects you against stolen or unsafe parts. Repairers say that it protects sales."
      ]
     },
     {
@@ -2075,7 +2075,7 @@ ICA.addUnit({
       "If you have seen one picture of e-waste, it was probably from Agbogbloshie, a scrapyard in Accra, the capital of Ghana: young men, black smoke, burning cables. The smoke was real and dangerous. The picture was also incomplete.",
       "Researchers who worked in Ghana describe a whole trade around it. Many used devices that arrive in Accra still work or can be repaired. Skilled people test them, fix them and sell them to families who couldn’t pay for new ones. The burning came at the very end, for what nobody could use.",
       "In July 2021, the authorities cleared the scrapyard, in an operation that critics called violent. Its workers had to move. Some told reporters that they hadn’t known where they were supposed to go. Officials said that the area needed to be cleaned and rebuilt. The work, and some of the pollution, moved to other places.",
-      "The lesson isn’t that everything was fine. It is that the same place had a health problem **and** a skill that many rich cities have lost. A good plan removes the smoke and keeps the skill."
+      "The lesson is that the same place had a health problem **and** a skill that many rich cities have lost. A good plan removes the smoke and keeps the skill."
      ]
     },
     {
@@ -2131,7 +2131,7 @@ ICA.addUnit({
          "A badly changed battery can catch fire, and people will blame us",
          "People have repaired cars, with fuel in them, for a hundred years. Good manuals make repair safer"
         ],
-        ["Our software locks stop thieves from selling stolen phones as parts", "A lock can stop stolen parts and still accept honest ones, if the maker allows it"],
+        ["Our software locks stop thieves from selling stolen phones as parts", "A lock can stop stolen parts and still accept legal ones, if the maker allows it"],
         ["Thin, light, waterproof phones need glue. Customers chose them", "Customers can’t choose a repairable phone if few are on sale"],
         ["Keeping parts for every old model costs money, and all customers pay", "Throwing away a good device for one part costs more, and everyone pays for the waste"]
        ]
@@ -2341,7 +2341,7 @@ ICA.addUnit({
     "Match a way of closing the gap to the problem that it solves",
     "Describe two communities that built their own networks",
     "Read an evaluation: what worked, for whom, and what got lost",
-    "Write a one-page proposal with a test and an honest limit"
+    "Write a one-page proposal with a test and a limit"
    ],
    learn:[
     {
@@ -2406,7 +2406,7 @@ ICA.addUnit({
       "Good programs have something in common, whether they’re run by a ministry or by twelve neighbors. They go around a loop and are ready to change.",
       {
        fig:"<svg viewBox=\"0 0 340 300\"><defs><marker id=\"t7u8l8-a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-sage\" x=\"85\" y=\"8\" width=\"170\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"26.5\" text-anchor=\"middle\">1 Ask</text><text class=\"s\" x=\"170\" y=\"42.5\" text-anchor=\"middle\">which door is closed?</text><rect class=\"d-lup\" x=\"196\" y=\"92\" width=\"136\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"264\" y=\"116.5\" text-anchor=\"middle\">2 Try it small</text><text class=\"s\" x=\"264\" y=\"132.5\" text-anchor=\"middle\">with a comparison</text><rect class=\"d-gold\" x=\"196\" y=\"192\" width=\"136\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"264\" y=\"216.5\" text-anchor=\"middle\">3 Count results</text><text class=\"s\" x=\"264\" y=\"232.5\" text-anchor=\"middle\">not only activity</text><rect class=\"d-gold\" x=\"8\" y=\"192\" width=\"136\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"76\" y=\"216.5\" text-anchor=\"middle\">4 Ask who is</text><text class=\"s\" x=\"76\" y=\"232.5\" text-anchor=\"middle\">still missing</text><rect class=\"d-rose\" x=\"8\" y=\"92\" width=\"136\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"76\" y=\"116.5\" text-anchor=\"middle\">5 Change, stop</text><text class=\"s\" x=\"76\" y=\"132.5\" text-anchor=\"middle\">or grow</text><path class=\"d-ink\" d=\"M222 54L250 88\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t7u8l8-a)\"/><path class=\"d-ink\" d=\"M264 150V188\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t7u8l8-a)\"/><path class=\"d-ink\" d=\"M194 220H148\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t7u8l8-a)\"/><path class=\"d-ink\" d=\"M76 190V152\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t7u8l8-a)\"/><path class=\"d-ink\" d=\"M90 90L118 56\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t7u8l8-a)\"/><text class=\"s\" x=\"170\" y=\"282\" text-anchor=\"middle\">Step 4 is the one that reports leave out.</text></svg>",
-       alt:"A loop with five steps. 1, ask which door is closed. 2, try it small, with a comparison. 3, count results, not only activity. 4, ask who is still missing. 5, change, stop or grow, and then ask again. Step 4 is the one that reports leave out.",
+       alt:"A loop with five steps. 1, ask which door is closed. 2, try it small, with a comparison. 3, count results as well as activity. 4, ask who is still missing. 5, change, stop or grow, and then ask again. Step 4 is the one that reports leave out.",
        cap:"“We trained 5,000 people” is activity. “Three months later, 60% still book online” is a result."
       }
      ]
@@ -2650,7 +2650,7 @@ ICA.addUnit({
       t:"A program for one person",
       how:[
        "Which door is closed: price, skills, language or design? If you don’t know, ask.",
-       "Choose one small step for the next two weeks.",
+       "Choose one step for the next two weeks.",
        "Decide what you will count or notice.",
        "Come back after a month, and write what lasted."
       ],

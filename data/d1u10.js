@@ -1,7 +1,7 @@
 /* Visual Design · Unit 10 · Identity and branding */
 ICA.addUnit({
   id:"d1u10", track:"d1", n:10, title:"Identity and branding", icon:"🏷️",
-  blurb:"How a small business gets a look that people recognize and remember. You learn the difference between a brand, a visual identity and a logo, and the six common kinds of logo. You go from a brief to many sketches, and test a logo tiny, in one color and on dark backgrounds. You choose brand colors and type, grow a logo into a system with a simple brand guide, and show it honestly in mockups. Last, you learn the basics of trademarks, originality and accidental look-alikes. You start and finish the unit by making the same logo and business card, so you can see what changed.",
+  blurb:"How a small business gets a look that people recognize and remember. You learn the difference between a brand, a visual identity and a logo, and the six common kinds of logo. You go from a brief to many sketches, and test a logo tiny, in one color and on dark backgrounds. You choose brand colors and type, grow a logo into a system with a simple brand guide, and show it in realistic mockups. Last, you learn the basics of trademarks, originality and accidental look-alikes. You start and finish the unit by making the same logo and business card, so you can see what changed.",
   goals:[
     "Tell a brand, a visual identity and a logo apart, and find where people meet a business",
     "Name and recognize the six common kinds of logo, and choose one that fits a business",
@@ -88,7 +88,7 @@ ICA.addUnit({
     {h:"What an identity can and can’t do", body:[
       "An identity is a tool. Here is what it does well, and what it can’t do.",
       {table:[["Can","Can’t"],["Help people recognize the business at a glance","Fix slow service or poor products"],["Help people remember it next time","Make people like a business they had a bad time at"],["Show what kind of business it is: playful, careful, traditional, modern","Change sales on its own overnight"],["Make the business look the same on every touchpoint","Replace honest words and fair prices"]]},
-      "Be honest with clients about this. A new logo is not a cure. A clear identity makes good work easier to find and to remember.",
+      "Tell clients this. A new logo is not a cure. A clear identity makes good work easier to find and to remember.",
     ]},
     {h:"Marks are old", body:[
       "People marked their work long before the word “logo” existed. Potters stamped their pots, stonemasons cut marks into the stones they shaped, and in many countries silversmiths stamped their silver. In China, a bronze printing plate from the Song dynasty, for a needle shop of the Liu family in Jinan, shows a white rabbit and asks buyers to look for the white rabbit at the door. It is often called one of the oldest known printed advertisements. In Japan, family crests called **kamon** were used on clothing and, by merchants, on the curtains that hang in a store’s doorway.",
@@ -171,7 +171,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Touchpoints for someone you know", how:["Think of a small business, club or project that a friend or relative runs. (If you don’t know one, use your own hobby or a group you belong to.)","List its touchpoints and mark which ones look the same and which look different.","Tell them one small change that would make two touchpoints match, such as using the same color on the sign and the profile picture."]},
+     {t:"Touchpoints for someone you know", how:["Think of a small business, club or project that a friend or relative runs. (If you don’t know one, use your own hobby or a group you belong to.)","List its touchpoints and mark which ones look the same and which look different.","Tell them one change that would make two touchpoints match, such as using the same color on the sign and the profile picture."]},
      {t:"Notice one identity", how:["For one day, notice how often you see the same small business: on the street, on a bag, on your phone.","Write down which part you recognized first: the colors, the symbol or the name."]},
      {t:"Reflect", how:["What surprised you about the touchpoints?","Which part of your starting card would you change first?"]}
    ], proof:"A saved starting card, your touchpoint notes and photos, Rosa’s ranked touchpoint list, and a saved page with three Hoshi Bakery touchpoints."},
@@ -254,7 +254,7 @@ ICA.addUnit({
         "**A name inside a simple circle:** if the circle is only a background, it is a wordmark; if the name and the circle work as one badge, it is an emblem.",
         "**A logo used in two ways:** many companies use a combination mark on signs and only the symbol on apps. Both versions belong to one logo system (lesson 6)."
       ]},
-      "If two kinds both seem right, that is fine. The categories are a tool for thinking, not strict boxes."
+      "Two kinds can both seem right. The categories are a tool for thinking, not strict boxes."
     ]},
     {h:"One name, three kinds", body:[
       {h:"Your turn 2"},
@@ -385,7 +385,7 @@ ICA.addUnit({
       {list:[
         "The first five sketches are usually the obvious ones. Keep going.",
         "Vary one thing at a time: a different picture, a different link, letters instead of a picture, a frame or no frame.",
-        "Draw small on purpose. A logo must work small, so ideas that need detail fail early, which saves time."
+        "Draw small. A logo must work small, so ideas that need detail fail early, which saves time."
       ]}
     ]},
     {h:"Choosing the best ideas", body:[
@@ -429,7 +429,7 @@ ICA.addUnit({
         "**The letter T as a star**, or a small star in the counter of the a.",
         "**A printer’s registration mark** (the circle with a cross that printers use to line up colors) with one arm longer, so it twinkles like a star."
       ]},
-      "If most of your sketches were stars, that is normal. The exercise shows you the obvious ideas so you can move past them. Next time, push for more sketches that start from other branches of your mind map."
+      "If most of your sketches were stars, the exercise worked. It shows you the obvious ideas so you can move past them. Next time, push for more sketches that start from other branches of your mind map."
     ]},
     {h:"Three roughs in the lab", body:[
       {h:"Your turn 3"},
@@ -1071,7 +1071,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Mark: Nordlys Yoga, a horizon line with two arcs.\nClear space: x = the height of the outer arc. Keep x empty on all sides.\nMinimum size: the two arcs blur together below about 9 mm on screen at arm’s length. Rule: “Never smaller than 10 mm wide in print or 32 px on screen. Below this, use the simpler version with one thick arc.”", label:"Model answer to Your turn 2"},
-      "Your numbers will differ. What matters is that they come from a test, not a guess, and that they are written so anyone can follow them."
+      "Your numbers will differ. What matters is that they come from a test and that they are written so anyone can follow them."
     ]},
     {h:"The guide, part 1: logo and rules", body:[
       {h:"Your turn 3"},
@@ -1305,7 +1305,7 @@ ICA.addUnit({
   /* ===================== LESSON 9 (id l8) · Mockups and applying the identity ===================== */
   {id:"d1u10-l8", title:"Mockups and applying the identity", minutes:80,
    hook:{q:"A designer shows a client a beautiful picture of the new logo pressed in gold foil on thick black card. The client’s budget allows only one-color printing on plain card. What is wrong with the picture?", options:["It shows something the client can’t have, so it misleads","Nothing: clients like nice pictures","Gold is the wrong color"], answer:0,
-     reveal:"**It misleads.** A picture that shows a design in a real setting is called a **mockup**. Mockups help clients imagine and help designers test, but only when they show what will really be made. This lesson applies an identity to real touchpoints and shows it honestly."},
+     reveal:"**It misleads.** A picture that shows a design in a real setting is called a **mockup**. Mockups help clients imagine and help designers test, but only when they show what will really be made. This lesson applies an identity to real touchpoints and shows them as they will really look."},
    goals:[
      "Apply an identity to common touchpoints, each with its own limits",
      "Make a social post that uses the identity system",
@@ -1321,7 +1321,7 @@ ICA.addUnit({
     {h:"Print, stitching and receipts", body:[
       "Some touchpoints limit color and detail even more:",
       {table:[["Touchpoint","Main limits","What usually works"],["Paper bag, sticker, stamp","Often one color, cheap print","One-color version, simple shapes"],["Embroidery on a cap or apron","No fine lines or small text","Submark, bold and simple"],["Receipt","Black only, low quality","One-color wordmark, simple"]]},
-      "Start with the most important touchpoints from your list, not with the most fun ones."
+      "Start with the most important touchpoints from your list."
     ]},
     {h:"Shapes, crops and safe margins", body:[
       "Two limits catch many beginners.",
@@ -1387,7 +1387,7 @@ ICA.addUnit({
     ]},
     {h:"An honest mockup", body:[
       {h:"Your turn 3"},
-      "Make a mockup of one Baraka Plants or Nami application in a real setting, honestly. First take the photo: choose a real place, such as a door, a wall, a window, a paper bag, a cap or a T-shirt you own. Photograph it straight on, in daylight, with no people in it.",
+      "Make a mockup of one Baraka Plants or Nami application in a real setting. First take the photo: choose a real place, such as a door, a wall, a window, a paper bag, a cap or a T-shirt you own. Photograph it straight on, in daylight, with no people in it.",
       {lab:"design", tool:"poster", task:"d1u10-l8-s3", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: an honest mockup",
        prompt:"Put one Baraka Plants or Nami design on your own photo of a real place, at its real size, and label it “Mockup”.",
        text:"**An honest mockup.**\n\nYou need a photo of a real place, taken straight on in daylight, with no people in it.\n\n1. **Add the photo:** tap **📷 Your photo** in the row of buttons under the page and choose your photo. (Or tap **＋ Image**, then **📷 Use your photo** in its settings.)\n2. **Make it fill the page:** with the photo selected, type **X** 0, **Y** 0, **Width** 595 and **Height** 842, and choose **Fill the frame**. Use **Zoom photo** and **Position X** and **Y** to keep the part that matters.\n3. **Find the real size:** pick something in the photo whose size you know. A door is about 80–90 cm wide; a sheet of A4 paper is 21 cm wide. Add a **Box** with **＋ Shape**, lay it over that thing and read its **Width**, then delete the Box. If a 90 cm door is 270 pt wide in the lab, then 3 pt is 1 cm: a 60 cm sign is 180 pt wide, and a 4 cm sticker is 12 pt.\n4. **Add the design** at that size with **＋ Symbol**, **＋ Shape** and **＋ Text**: the Baraka leaf and name, or the Nami waves. Use the colors you would really print.\n5. Add a small text block that says **Mockup** in a corner.\n6. Save. Then, in your notes, write one sentence: what did the mockup show you that the flat design didn’t?",
@@ -1451,8 +1451,8 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Spot the applications", how:["Choose one small business you visit. Find three places its identity appears: a sign, a bag, a receipt, a cup, a screen.","Which version of the logo does each use? Did any look squeezed, cut off or hard to read?"]},
      {t:"A paper test at home", how:["Print or draw a name sign for your door, your desk or a family event at real size.","Tape it up and read it from the farthest place someone would stand. Change it until it works."]},
-     {t:"Reflect", how:["What did your honest mockup show you?","Which application of the Spoke & Chain identity will you design first in lessons 11 and 12?"]}
-   ], proof:"Your touchpoint plan for Nami, a Baraka Plants launch post saved in the lab, and an honest mockup with one sentence about what it showed."},
+     {t:"Reflect", how:["What did your mockup show you?","Which application of the Spoke & Chain identity will you design first in lessons 11 and 12?"]}
+   ], proof:"Your touchpoint plan for Nami, a Baraka Plants launch post saved in the lab, and a mockup with one sentence about what it showed."},
    sources:[
      {t:"Creative Commons: About CC licenses", url:"https://creativecommons.org/share-your-work/cclicenses/"}
    ]
@@ -1688,7 +1688,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Brand words: reliable, friendly, practical. Not: racing or aggressive.\nKind: a combination mark. The name must be read (new business), and the symbol must work alone on the round sticker and the profile picture.\nConcept: “a chain link that also reads as S and C”. Other thumbnails: a wrench as a wheel spoke, a wheel with a heart for a hub, a bike bell. The chain-link idea was the most distinctive; wheels and wrenches are everywhere.\nPalette: navy #1F3A5F main (text and logo, 11.48 : 1 on white); signal yellow #F4B942 accent for shapes and stickers, never text on white (1.77 : 1); warm white #FBF6EE; light gray for lines.\nType: Jost 600 for the name, Inter 400 for small text.\nVersions: horizontal lockup (sign, card, receipts); stacked lockup (social posts); submark: the chain link alone in a yellow circle (sticker, profile picture).", label:"Model plan"},
-      "Notice how the plan avoids the rivals: not red and black, not a racing look. The yellow is practical too: it is the color of safety gear, and it stands out on a bike frame."
+      "Notice how the plan avoids the red and black and the racing look of its rivals. The yellow is practical too: it is the color of safety gear, and it stands out on a bike frame."
     ]},
     {h:"Make the card again", body:[
       "Now return to the task from the very start of this unit. Use your plan. The lab will show your starting version and this one together.",

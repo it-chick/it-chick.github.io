@@ -234,7 +234,7 @@ ICA.addUnit({
               ]
             },
             "One more thing to watch for later: the ichidan potential 食べられる looks exactly like the passive “is eaten”. Unit 7 teaches the passive ({{passive-form}}); context almost always tells you which is meant.",
-            "Potential forms take practice. If they feel slow at first, that is normal: say a few aloud each day, and they will start to come by themselves."
+            "Potential forms take practice. They may feel slow at first. Say a few aloud each day, and they will start to come by themselves."
           ]
         },
         {h:"Key words", body:[{terms:["potential-form"]}]}
@@ -350,7 +350,7 @@ ICA.addUnit({
           id:"e3u6-l1-x8",
           after:9,
           type:"type",
-          q:"Rodrigo is honest with his Japanese teacher: “I still can’t write kanji very well.” Type the potential in hiragana, polite negative: 「[漢字]{かんじ}はまだあまり___。」 (書く, write)",
+          q:"Rodrigo tells his Japanese teacher: “I still can’t write kanji very well.” Type the potential in hiragana, polite negative: 「[漢字]{かんじ}はまだあまり___。」 (書く, write)",
           answer:"かけません",
           wrongs:[
             {v:"かかれません", why:"書かれる is the passive (“is written”). For a godan verb, the potential moves to the え row and adds る: 書ける, so 書けません."},
@@ -378,7 +378,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Keep these notes for yourself. A little practice every day works better than one long session.",
+        intro:"Keep these notes for yourself. Daily practice works better than one long session.",
         tasks:[
           {
             t:"Write your “can and can’t” list",
@@ -926,7 +926,7 @@ ICA.addUnit({
         {
           h:"Common mistakes",
           body:[
-            "**Answers to Your turn 3.** 1 [一緒]{いっしょ}に[昼]{ひる}ご[飯]{はん}[食]{た}べよう。 2 [窓]{まど}、[開]{あ}けようか。 3 [明日]{あした}、[何時]{なんじ}に[会]{あ}おうか。 4 [映画]{えいが}[見]{み}に[行]{い}かない？ In casual speech を is often dropped, as in 1 and 4, but keeping it is fine too.",
+            "**Answers to Your turn 3.** 1 [一緒]{いっしょ}に[昼]{ひる}ご[飯]{はん}[食]{た}べよう。 2 [窓]{まど}、[開]{あ}けようか。 3 [明日]{あした}、[何時]{なんじ}に[会]{あ}おうか。 4 [映画]{えいが}[見]{み}に[行]{い}かない？ In casual speech を is often dropped, as in 1 and 4, but you can keep it too.",
             {
               table:[
                 ["✗ Mistake", "✓ Correct", "Why"],
@@ -937,7 +937,7 @@ ICA.addUnit({
                 ["行こうです", "行きましょう", "The volitional form has no polite version with です. Use ～ましょう."]
               ]
             },
-            "If you still mix up the お row and the え row, that is normal at this stage. The volitional (お row) says what you will do; the potential (え row) says what you can do. Short daily practice will help you keep them apart."
+            "Many learners still mix up the お row and the え row at this stage. The volitional (お row) says what you will do; the potential (え row) says what you can do. Short daily practice will help you keep them apart."
           ]
         },
         {h:"Key words", body:[{terms:["volitional-form"]}]}
@@ -1188,7 +1188,7 @@ ICA.addUnit({
         {
           h:"よてい: schedules",
           body:[
-            "[予定]{よてい} (plan, schedule) is different: it is something arranged or scheduled, not only your own wish. It also follows the dictionary form, or a noun with の.",
+            "[予定]{よてい} (plan, schedule) is different: it is something arranged or scheduled. It also follows the dictionary form, or a noun with の.",
             {
               ex:"[電車]{でんしゃ}は[三時]{さんじ}に[着]{つ}く[予定]{よてい}です。\nThe train is due to arrive at three.\n\n[来週]{らいしゅう}は[出張]{しゅっちょう}の[予定]{よてい}です。\nI’m scheduled to go on a business trip next week.",
               label:"よてい (schedule)"
@@ -1485,7 +1485,7 @@ ICA.addUnit({
         {
           h:"Overlaps, and もし",
           body:[
-            "Many sentences accept two or three of these with almost no change in meaning. That is a real feature of Japanese, not a gap in your knowledge. The differences that matter are in two places: what kind of sentence follows, and which event comes first in time. This lesson teaches と and ば. The next lesson adds たら and なら, and the one after that shows the overlaps and gives you a guide for choosing.",
+            "Many sentences accept two or three of these with almost no change in meaning. That is a real feature of Japanese. The differences that matter are in two places: what kind of sentence follows, and which event comes first in time. This lesson teaches と and ば. The next lesson adds たら and なら, and the one after that shows the overlaps and gives you a guide for choosing.",
             "You will often see もし (“if by any chance”) at the start of a conditional sentence. もし doesn’t make a condition by itself. It adds a feeling of “suppose”. It goes most naturally with たら, ば and なら: もし[時間]{じかん}があったら…, “if by any chance you have time…”."
           ]
         },
@@ -1786,7 +1786,7 @@ ICA.addUnit({
           "Every time you pass a station"
         ],
         answer:1,
-        reveal:"**Once you have arrived.** ～たら here means “when” or “once”, not “if”: your friend is sure you will arrive. Japanese doesn’t split “if” and “when” the way English does. Instead it has four forms, と, ば, たら and なら, which overlap a lot but differ in some cases. You met と and ば in the last lesson. This lesson teaches たら and なら, and the next one gives you a guide for choosing."
+        reveal:"**Once you have arrived.** ～たら here means “when” or “once”, not “if”: your friend is sure you will arrive. Japanese doesn’t split “if” and “when” the way English does. It has four forms, と, ば, たら and なら, which overlap a lot but differ in some cases. You met と and ば in the last lesson. This lesson teaches たら and なら, and the next one gives you a guide for choosing."
       },
       goals:[
         "Build the たら and なら forms of verbs, adjectives and nouns",
@@ -1847,7 +1847,7 @@ ICA.addUnit({
           body:[
             "たら has none of the limits on requests and plans that と and ば have: requests, invitations, offers and plans can all follow it. That is why, in conversation, たら is the safest choice when you are unsure.",
             {
-              tip:"よかったら (“if it’s good for you”) is a set phrase for a gentle offer or invitation: よかったら、[一緒]{いっしょ}に行きませんか (Would you like to come with us?). よければ is a slightly more formal version."
+              tip:"よかったら (“if it’s good for you”) is a set phrase for a polite offer or invitation: よかったら、[一緒]{いっしょ}に行きませんか (Would you like to come with us?). よければ is a slightly more formal version."
             }
           ]
         },
@@ -2187,7 +2187,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 480\"><defs><marker id=\"e3u6a4\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"22\" text-anchor=\"middle\">Choosing と, ば, たら or なら</text><rect class=\"d-panel\" x=\"8\" y=\"36\" width=\"196\" height=\"64\" rx=\"8\" stroke-width=\"1.5\"/><text class=\"s\" x=\"16\" y=\"56\">1. A topic, or what someone</text><text class=\"s\" x=\"16\" y=\"72\">just said? Or must the</text><text class=\"s\" x=\"16\" y=\"88\">result happen first?</text><path class=\"d-ink\" d=\"M204 68H224\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><text class=\"s\" x=\"214\" y=\"60\" text-anchor=\"middle\">yes</text><rect class=\"d-sage\" x=\"228\" y=\"46\" width=\"104\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"280\" y=\"73\" text-anchor=\"middle\">なら</text><path class=\"d-ink\" d=\"M106 100V114\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><text class=\"s\" x=\"114\" y=\"112\">no</text><rect class=\"d-panel\" x=\"8\" y=\"118\" width=\"196\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text class=\"s\" x=\"16\" y=\"138\">2. “Once”, for something</text><text class=\"s\" x=\"16\" y=\"154\">that will surely happen?</text><path class=\"d-ink\" d=\"M204 143H224\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><rect class=\"d-sage\" x=\"228\" y=\"121\" width=\"104\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"280\" y=\"148\" text-anchor=\"middle\">たら</text><path class=\"d-ink\" d=\"M106 168V182\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><rect class=\"d-panel\" x=\"8\" y=\"186\" width=\"196\" height=\"64\" rx=\"8\" stroke-width=\"1.5\"/><text class=\"s\" x=\"16\" y=\"206\">3. Does the result ask,</text><text class=\"s\" x=\"16\" y=\"222\">invite, offer, or say what</text><text class=\"s\" x=\"16\" y=\"238\">you will do?</text><path class=\"d-ink\" d=\"M204 218H224\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><rect class=\"d-sage\" x=\"228\" y=\"190\" width=\"104\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"280\" y=\"212\" text-anchor=\"middle\">たら</text><text class=\"s\" x=\"280\" y=\"228\" text-anchor=\"middle\">ば with states</text><text class=\"s\" x=\"280\" y=\"242\" text-anchor=\"middle\">never と</text><path class=\"d-ink\" d=\"M106 250V264\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><rect class=\"d-panel\" x=\"8\" y=\"268\" width=\"196\" height=\"64\" rx=\"8\" stroke-width=\"1.5\"/><text class=\"s\" x=\"16\" y=\"288\">4. Does the result always</text><text class=\"s\" x=\"16\" y=\"304\">follow: nature, machines,</text><text class=\"s\" x=\"16\" y=\"320\">directions?</text><path class=\"d-ink\" d=\"M204 300H224\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><rect class=\"d-sage\" x=\"228\" y=\"272\" width=\"104\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"280\" y=\"294\" text-anchor=\"middle\">と</text><text class=\"s\" x=\"280\" y=\"310\" text-anchor=\"middle\">ば, たら often</text><text class=\"s\" x=\"280\" y=\"324\" text-anchor=\"middle\">fine too</text><path class=\"d-ink\" d=\"M106 332V346\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><rect class=\"d-panel\" x=\"8\" y=\"350\" width=\"196\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text class=\"s\" x=\"16\" y=\"370\">5. Past: “when I did X,</text><text class=\"s\" x=\"16\" y=\"386\">I found Y”?</text><path class=\"d-ink\" d=\"M204 375H224\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><rect class=\"d-sage\" x=\"228\" y=\"353\" width=\"104\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"280\" y=\"380\" text-anchor=\"middle\">たら or と</text><path class=\"d-ink\" d=\"M106 400V414\" stroke-width=\"2\" marker-end=\"url(#e3u6a4)\"/><rect class=\"d-gold\" x=\"8\" y=\"418\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"438\" text-anchor=\"middle\">Still not sure? In conversation,</text><text class=\"s\" x=\"170\" y=\"456\" text-anchor=\"middle\">たら is the most widely usable.</text></svg>",
               alt:"A flowchart with five questions in order. 1: a topic, what someone just said, or must the result happen first? Yes: なら. 2: once, for something that will surely happen? Yes: たら. 3: does the result ask, invite, offer or say what you will do? Yes: たら, or ば with states, never と. 4: does the result always follow, as with nature, machines or directions? Yes: と, with ば and たら often fine too. 5: past, when I did X I found Y? Yes: たら or と. At the bottom: still not sure? In conversation, たら is the most widely usable.",
-              cap:"A guide, not a law: real Japanese has overlaps, and native speakers sometimes choose differently. But following these steps will keep you away from the combinations that sound wrong."
+              cap:"A rough guide: real Japanese has overlaps, and native speakers sometimes choose differently. But following these steps will keep you away from the combinations that sound wrong."
             }
           ]
         },
@@ -2534,7 +2534,7 @@ ICA.addUnit({
                 ["[友達]{ともだち}が[私]{わたし}に[本]{ほん}をもらいました (meaning “I got a book from my friend”)", "[私]{わたし}は[友達]{ともだち}に[本]{ほん}をもらいました", "With もらう, the receiver is the subject."]
               ]
             },
-            "If you mix up くれる and あげる at first, you are not alone: it is one of the most common N4 mistakes. Each time you describe a gift or a favor, ask yourself one question: is it coming to my side? If yes, くれる."
+            "Mixing up くれる and あげる is one of the most common N4 mistakes. Each time you describe a gift or a favor, ask yourself one question: is it coming to my side? If yes, くれる."
           ]
         },
         {h:"Key words", body:[{terms:["ageru", "kureru", "morau"]}]}
@@ -2680,7 +2680,7 @@ ICA.addUnit({
           "Nothing: it means the same as [送]{おく}りました."
         ],
         answer:0,
-        reveal:"**A kindness, and Toby is grateful.** あげる, くれる and もらう also follow the て-form to describe favors, and the direction rules stay the same. This lesson teaches the favor patterns, how to ask for favors politely, and the polite versions of the three verbs."
+        reveal:"**A favor, and Toby is grateful.** あげる, くれる and もらう also follow the て-form to describe favors, and the direction rules stay the same. This lesson teaches the favor patterns, how to ask for favors politely, and the polite versions of the three verbs."
       },
       goals:[
         "Recognize the polite forms さしあげる, くださる and いただく, and casual やる",
@@ -2717,7 +2717,7 @@ ICA.addUnit({
               ex:"[母]{はは}が[弁当]{べんとう}を[作]{つく}ってくれました。\nMy mother made me a packed lunch. (warm: I’m grateful)\n\n母が[弁当]{べんとう}を[作]{つく}りました。\nMy mother made a packed lunch. (a plain fact)",
               label:"Adding gratitude"
             },
-            "When someone does something for you, Japanese speakers usually add ～てくれる or ～てもらう. Leaving it out can sound cold or distant, as if you didn’t notice the kindness."
+            "When someone does something for you, Japanese speakers usually add ～てくれる or ～てもらう. Leaving it out can sound cold or distant, as if you didn’t notice the favor."
           ]
         },
         {
@@ -2743,7 +2743,7 @@ ICA.addUnit({
               ex:"まりやさんは[私]{わたし}に[地図]{ちず}を[書]{か}いてくれました。\nMariya drew me a map. (from Mariya’s side, coming to me)\n\n[私]{わたし}はまりやさんに[地図]{ちず}を書いてもらいました。\nI had Mariya draw me a map. (from my side)\n\nまりやさんはイエンさんに[地図]{ちず}を書いてあげました。\nMariya drew Yến a map. (between two other people)",
               label:"Example: one favor, three sentences"
             },
-            "The first two describe the same event and are both polite and grateful. ～てもらう can also suggest that you asked for the favor, while ～てくれる often suggests that the other person offered. Both are common, so don’t worry about choosing the perfect one."
+            "The first two describe the same event and are both polite and grateful. ～てもらう can also suggest that you asked for the favor, while ～てくれる often suggests that the other person offered. Both are common, so you can use either."
           ]
         },
         {
@@ -3061,7 +3061,7 @@ ICA.addUnit({
         {
           h:"“Must” is a double negative",
           body:[
-            {lead:"Japanese doesn’t have a single word for “must”. Instead it says “if you don’t do it, it won’t do”."},
+            {lead:"Japanese doesn’t have a single word for “must”. It says “if you don’t do it, it won’t do”."},
             "Take [行]{い}かなければなりません (I must go). Break it into pieces:",
             {
               table:[
@@ -3523,7 +3523,7 @@ ICA.addUnit({
         {
           h:"Your turn 3",
           body:[
-            "Write tonight’s to-do list: three things you will do in advance for tomorrow, with ～ておきます. Add one small thing that went wrong today, with ～てしまいました.",
+            "Write tonight’s to-do list: three things you will do in advance for tomorrow, with ～ておきます. Add one thing that went wrong today, with ～てしまいました.",
             "A model answer is at the start of the next part."
           ]
         },
@@ -3745,7 +3745,7 @@ ICA.addUnit({
               ex:"[明日]{あした}は雨が[降]{ふ}るかもしれません。\nIt may rain tomorrow.\n\nイエンさんは、もう[帰]{かえ}ったかもしれません。\nYến may have gone home already.\n\nこの[問題]{もんだい}は、[少]{すこ}し[難]{むずか}しいかもしれません。\nThis question may be a little difficult.\n\nロドリゴは[今日]{きょう}、[来]{こ}ないかも。\nRodrigo might not come today.",
               label:"～かもしれない"
             },
-            "The third example shows a second use. かもしれません softens a statement that might otherwise sound too strong. A teacher who says この[問題]{もんだい}は[少]{すこ}し[難]{むずか}しいかもしれません is being gentle, not unsure.",
+            "The third example shows a second use. かもしれません softens a statement that might otherwise sound too strong. A teacher who says この[問題]{もんだい}は[少]{すこ}し[難]{むずか}しいかもしれません isn’t unsure. The teacher is softening the message.",
             "You will often hear もしかしたら or もしかすると (“possibly, by any chance”) at the start of such a sentence: もしかしたら、[遅]{おく}れるかもしれません (I might possibly be late)."
           ]
         },
@@ -4109,7 +4109,7 @@ ICA.addUnit({
               list:[
                 "**The negative is never past.** ✗ 行かなかったほうがいい. Say 行かないほうがいい.",
                 "**The dictionary form exists too.** 行くほうがいい is also correct, especially in general comparisons (“going is better than calling”). For advice to one person about one situation, the た-form is the most common choice.",
-                "**It is strong advice.** ～たほうがいいです suggests that something bad may happen if the listener doesn’t follow it. With friends that is fine. To a teacher or a boss, soften it (～たほうがいいと[思]{おも}います, ～たほうがいいかもしれません), or make a lighter suggestion with たら from Lesson 6: ～てみたらどうですか (Why not try…?)."
+                "**It is strong advice.** ～たほうがいいです suggests that something bad may happen if the listener doesn’t follow it. With friends you can do that. To a teacher or a boss, soften it (～たほうがいいと[思]{おも}います, ～たほうがいいかもしれません), or make a lighter suggestion with たら from Lesson 6: ～てみたらどうですか (Why not try…?)."
               ]
             },
             "Compare ～なければならない from Lesson 10: that is an obligation, a rule or a necessity, while ～たほうがいい is advice and the listener decides. And when someone asks for advice with どうすればいいですか or どうしたらいいですか, ～たほうがいいですよ is a natural answer."
@@ -4139,7 +4139,7 @@ ICA.addUnit({
           body:[
             {
               list:[
-                "**でしょうか** makes Yến’s question softer and more polite than ですか: she is asking for Fumiko’s opinion, not for a fact.",
+                "**でしょうか** makes Yến’s question softer and more polite than ですか: she is asking for Fumiko’s opinion.",
                 "**[降]{ふ}るかもしれないと[言]{い}っていました**: a forecast passed on with と[言]{い}う, in the plain form inside the quote.",
                 "**[干]{ほ}したほうがいいですね**: advice from an older person to a younger one, softened with ね.",
                 "**[起]{お}きてみます and 見てみます**: trying something to see how it goes. 見てみる is fine, because the first verb really is 見る."
@@ -4173,7 +4173,7 @@ ICA.addUnit({
           h:"Keep going",
           body:[
             "You have now met all the main grammar of this unit: the potential and volitional forms, plans with つもり, the four conditionals, giving and receiving, must and don’t have to, ～てしまう and ～ておく, guessing, trying and advice. Unit 7 continues with the passive, the causative and ways of saying “it seems”. {{n4-grammar-patterns}} collects the N4 patterns on one page.",
-            "It’s easy to forget new grammar if you don’t use it, and that is normal. Short, spaced review brings it back, and so does reading: N4 grammar is everywhere in simple stories, messages and signs. Keep up your kanji and vocabulary alongside it in the Kanji Lab.",
+            "It’s easy to forget new grammar if you don’t use it. Short, spaced review brings it back, and so does reading: N4 grammar is everywhere in simple stories, messages and signs. Keep up your kanji and vocabulary alongside it in the Kanji Lab.",
             {lab:"kl-n4", t:"Practice: the N4 kanji, including the verbs in this unit"},
             {lab:"kl-n4-vocab", t:"Practice: N4 vocabulary"},
             "For more free practice, [Irodori](https://www.irodori.jpf.go.jp/en/) (the Japan Foundation) has free textbooks with audio, up to Pre-Intermediate (A2/B1). They are built around everyday situations. [Tae Kim’s Guide to Learning Japanese](https://guidetojapanese.org/learn/grammar) explains each pattern in this unit in its own words."
@@ -4407,7 +4407,7 @@ ICA.addUnit({
       id:"e3u6-cp05",
       lesson:"e3u6-l8",
       level:2,
-      q:"Yến has thought it through and made a plan: she will apply for a summer internship. Which sentence shows a firm plan, not just a wish or a guess?",
+      q:"Yến has thought it through and made a plan: she will apply for a summer internship. Which sentence shows a firm plan?",
       options:[
         {t:"「インターンに[応募]{おうぼ}したいです。」", why:"～たい is for a wish. Yến says she wants to apply, but not that she has decided."},
         {

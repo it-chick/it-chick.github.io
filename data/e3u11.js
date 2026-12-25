@@ -70,19 +70,19 @@ ICA.addUnit({id:"e3u11",
          body:[
             {list:[
                 "**A little every day.** Ten new kanji a day, plus the reviews the Kanji Lab gives you, beats 70 on a Sunday. This is [[spaced-review]]: each card comes back after a longer gap, and each review makes the memory last longer.",
-                "**A story for the hard ones.** For a kanji that you keep forgetting, make a short [[kanji-mnemonic|memory story]] from its parts: 忙 is 忄 (heart) and 亡 (lost), “so busy I lost my heart”. A story like this is a memory aid, not the history of the kanji, and it only has to work for you."
+                "**A story for the hard ones.** For a kanji that you keep forgetting, make a short [[kanji-mnemonic|memory story]] from its parts: 忙 is 忄 (heart) and 亡 (lost), “so busy I lost my heart”. A story like this is only a memory aid, and it only has to work for you."
               ]},
             {key:"Words, parts, families, a little every day, and a story for the few you keep forgetting: that is the whole method."}
           ]},
         {h:"Ten a day with the Kanji Lab",
          body:[
-            "At the Kanji Lab’s default of 10 new cards a day, the N3 kanji deck takes 37 days to introduce every card. The reviews continue after that: a card you know comes back after 1, 3, 7, 14, 30, 60 and then 120 days, so the reviews get shorter as you learn the cards. Forgetting is normal and expected: a card you miss simply comes back sooner.",
+            "At the Kanji Lab’s default of 10 new cards a day, the N3 kanji deck takes 37 days to introduce every card. The reviews continue after that: a card you know comes back after 1, 3, 7, 14, 30, 60 and then 120 days, so the reviews get shorter as you learn the cards. Forgetting is normal: a card you miss simply comes back sooner.",
             {lab:"kl-n3", t:"Practice: start the N3 kanji deck (10 new kanji a day)"},
             {h:"Your turn 1"},
             "Work it out on paper. (a) At 5 new kanji a day, on which day do you meet the last of the 370? (b) At 20 a day? (c) Which pace fits your week, and why? The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 1",
-         body:["**Answers to Your turn 1.** (a) Day 74: 370 ÷ 5 = 74 exactly. (b) Day 19: 18 days give 360 kanji, so the last 10 come on day 19. (c) Any honest answer is right. A pace you can keep on a busy day is better than a fast one you drop after a week. The Lab lets you choose 5, 10 or 20 new cards a day."]},
+         body:["**Answers to Your turn 1.** (a) Day 74: 370 ÷ 5 = 74 exactly. (b) Day 19: 18 days give 360 kanji, so the last 10 come on day 19. (c) Any true answer is right. A pace you can keep on a busy day is better than a fast one you drop after a week. The Lab lets you choose 5, 10 or 20 new cards a day."]},
         {h:"Meaning parts: people, water, hands, words and thread",
          body:[
             "You met [[kanji-semantic-component|meaning parts]] in Unit 8, Lesson 1 ({{kanji-by-component}}). At N3 the same parts come back, with many more kanji each. Often the part is the kanji’s [[radical]], the part a dictionary files it under. The sixteen parts in the next three tables cover more than 160 of the 370.",
@@ -120,7 +120,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Hints, not definitions",
          body:[
-            "The hint is a clue, not a definition. 扌 (hand) is clear in [押]{お}す (push), [投]{な}げる (throw) and [抱]{だ}く (hold in your arms). In [探]{さが}す (look for) or [払]{はら}う (pay) you have to imagine the hand. 貝 was once a shell used as money, so it marks money words: [費]{ひ}[用]{よう} (cost), [財]{さい}[布]{ふ} (wallet), [貧]{まず}しい (poor). 頁 is a head, so [頭]{あたま}, [顔]{かお} and [頂]{ちょう}[上]{じょう} (summit) make sense, and [願]{ねが}う (wish) less so.",
+            "The hint is only a clue. 扌 (hand) is clear in [押]{お}す (push), [投]{な}げる (throw) and [抱]{だ}く (hold in your arms). In [探]{さが}す (look for) or [払]{はら}う (pay) you have to imagine the hand. 貝 was once a shell used as money, so it marks money words: [費]{ひ}[用]{よう} (cost), [財]{さい}[布]{ふ} (wallet), [貧]{まず}しい (poor). 頁 is a head, so [頭]{あたま}, [顔]{かお} and [頂]{ちょう}[上]{じょう} (summit) make sense, and [願]{ねが}う (wish) less so.",
             {tip:"When you meet a new kanji, ask two questions: which part is the hint, and what is the rest? The rest is often a kanji you know, and it may give the sound."},
             {h:"Your turn 2"},
             "For each kanji, write its meaning part and what that part hints at. Then guess which meaning fits: swim, invite, pain, face, property. (a) 泳 (b) 招 (c) 痛 (d) 顔 (e) 財. The answers are at the start of the next part."
@@ -149,7 +149,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"When the sound part fails",
          body:[
-            {warn:"A sound part is a strong hint, not a rule. In the N4 family of 寺, 時 and 持 are read ジ, but 待 is タイ and 特 is トク. 彼 has the sound part 皮, but its kun reading かれ is the one you meet most. Use the guess, then check it in a dictionary or in the Kanji Lab."},
+            {warn:"A sound part is a strong hint with exceptions. In the N4 family of 寺, 時 and 持 are read ジ, but 待 is タイ and 特 is トク. 彼 has the sound part 皮, but its kun reading かれ is the one you meet most. Use the guess, then check it in a dictionary or in the Kanji Lab."},
             "The Codex entry {{kanji-families-n3}} lists more families, and how to build your own family pages.",
             {h:"Your turn 3"},
             "Cover the table. For each kanji, write the on reading its sound part suggests, then read the word: (a) 訪 in 訪問 (b) 忘 in 忘年会 (c) 招 in 招待 (d) 政 in 政治. Write your answers before you tap any ▶: the recordings are for checking yourself afterwards. The full answers are at the start of the next part."
@@ -166,7 +166,7 @@ ICA.addUnit({id:"e3u11",
                 ["夫 · 失", "失 (lose) has an extra stroke on the top left", "[夫]{おっと} husband · [失]{しっ}[敗]{ぱい} failure"],
                 ["因 · 困", "因 (cause) has 大 in the box; 困 (troubled) has 木", "[原]{げん}[因]{いん} cause · [困]{こま}る be in trouble"]
               ]},
-            {tip:"A [[kanji-mnemonic|memory story]] helps here: 困 is a tree (木) stuck in a box, and a tree in a box is in trouble. 因 is a person (大) inside, the cause of everything. The stories are made up; they are memory aids, not the history of the kanji."}
+            {tip:"A [[kanji-mnemonic|memory story]] helps here: 困 is a tree (木) stuck in a box, and a tree in a box is in trouble. 因 is a person (大) inside, the cause of everything. The stories are made up. They are only memory aids."}
           ]},
         {h:"Look-alikes: knowing or jobs, danger or tests",
          body:[
@@ -657,7 +657,7 @@ ICA.addUnit({id:"e3u11",
             "Write the reading of each word and say what it means: (a) 頭痛 (b) 笑顔 (c) 呼吸 (d) 歯医者. Write your answers before you tap any ▶: the recordings are for checking yourself afterwards. The full answers are at the start of the next part."
           ]},
         {h:"Check Your turn 1",
-         body:["**Answers to Your turn 1.** (a) ずつう, a headache: 頭 is read ズ here. (b) えがお, a smile: 笑 is え and 顔 becomes がお, a special pair of readings. (c) こきゅう, breathing. (d) はいしゃ, a dentist. If (a) or (b) surprised you, that is normal: these readings are learned with the word."]},
+         body:["**Answers to Your turn 1.** (a) ずつう, a headache: 頭 is read ズ here. (b) えがお, a smile: 笑 is え and 顔 becomes がお, a special pair of readings. (c) こきゅう, breathing. (d) はいしゃ, a dentist. Did (a) or (b) surprise you? These readings are learned with the word."]},
         {h:"Pain, tiredness and sleep: 痛, 疲, 眠 and 寝",
          body:[
             {table:[
@@ -3999,7 +3999,7 @@ ICA.addUnit({id:"e3u11",
          body:["**Answers to Your turn 2.** (a) [原]{げん}[因]{いん}: the cause of an accident. (b) [理]{り}[由]{ゆう}: a person’s reason for quitting."]},
         {h:"Your N3 plan with the Kanji Lab",
          body:[
-            "You now have the whole N3 set in front of you. The hard part is not understanding it. It’s remembering it. A plan you can keep on a busy day beats a perfect plan you drop after a week.",
+            "You now have the whole N3 set in front of you. The hard part is remembering it. A plan you can keep on a busy day beats a perfect plan you drop after a week.",
             {table:[
                 ["Deck", "Cards", "At 10 new a day", "At 20 new a day"],
                 ["N3 kanji", "370", "37 days", "19 days"],
@@ -4016,7 +4016,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Check Your turn 3",
          body:[
-            "**Answers to Your turn 3.** Any honest plan is right. A model: (a) 「毎朝、電車の中で十五分。」 (b) 「新しい漢字は一日十。」 (c) 「一月十日から、N3の[言]{こと}[葉]{ば}も始める。」 Check yours. Your plan has a fixed time of day, a number you can keep on a busy day, and a real date.",
+            "**Answers to Your turn 3.** Any plan you can really follow is right. A model: (a) 「毎朝、電車の中で十五分。」 (b) 「新しい漢字は一日十。」 (c) 「一月十日から、N3の[言]{こと}[葉]{ば}も始める。」 Check yours. Your plan has a fixed time of day, a number you can keep on a busy day, and a real date.",
             {lab:"kl-n3", t:"Practice: today’s N3 kanji review"},
             {lab:"kl-n3-vocab", t:"Practice: add the N3 words deck"}
           ]}

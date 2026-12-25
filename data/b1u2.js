@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 2,
  "title": "Papers",
  "icon": "🗂️",
- "blurb": "Find the page that counts, read what a permission really allows, prove that a document is real, choose help you can check, and turn it all into one calm folder and one timeline.",
+ "blurb": "Find the page that counts, read what a permission really allows, prove that a document is real, choose help you can check, and turn it all into one folder and one timeline.",
  "goals": [
   "Find the official page for a rule, and check that it’s current",
   "Read a permission: what it allows, for whom, and until when",
@@ -903,7 +903,7 @@ ICA.addUnit({
       {
        "lead": "“I got it!” The cook dances through the kitchen with a wooden spoon. The visa is there. Then the partner asks, “Got what, exactly?”"
       },
-      "It’s a fair question. A permission isn’t one big yes. It’s a small list: *you* may do *these things*, *here*, *until this day*. Each item is a **[[abroad-condition|condition]]**.",
+      "A permission is a small list: *you* may do *these things*, *here*, *until this day*. Each item is a **[[abroad-condition|condition]]**.",
       "The migration lesson “Passports, visas and unequal mobility” explains the kinds: visa, visa-free visit, online travel permission, residence permit. This lesson is about reading the one you have.",
       "You’ll find the conditions in up to three places: on the visa or card, in the decision letter, and on the authority’s page for that type. Read all three. The card is small, and the letter often says more."
      ]
@@ -1892,7 +1892,7 @@ ICA.addUnit({
     "Decide whether you need paid help at all",
     "Check an adviser on a public register, step by step",
     "Set up good help: a contract, receipts, and letters that reach you",
-    "Notice the signs of a visa scam, and act calmly if one has happened"
+    "Notice the signs of a visa scam, and know what to do if one has happened"
    ],
    "hook": {
     "q": "In Canada, what does the immigration department say about hiring a representative for an application?",

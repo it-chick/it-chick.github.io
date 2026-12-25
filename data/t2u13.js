@@ -8,7 +8,7 @@ ICA.addUnit({
     "Read a change, and decide whether to keep it, ask about it or refuse it",
     "Test an app like a stranger, and check that nothing old is broken",
     "Notice secrets, hidden requests and projects that need an expert",
-    "Say honestly what an AI tool wrote, and what you understand yourself"
+    "Say what an AI tool wrote, and what you understand yourself"
   ],
   read:[
     {book:"missing", where:"2026 lectures “Agentic Coding” and “Code Quality”", note:"Written for computer science students, so it moves fast and names many tools. Read it beside the lessons."},
@@ -122,14 +122,14 @@ ICA.addUnit({
           {table:[
               ["", "Vibe coding", "Directed work (this unit)"],
               ["You read the code", "No", "Yes, every change"],
-              ["You test it", "A quick look", "On purpose, with a list"],
+              ["You test it", "A quick look", "Planned, with a list"],
               ["Good for", "A toy for yourself, for one weekend", "An app that other people use"]
             ]},
           "An app that lends things holds other people’s names. So in this unit we read, test and sometimes refuse."
         ]},
         {h:"What changes, and what doesn’t", body:[
           "In Unit 12 you built an app by hand. You decided what it should do, wrote the code, tested it and published it. With an AI tool, one of those jobs changes a lot. The others stay.",
-          {fig:"<svg viewBox=\"0 0 340 372\"><defs><marker id=\"t2u13a1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-rose\" x=\"40\" y=\"8\" width=\"260\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">You decide what the app</text><text x=\"170\" y=\"45\" text-anchor=\"middle\">must and must never do</text><rect class=\"d-rose\" x=\"40\" y=\"80\" width=\"260\" height=\"34\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"102\" text-anchor=\"middle\">You ask for one small step</text><rect class=\"d-gold\" x=\"40\" y=\"140\" width=\"260\" height=\"34\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"162\" text-anchor=\"middle\">The tool writes the code</text><rect class=\"d-rose\" x=\"40\" y=\"200\" width=\"260\" height=\"34\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"222\" text-anchor=\"middle\">You read it and test it</text><rect class=\"d-rose\" x=\"40\" y=\"260\" width=\"260\" height=\"34\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"282\" text-anchor=\"middle\">You keep it, or send it back</text><path class=\"d-ink\" d=\"M170 54 V78\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><path class=\"d-ink\" d=\"M170 114 V138\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><path class=\"d-ink\" d=\"M170 174 V198\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><path class=\"d-ink\" d=\"M170 234 V258\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><path class=\"d-ink\" d=\"M40 277 H16 V97 H38\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><text class=\"s\" x=\"170\" y=\"316\" text-anchor=\"middle\">The line on the left: next step, or try again</text><rect class=\"d-rose\" x=\"60\" y=\"338\" width=\"18\" height=\"18\" rx=\"4\" stroke-width=\"2\"/><text x=\"84\" y=\"352\">Person</text><rect class=\"d-gold\" x=\"180\" y=\"338\" width=\"18\" height=\"18\" rx=\"4\" stroke-width=\"2\"/><text x=\"204\" y=\"352\">AI tool</text></svg>", alt:"A vertical flow of five boxes. You decide what the app must and must never do. You ask for one small step. The tool writes the code. You read it and test it. You keep it, or send it back. A line leads from the last box back to the second. Four boxes belong to a person and one to the AI tool.", cap:"Four boxes for you, one for the tool."},
+          {fig:"<svg viewBox=\"0 0 340 372\"><defs><marker id=\"t2u13a1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-rose\" x=\"40\" y=\"8\" width=\"260\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">You decide what the app</text><text x=\"170\" y=\"45\" text-anchor=\"middle\">must and must never do</text><rect class=\"d-rose\" x=\"40\" y=\"80\" width=\"260\" height=\"34\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"102\" text-anchor=\"middle\">You ask for one small step</text><rect class=\"d-gold\" x=\"40\" y=\"140\" width=\"260\" height=\"34\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"162\" text-anchor=\"middle\">The tool writes the code</text><rect class=\"d-rose\" x=\"40\" y=\"200\" width=\"260\" height=\"34\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"222\" text-anchor=\"middle\">You read it and test it</text><rect class=\"d-rose\" x=\"40\" y=\"260\" width=\"260\" height=\"34\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"282\" text-anchor=\"middle\">You keep it, or send it back</text><path class=\"d-ink\" d=\"M170 54 V78\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><path class=\"d-ink\" d=\"M170 114 V138\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><path class=\"d-ink\" d=\"M170 174 V198\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><path class=\"d-ink\" d=\"M170 234 V258\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><path class=\"d-ink\" d=\"M40 277 H16 V97 H38\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t2u13a1)\"/><text class=\"s\" x=\"170\" y=\"316\" text-anchor=\"middle\">The line on the left: next step, or try again</text><rect class=\"d-rose\" x=\"60\" y=\"338\" width=\"18\" height=\"18\" rx=\"4\" stroke-width=\"2\"/><text x=\"84\" y=\"352\">Person</text><rect class=\"d-gold\" x=\"180\" y=\"338\" width=\"18\" height=\"18\" rx=\"4\" stroke-width=\"2\"/><text x=\"204\" y=\"352\">AI tool</text></svg>", alt:"A vertical flow of five boxes. You decide what the app must and must never do. You ask for one step. The tool writes the code. You read it and test it. You keep it, or send it back. A line leads from the last box back to the second. Four boxes belong to a person and one to the AI tool.", cap:"Four boxes for you, one for the tool."},
           {table:[
               ["Takes less of your time", "Stays with you"],
               ["Typing the code", "Knowing the people who will use it"],
@@ -141,7 +141,7 @@ ICA.addUnit({
         ]},
         {h:"How this unit works", body:[
           "You will follow one sample session from start to finish. Our example app is the lending list from Unit 12: it shows who has which tool, and when it is due back. This time, an AI coding tool writes a second version of it. You take the part of the person who asks, reads and decides.",
-          "The assistant in the session has no name, on purpose. The conversation is made up, but the code is real. Each version was run and tested, and some of them contain a mistake. You get to look first. The explanation comes after.",
+          "The assistant in the session has no name. The conversation is made up, but the code is real. Each version was run and tested, and some of them contain a mistake. You get to look first. The explanation comes after.",
           "So you don’t need an AI account. There are two ways through the unit, and you can switch at any time:",
           {table:[
               ["Without an AI tool", "With an AI tool"],
@@ -163,7 +163,7 @@ ICA.addUnit({
           {ol:[
               "Open the Web Lab’s Blank page. Put the first piece in the **HTML** tab and the second in the **JavaScript** tab. If a tab already has code, choose **Replace**.",
               "In the Preview, add **Drill** and **Ladder**.",
-              "Now stop being gentle with the page. Try at least three names that a tired or curious person could type. Include one with an HTML tag around a word.",
+              "Now try to break the page. Try at least three names that a tired or curious person could type. Include one with an HTML tag around a word.",
               "Write down each name and what the page showed."
             ]},
           "Look at the script too. Which line would you ask about?"
@@ -197,7 +197,7 @@ ICA.addUnit({
         {h:"Four checks after every change", body:[
           "Do the same four things after each answer. You will use them in every lesson.",
           {ol:[
-              "**Read** the change itself, not only the message about it.",
+              "**Read** the change itself as well as the message about it.",
               "**Try** the new part, with easy and difficult input.",
               "**Go through the feature list**: does everything that worked before still work?",
               "**Save** the version if it is good. If not, ask for a fix first."
@@ -315,7 +315,7 @@ ICA.addUnit({
           "The tool always asks you first",
           "The tool chooses something, and may not mention it",
           "The app can’t be made"
-        ], answer:2, reveal:"**It chooses something, and may not mention it.** Some tools do ask, but don’t count on it. A gap in your request is filled with something likely, not with what you wanted. A brief closes the gaps that matter to you."},
+        ], answer:2, reveal:"**It chooses something, and may not mention it.** Some tools do ask, but don’t count on it. A gap in your request is filled with something likely, which may not be what you wanted. A brief closes the gaps that matter to you."},
       goals:[
         "Write a one-page brief with six parts",
         "Turn a vague wish into a line that you can test",
@@ -393,7 +393,7 @@ ICA.addUnit({
           "Find **four** gaps. For each one, write a line that you could test. You may invent the answers."
         ]},
         {h:"Check Your turn 1", body:[
-          "Your gaps may be different. Compare the kind of line, not the words.",
+          "Your gaps may be different. Look for the same kind of line, even if the words are different.",
           {table:[
               ["Vague", "Testable"],
               ["“for my family”", "“For my father, on one tablet in the kitchen”"],
@@ -582,7 +582,7 @@ ICA.addUnit({
               ["2. Tick an item. Not packed comes first", "Tick “Socks”. It moves down"],
               ["3. Save the list", "Reload the page"],
               ["4. Start again", "Everything is “not packed”, and nothing is gone"],
-              ["5. Checks and tests", "Type only spaces. Make one test fail on purpose"],
+              ["5. Checks and tests", "Type only spaces. Break the code and see a test fail"],
               ["6. Search", "Search for something that isn’t there"],
               ["7. Work offline", "Airplane mode, then reload"]
             ]},
@@ -670,13 +670,13 @@ ICA.addUnit({
             " ",
             {t:"List every file you changed.", flag:false, why:"With a list of changed files, you know what you have to read."}
           ]},
-        {id:"t2u13-l3-x7", after:4, type:"explain", q:"Your friend asks the tool for the whole app at once, “because it’s faster”. What would you say?", size:"3–5 sentences", model:"Writing is faster that way, but checking isn’t. If the whole app arrives at once, there are hundreds of lines to read, and a mistake could be in any of them. With small steps, I read only what is new and test one thing. I also save each good version, so a bad step costs me a few minutes and not the whole app.", points:["Says that checking takes time, not only writing", "Says that a small change is easier to read or test", "Mentions a saved version to go back to"]}
+        {id:"t2u13-l3-x7", after:4, type:"explain", q:"Your friend asks the tool for the whole app at once, “because it’s faster”. What would you say?", size:"3–5 sentences", model:"Writing is faster that way, but checking isn’t. If the whole app arrives at once, there are hundreds of lines to read, and a mistake could be in any of them. With small steps, I read only what is new and test one thing. I also save each good version, so a bad step costs me a few minutes and not the whole app.", points:["Says that checking takes time too", "Says that a small change is easier to read or test", "Mentions a saved version to go back to"]}
       ],
       apply:{intro:"Take your own app one or two steps further.", tasks:[
           {t:"Do step 1, and save it", how:[
               "**With an AI tool:** send your request for step 1. Read, try, go through the feature list, and commit. If the step fails, ask for a fix or go back.",
-              "**Without one:** choose one small new feature for your Unit 12 app. Write it by hand as one step, with the same checks and a commit.",
-              "Practice going back once, on purpose: change a word in a file, run `git restore .`, and see that the word is back. On GitHub’s website, open an older commit and look at the file as it was.",
+              "**Without one:** choose one new feature for your Unit 12 app. Write it by hand as one step, with the same checks and a commit.",
+              "Practice going back once: change a word in a file, run `git restore .`, and see that the word is back. On GitHub’s website, open an older commit and look at the file as it was.",
               "Write one line in a file called `log.md`: the step, who wrote it, and what you found or changed. You will use this log in Lesson 8."
             ], write:"Step 1 was… I tested… I found… My commit message is…"}
         ], proof:"A plan of four to eight steps, at least one commit that passed your checks, and the first line of `log.md`."},
@@ -793,7 +793,7 @@ ICA.addUnit({
           {table:[
               ["Mistake", "Better"],
               ["Reading only the green lines", "Start with the red ones"],
-              ["“The tests pass, so it’s fine”", "Check that the old tests are still the old tests"],
+              ["“The tests pass, so it works”", "Check that the old tests are still the old tests"],
               ["Keeping an extra because it is nice", "Take it out, and plan it as its own step"],
               ["Refusing the whole answer for one bad part", "Name the part, and keep the rest"]
             ]}
@@ -947,9 +947,9 @@ ICA.addUnit({
         ]},
         {h:"Can your tests fail?", body:[
           "In Round 4, the assistant wrote 12 tests, and all 12 passed. There was no mistake in this round. But how can you know? A test that can never fail also passes.",
-          "So break the code on purpose, for a moment."
+          "So break the code for a moment."
         ]},
-        {h:"Your turn 2: break it on purpose", body:[
+        {h:"Your turn 2: break the code", body:[
           {h:"Your turn 2"},
           "Here is the right rule, with three tests. (The `check` function here prints to the Console. The one in `tests.js` writes on the page.)",
           {code:"function isOverdue(tool, today) {\n  return tool.borrower !== \"\" && tool.due < today;\n}\n\nconst ladder = { name: \"Ladder\", borrower: \"Aoi\", due: \"2026-12-24\" };\n\nfunction check(label, actual, expected) {\n  if (actual === expected) console.log(\"Pass: \" + label);\n  else console.log(\"FAIL: \" + label);\n}\n\ncheck(\"the day before: not overdue\", isOverdue(ladder, \"2026-12-23\"), false);\ncheck(\"on the due day: not overdue\", isOverdue(ladder, \"2026-12-24\"), false);\ncheck(\"the day after: overdue\", isOverdue(ladder, \"2026-12-25\"), true);", lang:"js", label:"JavaScript tab: the right rule", weblab:"wl-scratch"},
@@ -958,7 +958,7 @@ ICA.addUnit({
         {h:"Check Your turn 2", body:[
           {code:"FAIL: the day before: not overdue\nPass: on the due day: not overdue\nFAIL: the day after: overdue", lang:"txt", label:"Console output"},
           "**Two of three fail.** The middle one still passes, because a date is neither before nor after itself. `<` and `>` both give `false`.",
-          "So the test for the due day can’t notice this mistake. But it notices another one: `<=`, as you saw in Lesson 4. That is why there are three tests around one date and not only one.",
+          "So the test for the due day can’t notice this mistake. But it notices another one: `<=`, as you saw in Lesson 4. That is why there are three tests around one date.",
           "Now change it back, and run it again. Never leave a broken line in the app."
         ]},
         {h:"A test plan on one page", body:[
@@ -1013,7 +1013,7 @@ ICA.addUnit({
             {t:"`new Date(year, month - 1, day)`", b:0, why:"The code uses names instead of numbers, but it still gives year, month and day separately."},
             {t:"`new Date(tool.due)`, when `due` is `\"2026-12-24\"`", b:1, why:"The text comes from a variable this time, but the same rule applies to it."}
           ]},
-        {id:"t2u13-l5-x4", after:7, type:"mcq", q:"You break the code on purpose, and all tests still pass. What does that mean?", options:[
+        {id:"t2u13-l5-x4", after:7, type:"mcq", q:"You break the code to check the tests, and all tests still pass. What does that mean?", options:[
             {t:"The code was already wrong before the change", why:"The code may have been wrong before, but this result doesn’t tell you."},
             {t:"The tests are so good that they repair the code", why:"Tests only compare results. They never repair anything."},
             {t:"The change was too small for a test to notice", why:"A test can notice a change of just one character, if it covers that line."},
@@ -1050,7 +1050,7 @@ ICA.addUnit({
               "Start your feature list. Put every feature on it that works now.",
               "For each failure, write a request for a fix, or fix it by hand. After the fix, run the same test again and commit."
             ], write:"I do this… It should… It did… My feature list: …"}
-        ], proof:"A test plan with six results, a feature list, and at least one mistake that you found or one test that you saw fail on purpose."},
+        ], proof:"A test plan with six results, a feature list, and at least one mistake that you found or one test that failed when you broke the code."},
       read:[
         {book:"mdn", where:"Background reading: MDN’s reference page “Date.parse()”", note:"The part about dates without a time explains the UTC rule."}
       ],
@@ -1118,7 +1118,7 @@ ICA.addUnit({
           "When someone opens your page, their browser downloads all of its HTML, CSS and JavaScript. So a key in `app.js` isn’t hidden. It is published. A strange name or a second file changes nothing.",
           {table:[
               ["In the page’s code", "Is it fine?"],
-              ["The name of the storage key, `tool-library-ai`", "Yes. It is only a label, not a secret"],
+              ["The name of the storage key, `tool-library-ai`", "Yes. It is only a label"],
               ["The password of your email account", "Never"],
               ["A key for a paid service", "Never. Others can use it, and you may get the bill"],
               ["A key that a service calls “public”", "Only if you understand its rules. In the Moltbook case, the missing rules were the problem"]
@@ -1320,13 +1320,13 @@ ICA.addUnit({
               ["The code grows, and the problem stays", "Extra waits, extra checks, no result"]
             ]},
           "Look at the requests, too. “It’s still lost” is true, but it holds no new information. The tool could only guess again.",
-          {key:"After two failed fixes with the same idea, stop asking. This is a rule of thumb, not a law. It saves many evenings."}
+          {key:"After two failed fixes with the same idea, stop asking. This rule of thumb saves many evenings."}
         ]},
         {h:"The way out", body:[
           {fig:"<svg viewBox=\"0 0 340 344\"><defs><marker id=\"t2u13a7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"60\" y=\"8\" width=\"220\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"31\" text-anchor=\"middle\">Two fixes have failed</text><rect class=\"d-rose\" x=\"20\" y=\"70\" width=\"300\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"93\" text-anchor=\"middle\">1 Stop, and go back</text><rect class=\"d-rose\" x=\"20\" y=\"132\" width=\"300\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"153\" text-anchor=\"middle\">2 Find the cause</text><text class=\"s\" x=\"170\" y=\"172\" text-anchor=\"middle\">Look at real values. Make it small</text><rect class=\"d-rose\" x=\"20\" y=\"210\" width=\"300\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"231\" text-anchor=\"middle\">3 Ask for one change</text><text class=\"s\" x=\"170\" y=\"250\" text-anchor=\"middle\">With the cause, in a new conversation</text><rect class=\"d-sage\" x=\"20\" y=\"288\" width=\"300\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"311\" text-anchor=\"middle\">4 Test, feature list, commit</text><path class=\"d-ink\" d=\"M170 44 V68\" stroke-width=\"2\" marker-end=\"url(#t2u13a7)\"/><path class=\"d-ink\" d=\"M170 106 V130\" stroke-width=\"2\" marker-end=\"url(#t2u13a7)\"/><path class=\"d-ink\" d=\"M170 184 V208\" stroke-width=\"2\" marker-end=\"url(#t2u13a7)\"/><path class=\"d-ink\" d=\"M170 262 V286\" stroke-width=\"2\" marker-end=\"url(#t2u13a7)\"/></svg>", alt:"When two fixes have failed: 1, stop and go back. 2, find the cause: look at real values and make the problem small. 3, ask for one change, with the cause, in a new conversation. 4, test, go through the feature list and commit.", cap:"Step 2 is yours. The rest is quick."},
           "**Go back** to the last good version, so the failed fixes are gone. In the session, that is the commit of Round 7.",
           "**Find the cause** with what you know from Unit 10: show a value, make the problem small, change one thing ({{debugging-strategies}}). Here, type `document.activeElement` in the Console after Return. It shows `<body>`.",
-          "You may ask the tool for help with this step, but ask for a **question**, not a fix: “List three possible causes, and how I could test each one. Don’t change any code.”"
+          "You may ask the tool for help with this step, but don’t ask for a fix yet. Write: “List three possible causes, and how I could test each one. Don’t change any code.”"
         ]},
         {h:"One exact change", body:[
           "The focus needs a place that still exists after the list is built again. The heading “All tools” is always there.",
@@ -1460,10 +1460,10 @@ ICA.addUnit({
       id:"t2u13-l8", title:"Two versions side by side: what was faster, and what you understood", minutes:60,
       hook:{q:"Programmers learned a new Python library. Half of them could use an AI assistant. Afterward, everyone took a quiz without help. How did the AI group do?", options:["Better: about 80%, against 67%", "The same: about 67% in both groups", "Worse: about 50%, against 67%", "They refused to take the quiz"], answer:2, reveal:"**Worse: about 50%, against 67%.** But the average hides something. People who used the assistant to ask *why* did better than people who only took the code. In this lesson you look at both sides of your own work: speed, and understanding."},
       goals:[
-        "Compare two versions of an app by what they do, not by how they look",
+        "Compare two versions of an app by what they do",
         "Measure your time fairly",
         "Say which lines you can explain, and what to do about the others",
-        "Write an honest note about AI help"
+        "Write a clear note about AI help"
       ],
       learn:[
         {h:"Fifty-two programmers and a quiz", body:[
@@ -1559,7 +1559,7 @@ ICA.addUnit({
               "**Line 2:** is it a list, and is **every** item a real tool? Then give back the list. If not, give back `null`, which means “not a backup” here.",
               "**Line 3:** the file field has a list of chosen files. `[file]` takes the first one and names it `file`. If nobody chose a file, `file` is `undefined`."
             ]},
-          "How many question marks did you have? One isn’t a problem. It is the next thing to learn, with a real example in front of you."
+          "How many question marks did you have? One is the next thing to learn, with a real example in front of you."
         ]},
         {h:"Say how it was made", body:[
           "If other people use your app, tell them. A short note in the README is enough.",
@@ -1570,7 +1570,7 @@ ICA.addUnit({
         {h:"Which way, next time?", body:[
           {table:[
               ["Your situation", "A good way"],
-              ["You want to learn a new idea", "By hand first. Ask a tool for explanations, not for code"],
+              ["You want to learn a new idea", "By hand first. Ask a tool only for explanations"],
               ["You know the idea, and it is routine", "Let the tool write, and read it"],
               ["You need it once, for yourself, with no private data", "The tool, with a quick look. That is what vibe coding was meant for"],
               ["Other people will depend on it", "Whichever way you like, with all four checks"],
@@ -1591,7 +1591,7 @@ ICA.addUnit({
               ["Comparing only how the two apps look", "Compare what they do, also the next morning"],
               ["Counting only the minutes in which code appears", "Count until all checks have passed"],
               ["“I understand it”, after nodding at the screen", "Explain it aloud, without notes"],
-              ["Hiding that a tool helped", "Two honest sentences in the README"]
+              ["Hiding that a tool helped", "Two sentences in the README about AI help"]
             ]}
         ]},
         {h:"Key terms", body:[
@@ -1618,7 +1618,7 @@ ICA.addUnit({
             ["“I can tell you what it does, but I’d need help to write it.”", "✓ I can explain it", "Being able to explain the code is enough to keep it. Practice writing it once."],
             ["“It has something to do with caches, I think.”", "? I can’t explain it", "“I think” shows that you’re not sure. Look it up before others use the app."]
           ]},
-        {id:"t2u13-l8-x4", after:9, type:"spot", q:"This is a README note. Tap the sentences that aren’t honest or don’t help.", ask:"is a problem", parts:[
+        {id:"t2u13-l8-x4", after:9, type:"spot", q:"This is a README note. Tap the sentences that aren’t true or don’t help.", ask:"is a problem", parts:[
             {t:"An AI tool wrote the first version of the search.", flag:false, why:"Readers learn which part the tool wrote."},
             " ",
             {t:"I tested it with 12 cases, and they are in tests.js.", flag:false, why:"Readers can open tests.js and check the 12 cases themselves."},
@@ -1647,7 +1647,7 @@ ICA.addUnit({
             "May mix both ways"
           ]}
       ],
-      apply:{intro:"Finish the unit with an honest look at your own work.", tasks:[
+      apply:{intro:"Finish the unit with a look at your own work.", tasks:[
           {t:"Compare, explain, and tell people", how:[
               "**Two versions:** put your Unit 12 app and your new version side by side. Use the same test plan on both. **One version:** compare the two styles above with the way you would write it.",
               "Add up the time from your log for each version, from the plan to the last check.",
@@ -1656,7 +1656,7 @@ ICA.addUnit({
               "Write the note “How this was made” for your README. If it is ready, publish the app as in Unit 12, Lesson 10.",
               "Show the app to one person, and tell them how it was made."
             ], write:"Faster: … because… Better in version A: … Better in version B: … I can’t explain yet: … How this was made: …"}
-        ], proof:"A comparison in your own words, a marked list of functions with one “?” fewer than before, and an honest note in the README."},
+        ], proof:"A comparison in your own words, a marked list of functions with one “?” fewer than before, and a note about AI help in the README."},
       read:[
         {book:"missing", where:"“Agentic Coding”", note:"Read it once more, from the beginning. You will recognize much of it now."},
         {book:"ejs", where:"Chapter 2, “Program Structure”", note:"For anyone who wants to turn a “?” into a “✓”. Then go on to the chapter you need."}
@@ -1889,7 +1889,7 @@ ICA.addUnit({
     {id:"app-ai-never-list", term:"Never list", def:"The part of a brief with things the app must never do, because they would harm people or break a promise.", codex:"app-ai-brief"},
     {id:"app-ai-last-good", term:"Last good version", def:"The last saved version that passed all your checks. You go back to it when a step fails.", codex:"app-ai-when-stuck"},
     {id:"app-ai-changed-test", term:"Changed test", def:"An old test whose expected answer is different after a change. It needs a reason in the brief. Without one, it may hide a mistake.", codex:"app-ai-change-review"},
-    {id:"app-ai-regression-check", term:"Regression check", def:"Going through everything that worked before, to make sure that a change hasn’t broken it. A simple feature list is enough for a small app.", codex:"app-ai-stranger-test"},
+    {id:"app-ai-regression-check", term:"Regression check", def:"Going through everything that worked before, to make sure that a change hasn’t broken it. A small app needs only a simple feature list.", codex:"app-ai-stranger-test"},
     {id:"app-ai-hidden-request", term:"Hidden request", def:"Contact with another address that an app makes without telling the person who uses it. You find it in the code or in the browser’s Network panel.", codex:"app-ai-ask-expert"},
     {id:"app-ai-circle", term:"Going in circles", def:"When an AI tool offers new versions of an idea that has already failed, and the cause stays the same.", codex:"app-ai-when-stuck"},
     {id:"app-ai-fresh-start", term:"Fresh start", def:"A new conversation with only the brief, the last good files, the exact problem and what you know about it. The old wrong ideas stay behind.", codex:"app-ai-when-stuck"}
@@ -2045,7 +2045,7 @@ ICA.addUnit({
         {t:"To show new people what they can do with the app", why:"An introduction for new people belongs in the README. The feature list is for you."},
         {t:"To tell the AI tool what it did wrong last time", why:"The list shows what the app can do. It isn’t a report about a mistake."}
       ]},
-    {id:"t2u13-q26", lesson:"t2u13-l5", level:1, q:"Your tests all pass. Why would you change `<` to `>` in your date rule for a moment, on purpose?", options:[
+    {id:"t2u13-q26", lesson:"t2u13-l5", level:1, q:"Your tests all pass. Why would you change `<` to `>` in your date rule for a moment?", options:[
         {t:"To see if the tests can fail", ok:true, why:"If a test can’t fail, it tells you nothing. Change the sign back when you’ve seen the result."},
         {t:"To repair a mistake in the date rule", why:"The date rule was right before. You make it wrong on purpose, only for a moment."},
         {t:"To make the tests run faster", why:"The tests run just as fast with either sign."},
@@ -2153,7 +2153,7 @@ ICA.addUnit({
         {t:"Count the lines of code, and divide by the hours", why:"More lines don’t make an app better. The shorter version may be the better one."},
         {t:"Ask yourself which version felt faster to make", why:"Studies have shown that people can be wrong about how fast they were."}
       ]},
-    {id:"t2u13-q44", lesson:"t2u13-l8", level:1, q:"What does an honest note about AI help contain?", options:[
+    {id:"t2u13-q44", lesson:"t2u13-l8", level:1, q:"What does a good note about AI help contain?", options:[
         {t:"What the tool did, and what you checked yourself", ok:true, why:"From these two facts, readers learn how the work was made and who answers for it."},
         {t:"The name of the tool, printed as large as your own", why:"The name of the tool doesn’t tell readers what it did or what you checked."},
         {t:"An apology for having used a tool at all", why:"If the rules allow the tool, you don’t need to be sorry for using it."},

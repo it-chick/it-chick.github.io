@@ -41,7 +41,7 @@ ICA.addUnit({
       {key:"The question comes first. The design, the sample, the measures and the analysis are all chosen to answer it."}
     ]},
     {h:"Narrowing a topic", body:[
-      "Narrowing is the skill most new researchers find hardest. The usual instinct is to keep the topic big so nothing interesting is left out. But a big question needs a big study, and a small project with a big question ends up answering nothing well.",
+      "Narrowing is the skill most new researchers find hardest. The usual instinct is to keep the topic big so nothing interesting is left out. But a big question needs a big study. A small project with a big question ends up answering nothing well.",
       "You narrow by adding detail. Ask:",
       {list:[
         "**Who?** Which people, organizations or things: first-year nursing students, family-owned stores, primary schools, wells.",
@@ -79,7 +79,7 @@ ICA.addUnit({
       ]},
       "**Novel** doesn’t mean nobody has ever studied anything like it. Testing a known finding with a different population, in another country or with a better method adds real knowledge. Replications are valuable.",
       "**Feasible** is where most student projects fail. Before you commit, list what you need: people who will take part, permission to enter a site, data that actually exists, equipment, a translator. If one of these is doubtful, narrow again or change the design.",
-      {ex:"First draft: “Does social media harm young people’s mental health worldwide?”\nF: It isn’t feasible for one person, because “worldwide” and “harm” are both huge.\nI and R: It is very interesting and relevant.\nN: Thousands of studies already exist, so what would this one add?\nE: It involves young people, so extra safeguards are needed.\nRevised: “Among 16–18-year-olds at three schools in one city, is time spent on social media after 10 p.m. associated with self-reported sleep quality?”\nThe revised question is narrower, measurable and feasible. It is still relevant, and it is honest that it asks about a relationship, not a cause.", label:"Example: a FINER check"}
+      {ex:"First draft: “Does social media harm young people’s mental health worldwide?”\nF: It isn’t feasible for one person, because “worldwide” and “harm” are both huge.\nI and R: It is very interesting and relevant.\nN: Thousands of studies already exist, so what would this one add?\nE: It involves young people, so extra safeguards are needed.\nRevised: “Among 16–18-year-olds at three schools in one city, is time spent on social media after 10 p.m. associated with self-reported sleep quality?”\nThe revised question is narrower, measurable and feasible. It is still relevant, and it says clearly that it asks only about a relationship.", label:"Example: a FINER check"}
     ]},
     {h:"Structured questions: PICO and its relatives", body:[
       "In health research, questions are often broken into parts with **[[pico-framework|PICO]]**. The University of Oxford’s Centre for Evidence-Based Medicine credits a 1995 paper by W. Scott Richardson and colleagues in *ACP Journal Club* as the first use of PICO to build a clinical question.",
@@ -111,7 +111,7 @@ ICA.addUnit({
         ["Built-in assumption","Why do young people no longer read newspapers?","How do 18–25-year-olds in one city get their news?"]
       ]},
       "A **value question** (“should…?”) can’t be settled by evidence alone, because it depends on what people think is good. Research can inform it by answering factual parts: what happens, to whom, at what cost.",
-      "Your question may change as you read and plan. That’s normal. What matters is that the final question, the design and the analysis match each other. Lesson 6 calls this alignment."
+      "Your question may change as you read and plan. What matters is that the final question, the design and the analysis match each other. Lesson 6 calls this alignment."
     ]}
    ],
    try:[
@@ -165,11 +165,11 @@ ICA.addUnit({
       {t:"Drop the walking part of the question, because walking can’t be measured well.", why:"Fatima can measure walking with questions or step counters. The problem is the causal wording."},
       {t:"Add “in the world” so the question is more relevant.", why:"Adding “in the world” makes the study less feasible. Fatima would still have a causal question and a one-time survey that can’t answer it."}
     ]},
-    {id:"t4u6-l1-x8", type:"explain", q:"Luis’s draft research question is “Does technology help farmers?” Explain what’s weak about it, and show how you would narrow it into a question evidence could answer.", size:"3–4 sentences", hint:"Add who, what exactly, where and when, and watch the verb.", model:"It’s really a topic: “technology” and “help” could mean almost anything, and there’s no population, place or time, so no study could ever finish answering it. “Help” also implies cause, which needs a strong design. I’d narrow it by adding who, what exactly, where and when, for example: “Among smallholder maize farmers in two districts, is using a mobile weather-alert service associated with planting dates in the 2026 season?” That names the people, the technology and the outcome, and is honest that it’s relational.", points:["Says the draft is too broad (vague terms, no population, place or time)", "Notes that “help” is a causal verb", "Narrows by adding who, what, where or when", "Gives a revised question that evidence could answer"]}
+    {id:"t4u6-l1-x8", type:"explain", q:"Luis’s draft research question is “Does technology help farmers?” Explain what’s weak about it, and show how you would narrow it into a question evidence could answer.", size:"3–4 sentences", hint:"Add who, what exactly, where and when, and watch the verb.", model:"It’s really a topic: “technology” and “help” could mean almost anything, and there’s no population, place or time, so no study could ever finish answering it. “Help” also implies cause, which needs a strong design. I’d narrow it by adding who, what exactly, where and when, for example: “Among smallholder maize farmers in two districts, is using a mobile weather-alert service associated with planting dates in the 2026 season?” That names the people, the technology and the outcome, and says that it’s relational.", points:["Says the draft is too broad (vague terms, no population, place or time)", "Notes that “help” is a causal verb", "Narrows by adding who, what, where or when", "Gives a revised question that evidence could answer"]}
    ],
    apply:{intro:"Use a topic you care about, from work, study, your community or your curiosity. You will build on it through the rest of this unit.", tasks:[
      {t:"Narrow your topic in four steps", how:["Write your topic in two to five words.","Add who, what aspect, where and when, one at a time, rewriting the topic after each.","Do a quick search (any free search tool) to see whether people have studied your version. Note one thing that seems unknown.","Write your research question in one sentence, then an aim and two or three objectives."], write:"Topic… After who… after what… after where and when… What seems unknown… My question… Aim… Objectives…"},
-     {t:"Name the type and run a FINER check", how:["Decide whether your question is descriptive, comparative, relational, causal or exploratory.","Check that its verbs match: is it claiming cause?","Go through F, I, N, E and R, writing one honest sentence for each.","Revise the question if any letter is weak."], write:"Type… F… I… N… E… R… Revised question…"},
+     {t:"Name the type and run a FINER check", how:["Decide whether your question is descriptive, comparative, relational, causal or exploratory.","Check that its verbs match: is it claiming cause?","Go through F, I, N, E and R, writing one sentence for each.","Revise the question if any letter is weak."], write:"Type… F… I… N… E… R… Revised question…"},
      {t:"Structure it", how:["If your question is about an intervention, write it as PICO. If it’s about an exposure, use PECO. If it’s about experiences, use SPIDER. If you want to map a whole field, use PCC.","If none fits, list the people, the thing you’re studying, the comparison (if any) and the outcome or focus.","Turn the parts into a list of search words you could use later (Unit 2)."], write:"Framework… Each part… Search words…"}
    ], proof:"In your notes: your topic, each narrowing step, a one-sentence research question with its type, an aim and objectives, a FINER check, and the question broken into its parts."},
    read:[
@@ -340,7 +340,7 @@ ICA.addUnit({
         "**Judging fairly:** a study should be judged by standards that fit what it set out to do.",
         "**Writing proposals:** many programs and funders expect a short statement of your position. For example, the UK’s Economic and Social Research Council expects doctoral training to build an understanding of “alternative epistemological positions”."
       ]},
-      {key:"A research philosophy isn’t just a label to wear. It’s a set of assumptions you make visible, so that your question, design and quality checks fit together."}
+      {key:"A research philosophy is a set of assumptions you make visible, so that your question, design and quality checks fit together."}
     ]},
     {h:"Ontology and epistemology in plain words", body:[
       "Two long words do most of the work. They ask ordinary questions:",
@@ -361,15 +361,15 @@ ICA.addUnit({
       {list:[
         "**Knowledge is fallible.** Karl Popper argued, in *The Logic of Scientific Discovery* (first published in German in 1934), that theories can never be proved true, only tested and, if they fail, rejected. A good hypothesis is **[[falsifiability|falsifiable]]**: some possible evidence would show it to be wrong.",
         "**Observation is shaped by theory.** What we measure, and how, depends on the concepts we bring.",
-        "**Objectivity is a goal, not a guarantee.** It is pursued through shared procedures: clear measures, random sampling and assignment, peer review and replication."
+        "**Objectivity is a goal that nobody reaches completely.** It is pursued through shared procedures: clear measures, random sampling and assignment, peer review and replication."
       ]},
-      "A related position is **[[critical-realism|critical realism]]**, linked to the philosopher Roy Bhaskar. It holds that real structures and mechanisms (a labor market, a class system) exist even when we can’t observe them directly. It also holds that research should explain them, not only record regular patterns.",
+      "A related position is **[[critical-realism|critical realism]]**, linked to the philosopher Roy Bhaskar. It holds that real structures and mechanisms (a labor market, a class system) exist even when we can’t observe them directly. It also holds that research should explain them as well as record regular patterns.",
       "In practice this means hypotheses taken from theory, standardized measures, experiments, surveys and statistics. People judge it by the standards in Lesson 6: internal, external and construct validity, reliability and replication."
     ]},
     {h:"Interpretivism and constructivism", body:[
       "[[interpretivism|Interpretivism]] starts from a different observation: people act on the meanings that things have for them. The anthropologist Clifford Geertz borrowed an example from the philosopher Gilbert Ryle. The same movement of an eyelid can be a twitch, a wink or a parody of a wink. Counting movements can’t tell them apart. Understanding the situation can. Max Weber called this kind of understanding [[verstehen]]. The sociology unit met the wider tradition as [[antipositivism]].",
       "**[[constructivism-research|Constructivism]]** (or constructionism) adds a claim about what exists. Much of social reality is built through shared meanings and interaction, so there can be several valid accounts of the same situation. Egon Guba and Yvonna Lincoln made constructivism influential in qualitative research. (It is not the international relations theory with the same name.) They also set out the trustworthiness criteria that you meet in Unit 7 ({{trustworthiness}}).",
-      "In practice this means open “how” and “what is it like” questions, interviews, observation and documents, small purposive samples, and analysis that interprets meaning in context. The researcher is part of the process, so [[reflexivity]] is a main skill. People judge quality by [[trustworthiness-term|trustworthiness]] (credibility, transferability, dependability and confirmability), not by statistical generalization."
+      "In practice this means open “how” and “what is it like” questions, interviews, observation and documents, small purposive samples, and analysis that interprets meaning in context. The researcher is part of the process, so [[reflexivity]] is a main skill. People judge quality by [[trustworthiness-term|trustworthiness]] (credibility, transferability, dependability and confirmability) instead of statistical generalization."
     ]},
     {h:"Critical approaches", body:[
       "A third family asks a different question: not only “what is happening?” or “what does it mean?”, but “whose interests does this serve, and how could it change?”. These **[[critical-paradigm|critical approaches]]** treat research as part of the work of exposing and reducing injustice. They include:",
@@ -478,7 +478,7 @@ ICA.addUnit({
    apply:{intro:"Keep working with the research question from Lessons 1 and 2. This is thinking on paper; no data collection.", tasks:[
      {t:"Find the stance in a real study", how:["Use the open-access study you found in Lesson 2, or find another with any free search tool.","Read the methods section. Look for words that show a stance: “hypothesis”, “objective”, “generalize”, “lived experience”, “interpretive”, “constructivist”, “participatory”, “pragmatic”.","Decide whether the authors name a stance, imply one, or leave it unclear.","Check whether the question, design and quality checks fit that stance."], write:"Study… Stance named or implied… Signal words… Does the design fit?…"},
      {t:"Ask your question four ways", how:["Rewrite your research question as a post-positivist, an interpretivist, a critical researcher and a pragmatist might ask it.","For each version, note one design that would suit it.","Choose the version you would actually study, and say in two sentences why it fits your topic, your skills and what you want to know."], write:"Post-positivist version… Interpretivist… Critical… Pragmatist… My choice and why…"},
-     {t:"Write your position statement", how:["In three to five sentences, state your stance, what it means for your question, the design it leads to, and how quality will be judged. Use the example as a model, not a template.","Replace any jargon you can’t explain in plain words.","Read it to a friend or family member and ask them to say back what kind of answer your study will give."], write:"My statement… What my listener said my study would find out… What I changed…"}
+     {t:"Write your position statement", how:["In three to five sentences, state your stance, what it means for your question, the design it leads to, and how quality will be judged. Use the example as a model, but don’t copy it.","Replace any jargon you can’t explain in plain words.","Read it to a friend or family member and ask them to say back what kind of answer your study will give."], write:"My statement… What my listener said my study would find out… What I changed…"}
    ], proof:"In your notes: the stance of one real study, and whether its design fits. Your question written four ways, with your choice. A position statement of three to five sentences that you can paste into the proposal in Lesson 6."},
    read:[
     {book:"bhatt", where:"Chapter 3, “The Research Process”, section “Paradigms of social research”", note:"Defines ontology and epistemology, then sorts research into Burrell and Morgan’s (1979) four paradigms (functionalism, interpretivism, radical structuralism and radical humanism) by whether the social world is seen as orderly or changing, and whether it is studied objectively or through participants’ views. Written in 2012: it doesn’t cover pragmatism, now the usual basis for mixed methods."},
@@ -498,7 +498,7 @@ ICA.addUnit({
    learn:[
     {h:"What a design decides", body:[
       {lead:"A [[research-design-term|research design]] is the blueprint that connects your question to your evidence."},
-      "Bhattacherjee calls it a comprehensive plan for data collection. It answers practical questions before you start: What data? From whom, and how many? Collected once, or several times? Will anything be changed on purpose (an intervention), or only observed? Where and when?",
+      "Bhattacherjee calls it a comprehensive plan for data collection. It answers practical questions before you start: What data? From whom, and how many? Collected once, or several times? Will you change anything (an intervention), or only observe? Where and when?",
       "Designs are often grouped into three broad approaches:",
       {list:[
         "**[[quantitative-research|Quantitative research]]** collects numerical data to measure, compare and test relationships across many cases.",
@@ -520,7 +520,7 @@ ICA.addUnit({
         "**Comparison group with before-and-after measures:** a school that starts a reading program is compared with a similar school that doesn’t. Both are measured before and after.",
         "**Interrupted time series:** many measurements before and after a change, such as monthly road deaths for years before and after a new speed limit. You look to see whether the trend breaks.",
         "**Cut-off designs (regression discontinuity):** a program is given to everyone just above a threshold (a test score, an income line). People just above and just below the threshold are compared, because they are otherwise very similar.",
-        "**[[natural-experiment|Natural experiments]]:** an event or rule creates comparable groups, not the researcher. Examples are Snow’s water companies or a lottery for school places."
+        "**[[natural-experiment|Natural experiments]]:** an event or rule creates comparable groups, without the researcher’s control. Examples are Snow’s water companies or a lottery for school places."
       ]},
       "The main weakness is **selection**: groups may differ before the intervention. The school that chose the reading program may have more enthusiastic teachers. Good quasi-experiments measure groups beforehand and choose comparisons carefully, but they can never fully rule out differences nobody measured."
     ]},
@@ -540,12 +540,12 @@ ICA.addUnit({
       "The terms overlap between fields. In medicine, a “cohort study” usually means following exposed and unexposed people forward to see who develops an outcome; social scientists often use “panel” and “cohort” more loosely. Check how each paper defines its design."
     ]},
     {h:"Case studies and ethnography", body:[
-      "A [[case-study|case study]] looks at one case, or a few, in depth and in context. Examples are one hospital’s switch to digital records, a city’s flood response, or a family firm across three generations. It usually combines several sources (interviews, documents, observation, records). Researchers choose cases on purpose, because they are typical, unusual or very revealing. They do not choose them at random.",
+      "A [[case-study|case study]] looks at one case, or a few, in depth and in context. Examples are one hospital’s switch to digital records, a city’s flood response, or a family firm across three generations. It usually combines several sources (interviews, documents, observation, records). Researchers choose particular cases because they are typical, unusual or very revealing. They do not choose them at random.",
       "An [[ethnography]] goes further into daily life. The researcher spends a long time in a community or organization, often through [[participant-observation|participant observation]], to understand it from the inside. Bhattacherjee also lists **action research**. Here researchers work with a community to change something, and they study the change as it happens.",
       "These designs can’t tell you how common something is in a population. Their strength is explaining **how** and **why**: the mechanisms, meanings and context behind a pattern. Their findings generalize to theory (“this case shows how a process can work”) rather than statistically to a population. Unit 7 covers qualitative methods in detail; {{field-research}} gives a short overview."
     ]},
     {h:"Mixed methods", body:[
-      "Mixed methods research combines quantitative and qualitative strands **on purpose**, so that each answers something the other can’t. Doing a survey and some interviews is not enough. What matters is **integration**. This means bringing the two together to reach conclusions that neither would reach alone.",
+      "Mixed methods research **plans** quantitative and qualitative strands together, so that each answers something the other can’t. Doing a survey and some interviews is not enough. What matters is **integration**. This means bringing the two together to reach conclusions that neither would reach alone.",
       "The most widely used textbook, John Creswell and Vicki Plano Clark’s *Designing and Conducting Mixed Methods Research* (3rd edition 2018; 4th edition published December 2025), describes three **core designs**:",
       {fig:"<svg viewBox=\"0 0 340 330\"><defs><marker id=\"t4u6-l3-mm\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 Z\"/></marker></defs><text x=\"10\" y=\"18\" text-anchor=\"start\">Convergent</text><rect class=\"d-lup\" x=\"10\" y=\"30\" width=\"96\" height=\"32\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"58\" y=\"51\" text-anchor=\"middle\">QUAN</text><rect class=\"d-gold\" x=\"10\" y=\"72\" width=\"96\" height=\"32\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"58\" y=\"93\" text-anchor=\"middle\">QUAL</text><path class=\"d-ink\" d=\"M108 46 L148 62\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t4u6-l3-mm)\"/><path class=\"d-ink\" d=\"M108 88 L148 72\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t4u6-l3-mm)\"/><rect class=\"d-sage\" x=\"152\" y=\"48\" width=\"178\" height=\"36\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"241\" y=\"71\" text-anchor=\"middle\">Compare, merge</text><text x=\"10\" y=\"136\" text-anchor=\"start\">Explanatory sequential</text><rect class=\"d-lup\" x=\"10\" y=\"148\" width=\"92\" height=\"34\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"56\" y=\"170\" text-anchor=\"middle\">QUAN</text><path class=\"d-ink\" d=\"M104 165 L122 165\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t4u6-l3-mm)\"/><rect class=\"d-gold\" x=\"124\" y=\"148\" width=\"92\" height=\"34\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"170\" y=\"170\" text-anchor=\"middle\">QUAL</text><path class=\"d-ink\" d=\"M218 165 L236 165\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t4u6-l3-mm)\"/><rect class=\"d-sage\" x=\"238\" y=\"148\" width=\"92\" height=\"34\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"284\" y=\"170\" text-anchor=\"middle\">Interpret</text><text x=\"10\" y=\"222\" text-anchor=\"start\">Exploratory sequential</text><rect class=\"d-gold\" x=\"10\" y=\"234\" width=\"92\" height=\"34\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"56\" y=\"256\" text-anchor=\"middle\">QUAL</text><path class=\"d-ink\" d=\"M104 251 L122 251\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t4u6-l3-mm)\"/><rect class=\"d-sage\" x=\"124\" y=\"234\" width=\"92\" height=\"34\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"170\" y=\"256\" text-anchor=\"middle\">Build</text><path class=\"d-ink\" d=\"M218 251 L236 251\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t4u6-l3-mm)\"/><rect class=\"d-lup\" x=\"238\" y=\"234\" width=\"92\" height=\"34\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"284\" y=\"256\" text-anchor=\"middle\">QUAN</text><text class=\"s\" x=\"170\" y=\"298\" text-anchor=\"middle\">QUAN = quantitative strand</text><text class=\"s\" x=\"170\" y=\"316\" text-anchor=\"middle\">QUAL = qualitative strand</text></svg>", alt:"Three rows of boxes. Convergent: a QUAN box and a QUAL box side by side, with arrows into a box labeled compare, merge. Explanatory sequential: QUAN, then an arrow to QUAL, then an arrow to interpret. Exploratory sequential: QUAL, then an arrow to build, then an arrow to QUAN. A note says QUAN means the quantitative strand and QUAL the qualitative strand.", cap:"The three core mixed methods designs."},
       {table:[
@@ -554,7 +554,7 @@ ICA.addUnit({
         ["Explanatory sequential","Quantitative first, then qualitative to explain the results","Exam data show one school improved most; interviews there explain why"],
         ["Exploratory sequential","Qualitative first, then use what you learned to build something (a survey, a measure, an intervention) and test it","Focus groups on what “safe at work” means to domestic workers shape a survey that is then tested with a larger sample"]
       ]},
-      "Earlier editions named more designs. The 2nd edition, for example, listed six. The 3rd edition also describes ways to build the core designs into larger studies, such as intervention trials, case studies, program evaluations and participatory research. The 4th edition has a chapter on such “hybrid” designs. Other authors use different names. So describe your own design in words, and not only by its label."
+      "Earlier editions named more designs. The 2nd edition, for example, listed six. The 3rd edition also describes ways to build the core designs into larger studies, such as intervention trials, case studies, program evaluations and participatory research. The 4th edition has a chapter on such “hybrid” designs. Other authors use different names. So describe your own design in words as well as by its label."
     ]},
     {h:"Matching the question to the design", body:[
       {table:[
@@ -663,7 +663,7 @@ ICA.addUnit({
       {tip:"You can draw a simple random sample with a spreadsheet. Number your list. Add a column with `=RAND()` (it works in Excel, Google Sheets and LibreOffice Calc). Sort by that column. Then take the first n rows."}
     ]},
     {h:"Non-probability sampling", body:[
-      "Non-probability samples are cheaper and quicker. Sometimes they are the only possible choice. They are also the right choice for most qualitative research. Its aim is depth and understanding, not an estimate of how common something is.",
+      "Non-probability samples are cheaper and quicker. Sometimes they are the only possible choice. They are also the right choice for most qualitative research. Its aim is depth and understanding.",
       {table:[
         ["Method","How it works","Fits when"],
         ["[[convenience-sample|Convenience]]","Whoever is easy to reach: your classmates, people at one market","Piloting a questionnaire; very early exploration"],
@@ -673,7 +673,7 @@ ICA.addUnit({
         ["[[snowball-sampling|Snowball]]","Participants refer others like them","Hidden or hard-to-reach groups, such as undocumented workers"]
       ]},
       "Qualitative researchers often use **maximum variation** sampling. This means choosing people who differ in important ways, to see the range of experiences. They also use **theoretical sampling**. This means choosing the next participants based on what earlier interviews showed.",
-      {warn:"The problem with non-probability samples isn’t that they’re “unscientific”. It’s that you can’t use them to estimate how common something is in a population, or calculate a [[margin-of-error|margin of error]]. Say so in your limitations, and don’t generalize numbers from them."}
+      {warn:"The problem with non-probability samples is that you can’t use them to estimate how common something is in a population, or calculate a [[margin-of-error|margin of error]]. Say so in your limitations, and don’t generalize numbers from them."}
     ]},
     {h:"Random sampling is not random assignment", body:[
       "These two sound alike and are constantly confused. They solve different problems:",
@@ -691,13 +691,13 @@ ICA.addUnit({
       {list:[
         "**Precision grows slowly.** Take a simple random sample and a yes/no question. At 95% confidence, the margin of error is at most about 1 divided by the square root of the sample size. It is largest when answers split about 50/50. Unit 8 shows the full formula. This gives about ±10 percentage points with 100 people, ±5 with 400 and ±3 with about 1,000. To halve the margin, you need four times as many people.",
         "**The population’s size barely matters** once it is large. About 1,000 randomly chosen people give much the same precision for a city of 500,000 as for a country of 50 million. It’s a myth that you need, say, 10% of the population.",
-        "**Subgroups need their own numbers.** If you want to compare five regions, each region needs enough people, not just the total.",
+        "**Subgroups need their own numbers.** If you want to compare five regions, each region needs enough people.",
         "**Real surveys are less precise than the formula.** Clustering, weighting and non-response widen the margins, which is why survey reports state their own margin of error.",
         "**Plan for non-response and drop-out.** If you expect half to reply, invite twice as many as you need, and remember that the people who don’t reply may differ from those who do."
       ]},
       "For experiments, researchers do a **[[statistical-power|power]]** calculation before starting: how many participants are needed to have a good chance of detecting the smallest effect that would matter. Small effects need much larger samples. Free tools such as G*Power do the arithmetic, but the inputs (the effect you care about, how variable the outcome is) are judgments you must justify.",
       "Qualitative studies don’t use these formulas. Researchers justify their numbers by their aims: how specific the question is, how varied the participants are, how rich each interview is. Many stop when new interviews no longer add new insights ([[data-saturation|saturation]], a widely used but debated idea), and report how they decided.",
-      {warn:"Beware rules of thumb presented as laws, such as “30 participants is always enough”. Numbers like that come from particular statistical situations, not from your study. Explain how you chose your sample size instead."}
+      {warn:"Beware rules of thumb presented as laws, such as “30 participants is always enough”. Numbers like that come from particular statistical situations, which may be very different from your study. Explain how you chose your sample size instead."}
     ]},
     {h:"Bias that a bigger sample can’t fix", body:[
       "A bigger sample shrinks random error, the differences between samples that happen by chance. It does nothing about **bias**: systematic error from the way people were chosen or who replied. The *Literary Digest* had both a huge sample and a biased one.",
@@ -808,7 +808,7 @@ ICA.addUnit({
         ["Attrition","People drop out unevenly","The least satisfied participants leave the study before the end"],
         ["Unclear time order","It’s unclear which came first","Do lonely people use social media more, or does use make them lonelier?"]
       ]},
-      "Designs answer these threats in different ways. A **control group** handles history, maturation and testing, because both groups experience them. **Random assignment** handles selection. **Several measurements before the change** (time series) show existing trends and regression. Tracking drop-outs, and analyzing everyone as originally assigned, limits attrition bias. No design removes every threat, so honest studies discuss the ones that remain."
+      "Designs answer these threats in different ways. A **control group** handles history, maturation and testing, because both groups experience them. **Random assignment** handles selection. **Several measurements before the change** (time series) show existing trends and regression. Tracking drop-outs, and analyzing everyone as originally assigned, limits attrition bias. No design removes every threat, so good studies discuss the ones that remain."
     ]},
     {h:"External validity: who, where and when", body:[
       "External validity asks whether results travel. Three questions help:",
@@ -838,7 +838,7 @@ ICA.addUnit({
       "A [[research-proposal-term|research proposal]] sets out what you will study, why, and how, before you start. You write one to get a place on a program, approval from a supervisor, money from a funder or permission from an ethics committee. Each has its own template and length (a few pages to many), so always follow the one you are given. The core is the same everywhere, and it fits on one page:",
       {ex:"Title: says the topic, population and setting\nBackground and problem (3–4 sentences): what is known, what isn’t, why it matters\nResearch question(s) and aim; hypotheses if the study tests any\nTheory or conceptual framework (1–2 sentences)\nDesign: approach and design, and why it fits the question\nParticipants and sampling: population, frame, method, size and how you chose it\nData collection: measures, interview guide or sources; how and when\nAnalysis: how you will turn the data into an answer\nEthics: consent, privacy, risks, approvals needed\nLimitations: the main threats to validity, and what you will do about them\nTimeline and resources: key stages, costs, skills or access needed\nKey references: the 3–5 most important sources", label:"A one-page proposal outline"},
       "The most important quality is **alignment**: each part follows from the one before. A causal question needs a design that can support cause; a “how common?” question needs a probability sample; the analysis must use the data you plan to collect. Reviewers often call this the golden thread. Many programs also ask for a short statement of your research philosophy (Lesson 3, {{research-paradigms}}).",
-      {key:"A strong proposal isn’t the most ambitious one. It’s the one where the question, the design, the sample and the analysis clearly fit together, and the limits are stated honestly."}
+      {key:"In a strong proposal, the question, the design, the sample and the analysis clearly fit together, and the writer names the limits."}
     ]},
     {h:"Checking your plan", body:[
       "Before you share a proposal, test it with these questions:",
@@ -852,7 +852,7 @@ ICA.addUnit({
         "Have you planned consent, privacy and ethics review (Unit 9)?"
       ]},
       "Research practice has also changed since Bhattacherjee’s 2012 textbook. Many researchers now **preregister** their questions, hypotheses and analysis plans in a public registry before they collect data. They share their data and code where it is safe to do so. They also treat replication studies as valuable. Clinical trials are expected to be registered in a public trial registry before the first participant joins. The ICMJE, a group of medical journal editors, makes this a condition of publication. Unit 9 covers these practices and why they spread.",
-      {warn:"A proposal is a plan, not a promise. Plans change once you meet real data and people. Keep a short log of what changed and why; you’ll need it when you write up."}
+      {warn:"A proposal is only a plan. Plans change once you meet real data and people. Keep a short log of what changed and why; you’ll need it when you write up."}
     ]}
    ],
    try:[
@@ -1360,7 +1360,7 @@ ICA.addUnit({
    {id:"levels-of-measurement", term:"Levels of measurement", def:"How much information a variable’s values carry: nominal (categories), ordinal (ordered), interval (equal steps) or ratio (equal steps and a true zero).", codex:"theory-hypotheses"},
    {id:"unit-of-analysis", term:"Unit of analysis", def:"The “who” or “what” a study draws conclusions about: people, households, schools, countries, documents and so on.", codex:"theory-hypotheses"},
    {id:"ecological-fallacy", term:"Ecological fallacy", def:"Wrongly concluding something about individuals from data about groups, such as regions or countries.", codex:"theory-hypotheses"},
-   {id:"research-design-term", term:"Research design", def:"The overall plan linking a research question to evidence: what data, from whom, when, how often, and whether anything is changed on purpose.", codex:"research-designs"},
+   {id:"research-design-term", term:"Research design", def:"The overall plan linking a research question to evidence: what data, from whom, when, how often, and whether the researcher changes anything.", codex:"research-designs"},
    {id:"quantitative-research", term:"Quantitative research", def:"Research that collects and analyzes numerical data to measure, compare and test relationships, usually across many cases.", codex:"research-designs"},
    {id:"qualitative-research", term:"Qualitative research", def:"Research that collects and analyzes words, observations and images to understand meanings, experiences and processes in depth.", codex:"research-designs"},
    {id:"mixed-methods-term", term:"Mixed methods research", def:"Research that collects both quantitative and qualitative data and deliberately integrates them to answer a question.", codex:"mixed-methods"},

@@ -7,7 +7,7 @@ ICA.addUnit({
     "Do quick research and build moodboards that show a clear direction",
     "Make many different ideas before choosing one, and choose with criteria from the brief",
     "Give critique that is kind, specific and helpful, using a clear format",
-    "Receive feedback calmly, find the problem behind it and keep a feedback log",
+    "Receive feedback, find the problem behind it and keep a feedback log",
     "Work with clients: ask good questions, agree the scope in writing and understand pricing and agreements in general terms",
     "Present a design with reasons linked to the brief",
     "Name, save and compare versions so you never lose work",
@@ -29,7 +29,7 @@ ICA.addUnit({
   /* ===================== LESSON 1 · Process models ===================== */
   {id:"d1u14-l1", title:"Process models: the Double Diamond and design thinking", minutes:70,
    hook:{q:"A company runs a two-day “design thinking” workshop with sticky notes, then says its new service is “user-centered”. What is most likely missing?", options:["Time with real users, and evidence that the ideas work","More sticky notes in different colors","A longer workshop of four days"], answer:0,
-     reveal:"**Real users and evidence.** A process model is a map, not a magic trick. A workshop can open up ideas, but it can’t show that the ideas work for the people who will use them. This lesson looks at the two best-known maps of the design process, what they get right, and where people have fairly criticized them."},
+     reveal:"**Real users and evidence.** A process model is a map. A workshop can open up ideas, but it can’t show that the ideas work for the people who will use them. This lesson looks at the two best-known maps of the design process, what they get right, and where people have fairly criticized them."},
    goals:[
      "Make a starting poster in the Design Lab, to compare with at the end of the unit",
      "Explain the Double Diamond and the Design Council’s 2019 Framework for Innovation",
@@ -89,7 +89,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Discover: stand near the café bulletin board for 20 minutes and ask five people: “Have you heard of Kiln Street Open Studios? Would you go?” Look at last year’s poster.\nDefine: Families nearby need to know that the studios are free and open to everyone, because many think they are for art buyers.\nDevelop: sketch eight ideas, build three in the lab, show them to three neighbors for five seconds each.\nDeliver: finish the strongest poster, print one copy at A4 and check it on the café wall from two meters away.\nLoop: if the neighbors remember “art” but not “free”, go back to Define and ask whether “free” is the most important message.", label:"Example answer to Your turn 1"},
-      "Your activities will be different. What matters is that Discover asks real people, and that the loop is planned, not a surprise."
+      "Your activities will be different. What matters is that Discover asks real people, and that the loop is planned ahead."
     ]},
     {h:"Design thinking", body:[
       "**[[design-thinking|Design thinking]]** is a name for using designers’ ways of working, such as observing people, sketching and testing, on all kinds of problems: services, businesses, schools.",
@@ -490,7 +490,7 @@ ICA.addUnit({
       {list:[
         "Put moodboards and references away while you sketch.",
         "Set a number, such as eight ideas, and don’t stop at a good one.",
-        "Change one big thing on purpose each time (see below).",
+        "Change one big thing each time (see below).",
         "Take a break, and start again from the problem statement, not from your last sketch."
       ]}
     ]},
@@ -504,7 +504,7 @@ ICA.addUnit({
       "Quick, small sketches, or **[[thumbnail-sketch|thumbnails]]** (Unit 1), are the cheapest way to make many ideas. One popular exercise is **[[crazy-eights|Crazy 8s]]**: fold a sheet of paper into eight panels and sketch one idea in each, about one minute per panel. It is described in the book *Sprint* (2016) by Jake Knapp, John Zeratsky and Braden Kowitz of Google Ventures, where each person sketches eight variations of their strongest idea in eight minutes. Many teams also use it for eight different ideas, as you will here.",
       "To make your ideas really different, change one **big** thing each time:",
       {table:[["Change","Practice example: Ama’s poster"],["What leads","Type only; a big photo; a big symbol (the yellow flag)"],["Scale","One huge word; or many small things"],["Crop","Show a whole studio; or one hand with clay, very close"],["Color","Yellow on black; or soft clay colors"],["Words","“Open Studios”; or “Come in. It’s free.”"],["Layout","Centered; or one strong column on the left"]]},
-      "Moving the same headline a little higher is not a new idea. It is a version of the same idea. Lesson 9 is about versions."
+      "Moving the same headline a little higher only gives you a version of the same idea. Lesson 9 is about versions."
     ]},
     {h:"Eight in eight", body:[
       {h:"Your turn 1"},
@@ -523,7 +523,7 @@ ICA.addUnit({
         "The **parallel** group made three prototypes, got feedback on all three, then made two more, then the final ad."
       ]},
       "The parallel group’s final ads got more clicks when they ran online, and experts rated them higher. Their prototypes were more different from one another, and they felt more confident about design afterward. Eight of the 17 people in the serial group described the feedback as negative; nobody in the parallel group did.",
-      "The researchers suggest a reason: when you have several ideas, feedback is about the ideas, not about you. This way of working is called **[[parallel-prototyping|parallel prototyping]]**. It was one study of non-professionals, so treat it as good evidence, not as a law."
+      "The researchers suggest a reason: when you have several ideas, feedback feels less personal. This way of working is called **[[parallel-prototyping|parallel prototyping]]**. It was one study of non-professionals, so treat it as good evidence, not as a law."
     ]},
     {h:"Narrowing with criteria", body:[
       "Now switch to convergent thinking. Don’t choose by what you like best. Choose by what the brief needs.",
@@ -538,7 +538,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Idea 2, big flag: stops 3, free 1, friendly 2 = 6\nIdea 3, OPEN alone: stops 3, free 1, friendly 2 = 6\nIdea 6, “Come in. It’s free.”: stops 2, free 3, friendly 3 = 8\nIdea 5, big photo: stops 2, free 1, friendly 2 = 5\n(the other four scored 4 or 5)\nTop three: 6, 2 and 3.\n6 might work because it speaks to people who think they don’t belong.\n2 might work because the flag is what visitors follow on the day.\n3 might work because one big word reads from far away.\nCombination: the big yellow flag of idea 2 with the words “Come in. It’s free.” from idea 6.", label:"Example answer to Your turn 2"},
-      "Notice that the winner isn’t the most striking idea. It is the one that best answers the problem statement. The combination keeps the striking part of another idea too."
+      "Notice that the winner is the idea that best answers the problem statement, even if another one is more striking. The combination keeps the striking part of another idea too."
     ]},
     {h:"Three directions in the lab", body:[
       "Now build your top three ideas quickly, side by side, as the parallel group did.",
@@ -825,7 +825,7 @@ ICA.addUnit({
     ]},
     {h:"Problem, not prescription", body:[
       "The author Neil Gaiman gave writers a rule in *The Guardian* in 2010: “when people tell you something’s wrong or doesn’t work for them, they are almost always right. When they tell you exactly what they think is wrong and how to fix it, they are almost always wrong.” It is a strong claim, and designers quote it often.",
-      "A gentler version: people are good at noticing that something doesn’t work, and less good at knowing why or how to fix it. So when you get a **prescription** (“make it red”), look for the **problem** behind it.",
+      "A more careful version: people are good at noticing that something doesn’t work, and less good at knowing why or how to fix it. So when you get a **prescription** (“make it red”), look for the **problem** behind it.",
       {table:[["They said","Ask","The problem might be"],["“Make the logo bigger.”","“What did you look for first?”","They couldn’t tell who the event is from."],["“Use red.”","“What feeling is missing?”","It looks too quiet for a festival."],["“Add more information.”","“What did you want to know and not find?”","The parking question isn’t answered."]]},
       "Questions such as “What did you notice first?”, “Where did you get stuck?” and “What were you hoping to see?” help people show you the problem. Sometimes their solution is the right one. You can only know after you understand the problem."
     ]},
@@ -843,7 +843,7 @@ ICA.addUnit({
       "Feedback is most useful when you ask for the right kind at the right time.",
       {table:[["Stage","Ask about","Don’t ask yet about"],["Rough sketches","The idea, the main message, what leads","Colors, typefaces, spelling"],["A built draft","Hierarchy, readability, feeling","Tiny spacing"],["Nearly final","Details, mistakes, contrast, spelling","Starting again with a new idea"]]},
       "Say it at the start: “These are rough sketches. I want to know which idea makes you want to come. Please ignore the colors.”",
-      "Ask different people different questions. People from the **audience** show you what they understand and feel. The **client** tells you whether it meets their goals. Other **designers** can spot craft problems. Your best friend is kind, but may not be your audience."
+      "Ask different people different questions. People from the **audience** show you what they understand and feel. The **client** tells you whether it meets their goals. Other **designers** can spot craft problems. Your best friend means well, but may not be your audience."
     ]},
     {h:"A feedback log", body:[
       "After a critique you may have twenty comments. Don’t try to act on all of them at once. Put them in a **[[feedback-log|feedback log]]**: a simple table with one row per comment.",
@@ -1166,7 +1166,7 @@ ICA.addUnit({
       {list:[
         "Print it at real size and hold it up, or tape it to a wall and step back two meters.",
         "Show a social post on a phone, inside a feed, not alone on a large screen.",
-        "Use a **[[mockup|mockup]]** (Unit 10): the design placed into a photo of the real setting. Make it honest: the same size and light as in real life."
+        "Use a **[[mockup|mockup]]** (Unit 10): the design placed into a photo of the real setting. Make it realistic: the same size and light as in real life."
       ]},
       "A **[[presentation-board|presentation board]]** puts the design next to its context on one page: the brief in a few words, the design, and two or three reasons. It is useful when you can’t be in the room."
     ]},
@@ -1564,7 +1564,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Who: a note at the library and the school gate: “Never been to Kiln Street Studios? Help us make our poster. 45 minutes, Saturday 10 a.m., tea and cake, and a free clay workshop place.” Only a first name is needed to sign up.\nThanks: tea and cake, and a free place at a clay workshop during the open weekend.\nConsent: “We will use your words and ideas to make the poster. We won’t photograph faces or write down your names unless you want credit. You can stop at any time.”\nActivities: 10 min: each person picks five moodboard cards that feel “welcoming” and says why. 15 min: rank six possible headlines, then rewrite the best one in their own words. 15 min: sketch “the poster I would stop for” on A5 paper.\nShare back: send the final poster to everyone who came, with a thank-you, before it goes up.", label:"Example answer to Your turn 2"},
-      "Notice the consent sentence: it says what happens to people’s words, and that they can stop. Also notice that the thanks is something people value, not an afterthought."
+      "Notice the consent sentence: it says what happens to people’s words, and that they can stop. Also notice that the thanks is something people value."
     ]},
     {h:"A co-designed round", body:[
       "Imagine that your session gave these results. You will use them to revise your poster.",
@@ -1578,7 +1578,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Headline: “Come and see artists at work.” 54 pt, bold, clay brown, top left.\nUnder it: “Kiln Street Open Studios · the old pottery factory on Kiln Street” 20 pt.\nImage: my photo of hands shaping clay, in a frame on the right half, Fill the frame.\nMiddle: “18 artists open their doors · Free, and everyone is welcome · Families and children too”.\nBottom strip in yellow: “Sat and Sun, October 9 and 10 · 11 a.m. to 5 p.m.”, with “Step-free entrance by the side gate” and the website in a smaller line.\nCompare: the old headline spoke to cost; the new one speaks to curiosity, in a neighbor’s words.", label:"Model answer to Your turn 3"},
-      "The best line on this poster was written by a neighbor, not by the designer. That is what co-design can do."
+      "The best line on this poster was written by a neighbor. That is what co-design can do."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Calling a vote on finished options “co-design”","Name it honestly: consulting"],["Inviting only friends","Invite the people the design is for, especially those usually missed"],["No thanks, or thanks as an afterthought","Plan a fair incentive in advance"],["Collecting names and photos “just in case”","Collect only what you need, with consent"],["Never showing people the result","Share back and credit people who want it"]]}
@@ -1710,7 +1710,7 @@ ICA.addUnit({
       "A short script helps the facilitator:",
       {ex:"Facilitator: “Thank you for coming. We have 30 minutes. [Name] will show a poster and read its goal. We go in four steps. First, what stood out for you. Then [name] asks three questions. Then you ask neutral questions, with no opinion inside. Last, opinions, but only if [name] says yes. [Name] decides what to change. Let’s start.”", label:"A facilitator’s opening"},
       {list:[
-        "If someone gives an opinion too early, the facilitator says kindly: “Hold that one for step 4. Can you make it a question for now?”",
+        "If someone gives an opinion too early, the facilitator says: “Hold that one for step 4. Can you make it a question for now?”",
         "If the designer starts to defend the poster, the facilitator says: “Let’s just note that, and keep listening.”",
         "**Online:** share the poster on screen at its real size, or send it before the call. Use the chat for silent statements of meaning in step 1, so everyone writes at the same time."
       ]},
@@ -1723,7 +1723,7 @@ ICA.addUnit({
         "**See it as people will.** Print it, or show it on your phone at its real size. Stand two meters away from a wall, or hold the phone at arm’s length.",
         "**Squint test** in the lab, and look at it in gray: take a black-and-white photo of it. Does the hierarchy still work?",
         "**Flip it.** Many phone photo editors can mirror a picture. A mirrored design looks new, and mistakes in balance jump out.",
-        "**Do the four steps yourself, in writing.** Write statements of meaning as a stranger would. Answer your three questions honestly. Write neutral questions to yourself. Then give yourself one opinion with a reason linked to the brief.",
+        "**Do the four steps yourself, in writing.** Write statements of meaning as a stranger would. Answer your three questions. Write neutral questions to yourself. Then give yourself one opinion with a reason linked to the brief.",
         "**Get one outside view.** Send the poster to one person by message with your three questions, or do a five-second test (Unit 1) with anyone nearby. One answer is better than none."
       ]}
     ]},

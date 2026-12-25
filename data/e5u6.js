@@ -28,7 +28,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"From words to phrases", body:[
-      {lead:"A sentence is not a row of words. It is built in layers: words make phrases, phrases make clauses, and clauses make sentences."},
+      {lead:"A sentence is built in layers: words make phrases, phrases make clauses, and clauses make sentences."},
       "A [[hew-phrase|phrase]] is a word or a group of words that works as one unit in a sentence. Look at this sentence: *The new teacher from Kenya spoke to the students.* You can feel that *the new teacher from Kenya* belongs together. Three simple tests show it.",
       {list:[
         "**Answer test.** *Who spoke to the students?* A natural short answer is *The new teacher from Kenya.* A group of words that can answer a question on its own is usually a unit.",
@@ -124,7 +124,7 @@ ICA.addUnit({
       ["*The results of the survey are surprising*, because the head, *results*, is plural.","The verb agrees with the head, *results*. *Of the survey* is only a dependent."],
       ["*The result of the survey is surprising*, because a subject with *of* can only be singular.","This correction changes the meaning. Priya meant several results, so she needs the plural head."]
     ]),
-    {id:"e5u6-l1-x8", type:"explain", q:"Hana, a learner of English, writes: “The box of chocolates are open.” She asks: “Chocolates is plural and it is next to the verb. Why is *are* wrong?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say which word is the head and what the head does to the verb.", model:"The verb agrees with the head of the subject, not with the nearest noun. In *the box of chocolates*, the head is *box*, because the phrase is about a box. *Of chocolates* is a dependent that describes what is in the box. *Box* is singular, so the verb is *is*: *The box of chocolates is open.* A quick test is to remove the dependent: *The box is open* sounds right, and *The box are open* does not.", points:["Says that the verb agrees with the head of the subject, not the nearest noun", "Names *box* as the head and *of chocolates* as a dependent", "Uses the omission test or gives the corrected sentence", "Keeps the tone kind and simple"]}
+    {id:"e5u6-l1-x8", type:"explain", q:"Hana, a learner of English, writes: “The box of chocolates are open.” She asks: “Chocolates is plural and it is next to the verb. Why is *are* wrong?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say which word is the head and what the head does to the verb.", model:"The verb agrees with the head of the subject, even when another noun is nearer. In *the box of chocolates*, the head is *box*, because the phrase is about a box. *Of chocolates* is a dependent that describes what is in the box. *Box* is singular, so the verb is *is*: *The box of chocolates is open.* A quick test is to remove the dependent: *The box is open* sounds right, and *The box are open* does not.", points:["Says that the verb agrees with the head of the subject, not the nearest noun", "Names *box* as the head and *of chocolates* as a dependent", "Uses the omission test or gives the corrected sentence", "Keeps the tone kind and simple"]}
    ],
    apply:{
     intro:"These tasks use a short text of your choice and a free online dictionary. Nothing needs an account.",
@@ -290,7 +290,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 ===================== */
   {id:"e5u6-l3", title:"Why English needs a subject", minutes:55,
-   hook:{q:"In *It’s raining*, what does the word *it* refer to?", options:["The sky","The weather","The rain","Nothing: it only fills the subject position"], answer:3, reveal:"**Nothing.** *It* has no meaning of its own here. English has a strong rule: a finite clause needs a subject. When no real thing is doing anything, English fills the place with a dummy word. Japanese has no such rule. It can leave the subject out when the listener already knows it. This lesson explains both ideas and helps you teach them kindly."},
+   hook:{q:"In *It’s raining*, what does the word *it* refer to?", options:["The sky","The weather","The rain","Nothing: it only fills the subject position"], answer:3, reveal:"**Nothing.** *It* has no meaning of its own here. English has a strong rule: a finite clause needs a subject. When no real thing is doing anything, English fills the place with a dummy word. Japanese has no such rule. It can leave the subject out when the listener already knows it. This lesson explains both ideas and helps you teach them."},
    goals:[
      "State the rule that a finite English clause needs a subject, and name the exceptions",
      "Tell dummy *it* from ordinary *it*, and say when English uses each one",
@@ -327,18 +327,18 @@ ICA.addUnit({
         "**Tag test.** *There is a bus at eight, isn’t **there**?* The tag repeats *there*, the way a tag repeats a subject.",
         "**Not a place.** Existential *there* can appear with the place word in the same clause: *There’s a bus stop over there.* The first *there* is the dummy subject, and the second one names the place."
       ]},
-      "The thing that exists, *a bus*, is called the **notional subject**: it is the subject by meaning. In careful writing, the verb agrees with it: *There **are** two buses.* In everyday speech, many fluent speakers say *There’s two buses*, because *there’s* works almost like a fixed chunk. Grammars of spoken English describe this as normal in informal speech. Teachers can present it as an informal spoken form, not as an error, and point to *there are* for careful writing. Existential sentences usually introduce something **new**, so a definite phrase is odd: *There is a bus at eight* is natural, but *There is the bus at eight* is not (except in a list or a reminder: *Who could help? There’s the new teacher.*).",
+      "The thing that exists, *a bus*, is called the **notional subject**: it is the subject by meaning. In careful writing, the verb agrees with it: *There **are** two buses.* In everyday speech, many fluent speakers say *There’s two buses*, because *there’s* works almost like a fixed chunk. Grammars of spoken English describe this as normal in informal speech. Teachers can present it as an informal spoken form and point to *there are* for careful writing. Existential sentences usually introduce something **new**, so a definite phrase is odd: *There is a bus at eight* is natural, but *There is the bus at eight* is not (except in a list or a reminder: *Who could help? There’s the new teacher.*).",
       {ex:"There is a pond in the park.\n  there = dummy subject (weak: GA /ðɚ/, SSBE /ðə/)\n  is = verb\n  a pond = notional subject (new information)\n  in the park = adverbial (place)", label:"Example", mono:true}
     ]},
     {h:"Compared with Japanese: leaving the subject out", body:[
       {tip:"This note is optional. Skip it if you prefer."},
-      "Japanese does have subjects. It marks them with the particle *ga* (が): *Ame ga futte iru* (雨が降っている), “Rain is falling,” has the subject *ame* (“rain”). But Japanese often leaves the subject, and many other parts, out when the listener can work them out from the situation. This is not a mistake. It is a normal feature of the grammar, and it is very common in everyday speech.",
+      "Japanese does have subjects. It marks them with the particle *ga* (が): *Ame ga futte iru* (雨が降っている), “Rain is falling,” has the subject *ame* (“rain”). But Japanese often leaves the subject, and many other parts, out when the listener can work them out from the situation. This is a normal feature of the grammar, and it is very common in everyday speech.",
       {table:[["Japanese","Romaji","What it says","English needs"],["寒いですね。","*Samui desu ne.*","(It is) cold, isn’t it?","*It’s cold, isn’t it?*"],["学生です。","*Gakusei desu.*","(I) am a student.","*I’m a student.*"],["昨日、東京に行った。","*Kinō, Tōkyō ni itta.*","(I, we or someone else) went to Tokyo yesterday.","*I went to Tokyo yesterday.*"]]},
       "Two more facts help. First, the particle *wa* (は) marks the **topic**, what the sentence is about. The topic is often, but not always, the subject: *Zō wa hana ga nagai* (象は鼻が長い) means “As for elephants, the trunk is long.” The topic is *zō* and the subject is *hana*. Second, Japanese uses special verbs for existence, *aru* and *iru*: *Kōen ni ike ga arimasu* (公園に池があります), “In the park there is a pond.” The word for pond, *ike*, takes *ga*, which marks the subject.",
       "So the teaching message is not “Japanese has no subjects.” It is: in Japanese, a speaker can say the subject or leave it out, depending on what the listener knows. English asks the speaker to put a subject in every finite clause. When there is no real subject, English adds *it* or *there*."
     ]},
     {h:"Learner errors and short explanations", body:[
-      "These errors are common, and they have a simple cause. A kind explanation says what is good, gives the correct sentence, names the pattern, and gives more examples.",
+      "These errors are common, and they have a simple cause. A good explanation says what is right, gives the correct sentence, names the pattern, and gives more examples.",
       {table:[["Learner sentence","Better sentence","Short explanation"],["*Is raining today.*","*It’s raining today.*","English needs a subject. Use *it* when no real thing is doing the action."],["*Here is very hot.*","*It’s very hot here.*","Weather and temperature use *it*. *Here* is a place, not a subject."],["*Have a bus at eight.*","*There is a bus at eight.*","To say something exists, start with *there is* or *there are*."],["*Went to Osaka last week.*","*I went to Osaka last week.*","Say who went. Some languages, such as Japanese, can leave this out. English cannot."],["*It is many people here.*","*There are many people here.*","Use *there* to say that things exist. *It* cannot do this job."]]},
       "A practical tip: ask the learner to read the sentence and then to say **who or what** the verb is about. If the answer is “nobody” (weather, time), the English word is *it*. If the answer is “a thing that exists,” the English word is *there*. If the answer is “I” or “we,” the missing word is a real subject."
     ]},
@@ -472,7 +472,7 @@ ICA.addUnit({
     {h:"Common errors, and what to say", body:[
       "These errors come from a simple cause: the learner has not yet built the habit of the helper *do* or of inversion. Mistakes under speed are normal even for fluent speakers.",
       {table:[["Error","Correct","Cause"],["*What you want?*","*What do you want?*","There is no *do* and no inversion."],["*Did she went?*","*Did she go?*","The past is marked twice."],["*Do you can swim?*","*Can you swim?*","*Do* is used with a modal."],["*She doesn’t likes tea.*","*She doesn’t like tea.*","The *-s* stays on the main verb."],["*I wonder where is she.*","*I wonder where she is.*","The embedded question is inverted."],["*She likes tea, isn’t she?*","*She likes tea, doesn’t she?*","The tag uses the wrong auxiliary."]]},
-      "A kind way to correct is to say the right form back and give one reason: “*Did she go?* The word *did* already shows the past, so the verb is *go*.”"
+      "One way to correct is to say the right form back and give one reason: “*Did she go?* The word *did* already shows the past, so the verb is *go*.”"
     ]}
    ],
    try:[
@@ -519,7 +519,7 @@ ICA.addUnit({
       ["I’m late,","aren’t I?","*Aren’t I* is the standard tag for *I am*. *Amn’t I* is heard only in some Scottish and Irish English, and *ain’t I* is informal and nonstandard."],
       ["Let’s go,","shall we?","*Let’s* has its own special tag, *shall we*."]
     ]},
-    {id:"e5u6-l4-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, asks: “When I speak fast I say *Did you went?* Why does *did* need *go* and not *went*? I want a rule, not only a habit.” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what *did* already does, and what happens to the main verb.", model:"The rule is that the past tense is marked once. In a question with no auxiliary, English adds *do*, and the helper carries the tense: *did* is the past. The main verb then goes back to its base form, *go*. If you also say *went*, you mark the past twice. So the pattern is *Did + subject + base form*. I would add that even fluent speakers slip when they speak fast, and that the habit becomes automatic with practice.", points:["Says that *did* already marks the past tense", "Says that the main verb returns to the base form", "States the pattern *Did + subject + base form* or gives a correct example", "Reassures her kindly that speed slips are normal"]}
+    {id:"e5u6-l4-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, asks: “When I speak fast I say *Did you went?* Why does *did* need *go* and not *went*? I want a rule.” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what *did* already does, and what happens to the main verb.", model:"The rule is that the past tense is marked once. In a question with no auxiliary, English adds *do*, and the helper carries the tense: *did* is the past. The main verb then goes back to its base form, *go*. If you also say *went*, you mark the past twice. So the pattern is *Did + subject + base form*. I would add that even fluent speakers slip when they speak fast, and that the habit becomes automatic with practice.", points:["Says that *did* already marks the past tense", "Says that the main verb returns to the base form", "States the pattern *Did + subject + base form* or gives a correct example", "Reassures her that speed slips are normal"]}
    ],
    apply:{
     intro:"These tasks use a free learner dictionary, the Corpus of Contemporary American English (COCA, english-corpora.org, free with a registered account), and a short video or podcast with subtitles.",
@@ -582,7 +582,7 @@ ICA.addUnit({
     ]},
     {h:"The understood subject", body:[
       "A non-finite clause usually has **no subject of its own**. We understand a subject from the main clause. In *She wants to leave*, the one who leaves is *she*. In *Standing at the door, the guard checked the tickets*, the guard is standing.",
-      "This explains one writing problem. If the understood subject does not match, the sentence sounds strange: *Walking home, the rain started* seems to say that the rain was walking. A better sentence is *Walking home, I got wet in the rain.* The rule is a style rule, not a logic rule, because readers often understand the meaning anyway. Many writers allow it in informal writing, and teachers can explain it as a clarity problem (see Unit 1 on style choices).",
+      "This explains one writing problem. If the understood subject does not match, the sentence sounds strange: *Walking home, the rain started* seems to say that the rain was walking. A better sentence is *Walking home, I got wet in the rain.* This is a style rule, because readers often understand the meaning anyway. Many writers allow it in informal writing, and teachers can explain it as a clarity problem (see Unit 1 on style choices).",
       "Some non-finite clauses have their own subject. *For her to leave early would be rude* and *I saw him leave* both do. These are less common, and analyses of the second one differ, so you do not need them here.",
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
@@ -1018,7 +1018,7 @@ ICA.addUnit({
      ["Many languages leave it out when it is clear. Standard English needs it.","A normal finite clause in English must have its subject. There are a few exceptions, such as commands."],
      ["English can leave out any subject that the listener already knows from context.","English only allows this in a few cases, such as informal notes: *Hope you’re well.*"],
      ["Languages that leave out subjects do not have subjects at all.","These languages do have subjects. Speakers just don’t always say them."]]),
-   Q("e5u6-q24","e5u6-l3",3,"Kaito, a first-year undergraduate, writes “Went to the library yesterday.” How would you correct it kindly?",2,[
+   Q("e5u6-q24","e5u6-l3",3,"Kaito, a first-year undergraduate, writes “Went to the library yesterday.” How would you correct it politely?",2,[
      ["Tell him the sentence is fine, because the meaning is clear.","The meaning is clear, but standard written English needs the subject."],
      ["Write *Wrong: no subject* in the margin and move on.","The comment is correct, but it isn’t kind, and Kaito doesn’t get to see a good sentence."],
      ["Say the meaning is clear, give *I went…*, and say why.","Give him the corrected sentence (*I went to the library yesterday*) and explain that a normal English sentence needs a subject."],

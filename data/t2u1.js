@@ -21,7 +21,7 @@ ICA.addUnit({
    hook:{q:"You type a web address and press Enter. What does the web server usually send back first?", options:["A finished picture of the page","A text file of HTML code","Every file of the website at once","A small app that installs itself"], answer:1, reveal:"**A text file of HTML code.** The server doesn’t send a picture of the page: it sends instructions, and your browser builds the page itself. While reading that HTML, the browser finds that it needs more files (a style sheet, scripts, images) and asks for each one. In this lesson you read a tiny HTML file, then write and change one yourself."},
    goals:[
      "Say what a server sends and what the browser does with it",
-     "Read a tiny piece of HTML: tags, text, opening and closing",
+     "Read a short piece of HTML: tags, text, opening and closing",
      "Write a two-line page in the Web Lab and change it",
      "Count the files a small page needs"
    ],
@@ -39,7 +39,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 362"><defs><marker id="t2u1a9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="10" y="8" width="320" height="98" rx="8" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Web server</text><text class="s" x="170" y="47" text-anchor="middle">stores the site’s files</text><rect class="d-panel" x="20" y="60" width="94" height="32" rx="6" stroke-width="1.5"/><text x="67" y="81" text-anchor="middle">index.html</text><rect class="d-panel" x="123" y="60" width="94" height="32" rx="6" stroke-width="1.5"/><text x="170" y="81" text-anchor="middle">style.css</text><rect class="d-panel" x="226" y="60" width="94" height="32" rx="6" stroke-width="1.5"/><text x="273" y="81" text-anchor="middle">photo.jpg</text><path class="d-ink" d="M67 94 L67 136" stroke-width="2" marker-end="url(#t2u1a9)"/><path class="d-ink" d="M170 94 L170 136" stroke-width="2" marker-end="url(#t2u1a9)"/><path class="d-ink" d="M273 94 L273 136" stroke-width="2" marker-end="url(#t2u1a9)"/><text class="s" x="170" y="158" text-anchor="middle">one request and one response per file</text><rect class="d-lup" x="10" y="170" width="320" height="184" rx="8" stroke-width="2"/><text x="170" y="192" text-anchor="middle">Your browser builds the page</text><rect class="d-panel" x="40" y="204" width="260" height="138" rx="6" stroke-width="1.5"/><rect class="d-gold" x="56" y="216" width="170" height="20" rx="3" stroke-width="1.5"/><rect class="d-softf" x="56" y="246" width="226" height="7" rx="3"/><rect class="d-softf" x="56" y="261" width="196" height="7" rx="3"/><rect class="d-sage" x="56" y="278" width="120" height="52" rx="4" stroke-width="1.5"/><text class="s" x="116" y="309" text-anchor="middle">photo</text><text class="s" x="240" y="300" text-anchor="middle">heading,</text><text class="s" x="240" y="316" text-anchor="middle">text, photo</text></svg>', alt:"At the top, a web server stores three files: index.html, style.css and photo.jpg. An arrow leads down from each file, labeled one request and one response per file. At the bottom, your browser builds the page: a heading, two lines of text and a photo.", cap:"The server sends separate files. The browser puts them together on the visitor’s device."},
       "This explains things that puzzle beginners. The same page can look different on a phone and a laptop, because each browser lays it out for its own screen. And a mistake in your code shows up only when a browser tries to follow it.",
-      {key:"A web page isn’t sent as a page. It’s sent as files, and the browser builds the page from them."}
+      {key:"A web page is sent as files, and the browser builds the page from them."}
     ]},
     {h:"Your first look at HTML", body:[
       "The first file the server sends is written in [[html|HTML]]. HTML is a way of marking text so a browser knows what each part **is**. Here is a complete, tiny piece of HTML for our practice site, a community garden. It has two lines:",
@@ -73,7 +73,7 @@ ICA.addUnit({
         "At the end of the paragraph, add a few words of your own, before `</p>`. They should appear in the Preview in normal text.",
         "Add a third line: `<p>Everyone is welcome.</p>`. A second paragraph should appear under the first one."
       ]},
-      "Your page no longer says Green Corner Garden, so **Check** would now complain. That’s fine: your ✓ for the challenge stays. To try other code from now on, use the Web Lab’s **Blank page**. It has a tab each for HTML, CSS and JavaScript, a live Preview, a Console, and nothing to pass or grade. Whatever you write there stays on this device until you change it. **Start again** brings back its starting example."
+      "Your page no longer says Green Corner Garden, so **Check** would now complain. Your ✓ for the challenge stays. To try other code from now on, use the Web Lab’s **Blank page**. It has a tab each for HTML, CSS and JavaScript, a live Preview, a Console, and nothing to pass or grade. Whatever you write there stays on this device until you change it. **Start again** brings back its starting example."
     ]},
     {h:"One page, many files", body:[
       "Most pages need more than one file. While the browser reads the HTML, it finds lines that name **other** files, and it asks the server for each one. MDN sorts the files of a website into two groups:",
@@ -255,7 +255,7 @@ ICA.addUnit({
       ]},
       "The codes come in families. The first digit tells you which: **2**xx means success, **3**xx a redirect (go somewhere else), **4**xx a problem with the request (often the address) and **5**xx a problem on the server.",
       "When you build sites, **404 is the one you’ll meet most**. It almost always means that an address in your code doesn’t match a real file. Lessons 5 and 6 are about preventing it.",
-      {tip:"A 404 on your own page isn’t a disaster or a sign of hacking. It’s the server saying, precisely, “I looked where you told me and found nothing.” Compare the address with the real file name, letter by letter."},
+      {tip:"A 404 on your own page is the server saying, precisely, “I looked where you told me and found nothing.” Compare the address with the real file name, letter by letter."},
       {h:"Your turn 2"},
       {ol:[
         "Open a website you know in your phone’s browser, such as a news site or a store.",
@@ -514,7 +514,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · One page from three files ===================== */
   {id:"t2u1-l7", title:"One page from three files, and when one breaks", minutes:70,
-   hook:{q:"A page’s style sheet (its CSS file) fails to load. What do visitors see?", options:["A blank white screen","An error message instead of the page","The content, in the browser’s plain default styles","Nothing, until they refresh"], answer:2, reveal:"**The content, in plain default styles:** black text in a basic font, big bold headings, blue underlined links. HTML carries the content and CSS only the look, so losing CSS makes a page plain, not empty. This lesson joins the three languages into one page, then breaks each one on purpose so you know what each kind of failure looks like."},
+   hook:{q:"A page’s style sheet (its CSS file) fails to load. What do visitors see?", options:["A blank white screen","An error message instead of the page","The content, in the browser’s plain default styles","Nothing, until they refresh"], answer:2, reveal:"**The content, in plain default styles:** black text in a basic font, big bold headings, blue underlined links. HTML carries the content and CSS only the look, so losing CSS only makes a page plain. This lesson joins the three languages into one page, then breaks each one so you know what each kind of failure looks like."},
    goals:[
      "Connect a CSS file and a JavaScript file to an HTML page",
      "Predict what a page looks like and does when one of the three is missing",
@@ -557,7 +557,7 @@ ICA.addUnit({
     {h:"HTML guesses", body:[
       "The three languages react to mistakes in completely different ways. Knowing this saves hours of confusion.",
       "**HTML guesses.** Browsers never refuse to show a page because of an HTML mistake. They follow repair rules written in the HTML standard and carry on, but their guess may not be what you meant. Here the closing `</h1>` is missing:",
-      {code:'<h1>Café Luna\n<p>Fresh bread every morning.</p>\n<p>Open 7 to 3.</p>', lang:"html", label:"Broken on purpose", weblab:"wl-scratch", cap:"The browser keeps the heading open until the end, so it puts both paragraphs **inside** the heading. Everything turns large and bold."},
+      {code:'<h1>Café Luna\n<p>Fresh bread every morning.</p>\n<p>Open 7 to 3.</p>', lang:"html", label:"Broken example", weblab:"wl-scratch", cap:"The browser keeps the heading open until the end, so it puts both paragraphs **inside** the heading. Everything turns large and bold."},
       {h:"Your turn 2"},
       {ol:[
         "Open the Web Lab **Blank page** (the **Try in Web Lab** link above the code). In the **HTML** tab, delete everything that is there.",
@@ -570,7 +570,7 @@ ICA.addUnit({
     ]},
     {h:"CSS skips", body:[
       "**CSS skips.** When the browser meets a declaration it can’t understand, it ignores that declaration and carries on with the next one. A single missing semicolon can make it skip two:",
-      {code:'h1 {\n  color: #8a3b12\n  font-size: 40px;\n}\np {\n  line-height: 1.5;\n}', lang:"css", label:"Broken on purpose", cap:"Without the semicolon after `#8a3b12`, the browser reads `color: #8a3b12 font-size: 40px` as one value. That value makes no sense, so it drops the whole thing: neither the color nor the size applies. The `p` rule still works."},
+      {code:'h1 {\n  color: #8a3b12\n  font-size: 40px;\n}\np {\n  line-height: 1.5;\n}', lang:"css", label:"Broken example", cap:"Without the semicolon after `#8a3b12`, the browser reads `color: #8a3b12 font-size: 40px` as one value. That value makes no sense, so it drops the whole thing: neither the color nor the size applies. The `p` rule still works."},
       "`font-size` sets the size of the text, and `40px` means 40 pixels. `line-height` sets the space between lines. You’ll meet both again in Unit 3.",
       {h:"Your turn 3"},
       "The Web Lab challenge **Fix it: three CSS typos** has a style sheet with three mistakes. It should make the heading dark green, give the note a thin gray border and some space inside it (`padding`), and make the menu items bold.",
@@ -587,7 +587,7 @@ ICA.addUnit({
       {code:'console.log("Done");', lang:"js", label:"A message for the maker"},
       "[[console-log|`console.log(…)`]] writes a message into the browser’s **Console**: a hidden panel for messages and errors, which visitors don’t see. Makers use it to leave notes for themselves, such as “this line ran”. Lesson 9 shows where to find the Console.",
       "Now suppose a script has a **[[syntax-error|syntax error]]**: a mistake in the grammar of the code, such as a missing bracket or quote. The browser can’t understand the file at all. So **none of that script runs**, not even the lines above the mistake:",
-      {code:'const msg = document.querySelector("#msg");\nmsg.textContent = "Good morning!";\nconsole.log("Done"', lang:"js", label:"Broken on purpose", cap:"The closing `)` is missing on line 3, so lines 1 and 2 never run either. The Console reports a syntax error and points to the line."},
+      {code:'const msg = document.querySelector("#msg");\nmsg.textContent = "Good morning!";\nconsole.log("Done"', lang:"js", label:"Broken example", cap:"The closing `)` is missing on line 3, so lines 1 and 2 never run either. The Console reports a syntax error and points to the line."},
       "A different kind of JavaScript error happens while the code is running. Suppose the script from Lesson 3 is in the head **without** `defer`. Chrome’s Console then shows `Cannot read properties of null (reading 'addEventListener')`. The script looked for the button before the browser had read that far. `querySelector` found nothing, and JavaScript’s word for “nothing here” is [[null-value|`null`]]. You can’t listen to nothing, so the script stopped there. Other browsers word it differently. Adding `defer` fixes it.",
       {h:"Your turn 4"},
       {ol:[
@@ -656,7 +656,7 @@ ICA.addUnit({
     ]},
     {id:"t2u1-l2-x7", type:"explain", q:"On a slow connection, a café’s CSS and JavaScript files fail to load, but the HTML arrives. Explain what visitors see, and why makers put essential content such as opening hours in the HTML.", hint:"What is each language’s job? Which one is the page itself?", model:"Each language has its own job. HTML says what the content is. CSS decides how it looks. JavaScript makes it respond. Because they are separate, the page degrades instead of disappearing. Without CSS, visitors still get all the content in the browser’s default styles: a basic font, big headings, blue underlined links, one long column. Without JavaScript, buttons don’t respond. That is why essential content goes in the HTML. Opening hours written there reach every visitor. Hours added only by a script are lost if the script fails. This is progressive enhancement.", points:["Names the three jobs: content (HTML), look (CSS), behavior (JavaScript)","Says the content still shows, plainly styled, without CSS","Says interactive parts stop working without JavaScript","Says essential content belongs in the HTML (progressive enhancement)"]}
    ],
-   apply:{intro:"Break a page on purpose, three ways, so you’ll recognize each kind of failure later. You can do all of it in the Web Lab.", tasks:[
+   apply:{intro:"Break a page in three ways, so you’ll recognize each kind of failure later. You can do all of it in the Web Lab.", tasks:[
      {t:"Break it, three ways", how:[
        "In **Color a heading**, add a second declaration under the color, such as `font-size: 48px;`. Then delete the semicolon after the color. Which styles stop working? Put it back.",
        "On the Web Lab **Blank page**, in the **HTML** tab, write a paragraph with a word in **bold**: `<p>Open <b>every</b> day</p>`. `<b>` makes text bold. Now delete `</b>` and add a second paragraph under it. What happens to the second paragraph? Put `</b>` back.",
@@ -720,7 +720,7 @@ ICA.addUnit({
         "**A path that starts with `/`** means “the top of the drive” here, not “the top of my site”, so it breaks (Lesson 6).",
         "**Some JavaScript features** are blocked on file URLs for security reasons. Later units show how to run a small test server when you need one."
       ]},
-      {tip:"On a phone, opening an HTML file from storage is awkward or impossible in many browsers. That’s fine: the Web Lab runs your code directly, and Lesson 7 shows an online editor with separate boxes for the three files."}
+      {tip:"On a phone, opening an HTML file from storage is awkward or impossible in many browsers. You can still practice: the Web Lab runs your code directly, and Lesson 7 shows an online editor with separate boxes for the three files."}
     ]},
     {h:"Naming files so they never break", body:[
       "MDN’s rule of thumb: write folder and file names **in lowercase, with no spaces, and with words separated by hyphens**. Each part matters:",
@@ -1153,7 +1153,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Every page is open to read", body:[
-      {lead:"The quickest way to learn how the web is built is to look at how real pages are built. Browsers make that easy on purpose."},
+      {lead:"The quickest way to learn how the web is built is to look at how real pages are built. Browsers have tools for that."},
       "Your turn 1 works on an **Android phone or a computer**. Your turns 2 and 5 **need a computer**.",
       "Everything that runs in your browser arrives as [[source-code|source code]]: HTML, CSS and JavaScript. Your browser can show you all of it. What you **can’t** see is anything that stays on the server: the programs that build pages, the databases behind a store, other people’s data, passwords. Reading a page’s code is normal, legal and how many web developers learned.",
       "Reading isn’t copying, though. A site’s text, images and design are protected by copyright like any other creative work (see {{copyright-basics}}). Learn techniques from what you see, but don’t take whole pages, designs or articles. Small code samples that are clearly offered for reuse are different. MDN, for example, releases its code samples under CC0, so anyone may reuse them freely.",
@@ -1313,8 +1313,8 @@ ICA.addUnit({
         "`2 + 2` answers **4**: the Console works out whatever you type.",
         "`document.title` answers with the page’s title, the words on the browser tab.",
         "`document.images.length` answers with the number of images on the page.",
-        "`let h = …` finds the page’s main heading and keeps it under the name `h`. [[let|`let`]], like `const`, creates a name. The Console answers **undefined**. That is normal: making a name gives nothing back, and [[undefined|`undefined`]] is JavaScript’s word for “no value”.",
-        "`h.textContent = \"Hello!\"` changes the heading’s text on the screen. On a page with no `h1`, this line gives an error instead; that’s fine."
+        "`let h = …` finds the page’s main heading and keeps it under the name `h`. [[let|`let`]], like `const`, creates a name. The Console answers **undefined**. Making a name gives nothing back, and [[undefined|`undefined`]] is JavaScript’s word for “no value”.",
+        "`h.textContent = \"Hello!\"` changes the heading’s text on the screen. On a page with no `h1`, this line gives an error instead."
       ]},
       {h:"Your turn 1 · needs a computer"},
       {ol:[
@@ -1324,7 +1324,7 @@ ICA.addUnit({
         "Reload the page: the heading comes back. The Console changes only your copy, just like the Inspector."
       ]},
       {warn:"**Never paste code someone sends you into the Console.** Scammers use messages like “paste this to unlock free credits” to make people run code that takes over their accounts on that site. If you haven’t used the Console much, Chrome stops a paste and asks you to type `allow pasting` first. If anyone asks you to do that, stop: it’s a scam."},
-      "Don’t worry if you see red errors in the Console of big websites you didn’t make. Many sites have errors that visitors never notice. They’re the site’s problem, not your device’s."
+      "You may see red errors in the Console of big websites. Many sites have errors that visitors never notice, and they have nothing to do with your device."
     ]},
     {h:"On a phone: the Web Lab as your Console", body:[
       "Phone browsers have no Console. For your own code, the Web Lab’s **Blank page** has one: a **Console** box under the Preview. It shows the messages your code writes with `console.log` and any JavaScript errors, as they happen, with a plain explanation of each error. Its **Check my code** button adds the line number.",

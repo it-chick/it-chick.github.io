@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 1,
  "title": "Listening First",
  "icon": "👂",
- "blurb": "Start with your ears, not with a page of notes. Hear what music is made of, take a tune apart, find the beat, and see why people write music down.",
+ "blurb": "Start with your ears. Hear what music is made of, take a tune apart, find the beat, and see why people write music down.",
  "goals": [
   "Hear the beat, the melody and the harmony, and describe sound colors",
   "Tell pitch, loudness and length apart",
@@ -259,7 +259,7 @@ ICA.addUnit({
       "What did you notice first? The tapping? The tune on top? Something warm underneath? There’s no wrong answer. Different people notice different things.",
       "Now we’ll take it apart. It has three parts, and each one does its own job at the same time.",
       {
-       "tip": "No sound? Check your volume, and Settings → Sound effects. If you don’t hear well, or it’s a quiet hour, open **In words** under a button. You can also rest your fingertips on the phone’s speaker, or put the phone on a wooden table and feel the table. A few exercises work only by ear. If that isn’t for you, choose any answer and read why."
+       "tip": "No sound? Check your volume, and Settings → Sound effects. If you don’t hear well, or you can’t play sound now, open **In words** under a button. You can also rest your fingertips on the phone’s speaker, or put the phone on a wooden table and feel the table. A few exercises work only by ear. If that isn’t for you, choose any answer and read why."
       }
      ]
     },
@@ -359,11 +359,11 @@ ICA.addUnit({
            ]
           }
          ],
-         "say": "Drum, clap, drum, clap: sixteen sounds, all the same distance apart, like calm walking."
+         "say": "Drum, clap, drum, clap: sixteen sounds, all the same distance apart, like walking."
         }
        ]
       },
-      "That steady pulse is the **[[music-beat|beat]]**. It’s like a heartbeat or footsteps: one, and one, and one. You can feel it in your body, and often you move before you decide to.",
+      "That regular pulse is the **[[music-beat|beat]]**. It’s like a heartbeat or footsteps: one, and one, and one. You can feel it in your body, and often you move before you decide to.",
       "A drum isn’t needed for a beat. When people clap along to a song, they’ve found the beat in the song itself."
      ]
     },
@@ -991,7 +991,7 @@ ICA.addUnit({
       },
       {
        "t": "Neither of them",
-       "why": "Sound A is steady, like calm footsteps."
+       "why": "Sound A is steady, like footsteps."
       }
      ]
     },
@@ -1752,7 +1752,7 @@ ICA.addUnit({
            ]
           }
          ],
-         "say": "A bright line over one calm, open group of notes."
+         "say": "A bright line over one open group of notes."
         },
         {
          "t": "Floor 2",
@@ -1819,7 +1819,7 @@ ICA.addUnit({
         }
        ]
       },
-      "Did the melody seem to have a different feeling? Many people hear the second one as more thoughtful, or a bit cloudy. You may hear it another way, and that’s fine. The point is that layers **change each other’s sound**. When something moves under a melody, you hear the melody differently.",
+      "Did the melody seem to have a different feeling? Many people hear the second one as more thoughtful, or a bit cloudy. You may hear it another way. The point is that layers **change each other’s sound**. When something moves under a melody, you hear the melody differently.",
       "Layers also come and go. Many songs begin with one or two, and add the others later. Film music does it when a scene grows. The next time that a song suddenly feels bigger, ask yourself: which layer has just come in?"
      ]
     },
@@ -4584,7 +4584,7 @@ ICA.addUnit({
        ]
       },
       "Start with the drum. Let your foot join in when it wants to. Then try the tune with the drum, and then the tune alone. If your foot is still going in the third one, you’ve found the **[[music-beat|beat]]** by yourself.",
-      "Your foot was late, or got lost? That’s normal. Stop, breathe, wait for the pulse, and step back in."
+      "Your foot was late, or got lost? That happens to everyone at first. Stop, breathe, wait for the pulse, and step back in."
      ]
     },
     {
@@ -5208,7 +5208,7 @@ ICA.addUnit({
         }
        ]
       },
-      "And some music has **no** steady beat for a while, on purpose. In India, a raga performance often opens with a slow part called *alap*. It can have little or no drumming, and time feels stretchy. If you can’t find a beat there, your ears are fine."
+      "And some composers and players choose to have **no** steady beat for a while. In India, a raga performance often opens with a slow part called *alap*. It can have little or no drumming, and time feels stretchy. If you can’t find a beat there, your ears are fine."
      ]
     },
     {
@@ -5526,7 +5526,7 @@ ICA.addUnit({
      "id": "m1u1-l4-x7",
      "after": 7,
      "type": "explain",
-     "q": "A friend says: “I always clap wrong at concerts.” Write a kind tip in two or three sentences.",
+     "q": "A friend says: “I always clap wrong at concerts.” Write a tip in two or three sentences.",
      "model": "Wait a moment before you clap, and let your foot or your head find the pulse first. Then clap with your foot, not with the melody. If you lose it, stop and join in again: nobody minds.",
      "points": [
       "I told my friend to listen or feel first, before clapping.",
@@ -6176,7 +6176,7 @@ ICA.addUnit({
      "points": [
       "I gave a way that fits this need, such as tab or playing by ear.",
       "I said what that way leaves out, or how to fill the gap.",
-      "I spoke about staff notes as one more tool, not as a test."
+      "I spoke about staff notes as one more tool."
      ]
     }
    ],
@@ -6198,7 +6198,7 @@ ICA.addUnit({
       "how": [
        "Ask a relative, a neighbor or a friend for a tune that they learned by ear.",
        "Ask who taught it to them, and where.",
-       "If they agree, learn a small part of it, or make a voice memo on your phone. It’s fine to only write about it."
+       "If they agree, learn a small part of it, or make a voice memo on your phone. You can also just write about it."
       ],
       "write": "The tune came from… It was passed on by…"
      }

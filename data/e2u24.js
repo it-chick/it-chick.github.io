@@ -13,7 +13,7 @@ ICA.addUnit({
   read:[
     {book:"eir", where:"Chapter 11 “Protecting People”, Chapter 14 “Transnational Terrorism”, Chapter 15 “The Environment”, Chapter 17 “Managing Global Security Beyond ‘Pax Americana’” and Chapter 18 “Crossings and Candles”", note:"Chapter numbers follow the E-IR edition (and its LibreTexts copy). Read each one after the matching lesson: the lessons build the background these short chapters assume."},
     {book:"eirt", where:"Chapter 14 “Securitisation Theory” (Clara Eroukhmanoff) and Chapter 11 “Green Theory” (Hugh C. Dyer)"},
-    {book:"ospol", where:"Chapter 14 “International Relations”, sections 14.1 “What Is Power, and How Do We Measure It?” and 14.4 “Using Levels of Analysis to Understand Conflict”; Chapter 15, section 15.1 “The Problem of Global Governance”; Chapter 16, section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"The gentlest of the three books. Its examples are mostly from the United States."}
+    {book:"ospol", where:"Chapter 14 “International Relations”, sections 14.1 “What Is Power, and How Do We Measure It?” and 14.4 “Using Levels of Analysis to Understand Conflict”; Chapter 15, section 15.1 “The Problem of Global Governance”; Chapter 16, section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"The easiest of the three books. Its examples are mostly from the United States."}
   ],
   lessons:[
   /* ===================== LESSON 1 · What counts as armed conflict ===================== */
@@ -221,9 +221,9 @@ ICA.addUnit({
       "No [[great-power|great powers]] have fought each other directly since 1945. The historian John Lewis Gaddis called this the **“long peace”**, in a 1986 article and a 1987 book of that name. Whether it reflects a deeper change is one of the field’s big debates.",
       {list:[
         "**The decline view.** Two scholars made this case: the psychologist Steven Pinker (*The Better Angels of Our Nature*, 2011) and the political scientist Joshua Goldstein (*Winning the War on War*, 2011). They argued that war deaths, relative to population, fell sharply over the long run. In their view, trade, democracy, international institutions and changing norms helped.",
-        "**The skeptical view.** Bear Braumoeller (*Only the Dead*, 2019) found no clear decline in how often states start wars. Statisticians such as Pasquale Cirillo and Nassim Nicholas Taleb argued that rare, enormous wars dominate the totals. In their view, a few quiet decades are weak evidence that the risk has really fallen."
+        "**The skeptical view.** Bear Braumoeller (*Only the Dead*, 2019) found no clear decline in how often states start wars. Statisticians such as Pasquale Cirillo and Nassim Nicholas Taleb argued that rare, enormous wars dominate the totals. In their view, a few decades without a huge war are weak evidence that the risk has really fallen."
       ]},
-      {key:"Both sides use real data. They disagree about what to measure (deaths, rates or how often wars start) and how to treat rare, huge wars. That is a disagreement about method, not only about facts."},
+      {key:"Both sides use real data. They disagree about what to measure (deaths, rates or how often wars start) and how to treat rare, huge wars. That is a disagreement about method as well as facts."},
       "Each lens from {{ir-theory|Unit 25}} reads the long peace differently. A {{realism|realist}} credits nuclear deterrence and the balance of power. A {{liberalism-ir|liberal}} credits trade, democracy and institutions. A {{constructivism|constructivist}} points to a [[norm]] against conquest that has grown stronger. You will meet each of these explanations again in this unit."
     ]}
    ],
@@ -259,7 +259,7 @@ ICA.addUnit({
       {t:"The 2026 release counts indirect deaths from hunger and disease", why:"UCDP counts direct deaths from violence in every release, so the definition hasn’t changed between these two."},
       {t:"The conflict became a war between the two releases", why:"Both figures are above 1,000, so UCDP would count 2024 as a war either way. Something else explains the different numbers."}
     ]},
-    {id:"e2u24-l1-x7", after:3, type:"explain", q:"A headline reads: ‘Conflicts hit record high: the world has never been more violent.’ Explain why the first half can be true while the second half doesn’t follow.", size:"3–5 sentences", model:"The first half can be true: UCDP counted 65 state-based armed conflicts in 2025, the highest number since its records began in 1946. But a count of conflicts is not a measure of violence. Many conflicts may be small, just over the 25-death threshold, and a year with fewer conflicts can still be deadlier. By deaths, UCDP called 2025 the second-deadliest year since 1994, not a record. Rates matter too: the world’s population is more than three times larger than in 1950, and rates per person were far higher in the world wars.", points:["Says the record count of conflicts can be true", "Explains that counting conflicts is not the same as counting deaths", "Uses the death figures to show 2025 was not the most violent", "Mentions rates per person or the larger population"]},
+    {id:"e2u24-l1-x7", after:3, type:"explain", q:"A headline reads: ‘Conflicts hit record high: the world has never been more violent.’ Explain why the first half can be true while the second half doesn’t follow.", size:"3–5 sentences", model:"The first half can be true: UCDP counted 65 state-based armed conflicts in 2025, the highest number since its records began in 1946. But a count of conflicts is not a measure of violence. Many conflicts may be small, just over the 25-death threshold, and a year with fewer conflicts can still be deadlier. By deaths, UCDP called 2025 the second-deadliest year since 1994. Rates matter too: the world’s population is more than three times larger than in 1950, and rates per person were far higher in the world wars.", points:["Says the record count of conflicts can be true", "Explains that counting conflicts is not the same as counting deaths", "Uses the death figures to show 2025 was not the most violent", "Mentions rates per person or the larger population"]},
     {id:"e2u24-l1-x5", after:4, type:"mcq", q:"A classmate says: “Pinker showed war is declining, so the debate is over.” Which reply describes the debate most fairly?", options:[
       {t:"It is about method: critics found no clear fall in how often wars start.", ok:true, why:"Critics such as Braumoeller made this point. Both sides use real data, but they disagree about what to measure. They also disagree about how much a few calm decades can tell us about the risk of very large wars, because these wars are so rare that short trends are hard to read."},
       {t:"Pinker was simply wrong; war deaths have risen steadily every decade since 1945.", why:"This reply goes further than the critics do. Deaths relative to population were far lower after 1945 than in the world wars. The dispute is about what this means and whether it will last."},
@@ -294,7 +294,7 @@ ICA.addUnit({
         ["Jus ad bellum","When may a state use force at all?","UN Charter: Article 2(4) bans force. Article 51 allows self-defense. The Security Council can authorize force"],
         ["Jus in bello","How must fighting be conducted?","Hague and Geneva Conventions and customary law"]
       ]},
-      "The two families are kept apart on purpose. A state that starts a war unlawfully breaks jus ad bellum. But its soldiers, and the soldiers who resist them, must still follow jus in bello. This is called the **equal application** of the law. Without it, each side would claim its cause is just and then ignore the rules.",
+      "The two families are kept apart for a reason. A state that starts a war unlawfully breaks jus ad bellum. But its soldiers, and the soldiers who resist them, must still follow jus in bello. This is called the **equal application** of the law. Without it, each side would claim its cause is just and then ignore the rules.",
       {ex:"Imagine this case: State A invades State B without any lawful reason.\nA has broken jus ad bellum (the ban on force).\nB’s army may defend the country (self-defense, Article 51).\nBoth armies must still respect jus in bello. B’s soldiers may not attack A’s civilians, even though A started the war.", label:"Example: one war, two sets of rules"},
       {h:"Your turn 1"},
       "In your notes, write **ad bellum** or **in bello** for each question. The answers are at the start of the next part.",
@@ -483,7 +483,7 @@ ICA.addUnit({
       "Notice the pattern in both cases. The system level explains why tension was high. The state level explains why one government took a risk. The individual level explains the particular choices made at that moment."
     ]},
     {h:"Three habits for explaining a war", body:[
-      "Whatever war you study, these three habits keep an explanation honest:",
+      "Whatever war you study, these three habits keep an explanation fair:",
       {list:[
         "**Don’t confuse the spark with the fuel.** An assassination or a landing starts a war only where fuel has built up.",
         "**Don’t rely on one level.** Each level, used alone, leaves out something important.",
@@ -721,7 +721,7 @@ ICA.addUnit({
         "**Below the threshold:** most cyber operations cause disruption but no deaths. So it is unclear when, if ever, they count as an armed attack under the UN Charter.",
         "**Spillover:** malicious software built for one target can spread worldwide and hit hospitals and businesses. One example is [[ransomware|ransomware]], which locks a victim’s files until a payment is made."
       ]},
-      "International responses include UN expert groups. Their 2015 report set out voluntary norms. One example: in peacetime, states should not deliberately damage critical infrastructure that serves the public. Another response is the *Tallinn Manual* (2013, second edition 2017). In it, legal experts set out how they believe existing international law applies to cyber operations. It is an expert study, not a treaty.",
+      "International responses include UN expert groups. Their 2015 report set out voluntary norms. One example: in peacetime, states should not deliberately damage critical infrastructure that serves the public. Another response is the *Tallinn Manual* (2013, second edition 2017). In it, legal experts set out how they believe existing international law applies to cyber operations. It is an expert study, so it doesn’t bind states.",
       {h:"Your turn 3"},
       "In your notes, write 3–4 sentences: why is an attack on a hospital’s computers harder to deter than a missile attack? Check your answer against this list. (1) You use at least two of the three needs of deterrence. (2) You mention attribution. (3) You mention the threshold of armed attack. A model answer is at the start of the next part."
     ]},
@@ -769,7 +769,7 @@ ICA.addUnit({
      {t:"Find SIPRI’s latest figures and their base", how:["Open sipri.org and search for “world nuclear forces” to find the latest Yearbook summary.","Note the total, the stockpile and the deployed figures, and the date they refer to.","Pick one country and work out its share of the stockpile on the practice sheet: its stockpile in A1, the world stockpile in A2, `=A1/A2*100` in A3.","Write one sentence that gives the share with its base, source and date."], write:"Date of the figures… Total… Stockpile… Deployed… Country and its share… My sentence with base, source and date…"}
    ], proof:"A plain-language summary of four NPT articles. One country’s share of the world stockpile, written with its base, source and date."},
    read:[
-     {book:"ospol", where:"Chapter 14 “International Relations”, section 14.1 “What Is Power, and How Do We Measure It?”", note:"Gentle background on military power and deterrence."}
+     {book:"ospol", where:"Chapter 14 “International Relations”, section 14.1 “What Is Power, and How Do We Measure It?”", note:"Simple background on military power and deterrence."}
    ]
   },
   /* ===================== LESSON 7 · Security for whom? ===================== */
@@ -783,7 +783,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Security for whom, and from what?", body:[
-      {lead:"What makes you feel secure? A lock on the door, perhaps. But also a steady income, clean water, a working hospital and the freedom to speak your mind."},
+      {lead:"What makes you feel secure? A lock on the door, perhaps. But also a regular income, clean water, a working hospital and the freedom to speak your mind."},
       "Lesson 6 looked at the traditional answer of security studies: the **state** must be safe from **military** threats posed by other states. Since the end of the Cold War, scholars have **widened** that agenda to new threats: disease, climate change, economic collapse, crime. They have also **deepened** it to new things to protect: people, communities, even the planet.",
       {table:[
         ["Question","Traditional view","Widened view"],
@@ -827,7 +827,7 @@ ICA.addUnit({
     ]},
     {h:"Terrorism: why the definition is contested", body:[
       "**Answer to Your turn 2.** The **actor** is the interior minister. The **referent object** is “our democracy”. The **audience** is parliament (and the public behind it). The **extraordinary measures** are powers to shut websites without a court order. The move succeeds if parliament accepts the claim and grants the powers. If it refuses, it was only a securitizing move.",
-      "There is still **no agreed international definition** of [[terrorism]]. A UN committee set up in 1996 began work on a draft comprehensive convention in 2000. States have not yet finished it. Instead, 19 universal legal instruments (1963–2014) each ban specific acts. These include hijacking planes, taking hostages, bombings and financing terrorism.",
+      "There is still **no agreed international definition** of [[terrorism]]. A UN committee set up in 1996 began work on a draft comprehensive convention in 2000. States have not yet finished it. For now, 19 universal legal instruments (1963–2014) each ban specific acts. These include hijacking planes, taking hostages, bombings and financing terrorism.",
       "Why so hard? Two sticking points recur. Should armed struggles for [[self-determination]] or against foreign occupation be excluded? And can a state’s own armed forces commit terrorism? The saying “One person’s terrorist is another’s freedom fighter” captures the problem. Apartheid South Africa officially labeled Nelson Mandela’s ANC terrorist. Mandela himself stayed on a US terrorism watch list until 2008.",
       "Most scholarly definitions share five elements:",
       {list:[
@@ -921,7 +921,7 @@ ICA.addUnit({
       "The Norwegian peace researcher Johan Galtung drew this line in 1969. [[negative-peace|Negative peace]] is the absence of direct violence: the guns are silent. [[positive-peace|Positive peace]] is the presence of fair institutions and relationships that remove the reasons for violence.",
       "Galtung also named **structural violence**: harm built into unequal systems, such as poverty or exclusion. No one fires a shot, but people are still harmed. Positive peace means reducing structural violence too.",
       "The difference matters because a ceasefire that leaves the original grievances untouched can collapse. Much of the work in this lesson and the next is about turning negative peace into positive peace.",
-      {key:"Ending fighting is the first step toward peace, not the whole of it."},
+      {key:"Ending fighting is only the first step toward peace."},
       {h:"Your turn 1"},
       "In your notes, write **negative peace** or **positive peace** for each imaginary situation, with one reason. The answers are at the start of the next part.",
       {ol:[
@@ -1066,7 +1066,7 @@ ICA.addUnit({
     ]},
     {h:"Does peacekeeping work? Reading the evidence", body:[
       "To test whether peacekeeping works, you can’t just compare places with and without peacekeepers. Missions are not sent at random. If they went only to easy cases, peace would last longer there anyway. This problem is called **selection**: the cases that get a treatment may differ from those that don’t.",
-      "In *Does Peacekeeping Work?* (2008), Virginia Page Fortna dealt with this problem. She found that peacekeepers were usually sent to the **harder** cases, not the easy ones. Even so, peace tended to last longer where they were deployed. Later studies found that larger missions are associated with fewer civilian deaths.",
+      "In *Does Peacekeeping Work?* (2008), Virginia Page Fortna dealt with this problem. She found that peacekeepers were usually sent to the **harder** cases. Even so, peace tended to last longer where they were deployed. Later studies found that larger missions are associated with fewer civilian deaths.",
       {ex:"Claim: “Peace lasted longer where peacekeepers went.”\nPossible other explanation: peacekeepers went only to easy cases.\nTest: compare how hard the cases were before peacekeepers arrived.\nFortna’s finding: missions went mostly to harder cases, so selection isn’t the reason for the result.", label:"Example: a claim and its evidence"}
     ]},
     {h:"Spotting selection in other claims", body:[
@@ -1923,7 +1923,7 @@ ICA.addUnit({
      {t:"Check the high seas treaty", how:["Search for “BBNJ Agreement” on the UN website (un.org). It is the treaty on biodiversity beyond national jurisdiction.","Note when it entered into force and roughly how many states have joined.","Find one rule it sets, for example on protected areas at sea.","Write which of Ostrom’s features this rule tries to supply for the high seas."], write:"Date in force… Number of parties (and the date of that number)… One rule… Which feature it supplies…"}
    ], proof:"A local collective action problem analyzed with Ostrom’s features, with one suggestion. Notes on the high seas treaty and the feature one of its rules supplies."},
    read:[
-     {book:"ospol", where:"Chapter 15 “International Law and International Organizations”, section 15.1 “The Problem of Global Governance”", note:"Read it after this lesson: a gentle account of the tragedy of the commons and why global governance is hard."}
+     {book:"ospol", where:"Chapter 15 “International Law and International Organizations”, section 15.1 “The Problem of Global Governance”", note:"Read it after this lesson: an easy account of the tragedy of the commons and why global governance is hard."}
    ]
   },
   /* ===================== LESSON 11 · Climate and health ===================== */
@@ -2114,7 +2114,7 @@ ICA.addUnit({
         "**Listen to people who remember differently.** State their view the way they would, before you disagree."
       ]},
       "**Where next?** The natural next step is **International Studies**. Its **Unit 1, Global political history since 1900**, goes deeper into the century you studied, with the debates between historians. Other International Studies units cover security and peace, human rights, development, migration, the environment and world regions. They will use every tool you built here.",
-      {key:"IR isn’t only about presidents and armies. It is about how billions of people, through states, organizations and their own actions, share one planet."}
+      {key:"IR is about how billions of people, through states, organizations and their own actions, share one planet."}
     ]}
    ],
    try:[

@@ -301,7 +301,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Durkheim, Weber and Du Bois ===================== */
   {id:"e2u1-l6", title:"Durkheim, Weber, Du Bois: two ways of knowing", minutes:70,
-   hook:{q:"Karl Marx explained society through who owns the land and the factories. When Max Weber explained the rise of capitalism, what extra ingredient did he point to?", options:["Steam engines and new machines","Religious beliefs about work and saving","Gold and silver from overseas","Fast-growing city populations"], answer:1, reveal:"**Religious beliefs.** In *The Protestant Ethic* Weber argued that beliefs about disciplined work and saving helped capitalism grow, not only material conditions. Historians still debate his argument. It shows that sociology’s founders disagreed about what drives society. This lesson sets three of them side by side, and the two ways of doing research they left behind."},
+   hook:{q:"Karl Marx explained society through who owns the land and the factories. When Max Weber explained the rise of capitalism, what extra ingredient did he point to?", options:["Steam engines and new machines","Religious beliefs about work and saving","Gold and silver from overseas","Fast-growing city populations"], answer:1, reveal:"**Religious beliefs.** In *The Protestant Ethic* Weber argued that beliefs about disciplined work and saving helped capitalism grow, together with material conditions. Historians still debate his argument. It shows that sociology’s founders disagreed about what drives society. This lesson sets three of them side by side, and the two ways of doing research they left behind."},
    goals:[
      "Explain how Durkheim used group rates as evidence",
      "Explain Weber’s idea of verstehen and write questions that seek meaning",
@@ -312,7 +312,7 @@ ICA.addUnit({
     {h:"Durkheim: rates as social facts", body:[
       {lead:"Three founders, three answers to one question: how should we study society?"},
       "**{{emile-durkheim|Émile Durkheim}}** (1858–1917) was a French sociologist who helped make sociology a university subject. In *The Rules of Sociological Method* (1895) he argued that sociology studies **[[social-fact|social facts]]** (Lesson 1). These are laws, customs, values and beliefs that exist outside any one person and shape how people act.",
-      "In *Suicide* (1897) he tested this idea on an act that seems completely private. He used official statistics from several European countries and compared suicide rates between groups. The rates were steady from year to year, and they differed between groups, for example between religious groups and between married and unmarried people.",
+      "In *Suicide* (1897) he tested this idea on an act that seems completely private. He used official statistics from several European countries and compared suicide rates between groups. The rates stayed about the same from year to year, and they differed between groups, for example between religious groups and between married and unmarried people.",
       "His explanation was social. Rates depended on two things. The first was how strongly people were **integrated** into groups, meaning tied to other people. The second was how strongly they were **regulated**, meaning guided by shared rules. Groups with very weak ties had higher rates. So did times when the usual rules broke down, such as a sudden economic crisis.",
       {key:"Durkheim explained rates, not individual acts. A rate is a fact about a group."}
     ]},
@@ -433,7 +433,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Functionalism and conflict theory ===================== */
   {id:"e2u1-l3", title:"Functionalism and conflict theory", minutes:65,
-   hook:{q:"A road map and a subway map of the same city look very different. Which one is the true map?", options:["The road map","The subway map","Both: each shows something real, for a different purpose","Neither, because maps leave things out"], answer:2, reveal:"**Both.** Each map leaves things out on purpose so that it can show one thing clearly. Sociology’s big theories work the same way. This lesson shows two of them looking at the same things and seeing different parts of the truth."},
+   hook:{q:"A road map and a subway map of the same city look very different. Which one is the true map?", options:["The road map","The subway map","Both: each shows something real, for a different purpose","Neither, because maps leave things out"], answer:2, reveal:"**Both.** Each map leaves things out so that it can show one thing clearly. Sociology’s big theories work the same way. This lesson shows two of them looking at the same things and seeing different parts of the truth."},
    goals:[
      "Say what a theory and a paradigm are",
      "Use manifest functions, latent functions and dysfunctions to describe an institution",
@@ -566,7 +566,7 @@ ICA.addUnit({
       "Choose one setting from your own life, such as work, a class or a video call. In your notes, write one thing you do on the front stage there to manage the impression you give, and what your backstage looks like. Write only about yourself, not about other people. A model is at the start of the next part."
     ]},
     {h:"Feminist theory", body:[
-      "**Answer to Your turn 1 (a model).** “On video calls for work, I sit in front of a plain wall, turn my camera on and speak more formally. Backstage, before the call, I’m in a messy room with my camera off, checking my notes.” Any honest example of managing an impression for an audience fits.",
+      "**Answer to Your turn 1 (a model).** “On video calls for work, I sit in front of a plain wall, turn my camera on and speak more formally. Backstage, before the call, I’m in a messy room with my camera off, checking my notes.” Any real example of managing an impression for an audience fits.",
       "**[[feminist-theory|Feminist theory]]** is a family of perspectives that put **gender** at the center. They study how societies organize relationships between genders, and how this produces inequality. The textbook places feminist theory in the conflict tradition, citing the sociologist Janet Saltzman Chafetz.",
       "Feminist theory works at both levels. At the macro level it studies pay gaps, laws and who holds power. At the micro level it studies everyday life, such as who does unpaid care work at home and who is interrupted in meetings.",
       "**Critique:** early versions treated the experience of white, middle-class women as if it were every woman’s experience. That critique led to the next idea."
@@ -735,7 +735,7 @@ ICA.addUnit({
       "In your notes, write two different operational definitions of **community spirit** in a neighborhood. For each, write one thing it leaves out. A model is at the start of the next part."
     ]},
     {h:"Reliability and validity", body:[
-      "**Answer to Your turn 2 (a model).** (a) “The share of households that took part in a local event in the past year.” It leaves out people who help neighbors privately, at home. (b) “Answers to the survey question ‘If you needed help, how many neighbors could you ask?’” It leaves out what people actually do, since it records only what they say. Any definition you could count, with an honest weakness, fits.",
+      "**Answer to Your turn 2 (a model).** (a) “The share of households that took part in a local event in the past year.” It leaves out people who help neighbors privately, at home. (b) “Answers to the survey question ‘If you needed help, how many neighbors could you ask?’” It leaves out what people actually do, since it records only what they say. Any definition that you could count, with one real weakness, fits.",
       "Two words describe how good a measure is:",
       {list:[
         "**[[reliability|Reliability]]** is consistency. Does the measure give the same result when it is repeated, or used by a different researcher?",
@@ -1170,7 +1170,7 @@ ICA.addUnit({
         "any risks, and what will happen to their information",
         "that they can skip any question or stop at any time, with no penalty (the **right to withdraw**)"
       ]},
-      "Consent is ongoing, not a single signature. Research with children usually needs a parent’s or guardian’s permission as well as the child’s own agreement. Local laws and rules apply.",
+      "Consent is ongoing. A single signature isn’t enough. Research with children usually needs a parent’s or guardian’s permission as well as the child’s own agreement. Local laws and rules apply.",
       {h:"Your turn 1"},
       "You will interview a friend for 15 minutes about how shopping has changed in their lifetime. Write a consent explanation of 3–5 sentences that you could say to them. Check it against this list. A model is at the start of the next part.",
       {list:[
@@ -1208,7 +1208,7 @@ ICA.addUnit({
       "Read this practice plan. In your notes, list three things that must change before it can go ahead. The answers are at the start of the next part.",
       {ex:"Lina wants to study stress among 16-year-olds at a local school. She will hand out a survey in class without asking parents or the school. The survey will say it is about “sport”, though it is really about family problems. She will start next week and apply for ethics review afterwards.", label:"Your turn 3: the plan"}
     ]},
-    {h:"Honest research and value neutrality", body:[
+    {h:"Research integrity and value neutrality", body:[
       "**Answer to Your turn 3.** (1) Ethics review must come **before** any data are collected, not afterwards. (2) With 16-year-olds, she needs the school’s permission and usually a parent’s or guardian’s, as well as each student’s own agreement. (3) Calling it a “sport” survey is deception with no good reason; she should tell students the real topic, or get approval and plan a debriefing. A sensitive topic like family problems also needs a plan for students who become upset, such as information about where to get help.",
       "Ethics also covers how results are reported. Max Weber (Lesson 3) argued for **[[value-neutrality|value neutrality]]**: staying fair while doing and reporting research, and reporting all important findings, even those that go against your own views.",
       "Many sociologists doubt that anyone can be fully neutral. Everyone chooses topics for a reason. So the field relies on openness instead. Researchers publish their methods in detail and say who paid for a study. **Peer review** means other experts check a study before it is published. **Replication** means other researchers repeat the study.",
@@ -1247,7 +1247,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Try a short, consented interview, following this lesson’s rules. Only involve people who agree, let them skip any question, and keep what they say private.", tasks:[
-     {t:"A short, consented interview", how:["Ask a friend or family member if they would talk for 15 minutes about how something has changed in their lifetime. Examples are shopping, communication, work or travel.","Use your consent explanation from Your turn 1: what it’s for, that they can skip any question or stop at any time, and that you won’t use their name.","Ask open questions and take brief notes, not a recording, unless they agree to one.","Afterwards, write up three themes without any identifying details."], write:"Topic… How I explained consent… Three themes (no names or identifying details)…"},
+     {t:"A short, consented interview", how:["Ask a friend or family member if they would talk for 15 minutes about how something has changed in their lifetime. Examples are shopping, communication, work or travel.","Use your consent explanation from Your turn 1: what it’s for, that they can skip any question or stop at any time, and that you won’t use their name.","Ask open questions and take brief notes. Record only if they agree to it.","Afterwards, write up three themes without any identifying details."], write:"Topic… How I explained consent… Three themes (no names or identifying details)…"},
      {t:"Check a study’s ethics", how:["Find a news report about a study with people (health, education, social media).","Note whether the report says how people agreed to take part, how their identities were protected, and who paid for the study.","Write one question you would ask the researchers about ethics."], write:"The study… Consent… Identities… Funding… My question…"}
    ], proof:"Two things. First, three interview themes with no identifying details, and the consent explanation you used. Second, notes on the ethics of one reported study."},
    read:[
@@ -2444,7 +2444,7 @@ ICA.addUnit({
      {t:"Publishing participants’ names so they get credit", why:"Publishing the names would break confidentiality."},
      {t:"Repeating the study with the same people", why:"The participants would still believe the wrong story. A debriefing corrects that."}
    ]},
-   {id:"e2u1-q63", lesson:"e2u1-l10", level:2, q:"A study of a sugary drink is paid for by the company that makes it. Which practice best supports honest research?", options:[
+   {id:"e2u1-q63", lesson:"e2u1-l10", level:2, q:"A study of a sugary drink is paid for by the company that makes it. Which practice best supports trustworthy research?", options:[
      {t:"State the funder in the report, and publish the methods so others can check them", ok:true, why:"If readers know who paid and how the study was done, they can judge it for themselves. Other researchers can also repeat it."},
      {t:"Hide the funder, so readers aren’t distracted", why:"Ethics codes require researchers to say who funded a study. If they hide it, people lose trust."},
      {t:"Report only the results the company likes", why:"Value neutrality means that you report all the important findings, including the unwelcome ones."},

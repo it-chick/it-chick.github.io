@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 5,
  "title": "Staying, and Leaving Well",
  "icon": "🌉",
- "blurb": "Get by in a new language, find people who can help, act calmly when work goes wrong, ask the right tax and pension questions, and close one life properly before the next begins.",
+ "blurb": "Get by in a new language, find people who can help, know what to do when work goes wrong, ask the right tax and pension questions, and close one life properly before the next begins.",
  "goals": [
   "Make sure you’ve understood when it matters, in a language you’re still learning",
   "Choose the right place to ask for help",
@@ -467,7 +467,7 @@ ICA.addUnit({
         "**After:** look it up, say it aloud, and use it at the next errand."
        ]
       },
-      "The cook heard the same three words from every supplier, looked them up, and found that they only meant “anything else for you?”. One small phrase, five times a day.",
+      "The cook heard the same three words from every supplier, looked them up, and found that they only meant “anything else for you?”. One phrase, five times a day.",
       "Look for classes too. Some are free, but not for everyone. In Canada, for example, the government pays for classes for permanent residents and protected people, as it stood in December 2026. Someone on another kind of permission has to ask what else exists. Libraries, unions, places of worship and community centers often know.",
       {
        "tip": "By evening your head may be full. That’s a normal result of listening hard all day. An hour in your own language is rest, and it isn’t cheating."
@@ -760,7 +760,7 @@ ICA.addUnit({
      "points": [
       "Separates daily talk from high stakes",
       "Says that the interpreter helps both sides",
-      "Offers one small next step"
+      "Offers one next step"
      ],
      "size": "3–5 sentences"
     }
@@ -916,7 +916,7 @@ ICA.addUnit({
         "**“Does it cost anything,** and are you allowed to give legal advice?”"
        ]
       },
-      "This matters most for someone **without papers**, or whose permission depends on a partner or an employer. The answers really do differ between countries and between offices. A serious organization will answer all three calmly. You can ask on the phone without giving your name.",
+      "This matters most for someone **without papers**, or whose permission depends on a partner or an employer. The answers really do differ between countries and between offices. A serious organization will answer all three. You can ask on the phone without giving your name.",
       "If you aren’t safe at home, look for a free helpline in your country. [Find A Helpline](https://findahelpline.com/) lists many. Use a phone that the other person can’t check."
      ]
     },
@@ -2582,7 +2582,7 @@ ICA.addUnit({
      "points": [
       "Says that the feeling is common",
       "Compares it with an earlier arrival",
-      "Suggests one small thing to hold on to, and leaves the decision open"
+      "Suggests one thing to hold on to, and leaves the decision open"
      ],
      "size": "4–6 sentences"
     }
@@ -2634,7 +2634,7 @@ ICA.addUnit({
     "Bring the five units together in a one-page plan",
     "Use four gates to see if a plan is ready",
     "Work out the money a move needs before the first pay",
-    "Write a way out, kindly and clearly"
+    "Write a clear way out"
    ],
    "hook": {
     "q": "The nurse’s plan has a job, a flight and a flat. The savings cover exactly these. What’s missing first?",
@@ -2654,7 +2654,7 @@ ICA.addUnit({
        "lead": "You’ve reached the last page of this track, and it’s empty. It’s for a whole move."
       },
       "You’ll plan for **one person**: the cook, the online worker, a friend, or yourself. I’ll show the nurse’s plan first, from beginning to end. Then you’ll get a blank page to copy.",
-      "A plan isn’t a promise to go. A clear plan may end with “not this year” or “no, I’m staying”, and that’s a complete result. The page only has to be honest.",
+      "A plan isn’t a promise to go. A clear plan may end with “not this year” or “no, I’m staying”, and that’s a complete result. The page only has to be true.",
       "It’s practice, and general information. A real move also needs the official pages of the real countries."
      ]
     },
@@ -2771,7 +2771,7 @@ ICA.addUnit({
         "The person in the plan would agree with it."
        ]
       },
-      "For the cook, a good gate 1 says: *“My permission is approved. My partner’s is separate, and we don’t know yet if it allows work. So we count on one income.”* That’s honest, and it changes the money line.",
+      "For the cook, a good gate 1 says: *“My permission is approved. My partner’s is separate, and we don’t know yet if it allows work. So we count on one income.”* This changes the money line.",
       "For the online worker, it might say: *“A tourist permission doesn’t fit. I’m looking at B’s page for people who work remotely. If there’s nothing, I’ll choose another country or stay.”*",
       {
        "h": "Where you’ll see this"

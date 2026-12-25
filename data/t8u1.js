@@ -861,7 +861,7 @@ ICA.addUnit({
        "alt": "Four steps from top to bottom. 1, Typed: wrong key or keyboard, cafe without its accent. 2, Saved: the list has no such letter, caf and a question mark. 3, Opened: read with the wrong list, caf followed by Ã and a copyright sign. 4, Drawn: no font has this letter, caf and an empty box.",
        "cap": "The word café, and what each step can do to it"
       },
-      "Steps 3 and 4 look bad, and they’re the harmless ones. The file still holds the right numbers. Step 2 looks like a small thing, only a question mark. But the letter was never saved. It’s gone."
+      "Steps 3 and 4 look bad, and they’re the harmless ones. The file still holds the right numbers. Step 2 looks harmless, because you see only a question mark. But the letter was never saved. It’s gone."
      ]
     },
     {
@@ -1240,7 +1240,7 @@ ICA.addUnit({
       "write": "Hello! Your message arrived, but … Could you please …?"
      }
     ],
-    "proof": "One garbled text with its cause, or a kind note that you can really send."
+    "proof": "One garbled text with its cause, or a polite note that you can really send."
    },
    "sources": [
     {
@@ -1314,7 +1314,7 @@ ICA.addUnit({
        "alt": "Two characters, each drawn four times: for simplified Chinese, traditional Chinese, Japanese and Korean. The first is a box with lines inside. In the two Chinese shapes it stands on one long line. In the Japanese and Korean shapes, the line at the bottom also goes up the left side, like an L. The second character has a small corner inside its top part. The corner is on the left in simplified Chinese and on the right in the other three. In the traditional shape, two strokes in the lower part are slanted.",
        "cap": "*Straight* (U+76F4) above and *bone* (U+9AA8) below: two numbers, eight drawings. Outlines from the font family Noto Sans CJK, SIL Open Font License."
       },
-      "All four drawings of *straight* have the same number. If you copy one of them into a message, you copy only the number, not the drawing. The reader’s font decides which one appears.",
+      "All four drawings of *straight* have the same number. If you copy one of them into a message, you copy only the number. The reader’s font decides which one appears.",
       "One more example. Many characters for plants begin with a “grass” part at the top. It has four strokes in the shapes used in Taiwan, Hong Kong and Macao, and three elsewhere. Everybody can read both. But people learned one of them at school, and the other looks like a small mistake."
      ]
     },
@@ -2365,7 +2365,7 @@ ICA.addUnit({
         "**The best of the five.** It can mean *welcome*, *we’re open* or *a new chance*. Its weak point is 🚪, which is quite close. You’d need strong search numbers."
        ]
       },
-      "Did you defend another idea with a factor from the table? That’s fine. The committee weighs the factors too, and they don’t add up to a score."
+      "Did you defend another idea with a factor from the table? That works too. The committee weighs the factors too, and they don’t add up to a score."
      ]
     },
     {
@@ -2610,7 +2610,7 @@ ICA.addUnit({
       "how": [
        "Choose a thing or a feeling that you often want to show and can’t.",
        "Look through the emoji on your phone first. Can two of them together do the job?",
-       "Write its name, two or three meanings, and one honest weak point.",
+       "Write its name, two or three meanings, and one weak point.",
        "Compare it with *elephant* in a free tool that shows search trends, if you have one at hand. No tool? Ask three people when they’d use it."
       ],
       "write": "Name: … It can mean: … I can’t show it now because: … Weak point: … Evidence: …"

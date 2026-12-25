@@ -126,7 +126,7 @@ ICA.addUnit({
       {t:"A form that stores book reviews for everyone to read", b:1, why:"The site has to keep the reviews that visitors send and show them to others. It needs storage on a server, or a service that provides it."},
       {t:"Paying a late fee by card", b:1, why:"Card payments need a secure payment service on a server, and static files can’t process them. GitHub also says Pages sites shouldn’t be used for sensitive transactions."}
     ]},
-    {id:"t2u5-l1-x7", type:"explain", after:2, q:"Femi thinks his quiz page can’t go on free static hosting because it is “interactive”. Explain what a static site is, why his quiz will work, and what a static site can’t do on its own.", hint:"Where does JavaScript run: on the host’s server or in the visitor’s browser?", model:"A static site is one where the host simply sends the same ready-made files (HTML, CSS, JavaScript, images) to every visitor. A dynamic site runs a program on the server that builds each page, often from a database. Femi’s quiz is fine, because JavaScript runs in the visitor’s browser, not on the server. So quizzes, toggles and slideshows all work on static hosting. A static site can’t keep what visitors send by itself. Saving scores for everyone, user accounts or form messages need a server program or an outside service.", points:["Says a static host sends the same stored files to everyone", "Contrasts it with a dynamic site that runs a program per request", "Says JavaScript runs in the visitor’s browser, so the quiz works", "Says a static site can’t store what visitors send on its own"]},
+    {id:"t2u5-l1-x7", type:"explain", after:2, q:"Femi thinks his quiz page can’t go on free static hosting because it is “interactive”. Explain what a static site is, why his quiz will work, and what a static site can’t do on its own.", hint:"Where does JavaScript run: on the host’s server or in the visitor’s browser?", model:"A static site is one where the host simply sends the same ready-made files (HTML, CSS, JavaScript, images) to every visitor. A dynamic site runs a program on the server that builds each page, often from a database. Femi’s quiz works on a static site, because JavaScript runs in the visitor’s browser. So quizzes, toggles and slideshows all work on static hosting. A static site can’t keep what visitors send by itself. Saving scores for everyone, user accounts or form messages need a server program or an outside service.", points:["Says a static host sends the same stored files to everyone", "Contrasts it with a dynamic site that runs a program per request", "Says JavaScript runs in the visitor’s browser, so the quiz works", "Says a static site can’t store what visitors send on its own"]},
     {id:"t2u5-l1-x3", type:"match", after:3, q:"Match each word with its meaning.", pairs:[
       ["Hosting","Renting space on an always-on server that answers visitors","Hosting is the service you rent. The server is the computer that your site runs on."],
       ["Deploy","Copying your files to the host and making that version live","Each time you deploy, the new version replaces what visitors see."],
@@ -146,7 +146,7 @@ ICA.addUnit({
        "Pick a real, small project. It could be a portfolio, a page for a club or class, a recipe collection, a family history page, or the garden page from this unit.",
        "List the pages it needs, for example: home and about. Two or three pages are enough for a first site.",
        "List the features you want. For each one, decide: does it only show things or respond to taps (static), or must it **keep** what visitors send (needs a server or a service)? Use Your turns 2 and 3 as a guide.",
-       "Check it’s a use that a free static host allows: personal, educational, a club or a project, not a store. Lesson 2 has the rules."
+       "Check it’s a use that a free static host allows: personal, educational, a club or a project. A store isn’t allowed. Lesson 2 has the rules."
      ], write:"Your site’s purpose, its pages, and any feature that needs more than a static host."}
    ], proof:"A short written plan for a small static site, with any feature that needs a service marked. Three working pages in the Web Lab: a button, a counter and a guestbook."},
    read:[
@@ -628,12 +628,12 @@ ICA.addUnit({
       "**Why the README appears.** If GitHub Pages finds no `index.html` at the top level, it tries `index.md`, then `README.md`. So a repository with a README shows the README’s text, and one without shows a 404. Both mean the same thing: your home page isn’t where Pages looks.",
       "**The extra folder.** On a computer it is easy to drag a whole folder, such as `my-site`, onto the upload page, instead of the files inside it. The home page is then at `my-site/index.html`, one level too deep. Upload the folder’s contents at the top level, then open the extra folder and delete its files."
     ]},
-    {h:"Break it on purpose, then fix it", body:[
-      "Breaking your own site on purpose, while you know what you changed, is the calmest way to learn what each mistake looks like.",
+    {h:"Break it, then fix it", body:[
+      "Breaking your own site while you know what you changed is a good way to learn what each mistake looks like.",
       {h:"Your turn 2 (including waiting)"},
       {ol:[
         "On GitHub, open `index.html` in your `garden-club` repository and select the pencil.",
-        "In the name box at the top, change `index.html` to `Index.html`, with a capital I. Commit with the message `Break the home page on purpose`.",
+        "In the name box at the top, change `index.html` to `Index.html`, with a capital I. Commit with the message `Break the home page as a test`.",
         "Wait for the green check mark in **Actions**. Open your site in a private tab. Instead of your page, you see your README’s text: the repository has a README, and there is no `index.html`.",
         "Open `Index.html` on GitHub, select the pencil, and change the name back to `index.html`. Commit with the message `Fix the home page name`.",
         "When the run is green, open the site in a new private tab. Your page is back."
@@ -644,7 +644,7 @@ ICA.addUnit({
       "A red cross ✗ in the **Actions** tab means the deploy failed. Open the run: its **log** is a list of the steps GitHub tried, and the step that failed is marked, with a message.",
       {ol:[
         "**Check GitHub’s status page**, [githubstatus.com](https://www.githubstatus.com). If it shows a problem with Pages or Actions, the failure isn’t yours: wait until it is solved.",
-        "**Run it again.** On the failed run’s page, select **Re-run jobs**, then **Re-run failed jobs**. Or commit a small change, which starts a fresh deploy.",
+        "**Run it again.** On the failed run’s page, select **Re-run jobs**, then **Re-run failed jobs**. Or commit any change, which starts a fresh deploy.",
         "**If it fails the same way twice,** read the log’s message for a file name or a line number in your files."
       ]},
       "GitHub stops a Pages deploy that takes more than 10 minutes. A small site like yours takes a minute or two, so a timeout almost always means a problem on GitHub’s side."
@@ -785,7 +785,7 @@ ICA.addUnit({
       "Lesson 10 asks you to keep a private note of your DNS records. Here you write one as JavaScript, then add a check that catches a common mistake. On the Blank page, replace your script in the **JavaScript** tab with this one:",
       {code:'const records = [\n  { name: "@", type: "A", value: "185.199.108.153" },\n  { name: "@", type: "A", value: "185.199.109.153" },\n  { name: "@", type: "A", value: "185.199.110.153" },\n  { name: "@", type: "A", value: "185.199.111.153" },\n  { name: "www", type: "CNAME", value: "your-username.github.io" }\n];\nfor (const r of records) {\n  console.log(`${r.name}  ${r.type}  ${r.value}`);\n}', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
       "Look at the Console. You should see five lines, one per record, such as `@  A  185.199.108.153` and `www  CNAME  your-username.github.io`.",
-      "Now make the mistake on purpose. Change the CNAME’s value to `your-username.github.io/garden-club`. Then, inside the loop, under the `console.log` line, add a check:",
+      "Now make the mistake yourself. Change the CNAME’s value to `your-username.github.io/garden-club`. Then, inside the loop, under the `console.log` line, add a check:",
       {code:'  if (r.value.includes("/")) {\n    console.log("Problem: a DNS value never has a /");\n  }', lang:"js", label:"Add inside the loop", weblab:"wl-scratch"},
       "Look at the Console again. The sixth line says `Problem: a DNS value never has a /`. Change the value back, and the warning disappears."
     ]},
@@ -908,7 +908,7 @@ ICA.addUnit({
       "**PageSpeed Insights** (`pagespeed.web.dev`) is a free tool from Google that works in any browser. Paste your page’s address and select **Analyze**. It tests the page as a phone and as a computer, and shows two kinds of results:",
       {list:[
         "**Lab data** comes from [[lighthouse|Lighthouse]], a test that loads your page in a pretend phone or computer. It gives scores out of 100, for example for Performance and Accessibility. Google calls **90 or above good**, 50 to 89 “needs improvement”, and below 50 poor.",
-        "**Field data** comes from real visitors who use Chrome, over the last 28 days. A small new site usually has none yet. That is normal."
+        "**Field data** comes from real visitors who use Chrome, over the last 28 days. A small new site usually has none yet."
       ]},
       "Field data is reported as three [[core-web-vitals|Core Web Vitals]]. **LCP** says how fast the main content appears (good: within 2.5 seconds). **INP** says how quickly the page reacts to taps and clicks (good: 200 milliseconds or less). **CLS** says how much things jump around while the page loads (good: 0.1 or less).",
       {tip:"Lab scores change a little from one run to the next, because the test conditions change. Don’t chase a number. Read the suggestions under the score and fix the biggest ones."},
@@ -916,7 +916,7 @@ ICA.addUnit({
     ]},
     {h:"Images: the usual cause of slow pages", body:[
       "An image has two sizes. Its **dimensions** are its width and height in pixels. Its **file size** is how many bytes must be downloaded. A camera photo can be thousands of pixels wide and several megabytes (MB). A web page rarely shows a photo wider than about 1,000 to 1,600 pixels.",
-      {fig:'<svg viewBox="0 0 340 310"><text x="170" y="20" text-anchor="middle">From the camera: 4000 × 3000</text><rect class="d-soft" x="20" y="30" width="300" height="225" stroke-width="2"/><path class="d-soft" d="M80 30L80 255M140 30L140 255M200 30L200 255M260 30L260 255M20 75L320 75M20 120L320 120M20 165L320 165M20 210L320 210" stroke-width="1"/><rect class="d-rose" x="20" y="30" width="60" height="45" stroke-width="3"/><rect class="d-panel" x="84" y="44" width="116" height="20" stroke-width="0"/><text class="s" x="88" y="58">shown: 800 × 600</text><rect class="d-panel" x="132" y="134" width="136" height="24" stroke-width="0"/><text x="200" y="151" text-anchor="middle">12 million pixels</text><text x="20" y="280">On screen it fills 1 of these 25 boxes:</text><text x="20" y="300">0.48 million pixels, 4% of the photo.</text></svg>', alt:"A large rectangle representing a 4000 by 3000 pixel camera photo, 12 million pixels, divided into a 5 by 5 grid. One small box in the top-left corner, outlined in rose, is labeled shown: 800 by 600. Text below: on screen it fills 1 of these 25 boxes, 0.48 million pixels, 4% of the photo.", cap:"A fifth of the width times a fifth of the height is a twenty-fifth of the pixels."},
+      {fig:'<svg viewBox="0 0 340 310"><text x="170" y="20" text-anchor="middle">From the camera: 4000 × 3000</text><rect class="d-soft" x="20" y="30" width="300" height="225" stroke-width="2"/><path class="d-soft" d="M80 30L80 255M140 30L140 255M200 30L200 255M260 30L260 255M20 75L320 75M20 120L320 120M20 165L320 165M20 210L320 210" stroke-width="1"/><rect class="d-rose" x="20" y="30" width="60" height="45" stroke-width="3"/><rect class="d-panel" x="84" y="44" width="116" height="20" stroke-width="0"/><text class="s" x="88" y="58">shown: 800 × 600</text><rect class="d-panel" x="132" y="134" width="136" height="24" stroke-width="0"/><text x="200" y="151" text-anchor="middle">12 million pixels</text><text x="20" y="280">On screen it fills 1 of these 25 boxes:</text><text x="20" y="300">0.48 million pixels, 4% of the photo.</text></svg>', alt:"A large rectangle representing a 4000 by 3000 pixel camera photo, 12 million pixels, divided into a 5 by 5 grid. One box in the top-left corner, outlined in rose, is labeled shown: 800 by 600. Text below: on screen it fills 1 of these 25 boxes, 0.48 million pixels, 4% of the photo.", cap:"A fifth of the width times a fifth of the height is a twenty-fifth of the pixels."},
       {h:"Your turn 1"},
       "Check the answer to the first question with JavaScript. On the Blank page, in the **JavaScript** tab, delete everything and type:",
       {code:'console.log(4000 * 3000);\nconsole.log(800 * 600);\nconsole.log((800 * 600) / (4000 * 3000));', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
@@ -1102,7 +1102,7 @@ ICA.addUnit({
        "Edit `index.html`: give it a specific `<title>` and a `<meta name=\"description\">`. Do the same for your second page, with a different title and description.",
        "Add the four Open Graph tags to `index.html`, with your own full addresses. For `og:image`, use the full address of a photo that is already on your site.",
        "After the deploy, send your site’s address to yourself in a chat app to see the preview card. If it shows an old version, the app has kept an old copy.",
-       "Search for `site:` and your address. Don’t worry if nothing appears yet: new sites can take a while."
+       "Search for `site:` and your address. New sites can take a while to appear."
      ], write:"Your titles and descriptions, and what the preview card showed."},
      {t:"A favicon", how:[
        "Make a small square picture: a crop of one of your photos works. Save it as a PNG called `favicon.png`. On a phone, Squoosh can resize it (for example to 192 × 192) and save it as PNG (choose **OxiPNG** or **Browser PNG**).",
@@ -1145,7 +1145,7 @@ ICA.addUnit({
       {code:'<a href="index.html"><img src="logo.png" alt="Green Corner Garden home"></a>\n<img src="leaf-line.png" alt="">\n<img src="beds.jpg" alt="Six raised beds of young lettuce">', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
       {code:'for (const img of document.querySelectorAll("img")) {\n  console.log(`alt: "${img.alt}"`);\n}', lang:"js", label:"Type this in the JavaScript tab"},
       {ex:"alt: \"Green Corner Garden home\"\nalt: \"\"\nalt: \"Six raised beds of young lettuce\"", label:"Expected Console output", mono:true},
-      "This is what a screen reader has to work with. Now delete ` alt=\"\"` from the second image and look at the Console again. Its line becomes `alt: \"\"` too: JavaScript gives an empty string for a missing alt. A screen reader can’t treat a missing alt like an empty one, though: it may read out the file name. So write `alt=\"\"` on purpose, and put it back."
+      "This is what a screen reader has to work with. Now delete ` alt=\"\"` from the second image and look at the Console again. Its line becomes `alt: \"\"` too: JavaScript gives an empty string for a missing alt. A screen reader can’t treat a missing alt like an empty one, though: it may read out the file name. So always write `alt=\"\"` for such an image. Put it back now."
     ]},
     {h:"Headings, language and link text", body:[
       {list:[
@@ -1235,11 +1235,11 @@ ICA.addUnit({
      "Keep a site current with a simple routine",
      "Find broken links, and rename a page without breaking links to it",
      "Use a file’s history to restore an earlier version, and keep a second backup copy",
-     "Work through a calm, outside-in checklist when the site breaks"
+     "Work through an outside-in checklist when the site breaks"
    ],
    learn:[
-    {h:"A site is a garden, not a statue", body:[
-      {lead:"Publishing is the start, not the end. A little care, regularly, keeps a site trustworthy."},
+    {h:"Look after your site like a garden", body:[
+      {lead:"Regular care keeps a published site trustworthy."},
       "Opening hours change, events pass, people leave the club, and other websites move. A page with an old price or a dead link loses visitors’ trust quickly. A static site needs much less care than a dynamic one: there is no server program of yours to update and no database to back up.",
       {table:[
         ["How often","What to do"],
@@ -1289,7 +1289,7 @@ ICA.addUnit({
         "Open the file and copy all of it. The **Copy raw file** button above the file (two overlapping squares) copies the whole file at once, which is easiest on a phone. (On a narrow screen, it may be inside a **⋯** menu.)",
         "Go back to the repository’s main page, so you are on the `main` branch again (GitHub won’t let you edit an old version). Open the current file, select the pencil, select all the text and paste over it. Commit with a message such as `Restore home page from May 3`."
       ]},
-      "The mistake stays in the history too, and that is fine: history is a record, not a judgment.",
+      "The mistake stays in the history too, because history is a record of everything.",
       {h:"Your turn 3"},
       {ol:[
         "On GitHub, open `index.html`, select the pencil, and delete your **Last updated** line from Your turn 2, as if by mistake. Commit with the message `Oops: removed a line`.",
@@ -1297,9 +1297,9 @@ ICA.addUnit({
         "Check the file: the **Last updated** line is back. In the file’s History, the newest three commits tell the story: the line added, removed and restored."
       ]},
       "One copy in one account isn’t a full {{backup|backup}} plan. If you lose access to the account, or the repository is deleted, that copy is gone. Every few months, on the repository’s main page, select **Code → Download ZIP**, and keep the file somewhere else, such as cloud storage or an external drive.",
-      {warn:"Some important things aren’t in the repository at all: your DNS records, the registrar login and renewal date, your Pages settings, and any form service you signed up for. Keep a short private note of them, not in the public repository. Then you, or the person after you, can rebuild the setup."}
+      {warn:"Some important things aren’t in the repository at all: your DNS records, the registrar login and renewal date, your Pages settings, and any form service you signed up for. Keep a short private note of them outside the public repository. Then you, or the person after you, can rebuild the setup."}
     ]},
-    {h:"When it breaks: a calm checklist", body:[
+    {h:"When it breaks: a checklist", body:[
       "Something is wrong and visitors are telling you. Breathe, then work from the outside in:",
       {fig:'<svg viewBox="0 0 340 452"><defs><marker id="u25a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="20" y="6" width="300" height="56" rx="8" stroke-width="2"/><text x="170" y="29" text-anchor="middle">1. Is it just you?</text><text class="s" x="170" y="49" text-anchor="middle">private tab, mobile data, other device</text><path class="d-ink" d="M170 62L170 78" stroke-width="2" marker-end="url(#u25a5)"/><rect class="d-lup" x="20" y="80" width="300" height="56" rx="8" stroke-width="2"/><text x="170" y="103" text-anchor="middle">2. Is GitHub having problems?</text><text class="s" x="170" y="123" text-anchor="middle">check githubstatus.com</text><path class="d-ink" d="M170 136L170 152" stroke-width="2" marker-end="url(#u25a5)"/><rect class="d-gold" x="20" y="154" width="300" height="56" rx="8" stroke-width="2"/><text x="170" y="177" text-anchor="middle">3. Did the last deploy fail?</text><text class="s" x="170" y="197" text-anchor="middle">Actions tab: read the log, re-run</text><path class="d-ink" d="M170 210L170 226" stroke-width="2" marker-end="url(#u25a5)"/><rect class="d-gold" x="20" y="228" width="300" height="56" rx="8" stroke-width="2"/><text x="170" y="251" text-anchor="middle">4. Did a recent change break it?</text><text class="s" x="170" y="271" text-anchor="middle">a file’s History: compare, restore</text><path class="d-ink" d="M170 284L170 300" stroke-width="2" marker-end="url(#u25a5)"/><rect class="d-sage" x="20" y="302" width="300" height="56" rx="8" stroke-width="2"/><text x="170" y="325" text-anchor="middle">5. Using your own domain?</text><text class="s" x="170" y="345" text-anchor="middle">renewal, DNS records, certificate</text><path class="d-ink" d="M170 358L170 374" stroke-width="2" marker-end="url(#u25a5)"/><rect class="d-rose" x="20" y="376" width="300" height="56" rx="8" stroke-width="2"/><text x="170" y="399" text-anchor="middle">6. Still stuck? Ask for help</text><text class="s" x="170" y="419" text-anchor="middle">GitHub Community: Pages category</text></svg>', alt:"A checklist of six boxes from top to bottom. 1, is it just you? Try a private tab, mobile data or another device. 2, is GitHub having problems? Check githubstatus.com. 3, did the last deploy fail? Actions tab: read the log, re-run. 4, did a recent change break it? A file’s History: compare, restore. 5, using your own domain? Check renewal, DNS records and certificate. 6, still stuck? Ask for help in the GitHub Community Pages category.", cap:"Work from the outside in: the first checks are the quickest, and each one rules out a whole group of causes."},
       {list:[
@@ -1310,7 +1310,7 @@ ICA.addUnit({
         "**Domain?** An expired registration, a changed DNS record or a missing `CNAME` file all show up here (Lesson 6).",
         "**Asking for help:** say what you expected, what happened, the exact error message, your site’s address and what you have tried. GitHub’s troubleshooting articles point to the Pages category of the GitHub Community discussions."
       ]},
-      {key:"Small regular checks, a forwarding page when you rename, a second backup copy, and a calm outside-in checklist keep a hobby site healthy for years."}
+      {key:"Small regular checks, a forwarding page when you rename, a second backup copy, and an outside-in checklist keep a hobby site healthy for years."}
     ]}
    ],
    try:[
@@ -1355,7 +1355,7 @@ ICA.addUnit({
        phone:["On the repository’s main page in your phone’s browser, tap **Code → Download ZIP**. If you don’t see it, switch to the desktop version of the page: in Safari, tap **aA** (or the page menu) → **Request Desktop Website**; in Chrome, tap **⋮** → **Desktop site**.","**iPhone:** the ZIP goes to Files → Downloads; move it to iCloud Drive or another cloud service. **Android:** it goes to Downloads; move it to Google Drive or another cloud service (app names vary by phone maker)."]
      }},
      {t:"A private setup note", how:[
-       "Open a private place to write in: a notes app or a password manager, not the repository.","Write down your site’s address, the repository’s name and the Pages settings (branch and folder).","If you have a domain, add its registrar, its renewal date and its DNS records.",
+       "Open a private place to write in: a notes app or a password manager.","Write down your site’s address, the repository’s name and the Pages settings (branch and folder).","If you have a domain, add its registrar, its renewal date and its DNS records.",
        "Add who else should be able to look after the site if you can’t, and how they would reach these details."
      ]}
    ], proof:"A link-checked site with a forwarding page and a “Last updated” line. A restore practiced from History. A ZIP backup in a second place. A private setup note."},
@@ -1405,7 +1405,7 @@ ICA.addUnit({
         ["Link to a hosted form (such as Google Forms or Microsoft Forms)","Free; answers are collected for you","Visitors’ answers go to that company"],
         ["A form on your page that sends to a form service","Looks like part of your site","Free plans have limits; the service stores visitors’ messages"]
       ]},
-      "With a form service, you sign up and get an address to send to. Your form’s `action` attribute is that address, and `method=\"post\"` sends the message inside the request, not as part of the address.",
+      "With a form service, you sign up and get an address to send to. Your form’s `action` attribute is that address, and `method=\"post\"` sends the message inside the request, so it doesn’t appear in the address.",
       "**Spam** finds every public form. A common defense is a [[honeypot-field|honeypot field]]: an extra field that is hidden from people. Programs that send spam tend to fill in every field they find, so a message with that field filled in is probably spam, and the service can reject it. Form services usually also offer a challenge such as a CAPTCHA (a small test, such as “check the box”) and limits on how often one sender can submit. Turn them on.",
       {h:"Your turn 1"},
       "On the Blank page, in the **HTML** tab, keep the heading and paragraph and delete the rest. Type this form under them. The `action` address is only a sample: a real form service gives you your own. In the **CSS** tab, delete everything and type the rule that hides the honeypot. In the **JavaScript** tab, delete everything.",
@@ -1420,7 +1420,7 @@ ICA.addUnit({
       "Tap **Check my code**: it should say **✓ No problems found**. Each form service tells you the exact name to give its honeypot field, so use the one in its instructions."
     ]},
     {h:"Saying what you collect", body:[
-      "A short [[privacy-policy|privacy notice]] in plain words is enough for a small site. Say who runs the site and how to contact them, what is collected, which outside services receive data (the host, the form service, any statistics), how long you keep messages, and how people can ask for their data to be deleted.",
+      "A short [[privacy-policy|privacy notice]] in plain words usually covers a small site. Say who runs the site and how to contact them, what is collected, which outside services receive data (the host, the form service, any statistics), how long you keep messages, and how people can ask for their data to be deleted.",
       "Visitors’ names, email addresses and messages are [[personal-data|personal data]]. Never put your home address or private phone number on a public site unless you need to.",
       {h:"Your turn 2"},
       "On the Blank page, in the **HTML** tab, replace the form with a privacy notice for the garden site. Use headings in order (Lesson 9):",

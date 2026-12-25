@@ -211,7 +211,7 @@ ICA.addUnit({
                 ["Can B be a request or a plan?", "Yes: 雨でも[来]{き}てください", "No (use けど)"]
               ]
             },
-            "**Real overlap.** With past facts, both are natural: [薬]{くすり}を飲んだのに[治]{なお}らなかった and [薬]{くすり}を飲んでも[治]{なお}らなかった both mean that the medicine didn’t work. のに adds your disappointment; ても reports it more calmly. When A is something that hasn’t happened yet, only ても works. ～のに is reviewed from Unit 7, Lesson 13 ([[noni]]).",
+            "**Real overlap.** With past facts, both are natural: [薬]{くすり}を飲んだのに[治]{なお}らなかった and [薬]{くすり}を飲んでも[治]{なお}らなかった both mean that the medicine didn’t work. のに adds your disappointment; ても reports it without that feeling. When A is something that hasn’t happened yet, only ても works. ～のに is reviewed from Unit 7, Lesson 13 ([[noni]]).",
             "And ～たら says the opposite of ～ても: 雨が[降]{ふ}ったら行きません (if it rains, I won’t go) against 雨が[降]{ふ}っても行きます (even if it rains, I’ll go). ～たら is in Unit 6, Lesson 6 ({{conditionals-to-ba-tara-nara}})."
           ]
         },
@@ -449,8 +449,8 @@ ICA.addUnit({
             t:"Suppose…",
             how:[
               "Write two sentences with ～としても about things that are unlikely: [宝]{たから}くじが[当]{あ}たったとしても…, 時間がたくさんあったとしても….",
-              "Write one ～のに sentence about something that really happened and annoyed you, and say why ～ても would sound calmer.",
-              "Model: [宝]{たから}くじが[当]{あ}たったとしても、日本語の勉強は[続]{つづ}けます。百[歳]{さい}まで生きたとしても、[全部]{ぜんぶ}の漢字は[覚]{おぼ}えられないでしょう。[予約]{よやく}したのに、[席]{せき}がなかった。(With ても: [予約]{よやく}しても[席]{せき}がなかった, a calmer report.)",
+              "Write one ～のに sentence about something that really happened and annoyed you, and say why ～ても would show less feeling.",
+              "Model: [宝]{たから}くじが[当]{あ}たったとしても、日本語の勉強は[続]{つづ}けます。百[歳]{さい}まで生きたとしても、[全部]{ぜんぶ}の漢字は[覚]{おぼ}えられないでしょう。[予約]{よやく}したのに、[席]{せき}がなかった。(With ても: [予約]{よやく}しても[席]{せき}がなかった, a report with less feeling.)",
               "Check yours. としても follows a plain form, and a noun or a な-adjective takes だ first. のに follows a real fact, never a plan, and the second half of a のに sentence is not a request."
             ],
             write:"としても 1… 2… のに: …"
@@ -609,7 +609,7 @@ ICA.addUnit({
         {
           h:"～ばかりか: not only… but even",
           body:[
-            "**Answers to Your turn 3.** 1 イエンさんはベトナム語だけでなく、英語も話せます。 2 この[部屋]{へや}は広いだけでなく、明るくもあります。 3 この町は[静]{しず}かなだけでなく、[安全]{あんぜん}でもあります。 4 トビーさんは料理を作るだけでなく、[片付]{かたづ}けもします。 Remember な before だけでなく in 3. With an adjective in B, も goes inside it: 明るい → 明るく**も**あります, [安全]{あんぜん} → [安全]{あんぜん}で**も**あります. In everyday speech people often drop this も (広いだけでなく、明るいです), and that is fine too.",
+            "**Answers to Your turn 3.** 1 イエンさんはベトナム語だけでなく、英語も話せます。 2 この[部屋]{へや}は広いだけでなく、明るくもあります。 3 この町は[静]{しず}かなだけでなく、[安全]{あんぜん}でもあります。 4 トビーさんは料理を作るだけでなく、[片付]{かたづ}けもします。 Remember な before だけでなく in 3. With an adjective in B, も goes inside it: 明るい → 明るく**も**あります, [安全]{あんぜん} → [安全]{あんぜん}で**も**あります. In everyday speech people often drop this も (広いだけでなく、明るいです), and that is also correct.",
             {
               lead:"Noun or plain form + [[bakari-ka|ばかりか]] means “not only A, but even B”. B goes further than you would expect, so it often has も, まで or さえ."
             },
@@ -896,7 +896,7 @@ ICA.addUnit({
               ex:"何度も聞いているうちに、歌を[覚]{おぼ}えてしまいました。\nAfter hearing it again and again, I found I’d learned the song.\n\n話しているうちに、気分がよくなってきました。\nAs we talked, I began to feel better.\n\n本を読んでいるうちに、[眠]{ねむ}ってしまいました。\nI fell asleep while I was reading.",
               label:"～うちに: a change happens"
             },
-            "The second half reports something that **happened**, not something you decided to do. To say that you did something on purpose during a period, use ～[間]{あいだ}に, which comes next.",
+            "The second half reports something that **happened**, not something you decided to do. To say that you decided to do something during a period, use ～[間]{あいだ}に, which comes next.",
             {tip:"Think of the second use as “before I knew it”: 読んでいるうちに[眠]{ねむ}ってしまった. The ～てしまう from Unit 6, Lesson 11 often comes with it."}
           ]
         },
@@ -1234,7 +1234,7 @@ ICA.addUnit({
             {h:"Similar patterns"},
             {
               list:[
-                "**～ているところ** (Unit 9, Lesson 4, {{tokoro-and-bakari}}) also means “in the middle of doing”, but it is calmer: 今、作っているところです (I’m making it now). ～[最中]{さいちゅう}です stresses that you are right in the busiest part of it.",
+                "**～ているところ** (Unit 9, Lesson 4, {{tokoro-and-bakari}}) also means “in the middle of doing”, but it sounds less urgent: 今、作っているところです (I’m making it now). ～[最中]{さいちゅう}です stresses that you are right in the busiest part of it.",
                 "**～中** after a noun, as in [会議中]{かいぎちゅう}, 食事中 or 工事中 (under construction), is a simple label you see on signs and doors. [最中]{さいちゅう} is stronger and is used in sentences."
               ]
             }
@@ -2609,7 +2609,7 @@ ICA.addUnit({
           {
             t:"Not exactly",
             how:[
-              "Write two gentle refusals with ～わけではないんですが…, as if a friend offered food or an invitation you don’t want.",
+              "Write two polite refusals with ～わけではないんですが…, as if a friend offered food or an invitation you don’t want.",
               "Write two partial negations about yourself with いつも～わけではない and [全部]{ぜんぶ}～わけではない.",
               "Model: お[酒]{さけ}が[嫌]{きら}いなわけではないんですが、[今日]{きょう}は車なので…。[辛]{から}いものが食べられないわけではないんですが、あまり[得意]{とくい}じゃないんです。いつも[自炊]{じすい}するわけではありません。日本語のニュースが[全部]{ぜんぶ}わかるわけではありません。",
               "Check yours. な-adjectives take な before わけ. A refusal often ends in んですが…. いつも and [全部]{ぜんぶ} make it a partial negation."
@@ -3491,7 +3491,7 @@ ICA.addUnit({
             "**Step 4 uses a new form: お + ます stem + いただけますか.** Put お in front of the ます stem instead of using the て-form: 待って → お待ちいただけますか, [貸]{か}して → お[貸]{か}しいただけますか. It asks for the same favor, more formally; stores and offices use it all day. Many する-verbs take ご instead: ご[記入]{きにゅう}いただけますか (could you fill it in?).",
             "**Step 5 softens step 4** with a negative question and でしょうか: お待ちいただけないでしょうか. The て-form can take the same ending, too: [撮]{と}っていただけないでしょうか is also very polite, just a little less formal than お[撮]{と}りいただけないでしょうか.",
             "For a bigger request, add a cushion phrase ([[kushion-kotoba]]) in front: [恐]{おそ}れ入りますが、こちらにお名前をご[記入]{きにゅう}いただけますか (Excuse me, could you write your name here?).",
-            "The steps are a guide, not a rule: tone, the size of the request and your relationship matter too. With friends, the top steps sound cold or even sarcastic."
+            "The steps are only a guide: tone, the size of the request and your relationship matter too. With friends, the top steps sound cold or even sarcastic."
           ]
         },
         {
@@ -4171,7 +4171,7 @@ ICA.addUnit({
         {
           h:"～ふりをする: pretending",
           body:[
-            {lead:"[[furi-o-suru|～ふりをする]] means “pretend to”, “act as if”. Someone shows a state that isn’t real, on purpose."},
+            {lead:"[[furi-o-suru|～ふりをする]] means “pretend to”, “act as if”. Someone deliberately shows a state that isn’t real."},
             {
               table:[
                 ["Before ふり", "Example"],
@@ -4191,7 +4191,7 @@ ICA.addUnit({
           h:"Pretending, or just seeming?",
           body:[
             "The person who pretends knows the truth. That is the difference from the appearance patterns of Unit 7, Lessons 5 and 6 ({{appearance-sou-you-rashii}}): 勉強しているようだ and 勉強しているみたい (it seems he’s studying) are **your** impressions, and you might be wrong. 勉強しているふりをしている means he isn’t studying, and he knows it.",
-            "And [[ppoi|～っぽい]] (Lesson 9) is “-ish, like”: 子どもっぽい describes how someone seems, not an act.",
+            "And [[ppoi|～っぽい]] (Lesson 9) is “-ish, like”: 子どもっぽい describes how someone seems.",
             {
               tip:"ふり is a noun (written [振]{ふ}り), so it takes の after nouns and を before する. [寝]{ね}たふり and [寝]{ね}ているふり both mean “pretending to be asleep”."
             }
@@ -4622,7 +4622,7 @@ ICA.addUnit({
             "The figure below puts four of this unit’s patterns side by side: ～たとたん and ～て以来 from Lesson 4, and ～ついでに and ～から～にかけて from this lesson.",
             {
               fig:"<svg viewBox=\"0 0 340 392\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">Four ways to place an event</text><text x=\"12\" y=\"48\">～たとたん: the instant after</text><path class=\"d-ink\" d=\"M20 74H320\" stroke-width=\"1.5\"/><circle class=\"d-sage\" cx=\"110\" cy=\"74\" r=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"110\" y=\"98\" text-anchor=\"middle\">A</text><circle class=\"d-rose\" cx=\"134\" cy=\"74\" r=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"140\" y=\"98\" text-anchor=\"middle\">B!</text><text class=\"s\" x=\"170\" y=\"118\" text-anchor=\"middle\">B comes at once, often as a surprise</text><text x=\"12\" y=\"146\">～ついでに: on the same trip</text><path class=\"d-ink\" d=\"M20 178H140V158H200V178H320\" stroke-width=\"2\" fill=\"none\"/><rect class=\"d-gold\" x=\"148\" y=\"150\" width=\"44\" height=\"18\" rx=\"4\" stroke-width=\"1.5\"/><text class=\"s\" x=\"170\" y=\"164\" text-anchor=\"middle\">B</text><text class=\"s\" x=\"60\" y=\"196\" text-anchor=\"middle\">A (main)</text><text class=\"s\" x=\"280\" y=\"196\" text-anchor=\"middle\">A (main)</text><text class=\"s\" x=\"170\" y=\"214\" text-anchor=\"middle\">a small extra (B) on the way</text><text x=\"12\" y=\"242\">～ていらい: ever since</text><circle class=\"d-rose\" cx=\"40\" cy=\"268\" r=\"8\" stroke-width=\"2\"/><rect class=\"d-sage\" x=\"50\" y=\"262\" width=\"240\" height=\"12\" rx=\"4\" stroke-width=\"1.5\"/><text class=\"s\" x=\"308\" y=\"272\" text-anchor=\"middle\">now</text><text class=\"s\" x=\"170\" y=\"294\" text-anchor=\"middle\">from a turning point up to now</text><text x=\"12\" y=\"322\">から～にかけて: spread over</text><rect class=\"d-soft\" x=\"40\" y=\"334\" width=\"260\" height=\"20\" rx=\"8\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><circle class=\"d-inkf\" cx=\"80\" cy=\"344\" r=\"3\"/><circle class=\"d-inkf\" cx=\"130\" cy=\"344\" r=\"3\"/><circle class=\"d-inkf\" cx=\"150\" cy=\"344\" r=\"3\"/><circle class=\"d-inkf\" cx=\"215\" cy=\"344\" r=\"3\"/><circle class=\"d-inkf\" cx=\"262\" cy=\"344\" r=\"3\"/><text class=\"s\" x=\"170\" y=\"378\" text-anchor=\"middle\">somewhere over the span, roughly</text></svg>",
-              alt:"Four timelines. ～たとたん, the instant after: dot A, and right beside it dot B with an exclamation mark; B comes at once, often as a surprise. ～ついでに, on the same trip: a line labeled A (main) with a small step up to a box B in the middle; a small extra on the way. ～ていらい, ever since: a dot followed by a long bar to now; from a turning point up to now. から～にかけて, spread over: a dashed box with dots scattered inside; somewhere over the span, roughly.",
+              alt:"Four timelines. ～たとたん, the instant after: dot A, and right beside it dot B with an exclamation mark; B comes at once, often as a surprise. ～ついでに, on the same trip: a line labeled A (main) with a step up to a box B in the middle; a small extra on the way. ～ていらい, ever since: a dot followed by a long bar to now; from a turning point up to now. から～にかけて, spread over: a dashed box with dots scattered inside; somewhere over the span, roughly.",
               cap:"とたん: at once. ついでに: on the same trip. 以来: ever since. にかけて: spread over a span."
             }
           ]

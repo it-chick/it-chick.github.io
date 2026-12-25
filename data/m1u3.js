@@ -60,7 +60,7 @@ ICA.addUnit({
      "h": "Left is low, right is high",
      "body": [
       "On a piano, the sound gets **higher** as you move to the right, and **lower** as you move to the left. Musicians call this highness or lowness of a sound its **[[music-pitch|pitch]]**.",
-      "It’s about the sound, not the place. The keys are all at the same height, and a high note can be very quiet.",
+      "It’s about the sound. The keys are all at the same height, and a high note can be very quiet.",
       {
        "piano": {
         "range": "full",
@@ -790,7 +790,7 @@ ICA.addUnit({
      "h": "Which G do you mean?",
      "body": [
       "There are seven Gs on a full-size piano. To name one of them, add a number, as you did with [[music-middle-c|middle C]], C4. The G just above it is G4.",
-      "One small surprise: the number changes at **C**, not at A. So the white key just below C4 isn’t B4. It’s **B3**.",
+      "One surprise: the number changes at **C**, not at A. So the white key just below C4 is **B3**, not B4.",
       {
        "piano": {
         "from": "C3",
@@ -879,7 +879,7 @@ ICA.addUnit({
        ]
       },
       "These syllables are about a thousand years old. An Italian monk, Guido of Arezzo, took the first ones from the lines of a Latin hymn: *ut, re, mi, fa, sol, la*. Later, *ut* mostly became *do*, and *si* was added.",
-      "Many singing teachers in English-speaking countries use the same words in another way. There, *do* isn’t always C. It’s the **home note** of the song, wherever that is. (And *si* is often called *ti*.)",
+      "Many singing teachers in English-speaking countries use the same words in another way. There, *do* is the **home note** of the song, so it isn’t always C. (And *si* is often called *ti*.)",
       {
        "hear": [
         {
@@ -2203,7 +2203,7 @@ ICA.addUnit({
       "how": [
        "Find any sheet music with a treble clef: a songbook, a hymn book, or a free score online.",
        "Look only for notes on the second line. Touch each one and say “G”.",
-       "If there are sharps or flats next to the clef, don’t worry about them today."
+       "If there are sharps or flats next to the clef, ignore them today."
       ],
       "write": "I found … Gs in…"
      }
@@ -2684,7 +2684,7 @@ ICA.addUnit({
         }
        ]
       },
-      "For example, you see a note in the third space, far above the last one. You don’t have to count. It’s high C, so your hand can go straight there.",
+      "For example, you see a note in the third space, far above the last one. It’s high C, so your hand can go straight there without counting.",
       "The wider the gap on the page, the wider the gap you hear, and the further your hand moves."
      ]
     },
@@ -3306,7 +3306,7 @@ ICA.addUnit({
        "bpm": 84,
        "cap": "Tap the notes in both pictures. They sound the same."
       },
-      "The first picture isn’t wrong. It’s only hard to read, like a sign that’s too far away.",
+      "The first picture is correct but hard to read, like a sign that’s too far away.",
       "Count the lines in each picture, and you’ll see how much work the second one saves.",
       "That’s all a clef does. It moves the window, so that the notes you need fit on five lines."
      ]
@@ -3486,7 +3486,7 @@ ICA.addUnit({
        }
       },
       "Do you want another small help? The spaces of the bass clef, from the bottom up, are **A, C, E, G**. Low C is the second one.",
-      "If your brain said “G” when it saw the second line, that’s normal. It learned the treble clef first. Look at the clef again, and give it a moment."
+      "If your brain said “G” when it saw the second line, you’re not alone. It learned the treble clef first. Look at the clef again, and give it a moment."
      ]
     },
     {
@@ -3700,7 +3700,7 @@ ICA.addUnit({
         "tuneDone": "**You’ve just read piano music on two staffs.**"
        }
       },
-      "It’s normal to stop for a moment when you change staffs. Your eyes have to move, and so does your hand. Play it three times, and the stop gets shorter.",
+      "Most people stop for a moment when they change staffs. Your eyes have to move, and so does your hand. Play it three times, and the stop gets shorter.",
       {
        "h": "Check your turn"
       },
@@ -5266,7 +5266,7 @@ ICA.addUnit({
         }
        ]
       },
-      "Many people know this tune from childhood, with different words in different languages. In English, it’s often “Twinkle, Twinkle, Little Star” or an alphabet song. If it’s new to you, that’s fine, too. You’ll read it from the page.",
+      "Many people know this tune from childhood, with different words in different languages. In English, it’s often “Twinkle, Twinkle, Little Star” or an alphabet song. If it’s new to you, you can still do this. You’ll read it from the page.",
       "It’s an old tune with a French title, **“Ah ! vous dirai-je, maman”** (“Ah! Shall I tell you, Mama”). It has been known since the 1760s. Nobody knows who made it, or even for sure where. Mozart wrote twelve piano variations on it in 1781 or 1782. The English “star” poem, by Jane Taylor, came later, in 1806."
      ]
     },
@@ -5291,7 +5291,7 @@ ICA.addUnit({
        ]
       },
       {
-       "tip": "Your hand can stay in one place. Put your right thumb on middle C, and one finger on each white key up to G. For A, the little finger reaches one key further. Or use one finger for everything. That’s fine, too."
+       "tip": "Your hand can stay in one place. Put your right thumb on middle C, and one finger on each white key up to G. For A, the little finger reaches one key further. Or use one finger for everything. That works, too."
       }
      ]
     },
@@ -5515,7 +5515,7 @@ ICA.addUnit({
         "tuneDone": "**Four bars.** And that’s also the end of the piece, so you’ve already learned eight of the twelve bars."
        }
       },
-      "If the change between them feels bumpy, play only the last note of phrase 1 and the first note of phrase 2. G, F. G, F. It’s one small step down.",
+      "If the change between them feels bumpy, play only the last note of phrase 1 and the first note of phrase 2. G, F. G, F. It’s one step down.",
       "Many people hear phrase 1 as a question and phrase 2 as an answer. Do you?"
      ]
     },
@@ -5788,7 +5788,7 @@ ICA.addUnit({
       {
        "list": [
         "The last note of every phrase was longer: two beats.",
-        "You kept the beat, even if it was slow. A steady slow beat sounds better than a fast one with stops.",
+        "You kept the beat, even if it was slow. A regular slow beat sounds better than a fast one with stops.",
         "You went on after a wrong note.",
         "The end felt like coming home."
        ]
@@ -6308,14 +6308,14 @@ ICA.addUnit({
       "how": [
        "Practice for five minutes on three different days.",
        "Play it for a friend, a child, a pet or a plant. Or record a voice memo on your phone, only for yourself.",
-       "Listen once. Name one thing that you like, and one small thing to try next time."
+       "Listen once. Name one thing that you like, and one thing to try next time."
       ],
       "write": "I like how… Next time I’ll…"
      },
      {
       "t": "Make one change",
       "how": [
-       "Mozart changed this tune in twelve ways. Try one small change of your own.",
+       "Mozart changed this tune in twelve ways. Try one change of your own.",
        "For example: play it an octave higher, make it very slow, or play every note four times and quickly.",
        "What happened to the feeling of the tune?"
       ],

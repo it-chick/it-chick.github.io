@@ -11,7 +11,7 @@ ICA.addUnit({
   "libre": "LibreOffice Impress",
   "apple": "Keynote"
  },
- "blurb": "Plan a short talk around one clear message, then build it step by step in a slides app, on your phone or a computer. Make slides people can read, use pictures and charts honestly, rehearse with a timer, present in a room or online, and share a deck that everyone can use.",
+ "blurb": "Plan a short talk around one clear message, then build it step by step in a slides app, on your phone or a computer. Make slides people can read, use pictures and charts that tell the truth, rehearse with a timer, present in a room or online, and share a deck that everyone can use.",
  "goals": [
   "Plan a presentation from its audience, purpose and one main message, and storyboard it on paper before opening an app",
   "Build a deck in a slides app with a theme, layouts and placeholders, and make text readable with enough contrast",
@@ -185,7 +185,7 @@ ICA.addUnit({
     {
      "h": "One main message",
      "body": [
-      "Now squeeze the talk into a single sentence: the one thing you want people to remember if they forget everything else. This is your [[key-message|main message]]. It isn’t a topic (“volunteering”). It is a claim about the topic (“Six more volunteers would keep the garden open on Saturdays”).",
+      "Now squeeze the talk into a single sentence: the one thing you want people to remember if they forget everything else. This is your [[key-message|main message]]. A topic alone (“volunteering”) isn’t enough. Make a claim about the topic (“Six more volunteers would keep the garden open on Saturdays”).",
       {
        "table": [
         [
@@ -268,7 +268,7 @@ ICA.addUnit({
        "list": [
         "**“More slides means more effort, so the audience will be impressed.”** Audiences remember clear messages, not slide counts.",
         "**“The slides should contain everything, so people can read them later.”** Then you are reading a document aloud. Put the detail in a [[handout]] or a document, and keep the slides for the talk.",
-        "**“I’ll work out what I’m saying while I build the slides.”** That produces slides about a topic, not a talk that makes a point. Decide the message first.",
+        "**“I’ll work out what I’m saying while I build the slides.”** That produces slides about a topic, but the talk makes no point. Decide the message first.",
         "**“Planning is for long talks.”** A two-minute update needs it most: there is no time to go off the subject."
        ]
       },
@@ -498,7 +498,7 @@ ICA.addUnit({
        ]
       },
       {
-       "tip": "“Three to five points” is a common rule of thumb (the textbook uses it for closings), not a law. A few clear points are better than many rushed ones."
+       "tip": "“Three to five points” is a common rule of thumb (the textbook uses it for closings). A few clear points are better than many rushed ones."
       }
      ]
     },
@@ -1140,7 +1140,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Design is decided once, not on every slide",
+     "h": "Decide the design once for all slides",
      "body": [
       "Think of printed letterhead paper. The organization’s name, logo and colors are printed once, and every letter written on that paper shares them. Slides apps work the same way, in four layers:",
       {
@@ -2009,7 +2009,7 @@ ICA.addUnit({
      "id": "t1u10-l3-x9",
      "after": 0,
      "type": "mcq",
-     "q": "Ana’s slide says “Our new opening hours: 8:00 to 18:00”. Which picture would really help the audience, and not just decorate the slide?",
+     "q": "Ana’s slide says “Our new opening hours: 8:00 to 18:00”. Which picture would really help the audience?",
      "options": [
       {
        "t": "A clock-face sign showing the new hours, as it will hang on the door",
@@ -2438,13 +2438,13 @@ ICA.addUnit({
      "type": "explain",
      "q": "A colleague pastes a busy spreadsheet chart onto a slide: seven bars all the same color, heavy gridlines, a legend saying “Series 1” and the title “Sales data”. Explain how to turn it into a chart that works on a slide.",
      "hint": "A slide chart has a few seconds to make one point. The main rule is to take things away.",
-     "model": "A spreadsheet chart is for exploring data; a slide chart has a few seconds to make one point. So first decide the point, such as “Sundays sell the most”, and write it as the headline instead of “Sales data”. Then subtract: remove the heavy gridlines and the pointless single-series legend. Highlight the bar that matters in a strong color, make the rest pale, and label it directly. Keep it honest: the bars still start at zero and the scale is labeled.",
+     "model": "A spreadsheet chart is for exploring data; a slide chart has a few seconds to make one point. So first decide the point, such as “Sundays sell the most”, and write it as the headline instead of “Sales data”. Then subtract: remove the heavy gridlines and the pointless single-series legend. Highlight the bar that matters in a strong color, make the rest pale, and label it directly. Don’t mislead anyone: the bars still start at zero and the scale is labeled.",
      "points": [
       "Says a slide chart should make one point",
       "Puts the point in the headline",
       "Removes clutter such as gridlines or a single-series legend",
       "Highlights the key bar and labels it directly",
-      "Keeps it honest (bars start at zero)"
+      "Keeps it accurate (bars start at zero)"
      ],
      "after": 2
     },
@@ -2639,15 +2639,15 @@ ICA.addUnit({
      "h": "Transitions and animations: with a purpose",
      "body": [
       "A [[transition]] is the effect between one slide and the next (a fade, a push). An [[animation]] makes an object on a slide appear, move or disappear. Both can help when the movement means something: revealing a process one step at a time so people don’t read ahead, or showing a bar growing.",
-      "Both hurt when they are decoration. Spinning, bouncing or flying text slows the talk and draws the eye to the effect instead of the content. PowerPoint even groups its gentlest transitions under the heading **Subtle**. That is good default advice: one gentle transition used throughout, and animation only where it explains.",
+      "Both hurt when they are decoration. Spinning, bouncing or flying text slows the talk and draws the eye to the effect instead of the content. PowerPoint even groups its simplest transitions under the heading **Subtle**. That is good default advice: one simple transition used throughout, and animation only where it explains.",
       {
        "warn": "Never use anything that flashes more than three times a second. WCAG treats this as a seizure risk (its rule is called “Three Flashes or Below Threshold”). Large, fast movement can also make some people feel ill; keep movement small and slow."
       },
       {
        "h": "Your turn 3"
       },
-      "Give your whole deck one gentle transition. On a computer in Google Slides, choose **Slide → Transition**, pick **Dissolve** or **Fade** in the panel, and click **Apply to all slides**. In the phone app, tap **⋮** and look for **Transition**; if your version doesn’t have it, use a computer.",
-      "**Expected result:** when you play the deck, each slide fades gently into the next, the same way every time. Nothing spins or flies."
+      "Give your whole deck one simple transition. On a computer in Google Slides, choose **Slide → Transition**, pick **Dissolve** or **Fade** in the panel, and click **Apply to all slides**. In the phone app, tap **⋮** and look for **Transition**; if your version doesn’t have it, use a computer.",
+      "**Expected result:** when you play the deck, each slide fades into the next, the same way every time. Nothing spins or flies."
      ]
     },
     {
@@ -2769,7 +2769,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Add a clip with captions, or a gentle transition, to your own deck, and check how it affects the file. Choose your app below.",
+    "intro": "Add a clip with captions, or a simple transition, to your own deck, and check how it affects the file. Choose your app below.",
     "tasks": [
      {
       "t": "Add a short clip and check it plays, with captions (needs a computer)",
@@ -2831,7 +2831,7 @@ ICA.addUnit({
     "reveal": "**Less visible than you think.** Psychologists call this the illusion of transparency: we overestimate how much others can see what we feel. Most confidence comes from preparation. This lesson covers notes you can glance at, rehearsing aloud with a timer, cutting a talk that runs long, and what helps with nerves."
    },
    "goals": [
-    "Write speaker notes as short prompts, not a script",
+    "Write speaker notes as short prompts",
     "Rehearse aloud with a timer, and cut a talk that runs long",
     "Record a rehearsal and spot habits to fix",
     "Use ways of handling nerves that have evidence behind them"
@@ -2884,7 +2884,7 @@ ICA.addUnit({
     {
      "h": "Record yourself once",
      "body": [
-      "A recording shows things you can’t notice while speaking: filler words (“um”, “so”, “basically”), speed, and habits such as turning away from the audience. The textbook recommends it too. One viewing is enough; you are looking for one or two things to change, not a list of faults.",
+      "A recording shows things you can’t notice while speaking: filler words (“um”, “so”, “basically”), speed, and habits such as turning away from the audience. The textbook recommends it too. One viewing is enough; you are looking for one or two things to change.",
       {
        "h": "Your turn 3"
       },
@@ -3109,7 +3109,7 @@ ICA.addUnit({
     "Connect a computer to a projector or TV, and choose between mirror and extend",
     "Use presenter view to see your notes, the next slide and a timer while the audience sees only the slide",
     "Prepare backups and arrive early enough to test",
-    "Handle questions calmly, and get feedback from a real listener"
+    "Handle questions well, and get feedback from a real listener"
    ],
    "learn": [
     {
@@ -3223,7 +3223,7 @@ ICA.addUnit({
         "**Guess the obvious questions** and prepare short answers. The textbook suggests a list of frequently asked questions. A **backup slide** after your closing slide (a detailed table, a map) can answer the question you are sure will come.",
         "**Repeat or rephrase the question** before answering, so the whole room, any online audience and any recording hear it.",
         "**Answer briefly**, then check: “Does that answer it?”",
-        "**It is fine not to know.** “I don’t know, but I’ll find out and email you by Friday” is a professional answer, as long as you follow up. Guessing is not."
+        "**You don’t have to know everything.** “I don’t know, but I’ll find out and email you by Friday” is a professional answer, as long as you follow up. Guessing is not."
        ]
       }
      ]

@@ -593,7 +593,7 @@ ICA.addUnit({
                 "I said what would have changed the result",
                 "I gave a next step, a date and a person or office",
                 "I said which part was done by a computer",
-                "I was kind, and I made no promise that isn’t certain"
+                "I was polite, and I made no promise that isn’t certain"
               ]
             }
           ]
@@ -907,7 +907,7 @@ ICA.addUnit({
             "Harm from software rarely has one author. Follow the chain, and at each step ask two things: **What did they know? What could they have done?**",
             {
               fig:"<svg viewBox='0 0 340 372'><defs><marker id='t7u6l3a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path class='d-inkf' d='M0 0L10 5L0 10z'/></marker></defs><rect class='d-gold' x='20' y='8' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='29' text-anchor='middle'>The maker</text><text class='s' x='170' y='46' text-anchor='middle'>design, tests, honest warnings</text><rect class='d-gold' x='20' y='80' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='101' text-anchor='middle'>The organization that uses it</text><text class='s' x='170' y='118' text-anchor='middle'>chooses, trains staff, watches results</text><rect class='d-lup' x='20' y='152' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='173' text-anchor='middle'>The person at the controls</text><text class='s' x='170' y='190' text-anchor='middle'>checks, and can stop it</text><rect class='d-sage' x='20' y='224' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='245' text-anchor='middle'>Regulators and owners of roads or data</text><text class='s' x='170' y='262' text-anchor='middle'>rules, permits, inspections</text><rect class='d-rose' x='20' y='306' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='327' text-anchor='middle'>The person who is harmed</text><text class='s' x='170' y='344' text-anchor='middle'>had the least control and information</text><path class='d-ink' d='M170 59V76' fill='none' stroke-width='2' marker-end='url(#t7u6l3a)'/><path class='d-ink' d='M170 131V148' fill='none' stroke-width='2' marker-end='url(#t7u6l3a)'/><path class='d-ink' d='M170 203V220' fill='none' stroke-width='2' marker-end='url(#t7u6l3a)'/><path class='d-ink' d='M170 275V302' fill='none' stroke-width='2' marker-end='url(#t7u6l3a)'/></svg>",
-              alt:"A chain of responsibility. The maker: design, tests, honest warnings. The organization that uses it: chooses, trains staff, watches results. The person at the controls: checks, and can stop it. Regulators and owners of roads or data: rules, permits, inspections. At the end is the person who is harmed, who had the least control and information.",
+              alt:"A chain of responsibility. The maker: design, tests, clear warnings. The organization that uses it: chooses, trains staff, watches results. The person at the controls: checks, and can stop it. Regulators and owners of roads or data: rules, permits, inspections. At the end is the person who is harmed, who had the least control and information.",
               cap:"Ask at every step: what did they know, and what could they have done?"
             },
             "With learning systems, a new problem can appear: nobody planned the wrong answer, and nobody could have predicted it. Philosophers call this a [[tas-responsibility-gap|responsibility gap]]. Some think it is real and growing. Others reply that people always decided to use the system, and that they can agree in advance to answer for the results."
@@ -944,7 +944,7 @@ ICA.addUnit({
             {
               table:[
                 ["Who", "Knew", "Could have done"],
-                ["Company", "Its maps can be a week old", "Put the warning on the screen, not on page 14"],
+                ["Company", "Its maps can be a week old", "Put the warning on the screen instead of on page 14"],
                 ["Town", "The bridge is closed", "Send a message to schools and bus services"],
                 ["School", "Alerts were off, and the phone wasn’t answered", "Repair the alerts, and have someone at the phone"],
                 ["Driver", "The route was blocked", "Little more: the driver called"]
@@ -1159,7 +1159,7 @@ ICA.addUnit({
               "Choose a small problem with a system that you have seen or read about.",
               "List three or four people or organizations in the chain.",
               "For each one, write what they knew and what they could have done.",
-              "Mark the step where a small change would have helped most.",
+              "Mark the step where a change would have helped most.",
               "Check whether the last person in the chain is carrying blame that belongs elsewhere."
             ],
             write:"The problem… The chain… What each one knew… What each one could have done… The change that would help most…"
@@ -1681,7 +1681,7 @@ ICA.addUnit({
             "Where should the checks be? Follow the steps that the Detroit settlement deals with.",
             {
               fig:"<svg viewBox='0 0 340 356'><defs><marker id='t7u6l5a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path class='d-inkf' d='M0 0L10 5L0 10z'/></marker></defs><rect class='d-panel' x='20' y='8' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='29' text-anchor='middle'>1 A picture from a crime</text><text class='s' x='170' y='46' text-anchor='middle'>often dark, small or taken from the side</text><rect class='d-gold' x='20' y='80' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='101' text-anchor='middle'>2 A search returns possible names</text><text class='s' x='170' y='118' text-anchor='middle'>a list of candidates, not an answer</text><rect class='d-lup' x='20' y='152' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='173' text-anchor='middle'>3 A trained person compares</text><text class='s' x='170' y='190' text-anchor='middle'>and writes down how sure they are</text><rect class='d-sage' x='20' y='224' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='245' text-anchor='middle'>4 Other evidence is found</text><text class='s' x='170' y='262' text-anchor='middle'>a witness, a phone record, a receipt</text><rect class='d-rose' x='20' y='296' width='300' height='50' rx='8' stroke-width='2'/><text x='170' y='317' text-anchor='middle'>5 Only then: an arrest</text><text class='s' x='170' y='334' text-anchor='middle'>the search alone is never the reason</text><path class='d-ink' d='M170 59V76' fill='none' stroke-width='2' marker-end='url(#t7u6l5a)'/><path class='d-ink' d='M170 131V148' fill='none' stroke-width='2' marker-end='url(#t7u6l5a)'/><path class='d-ink' d='M170 203V220' fill='none' stroke-width='2' marker-end='url(#t7u6l5a)'/><path class='d-ink' d='M170 275V292' fill='none' stroke-width='2' marker-end='url(#t7u6l5a)'/></svg>",
-              alt:"Five steps. One, a picture from a crime, often dark, small or taken from the side. Two, a search returns possible names: a list of candidates, not an answer. Three, a trained person compares and writes down how sure they are. Four, other evidence is found, such as a witness, a phone record or a receipt. Five, only then an arrest. The search alone is never the reason.",
+              alt:"Five steps. One, a picture from a crime, often dark, small or taken from the side. Two, a search returns possible names: only a list of candidates. Three, a trained person compares and writes down how sure they are. Four, other evidence is found, such as a witness, a phone record or a receipt. Five, only then an arrest. The search alone is never the reason.",
               cap:"A lead becomes evidence only when something else supports it."
             },
             "Each step is a place where a rule can protect people. Step 4 is the one that the Detroit rules made firm."
@@ -2418,7 +2418,7 @@ ICA.addUnit({
           "The state banned AI in all its schools"
         ],
         answer:1,
-        reveal:"**The schools lifted the ban.** Their chancellor wrote that the first fear had “overlooked the potential” of AI. A rule made in a hurry was replaced four months later. In 2025, South Korea made a change in the opposite direction. This lesson shows how to write an AI policy that people can understand, check and change calmly. At the end, you’ll audit a scholarship system and write its rules: the project of this unit."
+        reveal:"**The schools lifted the ban.** Their chancellor wrote that the first fear had “overlooked the potential” of AI. A rule made in a hurry was replaced four months later. In 2025, South Korea made a change in the opposite direction. This lesson shows how to write an AI policy that people can understand, check and change. At the end, you’ll audit a scholarship system and write its rules: the project of this unit."
       },
       goals:[
         "Decide who should help write an AI policy, and why",
@@ -2434,7 +2434,7 @@ ICA.addUnit({
               lead:"In January 2023, New York City’s public schools blocked ChatGPT on their devices and networks. In May 2023, they lifted the ban."
             },
             "South Korea took the opposite first step. In 2025, it brought AI-based digital textbooks into many school classes. In August 2025, after a long political dispute, the National Assembly passed a bill that turned them into optional “educational materials.” Reports said that this left schools and the companies that made the books without funding for them.",
-            "Each decision had serious supporters. In New York, they wanted to protect learning and honest work. In South Korea, they wanted to prepare students for a world with AI and to give each student lessons at the right level. Critics in both places said that the decision came too fast.",
+            "Each decision had serious supporters. In New York, they wanted to protect learning and students’ own work. In South Korea, they wanted to prepare students for a world with AI and to give each student lessons at the right level. Critics in both places said that the decision came too fast.",
             "You don’t have to decide who was right. Notice what both stories teach a policy writer: a rule about AI will meet surprises. A good policy says how it will be tried, checked and changed."
           ]
         },

@@ -548,7 +548,7 @@ ICA.addUnit({
         "**Deliverables are vague.** Ask: “What size? Printed or digital? How many?”",
         "**No success measure and no single approver.** Ask: “How will we know it worked? Who gives the final yes?”"
       ]},
-      "A brief like this one usually leads to a crowded poster that pleases nobody. Asking now is kinder than redesigning five times later."
+      "A brief like this one usually leads to a crowded poster that pleases nobody. Asking now is better than redesigning five times later."
     ]},
     {h:"Design from a brief", body:[
       "Now design from the brief you wrote for Ines in Your turn 1. Use these answers to your questions: the bakery opens at 8 a.m.; it is at 9 Bridge Street; its colors are warm brown (#5A3A22) and cream; she needs the post by Wednesday.",
@@ -713,7 +713,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**What to look for in Your turn 2.** Compare their answers with your main message and your facts.",
       {table:[["What they said","What it usually means"],["The main message, in their own words","The biggest text is doing its job"],["A picture or decoration, but not the event","Something stands out more than the message"],["“I didn’t see a date”","The facts are too small, too scattered or too low"],["“I don’t know what to do”","The call to action is missing or hidden"]]},
-      "Most first flyers fail the five-second test in some way. That is normal, and it is the point of testing. You will fix your flyer in lesson 10."
+      "Most first flyers fail the five-second test in some way. Finding out is the point of testing. You will fix your flyer in lesson 10."
     ]},
     {h:"Two versions", body:[
       "Now practice revising in the Design Lab: one change at a time, saved as versions.",
@@ -726,7 +726,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Version 1: the event name was in the middle at medium size; a large decorative shape filled the top third.\nTest: my partner remembered “a blue circle” and “something on Saturday”.\nBiggest problem: the shape stands out more than the event name.\nVersion 2: the event name moved to the top and doubled in size; the shape became smaller, behind the date.\nResult: in the step-back test, I read the event name first.", label:"Model answer to Your turn 3"},
-      "One change, one reason, one result. If your version 2 changed many things, that is fine for a real job, but try one change at a time while you learn. It teaches you which changes matter most."
+      "One change, one reason, one result. In a real job, version 2 may change many things, but try one change at a time while you learn. It teaches you which changes matter most."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Going straight to the computer","Research and sketch first; making goes faster afterward"],["Testing only on yourself","Test on someone who hasn’t seen it"],["Explaining the design while testing","Show, hide, ask, and write down their words"],["Changing everything after a test","Fix the biggest problem first"],["Saving over the old version","Keep versions so you can compare and go back"]]}
@@ -801,7 +801,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Sketching is thinking", body:[
-      {lead:"A design sketch is not a drawing to show people. It is a way to think with your hands."},
+      {lead:"A design sketch is a way to think with your hands."},
       "When you sketch, you try an idea in one minute instead of thirty. If it is bad, you throw it away and lose nothing. That is why designers sketch many ideas first: the first idea is rarely the best one.",
       "Bill Buxton, a researcher in interaction design, makes this point in his book *Sketching User Experiences* (2007). Sketches should be cheap and plentiful. They should suggest possibilities and invite new ideas, not close them off.",
       "So a good design sketch is **fast, small and rough**. Nobody needs to recognize your drawing of a cat. They only need to see “a picture goes here, big; the headline goes here”."
@@ -819,7 +819,7 @@ ICA.addUnit({
         "**[[rough-layout|Roughs]]** are larger, cleaner versions of the best thumbnails. They test sizes, positions and the place of the text. The textbook suggests exploring a chosen idea in about three to five roughs.",
         "**[[comprehensive-layout|Comps]]** (short for comprehensive layouts) are as close as possible to the final design, usually digital. You show them to the client for approval."
       ]},
-      "For a small job, you might do eight thumbnails, one rough and then go straight to the finished design in the Design Lab. That is fine. The important habit is **many thumbnails first**."
+      "For a small job, you might do eight thumbnails, one rough and then go straight to the finished design in the Design Lab. The important habit is **many thumbnails first**."
     ]},
     {h:"Six ways to vary an idea", body:[
       "Six thumbnails that all look the same don’t help. Change one big thing each time:",
@@ -986,7 +986,7 @@ ICA.addUnit({
      "Explain the difference between critique and simple liking or disliking",
      "Describe a design using only what can be seen",
      "Analyze how its parts work together, and judge it against its purpose and audience",
-     "Receive critique calmly and decide what to change"
+     "Receive critique and decide what to change"
    ],
    learn:[
     {h:"Critique is not criticism", body:[
@@ -1052,7 +1052,7 @@ ICA.addUnit({
         "**Say thank you.** Someone gave you their time.",
         "**Decide later.** You don’t have to take every suggestion. Check each one against the brief, and change what helps the design do its job."
       ]},
-      {key:"Critique is about the design, not about you. A design that needs work is normal. Every design needs work."}
+      {key:"Critique is about the design, not about you. Every design needs work."}
     ]},
     {h:"Critique, then fix", body:[
       "Now critique the plain event flyer from lesson 1 in your notes, using all three steps. Then fix the one thing your judgment says matters most.",
@@ -1137,10 +1137,10 @@ ICA.addUnit({
   {id:"d1u1-l8",
   read: [{book:"commprac", where:"Chapter 3, section 3.8 “Context #3: Advertising”", note:"Ways that ads mislead without a false word."}, {book:"mdn", where:"Chapter 9, section 9.1 “What is accessibility?”", note:"Read the parts about the groups of people. Some of the numbers are older than the lesson’s."}], title:"Honest and accessible from day one", minutes:65,
    hook:{q:"The World Health Organization estimates how many people in the world experience significant disability. About how many is it?", options:["About 1 in 100","About 1 in 20","About 1 in 6","About 1 in 2"], answer:2,
-     reveal:"**About 1 in 6:** an estimated 1.3 billion people, or 16% of the world’s population, according to the WHO. Many more people have trouble seeing or reading a design at some moment: in bright sun, on a small screen, when tired, or in a second language. Designing for them is not an extra. It is part of doing the job."},
+     reveal:"**About 1 in 6:** an estimated 1.3 billion people, or 16% of the world’s population, according to the WHO. Many more people have trouble seeing or reading a design at some moment: in bright sun, on a small screen, when tired, or in a second language. Designing for them is part of doing the job."},
    goals:[
      "Recognize misleading design and choose honest alternatives",
-     "Explain why accessibility is part of good design, not an extra step",
+     "Explain why accessibility is part of good design",
      "Check four things in every design: contrast, color alone, size and words, and text for images",
      "Test a design in gray and fix text colors that don’t have enough contrast"
    ],
@@ -1367,7 +1367,7 @@ ICA.addUnit({
       {ol:[
         "**a) OK.** It is your own work. If people are clearly shown, ask them.",
         "**b) OK with credit.** CC BY allows any use with credit. Use TASL.",
-        "**c) OK.** CC0 has no conditions. A credit is a kind extra, not a rule.",
+        "**c) OK.** CC0 has no conditions. A credit is a friendly extra, not a rule.",
         "**d) Not OK as it is.** An ad for a paid course is commercial, and NC rules that out. Ask the photographer for permission, or find another image.",
         "**e) Not OK as it is.** ND means no changes, and recoloring is a change. Use it unchanged, or ask for permission.",
         "**f) OK with credit.** She gave permission, with one condition: her name. Keep her message."
@@ -1405,7 +1405,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Top: a large photo placeholder across the full width.\nJust under the photo, at the right edge, in small text: “Photo: “Old bridge in fog” by Mei Lin, Wikimedia Commons, CC BY 4.0”.\nThen: “FREE PHOTO WALK” in large letters.\n“For beginners · bring any phone or camera”\n“Saturday, August 9, 10 a.m.–noon · Meet at the front door of Riverside Library”", label:"Model answer to Your turn 3"},
-      "The credit is next to the photo, which makes clear what it refers to. It is the smallest text on the page, but still readable. That is the right balance: honest and complete, without stealing attention from the message."
+      "The credit is next to the photo, which makes clear what it refers to. It is the smallest text on the page, but still readable. That is the right balance: complete, without stealing attention from the message."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Using an image because it has no © symbol","Assume it is protected; find its license or owner"],["Thinking credit makes any use OK","Credit is a condition of some licenses, not permission"],["Recoloring a CC BY-ND image","ND means no changes; use it unchanged"],["Using an NC image in an ad","NC rules out commercial use"],["Losing track of where images came from","Write the TASL line when you download"]]}

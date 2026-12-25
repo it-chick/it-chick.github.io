@@ -1,9 +1,9 @@
 /* Track 2 · Unit 8 · Python basics */
 ICA.addUnit({
   id:"t2u8", track:"t2", n:8, title:"Python basics", icon:"🐍",
-  blurb:"Python is a friendly, general-purpose programming language. People use it for everything from tidying files to analyzing data. In ten short lessons you learn to run it on any device, including a phone, and to calculate and store values. You make decisions and work through lists and dictionaries with loops. You write your own functions. You also learn to read error messages calmly from the bottom up. Every lesson shows an example first, then asks you to type and run code yourself.",
+  blurb:"Python is a friendly, general-purpose programming language. People use it for everything from tidying files to analyzing data. In ten short lessons you learn to run it on any device, including a phone, and to calculate and store values. You make decisions and work through lists and dictionaries with loops. You write your own functions. You also learn to read error messages from the bottom up. Every lesson shows an example first, then asks you to type and run code yourself.",
   goals:[
-    "Run Python in the Python Lab (or on a computer), write a first program with `print()`, and read your first error messages calmly",
+    "Run Python in the Python Lab (or on a computer), write a first program with `print()`, and read your first error messages",
     "Work with `int`, `float` and `str` values, calculate with `/`, `//`, `%` and `**`, and predict what `round()` gives",
     "Store values in variables, put them into text with f-strings, and turn typed `input()` answers into numbers",
     "Make decisions with comparisons, `if`, `elif` and `else`, the logic words `and`, `or` and `not`, and correct indentation",
@@ -13,7 +13,7 @@ ICA.addUnit({
     "Read a traceback from the bottom up, fix the most common errors, and catch an expected error with `try` and `except`"
   ],
   read:[
-    {book:"atbs", where:"Introduction; Chapter 1, “Python Basics”; Chapter 2, “if-else and Flow Control”; Chapter 3, “Loops”; Chapter 4, “Functions”; Chapter 6, “Lists”; Chapter 7, “Dictionaries and Structuring Data”; Chapter 8, “Strings and Text Editing”", note:"Practical and gentle, with small programs in every chapter. The book uses the Mu editor; IDLE, Thonny, VS Code or the Python Lab work just as well."},
+    {book:"atbs", where:"Introduction; Chapter 1, “Python Basics”; Chapter 2, “if-else and Flow Control”; Chapter 3, “Loops”; Chapter 4, “Functions”; Chapter 6, “Lists”; Chapter 7, “Dictionaries and Structuring Data”; Chapter 8, “Strings and Text Editing”", note:"Practical, with small programs in every chapter. The book uses the Mu editor; IDLE, Thonny, VS Code or the Python Lab work just as well."},
     {book:"thinkpy", where:"Chapter 1, “Programming as a way of thinking”; Chapter 2, “Variables and Statements”; Chapter 3, “Functions”; Chapter 5, “Conditionals and Recursion”; Chapter 6, “Return Values”; Chapter 7, “Iteration and Search”; Chapter 8, “Strings and Regular Expressions”; Chapter 9, “Lists”; Chapter 10, “Dictionaries”", note:"A more conceptual second view. Each chapter is also a notebook you can run online. Skip the recursion and regular-expression parts for now."}
   ],
   lessons:[
@@ -24,7 +24,7 @@ ICA.addUnit({
      "Say what Python is and what people use it for",
      "Run Python code in the Python Lab on a phone, or on a computer",
      "Write a first program with `print()` and `#` comments",
-     "Tell the REPL (`>>>`) from a script, and read your first error messages calmly"
+     "Tell the REPL (`>>>`) from a script, and read your first error messages"
    ],
    learn:[
     {h:"What Python is, and what it’s for", body:[
@@ -99,13 +99,13 @@ ICA.addUnit({
         "Line 1 is a comment on its own line. Python skips it.",
         "Line 2 runs the code before the `#` and skips the note after it.",
         "Line 3 is a `print()` that has been **commented out**: the `#` in front switches it off, so it never runs.",
-        "Line 4 has `#` **inside the quotes**. There it is an ordinary character in the text, not a comment, so the whole line prints."
+        "Line 4 has `#` **inside the quotes**. There it is an ordinary character in the text, so the whole line prints."
       ]},
       "To comment out several lines, put `#` at the start of each one.",
       {tip:"Good comments say what the code can’t: `# prices include tax` is useful. `# print the total` above `print(total)` only repeats the code."}
     ]},
-    {h:"Errors: break it on purpose", body:[
-      "Everyone who writes code sees error messages every day. An error is Python telling you what it couldn’t understand. It is not a sign that you are bad at this. The fastest way to stop fearing errors is to cause a few on purpose.",
+    {h:"Errors: break it yourself", body:[
+      "Everyone who writes code sees error messages every day. An error is Python telling you what it couldn’t understand. It is not a sign that you are bad at this. The fastest way to stop fearing errors is to cause a few yourself.",
       "When Python can’t run a line, it stops and shows an error. The Lab shows the **error type** (such as `NameError`), the **line number**, the line itself, and then **Python says:** followed by Python’s own message. Under that, it explains the message in plain words.",
       {h:"Your turn 3"},
       "Type these two lines into the Scratchpad and press **▶ Run**. You should see `Hello` and then `Bye`.",
@@ -197,7 +197,7 @@ ICA.addUnit({
        chromeos:["Open **Settings → About ChromeOS → Developers** and turn on the **Linux development environment**. (On a school or work Chromebook this may be blocked; use the Python Lab instead.)","Open the **Terminal** app and choose **penguin** (the Linux container).","Type `python3 --version`. Python 3 is usually already there.","Type `python3` to open the REPL. Try `2 + 3`, then `exit()` to leave."],
        phone:["Phones don’t include Python, so there is nothing to install. Keep using the Python Lab: it runs real Python inside the page."]
      }, write:"Which command started Python on your device, and which version is it?"}
-   ], proof:"A first program of your own with a comment and at least three lines of output. Three error messages you caused on purpose, with their causes. (Optional: Python running on a computer, with its version number.)"},
+   ], proof:"A first program of your own with a comment and at least three lines of output. Three error messages you got, with their causes. (Optional: Python running on a computer, with its version number.)"},
    read:[
      {book:"atbs", where:"Introduction: “What Is Python?”, “Downloading and Installing Python”, “Starting IDLE” and “The Interactive Shell”", note:"The book suggests the Mu editor and assumes Python 3.13; newer versions work the same for this unit."},
      {book:"atbs", where:"Chapter 1, “Python Basics”: “Entering Expressions into the Interactive Shell” and “Your First Program”"},
@@ -225,7 +225,7 @@ ICA.addUnit({
         ["`bool` ([[boolean]])","`True`, `False`","Yes-or-no answers (Lesson 4)"],
         ["`NoneType`","`None`","“No value here” ([[py-none|None]], Lesson 9)"]
       ]},
-      "Look at `'42'`: the quotes make it text, even though it holds digits. And `2.0` is a float, not an int, because it has a decimal point. `\"\"` is an **empty string**: text with no characters in it. `True`, `False` and `None` start with a capital letter and have no quotes. You’ll use them later in this unit.",
+      "Look at `'42'`: the quotes make it text, even though it holds digits. And `2.0` is a float because it has a decimal point. `\"\"` is an **empty string**: text with no characters in it. `True`, `False` and `None` start with a capital letter and have no quotes. You’ll use them later in this unit.",
       "The `type()` function tells you a value’s type. Put the value in the parentheses, and put the whole thing inside `print()` so you can see the answer:",
       {code:['print(type(42))','print(type(3.5))','print(type("42"))'].join("\n"), lang:"py", label:"Checking types", pylab:"pl-hello"},
       {ex:"<class 'int'>\n<class 'float'>\n<class 'str'>", label:"What it prints", mono:true},
@@ -312,7 +312,7 @@ ICA.addUnit({
         "**“`/` gives a whole number when it divides evenly.”** `/` always gives a float: `6 / 2` is `3.0`. Use `//` for a whole-number result.",
         "**“I can write 2,5 for two and a half.”** In Python the decimal point is always a dot. A comma separates two values.",
         "**“Python works from left to right.”** It follows math order: parentheses, then `**`, then `*` `/` `//` `%`, then `+` `-`.",
-        "**“`round()` is broken.”** `round(2.5)` being 2 is on purpose (halves go to the even neighbor), and `round(2.675, 2)` being 2.67 comes from binary storage."
+        "**“`round()` is broken.”** `round(2.5)` being 2 follows a rule (halves go to the even neighbor), and `round(2.675, 2)` being 2.67 comes from binary storage."
       ]}
     ]}
    ],
@@ -581,7 +581,7 @@ ICA.addUnit({
       ]},
       {h:"Your turn 3"},
       "This program is broken. Type it in the Scratchpad **exactly as shown**, with no spaces before line 3. (After `if score >= 50:` and [[kbd:Enter]], the Lab adds four spaces, so tap **⌫** once before you type `print(\"Pass\")`.) Then press **▶ Run**:",
-      {code:['score = 72','if score >= 50:','print("Pass")','print("Done")'].join("\n"), lang:"py", label:"Type this (it is broken on purpose)", pylab:"pl-hello"},
+      {code:['score = 72','if score >= 50:','print("Pass")','print("Done")'].join("\n"), lang:"py", label:"Type this (it has a mistake)", pylab:"pl-hello"},
       "You should see `IndentationError` on line 3, and Python says: `expected an indented block after 'if' statement on line 2`. Nothing is printed, because Python found the problem while reading the file. Now tap just before the `p` of `print(\"Pass\")`, tap **⇥** once to add four spaces, and run again:",
       {ex:"Pass\nDone", label:"Expected output", mono:true},
       {lab:"pl-if-one", t:"Python Lab: Free delivery?"},
@@ -958,7 +958,7 @@ ICA.addUnit({
         "`stock[\"rice\"] = stock[\"rice\"] - 1` uses a key that exists, so it **replaces** its value: 3 − 1 = 2. Each key appears only once.",
         "`print(stock)` shows the whole dictionary. It keeps the pairs in the order you added them."
       ]},
-      {fig:'<svg viewBox="0 0 340 210"><text x="10" y="18">A dictionary: look up by key</text><text class="s" x="76" y="44" text-anchor="middle">key</text><text class="s" x="250" y="44" text-anchor="middle">value</text><rect class="d-rose" x="26" y="54" width="100" height="30" rx="15" stroke-width="1.5"/><text class="mono" x="76" y="74" text-anchor="middle">"eggs"</text><rect class="d-rose" x="26" y="96" width="100" height="30" rx="15" stroke-width="1.5"/><text class="mono" x="76" y="116" text-anchor="middle">"rice"</text><rect class="d-rose" x="26" y="138" width="100" height="30" rx="15" stroke-width="1.5"/><text class="mono" x="76" y="158" text-anchor="middle">"tea"</text><path class="d-ink" d="M126,69 L200,69 M126,111 L200,111 M126,153 L200,153" stroke-width="2"/><path class="d-inkf" d="M200,64 L210,69 L200,74 z M200,106 L210,111 L200,116 z M200,148 L210,153 L200,158 z"/><rect class="d-sage" x="214" y="54" width="72" height="30" rx="4" stroke-width="1.5"/><text class="mono" x="250" y="74" text-anchor="middle">12</text><rect class="d-sage" x="214" y="96" width="72" height="30" rx="4" stroke-width="1.5"/><text class="mono" x="250" y="116" text-anchor="middle">2</text><rect class="d-sage" x="214" y="138" width="72" height="30" rx="4" stroke-width="1.5"/><text class="mono" x="250" y="158" text-anchor="middle">5</text><text class="mono" x="10" y="198">stock["rice"] → 2</text></svg>', alt:"A dictionary named stock drawn as three pairs. The key \"eggs\" has an arrow to the value 12, the key \"rice\" to the value 2, and the key \"tea\" to the value 5. Below: stock[\"rice\"] gives 2.", cap:"Each key points to one value. You find a value by its key, not by its position."},
+      {fig:'<svg viewBox="0 0 340 210"><text x="10" y="18">A dictionary: look up by key</text><text class="s" x="76" y="44" text-anchor="middle">key</text><text class="s" x="250" y="44" text-anchor="middle">value</text><rect class="d-rose" x="26" y="54" width="100" height="30" rx="15" stroke-width="1.5"/><text class="mono" x="76" y="74" text-anchor="middle">"eggs"</text><rect class="d-rose" x="26" y="96" width="100" height="30" rx="15" stroke-width="1.5"/><text class="mono" x="76" y="116" text-anchor="middle">"rice"</text><rect class="d-rose" x="26" y="138" width="100" height="30" rx="15" stroke-width="1.5"/><text class="mono" x="76" y="158" text-anchor="middle">"tea"</text><path class="d-ink" d="M126,69 L200,69 M126,111 L200,111 M126,153 L200,153" stroke-width="2"/><path class="d-inkf" d="M200,64 L210,69 L200,74 z M200,106 L210,111 L200,116 z M200,148 L210,153 L200,158 z"/><rect class="d-sage" x="214" y="54" width="72" height="30" rx="4" stroke-width="1.5"/><text class="mono" x="250" y="74" text-anchor="middle">12</text><rect class="d-sage" x="214" y="96" width="72" height="30" rx="4" stroke-width="1.5"/><text class="mono" x="250" y="116" text-anchor="middle">2</text><rect class="d-sage" x="214" y="138" width="72" height="30" rx="4" stroke-width="1.5"/><text class="mono" x="250" y="158" text-anchor="middle">5</text><text class="mono" x="10" y="198">stock["rice"] → 2</text></svg>', alt:"A dictionary named stock drawn as three pairs. The key \"eggs\" has an arrow to the value 12, the key \"rice\" to the value 2, and the key \"tea\" to the value 5. Below: stock[\"rice\"] gives 2.", cap:"Each key points to one value. You find a value by its key."},
       {h:"Missing keys: KeyError, in and get()"},
       "Asking for a key that isn’t there, such as `stock[\"milk\"]`, stops the program with `KeyError: 'milk'`. A **KeyError** means “no such key”. There are two safe ways to ask:",
       {code:['stock = {"eggs": 12, "rice": 3}','print("milk" in stock)','print(stock.get("milk", 0))','print(stock.get("eggs", 0))'].join("\n"), lang:"py", label:"Asking safely", pylab:"pl-hello"},
@@ -1319,7 +1319,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · Errors and tracebacks ===================== */
   {id:"t2u8-l10", title:"Errors and tracebacks", minutes:80,
-   hook:{q:"A program has five lines. Lines 1 and 2 print text, and line 4 is missing a closing bracket. What happens when you run it?", options:["Lines 1 and 2 print, then an error appears for line 4","Nothing prints; only an error for line 4 appears","An error appears for line 1","Python skips line 4 and prints the rest"], answer:1, reveal:"Nothing prints. A missing bracket is a SyntaxError: the grammar is broken, and Python finds it while **reading** the file, before it runs any line. Other errors, such as a NameError, appear only when Python reaches that line, so earlier lines do print. This lesson shows how to read Python’s error reports calmly, from the bottom up."},
+   hook:{q:"A program has five lines. Lines 1 and 2 print text, and line 4 is missing a closing bracket. What happens when you run it?", options:["Lines 1 and 2 print, then an error appears for line 4","Nothing prints; only an error for line 4 appears","An error appears for line 1","Python skips line 4 and prints the rest"], answer:1, reveal:"Nothing prints. A missing bracket is a SyntaxError: the grammar is broken, and Python finds it while **reading** the file, before it runs any line. Other errors, such as a NameError, appear only when Python reaches that line, so earlier lines do print. This lesson shows how to read Python’s error reports from the bottom up."},
    goals:[
      "Tell errors found while reading the file from errors found while running it",
      "Read a traceback from the bottom up, and find where a bad value came from",
@@ -1361,10 +1361,10 @@ ICA.addUnit({
       "On a phone, let the Lab do the spaces: tap just after the colon at the end of line 1, press [[kbd:Enter]] (the Lab adds four spaces), type `if not numbers:`, press [[kbd:Enter]] (now eight spaces), and type `return 0`. Don’t press [[kbd:Enter]] again: the next line, `total = sum(numbers)`, is already there.",
       "Run again. Expected: `Amara: 82.3`, then `Kenji: 0.0`. (An empty list counts as False, so `not numbers` is True for Kenji.)"
     ]},
-    {h:"The common errors, and calm fixes", body:[
+    {h:"The common errors and how to fix them", body:[
       "These eight error types cover most of what beginners see. You have met most of them already in this unit:",
       {table:[
-        ["Error","Usually means","Calm fix"],
+        ["Error","Usually means","Fix"],
         ["`SyntaxError`","The grammar is broken: missing colon, bracket or quote","Look at that line **and the one before**; Python often notices late"],
         ["`IndentationError`","A block isn’t indented, or indents don’t line up","Four spaces per level, consistently"],
         ["`NameError`","A name Python doesn’t know: a typo, wrong capitals, or used before it was created","Compare spellings; read the “Did you mean” hint"],
@@ -1374,9 +1374,9 @@ ICA.addUnit({
         ["`KeyError`","A dictionary key that isn’t there","Check spelling and capitals; use `in` or `get()`"],
         ["`ZeroDivisionError`","Dividing by zero, often an empty list’s `len()`","Check for zero or empty before dividing"]
       ]},
-      "Recent Python versions are kind about mistakes: `NameError: name 'mesage' is not defined. Did you mean: 'message'?`. For a misspelled keyword, such as `whille True:`, Python 3.14 and later (including the Python Lab) may add `Did you mean 'while'?`, but older versions say only `invalid syntax`. Either way, look at the line yourself and check each word’s spelling.",
+      "Recent Python versions help you with mistakes: `NameError: name 'mesage' is not defined. Did you mean: 'message'?`. For a misspelled keyword, such as `whille True:`, Python 3.14 and later (including the Python Lab) may add `Did you mean 'while'?`, but older versions say only `invalid syntax`. Either way, look at the line yourself and check each word’s spelling.",
       {h:"Your turn 2"},
-      "Cause three errors on purpose. Type each one-line program in the Scratchpad, run it, and compare the error with the table:",
+      "Cause three errors. Type each one-line program in the Scratchpad, run it, and compare the error with the table:",
       {table:[
         ["Type this","You should see"],
         ["`print(\"Total: \" + 5)`","`TypeError`. Python says: `can only concatenate str (not \"int\") to str` (“concatenate” means join)"],
@@ -1403,7 +1403,7 @@ ICA.addUnit({
         ["`twelve`","`Please type a number.`"]
       ]},
       "Use `except` only for errors you understand and can handle well. Catching every error would hide real bugs and make them much harder to find. Unit 10 goes further with debugging.",
-      {key:"Calm routine: read the last line, find your line just above it, look at that line and the one before, fix the first error first, and run again."}
+      {key:"Routine: read the last line, find your line just above it, look at that line and the one before, fix the first error first, and run again."}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1440,8 +1440,8 @@ ICA.addUnit({
     ]},
       {id:"t2u8-l5-x8", type:"explain", q:"A program stops with a traceback whose last line is `KeyError: 'milk'`. Explain how to read the traceback to find the problem, and why the cause may not be on the line Python points to.", hint:"“Most recent call last”: which end do you start from?", model:"A traceback lists the steps Python was taking, “most recent call last”, so I read it from the bottom up. The last line names the error and the message. Here, a dictionary was asked for the key `'milk'`, which isn’t there. Just above is the line where it happened. Further up are the lines that called it, back to the main program. The line Python names is only where it noticed the problem. The cause may be in one of those earlier steps. For example, “milk” may arrive in a shopping list passed in from higher up. I fix the first error, then run again.", points:["Says to read the traceback from the bottom up", "Says the last line gives the error type and message", "Says the line above shows where it happened, and the lines higher up show who called it", "Says the cause can be higher up than where Python noticed it"]}
    ],
-   apply:{intro:"Practice reading and fixing errors on purpose. You can do both tasks in the Python Lab. On a computer you’ll also see the full traceback.", tasks:[
-     {t:"A traceback scavenger hunt", how:["Start from your fixed `scores.py`. Change the fix so Kenji gets the message `Kenji: no scores yet` instead of `Kenji: 0.0`. (One way: in `report`, check `if not scores:` before calling `average`.)","Then cause, read and fix three different errors on purpose: a KeyError, a NameError and an IndentationError.","For each one, write down the error type, Python’s message and the line number it points to.","On a computer, run the broken `scores.py` in a terminal and find the four parts of the full traceback, from the bottom up."], write:"For each error: the type, the message, the line number, the cause and your fix."},
+   apply:{intro:"Practice reading and fixing errors. You can do both tasks in the Python Lab. On a computer you’ll also see the full traceback.", tasks:[
+     {t:"A traceback scavenger hunt", how:["Start from your fixed `scores.py`. Change the fix so Kenji gets the message `Kenji: no scores yet` instead of `Kenji: 0.0`. (One way: in `report`, check `if not scores:` before calling `average`.)","Then cause, read and fix three different errors: a KeyError, a NameError and an IndentationError.","For each one, write down the error type, Python’s message and the line number it points to.","On a computer, run the broken `scores.py` in a terminal and find the four parts of the full traceback, from the bottom up."], write:"For each error: the type, the message, the line number, the cause and your fix."},
      {t:"A program that asks again", how:["Write a program that asks for an age with `int(input(\"Age? \"))` inside `try`, and prints `Next year you will be …` with the age plus 1.","In the `except ValueError:` block, print `Please type your age in digits, such as 30.`","Test it with `30` (expected: `Next year you will be 31`) and with `thirty` (expected: the friendly message)."], write:"Paste your program and both test runs."}
    ], proof:"Four errors read and fixed, each with its type, message, line and cause. A program that handles a typed word without crashing."},
    read:[
@@ -2131,7 +2131,7 @@ ICA.addUnit({
      {t:"`Adding up`, then a TypeError", why:"This function does return a value (30), so Python can multiply it. Without the `return`, it would fail."},
      {t:"`30`, then `6.0`", why:"`return` gives 30 back to the program, but it doesn’t show it. The program prints only `Adding up` and the tax."}
    ]},
-   {id:"t2u8-q45", lesson:"t2u8-l10", level:3, q:"Oluwaseun’s program asks “How many guests?” and crashes when someone types `twelve`. What’s a kind way to handle it?", options:[
+   {id:"t2u8-q45", lesson:"t2u8-l10", level:3, q:"Oluwaseun’s program asks “How many guests?” and crashes when someone types `twelve`. What’s a good way to handle it?", options:[
      {t:"Catch `ValueError` with `try` and `except`, and explain", ok:true, why:"Oluwaseun can put `int(input(...))` in a `try` block and add `except ValueError:` with a friendly message. You can expect a ValueError when people type words. If the program catches it, it can explain the format and doesn’t crash."},
      {t:"Use `except:` with no error type around the whole program", why:"An `except` without an error type hides every error, even real bugs. Oluwaseun should catch only ValueError."},
      {t:"Use `float()` instead of `int()`", why:"`float(\"twelve\")` gives a ValueError too."},

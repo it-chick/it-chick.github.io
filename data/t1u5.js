@@ -25,12 +25,12 @@ ICA.addUnit({
      "Explain what data brokers and people-search sites are, and why your footprint matters"
    ],
    learn:[
-    {h:"Footprints you leave on purpose, and by accident", body:[
+    {h:"Footprints you choose to leave, and footprints you leave by accident", body:[
       {lead:"Every time you go online you leave traces. You choose to leave some of them. Many you never see."},
-      "Imagine walking across a beach. You might write your name in the sand on purpose. But you also leave a footprint with every step, without thinking about it. Someone could follow those footprints and see where you went and where you stopped.",
+      "Imagine walking across a beach. You might choose to write your name in the sand. But you also leave a footprint with every step, without thinking about it. Someone could follow those footprints and see where you went and where you stopped.",
       "Your [[digital-footprint|digital footprint]] is the same idea online: the record of what you do, and what can be worked out from it. It has two parts, an active one and a passive one.",
       {list:[
-        "Your [[active-footprint|active footprint]]: things you share on purpose. A post, a product review, a profile photo, a comment in a community group, a form you fill in.",
+        "Your [[active-footprint|active footprint]]: things you choose to share. A post, a product review, a profile photo, a comment in a community group, a form you fill in.",
         "Your [[passive-footprint|passive footprint]]: things recorded about you as a side effect. Which pages you visited and for how long, where your phone was, which ads you tapped, what device you use, who you message and when."
       ]},
       {table:[
@@ -63,7 +63,7 @@ ICA.addUnit({
         "**Android:** open **Google Play** and find the app. Scroll down to **Data safety** and tap **See details**. It lists the data the app **shares** with other companies and the data it **collects**.",
         "Write down two kinds of data on the label that surprise you, given what the app does."
       ]},
-      "**Expected:** a list of data types such as Location, Contact info, Identifiers, Purchases or Usage data. **Identifiers** include your phone’s **advertising ID**: a number that lets apps link what you do in different apps, to choose ads for you. The app’s developer writes the label, so treat it as a guide, not a guarantee."
+      "**Expected:** a list of data types such as Location, Contact info, Identifiers, Purchases or Usage data. **Identifiers** include your phone’s **advertising ID**: a number that lets apps link what you do in different apps, to choose ads for you. The app’s developer writes the label, so treat it as a guide only."
     ]},
     {h:"Data brokers and people-search sites", body:[
       "A [[data-broker|data broker]] is a company that collects information about people from many sources, combines it, and sells or shares it. The US Federal Trade Commission (FTC), a government agency that protects consumers, describes where brokers get data. They buy it from other brokers, copy public social media profiles, and use government records such as property, voter and court records.",
@@ -90,7 +90,7 @@ ICA.addUnit({
       ]},
       {h:"Common misconceptions"},
       {list:[
-        "**“I have nothing to hide.”** Privacy isn’t about hiding wrongdoing. It is about choosing who knows your address, your health, your money and where your children go to school.",
+        "**“I have nothing to hide.”** Privacy means choosing who knows your address, your health, your money and where your children go to school.",
         "**“Deleting a post deletes it.”** It may already have been copied, screenshotted or shared. Treat anything public as possibly permanent.",
         "**“Only social media collects data.”** Stores, apps, cars, smart TVs and loyalty cards do too.",
         "**“It’s hopeless, so why bother?”** A few settings (Lessons 3 to 5) cut a lot of collection. You don’t need to be perfect to be much better protected."
@@ -158,7 +158,7 @@ ICA.addUnit({
       {lead:"A web page is more than words and pictures. It also contains code: instructions that your browser carries out."},
       "A small program inside a web page is called a **script**. Most scripts are written in [[javascript|JavaScript]], the programming language that every browser can run. Scripts make pages do things: open a menu when you tap it, check a form, play a video.",
       "Many pages also load scripts from **other companies**. Two kinds are very common. **Analytics** scripts count visitors and record what they do on the site. **Ad network** scripts belong to companies that place ads on thousands of different websites.",
-      "A [[tracker]] is anything that records what you do so it can be linked together later, often across many websites and apps. Most trackers are scripts, images or IDs that belong to analytics and advertising companies, not to the site you are visiting.",
+      "A [[tracker]] is anything that records what you do so it can be linked together later, often across many websites and apps. Most trackers are scripts, images or IDs that belong to other companies, which do analytics and advertising.",
       {key:"When you open a page, you also run code from companies you didn’t choose to visit. That code can record what you do."}
     ]},
     {h:"A cookie: a note the site leaves in your browser", body:[
@@ -314,7 +314,7 @@ ICA.addUnit({
         ["**Reject all** or **Necessary only**","Only the cookies the site needs to work"],
         ["**Manage**, **Settings** or **Options**","A list of switches, often with some turned on already. Turn off what you don’t want, then tap **Save** or **Confirm choices**."]
       ]},
-      "Many banners make **Accept all** big and bright, and hide the other choice behind a small link. That design is on purpose. Lesson 10 shows other designs like it. You can still choose the small link.",
+      "Many banners make **Accept all** big and bright, and hide the other choice behind a small link. They are designed that way so that more people accept. Lesson 10 shows other designs like it. You can still choose the small link.",
       {h:"Your turn 2"},
       "Most sites also let you change your choice later. Open a news or shopping site you use. Scroll to the very bottom of the page and look for a link such as **Cookie settings**, **Privacy choices** or **Manage cookies**.",
       {ol:[
@@ -476,7 +476,7 @@ ICA.addUnit({
       "AI chat assistants are accounts too. What you type into them is sent to the company that runs them. Most keep a history, and some use chats to improve their software. Don’t paste other people’s personal details or your own passwords and account numbers. In the assistant’s settings, look for words like **history**, **activity** or **data controls**. Unit 12’s lesson “Using AI tools well” covers AI assistants in more depth."
     ]},
     {h:"Putting it together", body:[
-      "You don’t need to switch everything off. Privacy is a set of trade-offs: history makes suggestions useful, and location makes maps work. The goal is that each kind of sharing is **a choice you made**, not a default you never saw.",
+      "You don’t need to switch everything off. Privacy is a set of trade-offs: history makes suggestions useful, and location makes maps work. The goal is that each kind of sharing is **a choice you made**.",
       {ol:[
         "Run the privacy checkup on your main email account first. It holds the most, and it can reset your other accounts.",
         "Decide on each saved history: keep with auto-delete, or turn off.",
@@ -775,7 +775,7 @@ ICA.addUnit({
       {t:"Separate unchecked boxes for “newsletter” and “partner offers”, with a link explaining each", b:0, why:"Each box has one purpose and a link that explains it, and the person has to check it. This makes the consent specific and informed."},
       {t:"One box covering marketing, profiling and selling data to partners", b:1, why:"Marketing, profiling and selling data are different purposes. Consent has to be specific, so each one needs its own box."}
     ]},
-    {id:"t1u5-l3-x8", after:1, type:"explain", q:"A website’s sign-up form has one box, already checked, that says “I agree to newsletters, profiling and sharing my data with partners.” Explain why this wouldn’t count as valid consent under the GDPR.", hint:"Valid consent must be freely given, specific, informed and unambiguous.", model:"Under the GDPR, valid consent must be freely given, specific, informed and unambiguous. This box fails in two clear ways. A pre-checked box isn’t unambiguous, because consent needs a clear action from you, not a choice made for you. And one box covering newsletters, profiling and sharing isn’t specific, because separate purposes need separate consent. If you couldn’t sign up without agreeing, it wouldn’t be freely given either.", points:["Names the conditions for valid consent (freely given, specific, informed, unambiguous)", "Says a pre-checked box is not a clear action from you", "Says one box for several purposes is not specific", "Says that making agreement a condition of signing up would mean it isn’t freely given"]},
+    {id:"t1u5-l3-x8", after:1, type:"explain", q:"A website’s sign-up form has one box, already checked, that says “I agree to newsletters, profiling and sharing my data with partners.” Explain why this wouldn’t count as valid consent under the GDPR.", hint:"Valid consent must be freely given, specific, informed and unambiguous.", model:"Under the GDPR, valid consent must be freely given, specific, informed and unambiguous. This box fails in two clear ways. A pre-checked box isn’t unambiguous, because consent needs a clear action from you. And one box covering newsletters, profiling and sharing isn’t specific, because separate purposes need separate consent. If you couldn’t sign up without agreeing, it wouldn’t be freely given either.", points:["Names the conditions for valid consent (freely given, specific, informed, unambiguous)", "Says a pre-checked box is not a clear action from you", "Says one box for several purposes is not specific", "Says that making agreement a condition of signing up would mean it isn’t freely given"]},
     {id:"t1u5-l3-x1", after:2, type:"match", q:"Match each situation to the GDPR right that fits it best.", pairs:[
       ["Kenji wants to see everything a gym holds about him","Right of access","With the right of access, Kenji can get a copy of his data and find out how it’s used."],
       ["A credit agency lists a debt Ana already paid","Right to rectification","Rectification means correcting wrong data, and Ana’s debt is already paid."],
@@ -926,7 +926,7 @@ ICA.addUnit({
    goals:[
      "Explain how copyright works: it is automatic, it protects expression, and it differs between countries",
      "Work out the year a work enters the public domain, from the year its author died",
-     "Describe fair use and fair dealing as country-specific exceptions, not a free pass",
+     "Describe fair use and fair dealing as country-specific exceptions with limits",
      "Check the license of a stock photo, an AI image or a piece of music before you use it"
    ],
    learn:[
@@ -979,7 +979,7 @@ ICA.addUnit({
     {h:"Where everyday images and music come from", body:[
       "Most people don’t take images from museums. They take them from stock photo sites, design apps, AI tools and the music library of a video app. Each has its own rules.",
       {list:[
-        "**Stock photo sites** often have their **own license**, not a Creative Commons one. For example, the Unsplash license lets you use its photos for free, including in business, and doesn’t require credit. It doesn’t let you collect its photos to build a similar site. Other sites have different rules, and some photos on “free” sites are paid. Read the license page of the site you use.",
+        "**Stock photo sites** often have their **own license** instead of a Creative Commons one. For example, the Unsplash license lets you use its photos for free, including in business, and doesn’t require credit. It doesn’t let you collect its photos to build a similar site. Other sites have different rules, and some photos on “free” sites are paid. Read the license page of the site you use.",
         "**Design apps** with ready-made templates, images and fonts license them for use **inside** that app. Their terms say what you may do with the finished design.",
         "**AI-generated images.** In January 2025 the US Copyright Office said that material made purely by AI isn’t protected by copyright, and that typing prompts alone doesn’t make you the author. Your own creative changes to it can be protected. The AI tool’s terms still apply, and an image that copies a real artist’s work or a brand can still cause problems.",
         "**Music in videos.** Video and social apps offer a **sound library** of music licensed for use on that app. A song taken from elsewhere may be found by the app’s automatic matching system, and then muted, blocked, or its money given to the song’s owner."
@@ -1089,11 +1089,11 @@ ICA.addUnit({
       "Lucía wrote “Photo: Google Images” under a picture on her club’s website. Imagine the image’s own page says: title **Bicycle by the canal**, author **Sana Iqbal**, license **CC BY 4.0**. Lucía changed the photo to black and white. Write the correct credit. A model answer comes after the next three questions."
     ]},
     {h:"Open textbooks, and common misconceptions", body:[
-      "**Check your answer to Your turn 3.** A model answer: **“Bicycle by the canal” by Sana Iqbal, changed to black and white, is licensed under CC BY 4.0.** Online, the title links to the image’s own page (the source) and “CC BY 4.0” links to the license. Google Images was only where she found it, not the source.",
+      "**Check your answer to Your turn 3.** A model answer: **“Bicycle by the canal” by Sana Iqbal, changed to black and white, is licensed under CC BY 4.0.** Online, the title links to the image’s own page (the source) and “CC BY 4.0” links to the license. Google Images was only where she found it.",
       "An [[open-textbook|open textbook]] is a textbook published under an open license, so anyone can read it free and, depending on the license, copy, share or change it. OpenStax, which publishes several of this course’s books, prints each book’s license in its preface. Its current edition of *Workplace Software and Skills* says **CC BY-NC-SA 4.0**. Other OpenStax books use other licenses, such as **[[cc-by|CC BY]] 4.0**. Always read the license on the copy you are using.",
       {list:[
         "**“No © symbol means no copyright.”** Copyright is automatic (Lesson 8).",
-        "**“The search engine is the source.”** The source is the work’s own page, not the place where you found it.",
+        "**“The search engine is the source.”** The source is the work’s own page.",
         "**“I changed 10%, so it’s mine.”** Changing a work doesn’t remove the creator’s rights. It makes a changed version, which the license may or may not allow.",
         "**“Creative Commons means free for anything.”** Each license has conditions, and NC or ND may rule out your plan."
       ]},
@@ -1152,7 +1152,7 @@ ICA.addUnit({
    hook:{q:"You open an app to check one thing and look up forty minutes later. What’s a big part of the reason?", options:["Weak willpower","Designs built to hold your attention, like endless feeds and autoplay","A slow phone","Simple boredom"], answer:1, reveal:"**Design**, in large part, and it isn’t a personal failing. Many free apps earn more the longer you look, so features like endless feeds, autoplay and notifications are tested and tuned to keep you there. They work on everyone. This lesson shows how to spot those designs, and the tricks called dark patterns, and how to add your own stopping points with tools your phone already has."},
    goals:[
      "Recognize designs that hold attention: infinite scroll, autoplay, notifications and badges",
-     "Name common dark patterns and respond to them calmly",
+     "Name common dark patterns and choose how to respond to them",
      "Use the screen-time, notification and focus tools on your devices",
      "Build healthier habits without guilt"
    ],
@@ -1214,7 +1214,7 @@ ICA.addUnit({
       "There is no single “right” number of hours. A video call with a grandparent, an online course and an hour of upsetting news all count as [[screen-time|screen time]], but they aren’t the same. A more useful question than “how long?” is: **“Did that time leave me better or worse off?”**",
       {list:[
         "**Notifications for people, not apps.** Keep messages from people you care about. Silence promotions, badges and “you might like” alerts.",
-        "**Add stopping points.** Turn off autoplay where the app allows it. Set an app timer as a gentle reminder, not a punishment.",
+        "**Add stopping points.** Turn off autoplay where the app allows it. Set an app timer as a reminder.",
         "**Move the most tempting apps** off your home screen or into a folder, so opening them is a choice.",
         "**Make the screen less bright and shiny.** A **grayscale** (black and white) display, in Android’s Bedtime mode and in iPhone’s accessibility settings, makes feeds less appealing for some people.",
         "**Protect sleep.** Charge your phone away from your bed if you can, and use bedtime or quiet-time features.",
@@ -1230,7 +1230,7 @@ ICA.addUnit({
       ]},
       "**Expected:** the app now shows the limit you chose (Android shows a small timer next to it), or the next video no longer starts by itself.",
       {tip:"If screen use is connected with feeling low, anxious or alone, that deserves care in its own right. Talking to someone you trust, or to a health professional, is a strong step."},
-      {key:"These designs work on everyone. Noticing them isn’t about blaming yourself. It is about putting a few stopping points back in."}
+      {key:"These designs work on everyone. When you notice them, you can put a few stopping points back in."}
     ]}
    ],
    try:[
@@ -1269,7 +1269,7 @@ ICA.addUnit({
     ]},
     {id:"t1u5-l5-x8", after:3, type:"explain", q:"Explain to a friend why it is so hard to stop scrolling some apps, why that isn’t a personal failing, and one change that helps.", hint:"How do many free apps make money? What do infinite scroll and autoplay take away?", model:"Many free apps earn money from advertising, and advertising earns more the longer people look, so teams test designs that hold attention. Infinite scroll means the page never ends, so there is no natural place to stop. Autoplay starts the next video, so carrying on takes no action. Notifications and red dots pull you back in, and likes work like a slot machine’s random rewards. These designs work on everyone, so it isn’t about willpower. The fix is to put stopping points back, such as turning off autoplay or most notifications.", points:["Links the design to advertising and time spent", "Explains at least one design, such as infinite scroll or autoplay", "Says the designs work on everyone, so it isn’t a personal failing", "Suggests adding a stopping point, such as turning off autoplay or notifications"]}
    ],
-   apply:{intro:"Give your changes a week, then look again. Be kind to yourself: this is a check, not a judgment.", tasks:[
+   apply:{intro:"Give your changes a week, then look again. See what helped and what didn’t.", tasks:[
      {t:"Compare two weeks (one week later)", how:{
        phone:["One week after Your turn 1, open your screen-time report again (**Settings → Screen Time** on iPhone, **Digital Wellbeing** on Android).","Compare the time in the app you limited, and the number of notifications, with what you wrote down before.","Decide: keep the change, adjust it, or try a different one."],
        win:["These steps are for Windows 10 and 11. Windows doesn’t show a detailed personal screen-time report. Open **Settings → System → Notifications** and turn off notifications for apps that don’t need them.","Windows 11: try a session in **Settings → System → Focus**. Windows 10: set quiet hours in **Settings → System → Focus assist**."],
@@ -1383,7 +1383,7 @@ ICA.addUnit({
       {t:"Forward the messages to everyone so people see what’s happening", why:"If Sione forwards the messages, even more people see them, and that hurts her more. He can help her save the evidence, but he shouldn’t pass it around."}
     ]}
    ],
-   apply:{intro:"Prepare now, while things are calm, so you know where to go if you or a friend ever need help.", tasks:[
+   apply:{intro:"Prepare now, so you know where to go if you or a friend ever need help.", tasks:[
      {t:"Make a short safety note", how:["Search your government’s website for its official online safety or online abuse service. Note its name and how to contact it.","Note your local emergency number and, if there is one, a domestic abuse helpline.","Add where the block, mute and report tools are in your two most-used apps (from Your turn 1).","Name one person you would ask for help, and tell them you’d do the same for them."], write:"Your safety note: the official service, emergency number, where the tools are, and your trusted person"}
    ], proof:"You know where the block, mute and report tools are, you can take a screenshot that works as evidence, your public profile shows only what you chose, and you have a short safety note."},
    read:[
@@ -2060,7 +2060,7 @@ ICA.addUnit({
     sources:[{t:"StopBullying.gov: How to Report Cyberbullying", url:"https://www.stopbullying.gov/cyberbullying/how-to-report"},{t:"US DHS: Resources for Individuals on the Threat of Doxing", url:"https://www.dhs.gov/sites/default/files/2024-01/24_0117_ope_resources-for-individuals-on-the-threat-of-doxing-508.pdf"},{t:"eSafety Commissioner: Collecting evidence", url:"https://www.esafety.gov.au/key-issues/domestic-family-violence/help-support/collecting-evidence"}], checked:"2026-11"}
   ],
   terms:[
-   {id:"digital-footprint", term:"Digital footprint", def:"The record of what you do online: what you share on purpose, what is collected as you go, and what is guessed about you.", codex:"digital-footprint"},
+   {id:"digital-footprint", term:"Digital footprint", def:"The record of what you do online: what you choose to share, what is collected as you go, and what is guessed about you.", codex:"digital-footprint"},
    {id:"active-footprint", term:"Active footprint", def:"The part of your digital footprint you create deliberately, such as posts, reviews, comments and profile photos.", codex:"digital-footprint"},
    {id:"passive-footprint", term:"Passive footprint", def:"The part of your digital footprint collected as a side effect, such as pages visited, location, device details and app usage.", codex:"digital-footprint"},
    {id:"personal-data", term:"Personal data", def:"Any information relating to an identifiable person: a name, an email address, location, device ID, photo or a pattern of behavior that points to you.", codex:"data-protection-laws"},
@@ -2496,7 +2496,7 @@ ICA.addUnit({
      {t:"It breaks copyright only if he publishes the essay online", why:"The copyright on this poem ended long ago, so it doesn’t matter whether he publishes the essay. The problem is plagiarism, wherever he hands it in."}
    ]},
    {id:"t1u5-q64", lesson:"t1u5-l5", level:2, q:"Dmitri’s app timer for a video app runs out, and his phone offers to ignore the limit for today. What is the timer for?", options:[
-     {t:"A pause, so he can decide on purpose whether to keep watching", ok:true, why:"A timer for adults is a gentle reminder, not a lock. It gives Dmitri a moment to choose."},
+     {t:"A pause, so he can decide on purpose whether to keep watching", ok:true, why:"A timer for adults is a reminder, not a lock. It gives Dmitri a moment to choose."},
      {t:"A lock that only a parent can open", why:"Controls that a parent manages can work like that, but Dmitri set this timer for himself."},
      {t:"A punishment for using the app too much", why:"A timer that you set yourself is a reminder that you chose. It isn’t a punishment."},
      {t:"A way to make the app show fewer ads", why:"A timer limits your time in the app. It doesn’t change the ads."}

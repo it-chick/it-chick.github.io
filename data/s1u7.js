@@ -12,7 +12,7 @@ ICA.addUnit({
   "Build a small course with a finish line and a check for each step",
   "Learn with other people, and ask for help clearly",
   "Use AI for hints and checks, and keep the thinking yours",
-  "Prepare for a test, stay steady and learn from the result",
+  "Prepare for a test, stay focused and learn from the result",
   "Plan a month of learning that fits a real life"
  ],
  "read": [
@@ -1036,7 +1036,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "One sign isn’t proof. Honest schools have sales too. Two or three together are a reason to walk away. Talk to someone you trust before you decide. A good sentence for the seller is: “**Please send me that in writing. I’ll answer next week.**” An honest school will wait.",
+      "One sign isn’t proof. Honest schools have sales too. Two or three together are a reason to walk away. Talk to someone you trust before you decide. A good sentence for the seller is: “**Please send me that in writing. I’ll answer next week.**” A good school will wait.",
       "For the methods behind the hurry, see *Pressure tactics and how to answer them* (Articulation, Unit 10).",
       "**Have you already paid?** It can happen to careful people, because these offers are designed by professionals. Save the messages, the receipts and the contract. Write to the seller, and ask for the refund by a certain day. If no answer comes, contact your bank or card company with your records. Does it look like a scam? Then call them at once, and don’t wait for the seller. Tell your local consumer office too. Be careful with strangers who promise to get your money back for a fee."
      ]
@@ -1599,7 +1599,7 @@ ICA.addUnit({
      "h": "When the plan meets a real week",
      "body": [
       "After the first step, look at the page again. Were you faster or slower than you’d thought? Most plans need a change, and that’s what the middle date is for. You can cut a step, add one, or bring the finish line closer.",
-      "Do you want the whole journey in more detail? Unit 8 is one small project from beginning to end.",
+      "Do you want the whole journey in more detail? Unit 8 is one project from beginning to end.",
       {
        "h": "Common mistakes"
       },
@@ -1885,7 +1885,7 @@ ICA.addUnit({
     "Run a short meeting that gives everybody practice",
     "Choose the kind of company that suits you, including a silent one",
     "Ask for help in four clear sentences",
-    "Repair a group that isn’t helping, or leave it kindly"
+    "Repair a group that isn’t helping, or leave it politely"
    ],
    "hook": {
     "q": "Three people hear the same list of words. Later, they try to remember it **together**. Three others try **alone**, and then their lists are put together. Which three usually have more different words?",
@@ -1915,7 +1915,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 262\"><defs><marker id=\"s1u7l4a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"20\" y=\"8\" width=\"300\" height=\"66\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"33\" text-anchor=\"middle\">1 Alone, in silence</text><text class=\"s\" x=\"170\" y=\"56\" text-anchor=\"middle\">write what you remember</text><path class=\"d-ink\" d=\"M170 76 V94\" stroke-width=\"2\" marker-end=\"url(#s1u7l4a)\"/><rect class=\"d-lup\" x=\"20\" y=\"98\" width=\"300\" height=\"66\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"123\" text-anchor=\"middle\">2 Together</text><text class=\"s\" x=\"170\" y=\"146\" text-anchor=\"middle\">compare, explain, check in the book</text><path class=\"d-ink\" d=\"M170 166 V184\" stroke-width=\"2\" marker-end=\"url(#s1u7l4a)\"/><rect class=\"d-sage\" x=\"20\" y=\"188\" width=\"300\" height=\"66\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"213\" text-anchor=\"middle\">3 Alone again</text><text class=\"s\" x=\"170\" y=\"236\" text-anchor=\"middle\">answer two or three questions</text></svg>",
        "alt": "Three boxes joined by arrows. One, alone, in silence: write what you remember. Two, together: compare, explain, check in the book. Three, alone again: answer two or three questions.",
-       "cap": "The quiet parts are short, and they do a lot."
+       "cap": "The parts when people work alone are short, and they do a lot."
       },
       "In part 2, compare your papers. Where they agree, move on. Where they don’t, let each person explain, and then look it up. The book decides, and not the loudest voice.",
       "Good questions for part 2 are short: “How do you know?” “What would happen if…?” “Can you show me with an example?”",
@@ -1977,8 +1977,8 @@ ICA.addUnit({
        "ex": "I’m learning to read music for our choir. Would you like to practice together on Thursdays after work, four times, at the community center? We’d each bring one line to sing. If it doesn’t suit you, no problem at all.",
        "label": "An invitation"
       },
-      "Did you find the four things? **What** you’ll work on, **when and where**, **what each person brings**, and **when it ends**. “Four times” is a kind detail. It’s easy to say yes to, and after four meetings you can both choose again.",
-      "Give people a job for the day: one starts with the questions, one looks things up, and one watches the time. Change the jobs every time. The quiet person gets a chance to join in, and the fast one gets practice in waiting."
+      "Did you find the four things? **What** you’ll work on, **when and where**, **what each person brings**, and **when it ends**. “Four times” is a useful detail. It’s easy to say yes to, and after four meetings you can both choose again.",
+      "Give people a job for the day: one starts with the questions, one looks things up, and one watches the time. Change the jobs every time. The shy person gets a chance to join in, and the fast one gets practice in waiting."
      ]
     },
     {
@@ -2006,7 +2006,7 @@ ICA.addUnit({
          "“The light turns red, and then nothing happens.”"
         ],
         [
-         "4 One small request, with a way to say no",
+         "4 One request, with a way to say no",
          "“Could you show me that step? Tomorrow is fine too.”"
         ]
        ]
@@ -2109,13 +2109,13 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**At work:** give people a quiet moment to write ideas down before the talking starts at a meeting.",
+        "**At work:** give people a minute to write ideas down before the talking starts at a meeting.",
         "**In a class:** try the exercise before you turn to your neighbor.",
         "**At home:** “Show me how you’d do it” helps a child more than doing it for them."
        ]
       },
       {
-       "key": "Alone, together, alone again. And when you’re stuck, say what you tried and ask for one small thing."
+       "key": "Alone, together, alone again. And when you’re stuck, say what you tried and ask for one thing."
       },
       "There’s a short version in {{study-group}}.",
       {
@@ -2287,7 +2287,7 @@ ICA.addUnit({
      "id": "s1u7-l4-x7",
      "after": 7,
      "type": "sort",
-     "q": "Does this happen in a quiet part (alone) or in the shared part of the meeting?",
+     "q": "Does this happen when people work alone or in the shared part of the meeting?",
      "buckets": [
       "Alone",
       "Together"
@@ -2400,7 +2400,7 @@ ICA.addUnit({
      "h": "With help, and without it",
      "body": [
       "That study, by Hamsa Bastani and colleagues, was about one subject, math, and one age group. The details are in *Keeping your skills sharp, and staying current calmly* (Working with AI, Unit 6). For us, one point is enough. It separates two things that are easy to confuse: **how well it goes with help** and **what you can do later without it**.",
-      "Only the second one goes with you to the exam, the shop or the conversation. The same can happen with any strong helper. Think of a kind uncle who finishes every puzzle for you."
+      "Only the second one goes with you to the exam, the shop or the conversation. The same can happen with any strong helper. Think of a helpful uncle who finishes every puzzle for you."
      ]
     },
     {
@@ -2804,7 +2804,7 @@ ICA.addUnit({
      "model": "Try, ask small, check, again alone. I’m learning to tune a guitar. For step 2, I’d play one string for my neighbor and ask, “Too high or too low?”",
      "points": [
       "All four steps, in order",
-      "A small request, and not the whole answer",
+      "A request for a hint, and not the whole answer",
       "A real way to ask without AI"
      ]
     }
@@ -2815,7 +2815,7 @@ ICA.addUnit({
      {
       "t": "One round, four steps",
       "how": [
-       "Choose one small task: a problem, a paragraph, a chord, an explanation.",
+       "Choose one task: a problem, a paragraph, a chord, an explanation.",
        "Do it yourself first, on paper.",
        "Ask a person, a book or a tool for one hint or one check.",
        "Compare with a source that you trust.",
@@ -2867,7 +2867,7 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "A small practice test",
+     "h": "A short practice test",
      "body": [
       {
        "lead": "This lesson begins with a test. Nobody will see the result. Take some paper, don’t look back, and answer from Lessons 1 to 5."
@@ -2961,7 +2961,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Staying steady",
+     "h": "Staying focused",
      "body": [
       "Some nerves are normal, even when you’re well prepared. These methods help some people, some of the time. Try them in a practice test first, and keep what suits you.",
       {
@@ -2988,7 +2988,7 @@ ICA.addUnit({
         ],
         [
          "Your thoughts race ahead",
-         "Look for the next small thing: read one question, and underline one word"
+         "Look for the next easy thing: read one question, and underline one word"
         ]
        ]
       },
@@ -3083,7 +3083,7 @@ ICA.addUnit({
         ],
         [
          "“If I’m nervous, I’ll do badly.”",
-         "Many people do well with nerves. Have a next small step ready"
+         "Many people do well with nerves. Have a next step ready"
         ]
        ]
       },
@@ -3092,9 +3092,9 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**Before a driving test:** a friend plays the examiner on a quiet road where practice is allowed.",
+        "**Before a driving test:** a friend plays the examiner on an empty road where practice is allowed.",
         "**Before a job interview:** answer three likely questions aloud, and then improve one.",
-        "**With a child:** “Which question surprised you?” is kinder than “What did you get?”, and more useful."
+        "**With a child:** “Which question surprised you?” is friendlier than “What did you get?”, and more useful."
        ]
       },
       {
@@ -3291,11 +3291,11 @@ ICA.addUnit({
      "id": "s1u7-l6-x7",
      "after": 8,
      "type": "explain",
-     "q": "A friend didn’t pass a language test and says, “I’m just no good at this.” Write a kind and useful reply.",
+     "q": "A friend didn’t pass a language test and says, “I’m just no good at this.” Write a friendly and useful reply.",
      "size": "3–4 sentences",
      "model": "I’m sorry, you worked hard for this. It was one day and one set of questions. When you feel like it, let’s see which part was weakest, because that tells us what to practice. Then we can look at the next date, and I’ll be the examiner for the speaking part.",
      "points": [
-      "Kindness first",
+      "Friendly words first",
       "A result is about one day, and not about the person",
       "One next step, such as looking at the weakest part"
      ]
@@ -3521,7 +3521,7 @@ ICA.addUnit({
        ]
       },
       "Is one missing? Change that line only. Then count the sessions, and ask, “Would I believe this plan if a tired friend showed it to me?” If not, take two sessions out. You can always add one in week 2.",
-      "For [[study-three-size-week|three sizes of a whole study week]], go to *Build a study week that can shrink* in Unit 4. For gentle routines at home, see *Time, energy and gentle routines that don’t burn you out* (Everyday Life, Unit 1)."
+      "For [[study-three-size-week|three sizes of a whole study week]], go to *Build a study week that can shrink* in Unit 4. For routines at home, see *Time, energy and gentle routines that don’t burn you out* (Everyday Life, Unit 1)."
      ]
     },
     {
@@ -3556,7 +3556,7 @@ ICA.addUnit({
         ],
         [
          "You no longer want it",
-         "Finish the week, and then decide calmly"
+         "Finish the week, and then decide"
         ]
        ]
       },
@@ -3594,7 +3594,7 @@ ICA.addUnit({
        "list": [
         "**At work:** a project calendar with no empty days is a warning sign.",
         "**At home:** the same page can plan a move, a wedding or a garden.",
-        "**In Unit 8:** you’ll use a page like this for a small project of your own."
+        "**In Unit 8:** you’ll use a page like this for a project of your own."
        ]
       },
       {

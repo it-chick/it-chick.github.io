@@ -393,7 +393,7 @@ ICA.addUnit({
       {ex:"“Habit one: plan from what you already have. Most of us plan the other way around. We think, ‘What do I want to cook this week?’ Then we buy everything on the list. Instead, before you plan, open the fridge and the cupboard. Write down what needs to be eaten soon. Then plan your first two dinners around those things. In our house, on Sunday evening, I take a photo of the inside of the fridge. Then, in the store, I can check it before I buy a second bag of carrots. That photo alone stopped most of our double buying.”", label:"Model talk, part 2: habit one (about 45 seconds)"}
     ]},
     {h:"The model talk: habits two and three", body:[
-      {ex:"“So that’s habit one: plan from the fridge. Habit two is to cook once and eat twice. When you cook, make a bigger amount on purpose, and plan a second meal from it. Think of it like a relay race: Monday’s dinner passes something on to Tuesday. Roast chicken on Monday becomes chicken soup on Tuesday. A big pot of rice on Wednesday becomes fried rice with vegetables on Thursday. You cook less often, and the leftovers have a job before they’re even cooked. Plan the second meal for your busiest day. In our house that’s Thursday, when I get home late from practice, so Thursday is always a leftover night.\n\nWhich brings me to habit three: store and label your leftovers. A leftover you can’t see is a leftover you will throw away. Put them in clear boxes, at eye level, at the front of the fridge. Then put a piece of tape on the lid with two things: what it is and the day you cooked it. ‘Chicken soup, Tuesday.’ It takes ten seconds. How long leftovers stay safe depends on the food, so check the food-safety advice where you live. The label tells you at a glance what to eat first.”", label:"Model talk, part 3: habits two and three (about 1 minute 35 seconds)"}
+      {ex:"“So that’s habit one: plan from the fridge. Habit two is to cook once and eat twice. When you cook, make a bigger amount, and plan a second meal from it. Think of it like a relay race: Monday’s dinner passes something on to Tuesday. Roast chicken on Monday becomes chicken soup on Tuesday. A big pot of rice on Wednesday becomes fried rice with vegetables on Thursday. You cook less often, and the leftovers have a job before they’re even cooked. Plan the second meal for your busiest day. In our house that’s Thursday, when I get home late from practice, so Thursday is always a leftover night.\n\nWhich brings me to habit three: store and label your leftovers. A leftover you can’t see is a leftover you will throw away. Put them in clear boxes, at eye level, at the front of the fridge. Then put a piece of tape on the lid with two things: what it is and the day you cooked it. ‘Chicken soup, Tuesday.’ It takes ten seconds. How long leftovers stay safe depends on the food, so check the food-safety advice where you live. The label tells you at a glance what to eat first.”", label:"Model talk, part 3: habits two and three (about 1 minute 35 seconds)"}
     ]},
     {h:"The model talk: check and closing", body:[
       {ex:"“Let me check that this is clear. Turn to the person next to you and name the three habits. … Plan from the fridge, cook once and eat twice, label your leftovers. Good. Any questions so far? … Yes: what if your family doesn’t like eating the same thing twice? That’s why the second meal is a different meal. Chicken becomes soup; rice becomes fried rice. Nobody eats the same dinner two days in a row, and nobody in my house has noticed that they’re eating leftovers.\n\nSo, to sum up. Before you plan, open the fridge. When you cook, cook for two meals. And when you store, label. After three months of these habits, our bag of food waste went from almost full each week to about a quarter, and our shopping bill went down too. Tonight, when you get home, open your fridge and take one photo. That’s your first plan. Thank you.”", label:"Model talk, part 4: check and closing (about 1 minute 15 seconds)"},
@@ -608,7 +608,7 @@ ICA.addUnit({
    apply:{intro:"Use the persuasive shape for one real request this week, at work, at home or in a group. You can do this at any time and come back to the lesson later.",
     tasks:[
      {t:"A short real request", how:[
-       "Choose one small change you want: a new routine, a shared rule, a trial of something new.",
+       "Choose one change you want: a new routine, a shared rule, a trial of something new.",
        "Plan it in six lines: attention, need, plan, objection, picture, action.",
        "Make the request in two or three minutes, face to face or in a call.",
        "Ask for one specific step, with a time to review it.",
@@ -920,7 +920,7 @@ ICA.addUnit({
       "If you gave organization a 1, look again at the opening: it does get attention, which is a sign of level 2. The clearest problem is language, so that is where Pedro should start."
     ]},
     {h:"A second listener", body:[
-      "A [[feedback-partner|feedback partner]] is a person who listens to your recordings and gives specific feedback, and you do the same for them. Choose someone who will be honest and kind. They don’t need to be an expert.",
+      "A [[feedback-partner|feedback partner]] is a person who listens to your recordings and gives specific feedback, and you do the same for them. Choose someone who will be honest and polite. They don’t need to be an expert.",
       "John Hattie and Helen Timperley (2007) reviewed research on feedback in learning. They found that feedback can have a strong effect, but that some feedback helps and some does not. In their model, useful feedback answers three questions:",
       {table:[["Question","Ask your partner"],["Where am I going?","“Here are the two rubric parts I’m working on.”"],["How am I going?","“What did you hear for those parts? Where?”"],["Where to next?","“What one thing should I change next time?”"]]},
       {list:["**Give your partner the rubric,** and ask them to score two or three parts.","**Compare their levels with yours.** Where you differ by a whole level, listen to that part again together.","**When you give feedback,** use the SBI shape from Unit 7: the situation (the time in the recording), the behavior (what you heard) and the impact on you as a listener ([[sbi-feedback]]).","**When you receive it,** listen, thank them, ask for an example, and decide later what to use ({{feedback-conversations}})."]}
@@ -1051,7 +1051,7 @@ ICA.addUnit({
     ]},
     {h:"Your track portfolio: Units 8 to 14", body:[
       {table:[["Unit","Starting and final task"],["8 Planning what you say","Advice for newcomers"],["9 Explaining and informing","Explain a shared bike system"],["10 Persuasion and rhetoric","Persuade neighbors to try a repair café"],["11 Argument, discussion and debate","Give your view on a question"],["12 Stories, impromptu speaking and nerves","A plan that changed"],["13 Speaking at work and online","An interview answer"],["14 This unit","Recommend one thing (lessons 1 and 9)"]]},
-      "To hear a pair, open the final task’s Speaking Lab link in that unit’s last lesson. The Lab plays your starting take next to your final take. It keeps your first take, your best take and your ten latest takes for each task, in this browser on this device. If you skipped some recordings, that’s fine: compare the pairs you have."
+      "To hear a pair, open the final task’s Speaking Lab link in that unit’s last lesson. The Lab plays your starting take next to your final take. It keeps your first take, your best take and your ten latest takes for each task, in this browser on this device. If you skipped some recordings, compare the pairs you have."
     ]},
     {h:"A fair comparison", body:[
       "A comparison is only fair if the only thing that changed is you. Keep the rest the same:",
@@ -1074,7 +1074,7 @@ ICA.addUnit({
     ]},
     {h:"If you have no Unit 1 take", body:[
       "Your Unit 1 recording plays beside today’s take on the Lab page. It only plays if you recorded it in this browser on this device, because takes stay where you recorded them.",
-      "If you didn’t record in Unit 1, or your take is on another device, that’s fine. Record today’s take anyway. Listen to it with the rubric, and mark it with the star. It is your new starting point: in a few months, record the same task on this Lab page again and compare the two.",
+      "If you didn’t record in Unit 1, or your take is on another device, record today’s take anyway. Listen to it with the rubric, and mark it with the star. It is your new starting point: in a few months, record the same task on this Lab page again and compare the two.",
       {tip:"Don’t record the Unit 1 task again today just to have a “before” take. A take from today can’t show how far you have come since Unit 1."}
     ]},
     {h:"Your turn 2: compare your two takes", body:[
@@ -1090,8 +1090,8 @@ ICA.addUnit({
       {ex:"Checklist: today, 4 of 5 (no clear closing line).\nRubric now: content 3 · organization 2 · voice 3 · connection 3 · language 3 · body: not scored.\nLab: 1:52 · about 145 words per minute · 5 possible fillers.\nNext take: a real closing line, not “so, yeah”.", label:"Model without a Unit 1 take"}
     ]},
     {h:"What change sounds like", body:[
-      "Some changes are easy to hear after a few months: a clearer opening, a preview, signposts, a real last line, fewer fillers in key facts, a calmer pace. Others take longer, such as a habit of rushing when nervous, or a voice that drops at the end of sentences.",
-      {list:["**An accent is not something to “fix”.** Unit 4 showed that the goal is to be understood. If your accent sounds the same but every word is clear, that is success.","**Progress is uneven.** One part may improve quickly while another stays the same. That is normal.","**If you hear little change,** check the conditions first: same task, same device, same rubric. Then choose one priority, as in lesson 7, and record again in a month."]},
+      "Some changes are easy to hear after a few months: a clearer opening, a preview, signposts, a real last line, fewer fillers in key facts, a slower pace. Others take longer, such as a habit of rushing when nervous, or a voice that drops at the end of sentences.",
+      {list:["**An accent is not something to “fix”.** Unit 4 showed that the goal is to be understood. If your accent sounds the same but every word is clear, that is success.","**Progress is uneven.** One part may improve quickly while another stays the same.","**If you hear little change,** check the conditions first: same task, same device, same rubric. Then choose one priority, as in lesson 7, and record again in a month."]},
       {key:"Compare yourself with your earlier self, not with anyone else. The question is: is today’s take clearer than the first?"}
     ]},
     {h:"Your turn 3: your portfolio page", body:[
@@ -1185,7 +1185,7 @@ ICA.addUnit({
     {h:"What the 10,000-hour rule gets wrong", body:[
       "The [[ten-thousand-hour-rule|“10,000-hour rule”]] says that about 10,000 hours of practice make anyone an expert. Malcolm Gladwell made the idea popular in his 2008 book *Outliers*, drawing on the Berlin violin study.",
       "Ericsson and Pool disagreed with the simple version. In their interview they said there is “nothing magical about 10,000 hours”: the number depends on the field. And the 2014 review by Macnamara and colleagues found that practice explained only part of the differences between people, from about 26% in games to under 1% in professions.",
-      {key:"Practice matters, but the kind of practice matters more than the number of hours. And your goal isn’t to become a world champion. It is to speak clearly and confidently in your own life."}
+      {key:"Practice matters, but the kind of practice matters more than the number of hours. And your goal is to speak clearly and confidently in your own life."}
     ]},
     {h:"Your turn 1: make goals purposeful", body:[
       {h:"Your turn 1"},
@@ -1200,7 +1200,7 @@ ICA.addUnit({
     ]},
     {h:"Short, spaced and logged", body:[
       "Unit 12 described a review of memory studies by Nicholas Cepeda and colleagues (2006): study spread over time led to better long-term memory than the same study all at once ([[spaced-practice|spaced practice]]). Speaking teachers apply the same idea. Ten or fifteen minutes, three times a week, is easier to keep up than one long session, and it gives you more fresh starts.",
-      "A [[practice-log|practice log]] helps you be honest with yourself. One line per session is enough:",
+      "A [[practice-log|practice log]] helps you see your real progress. One line per session is enough:",
       {table:[["Day and task","Part","What I heard","Next"],["Mon: two Lab topics, 60 s","Organization","Preview both times; no signpost for point 2","Say “second” out loud"],["Wed: opening of the team update","Voice","Fast start, about 165 words per minute","Breathe, then the first line"]]}
     ]},
     {h:"A four-week plan", body:[
@@ -1219,7 +1219,7 @@ ICA.addUnit({
     ]},
     {h:"Places to practice", body:[
       {list:["**Everyday life:** meetings, calls, voice messages, toasts, questions in class. These are free, and they are where the skill is used.","**A feedback partner** (lesson 7) and the Speaking Lab’s impromptu topics. These are enough to keep going on your own.","**A [[speaking-club|speaking club]].** Toastmasters International is one large option: a nonprofit with clubs in many countries. Its own figures for 2026 give more than 260,000 members in about 14,000 clubs in about 150 countries, and its website says guests can visit a club meeting for free. Members give prepared talks, answer impromptu topics and get feedback from other members.","**Other options** include a speaking class at a community college or adult education center, storytelling nights, discussion or debate groups, improv classes and language exchanges. Volunteer roles that involve speaking also help, such as guiding tours or reading to children."]},
-      {tip:"Before you join any group, visit once as a guest. Look for three things: regular meetings, specific and kind feedback, and people who make newcomers welcome. Clubs differ a lot, even within one organization."}
+      {tip:"Before you join any group, visit once as a guest. Look for three things: regular meetings, specific and friendly feedback, and people who make newcomers welcome. Clubs differ a lot, even within one organization."}
     ]},
     {h:"Your turn 3: your final recording", body:[
       {h:"Your turn 3"},

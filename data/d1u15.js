@@ -8,7 +8,7 @@ ICA.addUnit({
     "Take a poster from brief to finished file, with saved versions, a self-review and a revision",
     "Make a small identity: a mark, a palette, type and one application",
     "Design a consistent set of social posts or phone screens",
-    "Write a short, honest case study for each project",
+    "Write a short case study for each project",
     "Build a portfolio as a PDF or a free web page, and keep private details private",
     "Compare your Unit 1 flyer with the same task today, fairly",
     "Plan regular practice: practice briefs, a critique group, copy studies and design communities"
@@ -122,7 +122,7 @@ ICA.addUnit({
       ]},
       {h:"Part 6: images and graphics", body:[
         "Does every picture, symbol and shape do a job? This part draws on Units 8 and 9 ({{image-jobs-in-design|what images do}}, {{image-resolution-size|resolution}}, {{finding-free-images|images you may use}}, {{consistent-icon-sets|consistent icons}}).",
-        {table:[["Level","What you can check"],["3 Strong","Each image shows, explains or sets the mood the brief asks for. Images are sharp at the final size and cropped on purpose. You have permission or a license, with credit where it is needed. Symbols in a set share one style."],["2 Developing","Images help, but one is only decoration, a little soft, or cropped badly. Or symbols mix styles."],["1 Not yet","An image is stretched, blurry, misleading or used without permission."]]},
+        {table:[["Level","What you can check"],["3 Strong","Each image shows, explains or sets the mood the brief asks for. Images are sharp at the final size and cropped for a reason. You have permission or a license, with credit where it is needed. Symbols in a set share one style."],["2 Developing","Images help, but one is only decoration, a little soft, or cropped badly. Or symbols mix styles."],["1 Not yet","An image is stretched, blurry, misleading or used without permission."]]},
         {tip:"A design with no images can still be a 3. Score whether it needs one. A typographic poster that works with words alone is strong here."}
       ]},
       {h:"Part 7: accessibility", body:[
@@ -271,7 +271,7 @@ ICA.addUnit({
       {h:"Check Your turn 1", body:[
         {ex:"Swimming club schedule poster for the pool bulletin board (P), real, parents and children\nRepair Café sign-up flyer (P), concept, neighbors\nMy brother’s cleaning business: a simple mark and card (I), real, homeowners\nImaginary bookstore identity (I), concept, readers\nThe swimming club’s three posts for the new term (S), real, parents\nA library app screen for event sign-ups (S), concept, library users",
           label:"Model inventory"},
-        "Check yours: does every item name an audience? An item without an audience isn’t a design project yet. It is only a thing to make."
+        "Check yours: does every item name an audience? Without an audience, an item is only a thing to make."
       ]},
       {h:"Size each project", body:[
         "Beginners often choose projects that are too big. “A full brand” or “a whole app” can take months. In this unit, each project has a clear, small size:",
@@ -739,7 +739,7 @@ ICA.addUnit({
       {h:"Check Your turn 2", body:[
         {ex:"Twelve sketches: four moon-and-book marks, three lettermarks, two lamps, two folded corners with a window, one cup.\nSmall test: the cup and one detailed lamp became blobs. Crossed out.\nOne color and circle: the moon in a book passes; the LP lettermark passes; the lit window passes. The long wordmark is too wide for a circle.\nStarred: moon in a book; LP lettermark; lit window with a folded corner.",
           label:"Model answer to Your turn 2"},
-        "Many first sketches fail the small test because of thin lines and small details. That is normal. The marks that survive are usually made of a few bold, simple shapes, as Unit 10 showed ({{logo-scalability|simplicity and scale}})."
+        "Many first sketches fail the small test because of thin lines and small details. The marks that survive are usually made of a few bold, simple shapes, as Unit 10 showed ({{logo-scalability|simplicity and scale}})."
       ]},
       {h:"Check for look-alikes", body:[
         "Before you build, search for marks like yours. Unit 10 explained why ({{trademarks-originality|trademarks and look-alikes}}): a mark that looks like another business’s mark can confuse customers, and in some cases it can break trademark law.",
@@ -1554,7 +1554,7 @@ ICA.addUnit({
       {h:"Check Your turn 3", body:[
         {ex:"Background: cream #FBF5E9. Name: “Hana Sato”, EB Garamond 600, 120 px, night blue, top left on the margin. Line: “Posters, small identities and social posts” in Atkinson, 40 px.\nImages: three 520 × 390 px blocks in a row, 60 px apart, starting on the left margin.\nLabels (28 px): “Late Page Books · concept” · “Night Readers posts · concept” · “Board Game Night · concept”.\nContact (28 px, bottom left): “design.hanasato@example.com”.",
           label:"Model answer to Your turn 3"},
-        "The model uses the identity from Project 2 for the portfolio too. You don’t have to, but one calm style for the whole portfolio lets the projects stand out."
+        "The model uses the identity from Project 2 for the portfolio too. You don’t have to, but one simple style for the whole portfolio lets the projects stand out."
       ]},
       {h:"Assemble, check and share", body:[
         {ol:[
@@ -1638,7 +1638,7 @@ ICA.addUnit({
       {h:"Units 8 to 14", body:[
         {table:[["Unit","The task you did twice"],["8 Images","One story in three photos"],["9 Icons and information graphics","A one-page explainer"],["10 Identity","A logo and a business card"],["11 Print","A poster for print"],["12 Screens","A booking screen"],["13 Motion and social","An animated announcement"],["14 Process and critique","An open studios poster"]]},
         "Each pair shows one skill. This lesson adds one more pair that shows all of them together: the first task of the whole track, done again today.",
-        {tip:"If you skipped some units, that’s fine. Use the pairs you have."}
+        {tip:"If you skipped some units, use the pairs you have."}
       ]},
       {h:"A fair comparison", body:[
         "In Unit 1, lesson 1, you redesigned a plain flyer for a community garden open day, in about 20 minutes, before you had learned anything. To compare fairly, keep everything the same except you:",
@@ -1713,7 +1713,7 @@ ICA.addUnit({
       {h:"Check Your turn 3", body:[
         {ex:"The same flyer, Unit 1 and Unit 15\nBoth versions were made from the same plain flyer, in 20 minutes, with no notes. In Unit 1, I centered everything and used three typefaces and decorative dots. Now the event name leads, the date and time are grouped in one band, and every line shares one left edge. In a blind comparison, my tester chose the new flyer because the date was easy to find. One thing I still need to watch: the spacing between groups is not quite even.",
           label:"Model caption"},
-        "The caption follows the case study rules from lesson 9: the conditions first, specific changes with evidence, and one honest weakness."
+        "The caption follows the case study rules from lesson 9: the conditions first, specific changes with evidence, and one weakness."
       ]},
       {h:"Common mistakes", body:[
         {table:[["Mistake","Better"],["Looking at the Unit 1 flyer first","Do the task first, then compare"],["Taking longer than 20 minutes","Same time, same brief, same checklist"],["Scoring the new flyer first","Score the old one first, then the new one"],["Hiding what didn’t improve","Say it: it shows you can judge your work"],["Comparing only by feeling","Use the rubric and a blind comparison"]]}
@@ -1866,7 +1866,7 @@ ICA.addUnit({
         {list:[
           "**Build for the web:** the Making with Code track teaches HTML and CSS, so you can turn a screen design into a real page.",
           "**Present your work:** the Articulation track helps you talk about your portfolio, and Unit 14 here showed how to present a design with reasons ({{presenting-design-work|presenting your design}}).",
-          "**Charts and data:** the Data Literacy track shows how to make honest charts, which uses everything you learned about hierarchy and color.",
+          "**Charts and data:** the Data Literacy track shows how to make clear and accurate charts, which uses everything you learned about hierarchy and color.",
           "**Further study:** free open textbooks such as *Graphic Design and Print Production Fundamentals*, and courses at libraries and community colleges."
         ]},
         {key:"You finished the Visual Design track. Keep making small things, keep asking who they are for, and keep checking them with people."}

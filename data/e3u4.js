@@ -103,7 +103,7 @@ ICA.addUnit({
       body:[
         "**Answer to Your turn 2.** 川 is a **picture**: three lines of flowing water. 下 is a **sign**: a mark below a line. 休 is **combined meanings**: person 亻 + tree 木. 聞 is **meaning + sound**: 耳 (ear) gives the meaning, and 門 (read モン) gives the sound."
       ]},
-     {h:"Sound parts: a clue, not a rule",
+     {h:"Sound parts give you a clue",
       body:[
         "In a meaning + sound kanji, one part tells you roughly what the kanji is about. The other part hints at the on reading, the reading borrowed from Chinese (Lesson 3 explains on readings).",
         {table:[
@@ -125,7 +125,7 @@ ICA.addUnit({
       body:[
         {warn:"Memory stories are not history. Many apps and books explain kanji with stories. That is a fine way to remember them, but a story is not always the real history. 明 (bright) is often explained as sun 日 + moon 月. An ancient Chinese dictionary explains it as window + moon (moonlight through a window). Scholars still discuss its origin. Use stories as memory aids, and check a good dictionary if you want the real origin."},
         "Shapes have changed too. 日 was once a circle with a mark inside, and 月 a crescent moon. So even a picture kanji may not look like its picture today.",
-        {key:"A kanji is a meaning with readings. Most kanji are a meaning part plus a sound part, and a sound part is a clue, not a rule."}
+        {key:"A kanji is a meaning with readings. Most kanji are a meaning part plus a sound part, and a sound part is only a clue."}
       ]}
    ],
    try:[
@@ -343,7 +343,7 @@ ICA.addUnit({
            "**Learn kanji through words.** [電車]{でんしゃ} (train) teaches you two kanji and a word you can use today.",
            "**Learn the parts.** Once you know 言, it’s easier to learn 語, 話 and 読.",
            "**Write each new kanji a few times by hand**, saying a word that uses it. Writing helps memory even if you mostly type.",
-           "**Review a little every day.** You will forget some kanji: that is normal and expected. [[spaced-review|Spaced review]], seeing each kanji again just as you start to forget it, fixes this better than long cramming sessions."
+           "**Review a little every day.** You will forget some kanji, and reviews bring them back. [[spaced-review|Spaced review]], seeing each kanji again just as you start to forget it, fixes this better than long cramming sessions."
          ]},
         {lab:"kl-n5", t:"Practice: start the N5 kanji deck (10 new kanji a day is plenty)"}
       ]}
@@ -486,7 +486,7 @@ ICA.addUnit({
       {t:"Start daily review",
        how:[
          "Open the Kanji Lab and start the N5 kanji deck. Keep the default of 10 new cards a day.",
-         "Do one session today and one tomorrow. Answer honestly: choose Again when you didn’t know a card."
+         "Do one session today and one tomorrow. Choose Again when you didn’t know a card."
        ],
        write:"Date I started… how many cards… which kanji were hardest…"}
     ],
@@ -519,7 +519,7 @@ ICA.addUnit({
          alt:"The kanji 山 in the center. On the left, the on reading サン, from Chinese, used in 富士山 (ふじさん) and 火山 (かざん). On the right, the kun reading やま, a Japanese word, used when 山 stands alone.",
          cap:"Dictionaries and the Kanji Lab show on readings in katakana and kun readings in hiragana."},
         "Some kanji have more than one on reading. This is because Japan borrowed Chinese pronunciations at different times and from different regions. 生 is セイ in [先生]{せんせい} but ショウ in [一生]{いっしょう} (a lifetime). Some kanji have no kun reading at all (校 has only on readings, and コウ is the one you need; 電 is only デン). A few, such as 何, are nearly always read with their kun readings.",
-        {key:"A kanji is not one sound. It is a meaning with several possible readings, and the word around it tells you which one to use."}
+        {key:"A kanji is a meaning with several possible readings, and the word around it tells you which one to use."}
       ]},
      {h:"Which reading? Clues that work most of the time",
       body:[
@@ -586,7 +586,7 @@ ICA.addUnit({
            ["八百屋", "やおや", "vegetable store"]
          ]},
         {h:"Your turn 3"},
-        "Read these sentences aloud. The special words have no furigana on purpose. Write their readings in hiragana in your notes. (1) 今日は時計を[買]{か}いました。 (2) 大人二人、お[願]{ねが}いします。 (3) [母]{はは}は[料理]{りょうり}が上手です。 The answers are at the start of the next part."
+        "Read these sentences aloud. The special words have no furigana, so that you can test yourself. Write their readings in hiragana in your notes. (1) 今日は時計を[買]{か}いました。 (2) 大人二人、お[願]{ねが}いします。 (3) [母]{はは}は[料理]{りょうり}が上手です。 The answers are at the start of the next part."
       ]},
      {h:"Check Your turn 3",
       body:["**Answer to Your turn 3.** (1) きょう, とけい: “Today I bought a watch.” (2) おとな, ふたり: “Two adults, please.” (3) じょうず: “My mother is good at cooking.”"]},
@@ -805,7 +805,7 @@ ICA.addUnit({
       body:[
         "Prices in stores are usually written in Arabic numerals (800円). You will meet kanji numbers in vertical writing, on some menus and signs, in dates on formal documents and in the JLPT.",
         {h:"Your turn 3"},
-        "Write the reading of each price in hiragana: (a) 千八百円 (1,800 yen) (b) 三万六千円 (36,000 yen). There is no furigana on purpose. The answers are at the start of the next part."
+        "Write the reading of each price in hiragana: (a) 千八百円 (1,800 yen) (b) 三万六千円 (36,000 yen). There is no furigana, so that you can test yourself. The answers are at the start of the next part."
       ]},
      {h:"Check Your turn 3",
       body:[
@@ -1499,7 +1499,7 @@ ICA.addUnit({
         {fig:"<svg viewBox=\"0 0 340 300\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Station exits are named by direction</text><rect class=\"d-lup\" x=\"110\" y=\"110\" width=\"120\" height=\"70\" rx=\"6\" stroke-width=\"2\"/><text x=\"170\" y=\"142\" text-anchor=\"middle\">駅 えき</text><text class=\"s\" x=\"170\" y=\"162\" text-anchor=\"middle\">station</text><rect class=\"d-panel\" x=\"135\" y=\"58\" width=\"70\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"170\" y=\"83\" text-anchor=\"middle\">北口</text><rect class=\"d-panel\" x=\"135\" y=\"192\" width=\"70\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"170\" y=\"217\" text-anchor=\"middle\">南口</text><rect class=\"d-panel\" x=\"244\" y=\"125\" width=\"70\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"279\" y=\"150\" text-anchor=\"middle\">東口</text><rect class=\"d-panel\" x=\"26\" y=\"125\" width=\"70\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"61\" y=\"150\" text-anchor=\"middle\">西口</text><text x=\"170\" y=\"48\" text-anchor=\"middle\">北 きた (north)</text><text x=\"170\" y=\"252\" text-anchor=\"middle\">南 みなみ (south)</text><text x=\"279\" y=\"190\" text-anchor=\"middle\">東 ひがし</text><text x=\"61\" y=\"190\" text-anchor=\"middle\">西 にし</text><text class=\"s\" x=\"170\" y=\"282\" text-anchor=\"middle\">口 (くち → ぐち) = opening, exit</text></svg>",
          alt:"A station in the middle with four exits: 北口 (north exit) at the top, 南口 (south exit) at the bottom, 東口 (east exit) on the right and 西口 (west exit) on the left. 口, read ぐち here, means opening or exit.",
          cap:"On maps, north is at the top. The reading of 口 changes from くち to ぐち (voicing)."},
-        "The four directions are often listed in the fixed order [東西南北]{とうざいなんぼく} (east, west, south, north). So you may hear them in that order, not in the English order “north, south, east, west”.",
+        "The four directions are often listed in the fixed order [東西南北]{とうざいなんぼく} (east, west, south, north). So you may hear them in that order instead of the English order “north, south, east, west”.",
         "For in-between directions, modern Japanese usually puts 北 or 南 first, as in weather forecasts: [北東]{ほくとう} (north-east), [南西]{なんせい} (south-west). The older order also exists: [東北]{とうほく} means north-east too, but you will mostly see it as the name of the [東北]{とうほく} region in the north-east of Japan’s main island.",
         {tip:"In a big station, follow the exit signs: they show the exit name in kanji ([北口]{きたぐち}), often with English (North Exit) too. Agreeing on an exit is the normal way to meet someone at a station."},
         {h:"Your turn 2"},
@@ -1692,7 +1692,7 @@ ICA.addUnit({
            ["土", "soil; earth", "On ド, ト · Kun つち", "[土]{つち} soil · [土曜日]{どようび} Saturday · ★お[土産]{みやげ} souvenir"]
          ]},
         {h:"Your turn 1"},
-        "Write the reading of each word in hiragana: (a) 火山 (volcano) (b) 大雨 (heavy rain) (c) お金 (money) (d) 天気 (weather). There is no furigana on purpose; use the tables. The answers are at the start of the next part."
+        "Write the reading of each word in hiragana: (a) 火山 (volcano) (b) 大雨 (heavy rain) (c) お金 (money) (d) 天気 (weather). There is no furigana. Use the tables. The answers are at the start of the next part."
       ]},
      {h:"Check Your turn 1", body:["**Answer to Your turn 1.** (a) かざん. (b) おおあめ. (c) おかね. (d) てんき."]},
      {h:"The days of the week: Monday to Thursday",
@@ -2120,7 +2120,7 @@ ICA.addUnit({
       book:"In the app you hear: 「[先生]{せんせい}に[聞]{き}きましょう。」",
       why:"Transcript: 「[先生]{せんせい}に[聞]{き}きましょう。」"}
    ],
-   apply:{intro:"Build vocabulary from your own day, not from a random list.",
+   apply:{intro:"Build vocabulary from your own day.",
     tasks:[
       {t:"Map the words of your day",
        how:[
@@ -2146,7 +2146,7 @@ ICA.addUnit({
    hook:{q:"「この[時計]{とけい}は[高]{たか}いです。」 means “This watch is expensive.” Which word means the opposite: “This watch is cheap”?",
     options:["[安]{やす}い", "[低]{ひく}い", "[小]{ちい}さい", "[短]{みじか}い"],
     answer:0,
-    reveal:"**[安]{やす}い (やすい).** [高]{たか}い means both “expensive” and “high, tall”, so it has two opposites: [安]{やす}い (cheap) for prices and 低い (low) for height. Words in two languages don’t match one-to-one, which is why this lesson teaches words in pairs and groups, not as single translations."},
+    reveal:"**[安]{やす}い (やすい).** [高]{たか}い means both “expensive” and “high, tall”, so it has two opposites: [安]{やす}い (cheap) for prices and 低い (low) for height. Words in two languages don’t match one-to-one, which is why this lesson teaches words in pairs and groups."},
    goals:[
      "Read and write the kanji for describing words (大・小・高・長・白) and things (車・電・本)",
      "Learn adjectives with their opposites, and use 多い correctly",
@@ -2232,7 +2232,7 @@ ICA.addUnit({
       ]},
      {h:"How to learn words so you remember them",
       body:[
-        "How many words is N5? There is no official list (the last lesson of this unit explains why), and common lists differ. Most contain several hundred words; the N5 words deck in this course’s Kanji Lab has 630. Don’t worry about the exact number: the words in this unit and in Units 2 and 3 are the heart of it.",
+        "How many words is N5? There is no official list (the last lesson of this unit explains why), and common lists differ. Most contain several hundred words; the N5 words deck in this course’s Kanji Lab has 630. The exact number matters little: the words in this unit and in Units 2 and 3 are the heart of it.",
         {list:[
            "**Learn words in a phrase, not alone.** [電車]{でんしゃ}に[乗]{の}る teaches the word, its particle and a picture at once.",
            "**Learn both directions.** Seeing [安]{やす}い and remembering “cheap” is easier than seeing “cheap” and producing [安]{やす}い. Practice both.",
@@ -2381,7 +2381,7 @@ ICA.addUnit({
       {t:"Start the N5 words deck",
        how:[
          "Open the Kanji Lab and start the N5 words deck, 10 new words a day (the default).",
-         "Each time a word comes up, say a short phrase with it, not just the meaning."
+         "Each time a word comes up, say a short phrase with it as well as the meaning."
        ],
        write:"Date started… words that keep coming back…"}
     ],
@@ -2703,7 +2703,7 @@ ICA.addUnit({
          cap:"Times and passing scores from jlpt.jp (checked November 2026). Times changed in December 2020; check before you book."},
         {list:[
            "**Kanji in the test.** The vocabulary section includes kanji reading (choose the reading of an underlined kanji word) and orthography (choose the right kanji for a word written in hiragana). Both need the readings and words in the kanji lessons of this unit.",
-           "**Scores are scaled.** The JLPT says it uses a scaled score system based on item response theory, not simply points per correct answer.",
+           "**Scores are scaled.** The JLPT says it uses a scaled score system based on item response theory. It doesn’t simply give points per correct answer.",
            "**Sectional passing scores.** You must reach the total passing score *and* the minimum in each part. A high total with a very low Listening score is a fail.",
            "**N4** has the same structure (25, 55 and 35 minutes) with a total passing score of 90. **N3** has three scoring parts (0–60 each, 19 needed in each) and a total passing score of 95."
          ]},
@@ -2730,7 +2730,7 @@ ICA.addUnit({
       ]},
      {h:"Your study plan with the Kanji Lab",
       body:[
-        "Kanji and vocabulary are learned by meeting them again and again over weeks. A small daily habit is better than a big weekly session. Here is a plan that works for most people:",
+        "Kanji and vocabulary are learned by meeting them again and again over weeks. Ten minutes every day are better than a big weekly session. Here is a plan that works for most people:",
         {table:[
            ["When", "What", "How much"],
            ["Every day", "A Kanji Lab session: N5 kanji, then N5 words", "A short session"],
@@ -2744,7 +2744,7 @@ ICA.addUnit({
         "Choose a deck (N5 kanji, N5 words, and later N4 and N3). Each day a deck shows you the cards that are due, then a few new cards. You choose 5, 10 or 20 new cards a day for each deck (10 is the default).",
         "Every card is in one of seven boxes. After each card, say how well you knew it. **Again** puts it back in box 1: you see it once more at the end of today’s session, and again tomorrow. **Good** moves it up one box, and **Easy** skips a box. Each box waits longer than the one before: 1 day, 3 days, a week, two weeks, a month, two months and four months. This is [[spaced-review|spaced review]]. Each card returns just as you start to forget it.",
         {list:[
-           "**Be honest with Again.** Pressing Good on a card you half knew only makes it come back too late.",
+           "**Choose Again when you didn’t know it.** Pressing Good on a card you half knew only makes it come back too late.",
            "**Keep new cards low.** 10 new cards a day is about 70 a week in each deck. Reviews grow as you add cards, so 20 a day can become hard to keep up.",
            "**Missed a day? Just continue.** Due cards simply wait for you, and each session shows them before any new cards. If there are a lot, do the reviews and stop there for the day; the new cards will still be waiting."
          ]}
@@ -2752,7 +2752,7 @@ ICA.addUnit({
      {h:"Free reading at your level",
       body:[
         "A [[graded-reader]] is a short book written for learners, with limited kanji and vocabulary. The non-profit group NPO多言語多読 (Tadoku) offers [free graded readers](https://tadoku.org/japanese/en/free-books-en/) that you can read online or download as PDFs. Start at their lowest levels (Level Start and Level 0). The Japan Foundation’s course [IRODORI: Japanese for Life in Japan](https://www.irodori.jpf.go.jp/en/index.html) is free to download, with audio. It covers everyday situations from the Starter (A1) level up. From Lesson 3 of Starter, each lesson has a short [漢字]{かんじ}のことば (Kanji Words) section of everyday kanji.",
-        {key:"Forgetting is part of learning, not a sign of failure. Come back tomorrow, press Again without guilt, and you’ll remember the kanji."},
+        {key:"Forgetting is part of learning. Come back tomorrow, press Again without guilt, and you’ll remember the kanji."},
         {h:"Your turn 3"},
         "Write your own daily study plan in three lines. Check that it says:",
         {list:[
@@ -2901,7 +2901,7 @@ ICA.addUnit({
     {id:"e3u4-cp02",
      lesson:"e3u4-l2",
      level:2,
-     q:"Rodrigo knows 外 (そと, outside) and 国 (くに, country). Now he meets the word 外国 (foreign country). Which reading is most likely? (Furigana left out on purpose.)",
+     q:"Rodrigo knows 外 (そと, outside) and 国 (くに, country). Now he meets the word 外国 (foreign country). Which reading is most likely? (No furigana here.)",
      options:[
        {t:"そとくに",
         why:"You used the kun readings, which a kanji usually has when it stands alone or takes okurigana. Two kanji together usually take on readings."},
@@ -2912,7 +2912,7 @@ ICA.addUnit({
     {id:"e3u4-cp03",
      lesson:"e3u4-l9",
      level:1,
-     q:"A notice says to meet outside the building, not inside. Which kanji means **outside**? (Furigana left out on purpose.)",
+     q:"A notice says to meet outside the building. Which kanji means **outside**? (No furigana here.)",
      options:[
        {t:"中", why:"中 (なか) means the middle or inside, so it’s the opposite of outside."},
        {t:"上", why:"上 (うえ) means up, above or on top."},
@@ -2932,7 +2932,7 @@ ICA.addUnit({
     {id:"e3u4-cp05",
      lesson:"e3u4-l2",
      level:2,
-     q:"At the movie theater, Mariya buys tickets for 「大人二人」. How is it read? (Furigana left out on purpose.)",
+     q:"At the movie theater, Mariya buys tickets for 「大人二人」. How is it read? (No furigana here.)",
      options:[
        {t:"だいじん ににん", why:"大人 and 二人 both have special readings for the whole word. You can’t build them from the readings of each kanji."},
        {t:"おとな ににん", why:"You read 大人 correctly, but one person and two people have special readings, ひとり and ふたり. The regular ～にん starts at three."},
@@ -2984,7 +2984,7 @@ ICA.addUnit({
     {id:"e3u4-cp10",
      lesson:"e3u4-l1",
      level:3,
-     q:"Rodrigo learns that 時 is 日 + 寺 (read じ). He decides that kanji with 日 on the left are read じ. What is wrong with his idea? (Furigana left out on purpose.)",
+     q:"Rodrigo learns that 時 is 日 + 寺 (read じ). He decides that kanji with 日 on the left are read じ. What is wrong with his idea? (No furigana here.)",
      options:[
        {t:"日 is the meaning part of 時; the sound hint is 寺, and only sometimes",
         ok:true,
@@ -3326,7 +3326,7 @@ ICA.addUnit({
      codex:"how-kanji-work"},
     {id:"phonetic-component",
      term:"Phonetic (sound) component",
-     def:"The part of a meaning + sound kanji that hints at its on reading, such as 寺 (じ) in 時 (じ). It is a clue, not a rule.",
+     def:"The part of a meaning + sound kanji that hints at its on reading, such as 寺 (じ) in 時 (じ). It is only a clue.",
      codex:"radicals"},
     {id:"on-yomi",
      term:"On reading (音読み, on’yomi)",

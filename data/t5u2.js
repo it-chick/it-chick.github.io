@@ -266,7 +266,7 @@ ICA.addUnit({
               label:"Sample AI answer (written for this lesson)"
             },
             "Read it against the four parts. The goal is there: two options and a question. The tone fits. It’s under 80 words, and there are no invented hours or guarantees.",
-            "One thing is wrong. You wrote that the supplier *expects* Thursday and that it isn’t certain. The draft says the part *will arrive* on Thursday. A small change of words became a promise. Change it to “should arrive on Thursday, but I can’t be sure,” and the message is ready to send.",
+            "One thing is wrong. You wrote that the supplier *expects* Thursday and that it isn’t certain. The draft says the part *will arrive* on Thursday. A few different words became a promise. Change it to “should arrive on Thursday, but I can’t be sure,” and the message is ready to send.",
             "A clear request gave you a draft that needed one correction instead of four. It didn’t remove the need to read."
           ]
         },
@@ -375,7 +375,7 @@ ICA.addUnit({
           id:"t5u2-l1-x3",
           after:2,
           type:"mcq",
-          q:"Which line is a goal, not only a topic?",
+          q:"Which line is a goal?",
           options:[
             {t:"A text about library cards and how the library uses them.", why:"This line names a subject, but it doesn’t say what readers should know or do."},
             {t:"Something friendly about membership for the front page.", why:"You learn the tone and the place, but not what the reader should get from the text."},
@@ -495,7 +495,7 @@ ICA.addUnit({
           body:[
             {lead:"Imagine a teacher who gives you three solved problems, and every answer is wrong. You would not expect that to help."},
             "A team led by Sewon Min tested something like this and published the results in 2022. They used 12 AI language models and tasks with a fixed set of answers, such as choosing a category for a text. First, each model saw a few examples with correct answers. Then the team replaced those answers with random ones.",
-            "The results hardly fell. The examples had still shown three things: the kind of text to expect, the set of possible answers, and the layout. A second paper from the same year looked again and found that correct answers mattered more in some setups than in others. So never use wrong examples on purpose. The finding is useful for another reason: it tells you what examples are *for*."
+            "The results hardly fell. The examples had still shown three things: the kind of text to expect, the set of possible answers, and the layout. A second paper from the same year looked again and found that correct answers mattered more in some setups than in others. So never use wrong examples. The finding is useful for another reason: it tells you what examples are *for*."
           ]
         },
         {
@@ -530,7 +530,7 @@ ICA.addUnit({
             "The tool followed your pattern exactly: one message, one group. All your examples were easy ones. So add one difficult example:",
             {ex:"Message: My son is ill, and I also need a new invoice. → Absence + Payment", label:"Example: the sample you add"},
             "Now the pattern includes messages with two topics. One well-chosen example fixed what a long explanation might have missed.",
-            {key:"Choose examples for the cases where a person might hesitate, not only for the easy ones."}
+            {key:"Choose examples for the cases where a person might hesitate, as well as for the easy ones."}
           ]
         },
         {
@@ -1150,7 +1150,7 @@ ICA.addUnit({
             },
             "Now you can check quickly, because each answer has its proof next to it. First make sure that the quoted sentences are really in the leaflet, because a tool can change a quote. Then compare each answer with its quote.",
             "Answers 1, 2 and 4 are fine. In answer 3, “There is no fee” has no support. The quote doesn’t say it, and answer 4 says that fees aren’t in the text. Delete that sentence.",
-            "“Not in the text” is a useful result too. It tells you that patients may have a question the leaflet doesn’t answer. Ask the clinic manager, not the tool."
+            "“Not in the text” is a useful result too. It tells you that patients may have a question the leaflet doesn’t answer. Ask the clinic manager."
           ]
         },
         {
@@ -1310,7 +1310,7 @@ ICA.addUnit({
           id:"t5u2-l4-x6",
           after:4,
           type:"explain",
-          q:"A coworker says, “Our new assistant only uses our own documents, so we don’t have to check it.” Reply kindly, with two reasons.",
+          q:"A coworker says, “Our new assistant only uses our own documents, so we don’t have to check it.” Reply politely, with two reasons.",
           size:"3–5 sentences",
           model:"It’s good that the assistant uses our documents, because it will guess less. But the documents may be old, and then the answers will be old too. In 2024, New York City’s chatbot was built on the city’s own pages, and it still gave the old minimum wage. The tool can also choose the wrong part or change the meaning. So let’s keep only current versions in the folder and open the source for important answers.",
           points:[
@@ -1458,7 +1458,7 @@ ICA.addUnit({
               label:"Sample AI answer (written for this lesson)"
             },
             "Both changes are there. But look at the time. It says 17:00 now, and it was 16:00 before. A tool usually writes the whole text again, so a correct detail can change without any warning.",
-            "You will find it if you compare the draft with your *facts*, and not only with your two requests. Correct the number by hand and stop. Another round could change something else.",
+            "You will find it if you compare the draft with your *facts* as well as with your two requests. Correct the number by hand and stop. Another round could change something else.",
             "Stopping too early is common. In a 2023 study, ten people with little experience worked on a chatbot’s instructions. Most were satisfied as soon as it worked once.",
             {key:"After every round, check two things: did the change happen, and did anything else change?"}
           ]
@@ -1476,7 +1476,7 @@ ICA.addUnit({
                 ["“It’s wrong.”", "“The price is 5, not 15. Correct it in both places.”"]
               ]
             },
-            "Give one or two changes at a time, beginning with the biggest. When you have repeated the same correction twice, stop steering. Open a new chat and write one full request with everything you have learned. The researchers in the opening study also suggest a new conversation with all the information together. They call this a temporary fix, not a real solution."
+            "Give one or two changes at a time, beginning with the biggest. When you have repeated the same correction twice, stop steering. Open a new chat and write one full request with everything you have learned. The researchers in the opening study also suggest a new conversation with all the information together. They call this only a temporary fix."
           ]
         },
         {
@@ -1517,7 +1517,7 @@ ICA.addUnit({
               rubric:[
                 "My request has a goal, readers, facts and limits",
                 "My feedback starts with wrong or missing facts",
-                "My feedback says what to change, not only what is bad",
+                "My feedback says what to change",
                 "My final notice has the day, time, gate, cup and rain plan",
                 "My final notice has nothing that isn’t in the facts"
               ]
@@ -1532,7 +1532,7 @@ ICA.addUnit({
               ex:"**Round 1.** Write a notice for a garden’s Open Day. Goal: neighbors who have never visited come and find the right gate. Facts: [all the facts]. Under 70 words, friendly and plain. Don’t add facts.\n\n**Round 2.** Three changes. 1. Correct the rain plan: in heavy rain we move to Sunday, May 16, same time. 2. Delete “cake,” and ask people to bring a cup. 3. Add that children come with an adult, and that only the main gate is open.\n\n**Round 3.** Open Day at the community garden. Saturday, May 15, 10:00–13:00. Free. Come and see the garden and have some tea with us. Please bring your own cup. Children are welcome with an adult. Use the main gate; the river gate is closed. Heavy rain? We’ll do it on Sunday, May 16, at the same time.",
               label:"Model for the three rounds"
             },
-            "The most serious problem was “rain or shine.” It sounds normal in a notice, and it could send people to an empty garden. If you found the cake first, that’s fine, but ask which mistake would hurt a visitor more."
+            "The most serious problem was “rain or shine.” It sounds normal in a notice, and it could send people to an empty garden. If you found the cake first, ask which mistake would hurt a visitor more."
           ]
         },
         {

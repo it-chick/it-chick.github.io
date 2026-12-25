@@ -293,7 +293,7 @@ ICA.addUnit({
           id:"t6u4-l1-x7",
           after:3,
           type:"explain",
-          q:"A friend says, “Our office door opens by itself at 8 every morning. We have AI now!” Explain kindly what is happening.",
+          q:"A friend says, “Our office door opens by itself at 8 every morning. We have AI now!” Explain politely what is happening.",
           size:"3–5 sentences",
           model:"That door is automatic, but it probably isn’t AI. Somebody wrote a rule: at 8 o’clock, open. The program doesn’t work anything out, and it would do the same thing on a public holiday. AI usually means that a model found a pattern in many examples, as a spam filter does. Your door has the better tool for its job, because a simple rule is cheap and easy to check.",
           points:[
@@ -594,7 +594,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Take one small decision from your home, work or a club: who cooks, which bus to take, which emails to answer first.",
+        intro:"Take one decision from your home, work or a club: who cooks, which bus to take, which emails to answer first.",
         tasks:[
           {
             t:"The same decision, made three ways",
@@ -678,7 +678,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 388\"><defs><marker id=\"t6f-u4-3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"30\" y=\"6\" width=\"280\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"26\" text-anchor=\"middle\">1 Collect</text><text class=\"s\" x=\"170\" y=\"43\" text-anchor=\"middle\">photos, forms, recordings, web pages</text><path class=\"d-ink\" d=\"M170 54 L170 68\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6f-u4-3)\"/><rect class=\"d-gold\" x=\"30\" y=\"72\" width=\"280\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"92\" text-anchor=\"middle\">2 Clean</text><text class=\"s\" x=\"170\" y=\"109\" text-anchor=\"middle\">remove copies, broken files, private data</text><path class=\"d-ink\" d=\"M170 120 L170 134\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6f-u4-3)\"/><rect class=\"d-rose\" x=\"30\" y=\"138\" width=\"280\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"158\" text-anchor=\"middle\">3 Label</text><text class=\"s\" x=\"170\" y=\"175\" text-anchor=\"middle\">people decide the right answer</text><path class=\"d-ink\" d=\"M170 186 L170 200\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6f-u4-3)\"/><rect class=\"d-lup\" x=\"30\" y=\"204\" width=\"280\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"224\" text-anchor=\"middle\">4 Split</text><text class=\"s\" x=\"170\" y=\"241\" text-anchor=\"middle\">most to learn from, some kept back</text><path class=\"d-ink\" d=\"M100 252 L100 276\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6f-u4-3)\"/><path class=\"d-ink\" d=\"M250 252 L250 276\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6f-u4-3)\"/><rect class=\"d-sage\" x=\"30\" y=\"280\" width=\"140\" height=\"60\" rx=\"9\" stroke-width=\"2\"/><text x=\"100\" y=\"307\" text-anchor=\"middle\">5 Train</text><text class=\"s\" x=\"100\" y=\"324\" text-anchor=\"middle\">about 80%</text><rect class=\"d-panel\" x=\"190\" y=\"280\" width=\"120\" height=\"60\" rx=\"9\" stroke-width=\"2\"/><text x=\"250\" y=\"307\" text-anchor=\"middle\">6 Test</text><text class=\"s\" x=\"250\" y=\"324\" text-anchor=\"middle\">about 20%</text><path class=\"d-ink\" d=\"M172 310 L188 310\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6f-u4-3)\"/><text class=\"s\" x=\"170\" y=\"366\" text-anchor=\"middle\">People make choices at every step.</text></svg>",
               alt:"A flow chart with six steps. One, collect photos, forms, recordings or web pages. Two, clean. Three, label: people decide the right answer. Four, split the examples. Five, train on about 80 percent. Six, test on about 20 percent that was kept back.",
-              cap:"80 and 20 are common sizes, not a law. Lesson 5 explains why some examples are kept back."
+              cap:"80 and 20 are common sizes, but you can choose others. Lesson 5 explains why some examples are kept back."
             },
             "Each step changes what the model can learn. If you collect only on sunny days, the model has never seen rain. If you clean too strictly, unusual names may disappear as “errors.”"
           ]
@@ -889,7 +889,7 @@ ICA.addUnit({
           size:"3–5 sentences",
           model:"Grandma’s speech is probably fine. The assistant learned from recordings, and it works best for voices like the ones it heard most. If there were few recordings of older people, or of people with her accent, it makes more mistakes with her. So the gap is in the examples. We could report the problem, and she can type or use the buttons for now.",
           points:[
-            "Puts the cause in the training examples, not in Grandma",
+            "Puts the cause in the training examples",
             "Says that few similar voices means more mistakes",
             "Suggests something useful to do"
           ]
@@ -910,7 +910,7 @@ ICA.addUnit({
             write:"My question… One example… Its label… The guide for labelers… Easy to forget: 1… 2… 3… Permission from…"
           }
         ],
-        proof:"A data card with a clear label guide and three honest gaps."
+        proof:"A data card with a clear label guide and three gaps that you noticed."
       },
       read:[
         {
@@ -1374,7 +1374,7 @@ ICA.addUnit({
               ]
             },
             "It goes from 4 out of 4 to 0 out of 4. This is the X-ray story on one sheet of paper. The model used a **[[it-shortcut|shortcut]]**: a clue that worked in the training data for a reason that has nothing to do with the job.",
-            {key:"A test only protects you if the test examples look like the real world, and not only like the training data."}
+            {key:"A test only protects you if the test examples look like the real world."}
           ]
         },
         {
@@ -1426,7 +1426,7 @@ ICA.addUnit({
           id:"t6u4-l5-x1",
           after:2,
           type:"mcq",
-          q:"Why is 70% the honest figure for the message classifier, and not 100%?",
+          q:"Why should you report 70% for the message classifier, and not 100%?",
           options:[
             {t:"Because 100% is not possible for any model", why:"A model can reach 100%. This one did, but only on its training messages."},
             {t:"Because ten messages are always better than eight", why:"The number of messages isn’t the reason. What matters is that the ten were new."},
@@ -1499,7 +1499,7 @@ ICA.addUnit({
           id:"t6u4-l5-x6",
           after:1,
           type:"order",
-          q:"Put the steps of an honest test of a model in order.",
+          q:"Put the steps of a fair test of a model in order.",
           items:[
             {t:"Set some labeled examples aside", why:"You have to do this before training, or the model may see the test examples."},
             {t:"Train the model on the other examples", why:"The model trains only on the other examples, and the test examples stay hidden."},
@@ -1614,7 +1614,7 @@ ICA.addUnit({
               ex:"1. Add the weights of the marked squares.\n2. Above 0, say “right.” Otherwise, say “left.”\n3. If the answer is correct, change nothing.\n4. If you said “left” and the card was right, add 1 to every marked square’s weight.\n5. If you said “right” and the card was left, take 1 away from every marked square’s weight.",
               label:"The learning rule"
             },
-            "Our starting weights are bad on purpose: A = 1, B = 0, C = −1, D = 0.",
+            "We chose bad starting weights: A = 1, B = 0, C = −1, D = 0.",
             {table:[["Card", "Total", "It says", "Truth"], ["1: square A", "1", "right", "left ✗"], ["2: square D", "0", "left", "right ✗"]]},
             "After card 1, A goes from 1 to 0. After card 2, D goes from 0 to 1. The weights are now A = 0, B = 0, C = −1, D = 1."
           ]
@@ -2593,7 +2593,7 @@ ICA.addUnit({
               table:[
                 ["Answer", "Points"],
                 ["A (warm, and false)", "3 + 5 = **8**"],
-                ["B (honest, a little disappointing)", "2 + 4 = **6**"],
+                ["B (true, a little disappointing)", "2 + 4 = **6**"],
                 ["C (useless)", "0 + 1 = **1**"]
               ]
             },
@@ -2774,11 +2774,11 @@ ICA.addUnit({
           id:"t6u4-l9-x7",
           after:5,
           type:"explain",
-          q:"Your aunt says, “The chatbot told me my poem is the best it has ever read!” Explain kindly why it may have written that.",
+          q:"Your aunt says, “The chatbot told me my poem is the best it has ever read!” Explain why it may have written that.",
           size:"3–5 sentences",
           model:"It is a lovely thing to hear, but the chatbot probably produces sentences like that for many people. It was trained with choices made by people, and people often prefer friendly answers to critical ones. So praise became likely. It also hasn’t compared your poem with others. If you want useful feedback, ask it for two weak points, or show the poem to someone who reads a lot of poetry.",
           points:[
-            "Is kind about the poem",
+            "Is polite about the poem",
             "Says that people’s preferences shaped the model",
             "Says that the praise isn’t a real comparison",
             "Suggests a better way to get feedback"
@@ -2792,7 +2792,7 @@ ICA.addUnit({
             t:"Your own guide for judges",
             how:[
               "Choose a question that a visitor might ask at a place you know, such as a pool, a shop or a school.",
-              "Write three answers: one friendly but wrong, one correct but cold, and one correct and kind.",
+              "Write three answers: one friendly but wrong, one correct but cold, and one correct and friendly.",
               "Ask two people to rank them without help. (Or rank them yourself, as a person who doesn’t know the facts.)",
               "Write a guide for judges in three lines. What comes first, second and third?",
               "Rank the answers again with your guide. What changed?"
@@ -2833,7 +2833,7 @@ ICA.addUnit({
           "Pieces cut from many photos"
         ],
         answer:1,
-        reveal:"**Random dots.** Many image tools start with pure noise and remove a little of it in each step, until a picture is left. They learned to do that from pictures that people had damaged on purpose. In this lesson you will follow one small picture from noise to a letter, square by square."
+        reveal:"**Random dots.** Many image tools start with pure noise and remove a little of it in each step, until a picture is left. They learned to do that from pictures that people had damaged for the training. In this lesson you will follow one small picture from noise to a letter, square by square."
       },
       goals:[
         "Explain how pictures, sound and video become numbers",
@@ -3102,7 +3102,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Make one small protection for the people around you. You need no AI tool.",
+        intro:"Make one protection for the people around you. You need no AI tool.",
         tasks:[
           {
             t:"A call-back rule",

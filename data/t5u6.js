@@ -11,7 +11,7 @@ ICA.addUnit({
     "Add up the full cost of a tool, including checking, dependence and energy",
     "Talk with skeptics and enthusiasts, and turn an argument into a small, safe trial",
     "Recognize decisions about people that need a real human review, and ask for one yourself",
-    "Protect the skills that matter to you, and follow AI news calmly"
+    "Protect the skills that matter to you, and follow AI news"
   ],
   read:[
     {book:"nistgai", where:"Sections 2.5 “Environmental Impacts” and 2.7 “Human-AI Configuration”", note:"Two short parts of an official list of risks."},
@@ -69,7 +69,7 @@ ICA.addUnit({
                 ["Smooth, confident sentences", "A wrong price inside one of them"]
               ]
             },
-            "A test puts the hidden parts back into the picture. It doesn’t need special software. You need a task, a clock and an honest way to score."
+            "A test puts the hidden parts back into the picture. It doesn’t need special software. You need a task, a clock and a fair way to score."
           ]
         },
         {
@@ -120,7 +120,7 @@ ICA.addUnit({
               ]
             },
             "Before you add up the times, you might guess that AI has cut the work in half. The writing was much faster, but the checking took most of that time back. You saved about one minute per quote, and you had to catch four errors instead of one.",
-            "A sensible decision is not to use AI for ordinary quotes. A short template with blanks for the prices and the days would do the job. You could keep the assistant for one task: finding a kinder way to explain an expensive repair."
+            "A sensible decision is not to use AI for ordinary quotes. A short template with blanks for the prices and the days would do the job. You could keep the assistant for one task: finding a friendlier way to explain an expensive repair."
           ]
         },
         {
@@ -356,7 +356,7 @@ ICA.addUnit({
         {
           id:"t5u6-l1-x7",
           type:"explain",
-          q:"A friend says, “I don’t need to test it. I use it every day, and I can feel how much time it saves.” Explain kindly why that feeling may be wrong, and suggest a small test.",
+          q:"A friend says, “I don’t need to test it. I use it every day, and I can feel how much time it saves.” Explain politely why that feeling may be wrong, and suggest a small test.",
           size:"3–5 sentences",
           model:"You may be right, but it’s hard to feel this kind of thing. In one 2025 study, experienced developers believed AI had made them about 20% faster, but their tasks took 19% longer. We notice how fast a draft appears, and we forget the minutes we spend checking and fixing it. Try this: next week, take six similar jobs, let a coin decide which ones to do with AI, and time each one until it is ready to send. Then you’ll have a number as well as a feeling.",
           points:[
@@ -382,7 +382,7 @@ ICA.addUnit({
             write:"My task… The two ways I’ll compare… My pass bar… My red line… How many jobs each way… Who scores… What this test won’t tell me…"
           }
         ],
-        proof:"A written test plan with a pass bar, a red line and one honest limit."
+        proof:"A written test plan with a pass bar, a red line and one limit."
       },
       read:[{book:"openintro", where:"Chapter 1, section 1.4 “Experiments”", note:"Why chance should decide who gets what, and why it helps if judges don’t know which is which. The examples are medical."}, {book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"A short section on how people can trust AI output too much, or too little."}],
       sources:[
@@ -528,7 +528,7 @@ ICA.addUnit({
                 ["How much for one short text question?", "Google reported 0.24 watt-hours for a typical text prompt in its Gemini app in 2025"]
               ]
             },
-            "Read the last figure with care. Google measured its own product, and the number leaves out the energy used to train the model. It is about what a 1,000-watt microwave uses in one second. So one short question is a small thing.",
+            "Read the last figure with care. Google measured its own product, and the number leaves out the energy used to train the model. It is about what a 1,000-watt microwave uses in one second. So one short question uses little.",
             "The type of task matters more. The IEA says that making a video, or giving an AI a long job with many steps, can use hundreds or thousands of times more energy than a simple text answer. It also says that companies should publish more data. When someone gives you one exact number for “the energy of AI,” ask what it includes.",
             {key:"One short question uses little energy. Billions of questions, and heavy tasks such as video, add up to a lot."}
           ]
@@ -805,7 +805,7 @@ ICA.addUnit({
               table:[
                 ["What they say", "The good point inside", "A question that moves you forward"],
                 ["“It makes things up.”", "That is true, and somebody has to check", "“Which mistakes would hurt us most?”"],
-                ["“It will replace us.”", "Jobs can change, and people deserve honest answers", "“What would you want to be promised before we try it?”"],
+                ["“It will replace us.”", "Jobs can change, and people deserve true answers", "“What would you want to be promised before we try it?”"],
                 ["“It could do all of this overnight!”", "There may be dull work that nobody would miss", "“Which part is the most boring and the least risky?”"],
                 ["“Everyone else is using it.”", "Others may have learned something", "“What do they use it for, and how did they check?”"]
               ]
@@ -1099,12 +1099,12 @@ ICA.addUnit({
               "Write what they say in one sentence, in words they would accept.",
               "Write the good point inside it.",
               "Write your reply with at least two HEAR habits.",
-              "Offer one small step, with a limit and an end date. If the plan should not go ahead, write a clear no with one reason."
+              "Offer one step, with a limit and an end date. If the plan should not go ahead, write a clear no with one reason."
             ],
             write:"What they say… The good point… My reply… The small step or my clear no… What would make us stop…"
           }
         ],
-        proof:"A reply that starts with the other person’s point and ends with one small step or one clear reason."
+        proof:"A reply that starts with the other person’s point and ends with one step or one clear reason."
       },
       read:[{book:"bcs", where:"Chapter 17, “Delivering a Negative News Message”", note:"Useful when your answer to an eager plan is no."}],
       sources:[
@@ -1418,7 +1418,7 @@ ICA.addUnit({
         {
           id:"t5u6-l4-x7",
           type:"explain",
-          q:"A coworker says, “It’s fine, a human approves every decision.” What would you ask before you believe that the review is real?",
+          q:"A coworker says, “It’s safe, a human approves every decision.” What would you ask before you believe that the review is real?",
           size:"3–5 sentences",
           model:"I would ask what the person sees: only a score, or the whole case and the reasons? I would ask how long they have for each one, because nobody can think carefully about 200 cases an hour. I would also ask how often they disagree with the tool. If the answer is never, the approval may be a rubber stamp. Finally, I would ask whether the person affected can add facts before the decision is final.",
           points:[
@@ -1514,7 +1514,7 @@ ICA.addUnit({
         "Describe what two studies found about skills and AI, with their limits",
         "Decide which of your skills to protect, which to let go and which to learn",
         "Use a “try first” routine that keeps you practicing",
-        "Follow news about AI calmly, with a few good questions"
+        "Follow news about AI with a few good questions"
       ],
       learn:[
         {
@@ -1639,10 +1639,10 @@ ICA.addUnit({
                 ["Rules at work and in law (check the date)", "Being responsible for what you send"]
               ]
             },
-            "Everything in the right column is in this track. Put your effort there. For the left column, a small routine is enough:",
+            "Everything in the right column is in this track. Put your effort there. For the left column, you need only a short routine:",
             {
               list:[
-                "**Once a month**, read one or two calm sources: your workplace’s policy, a public library, a consumer group or a national data protection office.",
+                "**Once a month**, read one or two reliable sources: your workplace’s policy, a public library, a consumer group or a national data protection office.",
                 "**When a tool you use changes**, run your saved test jobs again (Lesson 1).",
                 "**When you have a real need**, look for a tool. Don’t look for a need because you saw a tool.",
                 "**Skip the rest.** You can learn about something useful next month too."
@@ -1651,7 +1651,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Your turn 2: read a headline calmly",
+          h:"Your turn 2: read a headline",
           body:[
             {h:"Your turn 2"},
             "Imagine this headline. It sounds like many real ones:",
@@ -1679,7 +1679,7 @@ ICA.addUnit({
           body:[
             {
               table:[
-                ["Where", "A small habit"],
+                ["Where", "A habit"],
                 ["Maps on your phone", "Look at the whole route before you start. Now and then, find your own way"],
                 ["Autocomplete in email", "Think of your sentence first, and then look at the suggestion"],
                 ["Language apps and translators", "Write your own version, then compare"],

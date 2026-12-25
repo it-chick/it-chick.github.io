@@ -104,7 +104,7 @@ ICA.addUnit({
         "**“I have nothing worth stealing.”** You have an email account that resets other accounts, contacts who trust you, and a payment card. That is plenty.",
         "**“Hackers break codes like in films.”** Most real attacks reuse leaked passwords, trick people, or use software that wasn’t updated.",
         "**“Smart people don’t fall for scams.”** Scams work by creating pressure at a busy moment. Anyone can be caught. A habit of pausing works better than trusting yourself to always notice.",
-        "**“Security means being afraid of everything.”** It means a few good habits, so you can use the internet calmly."
+        "**“Security means being afraid of everything.”** It means a few good habits, so you can use the internet without fear."
       ]},
       {tip:"If you ever do fall for something, act quickly and don’t be embarrassed. Fast action limits the damage, and reporting it helps protect other people. Lesson 12 gives you a step-by-step plan."}
     ]}
@@ -165,7 +165,7 @@ ICA.addUnit({
       ]},
       "You met two more words in Lesson 1: a **data breach** (a company’s stored data is stolen) and **credential stuffing** (stolen passwords tried on other sites).",
       "These threats overlap. A phishing email might carry malware. A data breach gives attackers the passwords they use for credential stuffing. A scam usually uses social engineering. Real attacks are usually a chain, not one event.",
-      {tip:"[[antivirus|Antivirus]] is software that finds and removes malware. Windows, Macs and Android phones have it built in (Lesson 9). It can’t stop phishing or scams, because those target you, not the device."}
+      {tip:"[[antivirus|Antivirus]] is software that finds and removes malware. Windows, Macs and Android phones have it built in (Lesson 9). It can’t stop phishing or scams, because those target you."}
     ]},
     {h:"Find one in your own inbox", body:[
       "Email apps move most fake and unwanted messages to a separate folder automatically. In Gmail it is called **Spam**; in Outlook and Apple Mail it is **Junk**. It is a safe place to see real examples, as long as you only read.",
@@ -207,7 +207,7 @@ ICA.addUnit({
     ]},
     {h:"Common misconceptions", body:[
       {list:[
-        "**“Macs and phones don’t get viruses.”** Every popular system has malware written for it. Phishing works on any device, because it targets you, not the machine.",
+        "**“Macs and phones don’t get viruses.”** Every popular system has malware written for it. Phishing works on any device, because it targets you.",
         "**“My antivirus protects me from everything.”** Antivirus blocks a lot of malware, but it can’t stop you typing your password into a fake page or sending money to a scammer.",
         "**“A breach is my fault.”** A data breach happens at the company. What you control is whether the stolen password also opens your other accounts.",
         "**“Security is only about secrets.”** Confidentiality is one corner. A changed invoice (integrity) or locked photos (availability) can hurt just as much."
@@ -336,7 +336,7 @@ ICA.addUnit({
       {warn:"Never type a real password into the Lab, a quiz, a “how strong is my password?” website you don’t know, or a form someone sent you. Practice only with made-up passphrases that you won’t use."},
       {h:"Your turn 3"},
       "Make a **practice** passphrase of four random words. Use a generator, real dice with the EFF list (search for “EFF large wordlist”), or a dice app. Keep the words in the order they came. Then type it into the Lab inside `len( )` and run it.",
-      "**What to expect:** four words with spaces between them are almost always over 15 characters, often 20 to 30. If yours is under 15, your words were short: that is fine for a practice run, and adding a fifth word fixes it. You will make your real passphrase in Lesson 4, inside your password manager."
+      "**What to expect:** four words with spaces between them are almost always over 15 characters, often 20 to 30. If yours is under 15, your words were short. This was only a practice run, and adding a fifth word fixes it. You will make your real passphrase in Lesson 4, inside your password manager."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -427,7 +427,7 @@ ICA.addUnit({
         "**Android:** open **Chrome**, tap **⋮** (the three dots), then **Settings**, and find **Google Password Manager** (on some versions it is under **Autofill and passwords**, or called **Password Manager**). You can also open **Settings** on the phone and search for “passwords”. Some phone makers add their own manager too, such as Samsung Pass.",
         "**iPhone with iOS 18 or later:** open the **Passwords** app. On older versions: **Settings → Passwords**."
       ]},
-      "Your phone asks for your fingerprint, face or screen PIN. **What to expect:** you see a list of websites and apps with saved passwords. Write down how many there are. If the list is empty, that is fine: it fills as you sign in.",
+      "Your phone asks for your fingerprint, face or screen PIN. **What to expect:** you see a list of websites and apps with saved passwords. Write down how many there are. If the list is empty, it will fill as you sign in.",
       {h:"Your turn 2"},
       "Now find its security check:",
       {list:[
@@ -453,7 +453,7 @@ ICA.addUnit({
       {list:[
         "**“One really strong password is fine for everything.”** Not if one site leaks it. A separate password is better than a clever one.",
         "**“A password manager is a single point of failure, so it’s worse.”** Reuse is a single point of failure at every site you ever joined. A well-protected manager is safer.",
-        "**“If autofill doesn’t work, I’ll type the password myself.”** Stop first. The manager may have stayed quiet because the site is fake.",
+        "**“If autofill doesn’t work, I’ll type the password myself.”** Stop first. The manager may have offered nothing because the site is fake.",
         "**“Being in a breach means I was hacked.”** It means the company was breached. Your job is to make sure the stolen password opens nothing else."
       ]}
     ]}
@@ -670,7 +670,7 @@ ICA.addUnit({
     {h:"Make and test your first passkey", body:[
       {h:"Your turn 3"},
       "On the page from Your turn 2, tap **Create a passkey**. Your phone asks for your face, fingerprint or screen PIN. (If your only account is an Apple Account, use a Google, Microsoft or shopping account for this task.) To test it, open a private tab (**Incognito** in Chrome, **Private** in Safari), go to the same site, and sign in, choosing the passkey option. Some sites, Google among them, ask for your email first and then show a password box. If that happens on a site you typed in yourself, tap **Try another way** and choose your passkey. That is normal here; the warning sign in this lesson is a password box on a page you reached from a link or message. Don’t sign the account out of your phone itself.",
-      "**What to expect:** when you create it, the passkey appears in the list with your phone’s name. When you sign in again, you are asked only to unlock your phone, not to type a password. If your phone offers to save the passkey in a different manager, either choice works; pick the one you use for passwords.",
+      "**What to expect:** when you create it, the passkey appears in the list with your phone’s name. When you sign in again, you are asked only to unlock your phone. If your phone offers to save the passkey in a different manager, either choice works; pick the one you use for passwords.",
       {h:"Common misconceptions"},
       {list:[
         "**“Passkeys send my fingerprint to the company.”** They don’t. Your face or fingerprint only unlocks your own device.",
@@ -1239,7 +1239,7 @@ ICA.addUnit({
         ["Help on networks you don’t trust, or when a workplace or school requires one","Make you anonymous: sites you sign in to still know it is you"],
         ["Move your trust to the VPN company","Protect you if the VPN company itself is careless or dishonest"]
       ]},
-      "So a VPN is a tool for particular needs, not a must-have shield. If you use one, choose a well-known provider, and be careful with free VPNs when you can’t see how they make money.",
+      "So a VPN is a tool for particular needs, and not everyone needs one. If you use one, choose a well-known provider, and be careful with free VPNs when you can’t see how they make money.",
       {h:"Your turn 3 · needs a computer"},
       "On a Windows laptop, connect to Wi-Fi, then check the network type. **Windows 10:** **Settings → Network & Internet → Wi-Fi**, select the network name, and look under **Network profile**. **Windows 11:** **Settings → Network & internet → Wi-Fi → [network] properties**. **What to expect:** **Public** for any network outside your home. **Private** is only for your home network. Change it if it is wrong."
     ]}
@@ -1286,7 +1286,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Signs of a hacked account", body:[
-      {lead:"Everyone can be caught. What matters is noticing early and acting calmly, without embarrassment."},
+      {lead:"Everyone can be caught. What matters is noticing early and acting without panic or embarrassment."},
       "Signs that someone else is in your account include:",
       {list:[
         "You can’t sign in, or your password or security settings changed without you.",
@@ -2092,7 +2092,7 @@ ICA.addUnit({
    {id:"vishing", term:"Vishing", def:"Phishing by phone call, such as a caller pretending to be your bank’s fraud team.", codex:"phishing"},
    {id:"quishing", term:"Quishing", def:"Phishing through a QR code, for example a fake sticker on a parking meter or a QR code in an email.", codex:"phishing"},
    {id:"scam", term:"Scam", def:"Any trick that uses lies to take your money or information.", codex:"social-engineering"},
-   {id:"social-engineering", term:"Social engineering", def:"Tricking people, rather than breaking technology, to get access, information or money. It uses trust, urgency, fear or kindness.", codex:"social-engineering"},
+   {id:"social-engineering", term:"Social engineering", def:"Tricking people, rather than breaking technology, to get access, information or money. It uses trust, urgency, fear or people’s wish to help.", codex:"social-engineering"},
    {id:"deepfake", term:"Deepfake", def:"Fake audio, video or images made with AI to copy a real person, such as a cloned voice asking a relative for money.", codex:"social-engineering"},
    {id:"malware", term:"Malware", def:"Short for malicious software: any program made to harm you or your device, such as viruses, spyware and ransomware.", codex:"malware"},
    {id:"virus", term:"Virus", def:"Malware that spreads by copying itself into other files or programs. People often say “virus” for all malware.", codex:"malware"},

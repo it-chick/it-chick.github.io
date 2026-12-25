@@ -37,7 +37,7 @@ ICA.addUnit({
     {h:"Why a history unit?", body:[
       {lead:"Every choice you make in a design has a past. The fonts on your phone, the grid of a news site and the style of a concert poster all come from people who solved problems long before you."},
       "This unit is a short tour of that past, from the first writing to the screens of today. You don’t need to remember every date. For each period, ask three questions: **what problem were people solving, what tools did they have, and what did the result look like?**",
-      "Design history gives you three useful things. First, words for what you see: you can say “Swiss Style” instead of “that clean look”. Second, reasons: you learn why things look as they do. Third, ideas to borrow, honestly and with credit.",
+      "Design history gives you three useful things. First, words for what you see: you can say “Swiss Style” instead of “that clean look”. Second, reasons: you learn why things look as they do. Third, ideas to borrow, with credit.",
       "Historians often group designers into a **[[design-movement|design movement]]**: a group of people in one period who share ideas and a look. The look itself is called a **style**. A movement can last a few years or several decades.",
       {tip:"History books about design have often told the story mostly through Europe and North America. This unit visits many places, and lessons 5 and 6 look closely at traditions from around the world."}
     ]},
@@ -431,7 +431,7 @@ ICA.addUnit({
       "In 1928 the German typographer Jan Tschichold published a book called *Die neue Typographie* (“The New Typography”). It gave rules for modern printed matter:",
       {list:["Use sans-serif type.","Don’t center everything. Set text in an **asymmetric** layout, usually lined up on the left.","Show what matters through **contrast** of size and weight, not through decoration.","Treat empty space as an active part of the page.","Use photographs rather than drawings."]},
       {fig:'<svg viewBox="0 0 340 230"><rect class="d-panel" x="10" y="8" width="150" height="190" stroke-width="2"/><path class="d-softf" d="M45 30 H125 V40 H45 Z M35 52 H135 V60 H35 Z M55 72 H115 V78 H55 Z M50 90 H120 V96 H50 Z M40 108 H130 V114 H40 Z M60 126 H110 V132 H60 Z M52 150 H118 V156 H52 Z M62 168 H108 V174 H62 Z"/><rect class="d-panel" x="180" y="8" width="150" height="190" stroke-width="2"/><path class="d-inkf" d="M194 30 H300 V50 H194 Z"/><rect class="d-rose" x="194" y="60" width="60" height="6" stroke-width="0"/><path class="d-softf" d="M194 120 H270 V126 H194 Z M194 134 H262 V140 H194 Z M194 148 H276 V154 H194 Z M194 172 H240 V180 H194 Z"/><text x="85" y="218" text-anchor="middle" font-weight="bold">Centered</text><text x="255" y="218" text-anchor="middle" font-weight="bold">Asymmetric</text></svg>', alt:"Two pages. Left: eight lines of similar size, all centered. Right: one large, heavy heading at the top left, with a short colored rule under it. Then comes a large empty area, and a group of small lines near the bottom, lined up on the left.", cap:"The same amount of text, centered and asymmetric. On the right, size, weight and space show what comes first."},
-      "An **[[asymmetric-typography|asymmetric]]** layout isn’t messy. It is balanced, the way a heavy object near the center of a seesaw can balance a light one far away. Later in life Tschichold turned back to centered, classical layouts for books. Both ways can work; the choice depends on the job."
+      "An **[[asymmetric-typography|asymmetric]]** layout is balanced, the way a heavy object near the center of a seesaw can balance a light one far away. Later in life Tschichold turned back to centered, classical layouts for books. Both ways can work; the choice depends on the job."
     ]},
     {h:"From centered to asymmetric", body:[
       {h:"Your turn 1"},
@@ -672,7 +672,7 @@ ICA.addUnit({
     {h:"Myth: the golden ratio is everywhere", body:[
       "You may read that famous buildings, posters and logos follow the **golden ratio** (about 1 : 1.618), and that this is why they look good.",
       {warn:"Be careful with these claims. In 1992 the mathematician George Markowsky checked many famous examples, such as the Parthenon in Athens and the Great Pyramid. He found that most of the claims did not survive careful measurement. Swiss grids are mostly simple divisions (2, 3, 4, 6 or 12 columns) chosen to fit the content and the page."},
-      "The golden ratio is a real number with interesting properties, and some designers choose it on purpose. But a design doesn’t need it to work, and you can’t prove a design uses it by drawing rectangles over a photo."
+      "The golden ratio is a real number with interesting properties, and some designers do choose it. But a design doesn’t need it to work, and you can’t prove a design uses it by drawing rectangles over a photo."
     ]},
     {h:"A poster on a grid", body:[
       "Now design a poster that lines up with a grid. In the Design Lab, look at the **Grid** and **Snap** buttons above the page and make sure both are on. Grid shows the columns, and Snap makes blocks jump to them. If you tap one while it is on, you turn it off.",
@@ -819,7 +819,7 @@ ICA.addUnit({
     {h:"Brush and seal in East Asia", body:[
       "In China, writing characters with a brush and ink has been a high art for many centuries. The brush gives every stroke thick and thin parts, speed and rhythm. Wang Xizhi, who lived in the 300s, is often called the Sage of Calligraphy. His *Preface to the Orchid Pavilion Poems* (353) is one of the most famous works in the tradition.",
       "Another East Asian tradition is the **seal**: a small carved stamp, printed in red paste. People sign documents, paintings and books with it. Seals are still used in China, Japan and Korea. Many use old, rounded forms of characters, fitted tightly into a square or circle. A seal is an early example of a mark that stands for a person. Like a signature, a real seal belongs to its owner, so never copy one.",
-      "In Korea, **[[hangul|Hangul]]** is a writing system that was designed on purpose. King Sejong and his scholars created it in 1443 and published it in 1446, so that ordinary people could learn to read and write. The shapes of the consonants are based on the shape of the mouth, tongue and throat when making each sound. The book that explains it, the *Hunminjeongeum*, is on UNESCO’s Memory of the World Register."
+      "In Korea, **[[hangul|Hangul]]** is a writing system that was deliberately designed. King Sejong and his scholars created it in 1443 and published it in 1446, so that ordinary people could learn to read and write. The shapes of the consonants are based on the shape of the mouth, tongue and throat when making each sound. The book that explains it, the *Hunminjeongeum*, is on UNESCO’s Memory of the World Register."
     ]},
     {h:"Crests in Japan", body:[
       "In Japan, families have used crests called **kamon** for many centuries, on clothing, banners, lanterns, roof tiles and gravestones. Many are simple shapes from plants, animals or objects, often in a circle, in one color. Formal kimono still carry them today. Many crests still belong to particular families, so learn from their qualities rather than copying one.",
@@ -1579,7 +1579,7 @@ ICA.addUnit({
     ]},
     {h:"Your place in the story", body:[
       "Look back at this unit: the tool always shaped the look, from the reed in clay to the pixel. And each time, designers asked the same questions: what is the job, who is it for, and how can it reach them?",
-      "You are now part of this story. The fonts, grids, colors and symbols you choose come from somewhere. Knowing where helps you choose with care, borrow honestly, and include more people. In the last lesson, you put this knowledge to work in a period-style poster study."
+      "You are now part of this story. The fonts, grids, colors and symbols you choose come from somewhere. Knowing where helps you choose with care, borrow with credit, and include more people. In the last lesson, you put this knowledge to work in a period-style poster study."
     ]},
     {h:"See the real works", body:[
       {list:[

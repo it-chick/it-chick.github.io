@@ -334,15 +334,15 @@ ICA.addUnit({
      {t:"Map your own repertoire", how:[
        "Draw four boxes for four settings in your week, such as home, school or work, friends and an online group.",
        "Next to each box, write the language or style that you use there. Do not name real people.",
-       "Write one sentence about a choice that you make on purpose, and why."
-     ], write:"My four settings… my choices… one choice on purpose…"},
+       "Write one sentence about a choice that you make when you speak, and why."
+     ], write:"My four settings… my choices… one choice and why…"},
      {t:"Write your own goals for pronunciation", how:[
        "Answer the three questions of this lesson in two sentences each. Who do I talk to? Which features may make me hard to follow? How do I want to sound?",
-       "Choose one small goal for the next month, such as one sound or one habit of stress. Keep it small.",
+       "Choose one goal for the next month, such as one sound or one habit of stress. Keep it small.",
        "Write one sentence that you could say if someone tells you to “lose your accent”."
      ], write:"Who I talk to… features… how I want to sound… my small goal… my sentence…"}
     ],
-    proof:"A drawing of four settings with a way of speaking in each. A short plan with three answers and one small goal. One polite reply to “lose your accent”."
+    proof:"A drawing of four settings with a way of speaking in each. A short plan with three answers and one goal. One polite reply to “lose your accent”."
    },
    read:[
     {book:"eling", where:"Chapter 2, Language, Power, and Privilege, section 2.1 “Language and identity”", note:"Read it after this lesson. It looks at how language and identity are linked."}
@@ -897,7 +897,7 @@ ICA.addUnit({
      ["“I cannot understand people like you.”","This sentence puts the speaker in a group and blames the whole group."]]),
    Q("e6u9-q18","e6u9-l2",3,"A student says, “Rubin’s study proves that all undergraduates are biased.” Which reply is the most careful?",2,[
      ["“Yes. It proves it for everyone.”","One experiment can’t show this for everyone."],
-     ["“No. The study found nothing, because the recording was the same.”","The study did test something. The abstract says that Study 1 looked at the instructor’s ethnicity, and the recording was the same on purpose."],
+     ["“No. The study found nothing, because the recording was the same.”","The study did test something. The abstract says that Study 1 looked at the instructor’s ethnicity, and the researchers used the same recording each time."],
      ["“It was one experiment, so it does not describe every listener.”","The experiment took place at one university. It shows that expectations can change what people perceive, but not that everyone is biased."],
      ["“We should not read the study.”","The study is worth reading. You just have to read it carefully."]]),
    /* ---- Lesson 3 ---- */
@@ -937,8 +937,8 @@ ICA.addUnit({
      ["Stop speaking in meetings","Kenji would be giving up, and there’s no reason for that, because people understand him well."],
      ["Ask the listener to change","Speakers and listeners share the work of understanding. Working on one sound can be a small, fair goal for Kenji."]]),
    Q("e6u9-q26","e6u9-l3",1,"Which mistake does the lesson name?",3,[
-     ["Choosing a small goal for pronunciation and practicing it each week","A small goal that you practice each week is normal and useful."],
-     ["Keeping an accent that is clear","It’s perfectly fine to keep an accent that’s clear."],
+     ["Choosing a small goal for pronunciation and practicing it each week","A small goal that you practice each week is useful."],
+     ["Keeping an accent that is clear","You can keep an accent that’s clear."],
      ["Asking a listener to repeat","Asking someone to repeat something is helpful, so it isn’t a mistake."],
      ["Believing everyone must sound like one reference accent","The lesson says that many people make this mistake."]]),
    Q("e6u9-q27","e6u9-l3",2,"What does Labov’s Martha’s Vineyard study suggest about sounds?",2,[
@@ -1021,7 +1021,7 @@ ICA.addUnit({
    Q("e6u9-q42","e6u9-l5",3,"A neighbor tells Ana that she is “betraying her language” because she chose an English-medium school for her child. Which reply is best?",1,[
      ["“You are right. English is the enemy of our home language and every other one.”","English isn’t an enemy. A family can use both languages."],
      ["“It is a personal choice, and the community can keep its language.”","This reply respects both Ana’s family and the community."],
-     ["“Home languages are a problem.”","Home languages aren’t a problem. They are part of a family’s and a community’s life."],
+     ["“Home languages are a problem.”","Home languages are part of a family’s and a community’s life."],
      ["“Nobody should choose.”","Families have to make real decisions about schools, and this reply ignores that."]]),
    Q("e6u9-q43","e6u9-l5",3,"Which habit belongs to an employer or school that wants to reduce gatekeeping?",0,[
      ["Name the language skill that the task needs and check it directly","Checking the real skill is fairer than judging an accent or a label."],

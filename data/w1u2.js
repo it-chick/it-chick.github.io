@@ -1,7 +1,7 @@
 /* Writing Craft · Unit 2 · Clear sentences */
 ICA.addUnit({
   id:"w1u2", track:"w1", n:2, title:"Clear sentences", icon:"✏️",
-  blurb:"Most sentences tell a small story: someone does something. In this unit you learn to tell that story clearly. You make the doers your subjects and their actions your verbs, choose between active and passive on purpose, free verbs that are hidden in nouns, mix long and short sentences, and write for the ear as well as the eye. You start and finish by rewriting the same stiff renewal letter, so you can see what changed.",
+  blurb:"Most sentences tell a story: someone does something. In this unit you learn to tell that story clearly. You make the doers your subjects and their actions your verbs, choose between active and passive, free verbs that are hidden in nouns, mix long and short sentences, and write for the ear as well as the eye. You start and finish by rewriting the same stiff renewal letter, so you can see what changed.",
   goals:[
     "Find the characters and actions in a sentence, and make them subjects and verbs",
     "Keep each subject close to its verb",
@@ -233,7 +233,7 @@ ICA.addUnit({
       "The reader of this form *is* the applicant, so the active version speaks to them as *you*. It also makes clear who has to act, which the Before version only says at the very end."
     ]},
     {h:"When the passive fits better", body:[
-      "The passive exists because it is useful. Choose it on purpose in these situations:",
+      "The passive exists because it is useful. Choose it in these situations:",
       {table:[["Situation","Example"],["The doer is unknown","My bike **was stolen** last night."],["The doer is obvious or doesn’t matter","The road **will be repaved** in May. (The city does it.)"],["The receiver is the topic of your passage","Our library opened in 1910. It **was designed** by a local architect, and it **was enlarged** in 1985."],["You want to sound less personal or less blaming","Your payment **was received** after the due date."],["In some science and technical reports (many journals now accept *we* too)","The samples **were heated** to 60 °C for ten minutes."]]},
       "The third row matters most for flow: if your paragraph is about the library, keep *the library* (or *it*) as the subject. Lesson 5 comes back to this.",
       {key:"“Never use the passive” is a myth. Prefer the active, and choose the passive when it fits."}
@@ -256,8 +256,8 @@ ICA.addUnit({
       "Sentence 5 is the trap: *were happy* looks like a passive, but nothing was done to *we*. If you marked it passive, try the “by someone” test again."
     ]},
     {h:"Passives that hide responsibility", body:[
-      "The passive can leave out the doer. Sometimes that is kind or sensible. Sometimes it hides who made a mistake. Compare these sentences from a company’s reply to a customer:",
-      {ex:"Hiding: “Mistakes were made, and your order was delayed. Steps have been taken to prevent this.”\nHonest: “We made a mistake, and your order arrived late. We have changed how we check orders so this doesn’t happen again.”", label:"Before and after"},
+      "The passive can leave out the doer. Sometimes that is polite or sensible. Sometimes it hides who made a mistake. Compare these sentences from a company’s reply to a customer:",
+      {ex:"Hiding: “Mistakes were made, and your order was delayed. Steps have been taken to prevent this.”\nClear: “We made a mistake, and your order arrived late. We have changed how we check orders so this doesn’t happen again.”", label:"Before and after"},
       "The first version is correct English, but the customer can’t tell who made the mistake or what anyone did about it. The second version names the doer, *we*, and the reader trusts it more. The How English Works lesson {{agentless-passive-responsibility}} looks at the grammar of this.",
       "When you read official letters and news, ask: **who did this?** If the passive hides an answer the reader needs, name the doer.",
       {h:"Your turn 2"},
@@ -286,7 +286,7 @@ ICA.addUnit({
       {ex:"From next week, the Riverside Running Club will train on Tuesday and Thursday evenings at 6:30, not at 7:00. The committee voted for the change after many members asked to finish earlier in winter. The park lights are switched off at 8:30, so the earlier start also keeps us safe.\n\nWe will still meet at the main gate. Our coach, Farida, will lead a short warm-up at 6:30 sharp, so please arrive five minutes early. If you can’t make the new time, tell Farida by Friday and she will suggest a different group.\n\nThank you for your ideas. The new times are a direct result of them.", label:"Model answer to Your turn 3"},
       {list:[
         "Most verbs are active, with clear doers: *the club will train*, *the committee voted*, *Farida will lead*, *tell Farida*.",
-        "One passive was kept on purpose: *The park lights are switched off at 8:30*. Who switches them off doesn’t matter to the reader.",
+        "One passive was kept: *The park lights are switched off at 8:30*. Who switches them off doesn’t matter to the reader.",
         "The readers know what to do: arrive early, or tell Farida by Friday."
       ]}
     ]},
@@ -433,7 +433,7 @@ ICA.addUnit({
         "The model has about 105 words instead of about 160, and keeps every finding.",
         "Hidden verbs became verbs. *Implementation* became *stayed open*, *utilization* became *used*, and *observation* became *saw*. *Distribution* became *asked … to fill out*, and *expression of dissatisfaction* became *were unhappy*. *Recommendation* became *recommend*, and *consideration* became *look at*.",
         "The characters are clear: *the library*, *students and working adults*, *staff*, *we*, *the board*.",
-        "Some nouns stayed on purpose: *the pilot*, *the questionnaire*, *the staffing costs*. They name things."
+        "Some nouns stayed: *the pilot*, *the questionnaire*, *the staffing costs*. They name things."
       ]}
     ]},
     {h:"Hidden verbs in real life", body:[
@@ -517,7 +517,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Free the verbs in one real message", how:["Before you send your next email or form, look for -tion, -ment and -ance words, and for make, give, have, provide and carry out.","Free the hidden verbs that hide who does what.","Don’t paste private or work-confidential text into online tools."]},
      {t:"Make a personal list", how:["Write down the five hidden verbs you use most often.","Next to each, write your strong verb. Keep the list where you write."]},
-     {t:"Reflect", how:["Which weak verbs do I use most: make, give, have or provide?","When did I keep a noun on purpose?"]}
+     {t:"Reflect", how:["Which weak verbs do I use most: make, give, have or provide?","When did I decide to keep a noun?"]}
    ], proof:"Five sentences with freed verbs, a rewritten library report in the Writing Lab, and a list of five hidden verbs from real texts."},
    read:[{book:"fplg", where:"Section III.a.1.iii “Avoid hidden verbs” and Section III.a.2.i “Don’t turn verbs into nouns”", note:"Short lists of hidden verbs with their plain versions."},{book:"purdueowl", where:"“Conciseness” (General Writing › Academic Writing)", note:"Optional. Lists of wordy phrases, including weak verbs with nouns."}]
   },
@@ -564,7 +564,7 @@ ICA.addUnit({
       "Writing teachers call joining with *and, but, so* **coordination**. They call joining with *because, when, although* **subordination**. The How English Works lesson {{coordination-subordination-english}} explains the grammar and the commas."
     ]},
     {h:"Variety: a mix of lengths", body:[
-      "Clear writing is not all short sentences. It is mostly short and medium sentences, with a few longer ones and a few very short ones. The mix is called **[[sentence-variety|sentence variety]]**.",
+      "Clear writing has mostly short and medium sentences, with a few longer ones and a few very short ones. The mix is called **[[sentence-variety|sentence variety]]**.",
       "Here are two versions of the same paragraph. The chart shows how long each sentence is.",
       {ex:"Passage A: “The community kitchen opens every Saturday morning and serves a hot meal to anyone who comes. Volunteers start cooking at eight o’clock and they usually prepare enough food for about sixty people. The meal is free for everyone but visitors can leave a small donation in a box. Most of the food comes from local farms and stores that give away what they cannot sell. New volunteers are always welcome and they do not need any experience in a kitchen before they start.”\n\nPassage B: “Every Saturday morning, the community kitchen serves a hot meal to anyone who comes. Volunteers start cooking at eight and usually make enough for about sixty people, using food that local farms and stores can’t sell. The meal is free. Visitors can leave a donation in the box by the door, but nobody has to. New volunteers are always welcome. You don’t need any kitchen experience: just bring an apron.”", label:"Two versions"},
       {fig:'<svg viewBox="0 0 340 324"><text x="8" y="16" font-weight="bold">Passage A: all about the same</text><text class="s" x="22" y="39" text-anchor="middle">1</text><rect class="d-lup" x="36" y="28" width="128" height="14" rx="2" stroke-width="1.5"/><text class="s" x="170" y="39">16</text><text class="s" x="22" y="59" text-anchor="middle">2</text><rect class="d-lup" x="36" y="48" width="128" height="14" rx="2" stroke-width="1.5"/><text class="s" x="170" y="59">16</text><text class="s" x="22" y="79" text-anchor="middle">3</text><rect class="d-lup" x="36" y="68" width="128" height="14" rx="2" stroke-width="1.5"/><text class="s" x="170" y="79">16</text><text class="s" x="22" y="99" text-anchor="middle">4</text><rect class="d-lup" x="36" y="88" width="136" height="14" rx="2" stroke-width="1.5"/><text class="s" x="178" y="99">17</text><text class="s" x="22" y="119" text-anchor="middle">5</text><rect class="d-lup" x="36" y="108" width="144" height="14" rx="2" stroke-width="1.5"/><text class="s" x="186" y="119">18</text><text x="8" y="150" font-weight="bold">Passage B: a mix</text><text class="s" x="22" y="173" text-anchor="middle">1</text><rect class="d-lup" x="36" y="162" width="112" height="14" rx="2" stroke-width="1.5"/><text class="s" x="154" y="173">14</text><text class="s" x="22" y="193" text-anchor="middle">2</text><rect class="d-lup" x="36" y="182" width="176" height="14" rx="2" stroke-width="1.5"/><text class="s" x="218" y="193">22</text><text class="s" x="22" y="213" text-anchor="middle">3</text><rect class="d-lup" x="36" y="202" width="32" height="14" rx="2" stroke-width="1.5"/><text class="s" x="74" y="213">4</text><text class="s" x="22" y="233" text-anchor="middle">4</text><rect class="d-lup" x="36" y="222" width="120" height="14" rx="2" stroke-width="1.5"/><text class="s" x="162" y="233">15</text><text class="s" x="22" y="253" text-anchor="middle">5</text><rect class="d-lup" x="36" y="242" width="40" height="14" rx="2" stroke-width="1.5"/><text class="s" x="82" y="253">5</text><text class="s" x="22" y="273" text-anchor="middle">6</text><rect class="d-lup" x="36" y="262" width="80" height="14" rx="2" stroke-width="1.5"/><text class="s" x="122" y="273">10</text><path class="d-rose" d="M236 24 V128 M236 158 V282" stroke-width="2" stroke-dasharray="4 3"/><text class="s" x="236" y="298" text-anchor="middle">25 words</text><text class="s" x="170" y="316" text-anchor="middle">One bar per sentence; numbers are word counts.</text></svg>', alt:"Bar chart. Passage A has five sentences of 16, 16, 16, 17 and 18 words, all about the same length. Passage B has six sentences of 14, 22, 4, 15, 5 and 10 words. A dashed line marks 25 words; no bar reaches it.", cap:"Passage A is all the same length. Passage B mixes lengths, and its short sentences stand out."},
@@ -582,7 +582,7 @@ ICA.addUnit({
         "A short text full of jargon can score as “easy.”",
         "Cutting words just to improve the score can make a text harder: the links between ideas disappear."
       ]},
-      "The 1975 formula was fitted on 531 Navy enlisted personnel reading Navy training texts, not on the readers you write for. In 2000, the usability expert Janice Redish argued that formulas ignore the reader, the content and the layout. In her view, testing with real readers tells you much more.",
+      "The 1975 formula was fitted on 531 Navy enlisted personnel reading Navy training texts. Your readers are probably different. In 2000, the usability expert Janice Redish argued that formulas ignore the reader, the content and the layout. In her view, testing with real readers tells you much more.",
       {key:"A readability score is a rough warning sign for long sentences and long words. It is not a measure of clarity."},
       "The Writing Lab’s Check tool shows a grade estimate with this warning. Use it to find your longest sentences, then judge each one yourself."
     ]},
@@ -630,7 +630,7 @@ ICA.addUnit({
         "**Many very short bars in a row:** the text may be choppy. Add link words.",
         "**Your key tip:** find its bar. Is it short, and is it near the start or the end of a paragraph?"
       ]},
-      {ex:"To buy a ticket at Central Station, use the green machines on the left of the main hall. They take cards and cash, and you can switch the screen to six languages. Choose your stop, then the number of people. Keep your ticket. You need it to open the gate at the end of your trip, not only at the start. Platforms 1 to 4 are upstairs; platforms 5 to 9 are down the ramp past the café.", label:"Part of a model answer"},
+      {ex:"To buy a ticket at Central Station, use the green machines on the left of the main hall. They take cards and cash, and you can switch the screen to six languages. Choose your stop, then the number of people. Keep your ticket. You need it to open the gate at the end of your trip, too. Platforms 1 to 4 are upstairs; platforms 5 to 9 are down the ramp past the café.", label:"Part of a model answer"},
       "This model’s sentences have 18, 14, 8, 3, 18 and 17 words. The shortest sentence, *Keep your ticket*, is a tip that visitors can easily miss."
     ]},
     {h:"Common mistakes", body:[
@@ -811,12 +811,12 @@ ICA.addUnit({
       {list:[
         "**First line:** What does a member learn from the first line of each version?",
         "**Characters:** Who is the subject of most sentences in each? Members, the form, *you*, *we*?",
-        "**Passives and hidden verbs:** How many are left in each? Did you keep any on purpose?",
+        "**Passives and hidden verbs:** How many are left in each? Did you decide to keep any?",
         "**Length:** How many words does each version have? What is the longest sentence in each?",
         "**Aloud:** Which version is easier to read aloud?",
         "**Biggest change:** What is the single biggest difference, and why did you make it?"
       ]},
-      "If your first version was already clear, that’s fine. You can now explain *why* it works, which helps you do it again. A model is at the start of the next part."
+      "Even if your first version was already clear, you can now explain *why* it works, which helps you do it again. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"# Renew your pool membership before March 31\n\nDear Member,\n\nPlease renew your yearly membership of the Riverside Community Pool before March 31. To keep using the pool without a break, send us the renewal form and pay the $120 yearly fee before that date. You can renew online, by mail or at the front desk.\n\nIf you don’t renew in time, you will need to fill out a new application. You will then pay a $25 joining fee as well as the yearly fee.\n\nQuestions? Please contact the membership office.\n\nThe Membership Office\nRiverside Community Pool", label:"A model rewrite"},
@@ -1173,7 +1173,7 @@ ICA.addUnit({
      {t:"“1890 was the year of its building.”", why:"The action is hidden in the noun *building*."},
      {t:"“There was a building of it in 1890.”", why:"*There was* hides the action and the people who built the bridge."}
    ]},
-   {id:"w1u2-q14", lesson:"w1u2-l2", level:3, q:"A company writes: “Errors were made in your bill.” What would make it more honest?", options:[
+   {id:"w1u2-q14", lesson:"w1u2-l2", level:3, q:"A company writes: “Errors were made in your bill.” What would make it clearer who is responsible?", options:[
      {t:"“Errors may have occurred in your bill.”", why:"This version is even vaguer, and it still doesn’t say who made the errors."},
      {t:"“Your bill contained some errors, which our team has now noticed and is looking into.”", why:"The company says that its team noticed the errors, but not who made them."},
      {t:"“It is regretted that your bill had errors.”", why:"*It is regretted* doesn’t say who is sorry."},

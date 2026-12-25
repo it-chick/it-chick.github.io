@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 7,
  "title": "Everyday Money Rhythm",
  "icon": "🪙",
- "blurb": "A calm way to see your money, plan for good and weak months, save for joyful things, and talk about it kindly.",
+ "blurb": "A simple way to see your money, plan for good and weak months, save for joyful things, and talk about it with others.",
  "goals": [
   "Keep a simple money log, and find the costs that a week hides",
   "Make a budget that works with irregular income",
@@ -371,7 +371,7 @@ ICA.addUnit({
        "lead": "It’s evening. You empty your pockets on the table: some coins, a bus ticket, a folded receipt. This morning you had more. Where did it go?"
       },
       "You bought something for dinner. You paid the bus. Was there something else? It’s surprisingly hard to remember, even after one day. That isn’t a problem with you. Small payments are easy to forget, so we write them down.",
-      "This unit builds one calm habit at a time, and today’s is the smallest: **look, and write it down.** You don’t have to change anything yet.",
+      "This unit builds one habit at a time, and today’s is the smallest: **look, and write it down.** You don’t have to change anything yet.",
       "It works with a monthly salary, daily cash, tips, a pension, or help from family. There’s a whole book about how families manage money on very little: *Portfolios of the Poor: How the World’s Poor Live on $2 a Day*. A portfolio is a mix of different tools. Living on little takes more money skill, not less.",
       {
        "tip": "The amounts here are in “units”, so they fit any currency."
@@ -512,7 +512,7 @@ ICA.addUnit({
        "label": "Example: the Sunday check",
        "mono": true
       },
-      "Then count the real money. Suppose there are 43 units. Three are missing. Write “unknown: 3” and go to bed. A small unknown line is normal. If it’s big every week, look for one kind of payment that you always forget.",
+      "Then count the real money. Suppose there are 43 units. Three are missing. Write “unknown: 3” and go to bed. Nearly everyone has a small unknown line. If it’s big every week, look for one kind of payment that you always forget.",
       {
        "key": "Start + in − out − moved = what should be there. Then count what is really there."
       }
@@ -858,11 +858,11 @@ ICA.addUnit({
      "after": 3,
      "type": "explain",
      "q": "A friend kept a money log for one week. The total for food surprised them, and now they want to stop looking at it. What would you say?",
-     "model": "You did the hard part: you looked. One week is only one picture, and maybe it was a week with guests or a big market day. The number doesn’t say that you did something wrong. Keep going for one more week without changing anything, and then compare. If you still want to change something, you can pick one small thing.",
+     "model": "You did the hard part: you looked. One week is only one picture, and maybe it was a week with guests or a big market day. The number doesn’t say that you did something wrong. Keep going for one more week without changing anything, and then compare. If you still want to change something, you can pick one thing.",
      "points": [
-      "Is kind, and doesn’t judge the spending",
+      "Doesn’t judge the spending",
       "Says that one week may not be typical",
-      "Suggests a small next step"
+      "Suggests a next step"
      ],
      "size": "3–5 sentences"
     }
@@ -936,10 +936,10 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "A plan, not a punishment",
+     "h": "A plan that you can live with",
      "body": [
       {
-       "lead": "A budget is a small promise that you make to your future self: “I’ve kept something for you.”"
+       "lead": "A budget is a promise that you make to your future self: “I’ve kept something for you.”"
       },
       "You already know how to look at last week’s money. A budget looks forward. It says what the next money is for, before it arrives.",
       "Many budget guides begin with a salary on the same day each month. But life can look different: shifts, seasons, tips, harvests, a small shop, three small jobs, a pension that comes late. So we’ll start with the difficult case. If a plan works for irregular money, it works for regular money too."
@@ -997,7 +997,7 @@ ICA.addUnit({
        "alt": "Four boxes, one under the other. Money goes first to keeping life going, then to promises, then to costs with a date, and then to the rest.",
        "cap": "Fill the first cup, and then the next. In a weak month, the money may not reach the last one."
       },
-      "To decide about a payment, ask one question: **what happens if this is late?** No medicine, no electricity or no home: that belongs in the first cup. A late streaming fee means a quiet evening.",
+      "To decide about a payment, ask one question: **what happens if this is late?** No medicine, no electricity or no home: that belongs in the first cup. A late streaming fee means an evening without a movie.",
       "The second cup looks different in every family. For one person it’s a debt. For another it’s school money for a younger sister, or 40 units for a parent every month. These aren’t extras. Write them into the plan, with their own line.",
       "The fourth cup matters too. A plan with no room for a birthday cake usually breaks by the first birthday. Even 3 units with the name “fun” are useful."
      ]
@@ -1080,7 +1080,7 @@ ICA.addUnit({
     {
      "h": "And the 50/30/20 rule?",
      "body": [
-      "You may see this rule online: 50% of income after tax for needs, 30% for wants, 20% for savings and debt. It became popular through *All Your Worth*, a US book from 2005 by Elizabeth Warren and Amelia Warren Tyagi. It’s easy to remember, and it can start a good conversation. It’s one idea, not a law.",
+      "You may see this rule online: 50% of income after tax for needs, 30% for wants, 20% for savings and debt. It became popular through *All Your Worth*, a US book from 2005 by Elizabeth Warren and Amelia Warren Tyagi. It’s easy to remember, and it can start a good conversation. It’s only one idea.",
       {
        "table": [
         [
@@ -1156,7 +1156,7 @@ ICA.addUnit({
        ]
       },
       "The lowest month is 300, so it covers the must-pays, with 10 left. The share is 290 ÷ 300 × 100, or about **97%**. In that month there’s almost no room, and it’s good to know that before it happens.",
-      "If the pot had started at 0, month 1 would be 50 short. The person could still pay the must-pays, but not reach the level. That’s okay: use the level only after the pot has something in it.",
+      "If the pot had started at 0, month 1 would be 50 short. The person could still pay the must-pays, but not reach the level. So use the level only after the pot has something in it.",
       {
        "h": "Paid by the day?"
       },
@@ -1408,7 +1408,7 @@ ICA.addUnit({
      "points": [
       "Admits that a budget can’t create money",
       "Names something useful that it can still do",
-      "Suggests one small step, without blaming the cousin"
+      "Suggests one step, without blaming the cousin"
      ],
      "size": "3–5 sentences"
     }
@@ -1472,7 +1472,7 @@ ICA.addUnit({
    "title": "Needs, wants and what you truly value",
    "minutes": 50,
    "goals": [
-    "Use “need” and “want” as questions, not as judgments",
+    "Use “need” and “want” as questions",
     "Work out what a thing costs for each month of use",
     "Name what you give up when you buy something",
     "Choose one place where you want to spend more, and one where you want to spend less"
@@ -1495,7 +1495,7 @@ ICA.addUnit({
        "lead": "Ask three people whether a phone is a need or a want. You may get three answers, and all three can be right."
       },
       "A delivery rider gets every order through the phone. Without it, there’s no work. A grandparent uses one to see a grandchild’s face on Sundays. A teenager has two, and the second one is for games.",
-      "The object is the same. What it **does** in each life is different. That’s why lists of “needs” and “wants” often start arguments. We’ll use the words as questions, not as judgments.",
+      "The object is the same. What it **does** in each life is different. That’s why lists of “needs” and “wants” often start arguments. We’ll use the words as questions.",
       {
        "table": [
         [
@@ -1533,12 +1533,12 @@ ICA.addUnit({
      "h": "Family, faith and celebration",
      "body": [
       "Many guides on the internet forget a large part of real life: money for other people. A wedding gift. A contribution to a funeral. Money for a parent’s medicine. An offering. New clothes for a holiday. Food for guests, because guests are fed.",
-      "These costs may be joyful, heavy, or both on the same day. They aren’t a weakness in your plan. They’re part of how families and communities look after each other. So plan for them like any other cost:",
+      "These costs may be joyful, heavy, or both on the same day. They’re part of how families and communities look after each other. So plan for them like any other cost:",
       {
        "list": [
         "Give them a line: “family and community”.",
         "Look at last year. How many weddings, holidays and collections were there?",
-        "Choose an amount that you can keep giving. A small amount every time can be kinder than a large one that leaves you in debt.",
+        "Choose an amount that you can keep giving. A small amount every time can be better than a large one that leaves you in debt.",
         "Not possible this month? Time counts too: cooking, driving, sewing, or watching the children."
        ]
       }
@@ -1867,7 +1867,7 @@ ICA.addUnit({
      "id": "h1u7-l3-x6",
      "after": 4,
      "type": "order",
-     "q": "You see a lamp that you’d love to have. Put the calm way of deciding in order.",
+     "q": "You see a lamp that you’d love to have. Put the steps for deciding without a rush in order.",
      "items": [
       {
        "t": "Write the lamp, its price and today’s date on your list",
@@ -1906,7 +1906,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "You need a pencil and a few minutes of quiet. You can leave out the amounts.",
+    "intro": "You need a pencil and a few minutes. You can leave out the amounts.",
     "tasks": [
      {
       "t": "Five lines from your week",
@@ -2208,7 +2208,7 @@ ICA.addUnit({
         ],
         [
          "Keeping everything where it’s easy to take",
-         "Put a small step between you and the money: another envelope, another account"
+         "Put an extra step between you and the money: another envelope, another account"
         ]
        ]
       },
@@ -2497,7 +2497,7 @@ ICA.addUnit({
      "About 1,500 units smaller"
     ],
     "answer": 2,
-    "reveal": "**About 1,500 units:** roughly 4,322 against 2,807. The fee looks tiny, but it takes a part every year, and that part can’t grow any more. The 5% is only there for the arithmetic. Real growth isn’t steady, nobody can promise it, and some years are below zero."
+    "reveal": "**About 1,500 units:** roughly 4,322 against 2,807. The fee looks tiny, but it takes a part every year, and that part can’t grow any more. The 5% is only there for the arithmetic. Real growth goes up and down, nobody can promise it, and some years are below zero."
    },
    "learn": [
     {
@@ -3139,7 +3139,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Phone money: stay calm and careful",
+     "h": "Phone money: take your time",
      "body": [
       "A few habits keep phone payments safe:",
       {
@@ -3235,7 +3235,7 @@ ICA.addUnit({
     {
      "h": "Words for money talk",
      "body": [
-      "Money is easier to talk about with a number, a date and a warm first sentence. Choose a quiet moment, and not the minute when a bill arrives.",
+      "Money is easier to talk about with a number, a date and a warm first sentence. Choose a moment when nobody is in a hurry. The minute when a bill arrives is a bad one.",
       {
        "table": [
         [
@@ -3267,7 +3267,7 @@ ICA.addUnit({
       "Lending to a friend? Agree on the amount and the date, and write one message that you both can see. If the friendship matters more than the money, only lend what you could live without.",
       "Your partner and you may keep one shared pot, two separate ones, or three: yours, mine and ours. All of these can work. What matters is that both people can see the plan, and both have a voice.",
       {
-       "warn": "Sometimes it isn’t a discussion about money, but control. Someone takes your pay, blocks your account, makes debts in your name, or makes you ask for every coin. This is called economic or financial abuse, and you can get help with it. It’s never your fault. Talk to someone you trust, or find a free, confidential helpline in your country at [findahelpline.com](https://findahelpline.com/topics/abuse-domestic-violence). Use a device that the other person can’t check. In danger, call your emergency number."
+       "warn": "Sometimes a talk about money is really about control. Someone takes your pay, blocks your account, makes debts in your name, or makes you ask for every coin. This is called economic or financial abuse, and you can get help with it. It’s never your fault. Talk to someone you trust, or find a free, confidential helpline in your country at [findahelpline.com](https://findahelpline.com/topics/abuse-domestic-violence). Use a device that the other person can’t check. In danger, call your emergency number."
       },
       "The unit “Difficult conversations” in the Speaking track has more practice, for example with saying no."
      ]
@@ -3518,7 +3518,7 @@ ICA.addUnit({
      "id": "h1u7-l6-x7",
      "after": 7,
      "type": "explain",
-     "q": "A friend asks you to lend them 80 units. You could manage 20, and the friendship is important to you. Write a kind message.",
+     "q": "A friend asks you to lend them 80 units. You could manage 20, and the friendship is important to you. Write a friendly message.",
      "model": "Thanks for telling me. I know that it isn’t easy to ask. I can’t lend you 80, because my own rent is due next week. I can give you 20, and you don’t have to pay it back. If you like, we can sit down on Saturday and look at who else could help.",
      "points": [
       "Opens in a warm way",
@@ -3838,7 +3838,7 @@ ICA.addUnit({
       {
        "h": "And if nothing can be cut?"
       },
-      "Suppose 300 come in and the must-pays alone are 320. Then the “Left” cell says −20, and that’s an honest answer. Don’t change a number just so that the table looks nice. Take the −20 to the people who can change something: a landlord, a school, a benefit office, a community center."
+      "Suppose 300 come in and the must-pays alone are 320. Then the “Left” cell says −20, and that’s a true answer. Don’t change a number just so that the table looks nice. Take the −20 to the people who can change something: a landlord, a school, a benefit office, a community center."
      ]
     },
     {

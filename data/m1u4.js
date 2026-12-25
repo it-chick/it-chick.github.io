@@ -356,7 +356,7 @@ ICA.addUnit({
       },
       "Many people hear the half step as a squeeze, as if the first note leaned toward the second. Did you notice it? If not, play the pairs a few more times today and again tomorrow. Ears learn by meeting a sound often.",
       {
-       "tip": "In a quiet place, or if hearing is hard for you? Open **In words** under each button. Distances can be seen on the keys and counted, too."
+       "tip": "Can’t you play sound now, or is hearing hard for you? Open **In words** under each button. Distances can be seen on the keys and counted, too."
       }
      ]
     },
@@ -505,7 +505,7 @@ ICA.addUnit({
      "id": "m1u4-l1-x3",
      "after": 3,
      "type": "keys",
-     "q": "Find the note that’s asked for. Count the keys, not the colors.",
+     "q": "Find the note that’s asked for. Count every key, white or black.",
      "piano": {
       "from": "C4",
       "to": "C5",
@@ -2062,7 +2062,7 @@ ICA.addUnit({
     {
      "h": "So what makes music sound sad or happy?",
      "body": [
-      "Try a small experiment. These two have the same notes, in the same order.",
+      "Try an experiment. These two have the same notes, in the same order.",
       {
        "hear": [
         {
@@ -2549,7 +2549,7 @@ ICA.addUnit({
      "model": "I’d play “Korobeiniki” at full speed, because it’s in A minor and people dance to it. Then I’d say that minor is a pattern of steps. Speed, rhythm, loudness and our own musical habits also decide how it feels.",
      "points": [
       "A lively tune in minor",
-      "Minor is a pattern of steps, not a feeling",
+      "Minor is a pattern of steps",
       "Something else that changes the mood, such as speed or habit"
      ]
     }
@@ -2713,7 +2713,7 @@ ICA.addUnit({
        "bpm": 120
       },
       "Flats have a fixed order, too: B♭, then E♭, then A♭. Again, each new key keeps the old flats and adds one. You won’t see sharps and flats mixed in these signatures.",
-      "Now try one with your fingers. It starts on a black key, and that’s perfectly normal:",
+      "Now try one with your fingers. It starts on a black key, as many scales do:",
       {
        "piano": {
         "from": "A3",
@@ -2877,7 +2877,7 @@ ICA.addUnit({
        "bpm": 100
       },
       "The minor home is three half steps below the major one. From G, go down three: F♯, F, **E**. Then look at the **last note** of the tune, and listen. Most tunes in this system end at home, though not all of them.",
-      "So when you open a new piece, take three short looks before you play: the **signature** (which notes change?), the **last note** (where’s home?), and the **first bar** (where do my fingers begin?). Ten calm seconds there save a lot of wrong notes later."
+      "So when you open a new piece, take three short looks before you play: the **signature** (which notes change?), the **last note** (where’s home?), and the **first bar** (where do my fingers begin?). Ten seconds there save a lot of wrong notes later."
      ]
     },
     {
@@ -3947,7 +3947,7 @@ ICA.addUnit({
      "Is it a major or a minor interval?"
     ],
     "answer": 0,
-    "reveal": "**Up, down or the same.** It sounds like a small question, but it’s where people who copy music by ear begin. Then comes the next one: a small move or a big one? Names can wait."
+    "reveal": "**Up, down or the same.** It sounds like a simple question, but it’s where people who copy music by ear begin. Then comes the next one: a small move or a big one? Names can wait."
    },
    "learn": [
     {
@@ -4124,7 +4124,7 @@ ICA.addUnit({
         }
        ]
       },
-      "Many tunes that are made for singing use a lot of steps and a few jumps. Steps are gentle on the voice, and a jump gets our attention."
+      "Many tunes that are made for singing use a lot of steps and a few jumps. Steps are easy on the voice, and a jump gets our attention."
      ]
     },
     {
@@ -5443,7 +5443,7 @@ ICA.addUnit({
         ],
         [
          "“The new version is wrong, because it sounds higher”",
-         "Higher is fine. The distances have to match, not the height"
+         "You can start higher. Only the distances have to match"
         ]
        ]
       },
@@ -6937,7 +6937,7 @@ ICA.addUnit({
    "id": "m1u4-q41",
    "lesson": "m1u4-l7",
    "level": 3,
-   "q": "You move a tune from C major by pressing the next **white** key for every note. Now it sounds different, not only higher. Why?",
+   "q": "You move a tune from C major by pressing the next **white** key for every note. Now it sounds higher, but it also sounds different. Why?",
    "options": [
     {
      "t": "The piano is out of tune",

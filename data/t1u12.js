@@ -22,7 +22,7 @@ ICA.addUnit({
    goals:[
      "Explain what a program, source code and machine code are",
      "Explain how a compiler and an interpreter translate code, and what that means when you share a program",
-     "Run, change and break a short Python program in the Python Lab, and read the error message calmly",
+     "Run, change and break a short Python program in the Python Lab, and read the error message",
      "Tell programming, scripting, markup and query languages apart, with examples"
    ],
    learn:[
@@ -82,13 +82,13 @@ ICA.addUnit({
       {ex:"Amara writes a small budget program in C on her Windows laptop and compiles it into budget.exe. It runs on Tomás’s Windows laptop, though he never sees the source code. On his Mac it won’t open: the machine code inside was built for Windows, so Amara would have to compile it again for macOS.\n\nIf she had written it in Python, she could send budget.py. It would run on both computers, as long as each had Python installed.", label:"Example: one program, two computers"}
     ]},
     {h:"Errors are normal", body:[
-      "Every programmer sees error messages every day. An error message is not a punishment. It is the interpreter telling you what it couldn’t understand, and usually on which line. Reading it calmly is the first skill of coding.",
+      "Every programmer sees error messages every day. An error message is the interpreter telling you what it couldn’t understand, and usually on which line. Reading it carefully is the first skill of coding.",
       "Python checks the grammar of the **whole file** before it runs anything. If a quote or bracket is missing, you get a [[sw-syntax-error|syntax error]], and **no line runs at all**, not even the first one. Other mistakes, such as a misspelled name, are found only when Python reaches that line. Everything above it has already run.",
       "When something goes wrong, the Lab shows the error type (such as `SyntaxError` or `NameError`), the line number, **Python says:** with Python’s own message, and a short explanation in plain words.",
       {h:"Your turn 3"},
       "Tap **Try in Python Lab** above this code and press **▶ Run**. You should see `Bus tickets`, then `Total: 7.5`.",
       {code:['print("Bus tickets")','tickets = 3','price = 2.50','total = tickets * price','print("Total:", total)'].join("\n"), lang:"py", label:"Start with this", pylab:"pl-hello"},
-      "Now break line 5 on purpose, one change at a time. After each change, predict what you will see, press **▶ Run**, compare with the table, then undo the change.",
+      "Now break line 5 yourself, one change at a time. After each change, predict what you will see, press **▶ Run**, compare with the table, then undo the change.",
       {table:[
         ["Change line 5 to…","What you should see"],
         ["`print(\"Total:, total)` (one quote missing)","**Nothing** is printed, not even `Bus tickets`. `SyntaxError` on line 5. Python says: `unterminated string literal (detected at line 5)`"],
@@ -203,7 +203,7 @@ ICA.addUnit({
       "Now add a fifth line, `print(type(\"2.5\"))`, and predict it first. Expected: `<class 'str'>`. The quotes make it text, even though it looks like a number."
     ]},
     {h:"Choosing the right type", body:[
-      "Choose the type by what you will **do** with the value, not by how it looks:",
+      "Choose the type by what you will **do** with the value:",
       {list:[
         "**Count it:** integer. Tickets, people, pages.",
         "**Measure it:** float. A weight of 4.75 kg, a temperature of 21.5 °C.",
@@ -1026,7 +1026,7 @@ ICA.addUnit({
       "Virtualization, from the previous lesson, is what makes this possible. A VM or a container is just software, so a provider can create one for you in seconds on any free server, and delete it when you’re done.",
       {h:"Your turn 1"},
       "A video studio rents virtual machines at **3** (in any currency) per VM per day. In a 30-day month, it needs **20** VMs for the 14 busy days and only **2** VMs for the other 16 days. What does a month cost? What would it cost to rent 20 VMs all month?",
-      {ex:"Busy days: 20 × 14 × 3 = 840.\nQuiet days: 2 × 16 × 3 = 96.\nTotal: 840 + 96 = 936.\nTwenty VMs all month: 20 × 30 × 3 = 1,800.", label:"Expected answer", mono:true},
+      {ex:"Busy days: 20 × 14 × 3 = 840.\nSlow days: 2 × 16 × 3 = 96.\nTotal: 840 + 96 = 936.\nTwenty VMs all month: 20 × 30 × 3 = 1,800.", label:"Expected answer", mono:true},
       "Elasticity and measured service save the studio 864 a month. A workload that is busy all the time gets no such saving, which is why the cloud isn’t always cheaper."
     ]},
     {h:"IaaS, PaaS and SaaS", body:[
@@ -1078,7 +1078,7 @@ ICA.addUnit({
       {list:[
         "**“The cloud means my data is backed up.”** The provider guards against its hardware failing. Deletions, mistakes and ransomware in synced files are still yours to protect against: keep your own backup.",
         "**“With SaaS, the provider is responsible for everything.”** Your data, your accounts and your settings are always yours.",
-        "**“The cloud is always cheaper.”** Paying by use is cheap for workloads that rise and fall; a steady, predictable workload can cost more than owning the hardware.",
+        "**“The cloud is always cheaper.”** Paying by use is cheap for workloads that rise and fall; a constant, predictable workload can cost more than owning the hardware.",
         "**“Cloud means one company.”** Many providers sell cloud services, and one SaaS app may run on another company’s IaaS."
       ]}
     ]}
@@ -1186,7 +1186,7 @@ ICA.addUnit({
         ["Summary","Every key point is really in the source. Search the source for each claim, and ask what was left out."],
         ["Draft email or letter","Names, dates, amounts and promises are right, and the tone fits the reader."],
         ["Numbers or a formula","You can redo the calculation, or the formula gives the right answer on a few rows you already know."],
-        ["Translation","The meaning, not just the words, survives. For anything important, ask a fluent speaker."],
+        ["Translation","The meaning survives, as well as the words. For anything important, ask a fluent speaker."],
         ["Facts or references","Each one leads to a real source that says what the AI claims (Unit 6, Lesson 10)."],
         ["Image","It doesn’t mislead, and it’s labeled as AI-made where that matters (Unit 6, Lesson 6)."]
       ]},
@@ -1204,7 +1204,7 @@ ICA.addUnit({
       {key:"You’re responsible for what you send, whoever or whatever drafted it."}
     ]},
     {h:"What you share when you paste something in", body:[
-      "When you paste into a cloud AI tool, your text and any attached file go to the provider’s servers. It’s SaaS (Lesson 9), so ask who can see it, how long it’s kept and what it’s used for. The honest answer: **it depends on the product and on the kind of account**. For example, as checked in November 2026:",
+      "When you paste into a cloud AI tool, your text and any attached file go to the provider’s servers. It’s SaaS (Lesson 9), so ask who can see it, how long it’s kept and what it’s used for. The answer: **it depends on the product and on the kind of account**. For example, as checked in November 2026:",
       {list:[
         "Google’s privacy hub for its consumer Gemini apps says that human reviewers read some conversations. It asks people not to enter confidential information that they wouldn’t want a reviewer to see.",
         "Microsoft says that prompts, responses and files used with Copilot inside Word, Excel and its other Microsoft 365 apps aren’t used to train the large AI models that Copilot is built on. The separate Copilot chat app has its own privacy settings. Microsoft replaced that app with an updated version in August 2026, and says chats not moved to the new app by December 31, 2026 will be deleted. So read the current privacy page for the version you have.",
@@ -1395,7 +1395,7 @@ ICA.addUnit({
       {table:[
         ["What you notice","Most likely layer","What to try"],
         ["Only you, only in the app; the website works","The front end on your device","Update or restart the app, or clear its cache (Unit 7, Lesson 6)"],
-        ["Nothing works on your Wi-Fi, but it’s fine on mobile data","Your network","Restart the router; suspect DNS (Unit 4, Lesson 4)"],
+        ["Nothing works on your Wi-Fi, but everything works on mobile data","Your network","Restart the router; suspect DNS (Unit 4, Lesson 4)"],
         ["An error such as 500 or 503 for everyone","The back end or its servers","Check the service’s status page, then wait"],
         ["The same wrong detail in the app and on the website","The data in the database","Contact the service; it’s their record to correct"],
         ["Odd suggestions, or a summary that’s wrong","The AI feature","Ignore it or report it, and check the source"]
@@ -1419,7 +1419,7 @@ ICA.addUnit({
       {list:[
         "**To build things:** Making with Code starts with how websites work (Unit 1), then HTML and CSS, JavaScript (Unit 4) and Python (Unit 8), with labs that run in your browser. In Unit 12, you build an app of your own.","**To see how IT works in an organization:** How Modern IT Works follows the systems behind an office, from networks and servers to security and support. You don’t need to write code.",
         "**To work with data:** Data Literacy covers tidy data (Unit 2), statistics, R, and databases and SQL (Unit 10).",
-        "**To study or research:** Research Skills covers finding and judging sources, citing, and using AI honestly in research (Unit 9).",
+        "**To study or research:** Research Skills covers finding and judging sources, citing, and using AI responsibly in research (Unit 9).",
         "**To keep these skills current:** the details in this track (menus, product names, AI features) will change. The ideas won’t: layers, data types, keys, shared responsibility, checking output. When something new appears, ask which layer it belongs to, what data it uses, and who is responsible for it."
       ]},
       {key:"Every app is a front end, a back end, data and a network, running on someone’s computers. Knowing the layers tells you how it works, how it fails and who is responsible."}

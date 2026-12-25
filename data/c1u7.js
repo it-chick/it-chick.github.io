@@ -693,12 +693,12 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Try one of your lessons, or one small explanation. Five minutes of teaching is enough.",
+    "intro": "Try one of your lessons, or one explanation. Five minutes of teaching is enough.",
     "tasks": [
      {
       "t": "Run one tryout with one person",
       "how": [
-       "Choose a small thing that you can teach: a knot, a greeting, how to read a bus timetable.",
+       "Choose something that you can teach: a knot, a greeting, how to read a bus timetable.",
        "Ask one question before. Teach it, or let them read it. Ask one question after, with a new case.",
        "Ask before you take notes. Write no name.",
        "Is nobody free? Do the lesson yourself on a phone, tomorrow, and do only what the page tells you. It’s weaker than a real person, and you’ll still find something."
@@ -825,7 +825,7 @@ ICA.addUnit({
       },
       "What’s the [[teach-completion-rate|completion rate]]? If you start from everybody who opened the page, it’s 24 of 80, or **30%**. If you start from those who began, it’s 24 of 50, or **48%**. Both are correct. So never read or write a completion rate without its starting number.",
       "Now look for the step to work on. The first drop is the biggest in people: 30 left. But some of them may have wanted something else, such as a shop. The last drop, after the first exercise, lost 16 of 40 people, or 40%. Those people had already decided to learn. **That’s where the engineer should look first.**",
-      "With small numbers, go slowly. If 5 people began and 2 finished, that isn’t “a 60% problem”. It’s three people, and you could ask them."
+      "With small numbers, go slowly. If 5 people began and 2 finished, don’t call it “a 60% problem”. Three people left, and you could ask them."
      ]
     },
     {
@@ -866,7 +866,7 @@ ICA.addUnit({
        "list": [
         "**Keep** the greeting and the role-play. People did them, and people liked them.",
         "**Change** the end: hearing a time, repeating it and writing it down. The traces, the words and the later calls all point there. Give it the first half of the next evening.",
-        "**Ask** the five people who weren’t there two weeks later, kindly and without pressure. You know that they were absent. You don’t know why."
+        "**Ask** the five people who weren’t there two weeks later, without pressure. You know that they were absent. You don’t know why."
        ]
       },
       "What about “More grammar, please”? It’s one voice. Thank the person, and perhaps bring them a page to take home. The evening’s goal was a phone call."
@@ -1188,7 +1188,7 @@ ICA.addUnit({
      "About 60 in 100"
     ],
     "answer": 1,
-    "reveal": "**About 16 in 100.** There’s a second, kinder number. Around four in ten of those abandoned projects *survived*, because somebody new took over. When the researchers asked these new people what had made it hard, two answers stood out: too little time, and no key to the door. It was hard to get the right to change anything."
+    "reveal": "**About 16 in 100.** There’s a second, more hopeful number. Around four in ten of those abandoned projects *survived*, because somebody new took over. When the researchers asked these new people what had made it hard, two answers stood out: too little time, and no key to the door. It was hard to get the right to change anything."
    },
    "learn": [
     {
@@ -1196,7 +1196,7 @@ ICA.addUnit({
      "body": [
       "Software isn’t teaching. But a free course made by one person has the same weak point: that person. People move, get sick, have babies, change jobs or simply become tired of bicycles.",
       "Programmers have a dark joke for this, the [[teach-truck-factor|truck factor]]. How many people would have to be hit by a truck before the project stops? (A kinder version asks how many would have to win the lottery.) In a study of 133 popular projects, about two in three had a truck factor of one or two.",
-      "Yours is probably one. That’s normal. This lesson won’t give you a staff. It will help you to build something that one tired person can keep, and that a second person could take over."
+      "Yours is probably one. This lesson won’t give you a staff. It will help you to build something that one tired person can keep, and that a second person could take over."
      ]
     },
     {
@@ -1640,7 +1640,7 @@ ICA.addUnit({
     "Name five ways to pay for a course, and who each one helps or loses",
     "Work out the lowest price that covers your costs",
     "Explain why a price doesn’t prove that a course is good, or that learners are serious",
-    "Write one clear, honest sentence about money"
+    "Write one clear sentence about money"
    ],
    "hook": {
     "q": "At a theme park, visitors could buy a photo of themselves on a ride. Researchers tried different offers on different days. Which one brought in the most money, after the cost of the photos?",
@@ -1665,7 +1665,7 @@ ICA.addUnit({
        ]
       },
       "All four came in the same week, and all four are right about their own lives. No single price fits everybody who wrote.",
-      "The photo study can’t settle it either. A photo isn’t a course, and people on vacation don’t spend like people at the end of the month. But it shows something useful: **the way you ask changes who pays, and how much.** So choose the way on purpose."
+      "The photo study can’t settle it either. A photo isn’t a course, and people on vacation don’t spend like people at the end of the month. But it shows something useful: **the way you ask changes who pays, and how much.** So decide how you’ll ask."
      ]
     },
     {
@@ -1791,7 +1791,7 @@ ICA.addUnit({
         ],
         [
          "“If I ask for money, I’m greedy.”",
-         "Costs are real. A clear price is kinder than a tired teacher who gives up."
+         "Costs are real. A clear price is better than a tired teacher who gives up."
         ],
         [
          "“Donations will cover it.”",
@@ -2254,7 +2254,7 @@ ICA.addUnit({
         ],
         [
          "“A good teacher is always there.”",
-         "Regular hours are kinder than fast answers that suddenly stop"
+         "Regular hours are better than fast answers that suddenly stop"
         ],
         [
          "“We’re all friends, so we don’t need rules.”",
@@ -2268,7 +2268,7 @@ ICA.addUnit({
       "A sports club with somebody at the door who knows your name. A new job where nobody showed you the kitchen. You already know what it’s like to be new. Use it.",
       "Groups also end. When the course is over, say thank you, tell people when the group will close, and close it. If some want to go on, let them start their own, with “Study partners, groups and asking for help” in *How Learning Works* as a guide.",
       {
-       "key": "Show a few kind rules at the door. Answer the first message, and answer the person as well as the problem. Let quiet people be quiet. Keep your own hours, and never carry it alone."
+       "key": "Show a few friendly rules at the door. Answer the first message, and answer the person as well as the problem. Let quiet people be quiet. Keep your own hours, and never carry it alone."
       },
       "All of it is on one page in {{teach-learner-community}}.",
       {
@@ -2486,7 +2486,7 @@ ICA.addUnit({
      "model": "Welcome! It’s a good question, because the link has moved. Here it is, and I’ve put it at the top of the group as well. Which topic made you curious about the course?",
      "points": [
       "Answers the question",
-      "Shows kindly that the question is fine, without a lecture about it",
+      "Shows that the question is welcome, without a lecture about it",
       "Opens a next step, such as a question or a small task"
      ]
     }
@@ -2507,7 +2507,7 @@ ICA.addUnit({
       "t": "Be the light over the door",
       "how": [
        "Look in a group that you belong to for somebody new, or for a question without an answer.",
-       "Write one kind and useful reply. Ask one small question back.",
+       "Write one friendly and useful reply. Ask one question back.",
        "Don’t copy or quote anyone’s message in your notes. Write only what you did."
       ],
       "write": "What I answered, in my own words: … What happened next: …"

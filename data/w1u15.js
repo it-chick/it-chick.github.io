@@ -6,7 +6,7 @@ ICA.addUnit({
     "Score a piece of writing with a six-part rubric, using evidence for each level",
     "Choose three pieces for a small portfolio and plan how to revise each one",
     "Revise three pieces, biggest problems first, and explain each change in a short note",
-    "Share writing safely: protect privacy, choose a license, follow submission rules and disclose AI help honestly",
+    "Share writing safely: protect privacy, choose a license, follow submission rules and disclose AI help",
     "Ask for, give and use feedback in a writing group or workshop",
     "Compare your Unit 1 piece with a new version fairly, and plan a writing habit you can keep"
   ],
@@ -55,7 +55,7 @@ ICA.addUnit({
       ]},
       {h:"Sentences", body:[
         {table:[["Part 3: Sentences","What you can check"],["3 Strong","Most sentences name a character and an action. Passive voice appears only where it has a reason. Lengths vary, and few sentences go over 25 words. Read aloud, nothing makes you stumble."],["2 Developing","Clear, but with a few long or heavy sentences (hidden verbs, stacked nouns), or many sentences of the same length."],["1 Not yet","Several sentences must be read twice to be understood."]]},
-        "The Writing Lab’s **Check** tool helps with part 3: it marks long sentences, possible passives and nouns made from verbs. Treat each mark as a question, not a verdict: a passive or a long sentence can be the right choice.",
+        "The Writing Lab’s **Check** tool helps with part 3: it marks long sentences, possible passives and nouns made from verbs. Treat each mark as a question: a passive or a long sentence can be the right choice.",
         {tip:"Unit 2 has the details: {{characters-and-actions}} and {{sentence-length-rhythm}}."}
       ]},
       {h:"Words and tone", body:[
@@ -76,7 +76,7 @@ ICA.addUnit({
       ]},
       {h:"Form for the genre, and accuracy and finish", body:[
         {table:[["Part 5: Form for the genre","What you can check"],["3 Strong","The piece does everything its kind of text needs (see the list below)."],["2 Developing","It does most of what the genre needs, but one thing is missing."],["1 Not yet","The form works against the job, such as instructions in one long paragraph, or a story that only summarizes."]]},
-        {list:["**Messages and emails** need a subject that says what they are about, and the point and the ask early (Unit 7).","**Instructions and notices** need numbered steps, one action in each, and plain words (Unit 8).","**Summaries, reports and proposals** need to be fair to the source, with the main finding first and a clear ask (Unit 9).","**Persuasion** needs a claim, real reasons and an honest ask (Unit 10).","**Screens** need a clear title, short parts for scanning, useful link text and alt text (Unit 11).","**Personal essays** need scenes and reflection, and they must be fair to real people (Unit 12).","**Stories** need a character who wants something, a conflict and a change (Unit 13).","**Poems** need exact images, sound, and line breaks that do work (Unit 14)."]},
+        {list:["**Messages and emails** need a subject that says what they are about, and the point and the ask early (Unit 7).","**Instructions and notices** need numbered steps, one action in each, and plain words (Unit 8).","**Summaries, reports and proposals** need to be fair to the source, with the main finding first and a clear ask (Unit 9).","**Persuasion** needs a claim, real reasons and a clear ask (Unit 10).","**Screens** need a clear title, short parts for scanning, useful link text and alt text (Unit 11).","**Personal essays** need scenes and reflection, and they must be fair to real people (Unit 12).","**Stories** need a character who wants something, a conflict and a change (Unit 13).","**Poems** need exact images, sound, and line breaks that do work (Unit 14)."]},
         {table:[["Part 6: Accuracy and finish","What you can check"],["3 Strong","Names, dates, numbers and facts are right. No typos a reader would notice. No private details that shouldn’t be there. Outside help (sources, AI) is credited where your rules ask for it."],["2 Developing","One or two small slips, such as a typo or a date written two ways."],["1 Not yet","A key fact is wrong, there are several typos, or private details are shared without permission."]]}
       ]},
       {h:"Make vague feedback checkable", body:[
@@ -91,7 +91,7 @@ ICA.addUnit({
         "Check your rewrites: each one names something you could point to, count or quote."
       ]},
       {h:"Using the rubric on your own", body:[
-        {list:["**Evidence first, then the level.** [[rubric-evidence|Evidence]] is something in the text you can point to, count or quote, such as “the ask is in the last line.” Write it first. Then choose the level that matches it.","**One or two parts at a time.** Nobody can check six things at once. Read the piece again for each pair of parts.","**Read the profile, not the total.** Two pieces can both score 14 out of 18. One may have a 1 for accuracy; the other may have no 1 at all. They need different fixes. A **[[rubric-profile|profile]]** is the pattern of levels across the six parts.","**Take a break first.** Unit 6 called this reading with [[fresh-eyes|fresh eyes]]: after a break, you see what you wrote, not what you meant.","**Check your judgment against someone else’s.** Ask one person to score two parts with you. If your levels often differ, look at the evidence together. The Articulation track calls this [[self-assessment-calibration|calibration]]."]},
+        {list:["**Evidence first, then the level.** [[rubric-evidence|Evidence]] is something in the text you can point to, count or quote, such as “the ask is in the last line.” Write it first. Then choose the level that matches it.","**One or two parts at a time.** Nobody can check six things at once. Read the piece again for each pair of parts.","**Read the profile. The total tells you less.** Two pieces can both score 14 out of 18. One may have a 1 for accuracy; the other may have no 1 at all. They need different fixes. A **[[rubric-profile|profile]]** is the pattern of levels across the six parts.","**Take a break first.** Unit 6 called this reading with [[fresh-eyes|fresh eyes]]: after a break, you see what you wrote, not what you meant.","**Check your judgment against someone else’s.** Ask one person to score two parts with you. If your levels often differ, look at the evidence together. The Articulation track calls this [[self-assessment-calibration|calibration]]."]},
         {tip:"The lab’s readability estimate (Flesch–Kincaid) counts sentence length and syllables. It is evidence for part 3 only. It can’t see meaning, order, tone or accuracy, so it never scores a whole piece."},
         {key:"A piece is ready for your portfolio when no part is at 1 and most parts are at 3."}
       ]},
@@ -338,7 +338,7 @@ ICA.addUnit({
         "The biggest change came first. Once the new place is in the subject and the first line, the café history has no job, so it is easy to cut. The typo “libary” was fixed last, in the final text. If you fixed it first, that did no harm here, but on a longer piece you might polish sentences you later cut."
       ]},
       {h:"Revision notes", body:[
-        "A **[[revision-note|revision note]]** is two or three sentences under a revised piece that say what you changed and why. In a portfolio, it shows a reader how you think, not only what you made.",
+        "A **[[revision-note|revision note]]** is two or three sentences under a revised piece that say what you changed and why. In a portfolio, it shows a reader how you think.",
         {table:[["Weak note","Useful note"],["“I made it better.”","“I moved the ask to the first line, because my reader decides quickly.”"],["“I fixed the grammar.”","“I split three long sentences and named who does what in each.”"],["“I changed a lot.”","“I cut the history paragraph and added numbered steps.”"]]},
         "A useful note names the change, the rubric part, and the reason, which is usually the reader. Here is Arash’s:",
         {ex:"I moved my request from the last paragraph to the first sentence and added the price, because my manager has to decide quickly. I cut the story about my old office, which explained my feelings but not her decision.", label:"Arash’s revision note"}
@@ -364,10 +364,10 @@ ICA.addUnit({
         "Tap the unit your practical piece came from.",
 {lab:"write", task:"w1u15-l3-s2", compare:"w1u2-l1-s0-after", t:"Unit 2: the stiff letter", prompt:"Tap **Bring in a draft**, choose “Final task: rewrite the stiff letter again” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for plain words, and say who does what, by when."},
 {lab:"write", task:"w1u15-l3-s3", compare:"w1u3-l1-s0-after", t:"Unit 3: the flat review", prompt:"Tap **Bring in a draft**, choose “Final task: revise the flat review” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for exact words and the facts readers need."},
-{lab:"write", task:"w1u15-l3-s4", compare:"w1u4-l1-s0-after", t:"Unit 4: the paragraph that didn’t flow", prompt:"Tap **Bring in a draft**, choose “Final task: make a paragraph flow” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for one job in each paragraph, old information before new, and honest links."},
+{lab:"write", task:"w1u15-l3-s4", compare:"w1u4-l1-s0-after", t:"Unit 4: the paragraph that didn’t flow", prompt:"Tap **Bring in a draft**, choose “Final task: make a paragraph flow” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for one job in each paragraph, old information before new, and links that tell the truth."},
 {lab:"write", task:"w1u15-l3-s5", compare:"w1u5-l1-s0-after", t:"Unit 5: the page for new visitors", prompt:"Tap **Bring in a draft**, choose “Final task: a page for new visitors” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for the point first, clear headings and next steps."},
 {lab:"write", task:"w1u15-l3-s6", compare:"w1u6-l1-s0-after", t:"Unit 6: Riley’s request", prompt:"Tap **Bring in a draft**, choose “Final task: Riley’s request, again” and save it as **Before**. Revise, then save **Portfolio**.\n\nMake the big changes first, and cut what doesn’t help."},
-{lab:"write", task:"w1u15-l3-s7", compare:"w1u7-l1-s0-after", t:"Unit 7: the double-booking email", prompt:"Tap **Bring in a draft**, choose “Final task: a double booking” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for a clear subject, the ask early and a calm tone."},
+{lab:"write", task:"w1u15-l3-s7", compare:"w1u7-l1-s0-after", t:"Unit 7: the double-booking email", prompt:"Tap **Bring in a draft**, choose “Final task: a double booking” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for a clear subject, the ask early and a polite tone."},
 {lab:"write", task:"w1u15-l3-s8", compare:"w1u8-l1-s0-after", t:"Unit 8: the tool library guide", prompt:"Tap **Bring in a draft**, choose “Final task: a guide to the tool library” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for plain words and numbered steps, with one action in each."},
 {lab:"write", task:"w1u15-l3-s9", compare:"w1u9-l1-s0-after", t:"Unit 9: the article summary", prompt:"Tap **Bring in a draft**, choose “Final task: summarize an article” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for the main point first, no new opinions, and the source named."},
 {lab:"write", task:"w1u15-l3-s10", compare:"w1u10-l1-s0-after", t:"Unit 10: the standing-desk request", prompt:"Tap **Bring in a draft**, choose “Final task: a request for a standing desk” and save it as **Before**. Revise, then save **Portfolio**.\n\nAim for a clear claim, real reasons and a specific ask."},
@@ -454,7 +454,7 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 1", body:[
         {ex:"My father stood at the gate until my train pulled out. In his hand was my ticket stub; he had forgotten to give it back. Through the window I watched him fold it once and put it in his shirt pocket.", label:"A model revision"},
-        "The model cuts the sentence that named the feeling and adds one action instead: he keeps the stub. Readers can feel that he will miss her, and the voice stays plain and calm. If you simply cut the last sentence, that works too."
+        "The model cuts the sentence that named the feeling and adds one action instead: he keeps the stub. Readers can feel that he will miss her, and the voice stays plain. If you simply cut the last sentence, that works too."
       ]},
       {h:"Revise your creative piece", body:[
         {h:"Your turn 2"},
@@ -523,7 +523,7 @@ ICA.addUnit({
         {t:"It would be most efficacious", flag:true, why:"“Efficacious” is a rare word. “Best” or “easiest” would be clearer."},
         " for our group of four. ",
         {t:"Thanks, Leila", flag:false, why:"Many people end an email like this, and it’s easy to read."}]},
-      {id:"w1u15-l7-x3", after:7, type:"mcq", q:"Ngozi’s free choice is a Your turn piece from Unit 9, not the Unit 9 final task. Which task should she open?", options:[
+      {id:"w1u15-l7-x3", after:7, type:"mcq", q:"Ngozi’s free choice is a Your turn piece from Unit 9. It isn’t the final task. Which task should she open?", options:[
         {t:"The Unit 9 task in lesson 3, because the piece is from Unit 9", why:"The task in lesson 3 compares your work with the Unit 9 final task, and that’s a different piece."},
         {t:"The free-choice task in this lesson, “Revise your free choice: another piece”", ok:true, why:"This task is for Your turn pieces and pieces from outside the course, and it keeps their versions apart."},
         {t:"The Unit 1 task in Your turn 2, because every portfolio starts there", why:"The task in Your turn 2 is for the Unit 1 piece about a place."},
@@ -538,14 +538,14 @@ ICA.addUnit({
   }
   ,{
     id:"w1u15-l4", title:"Sharing and publishing", minutes:70,
-    goals:["Choose how widely to share a piece, from one friend to the public","Check a piece for privacy before it goes online","Explain your copyright and choose a license, such as a Creative Commons license","Follow submission guidelines, and disclose AI help honestly"],
+    goals:["Choose how widely to share a piece, from one friend to the public","Check a piece for privacy before it goes online","Explain your copyright and choose a license, such as a Creative Commons license","Follow submission guidelines, and disclose AI help"],
     hook:{q:"Ana posts a short story on her public blog. Who owns the copyright in it?", options:["Ana, from the moment she wrote it down","Nobody, until she registers it with a government office","The company that runs the blog"], answer:0,
       reveal:"**Ana does.** In most countries, copyright protection is automatic. The World Intellectual Property Organization (WIPO) says it is obtained “without the need for registration or other formalities.” A blog’s terms usually give the company permission to show the story, but Ana still owns it. This lesson is about sharing your writing safely and on your own terms."},
     learn:[
       {h:"From one friend to the world", body:[
         {lead:"Sharing a piece doesn’t have to mean publishing it. You choose how far it goes."},
         {fig:'<svg viewBox="0 0 340 214"><defs><marker id="w1u15a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><rect class="d-sage" x="8" y="172" width="150" height="34" rx="6" stroke-width="2"/><rect class="d-sage" x="40" y="132" width="150" height="34" rx="6" stroke-width="2"/><rect class="d-gold" x="72" y="92" width="150" height="34" rx="6" stroke-width="2"/><rect class="d-gold" x="104" y="52" width="150" height="34" rx="6" stroke-width="2"/><rect class="d-rose" x="136" y="12" width="150" height="34" rx="6" stroke-width="2"/><text x="83" y="194" text-anchor="middle">One friend</text><text x="115" y="154" text-anchor="middle">Writing group</text><text x="147" y="114" text-anchor="middle">Closed online group</text><text x="179" y="74" text-anchor="middle">Public post</text><text x="211" y="34" text-anchor="middle">Magazine, contest</text><path class="d-ink" d="M318 200 V20" stroke-width="2" fill="none" marker-end="url(#w1u15a4)"/><text class="s" x="306" y="120" text-anchor="end">more</text><text class="s" x="306" y="136" text-anchor="end">readers</text></svg>', alt:"Five steps going up: one friend, writing group, closed online group, public post, and magazine or contest. An arrow beside them points up, labeled more readers.", cap:"Each step up brings more readers, and less control over where the words go."},
-        {list:["**One friend or a writing group:** you get honest feedback, and the piece stays between you.","**A closed online group:** more readers, but members can still copy or screenshot what you post.","**A public post** (a blog or social media): anyone can read it, search for it and share it.","**A magazine, contest or anthology:** an editor chooses the work, and you agree to rules about rights."]},
+        {list:["**One friend or a writing group:** you get real feedback, and the piece stays between you.","**A closed online group:** more readers, but members can still copy or screenshot what you post.","**A public post** (a blog or social media): anyone can read it, search for it and share it.","**A magazine, contest or anthology:** an editor chooses the work, and you agree to rules about rights."]},
         "Not every piece needs to be public. A portfolio for yourself, or for one group, is still a portfolio."
       ]},
       {h:"Before you post", body:[
@@ -591,11 +591,11 @@ ICA.addUnit({
         "Answers are at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
-        {ol:["**The month:** the magazine reads only in March and September. She should wait.","**The file:** she must send a .docx, not a PDF, with no name on the story.","**The blog:** an early version was online. If the story is much the same, it may count as published. She could take the post down and ask the editors, or choose another magazine.","**The ending:** the magazine doesn’t accept AI writing. She should write her own ending, or send the story somewhere that allows AI help and say so."]},
+        {ol:["**The month:** the magazine reads only in March and September. She should wait.","**The file:** she must send a .docx with no name on the story.","**The blog:** an early version was online. If the story is much the same, it may count as published. She could take the post down and ask the editors, or choose another magazine.","**The ending:** the magazine doesn’t accept AI writing. She should write her own ending, or send the story somewhere that allows AI help and say so."]},
         "The length (1,800 words) is fine. Most problems in submissions come from not reading the guidelines all the way through."
       ]},
-      {h:"Honest AI disclosure", body:[
-        "Unit 6 covered honest use of AI tools and how to write a disclosure note ({{ai-writing-honest-use}}). When you share writing, three things matter most:",
+      {h:"AI disclosure", body:[
+        "Unit 6 covered good use of AI tools and how to write a disclosure note ({{ai-writing-honest-use}}). When you share writing, three things matter most:",
         {ol:["**Follow the rules of the place.** A magazine, contest, course or employer may allow AI help, limit it or ban it. Their rules come first.","**Say what the tool did,** in an [[ai-disclosure|AI disclosure]]: ideas, suggestions, editing, translation or drafting.","**Never present AI text as your own** where your own writing is expected."]},
         "Editors have reasons to care. In February 2023, the science fiction magazine *Clarkesworld* closed its submissions for a time. Its editor, Neil Clarke, told NPR that by the day it closed, it had received 700 real submissions and 500 written by machines.",
         {ex:"I wrote this story myself. I used a spell checker, and I asked an AI assistant to suggest five titles. I chose and changed one.", label:"A disclosure line for a blog post"},
@@ -603,7 +603,7 @@ ICA.addUnit({
       ]},
       {h:"An author’s note", body:[
         {h:"Your turn 3"},
-        {lab:"write", tool:"draft", task:"w1u15-l4-s3", textLabel:"Your brief", words:[40,120], t:"Your turn 3: an author’s note for one piece", prompt:"Choose one of your three portfolio pieces. Write the short note that will go under it when you share it: what it is, a license line, and an honest line about any tools you used.", text:"**An author’s note for one piece.**\n\nChoose one of your three portfolio pieces. Imagine you will share it: with a group, on a blog or in a printed folder.\n\nWrite a short note to go under it, with:\n\n1. **One or two sentences about the piece:** what it is, and who it is for.\n2. **A license line:** all rights reserved, or a Creative Commons license with its name.\n3. **A tools line:** what tools you used and what they did. If you used none, say so in a few words.\n\nUse your first name, a pen name or no name. No other personal details.", rubric:["The note says what the piece is and who it is for","It has a license line that names all rights reserved or one CC license","It says honestly what any tools did, or that I used none","It has no private details","It is short: a few lines at most"]},
+        {lab:"write", tool:"draft", task:"w1u15-l4-s3", textLabel:"Your brief", words:[40,120], t:"Your turn 3: an author’s note for one piece", prompt:"Choose one of your three portfolio pieces. Write the short note that will go under it when you share it: what it is, a license line, and a line about any tools you used.", text:"**An author’s note for one piece.**\n\nChoose one of your three portfolio pieces. Imagine you will share it: with a group, on a blog or in a printed folder.\n\nWrite a short note to go under it, with:\n\n1. **One or two sentences about the piece:** what it is, and who it is for.\n2. **A license line:** all rights reserved, or a Creative Commons license with its name.\n3. **A tools line:** what tools you used and what they did. If you used none, say so in a few words.\n\nUse your first name, a pen name or no name. No other personal details.", rubric:["The note says what the piece is and who it is for","It has a license line that names all rights reserved or one CC license","It says clearly what any tools did, or that I used none","It has no private details","It is short: a few lines at most"]},
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 3", body:[
@@ -654,7 +654,7 @@ ICA.addUnit({
         {t:"Accept, and tell the other two magazines at once", ok:true, why:"Magazines that welcome simultaneous submissions usually ask you to do this."},
         {t:"Accept all the offers that come", why:"Three places can’t all be the first to publish the same story."},
         {t:"Say nothing to anyone until it is printed", why:"The other editors would waste time on a story that’s already taken."}]},
-      {id:"w1u15-l4-x8", after:9, type:"mcq", q:"Which disclosure line is the most honest and useful?", options:[
+      {id:"w1u15-l4-x8", after:9, type:"mcq", q:"Which disclosure line is the most accurate and useful?", options:[
         {t:"I used AI.", why:"The line is too vague. What did you use AI for?"},
         {t:"I didn’t use any AI tools, except the usual ones that everyone uses.", why:"The line doesn’t say which tools you used or what they did."},
         {t:"I wrote this myself. An AI tool suggested three titles; I chose one and changed it.", ok:true, why:"Readers learn what the tool did and what the writer did."},
@@ -684,7 +684,7 @@ ICA.addUnit({
         "Three to six people is a good size: enough readers for different views, few enough to read everyone’s work. Members don’t need to write the same kind of thing, but they should want about the same amount from the group.",
         "Good places to look are libraries and community centers, evening classes, clubs for readers or writers, and online groups. A group can also start with two friends and one shared rule.",
         "At the first meeting, agree on **ground rules** and write them down:",
-        {list:["**What to share:** the length (for example, up to 1,500 words) and how many days before the meeting.","**How feedback works:** the format, and how long each person speaks.","**Privacy:** what is read in the group stays in the group. Nobody shares another member’s work without asking.","**Kindness:** comments are about the writing, not the writer.","**Time:** start and stop on time, and give every piece the same time."]},
+        {list:["**What to share:** the length (for example, up to 1,500 words) and how many days before the meeting.","**How feedback works:** the format, and how long each person speaks.","**Privacy:** what is read in the group stays in the group. Nobody shares another member’s work without asking.","**Respect:** comments are about the writing, not the writer.","**Time:** start and stop on time, and give every piece the same time."]},
         {tip:"Online groups need the same rules, plus one more: say where drafts are posted, and who can see them."}
       ]},
       {h:"Ask the group for what you need", body:[
@@ -706,7 +706,7 @@ ICA.addUnit({
       {h:"Feedback that helps", body:[
         "Good feedback describes what happened to you as a reader. Unit 6 called this **[[reader-response-feedback|reader-response feedback]]** ({{feedback-on-writing}}).",
         {table:[["Not helpful","Helpful"],["“I didn’t like it.”","“I lost track of who was speaking in the middle scene.”"],["“Why did you make the ending so confusing?”","“What did you want readers to feel at the end?”"],["“You always overwrite.”","“The second paragraph says ‘tired’ three times.”"],["“Your English is wrong here.”","“I wasn’t sure whether ‘she has left’ means today or years ago.”"]]},
-        {list:["**Quote the text.** Point to the line you mean.","**Start with the writer’s goal,** not with how you would write it.","**Choose one or two main points.** Ten small comments hide the one that matters.","**Respect different kinds of English.** UK and US spelling, Indian or Nigerian English, and a second-language writer’s plain style are all valid. Comment on what confuses you, not on what is different."]},
+        {list:["**Quote the text.** Point to the line you mean.","**Start with the writer’s goal,** not with how you would write it.","**Choose one or two main points.** Ten small comments hide the one that matters.","**Respect different kinds of English.** UK and US spelling, Indian or Nigerian English, and a second-language writer’s plain style are all valid. Comment only on what confuses you."]},
         "A **neutral question** has no opinion hidden in it. “Why is the ending so confusing?” already says it is confusing. “What did you want readers to feel at the end?” lets the writer tell you."
       ]},
       {h:"Rewrite unhelpful comments", body:[
@@ -717,7 +717,7 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 2", body:[
         "**Answers to Your turn 2** (model rewrites; yours will be different):",
-        {ol:["“I started skimming in the third paragraph, where the history of the club begins.”","“Where do you expect readers to look for the date?” (or, with permission: “I looked for the date at the top and didn’t find it.”)","“In the last paragraph I wasn’t sure whether Lina forgave her brother. Did you want that to stay open?”","“The last line, ‘Do it now,’ felt sharp to me after the friendly start.”","“What were you aiming for with this piece?” Then comment on that aim, not on your own plan."]},
+        {ol:["“I started skimming in the third paragraph, where the history of the club begins.”","“Where do you expect readers to look for the date?” (or, with permission: “I looked for the date at the top and didn’t find it.”)","“In the last paragraph I wasn’t sure whether Lina forgave her brother. Did you want that to stay open?”","“The last line, ‘Do it now,’ felt sharp to me after the friendly start.”","“What were you aiming for with this piece?” Then comment on that aim."]},
         "Each rewrite gives the writer something they can find in the text, or a question they can answer."
       ]},
       {h:"Receiving feedback", body:[
@@ -799,7 +799,7 @@ ICA.addUnit({
     id:"w1u15-l6", title:"Before and after, and keeping the habit", minutes:75,
     goals:["Write the Unit 1 task again under the same conditions, for a fair comparison","Compare the two versions with the rubric and a blind comparison","Rewrite your portfolio note and compare it with your starting note","Plan a writing habit you can keep after the track"],
     hook:{q:"Mateo wants to see how much he has improved since Unit 1. He writes about the same place again, but this time he spends two hours on it, with his notes open. Is the comparison fair?", options:["Yes: it is the same place and the same reader","No: extra time and notes mix his skill with extra effort","Only if the new version is longer"], answer:1,
-      reveal:"**No.** A fair comparison changes only one thing: you. Keep the same brief, the same time and the same rules. Then any difference comes from what you learned, not from extra time or help. This lesson repeats the Unit 1 task that way."},
+      reveal:"**No.** A fair comparison changes only one thing: you. Keep the same brief, the same time and the same rules. Then any difference comes from what you learned. This lesson repeats the Unit 1 task that way."},
     learn:[
       {h:"A fair comparison", body:[
         {lead:"In Unit 1, lesson 1, you wrote about 200 words about a place you know, in about 15 minutes, before the track taught you anything. Now you write it again."},
@@ -823,7 +823,7 @@ ICA.addUnit({
         {ex:"The station is very big and busy. There are many people and many trains. It is noisy and sometimes dirty but I like it. There are stores and cafés. In the morning it is very crowded. It is an important place in my city and I go there every day.", label:"Unit 1 (extract)"},
         {ex:"At 7:40 the station floor shakes as the express pulls in. Doors open, and three hundred people walk the same way at once, like water through a gate. Near platform 4, a woman sells sweet tea from a steel urn; her line is longer than the ticket line. If you are new, stand by the clock until the crowd thins. Then follow the yellow signs: everyone else is following the people in front.", label:"Unit 15 (extract)"},
         {table:[["Part","Unit 1 → Unit 15"],["Reader and purpose","2 → 3: now written for a newcomer, with advice"],["Structure and flow","2 → 3: one order, a morning arrival"],["Sentences","2 → 3: varied lengths; each names who does what"],["Words and tone","1 → 3: “big,” “busy,” “many” became exact details"],["Form for the genre","2 → 3: shows the place instead of telling"],["Accuracy and finish","3 → 2: “platform 4” here, “Platform Four” in another part"]]},
-        "In her blind comparison, a friend chose the new piece “because I could smell the tea.” Priyanka also noticed that accuracy went down a level. She was writing fast, and she says so. An honest comparison is more convincing than a perfect one."
+        "In her blind comparison, a friend chose the new piece “because I could smell the tea.” Priyanka also noticed that accuracy went down a level. She was writing fast, and she says so. A comparison that also shows problems is more convincing than a perfect one."
       ]},
       {h:"Your portfolio note, again", body:[
         "In lesson 1 you wrote a short note to open your portfolio. You now have three revised pieces, and a clearer idea of what you do well. A **[[portfolio-introduction|portfolio introduction]]** tells a reader what is in the portfolio, who wrote it and what to look for.",
@@ -859,7 +859,7 @@ ICA.addUnit({
         {ex:"If-then plan: When I finish lunch on Monday, Wednesday and Friday, I will write for 15 minutes on my phone in the break room.\nMinimum: three sentences.\nLog: a note called “Writing log,” one line per session.\nReader: my sister, on the last Sunday of each month.\nNext piece: a guide for new members of my running club.", label:"A model plan (Hana’s)"},
         "Hana’s plan names a time, a place and an amount, and it is small enough for a busy week. Her next piece has a real reader, so she has a reason to finish it.",
         {h:"Common mistakes"},
-        {table:[["Mistake","Better"],["Comparing with extra time or help","Keep the brief, the time and the rules the same"],["Reading the Unit 1 piece before writing","Write first, then compare"],["Hiding what didn’t improve","Say it: an honest comparison is more convincing"],["“I will write more”","Plan when, where and how long"],["Giving up after a missed week","Restart with your minimum"]]}
+        {table:[["Mistake","Better"],["Comparing with extra time or help","Keep the brief, the time and the rules the same"],["Reading the Unit 1 piece before writing","Write first, then compare"],["Hiding what didn’t improve","Say it: a comparison that also shows problems is more convincing"],["“I will write more”","Plan when, where and how long"],["Giving up after a missed week","Restart with your minimum"]]}
       ]},
       {h:"The end of the track", body:[
         "You started this track with a short piece about a place. You now have a rubric you can use on any text, three revised pieces, a way to share them safely, and a plan to keep going.",

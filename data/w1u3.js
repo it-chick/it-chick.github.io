@@ -30,13 +30,13 @@ ICA.addUnit({
    goals:[
      "Revise a flat café review as a starting point, to compare at the end of the unit",
      "Replace vague words such as *good*, *nice*, *thing* and *soon* with precise ones",
-     "Move between abstract and concrete words, and use both on purpose",
+     "Move between abstract and concrete words, and use both well",
      "Choose strong verbs and nouns instead of piling up adjectives and *very*"
    ],
    learn:[
     {h:"Words do the work", body:[
       {lead:"Readers can only use the words on the page. They can’t see what you saw or ask what you meant."},
-      "When you speak, your face, your voice and your listener’s questions fill the gaps. In writing, the words must do all of that. So a word that is fine in conversation, like *nice* or *soon*, can leave a reader guessing.",
+      "When you speak, your face, your voice and your listener’s questions fill the gaps. In writing, the words must do all of that. So a word that works in conversation, like *nice* or *soon*, can leave a reader guessing.",
       "This unit is about **word choice**: picking the word that says exactly what you mean, to this reader, in this situation. Writers sometimes call it **wordsmithing**. It isn’t about long or rare words. Very often the best word is a short, common one.",
       {table:[["Lesson","Main question"],["1. Precise and concrete words","Can the reader picture it or check it?"],["2. Plain words, jargon and clichés","Will this reader understand it the first time?"],["3. Tone, register and connotation","How will the words make the reader feel?"],["4. Showing, telling and figures of speech","Should I name it, show it or compare it?"],["5. Inclusive language and your final revision","Does every reader feel included and respected?"]]},
       "Grammar and spelling are covered in the How English Works track (its Unit 11 covers spelling, punctuation and style). Here the question is a different one: of all the correct words, which one is best?"
@@ -55,7 +55,7 @@ ICA.addUnit({
       {table:[["Vague","Precise"],["Please reply soon.","Please reply by Thursday at noon."],["The meeting was productive.","In the meeting we chose a date and shared out the tasks."],["Prices went up a lot.","Prices went up from $4 to $5.50."],["The app has some problems.","The app closes when you tap “Save.”"],["She’s good with customers.","She remembers regular customers’ names and orders."]]},
       "In each precise version, the reader can **picture** something, **count** something or **check** something. That is a useful test for any word you aren’t sure about. The lab’s Check tool won’t mark vague words such as *good* or *thing*, so reread for them yourself.",
       {h:"When vague is fine"},
-      "Vague words are not always wrong. In friendly speech, *kind of* and *or something* are normal and polite (see {{spoken-and-written-english}}). In writing, a vague word is fine when the detail doesn’t matter to the reader, or when you don’t know it yet. “The train will be **a few minutes** late” is honest if nobody knows the exact time. The problem is a vague word where the reader **needs** the detail.",
+      "Vague words are not always wrong. In friendly speech, *kind of* and *or something* are normal and polite (see {{spoken-and-written-english}}). In writing, a vague word is fine when the detail doesn’t matter to the reader, or when you don’t know it yet. “The train will be **a few minutes** late” is right if nobody knows the exact time. The problem is a vague word where the reader **needs** the detail.",
       {tip:"Watch for *very*. “Very big” is usually a sign that a more exact word exists: *huge*, *wide*, *heavy*, or a number. Unit 6 of this track (Revising and editing) shows how to cut words like this in a whole draft."}
     ]},
     {h:"Concrete and abstract", body:[
@@ -83,7 +83,7 @@ ICA.addUnit({
     {h:"Strong verbs and exact nouns", body:[
       "Many weak sentences pile adjectives and *very* onto a general noun or verb. Often one exact word does the job better.",
       {table:[["Piled up","One exact word"],["walked slowly and quietly","crept, tiptoed, strolled"],["said in a loud, angry voice","shouted, snapped"],["very tired","exhausted"],["a small, simple house in the country","a cottage, a cabin"],["looked at it quickly","glanced at it"]]},
-      "A **[[strong-verb|strong verb]]** shows the exact action. *Went* could mean almost anything. *Drove*, *hurried*, *wandered* and *limped* each give a different picture. Notice that they also change the meaning. *Strolled* and *crept* are both slow, but they are not the same walk. So choose the word that is true, not the most colorful one.",
+      "A **[[strong-verb|strong verb]]** shows the exact action. *Went* could mean almost anything. *Drove*, *hurried*, *wandered* and *limped* each give a different picture. Notice that they also change the meaning. *Strolled* and *crept* are both slow, but they are not the same walk. So choose the word that is true.",
       {warn:"Precise doesn’t mean rare or fancy. “The manager perambulated through the office” is not more precise than “walked”: it is just harder. The next lesson is about plain words."},
       {h:"A myth about adverbs"},
       "You may hear “never use adverbs” (words like *quickly* and *carefully*). That is too strong. An adverb is useful when no single verb fits, or when it adds new information: “Take the tablets **slowly**, with water.” Cut it only when a stronger verb says the same thing, or when it repeats the verb, as in “shouted loudly.”"
@@ -100,7 +100,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       {ex:"Hi all,\n\nThis month’s book club moves to the Pine Street Community Center, Room 4 (next to the library). We meet on Thursday, May 14, at 7 p.m. as usual.\n\nPlease bring one snack or drink to share, such as fruit, cookies or juice. Plates and cups are provided.\n\nIf you can, come at 6:40 to help set up the chairs and the food table.\n\nThanks!\nKofi", label:"A model answer to Your turn 2"},
       "**Why it works.** “The thing” became “this month’s book club.” “A different place” became a building and a room, with a landmark. “Stuff” became “one snack or drink,” with examples. “A bit early” became a time, and the message says what the helpers will do. Nothing in it is fancy. It is just exact.",
-      "If your version is longer than the original, that’s fine. Precise writing is sometimes longer, because it adds the facts the reader needs."
+      "Your version can be longer than the original. Precise writing is sometimes longer, because it adds the facts the reader needs."
     ]},
     {h:"Spot and fix vague words", body:[
       {h:"Your turn 3"},
@@ -216,7 +216,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       {ex:"Subject: Team meeting moved to Thursday at 2 p.m.\n\nHi everyone,\n\nThe conference room is booked for a training session next week, so we need to move our weekly team meeting.\n\nThe meeting will be on Thursday at 2:00 p.m., not Tuesday at 10:00 a.m. We will also meet in a different room: the small room on the third floor, at the end of the hallway next to the kitchen.\n\nPlease reply to let me know if you can come at the new time. If you have any questions, just ask.\n\nThanks,\nDana", label:"A model answer to Your turn 1"},
       "**What changed.** *In order to inform you* is gone. *Due to the fact that* became *so*. *It will be necessary for us to make a change* became *we need to move*. *It has been decided* is gone, because nobody needs to know how the decision was made. *Each and every one of you* became *everyone*, and *do not hesitate to contact me* became *just ask*. The model has fewer than 100 words. Every fact is still there.",
-      "Your version may keep a little more. That’s fine if it stays easy to read. If you run Check on the model, it marks *just* in “just ask” as filler. Here *just* is on purpose: it makes the offer sound easy and friendly. Check’s marks are guesses, so you decide."
+      "Your version can keep a little more if it stays easy to read. If you run Check on the model, it marks *just* in “just ask” as filler. Here *just* has a job: it makes the offer sound easy and friendly. Check’s marks are guesses, so you decide."
     ]},
     {h:"Jargon: who is reading?", body:[
       "**[[jargon|Jargon]]** is the special vocabulary of a group: a job, a field, a hobby. Nurses say *BP* and *NPO*. Programmers say *deploy* and *repo*. Gamers say *nerf* and *respawn*.",
@@ -246,12 +246,12 @@ ICA.addUnit({
     {h:"Clichés and stock phrases", body:[
       "A **[[cliche|cliché]]** is a phrase used so often that it no longer makes the reader see or think anything new. *At the end of the day, think outside the box, a level playing field, in this day and age, last but not least*. These phrases were fresh once. Now readers skip over them.",
       {table:[["Cliché","Say what you mean"],["at the end of the day","in the end, or cut it"],["think outside the box","try a new method (and name it)"],["a level playing field","the same rules for everyone"],["in this day and age","today"],["last but not least","finally"],["it goes without saying","cut it (then say the thing, or don’t)"],["went above and beyond","say what the person did"]]},
-      "The best fix is usually not another phrase. It is a fact. “Rosa went above and beyond” becomes “Rosa stayed until midnight to finish the posters.”",
-      "The English writer George Orwell made a similar point in his 1946 essay “Politics and the English Language.” He advised writers not to use a figure of speech (an image, such as a comparison) that they were used to seeing in print. He also said a writer should break any of his rules rather than write something clumsy or ugly. So treat this as advice, not a law.",
+      "The best fix is usually a fact. “Rosa went above and beyond” becomes “Rosa stayed until midnight to finish the posters.”",
+      "The English writer George Orwell made a similar point in his 1946 essay “Politics and the English Language.” He advised writers not to use a figure of speech (an image, such as a comparison) that they were used to seeing in print. He also said a writer should break any of his rules rather than write something clumsy or ugly. So treat this only as advice.",
       {h:"Idioms and international readers"},
       "An **idiom** is a fixed phrase whose meaning isn’t the sum of its words (see [[hew-idiom|idiom]]). “Can you give me a ballpark figure?” is clear to many US readers, but not to everyone. Many readers of English learned it as a second language, and many use translation tools that turn idioms into nonsense. In writing for a mixed audience, choose the literal words: “Can you give me a rough estimate?”",
       {h:"Not every fixed phrase is a cliché"},
-      "Some fixed phrases are **conventions**: readers expect them, and they do a job. *Thank you for your help*, *Best regards* and *Dear Ms. Ito* are not clichés to cut. They are polite signals. The problem phrases are the ones that pretend to say something but don’t."
+      "Some fixed phrases are **conventions**: readers expect them, and they do a job. *Thank you for your help*, *Best regards* and *Dear Ms. Ito* are polite signals, so keep them. The problem phrases are the ones that pretend to say something but don’t."
     ]},
     {h:"Hunt the clichés", body:[
       {h:"Your turn 3"},
@@ -304,7 +304,7 @@ ICA.addUnit({
     {id:"w1u3-l2-x6", after:7, type:"spot", q:"Tap the **clichés** in this message from a team leader.", ask:"cliché", parts:[
       {t:"At the end of the day", flag:true, why:"“At the end of the day” is a cliché that adds nothing, so you can cut it."}, ", ", {t:"the new schedule", flag:false, why:"“The new schedule” is plain and specific, so it can stay."}, " is ", {t:"a win-win", flag:true, why:"“A win-win” is a worn-out phrase. Say who gains what."}, ". It gives us ", {t:"two free afternoons a month", flag:false, why:"“Two free afternoons a month” is a concrete fact, so keep it."}, ", so let’s ", {t:"hit the ground running", flag:true, why:"“Hit the ground running” is a cliché. Tell the team what to do first."}, " ", {t:"on Monday", flag:false, why:"The team knows which day is meant, so this is clear."}, "."
     ]},
-    {id:"w1u3-l2-x7", after:7, type:"mcq", q:"Which of these is a polite **convention** that a writer usually keeps, not a cliché to cut?", options:[
+    {id:"w1u3-l2-x7", after:7, type:"mcq", q:"Which of these is a polite **convention** that a writer usually keeps?", options:[
       {t:"“Think outside the box”", why:"“Think outside the box” is a cliché. Name the new method instead."},
       {t:"“In this day and age”", why:"“In this day and age” is a cliché for *today*."},
       {t:"“At the end of the day”", why:"“At the end of the day” is a cliché that usually adds nothing."},
@@ -338,7 +338,7 @@ ICA.addUnit({
    hook:{q:"Three people describe the same neighbor, who spends very little money. Which word sounds like criticism?", options:["Thrifty","Careful with money","Stingy"], answer:2,
      reveal:"**Stingy.** All three words describe the same behavior: spending little. But *thrifty* sounds wise, *careful with money* sounds neutral, and *stingy* sounds mean. The facts are the same. The feeling is different. Readers react to that feeling, often before they notice the facts. This lesson is about tone, register and the feelings that words carry."},
    goals:[
-     "Describe the tone of a message, and change it on purpose",
+     "Describe the tone of a message, and change it",
      "Choose an informal, neutral or formal register to suit the reader",
      "Notice the connotation of a word, and choose neutral words when you report",
      "Write firm but polite messages, including bad news"
@@ -355,7 +355,7 @@ ICA.addUnit({
     {h:"Choosing a register", body:[
       "**Register** is how formal your language is (see [[hew-register|register]]). Most writing uses one of three levels:",
       {table:[["Register","Example","Good for"],["Informal","Hey, can you send me the file?","Friends, close colleagues, chat"],["Neutral","Could you send me the file by Friday?","Most emails, notices, reports, websites"],["Formal","I would be grateful if you could send the file by Friday.","Official letters, first contact in some cultures"]]},
-      "**Neutral** is the safe default when you write to people you don’t know well. It is polite without being stiff. You can move up or down once you see how the other person writes.",
+      "**Neutral** is the safe choice when you write to people you don’t know well. It is polite without being stiff. You can move up or down once you see how the other person writes.",
       {h:"Two myths about formal writing"},
       "**Myth 1: more formal means more polite.** Very formal language can sound cold, distant or even angry. “Your attention is drawn to the fact that payment has not been received” sounds like a threat. “We haven’t received your payment yet. Could you check?” is just as polite and much friendlier.",
       "**Myth 2: contractions are always wrong in professional writing.** Contractions such as *don’t*, *we’ll* and *you’re* make writing sound natural. The Federal Plain Language Guidelines advise: “Use contractions when appropriate” (Section III.a.1.v). Leave them out in very formal documents, such as a legal contract, or where your organization’s style says so.",
@@ -374,7 +374,7 @@ ICA.addUnit({
     {h:"Connotation: the feeling around a word", body:[
       "Every word has a core meaning, its **denotation** (see [[hew-denotation|denotation]]). Many words also carry feelings and associations: their **connotation** (see [[hew-connotation|connotation]]). *Home* and *house* can denote the same building, but *home* feels warm.",
       {fig:'<svg viewBox="0 0 340 200"><path class="d-ink" d="M20 40 H320" stroke-width="2"/><text class="s" x="20" y="24">positive</text><text class="s" x="170" y="24" text-anchor="middle">neutral</text><text class="s" x="320" y="24" text-anchor="end">negative</text><circle class="d-sage" cx="40" cy="40" r="6" stroke-width="2"/><circle class="d-soft" cx="170" cy="40" r="6" stroke-width="2"/><circle class="d-rose" cx="300" cy="40" r="6" stroke-width="2"/><text x="40" y="74" text-anchor="middle">thrifty</text><text x="170" y="74" text-anchor="middle">careful with money</text><text x="300" y="74" text-anchor="middle">stingy</text><text x="40" y="106" text-anchor="middle">slim</text><text x="170" y="106" text-anchor="middle">thin</text><text x="300" y="106" text-anchor="middle">skinny</text><text x="40" y="138" text-anchor="middle">confident</text><text x="170" y="138" text-anchor="middle">sure of himself</text><text x="300" y="138" text-anchor="middle">arrogant</text><text x="40" y="170" text-anchor="middle">curious</text><text x="170" y="170" text-anchor="middle">asks a lot</text><text x="300" y="170" text-anchor="middle">nosy</text></svg>', alt:"A line from positive through neutral to negative. Four rows of words: thrifty, careful with money, stingy; slim, thin, skinny; confident, sure of himself, arrogant; curious, asks a lot, nosy.", cap:"Words for the same behavior can sound positive, neutral or negative."},
-      "Different readers may place a word in slightly different places. That is normal: connotation depends on culture, context and the reader’s own experience. *Skinny* is negative in some sentences and neutral in others (*skinny jeans*). Still, most readers will agree about the general direction.",
+      "Different readers may place a word in slightly different places. Connotation depends on culture, context and the reader’s own experience. *Skinny* is negative in some sentences and neutral in others (*skinny jeans*). Still, most readers will agree about the general direction.",
       {h:"Loaded words in reports and reviews"},
       "A **[[loaded-word|loaded word]]** carries a strong judgment. Loaded words are fine in an opinion piece, where readers expect your view. In a report, a summary or minutes of a meeting, they take sides without saying so. The verbs we use to report what someone said are a common example:",
       {table:[["Reporting verb","What it suggests"],["said, stated, explained","Neutral: just reports the words"],["claimed","Doubt: maybe it isn’t true"],["admitted","Something bad or embarrassing"],["insisted","Others disagree"],["boasted","Pride, often too much"]]},
@@ -392,19 +392,19 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Subject: Three outages this month, account 448-2091\n\nHello,\n\nMy internet service has stopped working three times this month: on March 3, March 11 and March 19. Each time, it was down for most of the day.\n\nOn March 19 I called your help line. I waited 50 minutes, and the call ended before the problem was solved.\n\nCould you please:\n1. send a technician to check the line this week, and\n2. refund the three days without service?\n\nIf the problem continues, I will need to look at other providers.\n\nThank you,\nOmar Haddad", label:"A model answer to Your turn 2"},
-      "**Why it works.** Every fact is still there, with dates. *Some clueless agent hung up on me* became *the call ended before the problem was solved*: the facts, without blame that Omar can’t prove. The request is a short numbered list, so the agent can answer each point. The last line is still firm. It states a real consequence calmly, without a threat.",
-      "Firm doesn’t mean angry: the firmness comes from exact facts and a clear request. (Check may mark *was solved* as a passive. Here it is on purpose: it states the fact without blame.)"
+      "**Why it works.** Every fact is still there, with dates. *Some clueless agent hung up on me* became *the call ended before the problem was solved*: the facts, without blame that Omar can’t prove. The request is a short numbered list, so the agent can answer each point. The last line is still firm. It states a real consequence without a threat.",
+      "Firm doesn’t mean angry: the firmness comes from exact facts and a clear request. (Check may mark *was solved* as a passive. Here it has a job: it states the fact without blame.)"
     ]},
     {h:"Tone in hard moments", body:[
       "Bad news, refusals and apologies are where tone matters most. Three habits help:",
       {list:[
-        "**Say the news clearly.** Readers trust you more when you don’t hide it. “Your application was not successful this time” is kinder than three paragraphs before the point.",
-        "**Give the reason, briefly.** One honest sentence is enough.",
+        "**Say the news clearly.** Readers trust you more when you don’t hide it. “Your application was not successful this time” is easier to read than three paragraphs before the point.",
+        "**Give the reason, briefly.** One sentence is enough.",
         "**Say what the reader can do now.** Give an option, a next step, a date or a person to contact."
       ]},
       {h:"Euphemisms: kind or hiding?"},
-      "A **euphemism** is a gentler word used in place of a direct one (see [[hew-euphemism|euphemism]]). Some euphemisms are kind. “Her grandfather passed away” is gentle and still clear. Others hide information the reader needs. “We are rightsizing our workforce” hides the fact that people will lose their jobs. “Negative growth” hides “sales fell.”",
-      "Ask: **does the reader still understand exactly what happened?** If yes, the gentle word is fine. If no, use the direct word, and let your tone carry the kindness.",
+      "A **euphemism** is a gentler word used in place of a direct one (see [[hew-euphemism|euphemism]]). Some euphemisms are polite. “Her grandfather passed away” is soft and still clear. Others hide information the reader needs. “We are rightsizing our workforce” hides the fact that people will lose their jobs. “Negative growth” hides “sales fell.”",
+      "Ask: **does the reader still understand exactly what happened?** If yes, you can use the soft word. If no, use the direct word with a friendly tone.",
       {ex:"BEFORE: Due to a realignment of our pricing structure, an adjustment to your monthly fee will be implemented.\n\nAFTER: From June 1, your monthly fee will go up from $30 to $34. This covers higher energy costs. If you’d like to switch to a cheaper plan, reply to this email and we’ll show you the options.", label:"Bad news, said clearly"},
       {tip:"Apologize once, clearly, near the start. Many apologies in one message can sound insincere, or make the reader think the problem is bigger than it is."}
     ]},
@@ -414,7 +414,7 @@ ICA.addUnit({
       {lab:"write", tool:"aloud", task:"w1u3-l3-s3", words:[50,120], textLabel:"Your brief", t:"Your turn 3: say no kindly",
        prompt:"Write a short reply that says no to the request in the brief: clear news, one reason and an option. Then listen to it with Read aloud and change any word that sounds cold, unclear or too apologetic.",
        text:"**Say no kindly.**\n\nYou run a small bakery. A customer, Ms. Laila Nasser, emails to ask whether you can make 200 cupcakes for a party this Saturday. You can’t: your kitchen is already full that day. You could make 200 for the following Saturday, or 60 for this Saturday.\n\n**Your task:** write a reply.\n\n1. Say no clearly in the first two sentences.\n2. Give one short reason.\n3. Offer both options.\n4. Use a warm, neutral register, and apologize no more than once.\n\nThen tap **Read aloud** and listen. Change any word that sounds cold, vague or too apologetic. If your device has no voice, or you can’t play sound, read your reply aloud yourself, quietly.\n\n**Length:** about 50 to 120 words.",
-       rubric:["The answer “no” is clear in the first two sentences","I gave one short, honest reason","I offered both options with numbers and days","I apologized no more than once","I listened to my reply (or read it aloud myself) and changed at least one word"]},
+       rubric:["The answer “no” is clear in the first two sentences","I gave one short reason","I offered both options with numbers and days","I apologized no more than once","I listened to my reply (or read it aloud myself) and changed at least one word"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -422,7 +422,7 @@ ICA.addUnit({
       "**Why it works.** The *no* comes in the second sentence, with the reason in the same sentence. There is one apology. The options are easy to compare because they are in a short list with numbers and days. The last line makes the next step easy. When you hear it read aloud, nothing sounds stiff, and nothing sounds like a joke."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Writing very formally to sound polite","Use a neutral register: polite, warm and clear"],["Using loaded words in a report or summary","Use neutral reporting verbs such as *said* and *explained*"],["Hiding bad news under a euphemism","Say the news clearly, and let the tone be kind"],["Apologizing again and again","Apologize once, then explain and offer a next step"],["Copying a register that doesn’t fit the reader","Start neutral, then match the reader’s level"]]}
+      {table:[["Mistake","Better"],["Writing very formally to sound polite","Use a neutral register: polite, warm and clear"],["Using loaded words in a report or summary","Use neutral reporting verbs such as *said* and *explained*"],["Hiding bad news under a euphemism","Say the news clearly, with a friendly tone"],["Apologizing again and again","Apologize once, then explain and offer a next step"],["Copying a register that doesn’t fit the reader","Start neutral, then match the reader’s level"]]}
     ]},
     {h:"Key words", body:[
       {terms:["writing-tone","hew-register","hew-denotation","hew-connotation","loaded-word","hew-euphemism"]}
@@ -481,7 +481,7 @@ ICA.addUnit({
      {t:"Check the tone of one real message", how:["Before you send an important email or message this week, read it aloud, or listen to it with the Writing Lab’s Read aloud tool.","Ask: does it sound cold, too casual, too stiff or too apologetic?","Change at least one word. Don’t paste private or work-confidential text into online tools."]},
      {t:"Collect reporting verbs", how:["In a news article, find three verbs that report what someone said.","For each one, write whether it is neutral or loaded, and what it suggests."]},
      {t:"Reflect", how:["Which register do I use most at work or in my studies? Does it fit my readers?","Where did I hide bad news, or say it too bluntly?","Which word with a strong connotation did I change?"]}
-   ], proof:"One message in three registers, a firm but polite complaint, and a kind refusal checked with Read aloud."},
+   ], proof:"One message in three registers, a firm but polite complaint, and a friendly refusal checked with Read aloud."},
    read:[
      {book:"wfs", where:"Chapter 4, Section 4.3 “Word Choice”", note:"Read the part on connotation and on slang."},
      {book:"bcs", where:"Chapter 4, “Style in Written Communication”", note:"How workplace writers choose formal or informal style for different readers."},
@@ -497,7 +497,7 @@ ICA.addUnit({
    hook:{q:"Which sentence makes you **feel** the cold?", options:["My breath hung in the air, and the door handle stung my fingers.","It was extremely, unbelievably, terribly cold outside that morning.","The weather was very cold that morning."], answer:0,
      reveal:"**The first one.** The other two **tell** you it was cold, and the second adds big words to make it stronger. The first **shows** the cold with details you can see and feel: your breath in the air, metal that hurts to touch. Your mind supplies the word *cold* by itself. This lesson is about when to show, when to tell, and how comparisons such as similes and metaphors can help."},
    goals:[
-     "Tell the difference between telling and showing, and choose each on purpose",
+     "Tell the difference between telling and showing, and choose the right one",
      "Use concrete evidence to show qualities in practical writing, such as a review or a cover letter",
      "Recognize similes, metaphors and personification, and write fresh ones",
      "Avoid mixed metaphors, and keep figures of speech out of texts that must be read literally"
@@ -517,7 +517,7 @@ ICA.addUnit({
         "**Tell and show together:** state the point, then give the evidence. “The new schedule works. Since March, no shift has been left without staff.”"
       ]},
       {h:"A quotation Chekhov didn’t write"},
-      "A famous line says: “Don’t tell me the moon is shining; show me the glint of light on broken glass.” It is usually credited to the Russian writer Anton Chekhov. People who research quotations have not found these words in his writing. The idea seems to come from an 1886 letter to his brother, in which he suggested describing a moonlit night through one small detail: light flashing on a piece of broken bottle. The advice is good. The neat quotation is a later summary."
+      "A famous line says: “Don’t tell me the moon is shining; show me the glint of light on broken glass.” It is usually credited to the Russian writer Anton Chekhov. People who research quotations have not found these words in his writing. The idea seems to come from an 1886 letter to his brother, in which he suggested describing a moonlit night through one detail: light flashing on a piece of broken bottle. The advice is good. The neat quotation is a later summary."
     ]},
     {h:"Showing in everyday writing", body:[
       "Practical writing needs showing too. In practical writing, showing means giving **evidence** instead of labels.",
@@ -559,7 +559,7 @@ ICA.addUnit({
     ]},
     {h:"Make your own comparisons", body:[
       {h:"Your turn 2"},
-      "On paper or in your notes, write one **simile** or **metaphor** for each of these. Try for a fresh image, not a cliché.",
+      "On paper or in your notes, write one **simile** or **metaphor** for each of these. Try for a fresh image.",
       {ol:["the sound of heavy rain on a metal roof","a crowded train at rush hour","a phone battery at 2%","a quiet office late on a Friday afternoon"]},
       "For each one, check: Does it make a picture? Does it carry the right feeling? Would a reader from another country understand it? A model is at the start of the next part."
     ]},
@@ -743,7 +743,7 @@ ICA.addUnit({
         "**Length:** Which version is longer? Did the extra words add facts, or only adjectives?",
         "**Biggest change:** What is the single biggest difference, and which lesson does it come from?"
       ]},
-      "If your first version was already strong, that’s fine. Now you can explain **why** it works, so you can do it again. What you might notice is at the start of the next part."
+      "Even if your first version was already strong, you can now explain **why** it works, so you can do it again. What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       "**What you might notice.**",

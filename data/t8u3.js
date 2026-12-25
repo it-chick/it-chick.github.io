@@ -368,7 +368,7 @@ ICA.addUnit({
      "h": "First idea: people write the rules",
      "body": [
       "The first answer was: from us. In **[[lang-rule-based-translation|rule-based translation]]**, people give the computer a dictionary and a list of grammar rules.",
-      "Try it with one small English word. A dictionary offers two meanings for *light*: brightness, and not heavy. So you write a rule: *after “is”, choose “not heavy”*. It works for “The box is light.” Then somebody types “The best thing in this room is light from the window.” You need a second rule, and soon a third one that says when the first two don’t count.",
+      "Try it with one short English word. A dictionary offers two meanings for *light*: brightness, and not heavy. So you write a rule: *after “is”, choose “not heavy”*. It works for “The box is light.” Then somebody types “The best thing in this room is light from the window.” You need a second rule, and soon a third one that says when the first two don’t count.",
       "There’s a real advantage. When the result is wrong, a person can find the rule and repair it. But a language has so many exceptions that no team has time to write a rule for each one."
      ]
     },
@@ -733,7 +733,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "A friend says, “They already had machine translation in 1954, so what took so long?” Answer in three or four sentences.",
      "size": "3–4 sentences",
-     "model": "The machine in 1954 knew 250 words and six rules, so it was a demonstration, not a tool. For real texts, people had to write more and more rules, and the money ran out in the 1960s. Things moved again when computers began to learn from texts that exist in two languages. Today one network reads the whole sentence, and it still makes mistakes, only smoother ones.",
+     "model": "The machine in 1954 knew 250 words and six rules, so it was only a demonstration. For real texts, people had to write more and more rules, and the money ran out in the 1960s. Things moved again when computers began to learn from texts that exist in two languages. Today one network reads the whole sentence, and it still makes mistakes, only smoother ones.",
      "points": [
       "Says how small the first system was",
       "Names at least two of the three ideas",
@@ -806,7 +806,7 @@ ICA.addUnit({
     "Explain what an automatic score such as BLEU counts, and what it can’t see",
     "Tell a mistake in meaning from a mistake in style",
     "Read headlines about “human quality” with three questions",
-    "Plan a small, honest test for a language that you don’t know"
+    "Plan a small test for a language that you don’t know"
    ],
    "hook": {
     "q": "A human translated a sign: “The library is closed on Monday.” A computer compares three machine versions with it, word by word. Which one gets the highest score?",
@@ -1112,7 +1112,7 @@ ICA.addUnit({
      "id": "t8u3-l2-x4",
      "after": 4,
      "type": "order",
-     "q": "Put the steps of a small, honest test of a translation tool in order.",
+     "q": "Put the steps of a small test of a translation tool in order.",
      "items": [
       {
        "t": "Choose ten sentences from your own page",
@@ -1271,7 +1271,7 @@ ICA.addUnit({
        "lead": "In 1952, three engineers at Bell Labs in the United States built a machine that could recognize the ten digits."
       },
       "It was right 97 to 99 times out of 100. There was a condition, though. The machine first had to be adjusted to *one* person. When somebody else spoke, it did worse, until it had been adjusted again.",
-      "That was the whole problem in one small box. A digit is always the same word, but no two people say it in the same way. The systems in our phones know far more than ten words. The old question is still with them: **whose voice did they learn from?**",
+      "That was the whole problem in one box. A digit is always the same word, but no two people say it in the same way. The systems in our phones know far more than ten words. The old question is still with them: **whose voice did they learn from?**",
       "Turning speech into text by machine is called **[[lang-speech-recognition|speech recognition]]**. Let’s follow one sentence through it."
      ]
     },
@@ -1417,7 +1417,7 @@ ICA.addUnit({
       {
        "list": [
         "**On a hotline:** “Please say in a few words why you’re calling.”",
-        "**In a video:** automatic captions, with a strange word whenever a name comes up. For a deaf viewer, that isn’t a small thing ({{alt-text-and-captions-writing}}).",
+        "**In a video:** automatic captions, with a strange word whenever a name comes up. For a deaf viewer, that matters a lot ({{alt-text-and-captions-writing}}).",
         "**In a car:** the navigation understands you until somebody opens the window."
        ]
       },
@@ -1887,7 +1887,7 @@ ICA.addUnit({
        "list": [
         "**In an audiobook store:** a line such as “narrated by a digital voice”.",
         "**In a contract for voice work:** a new paragraph about AI. Read that one twice.",
-        "**On a train platform:** a calm voice that never gets a cold."
+        "**On a train platform:** a clear voice that never gets a cold."
        ]
       },
       {
@@ -2277,7 +2277,7 @@ ICA.addUnit({
         "**Fair pay** for the people whose language makes the product possible.",
         "**Tests in real life,** with signers of different ages, regions and backgrounds. The results for each group are published.",
         "**Protection from being watched.** A face is part of the grammar, so signing can’t easily be made anonymous. A person can even be recognized by the way they sign.",
-        "**An honest label** on every computer-made signer."
+        "**A clear label** on every computer-made signer."
        ]
       },
       "The guidelines also say where AI may be used:",

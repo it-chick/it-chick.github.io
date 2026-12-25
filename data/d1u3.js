@@ -3,7 +3,7 @@ ICA.addUnit({
   id:"d1u3", track:"d1", n:3, title:"Elements and principles", icon:"🔷",
   blurb:"The visual grammar that every later unit uses. You learn the elements a design is made of (point, line, shape, space, value and texture) and the principles that arrange them (balance, contrast and emphasis, hierarchy, alignment and proximity, repetition and rhythm, and scale). Then you meet the Gestalt principles: what the psychologists who named them found, and what they didn’t. You start and finish the unit with the same night market poster, so you can see what changed.",
   goals:[
-    "Name the elements of design and use point, line and shape on purpose",
+    "Name the elements of design and choose points, lines and shapes for a reason",
     "Use empty space and figure–ground so that the important shapes stand out",
     "Check value contrast with a grayscale test, and use texture without losing clarity",
     "Build symmetrical, asymmetrical and radial balance by judging visual weight",
@@ -39,7 +39,7 @@ ICA.addUnit({
       "Designers call the parts **[[design-element|elements]]**: the things you can see and put on a page. They call the ways of arranging them **[[design-principle|principles]]**. Elements are like words, and principles are like grammar. You need both to say something clearly.",
       {table:[["Elements: what you use","Principles: how you arrange it"],["Point, line, shape","Balance"],["Space","Contrast and emphasis"],["Value (light and dark)","Hierarchy"],["Texture","Alignment and proximity"],["Color (Unit 4) and type (Units 5 and 6)","Repetition, rhythm, unity and scale"]]},
       "This unit takes them one or two at a time. Near the end, you meet the **Gestalt principles**, ideas from psychology that explain why many of the design principles work. Every later unit uses the words you learn here.",
-      {tip:"Different books list slightly different elements and principles. That’s normal. The lists are tools for seeing and talking about design, not laws."}
+      {tip:"Different books list slightly different elements and principles. The lists are tools for seeing and talking about design, not laws."}
     ]},
     {h:"Your starting poster", body:[
       "Before you learn anything new, make one design. In lesson 13 you will do the same task again, and the Design Lab will put the two versions on top of each other with a handle you drag to wipe from one to the other. Don’t study first. Do what feels right to you today.",
@@ -85,7 +85,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**What you might draw in Your turn 1.** Your lines will be your own. Here are some possible choices:",
       {table:[["Word","A common line"],["Calm","Long, thin, straight and level, or a slow, low wave"],["Angry","Thick, sharp zigzags with jagged points"],["Fast","Long diagonal strokes, sometimes with speed lines"],["Tired","A line that starts level and droops down"],["Happy","A rising curve or bouncy loops"],["Lost","A wandering line that loops back and stops"]]},
-      "If your tester (or you, after the break) matched three or more, your lines carry feeling. If they matched fewer, compare your strongest and weakest boxes. Usually the strong ones use **direction** (rising, falling, level) and **edge** (smooth or sharp) on purpose."
+      "If your tester (or you, after the break) matched three or more, your lines carry feeling. If they matched fewer, compare your strongest and weakest boxes. Usually the strong ones make clear use of **direction** (rising, falling, level) and **edge** (smooth or sharp)."
     ]},
     {h:"Shape", body:[
       "A **[[shape-element|shape]]** is an area with an edge. A line that closes makes a shape, and so does a patch of color or texture. Kandinsky called the flat surface a “plane”, and many textbooks still use that word.",
@@ -120,13 +120,13 @@ ICA.addUnit({
       "This is the start of good icon design: say the most with the fewest shapes. If your 4-shape version was hard to recognize, you probably removed the shape with the strongest outline, such as a handle or a wheel. Put it back and remove a detail instead."
     ]},
     {h:"A night sky poster", body:[
-      "Now use all three elements on purpose in the Design Lab. You can make dots and planets with **＋ Shape** (choose the ellipse), and lines with **Line** (↔ Across or ↕ Up and down, then set Length and Thickness). Change the page background in **Page and grid**.",
+      "Now use all three elements in the Design Lab. You can make dots and planets with **＋ Shape** (choose the ellipse), and lines with **Line** (↔ Across or ↕ Up and down, then set Length and Thickness). Change the page background in **Page and grid**.",
       {tip:"**To join stars on a slant,** select the line and use the **Rotate** slider (it moves in 15° steps), or type any angle in the **Angle °** box. Then drag the line so its ends touch the two stars. Dragging a corner only makes a line longer; it doesn’t tilt it. **⧉ Duplicate** makes many stars quickly."},
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u3-l1-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a night sky poster",
        prompt:"Make a poster for a free stargazing evening using only points, lines and shapes, with no photos. Small dots can be stars, a line can join some of them into a star pattern, and a large circle can be a planet. Keep the facts easy to read.",
        text:"**A night sky poster.**\n\nImagine that the Hilltop Astronomy Club invites everyone to look at Saturn through its telescopes.\n\n**Must include:** Stargazing Night · Look at Saturn through a telescope · Saturday, October 10 · 8 p.m. · Hilltop Park, upper field · Free · Telescopes provided\n\n**Element rules:** use only points (small circles), lines and shapes. No photos or ready-made symbols this time. Give each line a job: connect stars, separate the facts, or lead the eye to the title. Choose geometric or organic shapes on purpose.\n\n**Tip:** a dark blue page with light text and light dots looks like a night sky. Check that the facts are still easy to read.",
-       rubric:["Small dots (points) are used on purpose, for example as stars","At least one line has a clear job: it connects, separates or leads the eye","Every shape is clearly geometric or clearly organic, by choice","The title is easy to notice","The day, time and place are grouped and easy to read"]},
+       rubric:["Small dots (points) have a job, for example as stars","At least one line has a clear job: it connects, separates or leads the eye","Every shape is clearly geometric or clearly organic, by choice","The title is easy to notice","The day, time and place are grouped and easy to read"]},
       "When you finish, zoom out with **Fit** and look at the whole page. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -219,7 +219,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Space is an element too", body:[
-      {lead:"Beginners often fill every corner of a page. Experienced designers leave parts of it empty on purpose."},
+      {lead:"Beginners often fill every corner of a page. Experienced designers choose to leave parts of it empty."},
       "**Space** is the area around and between the things on a page. It is easy to ignore because it looks like “nothing”. But the eye reads space as strongly as ink. Space tells the reader where one group ends and the next begins, and it makes important things stand out.",
       {fig:'<svg viewBox="0 0 340 236"><rect class="d-panel" x="6" y="8" width="156" height="196" stroke-width="2"/><rect class="d-inkf" x="8" y="10" width="152" height="18"/><path class="d-softf" d="M8 32 H160 V36 H8 Z M8 40 H160 V44 H8 Z M8 48 H160 V52 H8 Z M8 56 H160 V60 H8 Z"/><rect class="d-lup" x="8" y="64" width="152" height="60" stroke-width="0"/><path class="d-softf" d="M8 128 H160 V132 H8 Z M8 136 H160 V140 H8 Z M8 144 H160 V148 H8 Z M8 152 H160 V156 H8 Z M8 160 H160 V164 H8 Z M8 168 H160 V172 H8 Z M8 176 H160 V180 H8 Z M8 184 H160 V188 H8 Z M8 192 H160 V196 H8 Z"/><rect class="d-panel" x="178" y="8" width="156" height="196" stroke-width="2"/><rect class="d-inkf" x="194" y="24" width="96" height="16"/><path class="d-softf" d="M194 48 H300 V52 H194 Z M194 56 H286 V60 H194 Z"/><rect class="d-lup" x="194" y="76" width="124" height="56" stroke-width="0"/><path class="d-softf" d="M194 148 H318 V152 H194 Z M194 156 H312 V160 H194 Z M194 164 H306 V168 H194 Z M194 180 H260 V184 H194 Z M194 188 H250 V192 H194 Z"/><text x="84" y="224" text-anchor="middle" font-weight="bold">A: crowded</text><text x="256" y="224" text-anchor="middle" font-weight="bold">B: room to breathe</text></svg>', alt:"Two page sketches with the same parts: a dark title bar, a few lines of text, a picture and more text. In A, everything touches the edges and the gaps are tiny, so it reads as one gray mass. In B, there are wide margins, a smaller title, a gap before and after the picture, and the text is split into two groups with space between them.", cap:"The same content twice. B removes nothing; it adds space."},
       "Page B is not emptier because it says less. It says the same things, but the space shows how they are organized: title, picture, main text, extra details.",
@@ -598,7 +598,7 @@ ICA.addUnit({
     {h:"Which balance for which job?", body:[
       {table:[["Balance","Feels","Good for"],["Symmetrical","Calm, formal, trustworthy","Invitations, certificates, memorial notices, official forms"],["Asymmetrical","Lively, modern, moving","Festivals, sports, music, apps, most websites"],["Radial","Focused, celebratory, complete","Badges, seals, logos, a single big announcement"]]},
       "Symmetry is not boring, and asymmetry is not always better. A symmetrical layout with strong contrast can be very striking. The question is what feeling the job needs.",
-      "Sometimes a designer avoids balance on purpose. A poster about stress, danger or change might put all the weight in one corner, so it feels like it is falling. Do it only when the feeling is part of the message."
+      "Sometimes a designer chooses to avoid balance. A poster about stress, danger or change might put all the weight in one corner, so it feels like it is falling. Do it only when the feeling is part of the message."
     ]},
     {h:"The rule of thirds", body:[
       "You may hear of the **rule of thirds**: divide a picture into three by three equal parts, and place important things on the lines or where they cross. The English artist John Thomas Smith gave it its name in 1797, in a book on landscape painting, long before photography.",
@@ -744,7 +744,7 @@ ICA.addUnit({
       "Your results may differ, because how big you made each difference matters a lot. That is the lesson: **small differences are weak**. If something should stand out, make the difference large and clear."
     ]},
     {h:"Strong contrast, not timid", body:[
-      "Watch out for timid contrast: a title that is only a little bigger than the text, or two grays that are almost the same. A timid difference looks like a mistake, not a choice. Robin Williams gives this advice in *The Non-Designer’s Design Book* (first published in 1994): if two things are not the same, make them **very** different.",
+      "Watch out for timid contrast: a title that is only a little bigger than the text, or two grays that are almost the same. A timid difference looks like a mistake. Robin Williams gives this advice in *The Non-Designer’s Design Book* (first published in 1994): if two things are not the same, make them **very** different.",
       {fig:'<svg viewBox="0 0 340 214"><rect class="d-panel" x="6" y="8" width="156" height="170" stroke-width="2"/><rect class="d-softf" x="20" y="24" width="96" height="9"/><path class="d-softf" d="M20 44 H146 V50 H20 Z M20 58 H140 V64 H20 Z M20 72 H146 V78 H20 Z M20 86 H134 V92 H20 Z M20 100 H146 V106 H20 Z M20 114 H128 V120 H20 Z M20 128 H142 V134 H20 Z M20 142 H118 V148 H20 Z"/><rect class="d-panel" x="178" y="8" width="156" height="170" stroke-width="2"/><rect class="d-inkf" x="192" y="22" width="126" height="34"/><rect class="d-inkf" x="192" y="62" width="80" height="34"/><path class="d-softf" d="M192 118 H308 V122 H192 Z M192 128 H300 V132 H192 Z M192 138 H306 V142 H192 Z M192 148 H290 V152 H192 Z M192 158 H260 V162 H192 Z"/><text x="84" y="202" text-anchor="middle" font-weight="bold">A: timid</text><text x="256" y="202" text-anchor="middle" font-weight="bold">B: strong</text></svg>', alt:"Two page sketches. In A, the title is a gray bar only a little thicker and darker than the gray lines of text below it, so it barely stands out. In B, the title is two very large dark blocks, the text below is small and light, and there is a clear gap between them.", cap:"A looks unsure. B makes the difference obvious."},
       "In page A, a reader might not even notice which line is the title. In page B, there is no doubt. B also uses more than one kind of contrast: size, value **and** space."
     ]},
@@ -784,7 +784,7 @@ ICA.addUnit({
       "Turn on **Squint test**: is Reserve the strongest shape? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Reserve button: dark teal (#1D5C63), full width, with white bold text, 18 px. Contrast: white on #1D5C63 is about 7.6:1, and the button against the white page is the same, about 7.6:1.\nCancel: no button shape. Gray text (#5F5F5F, about 6.4:1 on white), regular weight, below Reserve.\nHeader bar: changed from dark gray to a pale background with dark text, so it no longer competes with the button.\nPhoto: shorter (about 120 px tall instead of 190), with its opacity at about 40%, so it reads as a soft picture, not a loud block. (Pattern colors set to Custom, with two pale colors, works too.)\nThe text below the photo moved up to close the gap.\nWith the Squint test on, the dark Reserve button is now the strongest shape on the screen.", label:"Model answer to Your turn 3"},
+      {ex:"Reserve button: dark teal (#1D5C63), full width, with white bold text, 18 px. Contrast: white on #1D5C63 is about 7.6:1, and the button against the white page is the same, about 7.6:1.\nCancel: no button shape. Gray text (#5F5F5F, about 6.4:1 on white), regular weight, below Reserve.\nHeader bar: changed from dark gray to a pale background with dark text, so it no longer competes with the button.\nPhoto: shorter (about 120 px tall instead of 190), with its opacity at about 40%, so it reads as a soft picture. (Pattern colors set to Custom, with two pale colors, works too.)\nThe text below the photo moved up to close the gap.\nWith the Squint test on, the dark Reserve button is now the strongest shape on the screen.", label:"Model answer to Your turn 3"},
       "Reserve now has three kinds of contrast: value (dark among light), color (the only strong color on the screen) and weight (bold text). Making the header and the photo calmer was as important as making the button stronger. If you skipped the photo, turn on Squint test again: the photo probably still wins. Emphasis is about the difference between the focal point and the rest."
     ]},
     {h:"Common mistakes", body:[
@@ -912,7 +912,7 @@ ICA.addUnit({
     ]},
     {h:"How people scan", body:[
       "On screens, many people scan instead of reading every word. Eye-tracking studies by the Nielsen Norman Group found a common scanning shape they named the **F-pattern**: two quick sweeps across the top, then a look down the left side. Their 2017 report explains when it appears: the text gives people little help (no clear headings, no bold keywords, no lists), the reader wants to be quick, and the reader is not interested enough to read every word. NN/g calls the pattern bad for users, because people miss what is not on those paths.",
-      "So the F-pattern is not a layout to copy. It is a warning sign. Good hierarchy gives scanners something to hold on to: clear headings, short groups, and the key word at the start of each line. Unit 7 looks at reading paths and what eye-tracking does and doesn’t show.",
+      "So the F-pattern is a warning sign, and you shouldn’t copy it. Good hierarchy gives scanners something to hold on to: clear headings, short groups, and the key word at the start of each line. Unit 7 looks at reading paths and what eye-tracking does and doesn’t show.",
       "Reading direction also matters. Arabic and Hebrew readers usually scan from the right. Japanese and Chinese can be set vertically, read from top to bottom and right to left, and then the entry point moves too. Hierarchy follows the reader’s habits, not one fixed shape."
     ]},
     {h:"Rank the facts", body:[
@@ -937,7 +937,7 @@ ICA.addUnit({
       {lab:"design", tool:"poster", task:"d1u3-l6-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: build three levels",
        prompt:"Make the Riverside Clean-up Day poster with three clear levels of hierarchy. Use your ranking from Your turn 2. Build the levels with size, weight and space, check with the Squint test, then do a five-second test with someone, or with yourself after a break.",
        text:"**Build three levels.**\n\n**The facts:** Riverside Clean-up Day · Help clear the riverbank of litter · Saturday, September 19 · 9 a.m. to noon · Meet at the boathouse, River Road · Gloves, bags and grabbers provided · Free lunch for all volunteers · Children welcome with an adult · Organized by Friends of the River · friendsoftheriver.example\n\n**Your job:**\n1. Level 1: one item, very large.\n2. Level 2: two or three items, clearly smaller than level 1 but clearly bigger or bolder than level 3.\n3. Level 3: everything else, small and calm, grouped.\n4. Use at most one typeface family and at most two colors.\n5. Turn on **Squint test**. You should see three different levels.\n6. Show the poster to someone for five seconds, then hide it. Ask what they remember. **Alone?** Save, close the lab, and do something else for an hour or more. Then open the poster at 50% zoom (Zoom −), look for five seconds, close it, and write what you remember.",
-       rubric:["Level 1 is one item and it is noticed first","The day, time and place are at level 2 and easy to find together","Level 3 is small, calm and grouped","With the Squint test on, three levels are clearly different","In a five-second test (with a tester, or with me after a break), the event and the day were remembered"]},
+       rubric:["Level 1 is one item and it is noticed first","The day, time and place are at level 2 and easy to find together","Level 3 is small and grouped","With the Squint test on, three levels are clearly different","In a five-second test (with a tester, or with me after a break), the event and the day were remembered"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1028,7 +1028,7 @@ ICA.addUnit({
    learn:[
     {h:"Invisible lines", body:[
       {lead:"Look at any well-designed page and you will find invisible lines that many things share."},
-      "**[[design-alignment|Alignment]]** means placing elements so that their edges or centers line up along shared lines. In lesson 1 you met implied lines; alignment creates them on purpose. The eye follows these lines and sees order.",
+      "**[[design-alignment|Alignment]]** means placing elements so that their edges or centers line up along shared lines. In lesson 1 you met implied lines; alignment is one way to create them. The eye follows these lines and sees order.",
       {fig:'<svg viewBox="0 0 340 214"><rect class="d-panel" x="6" y="8" width="156" height="176" stroke-width="2"/><rect class="d-inkf" x="30" y="22" width="90" height="16"/><path class="d-softf" d="M18 50 H110 V56 H18 Z M18 62 H96 V68 H18 Z"/><rect class="d-lup" x="58" y="80" width="90" height="46" stroke-width="0"/><path class="d-softf" d="M40 138 H130 V144 H40 Z M24 154 H104 V160 H24 Z M70 168 H150 V174 H70 Z"/><rect class="d-panel" x="178" y="8" width="156" height="176" stroke-width="2"/><path class="d-rose" d="M194 14 V178" stroke-width="1.5" stroke-dasharray="4 4"/><rect class="d-inkf" x="194" y="22" width="90" height="16"/><path class="d-softf" d="M194 50 H290 V56 H194 Z M194 62 H278 V68 H194 Z"/><rect class="d-lup" x="194" y="80" width="124" height="46" stroke-width="0"/><path class="d-softf" d="M194 138 H290 V144 H194 Z M194 150 H276 V156 H194 Z M194 162 H284 V168 H194 Z"/><text x="84" y="204" text-anchor="middle" font-weight="bold">A: edges wander</text><text x="256" y="204" text-anchor="middle" font-weight="bold">B: one shared edge</text></svg>', alt:"Two page sketches with the same title, two short lines, a picture and three lines of text. In A, each element starts at a different distance from the left, so the left side looks ragged. In B, all of them start on one dashed vertical line, so the page looks ordered.", cap:"The same parts. In B, everything starts on one line (shown dashed)."},
       "Page B has not gained anything except one shared edge. That is enough to make it look intentional. A [[design-grid|grid]], which you met in Unit 2, is simply a set of these shared lines planned in advance."
     ]},
@@ -1038,7 +1038,7 @@ ICA.addUnit({
       "A **left edge** is the strongest kind of alignment in left-to-right languages, because the eye returns to the same place for every line. Centered text has no shared edge, so it works best for short things: a title, an invitation, a quote."
     ]},
     {h:"One main alignment", body:[
-      {key:"Choose one main alignment for a page, and break it only on purpose."},
+      {key:"Choose one main alignment for a page, and break it only for a reason."},
       "Beginners often mix alignments by accident. A title is centered, a paragraph is on the left, a date is on the right, and a logo floats somewhere else. Each choice may look fine alone, but together they share no lines.",
       {tip:"In the Design Lab, turn on **Grid** and **Snap** above the page. Blocks then jump to the column lines, so lining things up is quick."}
     ]},
@@ -1198,7 +1198,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Repeat to connect", body:[
-      {lead:"When something appears again and again, the eye connects every appearance. Designers use this on purpose."},
+      {lead:"When something appears again and again, the eye connects every appearance. Designers use this."},
       "**[[design-repetition|Repetition]]** means using the same color, typeface, shape, size, spacing or alignment more than once. It makes a page feel planned, and it makes a set of pages feel like a family.",
       {fig:'<svg viewBox="0 0 340 196"><rect class="d-panel" x="6" y="8" width="104" height="62" rx="2" stroke-width="2"/><rect class="d-inkf" x="14" y="16" width="60" height="9"/><rect class="d-lup" x="14" y="34" width="40" height="28" stroke-width="0"/><rect class="d-panel" x="118" y="8" width="104" height="62" rx="12" stroke-width="2"/><rect class="d-rose" x="140" y="18" width="60" height="12" stroke-width="0"/><circle class="d-gold" cx="200" cy="50" r="14" stroke-width="0"/><rect class="d-panel" x="230" y="8" width="104" height="62" rx="2" stroke-width="2"/><rect class="d-softf" x="262" y="52" width="62" height="10"/><path class="d-sage" d="M240 20 L262 44 L284 20 Z" stroke-width="0"/><rect class="d-panel" x="6" y="104" width="104" height="62" rx="6" stroke-width="2"/><rect class="d-inkf" x="14" y="112" width="60" height="9"/><rect class="d-lup" x="14" y="128" width="88" height="6" stroke-width="0"/><circle class="d-rose" cx="94" cy="152" r="8" stroke-width="0"/><rect class="d-panel" x="118" y="104" width="104" height="62" rx="6" stroke-width="2"/><rect class="d-inkf" x="126" y="112" width="48" height="9"/><rect class="d-lup" x="126" y="128" width="88" height="6" stroke-width="0"/><circle class="d-rose" cx="206" cy="152" r="8" stroke-width="0"/><rect class="d-panel" x="230" y="104" width="104" height="62" rx="6" stroke-width="2"/><rect class="d-inkf" x="238" y="112" width="70" height="9"/><rect class="d-lup" x="238" y="128" width="88" height="6" stroke-width="0"/><circle class="d-rose" cx="318" cy="152" r="8" stroke-width="0"/><text x="170" y="90" text-anchor="middle" font-weight="bold">A: each slide different</text><text x="170" y="188" text-anchor="middle" font-weight="bold">B: one system, repeated</text></svg>', alt:"Two rows of three small slides. In row A, every slide has a different corner shape, title position, color and shape, so they look unrelated. In row B, every slide has the same rounded corners, a dark title at the top left, a colored bar under it and a small round dot at the bottom right; only the title length changes.", cap:"Row B repeats the same layout, colors and shapes, so the three slides belong together."},
       "Repetition is what makes a [[design-system|design system]], which you met in Unit 2, work: the same buttons, colors and spacing on every screen. It also helps people learn. Once they know what a blue underlined word does, they know it everywhere."
@@ -1438,7 +1438,7 @@ ICA.addUnit({
       "Now use one dramatic change of scale in the Design Lab. A symbol can be resized like a shape: select it and drag a corner handle. Let it run off the edge of the page if you like.",
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u3-l9-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: scale for drama",
-       prompt:"Make a poster for a small-plants fair where scale is the main idea: one leaf or plant symbol huge, running off the page, and everything else small and calm. Keep the facts readable at 100% zoom.",
+       prompt:"Make a poster for a small-plants fair where scale is the main idea: one leaf or plant symbol huge, running off the page, and everything else small. Keep the facts readable at 100% zoom.",
        text:"**Scale for drama.**\n\nPicture the Tiny Plants Fair, which sells cactus, moss, succulents and miniature gardens.\n\n**Must include:** Tiny Plants Fair · Cactus, moss, succulents and miniature gardens · Sunday, May 3 · 10 a.m.–3 p.m. · Glasshouse Hall, Botanic Gardens · Free entry\n\n**Scale rules:**\n1. One element is huge: the leaf, flower or tree symbol, at least four times bigger than anything else, running off at least one edge.\n2. The title is the second biggest thing.\n3. Everything else is small, grouped, and in calm colors.\n4. Use a size scale for the text (for example ratio 1.5).\n5. Check at **100%** zoom: can you still read the smallest text comfortably?\n\n**The idea:** a huge plant for a fair about tiny plants is unexpected scale. Make it feel playful.",
        rubric:["One element is at least four times bigger than anything else","The huge element runs off at least one edge of the page","The title is clearly the second biggest thing","The text sizes follow clear steps","At 100% zoom, the smallest text is comfortable to read"]},
       "A model is at the start of the next part."
@@ -1573,7 +1573,7 @@ ICA.addUnit({
         "Draw it again, but leave **gaps** in the outline, for example at every corner.",
         "Draw it a third time with even bigger gaps. Keep going until it no longer reads as the thing.",
         "Look at all your versions at arm’s length. Which is the version with the most gaps that still works? Circle it.",
-        "**Alone?** That’s fine for this task. To check yourself, put the page away for an hour, then look again for two seconds only."
+        "**Alone?** To check yourself, put the page away for an hour, then look again for two seconds only."
       ]},
       "A model is at the start of the next part."
     ]},
@@ -1669,7 +1669,7 @@ ICA.addUnit({
   /* ===================== LESSON 12 · Gestalt in use: when principles compete ===================== */
   {id:"d1u3-l12", title:"Gestalt in use: when principles compete", minutes:70,
    hook:{q:"Sixteen dots: the columns are close together in pairs, and the rows are in two very different colors. What do most people see first?", options:["Pairs of columns, because spacing always wins","Rows, because color always wins","It depends on how strong each difference is"], answer:2,
-     reveal:"**It depends.** Proximity and similarity both group things, and when they point different ways, the stronger difference usually wins. Make the color difference stronger and more people see rows; make the gaps more unequal and more people see columns. This lesson is about using that on purpose."},
+     reveal:"**It depends.** Proximity and similarity both group things, and when they point different ways, the stronger difference usually wins. Make the color difference stronger and more people see rows; make the gaps more unequal and more people see columns. This lesson shows how to use that."},
    goals:[
      "Say what the Gestalt principles can and can’t claim, and correct common myths",
      "Predict which grouping wins when two principles compete, and test it",
@@ -1714,7 +1714,7 @@ ICA.addUnit({
       {list:[
         "With **similar** colors (version A), you will probably see **pairs of columns**. Proximity wins because the color difference is weak.",
         "With **very different** colors (version B), you are more likely to see **rows**. Similarity gets stronger as the color difference grows.",
-        "Results vary from person to person, and from one look to the next. That is normal for grouping, and it is why the principles are tendencies."
+        "Results vary from person to person, and from one look to the next. That is why the principles are tendencies."
       ]},
       "For design, the lesson is practical: when two principles fight, decide which grouping you want, then **strengthen** that one and **weaken** the other. If rows matter, make the row spacing smaller, or put each row in a band (common region)."
     ]},
@@ -1722,7 +1722,7 @@ ICA.addUnit({
       "A schedule is a perfect job for Gestalt principles: the reader must see which sessions belong together, and in what order.",
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u3-l10-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: organize a program",
-       prompt:"Make a program poster for a community science day. Use at least four Gestalt principles on purpose. Group the morning and the afternoon with panels and space. Style all the times alike. Join the sessions in order with a line.",
+       prompt:"Make a program poster for a community science day. Use at least four Gestalt principles. Group the morning and the afternoon with panels and space. Style all the times alike. Join the sessions in order with a line.",
        text:"**Organize a program.**\n\n**Title:** Community Science Day · Saturday, March 21 · Northside School · Free for all ages\n\n**Morning:** 10:00 Rocket launch (Field) · 10:30 Microscope corner (Room 4) · 11:30 Kitchen chemistry (Hall)\n\n**Afternoon:** 1:00 Star show (Gym) · 2:00 Robot race (Hall) · 3:00 Prize draw (Field)\n\n**Use at least four principles on purpose:**\n- **Common region:** a panel or box behind the morning, another behind the afternoon.\n- **Proximity:** sessions close together inside each group; a bigger gap between morning and afternoon.\n- **Similarity:** every time in the same style; every place in another style.\n- **Connectedness or continuity:** a line, or a row of dots, that joins the sessions in time order.\n\nAdd a symbol for each session if you like, all the same size and color.\n\n**To save time:** in each panel, put all three times in one text block (one per line), all three names in a second block, and all three places in a third. Give them the same size and line spacing, so the rows line up. That is about a dozen blocks instead of forty. You can save and come back later.",
        rubric:["Morning and afternoon are each inside their own panel or box","The gap between the two groups is bigger than the gaps inside them","Every time looks the same, and every place looks the same","A line or row of dots connects the sessions in order","With the Squint test on, two clear groups are visible"]},
       "A model is at the start of the next part."

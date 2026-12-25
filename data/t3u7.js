@@ -22,7 +22,7 @@ ICA.addUnit({
     {
       book:"dcss",
       where:"R for Social Scientists: “Before we Start”, “Introduction to R” and “Starting with Data”",
-      note:"Hands-on, gentle and built around a real (simplified) survey. Its “Starting with Data” episode reads the file with readr’s `read_csv()`; this unit uses base R’s `read.csv()`, which works the same way for a simple file."
+      note:"Hands-on and built around a real (simplified) survey. Its “Starting with Data” episode reads the file with readr’s `read_csv()`; this unit uses base R’s `read.csv()`, which works the same way for a simple file."
     }
   ],
   lessons:[
@@ -404,7 +404,7 @@ ICA.addUnit({
             },
             "**The free plan has limits.** Posit Cloud counts how many hours your projects are open each month, and the free plan includes a limited number. A project you leave open but idle is put to sleep after about 15 minutes, and those idle minutes still count, so close the browser tab when you finish. The current limits are on **posit.cloud/plans**; they have changed over the years.",
             {
-              warn:"With Posit Cloud, your files are stored on Posit’s servers. That is fine for practice data and open data. Don’t upload personal or confidential data, such as health records or people’s names and addresses, unless your organization has agreed it can go there. With R on your own computer, or in the Data Lab, the data stay on your device. Track 4, Unit 9 covers {{anonymisation|anonymizing data}}."
+              warn:"With Posit Cloud, your files are stored on Posit’s servers. You can do that with practice data and open data. Don’t upload personal or confidential data, such as health records or people’s names and addresses, unless your organization has agreed it can go there. With R on your own computer, or in the Data Lab, the data stay on your device. Track 4, Unit 9 covers {{anonymisation|anonymizing data}}."
             },
             "Posit Cloud opens in a phone’s browser, but RStudio was designed for big screens and a keyboard, so it is cramped on a phone. A tablet with a keyboard works much better. For phone practice, the Data Lab is easier.",
             "You may meet two more places. On many Chromebooks you can turn on Linux and run R in the **Terminal** app; then R runs on the Chromebook itself (the Apply task shows how). Some universities and companies run **RStudio Server**: the RStudio window runs on their own computer (a server), and you sign in to it in a browser, much like Posit Cloud.",
@@ -1023,7 +1023,7 @@ ICA.addUnit({
             how:[
               "Change one value in your vector to `NA` and run `mean()` again. You should see `NA`.",
               "Fix it with `na.rm = TRUE`, and count the missing values with `sum(is.na(…))`.",
-              "Write one honest sentence that reports the mean and the number of missing days."
+              "Write one sentence that reports the mean and the number of missing days."
             ],
             write:"The mean with na.rm = TRUE… My sentence…"
           }
@@ -1044,7 +1044,7 @@ ICA.addUnit({
           "R creates the missing name and carries on"
         ],
         answer:1,
-        reveal:"**Lines 1 and 2 run, then R stops at line 3.** R runs a script from the top, so lines before the mistake do their work. Line 4 never runs. A different kind of mistake, such as a missing parenthesis, stops R before it runs anything at all. This lesson shows how to read R’s messages calmly, find the line at fault, and get help when you are stuck."
+        reveal:"**Lines 1 and 2 run, then R stops at line 3.** R runs a script from the top, so lines before the mistake do their work. Line 4 never runs. A different kind of mistake, such as a missing parenthesis, stops R before it runs anything at all. This lesson shows how to read R’s messages, find the line at fault, and get help when you are stuck."
       },
       goals:[
         "Tell an error from a warning, and say what each does to your code",
@@ -1116,7 +1116,7 @@ ICA.addUnit({
             },
             "Two examples of the fourth row. `price <- 12,5` gives `unexpected ','`, because R reads a comma as “next item”, never as a decimal mark. `price <- 12.5 qty <- 4` on one line gives `unexpected symbol`: R expected the line to end after `12.5`, and then found another name. Put each command on its own line.",
             {h:"Your turn 1"},
-            "Make each error on purpose, so you recognize it later. In the R scratchpad, run these lines **one at a time**: type one line, press ▶ Run, read the message and the note under it, then delete the line and type the next.",
+            "Make each error yourself, so you recognize it later. In the R scratchpad, run these lines **one at a time**: type one line, press ▶ Run, read the message and the note under it, then delete the line and type the next.",
             {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {code:"Total\nMean(c(1, 2))\n\"3\" * 2\nprice <- 12,5", lang:"r", label:"Type one line at a time"},
             {
@@ -1271,7 +1271,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Practice reading and fixing errors on purpose.",
+        intro:"Practice reading and fixing errors.",
         tasks:[
           {
             t:"An error diary",
@@ -1462,7 +1462,7 @@ ICA.addUnit({
               ]
             },
             "`1:2` is the numbers 1 to 2, as in Unit 6’s `1:10`. Column names go in quotes inside the brackets, and several names go inside `c()`.",
-            "One more form. Without a comma, single brackets with a name, `bakery[\"price\"]`, give back a **data frame** with one column, not a vector. It prints as a little table, and `mean()` can’t average it. To get the values themselves, use `$` or `[ , \"price\"]`.",
+            "One more form. Without a comma, single brackets with a name, `bakery[\"price\"]`, give back a **data frame** with one column. It prints as a little table, and `mean()` can’t average it. To get the values themselves, use `$` or `[ , \"price\"]`.",
             "The rows part can also be a TRUE/FALSE question, as you did with vectors. Lesson 8 is all about that.",
             {h:"Your turn 4"},
             "Under your `pets` code, add these four lines. Before you run, write down what each one should give.",
@@ -1680,7 +1680,7 @@ ICA.addUnit({
             "The text starts with `\"` and ends with `\"` just before the `)`. Inside, each line of the file is one line of your code. Don’t put spaces after the commas inside the text: a CSV file doesn’t have them.",
             {h:"Your turn 2"},
             "In the R scratchpad, add the three-book code under your `walks` code and run it. Expected: the output above, with a mean of 373 pages.",
-            "Now break it on purpose. Change `474` to `474 pages` and run again:",
+            "Now break it. Change `474` to `474 pages` and run again:",
             {
               ex:"'data.frame':\t3 obs. of  3 variables:\n $ title : chr  \"Dune\" \"Emma\" \"Holes\"\n $ pages : chr  \"412\" \"474 pages\" \"233\"\n $ rating: int  5 4 5\n[1] NA\nWarning: argument is not numeric or logical: returning NA",
               label:"Expected output",
@@ -2701,7 +2701,7 @@ ICA.addUnit({
         q:"With our practice data, you run `hist(walks$minutes)` with nothing else inside the parentheses. What title does R put on the chart?",
         options:["No title", "“Histogram of walks$minutes”", "“minutes”", "“Walking club”"],
         answer:1,
-        reveal:"R writes **“Histogram of walks$minutes”**: it builds the title from your code, and the x-axis label is `walks$minutes` too. That is fine while you explore, but nobody else wants to read code on a chart. This lesson draws four kinds of chart with one function each, and adds a title, axis labels and colors with arguments."
+        reveal:"R writes **“Histogram of walks$minutes”**: it builds the title from your code, and the x-axis label is `walks$minutes` too. That works while you explore, but nobody else wants to read code on a chart. This lesson draws four kinds of chart with one function each, and adds a title, axis labels and colors with arguments."
       },
       goals:[
         "Draw a histogram with `hist()`, and change its bins with `breaks`",
@@ -3066,7 +3066,7 @@ ICA.addUnit({
               lang:"r",
               label:"walks.R"
             },
-            "In the Data Lab it runs from top to bottom each time you press ▶ Run. In RStudio, R for Data Science recommends restarting R now and then (**Session → Restart R**) and running the whole script again. If it still works from a clean start, everything the analysis needs is in the script, not just in your memory.",
+            "In the Data Lab it runs from top to bottom each time you press ▶ Run. In RStudio, R for Data Science recommends restarting R now and then (**Session → Restart R**) and running the whole script again. If it still works from a clean start, everything the analysis needs is in the script.",
             {
               key:"Read, check, summarize, compare fairly, chart, and only then fit a model. `cor()` measures how close points are to a line; `lm()` draws the line and gives its slope. Neither proves cause. Keep every step in a script so anyone can rerun it."
             },

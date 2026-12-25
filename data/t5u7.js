@@ -1,7 +1,7 @@
 /* Working with AI · Unit 7 · Final project: a responsible workflow */
 ICA.addUnit({
   id:"t5u7", track:"t5", n:7, title:"Final project: a responsible workflow", icon:"🛠️",
-  blurb:"Bring the whole track together in one small, useful project. You choose a real task, map which steps stay human, write privacy and checking rules, test the plan on old work, and finish with a one-page guide that a coworker could follow. A complete model, a library’s events bulletin, is built next to yours, lesson by lesson. You don’t need an AI account, and ready-made settings are included.",
+  blurb:"Bring the whole track together in one useful project. You choose a real task, map which steps stay human, write privacy and checking rules, test the plan on old work, and finish with a one-page guide that a coworker could follow. A complete model, a library’s events bulletin, is built next to yours, lesson by lesson. You don’t need an AI account, and ready-made settings are included.",
   goals:[
     "Choose a small, repeated task where AI help makes sense, and explain why",
     "Map a task step by step, and mark what a person must do or decide",
@@ -80,7 +80,7 @@ ICA.addUnit({
   /* ===================== LESSON 1 · Choose a real setting ===================== */
   {id:"t5u7-l1", title:"Choose a real setting", minutes:55,
    hook:{q:"In 2021, researchers in Sweden began a large test of AI in breast cancer screening. Radiologists, the doctors who read the images, were in short supply. What job did the AI get?", options:["Deciding which women had cancer","Sorting the images by risk and marking suspicious areas","Telling the women their results","Reading all the images alone at night"], answer:1,
-     reveal:"**Sorting and marking.** The software gave each set of images a risk score and marked areas to look at. Radiologists still read the images and decided whom to call back. The job was narrow, and people could check it. That is how a good AI project starts: with one small, clear job. In this lesson you choose yours."},
+     reveal:"**Sorting and marking.** The software gave each set of images a risk score and marked areas to look at. Radiologists still read the images and decided whom to call back. The job was narrow, and people could check it. That is how a good AI project starts: with one clear job. In this lesson you choose yours."},
    goals:[
      "Tell a setting, a task and a workflow apart",
      "Use four questions to choose a good first task",
@@ -176,7 +176,7 @@ ICA.addUnit({
       ". **Private details:** ",{t:"customers’ names and phone numbers", flag:false, why:"It helps to see on the card which details must stay out of the tool."},
       ". **The AI’s job:** ",{t:"write messages, answer calls and order parts", flag:true, why:"These are three jobs, and a first project should have only one."}]},
     {id:"t5u7-l1-x6", after:6, type:"number", q:"A language school’s Monday reminder takes 40 minutes to write. The office writes one in each of 38 school weeks. How many hours is that in a school year? Round to the nearest hour.", answer:25, tol:0.5, unit:"hours", why:"40 × 38 = 1,520 minutes, and 1,520 ÷ 60 ≈ **25 hours**. Now the office knows how much time it could be worth spending on planning and testing.", wrongs:[{v:1520, tol:1, why:"1,520 is the number of minutes. Divide it by 60 to get hours."},{v:15, tol:0.4, why:"You may have divided 1,520 by 100. An hour has 60 minutes, so divide by 60."}], hint2:"Multiply the minutes by the weeks, then divide by 60."},
-    {id:"t5u7-l1-x7", after:8, type:"explain", q:"A friend says, “Choose the biggest problem at work for your first AI project. That’s where it helps most.” What would you answer?", size:"3–4 sentences", model:"The biggest problem is often the one where a mistake hurts most, so it is a bad place to learn. I would start with a small job that comes back often, such as a weekly notice. I can check that against a calendar and fix mistakes before anyone reads them. When the workflow is tested and the team trusts it, we can look at something bigger.", points:["Says that big problems often have costly mistakes","Suggests a small task that comes back","Mentions something reliable to check against"]}
+    {id:"t5u7-l1-x7", after:8, type:"explain", q:"A friend says, “Choose the biggest problem at work for your first AI project. That’s where it helps most.” What would you answer?", size:"3–4 sentences", model:"The biggest problem is often the one where a mistake hurts most, so it is a bad place to learn. I would start with a short job that comes back often, such as a weekly notice. I can check that against a calendar and fix mistakes before anyone reads them. When the workflow is tested and the team trusts it, we can look at something bigger.", points:["Says that big problems often have costly mistakes","Suggests a small task that comes back","Mentions something reliable to check against"]}
    ],
    apply:{intro:"Decide which task you will use for the rest of the unit. A ready-made setting is just as good as your own.",
     tasks:[
@@ -208,7 +208,7 @@ ICA.addUnit({
     {h:"Follow one exam", body:[
       {lead:"Imagine one woman’s mammogram in the AI group of the MASAI trial."},
       "First, a person takes the images. Then the software gives them a score. In the trial’s first report, 36,815 exams scored 1 to 9, and each went to one radiologist. Another 2,875 exams scored 10. Those went to two radiologists.",
-      "The radiologist sees the score. On exams with higher scores, there are also marks on suspicious areas. Then the radiologist reads the images. If something looks wrong, the woman is called back for more tests. A radiologist makes that decision, not the software.",
+      "The radiologist sees the score. On exams with higher scores, there are also marks on suspicious areas. Then the radiologist reads the images. If something looks wrong, the woman is called back for more tests. A radiologist makes that decision.",
       "The team also chose *who* could read alone. Only radiologists with more than two years of screening experience read exams without a second reader.",
       "All of this was decided and written down in advance. It is a map: each step, in order, with someone responsible for it."
     ]},
@@ -519,7 +519,7 @@ ICA.addUnit({
       "The message gives the right fact first and says “we made a mistake”. It doesn’t say “the AI made a mistake”. The school sent the reminder, so the school answers for it. The last sentence may be sent only after someone has checked the rest again."
     ]},
     {h:"Where you’ll see this", body:[
-      {list:["**In software:** a “beta” version is a test with real users who know that it is a test.","**At home:** you try a new recipe on an ordinary evening, not on the day of the wedding.","**In news reports:** “The system was 95% accurate.” Ask: on which cases, who counted, and what happened to the other 5%?"]}
+      {list:["**In software:** a “beta” version is a test with real users who know that it is a test.","**At home:** you try a new recipe on an ordinary evening, long before the wedding.","**In news reports:** “The system was 95% accurate.” Ask: on which cases, who counted, and what happened to the other 5%?"]}
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Testing with real customers first","Test on old work, where you know the answers"],["Testing only easy cases","Add exceptions, gaps and changes"],["Final test on the examples you used for fixing","Use examples that the workflow has never met"],["Setting the pass bar after the results","Write it first, and keep it"],["Blaming the tool in the correction","Say “we made a mistake”, and put it right"]]}
@@ -617,7 +617,7 @@ ICA.addUnit({
     {h:"Try it on a reader", body:[
       "You know what your guide means, so you can’t see its gaps. Ask someone who hasn’t read it. Unit 8 of Writing Craft teaches this in full ({{testing-with-readers}}). The US government’s plain language guide describes a simple method called [[paraphrase-testing|paraphrase testing]]: people read a part, and then say in their own words what it means. If they get it wrong, you change the text.",
       "That guide suggests 6 to 9 readers, for texts that many people will use. For one office page, borrow the idea in a small way: ask one or two people.",
-      {ol:["Give them the page. Don’t explain anything.","Ask: “What would you do first? What next?”","Ask: “When would you stop?”","Don’t correct them. Write down where they hesitate or guess.","Fix the page, not the reader."]},
+      {ol:["Give them the page. Don’t explain anything.","Ask: “What would you do first? What next?”","Ask: “When would you stop?”","Don’t correct them. Write down where they hesitate or guess.","If the reader gets stuck, change the page."]},
       {ex:"A group leader reads the library’s guide and asks, “What if the calendar is wrong? We moved our event by phone last month.” The guide has no answer. So step 5 gets a second sentence: “If a leader changes a date, correct the calendar first.”", label:"Model project: what one reader found"}
     ]},
     {h:"A shorter model: a clinic leaflet", body:[
@@ -685,7 +685,7 @@ ICA.addUnit({
       {t:"A coworker prefers a different font", b:1, why:"A new font doesn’t change the work or its risks."},
       {t:"Your workplace has a new rule about customer data", b:0, why:"The guide says what may go into the tool, and after the new rule it may allow too much."},
       {t:"The bulletin went out on time again, with no corrections", b:1, why:"The workflow is doing what it should, so the normal date is fine."}]},
-    {id:"t5u7-l5-x7", after:9, type:"explain", q:"A friend is about to start using AI for a task at work. You have two minutes. Which three habits from this track would you pass on, and why?", size:"4–6 sentences", model:"First, start with one small task that you can check, because you will learn with cheap mistakes. Second, take out names and private details before you paste anything, because you can’t take them back. Third, compare the result with a real source, such as a calendar or a price list. A text can sound perfect and still have a wrong date in it. Your name is on the result, not the tool’s.", points:["Names three clear habits","Gives a reason for each habit","Uses at least one concrete example","Says that the person stays responsible"]}
+    {id:"t5u7-l5-x7", after:9, type:"explain", q:"A friend is about to start using AI for a task at work. You have two minutes. Which three habits from this track would you pass on, and why?", size:"4–6 sentences", model:"First, start with one small task that you can check, because you will learn with cheap mistakes. Second, take out names and private details before you paste anything, because you can’t take them back. Third, compare the result with a real source, such as a calendar or a price list. A text can sound perfect and still have a wrong date in it. Your name is on the result.", points:["Names three clear habits","Gives a reason for each habit","Uses at least one concrete example","Says that the person stays responsible"]}
    ],
    apply:{intro:"Finish your project. You will have a guide that you can keep and use.",
     tasks:[
@@ -778,7 +778,7 @@ ICA.addUnit({
       {t:"A limit that is set before the work starts", ok:true, why:"One example is “Never paste a phone number.” The rule already exists when the work starts, so nobody has to decide in a hurry."},
       {t:"A person who watches the AI tool all day", why:"A guardrail is a limit or a rule, so it isn’t a person."},
       {t:"A report about mistakes that were made last month", why:"A report like this is a log. It can help you write better guardrails."}]},
-    {id:"t5u7-q14", lesson:"t5u7-l3", level:1, q:"Which of these is a rule, and not only a wish?", options:[
+    {id:"t5u7-q14", lesson:"t5u7-l3", level:1, q:"Which of these is a clear rule?", options:[
       {t:"“Be sensible about what you share with the tool.”", why:"Each person has a different idea of what’s “sensible”."},
       {t:"“Quality comes first in everything we send out.”", why:"It sounds good, but it doesn’t tell anyone what to do."},
       {t:"“Handle customers’ data with respect and care.”", why:"You couldn’t tell by looking at the work whether someone followed this."},

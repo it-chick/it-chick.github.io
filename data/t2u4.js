@@ -1,7 +1,7 @@
 /* Track 2 · Unit 4 · First steps in JavaScript */
 ICA.addUnit({
   id:"t2u4", track:"t2", n:4, title:"First steps in JavaScript", icon:"⚡",
-  blurb:"JavaScript is the language that makes web pages respond. You write it yourself from the first lesson, in the Web Lab on a phone or in a browser on a computer. You learn how it stores values, works with text and numbers, makes decisions and repeats work. Then functions and objects keep your code tidy, and you change a page when someone taps a button. All along, you practice a calm way of reading error messages.",
+  blurb:"JavaScript is the language that makes web pages respond. You write it yourself from the first lesson, in the Web Lab on a phone or in a browser on a computer. You learn how it stores values, works with text and numbers, makes decisions and repeats work. Then functions and objects keep your code tidy, and you change a page when someone taps a button. All along, you practice reading error messages.",
   goals:[
     "Explain what JavaScript does on a web page, write a script with `console.log`, and read an error message without panic",
     "Store text, numbers and true-or-false values in well-named `const` and `let` variables, and predict surprises such as `0.1 + 0.2` and `\"5\" + 1`",
@@ -40,7 +40,7 @@ ICA.addUnit({
     ]},
     {h:"Your first script", body:[
       "In a web page, JavaScript goes inside a **`<script>` element**: an opening tag `<script>`, the JavaScript, and a closing tag `<\/script>`. Everything between the two tags is JavaScript, not HTML.",
-      "Your first instruction is `console.log(…)`. It writes a message to the **[[console|Console]]**. The Console is a place for messages meant for the person who writes the code, not for visitors. Visitors never see it.",
+      "Your first instruction is `console.log(…)`. It writes a message to the **[[console|Console]]**. The Console is a place for messages to the person who writes the code. Visitors never see it.",
       {code:'console.log("Hello from JavaScript");', lang:"js", label:"One line of JavaScript"},
       {ol:[
         "`console.log` is the name of a command that is built into every browser. It is all lower case.",
@@ -128,7 +128,7 @@ ICA.addUnit({
         "**“JavaScript runs on the website’s server.”** A page’s JavaScript runs in your browser, on your device. Some sites also run JavaScript on their servers, but that is separate code.",
         "**“Visitors see `console.log` messages.”** They don’t. The Console is for the person who writes the code.",
         "**“`console.log(\"2 + 2\")` shows 4.”** The quotes make it text, so it shows `2 + 2`. Without quotes, `console.log(2 + 2)` shows 4.",
-        "**“A comment is a kind of error.”** JavaScript skips comments on purpose. They are notes for people."
+        "**“A comment is a kind of error.”** JavaScript skips comments. They are notes for people."
       ]}
     ]}
    ],
@@ -179,12 +179,12 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · Reading error messages ===================== */
   {id:"t2u4-l6", title:"Reading error messages", minutes:65,
-   hook:{q:"A script has three lines. Line 1 logs `A`. Line 2 uses a name that was never created (a typo). Line 3 logs `C`. What appears in the Console?", options:["Nothing at all","`A`, then an error message","`A`, an error message, then `C`","`A` and `C`, with a warning about line 2"], answer:1, reveal:"`A` appears, then an error message about line 2, and `C` never appears. JavaScript ran line 1, met a problem on line 2 and stopped there. Some mistakes stop a script before even line 1 runs. In this lesson you make both kinds on purpose, and learn to read what JavaScript says about them."},
+   hook:{q:"A script has three lines. Line 1 logs `A`. Line 2 uses a name that was never created (a typo). Line 3 logs `C`. What appears in the Console?", options:["Nothing at all","`A`, then an error message","`A`, an error message, then `C`","`A` and `C`, with a warning about line 2"], answer:1, reveal:"`A` appears, then an error message about line 2, and `C` never appears. JavaScript ran line 1, met a problem on line 2 and stopped there. Some mistakes stop a script before even line 1 runs. In this lesson you make both kinds, and learn to read what JavaScript says about them."},
    goals:[
      "Open a page that shows JavaScript’s error messages, on a phone or a computer",
      "Read an error’s three parts: its type, its message and its line",
      "Tell a syntax error (nothing runs) from a runtime error (earlier lines ran)",
-     "Fix mistakes with a calm routine, one error at a time"
+     "Fix mistakes with a simple routine, one error at a time"
    ],
    learn:[
     {h:"Where to read error messages", body:[
@@ -200,7 +200,7 @@ ICA.addUnit({
       {code:'console.log("Start");\nconsole.log(visitorCount);\nconsole.log("End");', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
       {ol:[
         "Open the **Blank page** (the **Try in Web Lab** link above) and go to the **JavaScript** tab. Delete what’s there.",
-        "Type the three lines. Line 2 has no quotes on purpose: `visitorCount` is a name, and nothing has that name.",
+        "Type the three lines. Line 2 has no quotes: `visitorCount` is a name, and nothing has that name.",
         "Look at the Console: `Start`, then a ⚠ message. Then tap **Check my code** and read **JavaScript stopped with an error**."
       ]},
       {ex:"JavaScript · line 2\nReferenceError: visitorCount is not defined", label:"What Check my code shows", mono:true},
@@ -239,12 +239,12 @@ ICA.addUnit({
       "For example, `Console.log(\"Ready\");` with a capital C gives `ReferenceError: Console is not defined`: there is nothing called `Console`. But `console.Log(\"Ready\");` gives `TypeError: console.Log is not a function`. The `console` part exists, but it has no command called `Log`. You meet TypeErrors properly from Lesson 3 on.",
       {tip:"A quote that is never closed, or a curly quote (“ ”) from a notes app, gives `SyntaxError: Invalid or unexpected token`. A token is one word or symbol of code. **Check my code** also warns you about curly quotes."}
     ]},
-    {h:"A calm routine", body:[
+    {h:"A routine for errors", body:[
       {key:"Read the place, the type and the message. Look at that line and the line before it. Fix the first error first, then check again. Later errors are often caused by the first one."},
       "When a script has several mistakes, JavaScript reports only one at a time. A syntax error is always reported first, because the engine finds it before it runs anything. Fix it, check again, and the next error appears, if there is one.",
       {h:"Your turn 3"},
       "This shopping list has **two** mistakes. Type it in the JavaScript tab exactly as shown, mistakes included. Delete your old lines first.",
-      {code:'console.log("Shopping list");\nconsole.log("Bread");\nconsol.log("Milk");\nconsole.log("Eggs";', lang:"js", label:"Type this (two mistakes on purpose)", weblab:"wl-scratch"},
+      {code:'console.log("Shopping list");\nconsole.log("Bread");\nconsol.log("Milk");\nconsole.log("Eggs";', lang:"js", label:"Type this (it has two mistakes)", weblab:"wl-scratch"},
       {ol:[
         "Tap **Check my code**. Which line does the error point to? Which type is it? Is there any Console output?",
         "Fix that line and tap **Check my code** again. A different error appears. Read its line and type, and fix it too.",
@@ -323,7 +323,7 @@ ICA.addUnit({
     ]},
     {id:"t2u4-l6-x4", type:"explain", q:"Explain the difference between a syntax error and a runtime error. Say which lines of a script run in each case.", after:2, hint:"When does the engine find each kind of mistake: before it runs anything, or while it runs?", model:"A syntax error means the code breaks the grammar of the language, for example a missing bracket or a quote that is never closed. The engine reads the whole script before running it, so it finds the problem first. No line of the script runs, not even the lines before the mistake. A runtime error happens while valid code is running, for example when a line uses a name that doesn’t exist (a ReferenceError). The lines before that line have already run, and the lines after it don’t run.", points:["Says a syntax error breaks the grammar (for example a missing bracket)", "Says nothing in the script runs with a syntax error", "Says a runtime error happens while the code runs", "Says lines before a runtime error run, and lines after it don’t"]}
    ],
-   apply:{intro:"Make error messages familiar by causing them on purpose. The second task needs a computer.", tasks:[
+   apply:{intro:"Cause error messages yourself, so that you recognize them later. The second task needs a computer.", tasks:[
      {t:"Break it three ways", how:[
        "On the Blank page, in the **JavaScript** tab, delete everything and write three `console.log` lines of your own. Make sure all three appear in the Console.",
        "Delete the closing quote in line 2. Tap **Check my code**. Note the error type, the line and whether anything appeared under Console output. Put the quote back.",
@@ -409,7 +409,7 @@ ICA.addUnit({
       "JavaScript has two special values that mean “no real value here”. They turn up in different ways:",
       {list:[
         "**[[undefined|`undefined`]]** is what JavaScript gives you when nothing has been set yet. A `let` declared with no value holds `undefined`. Think “not filled in yet”.",
-        "**[[null-value|`null`]]** is a value that people (and browser features) use on purpose to say “empty”. Think “deliberately nothing”. Lesson 10 shows the browser giving back `null` when it can’t find part of a page."
+        "**[[null-value|`null`]]** is a value that people (and browser features) use to say “empty”. Think “deliberately nothing”. Lesson 10 shows the browser giving back `null` when it can’t find part of a page."
       ]},
       {code:'let nextEvent;\nconsole.log(nextEvent);\n\nnextEvent = null;  // we checked: nothing planned\nconsole.log(nextEvent);\n\nnextEvent = "Seed swap";\nconsole.log(nextEvent);', lang:"js", label:"Two kinds of nothing"},
       {ex:"undefined\nnull\nSeed swap", label:"Console output", mono:true},
@@ -526,7 +526,7 @@ ICA.addUnit({
       {ex:"Seats: 4\n34", label:"Console output", mono:true},
       "`\"3\" + 4` gives `34`, not 7, because `\"3\"` is a string. Lesson 5 explains these number surprises in detail.",
       {h:"Your turn 1"},
-      "In the **JavaScript** tab, delete the old lines and type these. One of the lines has a missing space on purpose:",
+      "In the **JavaScript** tab, delete the old lines and type these. One of the lines has a missing space:",
       {code:'const dish = "lentil soup";\nconst price = 6;\nconsole.log("Today:" + dish);\nconsole.log("Price: " + price);', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"Today:lentil soup\nPrice: 6", label:"Expected Console output", mono:true},
       "Now add the missing space: change `\"Today:\"` to `\"Today: \"`. The first line in the Console should now read `Today: lentil soup`."
@@ -578,7 +578,7 @@ ICA.addUnit({
       "People often type names with extra spaces or odd capitals. A few methods tidy them up:",
       {code:'const typed = "  amara okafor ";\nconst clean = typed.trim();\nconst badge = clean.toUpperCase();\nconsole.log(`Name: ${badge}`);\nconsole.log(`Letters and spaces: ${clean.length}`);', lang:"js", label:"A name badge"},
       {ex:"Name: AMARA OKAFOR\nLetters and spaces: 12", label:"Console output", mono:true},
-      "Each line does one small job and stores the result under a clear name. This makes the code easy to read and easy to check: you can log any of the names to see the value at that step.",
+      "Each line does one job and stores the result under a clear name. This makes the code easy to read and easy to check: you can log any of the names to see the value at that step.",
       {h:"Your turn 4"},
       "Write this one yourself in the **JavaScript** tab. A locker code was typed as `\"  ab12 \"`.",
       {ol:[
@@ -624,7 +624,7 @@ ICA.addUnit({
       ["`name.includes(\"lucía\")`","`false`","For `includes`, a capital L and a small l are different letters, and this name starts with a capital L."]
     ]}
    ],
-   apply:{intro:"Build a small piece of text from variables, and check it character by character.", tasks:[
+   apply:{intro:"Build a piece of text from variables, and check it character by character.", tasks:[
      {t:"An event notice", how:[
        "On the Blank page, in the **JavaScript** tab, declare three `const` variables: a person’s name, an event (for example `\"the choir concert\"`) and a number of days until it.",
        "Log one sentence with a template literal, such as `Hi Oluwaseun, the choir concert is in 5 days.`",
@@ -681,7 +681,7 @@ ICA.addUnit({
       "For display, round the result with the method `toFixed(…)`. The number in the parentheses is how many decimal places you want:",
       {code:'const total = 0.1 + 0.2;\nconsole.log(total);\nconsole.log(total.toFixed(2));\nconsole.log(typeof total.toFixed(2));\nconsole.log((19.99 * 3).toFixed(2));', lang:"js", label:"Rounding for display"},
       {ex:"0.30000000000000004\n0.30\nstring\n59.97", label:"Console output", mono:true},
-      "Notice line 3: `toFixed` gives back a **string**, `\"0.30\"`. That is fine for showing to people. Do your math with the numbers, and use `toFixed` only at the end, for display. For money, many programs count in whole cents (or yen, or pence) and divide only for display.",
+      "Notice line 3: `toFixed` gives back a **string**, `\"0.30\"`. That works for showing to people. Do your math with the numbers, and use `toFixed` only at the end, for display. For money, many programs count in whole cents (or yen, or pence) and divide only for display.",
       {h:"Your turn 2"},
       "Three coffees cost 3.2, 2.9 and 4.1. Type this in the **JavaScript** tab, in place of the old lines:",
       {code:'const total = 3.2 + 2.9 + 4.1;\nconsole.log(total);\nconsole.log(total.toFixed(2));\nconsole.log(`Total: ${total.toFixed(2)}`);', lang:"js", label:"Type this", weblab:"wl-scratch"},
@@ -715,7 +715,7 @@ ICA.addUnit({
       {list:[
         "`\"5\" + 1`: one side is a string, so `+` joins: `\"51\"`.",
         "`\"5\" * 1` and `\"5\" - 1`: `*` and `-` only work on numbers, so `\"5\"` becomes the number 5 first.",
-        "`Number(…)` converts on purpose. `Number(\"5\")` is the number 5, so adding 1 gives 6.",
+        "`Number(…)` converts when you ask for it. `Number(\"5\")` is the number 5, so adding 1 gives 6.",
         "`Number(\"12 kg\")` is NaN, because `\"12 kg\"` isn’t a number. And `Number(\"\")` (an empty string) is 0, which surprises many people."
       ]},
       "This matters on real pages. Whatever someone types into a box on a page reaches JavaScript **as a string**, even when it is digits. Add 12 and 8 typed into two boxes with `+`, and you get `\"128\"` instead of 20. Convert first with `Number(…)`, then check that the result isn’t NaN. Lesson 11 does exactly this.",
@@ -757,7 +757,7 @@ ICA.addUnit({
       ["`\"five\" * 2`","`NaN`","JavaScript can’t turn \"five\" into a number, so the result is NaN, which means “not a number”."],
       ["`0.1 + 0.2`","`0.30000000000000004`","A computer can’t store 0.1 and 0.2 exactly in binary, so the sum is very slightly off."]
     ]},
-    {id:"t2u4-l2-x8", type:"explain", after:3, q:"Kenji’s page adds the numbers typed into two boxes. He types 3 and 2 and the page shows 32. Explain why, and how to fix it.", hint:"What type is a value typed into a form box? What does `+` do with that type?", model:"Whatever someone types into a form box reaches JavaScript as a string, even if it is digits, so the values are `\"3\"` and `\"2\"`. The `+` operator prefers joining strings, so it glues them together as text: `\"32\"`. This quiet conversion is called type coercion; other operators such as `*` and `-` convert to numbers instead, which is why the bug is easy to miss. The fix is to convert each value on purpose with `Number(…)` before adding, then check the result isn’t `NaN` (and that the box wasn’t empty).", points:["Says values from form boxes are strings", "Says `+` joins strings instead of adding", "Fixes it by converting with `Number(…)` before adding", "Mentions checking for NaN or empty boxes"]}
+    {id:"t2u4-l2-x8", type:"explain", after:3, q:"Kenji’s page adds the numbers typed into two boxes. He types 3 and 2 and the page shows 32. Explain why, and how to fix it.", hint:"What type is a value typed into a form box? What does `+` do with that type?", model:"Whatever someone types into a form box reaches JavaScript as a string, even if it is digits, so the values are `\"3\"` and `\"2\"`. The `+` operator prefers joining strings, so it glues them together as text: `\"32\"`. This automatic conversion is called type coercion; other operators such as `*` and `-` convert to numbers instead, which is why the bug is easy to miss. The fix is to convert each value yourself with `Number(…)` before adding, then check the result isn’t `NaN` (and that the box wasn’t empty).", points:["Says values from form boxes are strings", "Says `+` joins strings instead of adding", "Fixes it by converting with `Number(…)` before adding", "Mentions checking for NaN or empty boxes"]}
    ],
    apply:{intro:"Use numbers for a real job, and catch the surprises. Use the Web Lab, or `script.js` on a computer.", tasks:[
      {t:"Split a restaurant bill", how:[
@@ -794,7 +794,7 @@ ICA.addUnit({
       ]},
       {code:'console.log(5 === 5);\nconsole.log("5" === 5);\nconsole.log("5" == 5);\nconsole.log(3 !== 4);\nconsole.log(10 >= 10);', lang:"js", label:"Comparisons give booleans"},
       {ex:"true\nfalse\ntrue\ntrue\ntrue", label:"Console output", mono:true},
-      "**[[strict-equality|Strict equality]], `===`,** is the one to use. Remember: one `=` assigns a value, and three `===` compare. The older **loose equality**, `==`, converts values before comparing, with rules few people remember: `\"\" == 0` is true, and so is `\"0\" == 0`, but `\"\" == \"0\"` is false. Use `===`, and convert on purpose with `Number(…)` when you need to.",
+      "**[[strict-equality|Strict equality]], `===`,** is the one to use. Remember: one `=` assigns a value, and three `===` compare. The older **loose equality**, `==`, converts values before comparing, with rules few people remember: `\"\" == 0` is true, and so is `\"0\" == 0`, but `\"\" == \"0\"` is false. Use `===`, and convert with `Number(…)` when you need to.",
       "Two more surprises connect to Lesson 5. `0.1 + 0.2 === 0.3` is false, because the sum is very slightly off. And `NaN === NaN` is false: NaN is the only value that isn’t equal to itself. That is why you test it with `Number.isNaN(…)`.",
       "Strings compare too, character by character, in the order of each character’s code number. That gives some surprises:",
       {code:'console.log("apple" < "banana");\nconsole.log("Zebra" < "apple");\nconsole.log("10" < "9");\nconsole.log(10 < 9);', lang:"js", label:"Comparing strings"},
@@ -872,7 +872,7 @@ ICA.addUnit({
       {code:'const nickname = "";\nif (nickname) {\n  console.log(`Hi, ${nickname}`);\n} else {\n  console.log("Hi, friend");\n}', lang:"js", label:"An empty string is falsy"},
       {ex:"Hi, friend", label:"Console output", mono:true},
       "`if (nickname)` reads as “if there is a nickname”. The empty string is falsy, so the `else` block runs.",
-      {warn:"The zero trap: if someone orders `0` plates, `if (plates)` treats it like “no answer”, because 0 is falsy. When 0 is a real answer, compare on purpose: `if (plates >= 0)`."},
+      {warn:"The zero trap: if someone orders `0` plates, `if (plates)` treats it like “no answer”, because 0 is falsy. When 0 is a real answer, compare the number: `if (plates >= 0)`."},
       {h:"Your turn 4"},
       "Type the nickname program in the **JavaScript** tab: the Console should show `Hi, friend`. Then try two changes, one at a time:",
       {ol:[
@@ -917,7 +917,7 @@ ICA.addUnit({
       {t:"JavaScript shows an error, because `if` needs a boolean", why:"`if` accepts any value and converts it, so there’s no error. With 0, the code just takes the wrong branch."},
       {t:"It depends on the browser", why:"The language standard says what is truthy and falsy, so every browser does the same."}
     ]},
-    {id:"t2u4-l3-x8", type:"explain", after:4, q:"A quiz checks `if (answer == 0)`, where `answer` is read from a text box. Someone leaves the box empty and is marked as answering 0. Explain why, and how `===` helps.", hint:"What does an empty box give you? What does `==` do before it compares?", model:"A text box’s value is a string, and an empty box gives the empty string `\"\"`. Loose equality, `==`, converts values before comparing, using rules few people remember, and `\"\" == 0` is true, so the empty answer counts as 0. Strict equality, `===`, asks whether the type and the value are both the same, without converting: `\"\" === 0` is false. So use `===`, convert on purpose with `Number(…)` when you need a number, and check for an empty box first, since `Number(\"\")` is also 0.", points:["Says the empty box gives the empty string", "Says `==` converts before comparing, so `\"\" == 0` is true", "Says `===` compares type and value without converting", "Suggests converting on purpose and checking for an empty box"]}
+    {id:"t2u4-l3-x8", type:"explain", after:4, q:"A quiz checks `if (answer == 0)`, where `answer` is read from a text box. Someone leaves the box empty and is marked as answering 0. Explain why, and how `===` helps.", hint:"What does an empty box give you? What does `==` do before it compares?", model:"A text box’s value is a string, and an empty box gives the empty string `\"\"`. Loose equality, `==`, converts values before comparing, using rules few people remember, and `\"\" == 0` is true, so the empty answer counts as 0. Strict equality, `===`, asks whether the type and the value are both the same, without converting: `\"\" === 0` is false. So use `===`, convert with `Number(…)` when you need a number, and check for an empty box first, since `Number(\"\")` is also 0.", points:["Says the empty box gives the empty string", "Says `==` converts before comparing, so `\"\" == 0` is true", "Says `===` compares type and value without converting", "Suggests converting with `Number(…)` and checking for an empty box"]}
    ],
    apply:{intro:"Write two decision programs and test them at their edges.", tasks:[
      {t:"Your own price rules", how:[
@@ -957,7 +957,7 @@ ICA.addUnit({
         "`guests[0]` is the **first** item. The last item’s index is always `length - 1`, because counting started at 0.",
         "`length` is a property: how many items there are.",
         "`push(…)` is a method that adds an item to the end. `includes(…)` asks whether a value is in the list.",
-        "Asking for an index that doesn’t exist, such as `guests[9]`, gives `undefined`, not an error. So a typo here is easy to miss.",
+        "Asking for an index that doesn’t exist, such as `guests[9]`, gives `undefined` without an error. So a typo here is easy to miss.",
         "The array is a `const`, yet `push` still works. `const` only stops the **name** from pointing to a different array. The array’s contents can still change."
       ]},
       "Why start at 0? The index says **how far from the start** an item is. The first item is 0 steps along.",
@@ -999,7 +999,7 @@ ICA.addUnit({
       "Inside the block, `steps[i]` is the item at position `i`, and `i + 1` turns 0, 1, 2 into the human numbers 1, 2, 3.",
       "The condition is `i < steps.length`, not `<=`. With `<=`, the loop would also run with `i` equal to 3, and log `4. undefined`. This is the classic **[[off-by-one|off-by-one]]** mistake: one round too many, or one too few.",
       {h:"Your turn 3"},
-      "Type the numbered steps in the **JavaScript** tab, from top to bottom, with your own four recipe steps. The Console should show four numbered lines. Then make the off-by-one mistake on purpose:",
+      "Type the numbered steps in the **JavaScript** tab, from top to bottom, with your own four recipe steps. The Console should show four numbered lines. Then make the off-by-one mistake yourself:",
       {ol:[
         "Change `<` to `<=` in the loop’s parentheses. There is now a fifth line: `5. undefined`. The loop ran with `i` equal to 4, and `steps[4]` doesn’t exist. (Inside a template literal, `undefined` becomes the word “undefined”.)",
         "Change `<=` back to `<`."
@@ -1163,7 +1163,7 @@ ICA.addUnit({
       {tip:"Anything after a `return` in the same block never runs."},
       {h:"Your turn 3"},
       "In the **JavaScript** tab, delete the old lines and type this broken function:",
-      {code:'function areaOf(width, height) {\n  width * height;\n}\nconst area = areaOf(3, 5);\nconsole.log(`Area: ${area}`);\nconsole.log(`Twice: ${area * 2}`);', lang:"js", label:"Type this (broken on purpose)", weblab:"wl-scratch"},
+      {code:'function areaOf(width, height) {\n  width * height;\n}\nconst area = areaOf(3, 5);\nconsole.log(`Area: ${area}`);\nconsole.log(`Twice: ${area * 2}`);', lang:"js", label:"Type this (it has a mistake)", weblab:"wl-scratch"},
       "You should see `Area: undefined` and `Twice: NaN`. The function worked out 15, but didn’t return it, and `undefined * 2` is NaN. Now add the word `return` at the start of line 2. Expected: `Area: 15` and `Twice: 30`."
     ]},
     {h:"Scope: where names can be seen", body:[
@@ -1529,7 +1529,7 @@ ICA.addUnit({
      "Keep a value between clicks in a variable outside the listener",
      "Read what someone typed with `value`, at the moment of the click, and convert it with `Number(…)`",
      "Build a small working tool that checks its input",
-     "Debug a page with a calm routine, `console.log` and the error messages"
+     "Debug a page step by step with `console.log` and the error messages"
    ],
    learn:[
     {h:"Events and listeners", body:[
@@ -1582,7 +1582,7 @@ ICA.addUnit({
     {h:"Reading what people type", body:[
       "A text box is an `<input>` element. What is typed in it right now is its **`value`** property. Read it **inside** the listener, so you get what is there at the moment of the click. If you read it when the page loads, you only ever get the empty box.",
       {code:'const nameInput = document.querySelector("#guest-name");\nconst hello = document.querySelector("#hello");\n\ndocument.querySelector("#hello-btn").addEventListener("click", () => {\n  const typed = nameInput.value.trim();\n  if (typed === "") {\n    hello.textContent = "Please type your name first.";\n  } else {\n    hello.textContent = `Hello, ${typed}!`;\n  }\n});', lang:"js", label:"A friendly greeting"},
-      "Every part is something you’ve met: `trim()` from Lesson 4, `===` and `if` from Lesson 6, a template literal, and `textContent`. The page should say kindly what is missing; never trust that people typed what you expected.",
+      "Every part is something you’ve met: `trim()` from Lesson 4, `===` and `if` from Lesson 6, a template literal, and `textContent`. The page should say what is missing. And never trust that people typed what you expected.",
       "Remember Lesson 5: `value` is **always a string**, even in a box made for numbers (`<input type=\"number\">`). For sums, convert with `Number(…)`. Two traps: `Number(\"\")` is 0, so check for an empty box first; and anything that isn’t a number becomes NaN.",
       {h:"Your turn 5"},
       "**Read what someone types** has a box `#name`, a button `#go` and a paragraph `#out`. When the button is clicked, `#out` should show **Hi, NAME!** with whatever was typed, for example `Hi, Amara!`. Use a template literal. Type a name in the Preview’s box, tap **Greet me**, then press **Check**. If you tried this challenge before, tap **Start again** first.",
@@ -1604,14 +1604,14 @@ ICA.addUnit({
       {h:"Your turn 6"},
       {ol:[
         "On the Blank page, tap **Start again**. In the **HTML** tab, delete everything and paste Part 1.",
-        "In the **JavaScript** tab, delete everything and type Part 2 yourself, from top to bottom. (Copying it is fine on a small screen, but typing it teaches more.) Test in the **Preview**.",
+        "In the **JavaScript** tab, delete everything and type Part 2 yourself, from top to bottom. (You can copy it on a small screen, but typing it teaches more.) Test in the **Preview**.",
         "Type 84.50 in **Bill total**, leave the tip at 10 and set people to 3. Tap **Split the bill**. Expected: `Each person pays 30.98`.",
         "Test the checks: an empty bill, a tip of -5, 0 people and 2.5 people. Each should show its own message.",
         "If nothing at all appears when you tap, the listener stopped before its first message line. Look for a ⚠ message in the Console, and tap **Check my code** to see its line. Then compare the lines above the checks with Part 2, letter by letter."
       ]}
     ]},
     {h:"Debugging with console.log and the Console", body:[
-      "When a page doesn’t do what you expect, don’t guess: **look**. A calm routine:",
+      "When a page doesn’t do what you expect, don’t guess: **look**. Use this routine:",
       {ol:[
         "**Reproduce it.** Do the exact steps that go wrong.",
         "**Check for an error** (Lesson 2): type, message, line. Fix the first one first.",
@@ -1630,7 +1630,7 @@ ICA.addUnit({
       {tip:"**Where an error points.** If `#bill` is misspelled as `#bil` on line 1, the error appears only when you click, and it points to the line **inside the listener** that uses `billInput.value`: `Cannot read properties of null (reading 'value')`. The error line is where `null` was **used**. The cause is the line where that variable was **filled**."},
       "On a computer, developer tools can also **pause** a script. In Chrome’s **Sources** panel (Firefox’s **Debugger**), click a line number to set a **breakpoint**. The next time that line runs, everything stops, and you can look at every variable.",
       {h:"Your turn 7"},
-      "**Fix it: the button does nothing** gives you a Like button with two mistakes. One stops the script with an error; the other fails without one. Press **Check**, and read the error with the calm routine. The line checker above it already points to the second mistake. Fix both, and press **Check** again.",
+      "**Fix it: the button does nothing** gives you a Like button with two mistakes. One stops the script with an error; the other fails without one. Press **Check**, and read the error with that routine. The line checker above it already points to the second mistake. Fix both, and press **Check** again.",
       {lab:"wl-js-fix", t:"Challenge: Fix it: the button does nothing"},
       {key:"Debugging is comparing what you assumed with what is really there. Showing a value, in the Console or on the page, is the simplest way to see what is really there."}
     ]},
@@ -1681,7 +1681,7 @@ ICA.addUnit({
       {t:"Fix one thing, test again, then remove the extra logs", why:"If you change only one thing at a time, you know which change fixed the problem."}
     ]}
    ],
-   apply:{intro:"Finish the bill splitter, then break it on purpose and use the clues to fix it. The first task uses the Web Lab; the last task is for a computer.", tasks:[
+   apply:{intro:"Finish the bill splitter, then break it and use the clues to fix it. The first task uses the Web Lab; the last task is for a computer.", tasks:[
      {t:"Break it and debug it", how:[
        "Use your bill splitter from Your turn 6. Make each change below, test in the Preview, write down the symptom and the clue, then undo the change.",
        "Change `\"#bill\"` to `\"#bil\"` on the first line of the script. Tap **Split the bill**: nothing appears on the page, and the Console shows a ⚠ TypeError. Clue: the first line inside the listener uses `billInput.value`, and `billInput` is `null`, so the listener stops there.",
@@ -1695,7 +1695,7 @@ ICA.addUnit({
        chromeos:["If Linux and a code editor are set up, follow the Windows steps. Otherwise, the first task covers the same skills."],
        phone:["This part needs a computer. The first task covers the same skills."]
      }, write:"Which error message did the Console show for `#bil`, and on which line?"}
-   ], proof:"A working bill splitter that shows 30.98 for 84.50, 10% and 3 people. It rejects an empty bill, a negative tip and impossible numbers of people. Plus notes on three bugs you caused on purpose."},
+   ], proof:"A working bill splitter that shows 30.98 for 84.50, 10% and 3 people. It rejects an empty bill, a negative tip and impossible numbers of people. Plus notes on three bugs you caused."},
    read:[
      {book:"mdn", where:"Dynamic scripting with JavaScript → Introduction to events; JavaScript debugging and error handling"},
      {book:"ejs", where:"Chapter 15, “Handling Events” (Event handlers, Events and DOM nodes, Event objects)", note:"Eloquent JavaScript uses an older style in places; the ideas are the same."}

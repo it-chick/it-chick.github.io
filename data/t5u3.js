@@ -248,7 +248,7 @@ ICA.addUnit({
             "This is **[[ai-accountability|accountability]]**: a named person or organization answers for the result, whatever tool helped to make it.",
             {
               fig:"<svg viewBox=\"0 0 340 340\"><defs><marker id=\"t5u3a1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-panel\" x=\"16\" y=\"6\" width=\"308\" height=\"38\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"29\" text-anchor=\"middle\">The tool produces a draft</text><rect class=\"d-gold\" x=\"16\" y=\"60\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"83\" text-anchor=\"middle\">A person checks it</text><text class=\"s\" x=\"170\" y=\"101\" text-anchor=\"middle\">and can change it or say no</text><rect class=\"d-lup\" x=\"16\" y=\"132\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"155\" text-anchor=\"middle\">The person sends it</text><text class=\"s\" x=\"170\" y=\"173\" text-anchor=\"middle\">under their name, or the organization’s</text><rect class=\"d-sage\" x=\"16\" y=\"204\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"227\" text-anchor=\"middle\">A reader trusts it and acts</text><text class=\"s\" x=\"170\" y=\"245\" text-anchor=\"middle\">buys, travels, pays, waits</text><rect class=\"d-rose\" x=\"16\" y=\"276\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"299\" text-anchor=\"middle\">Something was wrong</text><text class=\"s\" x=\"170\" y=\"317\" text-anchor=\"middle\">The question goes to the sender, not the tool</text><path class=\"d-ink\" d=\"M170 44 V58\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3a1)\"/><path class=\"d-ink\" d=\"M170 116 V130\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3a1)\"/><path class=\"d-ink\" d=\"M170 188 V202\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3a1)\"/><path class=\"d-ink\" d=\"M170 260 V274\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3a1)\"/></svg>",
-              alt:"Five steps from top to bottom. The tool produces a draft. A person checks it and can change it or say no. The person sends it under their name or the organization’s. A reader trusts it and acts. If something was wrong, the question goes to the sender, not to the tool.",
+              alt:"Five steps from top to bottom. The tool produces a draft. A person checks it and can change it or say no. The person sends it under their name or the organization’s. A reader trusts it and acts. If something was wrong, the question goes to the sender.",
               cap:"The second box is the last place where a mistake costs almost nothing."
             },
             "The company that makes a tool has duties too, and lawmakers are still working on them. That doesn’t help your reader on the day the message is wrong."
@@ -341,7 +341,7 @@ ICA.addUnit({
                 ["“There was some confusion about the price.”", "“The price in our message was wrong. This is the right one.”"]
               ]
             },
-            "You can say that an AI tool was involved, if it helps the reader. Say it as a fact about your process, not as an excuse. A useful correction has four short parts: what was wrong, what is right, what you will do, and how to reach you. For the apology itself, see {{apologizing-well}}.",
+            "You can say that an AI tool was involved, if it helps the reader. Say it as a fact about your process. A useful correction has four short parts: what was wrong, what is right, what you will do, and how to reach you. For the apology itself, see {{apologizing-well}}.",
             {h:"Your turn 2"},
             "Go back to the library’s repair afternoon. Your notice went out with the free parking line. Eleven people have signed up. The number 4 bus stops outside, and there is a free bicycle rack. Write your correction in five sentences or fewer. A model is at the start of the next part."
           ]
@@ -477,7 +477,7 @@ ICA.addUnit({
           after:1,
           type:"explain",
           q:"A coworker says, “If the AI gets it wrong, that’s the AI company’s problem.” Explain why that doesn’t work for a message you send to a customer.",
-          model:"The customer got the message from us, not from the AI company, and acted because they trusted us. The tool only produced a draft. One of us read it, or should have, and chose to send it. That was the moment to stop the mistake. The tool can’t apologize or pay money back, so the customer will come to us. The company that makes the tool may have duties too, but that is a separate question.",
+          model:"The customer got the message from us and acted because they trusted us. The tool only produced a draft. One of us read it, or should have, and chose to send it. That was the moment to stop the mistake. The tool can’t apologize or pay money back, so the customer will come to us. The company that makes the tool may have duties too, but that is a separate question.",
           points:["Says the reader trusted the sender", "Says a person chose to send it", "Says the tool can’t fix the problem"],
           size:"3–4 sentences"
         }
@@ -1008,7 +1008,7 @@ ICA.addUnit({
               table:[
                 ["Mistake", "Better"],
                 ["“The author is real, so the book is real.”", "Search the title."],
-                ["“The link opens, so it’s fine.”", "Find the sentence on the page."],
+                ["“The link opens, so the source is real.”", "Find the sentence on the page."],
                 ["Citing a page you haven’t read", "Cite only what you opened"],
                 ["Fixing the footnote and keeping the claim", "Check the claim first"]
               ]
@@ -1185,7 +1185,7 @@ ICA.addUnit({
         {
           h:"When “it did” becomes “it does”",
           body:[
-            {lead:"In 2025, two researchers published a study about a small change with large effects."},
+            {lead:"In 2025, two researchers published a study about a change with large effects."},
             "Uwe Peters, at Utrecht University, and Benjamin Chin-Yee, at Western University and the University of Cambridge, collected 4,900 summaries of scientific papers. Ten AI models had written them. Then they compared each summary with the paper.",
             "They were not looking for invented facts. They looked for claims that had grown. A paper might say that a treatment *helped* the patients in one study. The summary said that it *helps* patients. Only the end of one word changes, and a result about some people becomes a rule about everybody.",
             "Many of the summaries did this. In one part of the study, AI summaries were compared with summaries that experts had written of the same medical papers. The odds of a claim that was too broad were almost five times as high in the AI summaries. The experts’ summaries were about as careful as the papers.",
@@ -1340,7 +1340,7 @@ ICA.addUnit({
             {
               table:[
                 ["Mistake", "Better"],
-                ["“Nothing in the summary is false, so it’s fine.”", "Ask what is missing, too."],
+                ["“Nothing in the summary is false, so I can use it.”", "Ask what is missing, too."],
                 ["Telling the tool to “be accurate” and trusting the result", "Compare it with the original."],
                 ["Adding every detail back", "Keep the ones that change a decision."],
                 ["Reading only what most people said", "Read the few who disagree."]
@@ -1500,7 +1500,7 @@ ICA.addUnit({
         q:"In a study published in 2023, radiologists read breast X-rays with suggestions from what they were told was an AI system. Some suggestions were wrong. The most experienced doctors had worked for more than 15 years on average. How did they do on the X-rays with wrong suggestions?",
         options:["They were hardly affected", "They got fewer than half of them right", "They refused to use the system"],
         answer:1,
-        reveal:"**They got 45.5% right,** compared with 82% when the suggestion was right. Doctors with little experience fell from almost 80% to under 20%. Experience helped, but it wasn’t enough. A check has to be a habit, not a feeling."
+        reveal:"**They got 45.5% right,** compared with 82% when the suggestion was right. Doctors with little experience fell from almost 80% to under 20%. Experience helped, but it wasn’t enough. A check has to be a habit."
       },
       learn:[
         {
@@ -1508,7 +1508,7 @@ ICA.addUnit({
           body:[
             {lead:"In 2023, the journal *Radiology* published an experiment with 27 radiologists, doctors who read medical images."},
             "Each of them looked at 50 mammograms, which are X-rays of the breast. For each image they had to choose a category that says how worrying it is. Next to it they saw a suggestion. They were told that it came from an AI system.",
-            "The first ten suggestions were right, so the system looked reliable. After that, 12 of the 40 suggestions were wrong on purpose.",
+            "The first ten suggestions were right, so the system looked reliable. After that, the researchers made 12 of the 40 suggestions wrong.",
             {
               table:[
                 ["Group", "Right answers with a good suggestion", "Right answers with a wrong suggestion"],
@@ -1734,7 +1734,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Make the routine yours. A small card near your screen is enough.",
+        intro:"Make the routine yours. Put a small card near your screen.",
         tasks:[
           {
             t:"Write your own check card",
@@ -1786,7 +1786,7 @@ ICA.addUnit({
       minutes:60,
       goals:[
         "Recognize a high-stakes question by three signs",
-        "Use an AI tool to prepare for an expert, not to replace one",
+        "Use an AI tool to prepare for a talk with an expert",
         "Explain why a good answer in general can be wrong for you",
         "Find the right person or official page for a serious question"
       ],
@@ -2058,7 +2058,7 @@ ICA.addUnit({
             t:"Prepare for an expert",
             how:[
               "Imagine a friend who has to see a doctor, a lawyer or a bank next week. Invent the details.",
-              "Write a request to an AI tool that asks for words and questions, not for a decision.",
+              "Write a request to an AI tool that asks only for words and questions.",
               "Write three questions for the expert yourself, without a tool."
             ],
             write:"The person and the visit… the request… question 1… question 2… question 3…"
@@ -2389,7 +2389,7 @@ ICA.addUnit({
       id:"t5u3-q22",
       lesson:"t5u3-l4",
       level:2,
-      q:"You can read only an AI summary of a report. The report itself is behind a paywall. You want to mention it in a meeting. What is the most honest way?",
+      q:"You can read only an AI summary of a report. The report itself is behind a paywall. You want to mention it in a meeting. What should you say?",
       options:[
         {t:"“I’ve seen only a summary of this report, so I can’t confirm the details.”", ok:true, why:"If you say this, your listeners know how much they can rely on it."},
         {t:"“The report proves this,” because a summary always keeps the main result and its limits", why:"Summaries can leave out important limits, and you can’t know what this one dropped."},

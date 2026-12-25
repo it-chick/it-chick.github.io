@@ -7,7 +7,7 @@ ICA.addUnit({
     "Keep to one topic per message, and know when to start a new email",
     "Choose words that sound clear and warm, and check your tone before you send",
     "Write requests that are easy to answer, and replies that answer every question",
-    "Say no, apologize and complain in writing in a way that is clear, honest and kind",
+    "Say no, apologize and complain in writing in a way that is clear, true and polite",
     "Write chat messages and texts that people can act on, and write for readers from other cultures"
   ],
   read:[
@@ -57,7 +57,7 @@ ICA.addUnit({
     {h:"Labels, and subjects that change", body:[
       "Some workplaces start the subject with a short **[[subject-label|label]]** that tells the reader what kind of email it is:",
       {table:[["Label","What it tells the reader"],["Action needed:","You must do something"],["Decision:","Something has been decided, or must be decided"],["FYI:","For your information; no reply needed"],["Reminder:","A repeat of an earlier message or deadline"]]},
-      "Use labels only if your readers know them, and use them honestly. If every email says “Action needed,” readers stop noticing the label. *FYI* means “for your information.” It is common in workplaces, but some readers may not know it, so in a message to the public, write “No reply needed.”",
+      "Use labels only if your readers know them, and use them only when they are true. If every email says “Action needed,” readers stop noticing the label. *FYI* means “for your information.” It is common in workplaces, but some readers may not know it, so in a message to the public, write “No reply needed.”",
       "**Change the subject when the topic changes.** A long [[thread]] called “Re: Re: lunch” that is now about next year’s budget is hard to find and easy to ignore. Start a new email, or edit the subject: “Budget for next year (was: lunch).”"
     ]},
     {h:"Write subject lines", body:[
@@ -91,7 +91,7 @@ ICA.addUnit({
       {lab:"write", tool:"draft", task:"w1u7-l1-s2", words:[50,130], textLabel:"Your brief", t:"Your turn 2: the book swap moves",
        prompt:"Write Mariam’s email to the book swap group from her notes. Write a subject line that gives the news, and put the change in the first two lines. Ask for helpers once, with a date.",
        text:"**Write an email from notes.**\n\nImagine that Mariam runs a monthly book swap for her neighborhood. She writes to the group’s email list. Here are her notes, in the order she thought of them:\n\n- the park has a festival on Saturday, June 6\n- so the swap moves to **Sunday, June 7**\n- same time: 2 to 4 p.m.\n- same place: the library garden\n- need 2 people to carry tables at 1:30 p.m., reply by Thursday\n- bring up to 5 books\n- children’s books welcome\n\n**Your job:** write Mariam’s email. Start with a “Subject:” line. Put the change first. Keep every fact.",
-       rubric:["The subject line gives the news, not only the topic","The new date is in the first two sentences","The time and place are clear","The request for helpers says what, when and reply by when","The reason for the change comes after the news","Every fact from the notes is there"]},
+       rubric:["The subject line gives the news","The new date is in the first two sentences","The time and place are clear","The request for helpers says what, when and reply by when","The reason for the change comes after the news","Every fact from the notes is there"]},
       "A model email is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -101,7 +101,7 @@ ICA.addUnit({
     ]},
     {h:"One message, one topic", body:[
       {lead:"When an email has one topic, it is easier to answer, forward and find."},
-      "If you ask three unrelated things in one email, the reader often answers the easiest one and forgets the others. A **[[one-topic-message|one-topic message]]** avoids this. Separate topics also go to the right people: the question about the printer goes to the person who fixes printers, not to your whole team.",
+      "If you ask three unrelated things in one email, the reader often answers the easiest one and forgets the others. A **[[one-topic-message|one-topic message]]** avoids this. Separate topics also go to the right people: the question about the printer goes to the person who fixes printers.",
       {table:[["Send separate emails when…","One email is fine when…"],["The topics are unrelated","The topics are parts of one project"],["Different people must act on each","The same person acts on all of them"],["Someone may need to find one topic later","The reader will deal with them together"]]},
       "If one email has several points, number them. The reader can then answer “1. Yes. 2. No. 3. Friday.” Lesson 3 shows how."
     ]},
@@ -198,7 +198,7 @@ ICA.addUnit({
       "**[[writing-tone|Tone]]** is the attitude a text shows toward its reader: friendly, cold, patient, annoyed. In a conversation, the listener hears your voice and sees your face. In a message, they have only your words, and they fill in the rest themselves.",
       "So there is often a **[[tone-gap|tone gap]]**: the tone you meant is not the tone the reader hears. Research on email suggests that writers expect readers to recognize their tone more often than readers really do. In a set of studies published in 2005, Justin Kruger and colleagues found that email writers were too confident that readers would tell a joking message from a serious one.",
       {ex:"“Noted.”\n“As I said in my last email…”\n“Per my previous message, the form is attached.”\n“Why wasn’t this done?”", label:"Short lines that many readers hear as cold"},
-      "None of these is rude on purpose. A writer in a hurry may mean “Thanks, I have it.” But a reader who is tired or worried often hears the worst version. Clear, warm wording costs a few extra words and saves a lot of trouble."
+      "None of these is meant to be rude. A writer in a hurry may mean “Thanks, I have it.” But a reader who is tired or worried often hears the worst version. Clear, warm wording costs a few extra words and saves a lot of trouble."
     ]},
     {h:"Three dials: warmth, directness, formality", body:[
       "It helps to think of tone as three separate dials. You set each one for the reader and the situation.",
@@ -226,8 +226,8 @@ ICA.addUnit({
       "Your lines may be different. Check: does each one still say exactly what is needed? Does it describe the problem, not blame the person?"
     ]},
     {h:"Polite and clear at the same time", body:[
-      {lead:"Polite words should make the request kinder, not harder to find."},
-      "A **[[softener]]** is a word or phrase that makes a request or a criticism gentler: *could you*, *would you mind*, *please*, *I think*, *maybe*. One softener is polite. Five in a row hide the request.",
+      {lead:"Polite words should make the request friendlier, and the request should still be easy to find."},
+      "A **[[softener]]** is a word or phrase that makes a request or a criticism softer: *could you*, *would you mind*, *please*, *I think*, *maybe*. One softener is polite. Five in a row hide the request.",
       {ex:"I was just wondering if maybe it might be possible to perhaps move the meeting at some point?", label:"Before: too many softeners"},
       {ex:"Could we move the meeting to Thursday?", label:"After: one softener, a clear request"},
       "You may have learned that longer means more polite. Sometimes it does. But too many softeners can make the reader unsure what you want, or make the request sound unimportant. For most requests, **one** polite form plus a clear verb and a date is enough: “Could you…by Friday?” The grammar unit on modal verbs has more on polite forms ({{obligation-politeness-english}}).",
@@ -245,31 +245,31 @@ ICA.addUnit({
       {lab:"write", tool:"check", task:"w1u7-l2-s2", words:[30,100], textLabel:"Your brief", t:"Your turn 2: a request that is polite and clear",
        prompt:"Rewrite Ama’s email so the request is clear and still polite. Use one softener, not five. Cut the apologies. Keep it short and warm.",
        text:"**A request that is polite and clear.**\n\nAma writes a monthly report. Her coworker Jonas sends her the sales figures on the 5th of each month, and her report is due on the 6th. One day is not enough, so she would like the figures by the 3rd. Here is her draft:\n\n“Hi Jonas,\nI’m so sorry to bother you, and I know you are really busy, but I was just wondering if maybe it might possibly be OK to get the monthly sales figures a little bit earlier at some point? I kind of need them for my report, I think. Only if it’s not too much trouble, of course! Sorry again.\nThanks,\nAma”\n\n**Your job:** rewrite it so Jonas knows at once what Ama wants.\n\nFirst, tap **Copy the text from the brief**, then run the **Check** tool and look at the hedges and filler it marks.\nThen put the request in the first sentence, with one polite form (“Could you…?” or “Would it be possible…?”) and the date.\nNext, keep one short reason (the report is due on the 6th).\nFinally, end with a next step that makes the answer easy.",
-       rubric:["The request and the date are in the first sentence","I used one polite form, not a stack of softeners","The email gives one clear reason","I cut the apologies (“Sorry to bother you,” “Sorry again”)","The email ends with an easy next step","It still sounds warm, not cold"]},
+       rubric:["The request and the date are in the first sentence","I used only one polite form","The email gives one clear reason","I cut the apologies (“Sorry to bother you,” “Sorry again”)","The email ends with an easy next step","It still sounds warm, not cold"]},
       "A model email is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Hi Jonas,\n\nCould you send me the monthly sales figures by the 3rd, instead of the 5th? My report is due on the 6th, and one day isn’t enough to finish it.\n\nIf the 3rd is hard for you, let me know and we can find another day.\n\nThanks,\nAma", label:"A model email"},
-      {list:["**The request comes first**, with one polite form and the date: “Could you send me… by the 3rd?”","**One reason** is enough for a small request. Unit 10 shows how to build a case for a bigger one.","**The last line** makes it easy for Jonas to answer, even if the answer is no.","**The apologies are gone.** Asking for something reasonable is not a bother. “Thanks” is polite enough."]},
+      {list:["**The request comes first**, with one polite form and the date: “Could you send me… by the 3rd?”","**One reason** is all that a small request needs. Unit 10 shows how to build a case for a bigger one.","**The last line** makes it easy for Jonas to answer, even if the answer is no.","**The apologies are gone.** Asking for something reasonable is not a bother. “Thanks” is polite enough."]},
       "Run the Check tool on your new version. The hedges and filler should be almost gone. If the tool still marks “just” or “really,” ask whether you need them."
     ]},
     {h:"Read it as the reader before you send", body:[
       "Most tone problems can be caught before you press Send. These habits help:",
       {ol:["**Read it as the reader, on a bad day.** Imagine they are tired and worried. Which words could they read as cold or blaming?","**Read it aloud**, or let the Writing Lab’s **Read aloud** tool read it to you. Words that sound sharp in a voice are sharp on the page too.","**Check the first and last lines.** They affect the tone the most. A warm first line and a clear, friendly close help a lot.","**Wait if you are angry.** Write the draft, but don’t put the reader’s address in the To line yet. Read it again later. Often you will cut half of it.","**Ask someone you trust** to read an important message. Ask: “How does this sound to you?”"]},
-      "AI writing tools can suggest a calmer or more polite version of a draft. *Communication at Work* (6.1) has a short section on using AI to help write emails. If you try one, read the result carefully: it may change your meaning, add things you didn’t say, or sound unlike you. Don’t paste private or confidential details into an online tool, and follow your workplace’s rules."
+      "AI writing tools can suggest a more polite version of a draft. *Communication at Work* (6.1) has a short section on using AI to help write emails. If you try one, read the result carefully: it may change your meaning, add things you didn’t say, or sound unlike you. Don’t paste private or confidential details into an online tool, and follow your workplace’s rules."
     ]},
     {h:"Reply to a tense message", body:[
       {h:"Your turn 3"},
-      "Write a calm reply in the lab, then listen to it with the Read aloud tool.",
+      "Write a polite reply in the lab, then listen to it with the Read aloud tool.",
       {lab:"write", tool:"aloud", task:"w1u7-l2-s3", words:[40,120], textLabel:"Your brief", t:"Your turn 3: a calm reply",
-       prompt:"Write a short, calm reply to Mr. Halvorsen. Use the facts in the brief. Then let the Read aloud tool read it to you, and change any word that sounds sharp.",
+       prompt:"Write a short, polite reply to Mr. Halvorsen. Use the facts in the brief. Then let the Read aloud tool read it to you, and change any word that sounds sharp.",
        text:"**A calm reply.**\n\nMr. Halvorsen chairs the residents’ group in your building. He sends you this message:\n\n“I noticed the recycling room was a mess again after your party on Saturday. This keeps happening. Please make sure it’s cleaned up.”\n\n**The facts:** You had six guests on Saturday. You took your recycling down on **Sunday at 9 a.m.**, sorted into the right bins. The room was already messy then: someone had left flattened boxes on the floor. You are happy to help tidy up this week.\n\n**Your job:** write a short reply. Thank him, say calmly what you did, and offer something useful.\n\nThen open **Read aloud**, listen, and fix any word that sounds sharp or defensive.",
-       rubric:["I thanked him or showed I understand why he cares","I stated the facts calmly, without blame words","There is no “you” followed by a negative verb (“you assumed,” “you didn’t check”)","I offered a useful next step","When I listened to it, nothing sounded sharp","It is 120 words or fewer"]},
+       rubric:["I thanked him or showed I understand why he cares","I stated the facts without blame words","There is no “you” followed by a negative verb (“you assumed,” “you didn’t check”)","I offered a useful next step","When I listened to it, nothing sounded sharp","It is 120 words or fewer"]},
       "A model reply is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Hi Mr. Halvorsen,\n\nThanks for letting me know. I agree the recycling room has been a mess lately.\n\nI took my recycling down on Sunday at 9 a.m. and sorted it into the bins. By then there were already flattened boxes on the floor, so I don’t think they were ours.\n\nI’m happy to help tidy the room this week. Would Wednesday evening work?\n\nBest,\n(your name)", label:"A model reply"},
-      {list:["**It starts by agreeing** with the part that is true: the room is a mess. That makes the situation calmer.","**The facts are calm and specific**: Sunday, 9 a.m., and sorted into the bins. “I don’t think they were ours” is honest without accusing anyone.","**There is no blame word.** The reply doesn’t say “You assumed” or “You should check before you write.”","**The offer to help** turns a complaint into a plan."]},
+      {list:["**It starts by agreeing** with the part that is true: the room is a mess. That makes a fight less likely.","**The facts are specific**: Sunday, 9 a.m., and sorted into the bins. “I don’t think they were ours” is true and doesn’t accuse anyone.","**There is no blame word.** The reply doesn’t say “You assumed” or “You should check before you write.”","**The offer to help** turns a complaint into a plan."]},
       "What did you change after listening? You may have cut a defensive word, such as “obviously” or “actually,” or a sentence that explained too much."
     ]},
     {h:"Common mistakes", body:[
@@ -320,7 +320,7 @@ ICA.addUnit({
       {t:"Wait a while, then read it again as the coworker would", why:"After a break, he can read the draft as his coworker would and notice which words are too sharp."},
       {t:"Cut blame words and anything he would regret", why:"Now that he’s calmer, he can take out the words that would hurt or that he’d regret."},
       {t:"Add the address and send", why:"He adds the address only at the end, when the message is calm and clear."}]},
-    {id:"w1u7-l2-x8", after:10, type:"mcq", q:"An AI tool rewrites Mateo’s angry draft into a calm, polite email. What should he do next?", options:[
+    {id:"w1u7-l2-x8", after:10, type:"mcq", q:"An AI tool rewrites Mateo’s angry draft into a polite email. What should he do next?", options:[
       {t:"Send it at once, because the tool has fixed the tone", why:"The tool may have changed his meaning or added things that he didn’t say."},
       {t:"Read it carefully and check the meaning, the facts and the voice", ok:true, why:"The email goes out under Mateo’s name, so he has to check what it says."},
       {t:"Paste the coworker’s private details in, so the tool understands the situation better", why:"Don’t paste private or confidential details into online tools."},
@@ -332,7 +332,7 @@ ICA.addUnit({
       {t:"Before you send", how:["For the next important message you write, read it aloud before you send it (or use the lab’s Read aloud tool).","Check the first and last lines for warmth.","Check that the request is clear: one polite form, a verb and a date."]},
       {t:"Reflect", how:["Do you tend to write too softly, too bluntly, or about right?","Which swap from this lesson will you use most?"]}
      ],
-     proof:"Four warmer lines, Ama’s request rewritten in the lab, a calm reply that you listened to, and one real message checked for tone before sending."},
+     proof:"Four warmer lines, Ama’s request rewritten in the lab, a polite reply that you listened to, and one real message checked for tone before sending."},
    read:[
     {book:"bcs", where:"Chapter 9, “Text, E-mail, and Netiquette”", note:"Short guidance on tone and courtesy in texts and emails at work."},
     {book:"caw", where:"Section 6.1 “Emailing”: the part “Using AI to Help Write Emails”", note:"Optional. How AI tools can help with an email draft, and what to check."},
@@ -347,7 +347,7 @@ ICA.addUnit({
    learn:[
     {h:"What makes a request easy to answer", body:[
       {lead:"A request is easy to answer when the reader knows exactly what to do, and how to reply."},
-      "A **[[direct-request|direct request]]** says plainly what you need. It is not rude. For most readers, it is kinder than a hint, because they don’t have to guess. A clear request usually has five parts, though short ones can leave some out.",
+      "A **[[direct-request|direct request]]** says plainly what you need. It is not rude. For most readers, it is better than a hint, because they don’t have to guess. A clear request usually has five parts, though short ones can leave some out.",
       {fig:'<svg viewBox="0 0 340 300"><rect class="d-lup" x="20" y="6" width="300" height="50" rx="8" stroke-width="2"/><text x="34" y="28" font-weight="bold">1. The ask</text><text class="s" x="34" y="46">Could you check the room booking?</text><rect class="d-panel" x="20" y="64" width="300" height="50" rx="8" stroke-width="2"/><text x="34" y="86" font-weight="bold">2. The details</text><text class="s" x="34" y="104">Room 4, Thursday, 2 to 4 p.m.</text><rect class="d-panel" x="20" y="122" width="300" height="50" rx="8" stroke-width="2"/><text x="34" y="144" font-weight="bold">3. By when</text><text class="s" x="34" y="162">by Wednesday noon</text><rect class="d-panel" x="20" y="180" width="300" height="50" rx="8" stroke-width="2"/><text x="34" y="202" font-weight="bold">4. Why (short)</text><text class="s" x="34" y="220">so I can send the invitations</text><rect class="d-sage" x="20" y="238" width="300" height="56" rx="8" stroke-width="2"/><text x="34" y="260" font-weight="bold">5. How to answer</text><text class="s" x="34" y="280">A yes or no is enough.</text></svg>', alt:"Five boxes in a column. 1. The ask: Could you check the room booking? 2. The details: Room 4, Thursday, 2 to 4 p.m. 3. By when: by Wednesday noon. 4. Why, short: so I can send the invitations. 5. How to answer: A yes or no is enough.", cap:"Five parts of a clear request. Short requests can leave out the why."},
       "Put together, that is three short sentences: “Could you check that Room 4 is booked for Thursday, 2 to 4 p.m.? Please tell me by Wednesday noon, so I can send the invitations. A yes or no is enough.”",
       "Give a **real deadline** with a day and time, and a reason if it helps. “By Wednesday noon, so I can send the invitations” is more likely to be met than “soon,” because the reader can see why it matters."
@@ -421,7 +421,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Subject: Could our walking group meet at your café on Sundays?\n\nHello,\n\nI lead a small walking group (eight people) that starts near your café on Sunday mornings. Could we meet inside at 8:30 for about 15 minutes before we leave? Most of us would buy a coffee.\n\nIf Sunday mornings are too busy, I understand. A short reply either way would help us plan.\n\nThank you,\nGulnara", label:"A model email"},
-      {list:["**One line says who** is writing, and the request follows at once.","**The size of the request is clear**: eight people, 15 minutes, Sundays at 8:30.","**There is something in it for the café**, said briefly and honestly.","**Saying no is easy**, and the writer asks for a reply either way."]},
+      {list:["**One line says who** is writing, and the request follows at once.","**The size of the request is clear**: eight people, 15 minutes, Sundays at 8:30.","**There is something in it for the café**, said briefly and without big promises.","**Saying no is easy**, and the writer asks for a reply either way."]},
       "For the printing request, the same parts work: who you are, the exact page and number of copies, what the copies are for, a promise to credit the author, and an easy way to say no."
     ]},
     {h:"Common mistakes", body:[
@@ -491,23 +491,23 @@ ICA.addUnit({
   {id:"w1u7-l4", title:"Hard messages: saying no, apologizing and complaining", minutes:70,
    hook:{q:"Chen runs a small print shop. He must tell a customer that her order of wedding invitations will be a week late. What does the customer most need from his email?", options:["A long explanation of what went wrong with the supplier","The new date, and what Chen will do to help","Many apologies, so she can see that he feels bad"], answer:1,
      reveal:"**The new date, and what Chen will do to help.** A short explanation and a real apology matter too, but the customer has to plan. Bad news is easier to take when the reader learns early what happens next. Hard messages have more feeling in them than everyday ones, but the same rule applies: say the important thing clearly, then help the reader."},
-   goals:["Choose a direct or an indirect order for bad news","Say no in writing clearly and kindly","Write an apology that names the mistake, takes responsibility and offers a fix","Write a complaint that states the facts and asks for a specific fix"],
+   goals:["Choose a direct or an indirect order for bad news","Say no in writing clearly and politely","Write an apology that names the mistake, takes responsibility and offers a fix","Write a complaint that states the facts and asks for a specific fix"],
    learn:[
     {h:"What makes a message hard", body:[
       {lead:"Saying no, apologizing and complaining feel different, but good versions share one shape."},
       "A **[[bad-news-message|bad-news message]]** tells the reader something they don’t want to hear: a no, a delay, a mistake, a problem. Hard messages are where tone matters most, and where writers most often hide the point. They hope that if the news is soft enough, it won’t hurt. Usually the reader just gets confused, and then upset.",
     ]},
     {h:"One shape for three messages", body:[
-      {table:[["Part","Saying no","Apologizing","Complaining"],["Be clear early","The no","What went wrong","The problem"],["Give a short reason","Why not","How it happened","The facts"],["Look forward","What you can do","The fix","The fix you want"],["Stay kind","Thanks","Respect","Calm words"]]},
+      {table:[["Part","Saying no","Apologizing","Complaining"],["Be clear early","The no","What went wrong","The problem"],["Give a short reason","Why not","How it happened","The facts"],["Look forward","What you can do","The fix","The fix you want"],["Stay polite","Thanks","Respect","Words without blame"]]},
       "In all three, the reader should finish the message knowing exactly what happened and what happens next."
     ]},
     {h:"Direct or indirect order?", body:[
       "Business writing textbooks often describe two orders for bad news. *Business Communication for Success* (chapter 17) covers how to deliver negative news.",
-      {fig:'<svg viewBox="0 0 340 290"><text x="85" y="22" text-anchor="middle" font-weight="bold">Direct</text><text x="255" y="22" text-anchor="middle" font-weight="bold">Indirect</text><rect class="d-rose" x="14" y="34" width="142" height="46" rx="8" stroke-width="2"/><text x="85" y="54" text-anchor="middle">The news</text><text class="s" x="85" y="71" text-anchor="middle">“We can’t…”</text><rect class="d-panel" x="14" y="88" width="142" height="46" rx="8" stroke-width="2"/><text x="85" y="108" text-anchor="middle">Short reason</text><text class="s" x="85" y="125" text-anchor="middle">one or two lines</text><rect class="d-sage" x="14" y="142" width="142" height="46" rx="8" stroke-width="2"/><text x="85" y="162" text-anchor="middle">What you can do</text><text class="s" x="85" y="179" text-anchor="middle">an option, a date</text><rect class="d-panel" x="14" y="196" width="142" height="46" rx="8" stroke-width="2"/><text x="85" y="223" text-anchor="middle">Kind close</text><rect class="d-lup" x="184" y="34" width="142" height="46" rx="8" stroke-width="2"/><text x="255" y="54" text-anchor="middle">Buffer</text><text class="s" x="255" y="71" text-anchor="middle">one honest line</text><rect class="d-panel" x="184" y="88" width="142" height="46" rx="8" stroke-width="2"/><text x="255" y="108" text-anchor="middle">Short reason</text><text class="s" x="255" y="125" text-anchor="middle">one or two lines</text><rect class="d-rose" x="184" y="142" width="142" height="46" rx="8" stroke-width="2"/><text x="255" y="162" text-anchor="middle">The news</text><text class="s" x="255" y="179" text-anchor="middle">said plainly</text><rect class="d-sage" x="184" y="196" width="142" height="46" rx="8" stroke-width="2"/><text x="255" y="216" text-anchor="middle">What you can do</text><text class="s" x="255" y="233" text-anchor="middle">and a kind close</text><text class="s" x="170" y="268" text-anchor="middle">Both: the news is plain and early,</text><text class="s" x="170" y="284" text-anchor="middle">and the message looks forward.</text></svg>', alt:"Two columns of boxes. Direct: the news (“We can’t…”), then a short reason, then what you can do, then a kind close. Indirect: a buffer (one honest line), then a short reason, then the news said plainly, then what you can do and a kind close. A note under both says: the news is plain and early, and the message looks forward.", cap:"Two orders for bad news. In both, the news is plain and comes early."},
-      {list:["The **[[direct-bad-news-pattern|direct order]]** gives the news first. Use it when the news is small or expected, or when the reader wants it fast, as in most messages inside a team. Use it also when the reader must not miss the news, such as a safety problem or a deadline.","The **[[indirect-bad-news-pattern|indirect order]]** opens with a short **[[buffer-statement|buffer]]**: one honest, neutral line, such as thanks or a point you agree on. Then comes a short reason, then the news. Use it when the news is big or personal, such as a refused job application or a canceled contract."]},
-      {warn:"A buffer is one line, not a paragraph, and it must be true. Don’t praise something you are about to reject in a way that raises hopes (“Your idea is excellent and exciting!”). And in both orders, the news must be said plainly. “We are exploring other options at this time” is not a clear no."}
+      {fig:'<svg viewBox="0 0 340 290"><text x="85" y="22" text-anchor="middle" font-weight="bold">Direct</text><text x="255" y="22" text-anchor="middle" font-weight="bold">Indirect</text><rect class="d-rose" x="14" y="34" width="142" height="46" rx="8" stroke-width="2"/><text x="85" y="54" text-anchor="middle">The news</text><text class="s" x="85" y="71" text-anchor="middle">“We can’t…”</text><rect class="d-panel" x="14" y="88" width="142" height="46" rx="8" stroke-width="2"/><text x="85" y="108" text-anchor="middle">Short reason</text><text class="s" x="85" y="125" text-anchor="middle">one or two lines</text><rect class="d-sage" x="14" y="142" width="142" height="46" rx="8" stroke-width="2"/><text x="85" y="162" text-anchor="middle">What you can do</text><text class="s" x="85" y="179" text-anchor="middle">an option, a date</text><rect class="d-panel" x="14" y="196" width="142" height="46" rx="8" stroke-width="2"/><text x="85" y="223" text-anchor="middle">Kind close</text><rect class="d-lup" x="184" y="34" width="142" height="46" rx="8" stroke-width="2"/><text x="255" y="54" text-anchor="middle">Buffer</text><text class="s" x="255" y="71" text-anchor="middle">one honest line</text><rect class="d-panel" x="184" y="88" width="142" height="46" rx="8" stroke-width="2"/><text x="255" y="108" text-anchor="middle">Short reason</text><text class="s" x="255" y="125" text-anchor="middle">one or two lines</text><rect class="d-rose" x="184" y="142" width="142" height="46" rx="8" stroke-width="2"/><text x="255" y="162" text-anchor="middle">The news</text><text class="s" x="255" y="179" text-anchor="middle">said plainly</text><rect class="d-sage" x="184" y="196" width="142" height="46" rx="8" stroke-width="2"/><text x="255" y="216" text-anchor="middle">What you can do</text><text class="s" x="255" y="233" text-anchor="middle">and a kind close</text><text class="s" x="170" y="268" text-anchor="middle">Both: the news is plain and early,</text><text class="s" x="170" y="284" text-anchor="middle">and the message looks forward.</text></svg>', alt:"Two columns of boxes. Direct: the news (“We can’t…”), then a short reason, then what you can do, then a friendly close. Indirect: a buffer (one true line), then a short reason, then the news said plainly, then what you can do and a friendly close. A note under both says: the news is plain and early, and the message looks forward.", cap:"Two orders for bad news. In both, the news is plain and comes early."},
+      {list:["The **[[direct-bad-news-pattern|direct order]]** gives the news first. Use it when the news is small or expected, or when the reader wants it fast, as in most messages inside a team. Use it also when the reader must not miss the news, such as a safety problem or a deadline.","The **[[indirect-bad-news-pattern|indirect order]]** opens with a short **[[buffer-statement|buffer]]**: one true, neutral line, such as thanks or a point you agree on. Then comes a short reason, then the news. Use it when the news is big or personal, such as a refused job application or a canceled contract."]},
+      {warn:"A buffer is only one line, and it must be true. Don’t praise something you are about to reject in a way that raises hopes (“Your idea is excellent and exciting!”). And in both orders, the news must be said plainly. “We are exploring other options at this time” is not a clear no."}
     ]},
-    {h:"Saying no clearly and kindly", body:[
+    {h:"Saying no clearly and politely", body:[
       "A written no has four short parts: a line of thanks or context, the no itself, a reason (optional), and what you can do instead. The Speaking track’s lesson on saying no explains why a clear no protects relationships better than a vague one ({{saying-no-limits}}).",
       {ex:"Hi Lars,\n\nThanks so much for thinking of me for the fundraiser committee. I’ve been looking at my calendar and I’m not sure how much time I’ll have this spring, with everything going on, so I don’t know. Maybe I could see how things go and get back to you at some point?\n\nThandiwe", label:"Before: a no that sounds like a maybe"},
       {ex:"Hi Lars,\n\nThanks for thinking of me for the fundraiser committee. I can’t join it this spring: I don’t have the time to do it well.\n\nI could help with one thing, though: I’m happy to design the poster, if that’s useful.\n\nGood luck with it,\nThandiwe", label:"After: a clear, kind no"},
@@ -556,9 +556,9 @@ ICA.addUnit({
     {h:"Complaints that get things fixed", body:[
       {lead:"A good complaint describes the problem, gives the facts and asks for a specific fix."},
       "When something goes wrong, it is natural to feel angry. But an angry message rarely gets a fast fix. The person who reads it is often not the person who caused the problem, and they need facts, not feelings, to act. A **[[complaint-message|complaint message]]** works best when it does four things:",
-      {ol:["**Says the problem in the subject and the first line**, with a reference such as an order or account number.","**Gives the facts in order**: what, when, what you have already done.","**Asks for a specific fix**, the **[[requested-remedy|requested remedy]]**: a refund, a repair, a replacement, by a date.","**Stays calm and polite.** Describe the problem, not the person. The Speaking track calls this the difference between a complaint and a criticism ([[complaint-vs-criticism]])."]},
+      {ol:["**Says the problem in the subject and the first line**, with a reference such as an order or account number.","**Gives the facts in order**: what, when, what you have already done.","**Asks for a specific fix**, the **[[requested-remedy|requested remedy]]**: a refund, a repair, a replacement, by a date.","**Stays polite.** Describe the problem, not the person. The Speaking track calls this the difference between a complaint and a criticism ([[complaint-vs-criticism]])."]},
       {ex:"Subject: Order 58214: lamp not delivered, please refund $45\n\nHello,\n\nI ordered a desk lamp on April 2 (order 58214, $45). It was due on April 9 but has not arrived. I called your help line on April 15 and April 18, but nobody answered.\n\nPlease refund the $45 to my card by April 30. If the lamp is already on its way, please tell me the tracking number instead.\n\nThank you,\nMei Lin", label:"A clear complaint"},
-      "If the first reply doesn’t solve the problem, write again in the same thread. Repeat the facts in one line, say what you asked for, and ask who else can help. Keep each message calm: if the complaint goes further, to a manager or an outside body, these messages are your record."
+      "If the first reply doesn’t solve the problem, write again in the same thread. Repeat the facts in one line, say what you asked for, and ask who else can help. Keep each message polite: if the complaint goes further, to a manager or an outside body, these messages are your record."
     ]},
     {h:"Fix an angry complaint", body:[
       {h:"Your turn 3"},
@@ -571,13 +571,13 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {list:["**Words that attack:** “absolutely furious,” “clearly doesn’t care,” “Your staff are useless,” the capitals and the threat. They describe Roya’s anger, not the problem.","**Facts that are there:** the women’s showers, broken for three weeks, $40 a month, two reports to the front desk. **What is missing:** the dates she reported it, and her membership number.","**What she wants:** the showers fixed by a clear date, and maybe a partial refund for the weeks without them."]},
+      {list:["**Words that attack:** “absolutely furious,” “clearly doesn’t care,” “Your staff are useless,” the capitals and the threat. They describe only Roya’s anger.","**Facts that are there:** the women’s showers, broken for three weeks, $40 a month, two reports to the front desk. **What is missing:** the dates she reported it, and her membership number.","**What she wants:** the showers fixed by a clear date, and maybe a partial refund for the weeks without them."]},
       {ex:"Subject: Women’s showers broken for 3 weeks: please fix by May 20\n\nHello,\n\nThe showers in the women’s locker room have not worked since April 22. I reported this at the front desk on April 24 and May 2 (membership number 30917).\n\nCould you fix them by May 20? Until then, I’d like a partial refund for the weeks without showers.\n\nThank you,\nRoya", label:"A model rewrite"},
-      "Roya adds what she knows but the angry email left out: the dates and her membership number. In your version, brackets are fine. The anger is understandable, and the rewrite still says the problem is serious. It is just easier for the gym to act on. Notice that the firm part is the request with a date, not the adjectives."
+      "Roya adds what she knows but the angry email left out: the dates and her membership number. In your version, brackets are fine. The anger is understandable, and the rewrite still says the problem is serious. It is just easier for the gym to act on. Notice that the firm part is the request with a date."
     ]},
     {h:"Before you send a hard message", body:[
       {ol:["**Is the news, the apology or the request clear in the first lines?** Hard messages are where writers hide the point most often.","**Would a call be better first?** Very bad or very personal news, such as a cancellation that affects someone’s job or plans, is often better said by voice or face to face, then written down. Writing then gives both of you a record.","**Wait if you are angry or upset.** Read it again later, as the reader.","**Check the facts**: dates, numbers, names. In a hard message, one wrong number can start a second problem.","**Read it aloud**, or use the lab’s Read aloud tool."]},
-      "AI tools can suggest a calmer version of an angry draft. If you use one, check that it kept your facts and your request, and remove private details first."
+      "AI tools can suggest a more polite version of an angry draft. If you use one, check that it kept your facts and your request, and remove private details first."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["A no that sounds like a maybe","A plain no, then what you can do"],["A long list of reasons for a no","One short reason, or none"],["“Mistakes were made.” “Sorry if…”","“I made a mistake.” “I’m sorry.”"],["Apologizing five times","Apologize once, then fix it"],["A complaint full of anger and no facts","Dates, numbers, what you did, what you want"],["No fix requested","A specific fix, by a date"]]}
@@ -643,7 +643,7 @@ ICA.addUnit({
       {t:"A complaint, if you need one", how:["If something has gone wrong with a product or service, write a complaint: the problem in the subject, the facts, the fix you want and a date.","Keep a copy of every message you send about it."]},
       {t:"Reflect", how:["Which hard message is hardest for you to write: a no, an apology or a complaint?","What will you check before you send the next one?"]}
      ],
-     proof:"A clear no to Gabriel, an apology to the book club in the Writing Lab, a calm rewrite of Roya’s complaint, and one real hard message written with the shape from this lesson."},
+     proof:"A clear no to Gabriel, an apology to the book club in the Writing Lab, a polite rewrite of Roya’s complaint, and one real hard message written with the shape from this lesson."},
    read:[
     {book:"bcs", where:"Chapter 17, “Delivering a Negative News Message”", note:"How to give bad news at work, and what to avoid."},
     {book:"caw", where:"Section 6.1 “Emailing”: 6.1.11 “Before Sending Your Email”", note:"Optional. A checklist that helps most with hard messages."}
@@ -652,7 +652,7 @@ ICA.addUnit({
   /* ===================== LESSON 5 · Chat, texts and readers everywhere ===================== */
   {id:"w1u7-l5", title:"Chat, texts and readers from other cultures", minutes:65,
    hook:{q:"Which of these is true about emoji in messages at work?", options:["They are always unprofessional","Their meaning can change between people, apps and groups","They mean the same thing everywhere, so they are safer than words"], answer:1,
-     reveal:"**Their meaning can change between people, apps and groups.** A thumbs-up can mean “great!” to one reader and feel curt to another. Many teams use emoji every day, and that is fine. The skill is to know your readers. This lesson is about chat and texts, and about writing for readers whose habits differ from yours."},
+     reveal:"**Their meaning can change between people, apps and groups.** A thumbs-up can mean “great!” to one reader and feel curt to another. Many teams use emoji every day. The skill is to know your readers. This lesson is about chat and texts, and about writing for readers whose habits differ from yours."},
    goals:["Write chat messages that people can act on without a back-and-forth","Use abbreviations, emoji and short replies with care","Write texts to people outside your team that are complete and well timed","Write messages that work for readers from other cultures and other first languages"],
    learn:[
     {h:"Chat is writing too", body:[
@@ -701,7 +701,7 @@ ICA.addUnit({
       "These habits help readers who use English as a second language, readers in other time zones and readers who use translation tools. They also help everyone else.",
       {table:[["Instead of","Write"],["11/12 (11 December or November 12?)","Friday, December 11 or 2026-12-11"],["“by EOD”","“by 5 p.m. Toronto time”"],["“Let’s touch base”","“Let’s talk”"],["“That’s a bit of a long shot”","“That is unlikely”"],["A joke or sarcasm","A plain sentence, maybe a friendly one"]]},
       {list:["**Short sentences**, one idea each.","**Common words** instead of idioms and phrasal verbs that are hard to look up.","**The same word for the same thing.** If you call it “the form,” don’t later call it “the document” and “the application.”","**No jokes or sarcasm** with readers you don’t know well. Humor is one of the hardest things to translate."]},
-      {tip:"If you write in English as a second language, clear, simple English is a strength, not a weakness. Many readers, including native speakers, prefer it."}
+      {tip:"If you write in English as a second language, clear, simple English is a strength. Many readers, including native speakers, prefer it."}
     ]},
     {h:"Your final email", body:[
       "Now write the email from lesson 1 again, using everything from this unit. When you finish, tap **⇄ Before and after** at the top of the task. The lab shows your starting email and the new one. Try not to look at it until you finish.",
@@ -726,7 +726,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       "**What you might notice in Your turn 3.**",
-      {list:["Your starting subject line may be a topic only (“Double booking” or “March 14”). Your final one may add the action and the date.","In your starting email, the request may come in the last paragraph, after the story. In the final one, it may move to the top.","Your starting email may sound angry (“This is unacceptable”) or very soft (“Sorry to bother you, but I was wondering…”). The final one can be firm and calm at the same time.","Your final email may plan for a no: another room, another date, or the deposit back. That makes the reply easier to write."]},
+      {list:["Your starting subject line may be a topic only (“Double booking” or “March 14”). Your final one may add the action and the date.","In your starting email, the request may come in the last paragraph, after the story. In the final one, it may move to the top.","Your starting email may sound angry (“This is unacceptable”) or very soft (“Sorry to bother you, but I was wondering…”). The final one can be firm and polite at the same time.","Your final email may plan for a no: another room, another date, or the deposit back. That makes the reply easier to write."]},
       "Whatever you found, you now have a way to write the messages most people write every day. Unit 8 goes on to plain language and instructions."
     ]},
     {h:"Common mistakes", body:[
@@ -915,15 +915,15 @@ ICA.addUnit({
     {id:"subject-label", term:"Subject label", def:"A short word or two at the start of a subject line, such as “Action needed:” or “FYI:” that tells the reader what kind of email it is.", codex:"subject-lines-point-first"},
     {id:"one-topic-message", term:"One-topic message", def:"An email or message about one topic only, so it is easy to answer, forward and find. Unrelated topics go in separate messages.", codex:"subject-lines-point-first"},
     {id:"tone-gap", term:"Tone gap", def:"The difference between the tone a writer means and the tone a reader hears. It is common in writing, where there is no voice or face.", codex:"tone-in-messages"},
-    {id:"softener", term:"Softener", def:"A word or phrase that makes a request or criticism gentler, such as “could you,” “would you mind” or “please.” One is polite; too many hide the request.", codex:"tone-in-messages"},
+    {id:"softener", term:"Softener", def:"A word or phrase that makes a request or criticism softer, such as “could you,” “would you mind” or “please.” One is polite; too many hide the request.", codex:"tone-in-messages"},
     {id:"style-mirroring", term:"Mirroring (in writing)", def:"Moving your style a little toward the reader’s: their level of formality, how they greet you and how they sign.", codex:"tone-in-messages"},
     {id:"direct-request", term:"Direct request", def:"A request that says plainly what you need, from whom and by when, so the reader doesn’t have to guess.", codex:"requests-and-replies"},
     {id:"inline-reply", term:"Inline reply", def:"A reply that copies each question from the email and puts the answer right under it.", codex:"requests-and-replies"},
     {id:"holding-reply", term:"Holding reply", def:"A short reply that says you got the message and when you will answer fully, for example “I’ll reply by Thursday.”", codex:"requests-and-replies"},
     {id:"bad-news-message", term:"Bad-news message", def:"A message that tells the reader something they don’t want to hear, such as a no, a delay, a mistake or a problem.", codex:"hard-messages-writing"},
     {id:"direct-bad-news-pattern", term:"Direct order (bad news)", def:"Giving bad news first, then a short reason, then what you can do. It suits small or expected news, and news readers must not miss.", codex:"hard-messages-writing"},
-    {id:"indirect-bad-news-pattern", term:"Indirect order (bad news)", def:"Opening with a short, honest buffer, then a reason, then the news said plainly. It suits big or personal news.", codex:"hard-messages-writing"},
-    {id:"buffer-statement", term:"Buffer", def:"One honest, neutral line before bad news, such as thanks or a point of agreement. It must be short and must not raise false hopes.", codex:"hard-messages-writing"},
+    {id:"indirect-bad-news-pattern", term:"Indirect order (bad news)", def:"Opening with a short, true buffer, then a reason, then the news said plainly. It suits big or personal news.", codex:"hard-messages-writing"},
+    {id:"buffer-statement", term:"Buffer", def:"One true, neutral line before bad news, such as thanks or a point of agreement. It must be short and must not raise false hopes.", codex:"hard-messages-writing"},
     {id:"complaint-message", term:"Complaint message", def:"A message that describes a problem with a product or service, gives the facts and asks for a specific fix.", codex:"hard-messages-writing"},
     {id:"requested-remedy", term:"Requested remedy", def:"The specific fix a complaint asks for, such as a refund, a repair or a replacement, ideally with a date.", codex:"hard-messages-writing"},
     {id:"message-burst", term:"Message burst", def:"Several short chat messages sent one after another for a single thought. It pings the reader many times before they can answer.", codex:"chat-texts-cultures"},

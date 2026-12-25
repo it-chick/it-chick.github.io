@@ -70,7 +70,7 @@ ICA.addUnit({
       "Separate several attributes with spaces. Their order doesn’t matter. Lessons 6 and 7 cover links and images in detail.",
       {h:"Always quote the value"},
       "Quotes are optional when a value has no spaces and no special characters such as `=`, `<`, `>` or quote marks. So `href=menu.html` works. But a value with a space breaks without quotes, and the browser gives no warning:",
-      {code:'<img src="cake.jpg" alt=Lemon drizzle cake>', lang:"html", label:"Broken on purpose", cap:"The browser reads this as `alt=\"Lemon\"` plus two extra attributes named `drizzle` and `cake`, which mean nothing. A screen reader would say only “Lemon”."},
+      {code:'<img src="cake.jpg" alt=Lemon drizzle cake>', lang:"html", label:"Broken example", cap:"The browser reads this as `alt=\"Lemon\"` plus two extra attributes named `drizzle` and `cake`, which mean nothing. A screen reader would say only “Lemon”."},
       "The space ends a value that has no quotes. Single quotes (`'…'`) and double quotes (`\"…\"`) both work. Pick one style and keep it; most people use double quotes.",
       {warn:"Quotes in code must be **straight**, like `\"`. Phones and word processors often change them into curly quotes (“ ”), and HTML doesn’t accept those (Unit 1, Lesson 7). In the Web Lab, the `\"` key under the editor always types a straight quote."},
       {h:"Your turn 2"},
@@ -91,7 +91,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {ol:[
         "At the bottom of the **HTML** tab, type the line from the box above: `<p>We are open <strong>every day</strong> until 6 pm.</p>`. In the Preview, **every day** should be bold.",
-        "Now break the nesting on purpose. Move `</strong>` to the very end, after `</p>`, so the line reads `<p>We are open <strong>every day until 6 pm.</p></strong>`.",
+        "Now break the nesting. Move `</strong>` to the very end, after `</p>`, so the line reads `<p>We are open <strong>every day until 6 pm.</p></strong>`.",
         "In the Preview, the bold now runs to the end of the sentence. Press **Check my code** and read the first **HTML · line** message. It starts “</p> closes <p> while <strong> … is still open inside it”.",
         "Put `</strong>` back straight after **every day**. Press **Check my code** again: you should see **✓ No problems found**."
       ]}
@@ -166,7 +166,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · Spaces, comments and special characters ===================== */
   {id:"t2u2-l6", title:"Spaces, comments and special characters", minutes:55,
-   hook:{q:"In HTML you type `<p>Open      Monday` then press Enter twice and type `to Friday</p>`. What does the browser show?", options:["The words exactly as typed, with the six spaces and the blank line","“Open Monday to Friday” on one line, with single spaces","An error message, because the spacing is wrong","Two separate paragraphs"], answer:1, reveal:"The browser shows “Open Monday to Friday” with single spaces. In HTML, any run of spaces, tabs and line breaks becomes one space, so the spacing in your file is for you, not the reader. This lesson shows how to make real line breaks, how to leave notes in your code, and how to show characters such as `<` that HTML uses itself."},
+   hook:{q:"In HTML you type `<p>Open      Monday` then press Enter twice and type `to Friday</p>`. What does the browser show?", options:["The words exactly as typed, with the six spaces and the blank line","“Open Monday to Friday” on one line, with single spaces","An error message, because the spacing is wrong","Two separate paragraphs"], answer:1, reveal:"The browser shows “Open Monday to Friday” with single spaces. In HTML, any run of spaces, tabs and line breaks becomes one space, so the spacing in your file is only for you. This lesson shows how to make real line breaks, how to leave notes in your code, and how to show characters such as `<` that HTML uses itself."},
    goals:[
      "Predict what the browser does with extra spaces and line breaks, and use `<br>` for a real line break",
      "Recognize void elements, which have no closing tag",
@@ -216,7 +216,7 @@ ICA.addUnit({
       "A comment starts with `<!--` and ends with `-->`. The line that starts with `<!--` in the challenge **Your first page** (Unit 1) is a comment: that is why it never showed in the Preview. Comments are useful for leaving notes, and for hiding a piece of HTML for a while without deleting it. Programmers call this “commenting out”.",
       {warn:"Comments are invisible on the page, but they are **not** private. Anyone can read them in the page’s source (Unit 1, Lesson 8). Never put passwords, keys or private notes in a comment."},
       {h:"Your turn 3"},
-      "On a phone, `!` and `-` are on your keyboard’s symbol page, not on the Lab’s keys.",
+      "On a phone, `!` and `-` are on your keyboard’s symbol page. The Lab’s keys don’t have them.",
       {ol:[
         "Above your first paragraph, add the comment `<!-- Check the hours in October -->`. The Preview shouldn’t change.",
         "Now comment out the paragraph **Closed on Sundays.**: type `<!--` before its `<p>` and `-->` after its `</p>`. The paragraph should disappear from the Preview.",
@@ -390,7 +390,7 @@ ICA.addUnit({
         ["Page 2","Opening hours · Riverside Café"],
         ["Untitled document","Quiz night, March 14 · Hilltop Library"]
       ]},
-      "Giving each page a title that describes its topic is WCAG 2.2 success criterion 2.4.2, “Page Titled”. The title is different from the `<h1>`. The title names the page from the outside (tabs, search results); the `<h1>` is the main heading inside it. They are often similar, and that is normal."
+      "Giving each page a title that describes its topic is WCAG 2.2 success criterion 2.4.2, “Page Titled”. The title is different from the `<h1>`. The title names the page from the outside (tabs, search results); the `<h1>` is the main heading inside it. They are often similar."
     ]},
     {h:"What if a piece is missing?", body:[
       "Browsers are forgiving, but each line in the skeleton is there for a reason. Here is what really happens without each one:",
@@ -414,7 +414,7 @@ ICA.addUnit({
         "Open [validator.w3.org](https://validator.w3.org/) in a new tab. Choose the tab **Validate by Direct Input**, paste your page into the box, and press **Check**.",
         "With Lucía’s page, the result should report no errors. You may see a short **Info** note about the parser; that isn’t a problem.",
         "Go back to the Lab, delete the whole `<title>` line, copy the page again and check it again. Now you should see an **Error**: “Element “head” is missing a required instance of child element “title”.” In plain words: the head has no title, and it must have one.",
-        "Put the title back. Then change `lang=\"es\"` to `lang=\"spanish\"` and check again. You should see an error about the value of `lang`: it needs a language code, not a name. Change it back to `es` and check once more: no errors."
+        "Put the title back. Then change `lang=\"es\"` to `lang=\"spanish\"` and check again. You should see an error about the value of `lang`: it needs a language code. Change it back to `es` and check once more: no errors."
       ]},
       {lab:"wl-skeleton", t:"Web Lab: A whole page: the skeleton"}
     ]}
@@ -546,7 +546,7 @@ ICA.addUnit({
       "`<br>` (Lesson 2) is a line break **inside** a piece of text, where the break is part of the content: the lines of an address, a poem, song lyrics.",
       {code:'<p>Riverside Café<br>\n  12 Mill Lane<br>\n  Hilltown</p>', lang:"html"},
       "Don’t use `<br><br>` to separate paragraphs, and don’t use empty `<p></p>` elements to make gaps. Both create fake structure: a screen reader may announce “blank”, and the gaps are hard to control with CSS. If you want more space, that is CSS’s job (Unit 3).",
-      "`<hr>` marks a **thematic break**: a change of topic inside a section, like the row of stars between two scenes in a novel. Browsers draw a line for it, but use it for the meaning, not for the line."
+      "`<hr>` marks a **thematic break**: a change of topic inside a section, like the row of stars between two scenes in a novel. Browsers draw a line for it, but use it only for the meaning."
     ]},
     {h:"Lists", body:[
       "When content is a set of items, use a list. Screen readers announce “list, 5 items”, which tells people what is coming and how long it is.",
@@ -719,7 +719,7 @@ ICA.addUnit({
       "Calendars and search engines can then read the date. They don’t have to guess whether “04/05” means April or May.",
       {h:"Your turn 4"},
       {ol:[
-        "Add the seed swap line to the **HTML** tab on your Blank page. The Preview shows ordinary text: `datetime` is for software, not for readers.",
+        "Add the seed swap line to the **HTML** tab on your Blank page. The Preview shows ordinary text: only software reads `datetime`.",
         "Change it to a date of your own, such as your next birthday. Write `datetime` as year-month-day with two digits for the month and the day, like `2026-09-03`."
       ]}
     ]},
@@ -844,7 +844,7 @@ ICA.addUnit({
         "**Weak:** “Link to our opening hours” **Better:** “Opening hours”"
       ]},
       {list:[
-        "Put the meaning in the link words themselves, not in the sentence around them.",
+        "Put the meaning in the link words themselves.",
         "Don’t write “link” or “link to”: screen readers already announce “link”.",
         "Avoid bare addresses as link text: a screen reader may read them out letter by letter.",
         "Say when a link opens a file rather than a page, and give its type and size: “(PDF, 2 MB)”."
@@ -895,7 +895,7 @@ ICA.addUnit({
     ]},
       {id:"t2u2-l4-x9", type:"explain", q:"A page says: “To see our menu, click here.” Explain why “click here” is weak link text, and how to fix it.", after:4, size:"2–3 sentences", hint:"How do people usually meet links: in the middle of a sentence, or on their own?", model:"People usually meet links out of context: sighted visitors scan the page for links, and screen reader users often call up a list of every link. A list full of “click here” tells them nothing about where each one goes. The fix is to put the meaning in the link words themselves, as in “See our full menu”, without adding “link”, which screen readers already announce. If the link opens a file, say its type and size, such as “(PDF, 2 MB)”.", points:["Says links are often met out of context (scanning or a list of links)", "Says “click here” doesn’t say where the link goes", "Puts the destination in the link text itself", "Mentions not writing “link”, or saying the file type and size"]}
    ],
-   apply:{intro:"Use every kind of link in one small page. On a computer, you can also build two real pages that link to each other.", tasks:[
+   apply:{intro:"Use every kind of link in one page. On a computer, you can also build two real pages that link to each other.", tasks:[
      {t:"A links page", how:[
        "On your Blank page, delete everything in the **HTML** tab.",
        "Write a short page for a club or café. Add one link to another website (with `https://`) and one link to a page of the same site, such as `events.html`. Add one `tel:` link and one `mailto:` link.",
@@ -1191,7 +1191,7 @@ ICA.addUnit({
         "`scope=\"col\"` says “I am the header for this column”, and `scope=\"row\"` says “for this row”. A screen reader can then announce “Saturday, Closes, 14:00” instead of a bare “14:00”. The exact words differ between screen readers."
       ]},
       {tip:"Long tables often group their rows: `<thead>` wraps the header row and `<tbody>` wraps the rest. They help with styling, but you don’t need them for a small table."},
-      "Keep tables small and simple, especially for phones. Use three or four columns and one value in each cell. Put the unit in the header, as in “Price (€)”, not in every cell. A specific caption, such as “Bus times from Mill Lane, weekdays”, tells people more than “Schedule”.",
+      "Keep tables small and simple, especially for phones. Use three or four columns and one value in each cell. Put the unit in the header, as in “Price (€)”. A specific caption, such as “Bus times from Mill Lane, weekdays”, tells people more than “Schedule”.",
       {h:"Your turn 2"},
       "The Web Lab challenge **A data table** is a small opening-hours table, like yours.",
       {ol:[
@@ -1250,7 +1250,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · Forms ===================== */
   {id:"t2u2-l10", title:"Forms", minutes:65,
-   hook:{q:"A form has a checkbox with the words “Send me the newsletter” beside it, connected properly with a `<label>`. What happens when you tap the words, not the tiny box?", options:["Nothing: only the box itself responds","The checkbox checks, just as if you’d tapped the box","The words get selected for copying","A help message pops up"], answer:1, reveal:"The checkbox checks. A properly connected label becomes part of the control. So the whole phrase is a big, easy target, and screen readers read the label when the box is in use. This lesson shows how to build forms like this: labels, the right kind of field, and the browser’s own checks."},
+   hook:{q:"A form has a checkbox with the words “Send me the newsletter” beside it, connected properly with a `<label>`. What happens when you tap the words instead of the box?", options:["Nothing: only the box itself responds","The checkbox checks, just as if you’d tapped the box","The words get selected for copying","A help message pops up"], answer:1, reveal:"The checkbox checks. A properly connected label becomes part of the control. So the whole phrase is a big, easy target, and screen readers read the label when the box is in use. This lesson shows how to build forms like this: labels, the right kind of field, and the browser’s own checks."},
    goals:[
      "Build a form field with a connected label, a `name` and a button",
      "Use boolean attributes such as `required`, `checked` and `disabled`",
@@ -1327,7 +1327,7 @@ ICA.addUnit({
     ]},
     {h:"Built-in checks, and their limits", body:[
       "Add `required` and the browser won’t send the form until the field is filled in. With `type=\"email\"`, it also checks the format. We tested this in Chrome on a normal web page: with “abc” typed in a required email field, Chrome refused to send the form and explained that the address was missing an @. (You can’t see this in the Web Lab, because the Lab blocks sending.)",
-      {warn:"Browser checks help honest visitors; they don’t protect anything. Anyone can get around them, so whatever receives the form must check the data again. MDN puts it simply: you need both. And collect only what you need: every extra field is personal data you have to look after (see {{data-protection-laws}})."},
+      {warn:"Browser checks help visitors to avoid mistakes. They don’t protect anything. Anyone can get around them, so whatever receives the form must check the data again. MDN puts it simply: you need both. And collect only what you need: every extra field is personal data you have to look after (see {{data-protection-laws}})."},
       "Where does the data go? Something on a web server must receive it and do something with it. That is beyond this unit, so the forms you build here are for practicing labels, types and checks. The Codex entry {{html-forms}} explains the attributes that send a form, and how to group questions with `<fieldset>` and `<legend>`."
     ]},
     {h:"Common misconceptions", body:[
@@ -1335,7 +1335,7 @@ ICA.addUnit({
         "**“A label next to the box is connected.”** Only a matching `for` and `id` connect them in the code.",
         "**“The placeholder can be the label.”** It disappears as people type, and isn’t reliably read aloud.",
         "**“`checked=\"false\"` unchecks the box.”** Any value turns a boolean attribute on. Remove it to turn it off.",
-        "**“`required` keeps bad data out.”** It helps honest visitors. The receiving end must check everything again."
+        "**“`required` keeps bad data out.”** It helps visitors to avoid mistakes. The receiving end must check everything again."
       ]}
     ]}
    ],
@@ -1404,8 +1404,8 @@ ICA.addUnit({
         "The fix: make “Chocolate cake” an `<h3>`. The line number in the message tells you where it is."
       ]},
       {h:"Your turn 1, needs internet"},
-      "This page has three mistakes on purpose. You will find them with the validator.",
-      {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Recipe book</title>\n</head>\n<body>\n<h1>Recipe book</h1>\n<h2>Desserts</h2>\n<h4>Chocolate cake</h4>\n<p>Our <strong>favorite cake.</p>\n<img src="cake.jpg">\n</body>\n</html>', lang:"html", label:"Broken on purpose", weblab:"wl-scratch"},
+      "This page has three mistakes for you to find. You will find them with the validator.",
+      {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Recipe book</title>\n</head>\n<body>\n<h1>Recipe book</h1>\n<h2>Desserts</h2>\n<h4>Chocolate cake</h4>\n<p>Our <strong>favorite cake.</p>\n<img src="cake.jpg">\n</body>\n</html>', lang:"html", label:"Broken example", weblab:"wl-scratch"},
       {ol:[
         "Open the Web Lab **Blank page**. In the **HTML** tab, delete everything, so that the page will start with the doctype. Type the page above, or tap **Copy** on the box and paste it.",
         "Select all the code in the editor and copy it. Open [validator.w3.org](https://validator.w3.org/), choose **Validate by Direct Input**, paste, and press **Check**.",
@@ -1449,7 +1449,7 @@ ICA.addUnit({
         "Now do checks 3 and 4 from the list above. Both fail: the alt says nothing about the cake, and the link text says nothing about where it goes.",
         "Fix them: put back a real alt, and change the line to `<p>See <a href=\"cakes.html\">more cake recipes</a>.</p>`. Validate once more: still no errors, and now the page passes the human checks too."
       ]},
-      {key:"Valid HTML is the starting point, not the finish. Correct elements plus a few human checks make a page work for far more people."}
+      {key:"Valid HTML is only the starting point. Correct elements plus a few human checks make a page work for far more people."}
     ]},
     {h:"Common misconceptions", body:[
       {list:[

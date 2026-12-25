@@ -125,7 +125,7 @@ ICA.addUnit({
       {
        "h": "Who’s who"
       },
-      "The job titles confuse people everywhere. A **psychiatrist** is a medical doctor who specialized in mental health. A **psychologist** studied psychology. Some psychologists do research. Others work in schools, companies or courts, and clinical psychologists assess and treat people. A **psychotherapist** is somebody trained in talking treatments. The law decides who may use these names, and it isn’t the same in every country. So it’s fine to ask: “What’s your training?”"
+      "The job titles confuse people everywhere. A **psychiatrist** is a medical doctor who specialized in mental health. A **psychologist** studied psychology. Some psychologists do research. Others work in schools, companies or courts, and clinical psychologists assess and treat people. A **psychotherapist** is somebody trained in talking treatments. The law decides who may use these names, and it isn’t the same in every country. So you can ask: “What’s your training?”"
      ]
     },
     {
@@ -159,7 +159,7 @@ ICA.addUnit({
      "body": [
       {
        "ol": [
-        "For example: how many visitors walk past the machine, or how long they stand in front of it. “They’re afraid of it” isn’t a behavior. It’s already an explanation.",
+        "For example: how many visitors walk past the machine, or how long they stand in front of it. “They’re afraid of it” is already an explanation.",
         "Perhaps they **expect** to fail at it. Perhaps they didn’t **notice** it. Or they **like** the chat with the librarian, which is a very good reason.",
         "For example: who in this town has had the chance to use machines like this at work or at school?",
         "Is the text on the screen large enough? Is the first step clear? Can somebody in a wheelchair reach it?"
@@ -396,7 +396,7 @@ ICA.addUnit({
       "how": [
        "Look for two things at home or in a public place that are easy to mix up: switches, keys, bottles, buttons.",
        "Write down why a careful person could get them wrong.",
-       "Think of one small change that a hand or an eye would notice."
+       "Think of one change that a hand or an eye would notice."
       ],
       "write": "The two things… Why they’re easy to mix up… My change…"
      }
@@ -775,7 +775,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "One task for a quiet moment. A pencil is enough.",
+    "intro": "One task for a free moment. A pencil is enough.",
     "tasks": [
      {
       "t": "Be Wundt’s observer for one minute",
@@ -887,12 +887,12 @@ ICA.addUnit({
       },
       "The method has a limit. An extra step can also change the other steps. Still, researchers compare times in this way to this day.",
       {
-       "h": "Say the color, not the word"
+       "h": "Say the color and ignore the word"
       },
       "In 1935, John Ridley Stroop asked 100 students in Tennessee to name colors as fast as they could. With simple colored squares, 100 items took them about 63 seconds. Then the colors were ink, and the ink formed the *wrong* word: “red” printed in blue. Now it took about 110 seconds.",
       "This is the **[[psych-stroop-effect|Stroop effect]]**, and it has been repeated many hundreds of times. For a practiced reader, reading starts by itself. The word gets in the way, even when you want to ignore it.",
       {
-       "tip": "You don’t need colors to try it. Ask a friend to say “high” in a low voice and “low” in a high voice, in any order. Name the *voice*, not the word. Or count the digits in **4 4** and in **2 2 2**. You have to hold back the answer that comes first."
+       "tip": "You don’t need colors to try it. Ask a friend to say “high” in a low voice and “low” in a high voice, in any order. Name the *voice* and ignore the word. Or count the digits in **4 4** and in **2 2 2**. You have to hold back the answer that comes first."
       }
      ]
     },
@@ -903,7 +903,7 @@ ICA.addUnit({
       "**[[psych-eeg|EEG]]** uses small sensors on the head. Groups of nerve cells that work together make tiny electrical changes, and the sensors pick them up. The German doctor Hans Berger published the first recordings from people in 1929. EEG is very fast. It shows *when* something happens, to a few thousandths of a second. It’s poor at showing exactly *where*.",
       "**[[psych-fmri|fMRI]]** is used in a large, loud, tube-shaped scanner. It doesn’t see thoughts, and it doesn’t even record nerve signals directly. When a part of the brain works harder, more fresh blood flows there. The scanner picks up that change. It shows *where* within a few millimeters. But blood is slow: the change is strongest about five seconds later.",
       {
-       "key": "The colored spots on a brain scan aren’t light in the brain. They’re the result of statistics: places where the signal differed between two tasks."
+       "key": "The colored spots on a brain scan are the result of statistics: places where the signal differed between two tasks."
       }
      ]
     },
@@ -917,7 +917,7 @@ ICA.addUnit({
         "**Too few people.** In 2022, Scott Marek and colleagues used scans from about 50,000 people. They asked how well brain differences between people go together with things like test scores. The links were small, and it took *thousands* of people to find them reliably. A typical study had about 25."
        ]
       },
-      "The third point doesn’t make all small studies useless. Studying a few people very thoroughly, many times, can teach us a lot. But a headline such as “Scientists find the brain area for kindness” should be read calmly and carefully."
+      "The third point doesn’t make all small studies useless. Studying a few people very thoroughly, many times, can teach us a lot. But a headline such as “Scientists find the brain area for kindness” should be read carefully."
      ]
     },
     {
@@ -1211,12 +1211,12 @@ ICA.addUnit({
       "how": [
        "Find a news text with “brain” in the title.",
        "Look for the number of people, for what was compared with what, and for any step from an area back to a feeling.",
-       "Write a calmer headline."
+       "Write a more careful headline."
       ],
-      "write": "The headline… What I found… My calmer headline…"
+      "write": "The headline… What I found… My more careful headline…"
      }
     ],
-    "proof": "Two middle results with another possible explanation, or one calmer headline."
+    "proof": "Two middle results with another possible explanation, or one more careful headline."
    },
    "read": [
     {
@@ -1373,7 +1373,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The effect depends on the receptor and on the place, not on the chemical alone. A bell means one thing at a school and another on a bicycle. Many medicines, and also caffeine and alcohol, act at synapses. The lesson *Caffeine, alcohol and other substances* returns to this."
+      "The effect depends on the receptor and on the place as well as on the chemical. A bell means one thing at a school and another on a bicycle. Many medicines, and also caffeine and alcohol, act at synapses. The lesson *Caffeine, alcohol and other substances* returns to this."
      ]
     },
     {
@@ -1759,7 +1759,7 @@ ICA.addUnit({
       "In 1953, Henry Molaison was 27. Severe epilepsy had taken over his life. A surgeon removed a part on the inner side of both temporal lobes, with much of the hippocampus and the tissue around it. It was an experimental operation. The seizures became fewer. But from that day on, Henry could hardly form a new lasting memory of facts or events.",
       "He could still talk, joke and solve crosswords, and he remembered much of his youth. But he had to be introduced again to people who’d worked with him for years.",
       "Then the psychologist Brenda Milner gave him a tricky task. He had to trace a star while he saw his hand only in a mirror. Over three days, he got better and better. Each time, he said that he’d never done it before. **His hand had learned something that he didn’t remember learning.**",
-      "So memory isn’t one single thing. Memories of events need the hippocampus and its close neighbors. Skills depend more on other parts. For decades, this quiet, friendly man took part in research, and books called him only “H.M.” Largely because of him, nobody would do this operation today. And researchers have since asked whether he could really agree to so many studies when he couldn’t remember them."
+      "So memory isn’t one single thing. Memories of events need the hippocampus and its close neighbors. Skills depend more on other parts. For decades, this friendly man took part in research, and books called him only “H.M.” Largely because of him, nobody would do this operation today. And researchers have since asked whether he could really agree to so many studies when he couldn’t remember them."
      ]
     },
     {
@@ -2107,7 +2107,7 @@ ICA.addUnit({
       "The **nervous system** has two main parts. The brain and the spinal cord are the center. All the nerves outside them, in the arms, legs, face and organs, are the outer part. That outer part has three branches.",
       {
        "list": [
-        "**The branch for skin and muscles.** It brings in touch, heat and the position of your body. It carries orders to the muscles that you can move on purpose. You use it to wave.",
+        "**The branch for skin and muscles.** It brings in touch, heat and the position of your body. It carries orders to the muscles that you can move when you want to. You use it to wave.",
         "**The automatic branch.** It looks after the heart, the lungs, the pupils, sweat and digestion. You don’t have to remember to digest lunch. It has a side for action and a side for rest and repair. *Nerves: what your body is doing*, in Articulation, explains both with the example of stage nerves. See also {{stress-response-speaking}}.",
         "**The gut’s own network.** The walls of the digestive tract hold well over 100 million neurons. A count from 2022 came to about 168 million. They can run digestion mostly on their own, and they talk with the brain all day. This network doesn’t think or write poems, though some people call it “the second brain”."
        ]
@@ -2170,7 +2170,7 @@ ICA.addUnit({
      "h": "The conductor and the thermostat",
      "body": [
       "Who tells the glands what to do? Deep in the brain, the **hypothalamus** watches over temperature, water, energy and more. Right below it is the **pituitary gland**, small as a pea. The hypothalamus tells the pituitary, the pituitary tells other glands, and those tell the body.",
-      "And how does it stop? Think of a thermostat. When a room is warm enough, the heating switches off. When there’s enough thyroid hormone in the blood, the hypothalamus and the pituitary notice it and ask for less. Doctors call this **negative feedback**. “Negative” isn’t a bad thing here. It keeps the level steady.",
+      "And how does it stop? Think of a thermostat. When a room is warm enough, the heating switches off. When there’s enough thyroid hormone in the blood, the hypothalamus and the pituitary notice it and ask for less. Doctors call this **negative feedback**. “Negative” is a good thing here. It keeps the level stable.",
       "When such a loop doesn’t work well, people can feel it in their mood, sleep or energy. That’s one reason why a doctor may ask for a blood test when somebody feels low or worn out for a long time. A feeling can have several causes, and some of them are in the neck."
      ]
     },
@@ -2677,7 +2677,7 @@ ICA.addUnit({
         "No. Heritability says where differences came from in the past, in those surroundings. A new kind of teaching is a new surrounding. Think of the pots."
        ]
       },
-      "If you wrote “people” where this answer says “group”, that’s fine. The important step is from *me* to *us*."
+      "“People” is also correct where this answer says “group”. The important step is from *me* to *us*."
      ]
     },
     {
@@ -2909,7 +2909,7 @@ ICA.addUnit({
      "id": "e2u25-l7-x7",
      "after": 7,
      "type": "explain",
-     "q": "A friend says: “Height is 80% genetic, so better food for children can’t make people taller.” Use the two pots or South Korea to answer kindly.",
+     "q": "A friend says: “Height is 80% genetic, so better food for children can’t make people taller.” Use the two pots or South Korea to answer.",
      "size": "3–4 sentences",
      "model": "The 80% is about differences inside one group, where most people have similar surroundings. It doesn’t tell us what happens when the surroundings change for everyone. Two pots from the same bag of seeds grow to different heights if the soil is different. In South Korea, women born in 1996 were about 20 centimeters taller than women born in 1896, although genes hardly changed in that time.",
      "points": [
@@ -3009,7 +3009,7 @@ ICA.addUnit({
       {
        "lead": "In December 1951, an eight-year-old boy named Armond went to bed in a laboratory in Chicago. His father, the student Eugene Aserinsky, had fixed wires near his eyes and on his head."
       },
-      "An old machine drew the signals on paper. Most people then thought that a sleeping brain simply rests. For a while, the lines were calm, too. Then the pens began to jump. It looked as if Armond was awake and looking around. His father went in to check. The boy was fast asleep.",
+      "An old machine drew the signals on paper. Most people then thought that a sleeping brain simply rests. And for a while, the lines hardly moved. Then the pens began to jump. It looked as if Armond was awake and looking around. His father went in to check. The boy was fast asleep.",
       "Aserinsky and his professor, Nathaniel Kleitman, tested adults next, and published their results in 1953. During these periods the eyes moved quickly under closed eyelids. When people were woken at such a moment, they could tell a dream 20 times out of 27. At other moments, it was only a few times out of 23.",
       "The state got the name **[[psych-rem-sleep|REM sleep]]**, for *rapid eye movement*. From then on, sleep was no longer one long pause. It had parts, and an order."
      ]
@@ -3069,7 +3069,7 @@ ICA.addUnit({
      "body": [
       "You may have read that people “naturally” sleep nine hours, or go to bed at sunset. In 2015, Gandhi Yetish and colleagues looked at 94 adults in three societies without electric light: the Hadza in Tanzania, the San in Namibia and the Tsimane in Bolivia. They wore small motion sensors on the wrist.",
       "On average, they slept between about 5.7 and 7.1 hours. They usually fell asleep more than three hours after sunset. They slept while the night was getting colder, so temperature may be a signal, too.",
-      "Be careful with this result. It doesn’t show that six hours are enough for you. These groups aren’t windows into the Stone Age, either. They’re people of today. But the study does show that there was no golden time when everybody slept nine perfect hours. Needs also change with age, and they differ from person to person. The advice for adults is in *Sleep, breaks and movement* in How Learning Works."
+      "Be careful with this result. It doesn’t show that six hours are enough for you. These groups are people of today, and they can’t show us the Stone Age, either. But the study does show that there was no golden time when everybody slept nine perfect hours. Needs also change with age, and they differ from person to person. The advice for adults is in *Sleep, breaks and movement* in How Learning Works."
      ]
     },
     {
@@ -3551,7 +3551,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 300\"><path class=\"d-gold\" d=\"M82 88 C71 84 77 70 73 52 C66 16 28 14 22 50 C18 78 34 104 40 138 C44 166 68 164 70 142 C71 132 78 128 82 122 Z\" stroke-width=\"2\"/><path class=\"d-soft\" d=\"M62 58 C58 34 38 34 35 54 C34 72 48 88 50 104\" stroke-width=\"2\"/><path class=\"d-panel\" d=\"M80 90 L166 90 L166 118 L80 120 Z\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M168 84 L160 126\" stroke-width=\"4\"/><path class=\"d-ink\" d=\"M166 102 L182 88 L196 96 L204 108\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse class=\"d-ink\" cx=\"207\" cy=\"110\" rx=\"3\" ry=\"9\" stroke-width=\"2.5\"/><ellipse class=\"d-panel\" cx=\"222\" cy=\"70\" rx=\"17\" ry=\"24\" stroke-width=\"4\"/><ellipse class=\"d-panel\" cx=\"246\" cy=\"78\" rx=\"22\" ry=\"13\" stroke-width=\"4\"/><path class=\"d-lup\" d=\"M211 98 C224 88 246 92 262 100 C292 110 296 156 262 164 C230 170 214 142 228 126 L211 122 Z\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M228 126 C238 112 268 116 270 136 C270 152 244 154 244 140 C244 132 256 130 257 138\" stroke-width=\"2\"/><path class=\"d-gold\" d=\"M284 134 L330 146 L328 160 L278 152 Z\" stroke-width=\"2\"/><path class=\"d-soft\" d=\"M96 100 Q102 105 96 110 M108 98 Q115 105 108 112 M120 96 Q128 105 120 114\" stroke-width=\"2\"/><path class=\"d-soft\" d=\"M44 180 L44 160 M124 180 L124 122 M160 40 L166 84 M190 40 L188 88 M256 190 L256 166 M314 118 L310 140\" stroke-width=\"1\"/><circle class=\"d-panel\" cx=\"44\" cy=\"190\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"44\" y=\"194\" text-anchor=\"middle\">1</text><circle class=\"d-panel\" cx=\"124\" cy=\"190\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"124\" y=\"194\" text-anchor=\"middle\">2</text><circle class=\"d-panel\" cx=\"158\" cy=\"30\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"158\" y=\"34\" text-anchor=\"middle\">3</text><circle class=\"d-panel\" cx=\"190\" cy=\"30\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"190\" y=\"34\" text-anchor=\"middle\">4</text><circle class=\"d-panel\" cx=\"256\" cy=\"198\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"256\" y=\"202\" text-anchor=\"middle\">5</text><circle class=\"d-panel\" cx=\"316\" cy=\"108\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"316\" y=\"112\" text-anchor=\"middle\">6</text><text class=\"s\" x=\"282\" y=\"50\" text-anchor=\"middle\">balance</text><text class=\"s\" x=\"282\" y=\"65\" text-anchor=\"middle\">canals</text><circle class=\"d-panel\" cx=\"20\" cy=\"228\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"20\" y=\"232\" text-anchor=\"middle\">1</text><text class=\"s\" x=\"37\" y=\"232\">outer ear</text><circle class=\"d-panel\" cx=\"20\" cy=\"254\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"20\" y=\"258\" text-anchor=\"middle\">2</text><text class=\"s\" x=\"37\" y=\"258\">ear canal</text><circle class=\"d-panel\" cx=\"20\" cy=\"280\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"20\" y=\"284\" text-anchor=\"middle\">3</text><text class=\"s\" x=\"37\" y=\"284\">eardrum</text><circle class=\"d-panel\" cx=\"172\" cy=\"228\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"172\" y=\"232\" text-anchor=\"middle\">4</text><text class=\"s\" x=\"189\" y=\"232\">three tiny bones</text><circle class=\"d-panel\" cx=\"172\" cy=\"254\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"172\" y=\"258\" text-anchor=\"middle\">5</text><text class=\"s\" x=\"189\" y=\"258\">cochlea</text><circle class=\"d-panel\" cx=\"172\" cy=\"280\" r=\"10\" stroke-width=\"1.5\"/><text class=\"s\" x=\"172\" y=\"284\" text-anchor=\"middle\">6</text><text class=\"s\" x=\"189\" y=\"284\">hearing nerve</text></svg>",
        "alt": "The parts of the ear from left to right: the outer ear, the ear canal with sound waves in it, the eardrum, three tiny connected bones, and the snail-shaped cochlea, with the hearing nerve leaving it. Loops for balance are above the cochlea.",
-       "cap": "A simple drawing, not to scale. The cochlea is about as big as a pea. The loops above it are for balance, not for hearing."
+       "cap": "A simple drawing, not to scale. The cochlea is about as big as a pea. The loops above it are for balance."
       },
       {
        "ol": [
@@ -3900,7 +3900,7 @@ ICA.addUnit({
      "h": "One point or two?",
      "body": [
       {
-       "lead": "Bend a paper clip into a U, so that the two blunt ends are about a centimeter apart. Close your eyes, and touch your fingertip gently with both ends. Then touch your forearm."
+       "lead": "Bend a paper clip into a U, so that the two blunt ends are about a centimeter apart. Close your eyes, and touch your fingertip lightly with both ends. Then touch your forearm."
       },
       "On the fingertip, most people feel two points. On the forearm, the same two points often feel like one. If you’d rather not use a clip, ask someone to touch you with one finger or two fingers close together, on the hand and then on the back.",
       "Ernst Heinrich Weber, a doctor in Leipzig, did this with a drawing compass in the 1830s, all over the body. The distance at which one point became two was a few millimeters at the fingertip, and several centimeters on the back. It’s one of the first measurements in the history of psychology.",
@@ -3959,7 +3959,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The last line matters to very many people. **Chronic pain** can go on after an injury has healed, or without one that anybody can find. It’s a condition of the nervous system, not an idea and not a weak will. Treatment often puts several things together: movement, medicine, and talking treatments that help people to live with less fear of pain.",
+      "The last line matters to very many people. **Chronic pain** can go on after an injury has healed, or without one that anybody can find. It’s a condition of the nervous system. People don’t imagine it, and it has nothing to do with a weak will. Treatment often puts several things together: movement, medicine, and talking treatments that help people to live with less fear of pain.",
       "After an amputation, many people feel the missing arm or leg, and it may hurt. This is **phantom pain**. The limb is gone, but the parts of the nervous system that worked for it aren’t.",
       "There’s also an unfair side. In a US study from 2016, half of the white medical students and young doctors who were asked agreed with at least one false idea, for example that Black people have thicker skin. Those who did rated a Black patient’s pain lower than a white patient’s, and their advice on treatment was less accurate. So who gets help for pain also depends on what other people believe. The Sociology lesson on prejudice shows how such beliefs work."
      ]
@@ -3978,7 +3978,7 @@ ICA.addUnit({
      "body": [
       "High in your nose are cells with **[[psych-olfactory-receptor|smell receptors]]**. Linda Buck and Richard Axel found the genes for them in 1991, and got a Nobel Prize in 2004. People have about 400 working kinds. A smell like coffee contains hundreds of substances. Each fits several receptors, a little like a chord on a piano. How many smells can we tell apart? Nobody knows. A famous number, a trillion, didn’t survive a second look at the mathematics.",
       "Is the human nose bad? In 2017, the researcher John McGann traced this idea to a brain scientist of the 19th century, who had no tests to support it. We’re better than dogs with some substances, and much worse with others.",
-      "Still, English speakers find it hard to **name** smells. We say “like lemon”. Asifa Majid and Niclas Burenhult asked speakers of Jahai, a language in the forests of the Malay Peninsula. The Jahai have words for smells as we have words for colors, and they named smells about as easily as colors. English speakers couldn’t. So part of the weakness is in our words and habits, not in our noses.",
+      "Still, English speakers find it hard to **name** smells. We say “like lemon”. Asifa Majid and Niclas Burenhult asked speakers of Jahai, a language in the forests of the Malay Peninsula. The Jahai have words for smells as we have words for colors, and they named smells about as easily as colors. English speakers couldn’t. So part of the weakness is in our words and habits, and our noses can do more.",
       "And do people everywhere like the same smells? In 2022, a team asked 225 people from nine very different non-Western groups, from forest villages to cities, to put ten smells in order. The smell itself explained about 41% of the differences, personal taste 54%, and culture only 6%. Vanilla was the favorite.",
       "Losing the sense of smell, as many people did with COVID-19, is a real loss. Food becomes flat, and gas or smoke gives no warning. Working smoke alarms are important then, and a doctor can help."
      ]
@@ -4003,7 +4003,7 @@ ICA.addUnit({
         "Smell. A blocked nose stops the smells from the back of the mouth. Sweet and salty may still work."
        ]
       },
-      "If your sentence for number two was kinder or shorter, keep it. It’s a sentence that people need often."
+      "If your sentence for number two was friendlier or shorter, keep it. It’s a sentence that people need often."
      ]
     },
     {
@@ -4363,7 +4363,7 @@ ICA.addUnit({
       },
       "Read this: **TH_ C_T DR_NK THE M_LK.** You didn’t count the gaps. You read a sentence. And if it had been a sentence about a *cot*, one letter would be different.",
       {
-       "key": "Perception isn’t a copy of the world. It’s the best estimate that the brain can make right now."
+       "key": "Perception is the best estimate of the world that the brain can make right now."
       },
       "How far does this go? Some researchers think that nearly everything in the brain works by prediction. That’s an important idea, but as a complete theory it’s hard to test, and not everyone agrees. The simpler claim, that expectation helps to shape what we perceive, has a lot of support."
      ]
@@ -4392,7 +4392,7 @@ ICA.addUnit({
         [
          "A driver “looked but didn’t see” a cyclist",
          "Attention was looking for cars",
-         "Look twice, and look for cyclists on purpose"
+         "Look twice, and look especially for cyclists"
         ],
         [
          "You miss your own spelling mistake",
@@ -4476,7 +4476,7 @@ ICA.addUnit({
         ],
         [
          "“Whoever sees another color is wrong or lying.”",
-         "With an unclear photo, two honest people can see two dresses."
+         "With an unclear photo, two people can see two different dresses."
         ]
        ]
       },
@@ -4763,7 +4763,7 @@ ICA.addUnit({
      "It makes the heart send more signals to the brain"
     ],
     "answer": 1,
-    "reveal": "**It blocks a signal.** While you’re awake, a substance called adenosine builds up in the brain and slows nerve cells down. Caffeine fits into the same receptors without slowing anything. The tiredness is still there, and you feel less of it. This lesson looks calmly at what substances do in the nervous system, and at why stopping can be hard."
+    "reveal": "**It blocks a signal.** While you’re awake, a substance called adenosine builds up in the brain and slows nerve cells down. Caffeine fits into the same receptors without slowing anything. The tiredness is still there, and you feel less of it. This lesson looks at what substances do in the nervous system, and at why stopping can be hard."
    },
    "goals": [
     "Explain how caffeine, nicotine, alcohol and opioids act on signals between nerve cells",
@@ -4820,7 +4820,7 @@ ICA.addUnit({
         [
          "**Alcohol**",
          "Makes a calming signal (GABA) stronger and an exciting one (glutamate) weaker",
-         "Relaxed at first; then slower, less careful, less steady"
+         "Relaxed at first; then slower, less careful, less stable"
         ],
         [
          "**Opioids**, such as morphine and heroin",
@@ -4896,7 +4896,7 @@ ICA.addUnit({
      "body": [
       "In 2010, John Kelly and Cassandra Westerhoff gave more than 500 mental health and addiction professionals a short text about a man. In one version he was “a substance abuser”. In the other he had “a substance use disorder”. All the rest was the same. Those who read *abuser* were more likely to think that he was to blame and should be punished. One word did that, with trained people.",
       "So say “a person with an alcohol problem”, or “she’s in recovery”. If people describe themselves with another word, such as *alcoholic*, that’s their choice.",
-      "Help exists, and it works for many people. Talking treatments and support groups are part of it, and for some substances there are medicines. For opioid dependence, the World Health Organization recommends treatment with **methadone** or **buprenorphine**, and confirmed this in 2026. People have a lower risk of death while they’re in such treatment. For smoking, advice together with medicines or nicotine replacement gives better chances than trying alone. Many people need several attempts. A return to the substance isn’t the end of recovery. It’s a sign that the plan needs a change.",
+      "Help exists, and it works for many people. Talking treatments and support groups are part of it, and for some substances there are medicines. For opioid dependence, the World Health Organization recommends treatment with **methadone** or **buprenorphine**, and confirmed this in 2026. People have a lower risk of death while they’re in such treatment. For smoking, advice together with medicines or nicotine replacement gives better chances than trying alone. Many people need several attempts. A return to the substance is a sign that the plan needs a change. Recovery can go on.",
       "Where to begin? A family doctor, a pharmacist or a local health service can help, and many countries have a free telephone line. Family and friends may ask for help for themselves, too. You don’t have to wait until things are “bad enough”."
      ]
     },
@@ -4921,7 +4921,7 @@ ICA.addUnit({
         "“No. Her body may get used to it, and that’s expected. Addiction means losing control over it. Her care team knows how to change the dose safely.”"
        ]
       },
-      "Did your second answer contain a doctor and a kind word? Then it has the two most important things."
+      "Did your second answer contain a doctor and a friendly word? Then it has the two most important things."
      ]
     },
     {

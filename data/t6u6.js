@@ -104,10 +104,10 @@ ICA.addUnit({
       "Look at the two arrows that go back. Testing sends work back to building. And after a release, people use the software in ways nobody expected, so the team understands the problem better and starts again."
     ]},
     {h:"A request arrives", body:[
-      "A **feature** is one thing that software lets you do. In this unit, you follow one small feature from beginning to end.",
+      "A **feature** is one thing that software lets you do. In this unit, you follow one feature from beginning to end.",
       "**Practice case: a waiting list for a class-booking system.** A company of seven people makes an online booking system. About 60 clubs, community centers and small schools pay to use it. One day, a developer there gets this email from a customer, who organizes classes at a community center.",
       {ex:"Hi! Can you make the booking system fairer please? Our cooking class is always full but half empty!! People are upset with me. Maybe a big red button for people who don’t come? Thank you, you are the best!! [name]", label:"Practice case: the request"},
-      "Read it again. *Always full but half empty.* The customer isn’t confused. This is a description of something real, written in a hurry.",
+      "Read it again. *Always full but half empty.* The customer describes something real, but wrote it in a hurry.",
       "The email holds three different things, and it helps to separate them."
     ]},
     {h:"Request, need, solution", body:[
@@ -259,7 +259,7 @@ ICA.addUnit({
       "You may know this from your own writing. You read your own email three times, send it, and then see the mistake. Your eyes read what you meant. A second person reads what is there. Programmers do the same for code; it is called [[code-review|code review]]."
     ]},
     {h:"Where you’ll see this", body:[
-      {list:["**Job advertisements:** “QA engineer”, “product manager” and “DevOps engineer” are names from the table. (DevOps means that development and operations work as one team.) Unit 7 looks at jobs in IT more closely.","**Credits and “About” pages:** small apps are sometimes made by one person with all seven hats.","**At work:** if your organization asks you to “test the new system”, you have the tester’s role for a day. Try the strange cases, not only the normal ones."]}
+      {list:["**Job advertisements:** “QA engineer”, “product manager” and “DevOps engineer” are names from the table. (DevOps means that development and operations work as one team.) Unit 7 looks at jobs in IT more closely.","**Credits and “About” pages:** small apps are sometimes made by one person with all seven hats.","**At work:** if your organization asks you to “test the new system”, you have the tester’s role for a day. Try the strange cases as well as the normal ones."]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["People think…","In fact…"],["Everyone on a software team writes code","Several roles need little or no code"],["Testers find bugs because developers are careless","Careful people make mistakes too. A second pair of eyes sees different things"],["The product owner is the developers’ boss","The product owner decides what comes first. How to build it is the developers’ decision"],["The designer makes it pretty at the end","Design is about how it works for people, so it starts early"]]}
@@ -310,8 +310,8 @@ ICA.addUnit({
        "Choose a group you know: a workplace, a club, a school play, a family event. Use roles, not real names.",
        "Write who decides **what and why**, who decides **how**, who **checks**, who **keeps it running**, and who **listens to the users** (guests, customers, players).",
        "Mark any job that nobody has, and any person who checks their own work.",
-       "Suggest one small change."],
-      write:"The group: … What and why: … How: … Checks: … Keeps it running: … Listens to users: … Nobody does: … One small change: …"}],
+       "Suggest one change."],
+      write:"The group: … What and why: … How: … Checks: … Keeps it running: … Listens to users: … Nobody does: … One change: …"}],
     proof:"A short map with five jobs, at least one gap or double role, and one realistic change."},
    read:[{book:"ics", where:"Chapter 9, Section 9.2 “Software Engineering Process”", note:"How the steps and the people fit together."},{book:"bcs", where:"Chapter 19, “Business and Professional Meetings”", note:"Useful if you are the contact person."}],
    sources:[
@@ -459,7 +459,7 @@ ICA.addUnit({
       {lead:"Read this line: *When a place is free, the first person gets it.* Who is the first person?"},
       "**Practice case: a waiting list for a class-booking system.** Two developers work from that line. One version offers the place to the person who has waited longest. The other writes to all twelve waiting people at the same time, and the fastest one wins.",
       "They ask the customer, who organizes the classes and doesn’t need to think. “The one who has waited longest! Bus drivers and nurses can’t look at a phone at work. The fastest person would always be somebody with a desk.”",
-      "One small word decided who gets into a cooking class. Here, the misunderstanding costs a morning. After the release, it would cost people’s trust in the list.",
+      "One word decided who gets into a cooking class. Here, the misunderstanding costs a morning. After the release, it would cost people’s trust in the list.",
       "Teams can’t remove every misunderstanding. They can write in a way that makes it show early, while it is still cheap."
     ]},
     {h:"The shape of a user story", body:[
@@ -604,7 +604,7 @@ ICA.addUnit({
     {h:"The path of a bug", body:[
       "**Practice case: a waiting list for a class-booking system.** When someone cancels a full class, the system offers the place to a waiting person, who has two hours to answer. Shortly before the release, the tester finds something. Two waiting people can receive an offer for the **same** place, if one offer runs out at the exact moment when the next one is sent. The tester writes it down, and the bug begins its journey.",
       {fig:'<svg viewBox="0 0 340 380"><defs><marker id="t6u6a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><rect class="d-lup" x="60" y="8" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="29" text-anchor="middle">Report</text><text class="s" x="170" y="47" text-anchor="middle">someone writes what happened</text><rect class="d-lup" x="60" y="82" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="103" text-anchor="middle">Repeat</text><text class="s" x="170" y="121" text-anchor="middle">can we make it happen again?</text><rect class="d-gold" x="60" y="156" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="177" text-anchor="middle">Decide</text><text class="s" x="170" y="195" text-anchor="middle">how bad is it, and how soon?</text><rect class="d-gold" x="60" y="230" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="251" text-anchor="middle">Fix the cause</text><text class="s" x="170" y="269" text-anchor="middle">and add a test for it</text><rect class="d-sage" x="60" y="304" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="325" text-anchor="middle">Tell the person</text><text class="s" x="170" y="343" text-anchor="middle">who reported it</text><path class="d-ink" d="M170 58 V80" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" d="M170 132 V154" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" d="M170 206 V228" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" d="M170 280 V302" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" fill="none" d="M60 107 H22 V33 H58" stroke-width="2" marker-end="url(#t6u6a5)"/><text class="s" x="10" y="150">no? ask</text><text class="s" x="10" y="166">more</text></svg>', alt:"The path of a bug in five steps: someone writes a report; the team tries to repeat it; they decide how bad it is and how soon to act; they fix the cause and add a test; they tell the person who reported it. If the bug can’t be repeated, an arrow goes back to the report: ask more questions.", cap:"“We can’t repeat it” leads back to more questions. It doesn’t mean “it didn’t happen.”"},
-      "Look at the arrow on the left. Some bugs appear only at a certain second, on a certain phone, with a bad connection. When a team can’t repeat a bug, the honest answer is “We haven’t found it yet. What else can you tell us?”"
+      "Look at the arrow on the left. Some bugs appear only at a certain second, on a certain phone, with a bad connection. When a team can’t repeat a bug, the true answer is “We haven’t found it yet. What else can you tell us?”"
     ]},
     {h:"A bug report that helps", body:[
       "A **[[it-bug-report|bug report]]** lets another person see what you saw. Think of directions to a place where you once saw a rare bird.",
@@ -637,7 +637,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       "We would fix **3** and **1**.",
-      {list:["**3** is wrong information with no sign that it is wrong. Somebody waits at home for an offer, and nobody knows why it never comes.","**1** is rare, but it breaks a promise to a person. Fifteen people will arrive for 14 chairs.","**4** is annoying, and there is another way: use a phone.","**2** isn’t even wrong everywhere. Both spellings exist. It can wait for a quiet day."]},
+      {list:["**3** is wrong information with no sign that it is wrong. Somebody waits at home for an offer, and nobody knows why it never comes.","**1** is rare, but it breaks a promise to a person. Fifteen people will arrive for 14 chairs.","**4** is annoying, and there is another way: use a phone.","**2** isn’t even wrong everywhere. Both spellings exist. It can wait."]},
       "Did you choose 4, because you know a center where everyone has old tablets? That is a good argument too."
     ]},
     {h:"When reports are not believed", body:[
@@ -725,7 +725,7 @@ ICA.addUnit({
      "Read a version number and guess what kind of change it announces",
      "Explain how a release in small steps limits the damage",
      "Say what a rollback can undo, and what it can’t",
-     "Write a review of an incident that looks for causes, not for a guilty person"
+     "Write a review of an incident that looks for causes instead of a guilty person"
    ],
    learn:[
     {h:"Seven servers out of eight", body:[
@@ -749,7 +749,7 @@ ICA.addUnit({
       "Our answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ol:["**Install it soon.** It is a small repair, and security repairs shouldn’t wait ({{software-updates}}).","**Install it on a quiet day.** Read the notes and try it on one computer first.","**Plan it for after the exams.** The first number has changed, so something old may stop working. Convert copies of a few files first, and keep the originals."]},
+      {ol:["**Install it soon.** It is a small repair, and security repairs shouldn’t wait ({{software-updates}}).","**Install it on a day without much work.** Read the notes and try it on one computer first.","**Plan it for after the exams.** The first number has changed, so something old may stop working. Convert copies of a few files first, and keep the originals."]},
       "The number doesn’t decide for you. It tells you how careful to be."
     ]},
     {h:"Small steps, and a way back", body:[
@@ -783,8 +783,8 @@ ICA.addUnit({
     {h:"The review: no guilty person", body:[
       "In our practice case, the team meets the next day for an **[[it-incident-review|incident review]]**. It opens with a rule: everyone did what made sense with the information they had. So the question isn’t “Who?” It is “What let this happen?”",
       {ex:"**What happened:** Version 4.6.0 tried without end to fill places in a canceled class. All customers were without the booking system from about 9:10 a.m. to 1:25 p.m.\n**Why it wasn’t found before:** We had no criterion and no test for a class canceled by the organizer.\n**Why it reached everyone:** We released to all 60 customers at once.\n**Why it took so long:** We looked at the hosting first. Nobody asked early, “What changed today?”\n**What went well:** The tester’s question. The rollback itself. Customers with a paper plan kept working.\n**What we’ll change:** 1. Add the test. 2. Limit how many offers can be sent in a minute. 3. New features go to three customers first, behind a switch. 4. On an alarm, the first question is “What changed?”", label:"Practice case: the review, on one page"},
-      "Nobody’s name is next to a mistake. That isn’t only kindness. If people are punished for honest mistakes, they hide them, and the next team can’t learn from them. For how to write such a report, see [[incident-report]] and {{short-reports}}.",
-      "On March 16, version 4.6.1 goes to three customers. One of them cancels a whole practice class, on purpose, twice. Nothing bad happens. A week later, all customers get it. Now a canceled booking is offered to the person who has waited longest, and a canceled class is simply canceled."
+      "Nobody’s name is next to a mistake. There is a practical reason for that. If people are punished for honest mistakes, they hide them, and the next team can’t learn from them. For how to write such a report, see [[incident-report]] and {{short-reports}}.",
+      "On March 16, version 4.6.1 goes to three customers. One of them cancels a whole practice class twice, as a test. Nothing bad happens. A week later, all customers get it. Now a canceled booking is offered to the person who has waited longest, and a canceled class is simply canceled."
     ]},
     {h:"Where you’ll see this", body:[
       {list:["**On your phone:** a friend has a new button in an app, and you don’t. You both have the same app. It is probably a staged release.","**In settings, under “About”:** the version number. Support will ask for it.","**At work:** before a big change, ask three questions. Who gets it first? How do we go back? What can’t we take back?"]}
@@ -956,7 +956,7 @@ ICA.addUnit({
       {t:"Whether it is small and finished, or needed and abandoned", ok:true, why:"To find out, look at the open bugs, the unanswered questions and the messages from the maintainer."},
       {t:"Whether it was written by a famous company", why:"Companies stop projects too, so look at the state of the project itself."},
       {t:"Whether three years is more than the average age of a package", why:"The age of a package doesn’t show whether it’s healthy."}]},
-    {id:"t6u6-l7-x7", after:8, type:"explain", q:"Your director reads about XZ Utils and says, “From now on, we only buy software from real companies. No open source!” What would you explain?", size:"4–5 sentences", model:"The software we buy also contains open source, so we can’t really avoid it. A good question for a supplier is how they know what is inside their product, and how fast they react to a problem. In the XZ case, the hidden code was found because an outsider could read it. Closed software can have hidden problems too, and then only the maker can look. So I would ask about care and updates, not only about open or closed.", points:["Says that bought software contains open source","Says that open code can be checked by outsiders","Suggests a question for the supplier","Is polite and takes the worry seriously"]}
+    {id:"t6u6-l7-x7", after:8, type:"explain", q:"Your director reads about XZ Utils and says, “From now on, we only buy software from real companies. No open source!” What would you explain?", size:"4–5 sentences", model:"The software we buy also contains open source, so we can’t really avoid it. A good question for a supplier is how they know what is inside their product, and how fast they react to a problem. In the XZ case, the hidden code was found because an outsider could read it. Closed software can have hidden problems too, and then only the maker can look. So I would ask about care and updates, too.", points:["Says that bought software contains open source","Says that open code can be checked by outsiders","Suggests a question for the supplier","Is polite and takes the worry seriously"]}
    ],
    apply:{intro:"Meet the invisible people behind something you use. You don’t need an account.",
     tasks:[
@@ -1035,8 +1035,8 @@ ICA.addUnit({
       "Our answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ol:["**Keep and protect.** It works, it is separated from attackers, and parts exist. Write down how it works, and plan for the day when the parts are gone.","**Put a new front on it.** The problem is the screens, not the data.","**Replace all at once.** It is small. Export the table, check that all 80 people are there, and keep a copy of the old one.","**Replace piece by piece.** It is too important and too connected for one weekend."]},
-      "In each case, the size of the step and the possible harm decide, not the age."
+      {ol:["**Keep and protect.** It works, it is separated from attackers, and parts exist. Write down how it works, and plan for the day when the parts are gone.","**Put a new front on it.** The problem is only the screens.","**Replace all at once.** It is small. Export the table, check that all 80 people are there, and keep a copy of the old one.","**Replace piece by piece.** It is too important and too connected for one weekend."]},
+      "In each case, the size of the step and the possible harm decide. The age doesn’t."
     ]},
     {h:"Your turn 2: questions before the switch", body:[
       {h:"Your turn 2"},
@@ -1091,7 +1091,7 @@ ICA.addUnit({
       {t:"Turn the old part off, and write down what changed", why:"You do this last, after a full cycle such as a month or a year."}]},
     {id:"t6u6-l8-x7", after:9, type:"explain", q:"A new manager says, “This system is 20 years old. Replace it by summer!” Give a polite answer with questions that should come first.", size:"4–5 sentences", model:"I understand the worry, and some parts may really need to change. Before we decide, I’d like to find out what it does and who depends on it. Does the maker still send updates, and how many people understand it? It may be enough to protect it, or to replace one part first. Could I bring you a one-page list of risks and choices in two weeks?", points:["Takes the worry seriously","Asks what the system does or who needs it","Asks about updates or knowledge","Offers more than one way","Suggests a next step"]}
    ],
-   apply:{intro:"Look at one old system near you with calm eyes. It can be a program, a machine or a paper form.",
+   apply:{intro:"Look at one old system near you with fresh eyes. It can be a program, a machine or a paper form.",
     tasks:[
      {t:"Write a health check for something old", how:[
        "Choose something old that still works: a cash register, a spreadsheet that everybody uses, a paper form, a program at home. Leave out private details.",
@@ -1223,7 +1223,7 @@ ICA.addUnit({
       {t:"The ticket page must have a modern design that tourists enjoy", why:"You can’t check “modern” or “enjoy” with yes or no."},
       {t:"The ticket page must give tourists a good first impression", why:"This is a wish, and the team wouldn’t know how to test it."},
       {t:"A visitor can buy a ticket in English or Spanish without an account", ok:true, why:"You try it in both languages, without an account, and it works or it doesn’t."}]},
-    {id:"t6u6-q22", lesson:"t6u6-l4", level:2, q:"A team must build online ordering for a flower shop. Which first piece is a slice, not a layer?", options:[
+    {id:"t6u6-q22", lesson:"t6u6-l4", level:2, q:"A team must build online ordering for a flower shop. Which first piece is a slice?", options:[
       {t:"The full list of 400 flowers in a database", why:"The database is one layer, and customers can’t do anything with it."},
       {t:"The drawings for all 25 screens of the shop", why:"Drawings are useful, but nobody can order flowers from them."},
       {t:"Customers can order one bouquet and pay at the shop", ok:true, why:"This piece is small, and a real customer can use it from beginning to end."},
@@ -1569,7 +1569,7 @@ ICA.addUnit({
     {id:"it-version-number", term:"Version number", def:"A number such as 4.6.1 that shows which version of a program you have. Often the parts mean: big change, new features, repairs.", codex:"it-releases-rollbacks"},
     {id:"it-staged-release", term:"Staged release", def:"Giving a new version to a few users first, watching, and then giving it to more. A mistake then reaches fewer people.", codex:"it-releases-rollbacks"},
     {id:"it-rollback", term:"Rollback", def:"Going back to the last version that worked. It changes the program back, but not messages, payments or data that have already changed.", codex:"it-releases-rollbacks"},
-    {id:"it-incident-review", term:"Incident review", def:"A meeting and a short report after something went wrong. It looks for causes and changes, not for a guilty person. Also called a postmortem.", codex:"it-releases-rollbacks"},
+    {id:"it-incident-review", term:"Incident review", def:"A meeting and a short report after something went wrong. It looks for causes and changes instead of a guilty person. Also called a postmortem.", codex:"it-releases-rollbacks"},
     {id:"it-open-source", term:"Open source", def:"Software whose code anyone may read, use, change and share under the conditions of a license.", codex:"it-open-source-care"},
     {id:"it-maintainer", term:"Maintainer", def:"A person who looks after an open source project: decides which changes go in, repairs bugs and publishes new versions.", codex:"it-open-source-care"},
     {id:"it-legacy-system", term:"Legacy system", def:"An older system that is still needed but has become hard to change, repair or understand.", codex:"it-legacy-systems"},

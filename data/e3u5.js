@@ -186,7 +186,7 @@ ICA.addUnit({
                 ["✗ 行いた\n✓ 行った", "行く keeps its small っ: 行って, 行った."]
               ]
             },
-            "If you make several of these mistakes, that is completely normal. They are among the most common slips for every learner of Japanese. The cure is short, frequent practice: change five polite sentences to plain every day for a week, and the system will start to feel automatic."
+            "Most learners make several of these mistakes. They are among the most common slips for every learner of Japanese. The cure is short, frequent practice: change five polite sentences to plain every day for a week, and the system will start to feel automatic."
           ]
         },
         {h:"Key terms", body:[{terms:["plain-past", "plain-negative-past"]}]}
@@ -485,7 +485,7 @@ ICA.addUnit({
         {
           h:"The plain style in writing: a diary",
           body:[
-            "Plain forms are not only for chatting. When Japanese people write for themselves, or write stories and articles, they usually use the plain style, called [[futsuu-tai]]. Diaries, notes, novels, newspaper articles and most essays use it. (Texts that speak to the reader directly, such as notices, guides and many blogs, often use です・ます instead.) Here is a short diary entry by Cheska:",
+            "Plain forms have other uses besides chatting. When Japanese people write for themselves, or write stories and articles, they usually use the plain style, called [[futsuu-tai]]. Diaries, notes, novels, newspaper articles and most essays use it. (Texts that speak to the reader directly, such as notices, guides and many blogs, often use です・ます instead.) Here is a short diary entry by Cheska:",
             {
               ex:"[十月]{じゅうがつ}[三日]{みっか}\n今日は[朝]{あさ}から雨だった。[午前]{ごぜん}は[家]{いえ}で[本]{ほん}を[読]{よ}んだ。[午後]{ごご}、[友]{とも}だちのまりやさんと[駅]{えき}の[近]{ちか}くの[喫茶店]{きっさてん}に行った。コーヒーはおいしかった。でも、ケーキはあまり[甘]{あま}くなかった。[明日]{あした}は[日本語]{にほんご}の[宿題]{しゅくだい}をする。",
               label:"Cheska’s diary (plain style)"
@@ -773,7 +773,7 @@ ICA.addUnit({
         {
           h:"Style follows the relationship",
           body:[
-            "The choice is not about the topic and not about grammar. It is about the relationship between the speaker and the listener. The same person may say 行く to a friend, 行きます to a teacher and 行く again to their mother, all in one afternoon.",
+            "The choice depends on the relationship between the speaker and the listener. The same person may say 行く to a friend, 行きます to a teacher and 行く again to their mother, all in one afternoon.",
             {key:"Style follows the relationship: who you are talking to, not what you are talking about."}
           ]
         },
@@ -849,7 +849,7 @@ ICA.addUnit({
               label:"An invitation to switch"
             },
             "A good rule while you are learning: **follow the other person**. If a classmate or neighbor of your age speaks plainly to you for a while, you can answer the same way. If they keep using です and ます, stay polite too. Someone senior speaking plainly to you is not an invitation; keep answering politely unless they tell you otherwise.",
-            "During the change, people often mix the two styles. A sentence ends in です, the next in a plain form, and over a few weeks the plain forms take over. This mixing is natural, so don’t worry if your own speech is a mix for a while.",
+            "During the change, people often mix the two styles. A sentence ends in です, the next in a plain form, and over a few weeks the plain forms take over. This mixing is natural, so your own speech can be a mix for a while.",
             {tip:"Not sure? You can ask: タメ[口]{ぐち}でもいいですか。 (Is it OK if I speak casually?) Asking politely is itself polite."}
           ]
         },
@@ -1210,7 +1210,7 @@ ICA.addUnit({
             },
             "Both mean: “Did you watch the movie yesterday?” “Yes, I did. It was good, wasn’t it?” In the casual version, the endings are plain, the question has no か, and はい has become うん. Notice also that neither version has a particle after [映画]{えいが}: a pause does the job, and that is common even in polite conversation.",
             "The everyday yes and no of casual speech are うん (yes) and ううん (no). Listen for the difference: うん is short, while ううん has an extra beat at the start, a little like English “uh-uh”. Don’t confuse it with a long, drawn-out うーん (hmm…), which is the sound of someone thinking. You will also hear ええ, a soft yes that is between はい and うん.",
-            "Everything in this lesson is **casual**: use it with the people from the inner circle in Lesson 3, not with teachers, customers or strangers."
+            "Everything in this lesson is **casual**: use it with the people from the inner circle in Lesson 3. Don’t use it with teachers, customers or strangers."
           ]
         },
         {
@@ -2684,7 +2684,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox='0 0 340 316'><text x='170' y='20' text-anchor='middle'>What happens to だ?</text><text class='s' x='172' y='44' text-anchor='middle'>な-adjective</text><text class='s' x='274' y='44' text-anchor='middle'>noun</text><rect class='d-panel' x='6' y='52' width='328' height='44' rx='8' stroke-width='1.5'/><text class='s' x='14' y='79'>end of sentence</text><text x='172' y='79' text-anchor='middle'>しずかだ</text><text x='274' y='79' text-anchor='middle'>がくせいだ</text><rect class='d-lup' x='6' y='102' width='328' height='44' rx='8' stroke-width='2'/><text class='s' x='14' y='129'>before と</text><text x='172' y='129' text-anchor='middle'>しずかだと</text><text x='274' y='129' text-anchor='middle'>がくせいだと</text><rect class='d-gold' x='6' y='152' width='328' height='44' rx='8' stroke-width='2'/><text class='s' x='14' y='179'>before んです</text><text x='172' y='179' text-anchor='middle'>しずかなんです</text><text x='274' y='179' text-anchor='middle'>がくせいなんです</text><rect class='d-sage' x='6' y='202' width='328' height='44' rx='8' stroke-width='2'/><text class='s' x='14' y='229'>before a noun</text><text x='172' y='229' text-anchor='middle'>しずかなへや</text><text x='274' y='229' text-anchor='middle'>がくせいのとき</text><text class='s' x='170' y='272' text-anchor='middle'>だ stays before と, becomes な before ん.</text><text class='s' x='170' y='292' text-anchor='middle'>Verbs and い-adjectives never change:</text><text class='s' x='170' y='310' text-anchor='middle'>いくと・いくんです; たかいと・たかいんです</text></svg>",
               alt:"A table of what happens to だ with a な-adjective (しずか) and a noun (がくせい). At the end of a sentence: しずかだ, がくせいだ. Before と: しずかだと, がくせいだと. Before んです: しずかなんです, がくせいなんです. Before a noun: しずかなへや, がくせいのとき. だ stays before と and becomes な before ん. Verbs and い-adjectives never change: いくと, いくんです, たかいと, たかいんです.",
-              cap:"Four places, one small word: the whole unit’s rules for だ in one picture."
+              cap:"Four places, one word: the whole unit’s rules for だ in one picture."
             },
             "Japanese speakers use ～と[思]{おも}います a lot, even when they are fairly sure, because it presents a statement as a personal view rather than a hard fact. It makes opinions sound modest and polite."
           ]
@@ -4039,7 +4039,7 @@ ICA.addUnit({
         {
           h:"Looking back at Unit 5",
           body:[
-            "You have now met the whole plain-form system and its most important uses: casual speech, describing nouns, ～んです, quoting and opinions, experiences, and clauses of time and reason. Plain forms will be inside almost every N4 pattern from here on: the potential and volitional forms and conditionals in Unit 6, and the passive, causative and ～そうだ in Unit 7. If some forms still feel slow, that is normal. Forgetting and relearning is how memory works, and short daily review fixes it.",
+            "You have now met the whole plain-form system and its most important uses: casual speech, describing nouns, ～んです, quoting and opinions, experiences, and clauses of time and reason. Plain forms will be inside almost every N4 pattern from here on: the potential and volitional forms and conditionals in Unit 6, and the passive, causative and ～そうだ in Unit 7. Some forms may still feel slow. Forgetting and relearning is how memory works, and short daily review fixes it.",
             "The kanji in this unit include many from the N4 list, such as [思]{おも}う, [言]{い}う, [買]{か}う, [飲]{の}む and [作]{つく}る. Review them in the Kanji Lab, a little every day:",
             {lab:"kl-n4", t:"Practice: the N4 kanji deck"},
             {lab:"kl-n4-vocab", t:"Practice: N4 vocabulary"}

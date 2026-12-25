@@ -47,7 +47,7 @@ ICA.addUnit({
     ]},
     {h:"Peer-reviewed or not: 査読", body:[
       "[査読]{さどく} (*sadoku*) means peer review: before a paper is published, other researchers in the field read it and recommend changes, acceptance or rejection (see [[peer-review]]). A paper that passed this check is called a 査読付き論文 (refereed paper; see [[sadoku]]). Below, [[ronbun|論文]] means any research paper. Journals published by academic societies usually use 査読.",
-      "Peer review is one sign of how much weight a text can carry, not a guarantee of truth, and an unreviewed text is not automatically bad. It tells you what kind of checking the text has had:",
+      "Peer review is one sign of how much weight a text can carry. It doesn’t guarantee truth, and an unreviewed text is not automatically bad. It tells you what kind of checking the text has had:",
       {table:[
         ["Text","Usual checking","How to use it"],
         ["Journal 論文 (査読付き)","Reviewed by other researchers","Main evidence in your own writing"],
@@ -147,7 +147,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"e1u6-l2", title:"Inside a Japanese research paper", minutes:50,
-   hook:{q:"In a Japanese research paper, which section explains what the findings mean, compares them with earlier studies and admits their limits?", options:["[結果]{けっか}","[考察]{こうさつ}","[要旨]{ようし}","[参考文献]{さんこうぶんけん}"], answer:1, reveal:"**考察 (kōsatsu), the discussion.** 結果 (results) reports what was found; 考察 says what it means. They are easy to mix up, because both talk about the findings. The difference is between reporting and interpreting, and it matters: the writer’s main claims are usually in 考察 and the conclusion, not in 結果. This lesson walks through every part of a typical 論文 and shows a faster order for reading one."},
+   hook:{q:"In a Japanese research paper, which section explains what the findings mean, compares them with earlier studies and admits their limits?", options:["[結果]{けっか}","[考察]{こうさつ}","[要旨]{ようし}","[参考文献]{さんこうぶんけん}"], answer:1, reveal:"**考察 (kōsatsu), the discussion.** 結果 (results) reports what was found; 考察 says what it means. They are easy to mix up, because both talk about the findings. The difference is between reporting and interpreting, and it matters: the writer’s main claims are usually in 考察 and the conclusion rather than in 結果. This lesson walks through every part of a typical 論文 and shows a faster order for reading one."},
    goals:[
      "Name the usual parts of a Japanese research paper and say what each contains",
      "Connect the Japanese structure to IMRaD, and recognize the chapter-based form that is common in the humanities",
@@ -305,7 +305,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Connectives are road signs", body:[
-      {lead:"A road sign doesn’t move the car, but it tells you what is coming. 接続詞 (connectives such as しかし and したがって) do the same for a reader."},
+      {lead:"A road sign tells you what is coming. 接続詞 (connectives such as しかし and したがって) do the same for a reader."},
       "Unit 5 introduced [[setsuzokushi|接続詞]] and their written forms (しかし rather than でも, したがって rather than だから). Here we use them for reading. They are the Japanese version of [[signposting]]: each one tells you how the next sentence relates to the last.",
       "That makes them powerful for a learner. Even if you don’t understand every word in a sentence, the connective at its start tells you whether it adds to, contradicts, explains or concludes what came before. Strong readers glance at connectives first to see the shape of a paragraph.",
       {ex:"日本の人口は減少している。（　）、65歳以上の人口は増加している。\n\nBefore reading the second sentence, ask: what kind of word fits the gap? The two facts point in opposite directions, so a word of contrast or comparison (しかし or 一方) fits.", label:"Predicting from a gap"}
@@ -327,7 +327,7 @@ ICA.addUnit({
         "**[補足]{ほそく} (adding a note):** なお (“note that…”) adds a side detail; ただし (“however, only…”) adds an exception or condition. 「なお、本稿では～を…と呼ぶ。」 is a typical use.",
         "**Summing up:** このように and 以上のように (“as shown above”) gather what came before, and are often followed by the writer’s conclusion."
       ]},
-      "Some textbooks call the cause-and-result group [順接]{じゅんせつ} (a name that can also cover simple sequence), and restating may be called 同列 or 換言. Don’t worry about the names; learn what each signpost tells you to expect.",
+      "Some textbooks call the cause-and-result group [順接]{じゅんせつ} (a name that can also cover simple sequence), and restating may be called 同列 or 換言. You don’t need the names. Learn what each signpost tells you to expect.",
       {fig:'<svg viewBox="0 0 340 360"><defs><marker id="e1u6a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="18" text-anchor="middle">Where each signpost sends you</text><rect class="d-panel" x="20" y="32" width="90" height="34" rx="4" stroke-width="2"/><text x="65" y="54" text-anchor="middle">A</text><path class="d-ink" d="M110,49 L220,49" stroke-width="2" marker-end="url(#e1u6a2)"/><text x="265" y="47" text-anchor="middle">また・さらに</text><text class="s" x="265" y="63" text-anchor="middle">more of A</text><rect class="d-panel" x="20" y="82" width="90" height="34" rx="4" stroke-width="2"/><text x="65" y="104" text-anchor="middle">A</text><path class="d-ink" d="M110,92 C160,80 160,120 120,108" stroke-width="2" marker-end="url(#e1u6a2)"/><text x="265" y="97" text-anchor="middle">しかし・ところが</text><text class="s" x="265" y="113" text-anchor="middle">against A</text><rect class="d-panel" x="20" y="132" width="90" height="34" rx="4" stroke-width="2"/><text x="65" y="154" text-anchor="middle">A</text><path class="d-ink" d="M110,149 L220,149" stroke-width="3" marker-end="url(#e1u6a2)"/><text x="265" y="147" text-anchor="middle">したがって</text><text class="s" x="265" y="163" text-anchor="middle">result of A</text><rect class="d-panel" x="20" y="182" width="90" height="34" rx="4" stroke-width="2"/><text x="65" y="204" text-anchor="middle">A</text><path class="d-ink" d="M110,199 L220,199" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#e1u6a2)"/><text x="265" y="197" text-anchor="middle">つまり</text><text class="s" x="265" y="213" text-anchor="middle">A again, clearer</text><rect class="d-panel" x="20" y="232" width="90" height="34" rx="4" stroke-width="2"/><text x="65" y="254" text-anchor="middle">A</text><path class="d-ink" d="M65,266 L65,286 L220,286" stroke-width="2" marker-end="url(#e1u6a2)"/><text x="265" y="268" text-anchor="middle">たとえば</text><text class="s" x="265" y="284" text-anchor="middle">a case of A</text><rect class="d-panel" x="20" y="302" width="90" height="34" rx="4" stroke-width="2"/><text x="65" y="324" text-anchor="middle">A</text><rect class="d-panel" x="220" y="302" width="90" height="34" rx="4" stroke-width="2"/><text x="265" y="324" text-anchor="middle">B</text><text x="165" y="314" text-anchor="middle">一方</text><text class="s" x="165" y="330" text-anchor="middle">A beside B</text></svg>', alt:"Six small diagrams. For また・さらに, an arrow continues straight on from A (more of A). For しかし・ところが, an arrow curls back against A. For したがって, a thick arrow leaves A (the result of A). For つまり, a dashed arrow (A again, clearer). For たとえば, an arrow drops down from A (a case of A). For 一方, box A is beside box B (A compared with B).", cap:"Each connective tells you the direction of the next sentence before you read it."}
     ]},
     {h:"Pairs that learners mix up", body:[
@@ -352,7 +352,7 @@ ICA.addUnit({
         "**With claim-like sentence endings** (Unit 5, [[bunmatsu-hyougen|文末表現]]): ～べきである, ～必要がある, ～といえる, ～と考えられる, ～のではないだろうか.",
         "**At the start or end of the paper:** the purpose in はじめに and the conclusion in おわりに."
       ]},
-      "Note that ～のではないだろうか (“isn’t it the case that…?”) is not a real question: it is a softened claim. And ～と考えられる is a hedged claim, not a weak one: the writer is committing to it, with care ({{hedging-japanese}}).",
+      "Note that ～のではないだろうか (“isn’t it the case that…?”) is a softened claim in the form of a question. And with ～と考えられる, a hedged claim, the writer is still committing to it, with care ({{hedging-japanese}}).",
       "Where is the claim in a paragraph? Japanese school teaching names three patterns: [頭括型]{とうかつがた} (main point first), [尾括型]{びかつがた} (main point last) and [双括型]{そうかつがた} (first and again at the end). Writing guides usually advise putting the main point first, but many texts, especially 新書 and essays, build up to it at the end. So don’t assume the first sentence is the claim: check the last sentence too."
     ]},
     {h:"Finding the 根拠 (reasons and evidence)", body:[
@@ -455,7 +455,7 @@ ICA.addUnit({
       "Academic Japanese uses many Sino-Japanese words ([[kango|漢語]]; see {{kango-and-wago}} in Unit 5). Each kanji carries meaning, so a two- or three-kanji word holds a lot of meaning. Writers also join words into long noun phrases, much as English academic writing uses [[nominalisation]].",
       {ex:"地方都市における外国人住民の情報入手に関する調査", label:"A typical paper title"},
       "That title has no verbs at all. Word by word it is: 地方都市 (regional cities) における (in) 外国人住民 (foreign residents) の 情報入手 (obtaining information) に関する (concerning) 調査 (survey): “A survey on how foreign residents in regional cities obtain information.” By the end of this lesson you will be able to take titles like this apart.",
-      "Japanese university students learn much of this vocabulary by reading, not from lists, and they look words up too. Strategy matters more than knowing every kanji."
+      "Japanese university students learn much of this vocabulary by reading, and they look words up too. Strategy matters more than knowing every kanji."
     ]},
     {h:"Build-a-word: pieces that repeat", body:[
       "A small set of prefixes and suffixes ([[kango-affix|kanji affixes]]) appears again and again. Learn them and many new words explain themselves:",
@@ -475,7 +475,7 @@ ICA.addUnit({
     ]},
     {h:"The limits of guessing", body:[
       "Guessing from parts is a strong strategy for **understanding**, but a risky one for **writing**, for two reasons.",
-      "First, which negative prefix a word takes is fixed by usage, not by logic. It is 不正確 (inaccurate) but 非公式 (unofficial), 無関係 (unrelated) and 未完成 (unfinished). You can’t swap them. When you write, use words you have seen, and check new ones in a dictionary.",
+      "First, which negative prefix a word takes is fixed by usage, and logic won’t help you. It is 不正確 (inaccurate) but 非公式 (unofficial), 無関係 (unrelated) and 未完成 (unfinished). You can’t swap them. When you write, use words you have seen, and check new ones in a dictionary.",
       "Second, a word is not always the sum of its parts. 非常勤 is 非 + 常勤 (“not full-time”: a part-time post, as in 非常勤講師). But 非常口 is 非常 (emergency) + 口 (exit): an emergency exit. And 非常に simply means “very”. Read the whole word, and if a guess doesn’t fit the sentence, look it up.",
       "Readings can surprise you too. 率 is read りつ when it means “rate” (失業率), but そつ in words such as 引率 (leading a group) and 軽率 (careless). A few words have two accepted readings: 出生率 (birth rate) is read both しゅっしょうりつ and しゅっせいりつ.",
       {warn:"Use part-by-part guessing to keep reading, then confirm the words that matter (those in the claim, the title, or repeated often) in a dictionary."}
@@ -664,7 +664,7 @@ ICA.addUnit({
       {list:[
         "**Cut:** the example (ラーニング・コモンズ, the movable desks), and the expected benefit, which only supports the background.",
         "**Kept:** the change (still “many” libraries, 多くの, not all of them), the problem, and the claim (～必要がある).",
-        "**Kept the hedge:** 「という声もある」 stays, because the text reports some students’ views, not a proven fact.",
+        "**Kept the hedge:** 「という声もある」 stays, because the text only reports some students’ views.",
         "**Reworded:** sentences were combined and connectives chosen to show the logic (しかし, そのため)."
       ]},
       "Compare a weak attempt:",

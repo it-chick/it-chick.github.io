@@ -33,7 +33,7 @@ ICA.addUnit({
         "**Posture and feet:** were you balanced, or rocking from foot to foot?",
         "**Space:** how far from the “visitor” did you stand?"
       ]},
-      "Write one short note for each point. Nobody else sees these notes. You may be surprised the first time you watch yourself speak. That is normal, and it is why this unit asks you to look, not guess.",
+      "Write one short note for each point. Nobody else sees these notes. You may be surprised the first time you watch yourself speak. This is why the unit asks you to look, not guess.",
       {tip:"A mirror shows you everything at once, so it can feel like a lot. Choose one point to watch each time, such as “hands only” or “eyes only”."}
     ]},
     {h:"Six channels beyond words", body:[
@@ -74,7 +74,7 @@ ICA.addUnit({
         "**Both.** The words matter, and a soft face, a slower voice and, where it fits, a touch on the arm show that you mean them.",
         "**Body alone** usually works: a slightly raised hand or finger. Words make it clearer if the person doesn’t notice."
       ]},
-      "If you chose “both” more often than this, that is fine. In real talk, words and body almost always work together."
+      "You can also defend choosing “both” more often than this. In real talk, words and body almost always work together."
     ]},
     {h:"Signals are not a dictionary", body:[
       "Many popular books treat body signals like words with fixed meanings: “crossed arms mean ‘I disagree’”. The textbook *Communication in Practice* uses this exact example. Crossed arms **may** show doubt. They may also mean the person is cold, is hiding a stain on their shirt, has no pockets, or is copying your own position.",
@@ -179,7 +179,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · Eye contact ===================== */
   {id:"a1u5-l2", title:"Eye contact: in conversation, in a room, on camera", minutes:60,
    hook:{q:"In a London study, nearly 500 museum visitors watched video clips of a face looking straight at them. On average, how long did they like that eye contact to last?", options:["Less than one second","About three seconds","About ten seconds","As long as possible"], answer:1,
-     reveal:"**About three seconds** (3.3 on average). Most people chose between two and five seconds, and nobody chose more than nine. The study, by Nicola Binetti and colleagues (2016), used recorded clips of eight actors, not real conversation, so treat the number as a rough guide. It does show one thing clearly: comfortable eye contact comes in short looks, not a long stare."},
+     reveal:"**About three seconds** (3.3 on average). Most people chose between two and five seconds, and nobody chose more than nine. The study, by Nicola Binetti and colleagues (2016), used recorded clips of eight actors, not real conversation, so treat the number as a rough guide. It does show one thing clearly: comfortable eye contact comes in short looks."},
    goals:[
      "Explain what eye contact does in talk, and why comfortable amounts differ between people",
      "Use eye contact naturally in a one-to-one conversation",
@@ -201,7 +201,7 @@ ICA.addUnit({
       "The hook described a 2016 study at the Science Museum in London. Visitors from 56 countries watched a face look at them for different lengths of time. On average they liked about 3.3 seconds, and most chose between two and five.",
       "The researchers were careful about what this means. The faces were recorded, not live. All eight actors were white. A real conversation, with a real person, may feel different.",
       {key:"Eye contact works in short, repeated looks. Look, look away, look back."},
-      "In normal talk, most people look at the other person more while **listening** than while **speaking**. When you talk, your eyes often move away while you think. That is fine. Bring them back when you reach the important part or the end of your point."
+      "In normal talk, most people look at the other person more while **listening** than while **speaking**. When you talk, your eyes often move away while you think. Bring them back when you reach the important part or the end of your point."
     ]},
     {h:"Different people, different comfort", body:[
       "What feels comfortable also depends on the person, the relationship and what they learned growing up.",
@@ -487,7 +487,7 @@ ICA.addUnit({
       {t:"“They looked confused, so I gave another example.”", flag:false, why:"The people may be confused, so it’s sensible to give another example."}," ",
       {t:"“Her face was blank, so she’s bored.”", flag:true, why:"She may be concentrating, or it may just be her resting face."}]}
    ],
-   apply:{intro:"Use your face on purpose in one real moment this week. You can come back to this lesson later.",
+   apply:{intro:"Think about what your face is showing in one real moment this week. You can come back to this lesson later.",
     tasks:[
      {t:"Match face to message", how:[
        "Before one welcome, thank-you or piece of bad news this week, decide what face fits.",
@@ -626,7 +626,7 @@ ICA.addUnit({
       {t:"Gestures make speech less fluent", why:"The 1996 study found the opposite. When people couldn’t gesture, they spoke less fluently about space and movement."},
       {t:"The Speaking Lab scores gestures", why:"The Lab records only sound, so it can’t score gestures."}]}
    ],
-   apply:{intro:"Use gestures on purpose once this week. You can come back to this lesson later.",
+   apply:{intro:"Plan and use gestures once this week. You can come back to this lesson later.",
     tasks:[
      {t:"Three planned gestures", how:[
        "Before your next explanation (instructions at work, directions, a recipe for a friend), plan three gestures: one for a number, one for size or shape, one for an action.",
@@ -799,7 +799,7 @@ ICA.addUnit({
   /* ===================== LESSON 6 · Space and distance ===================== */
   {id:"a1u5-l6", title:"Space and distance across cultures", minutes:50,
    hook:{q:"In a 2017 study, nearly 9,000 people in 42 countries marked how close a stranger could stand while talking to them. What did the study find?", options:["Everyone chose about the same distance","Distances differed between countries, and also by age and gender","People in hot countries wanted the most space","Only people in a few countries cared about distance"], answer:1,
-     reveal:"**Distances differed between countries, and also by age and gender.** In the study by Agnieszka Sorokowska and colleagues, the average comfortable distance for a stranger ranged from about 80 cm (Argentina) to about 1.4 m (Romania). Women and older people tended to want more space. People in warmer countries were, on average, comfortable a little **closer** to strangers. These were answers on a drawing, not measurements of real conversations, and averages hide large differences between people. This lesson shows how to handle distance kindly when people differ."},
+     reveal:"**Distances differed between countries, and also by age and gender.** In the study by Agnieszka Sorokowska and colleagues, the average comfortable distance for a stranger ranged from about 80 cm (Argentina) to about 1.4 m (Romania). Women and older people tended to want more space. People in warmer countries were, on average, comfortable a little **closer** to strangers. These were answers on a drawing, not measurements of real conversations, and averages hide large differences between people. This lesson shows how to handle distance politely when people differ."},
    goals:[
      "Explain personal space and the rough distance zones that Edward T. Hall described",
      "Describe what a large international study found about preferred distance, without turning averages into stereotypes",
@@ -950,12 +950,12 @@ ICA.addUnit({
   /* ===================== LESSON 7 · Touch, timing and silence ===================== */
   {id:"a1u5-l7", title:"Touch, timing and silence", minutes:50,
    hook:{q:"Researchers recorded conversations in ten languages, from Japanese and English to languages of small communities. When one person finished a question, how long did the next person usually wait before answering?", options:["About two seconds","About one second","A fraction of a second, often almost nothing","It ranged from zero to five seconds, depending on the language"], answer:2,
-     reveal:"**A fraction of a second.** In the 2009 study by Tanya Stivers and colleagues, the most common gap was zero, and the average was about 0.2 seconds. The fastest language on average was Japanese (about 7 thousandths of a second); the slowest was Danish (just under half a second). All ten were close together. People everywhere take turns quickly, so a longer silence stands out. This lesson is about using touch, time and silence on purpose."},
+     reveal:"**A fraction of a second.** In the 2009 study by Tanya Stivers and colleagues, the most common gap was zero, and the average was about 0.2 seconds. The fastest language on average was Japanese (about 7 thousandths of a second); the slowest was Danish (just under half a second). All ten were close together. People everywhere take turns quickly, so a longer silence stands out. This lesson shows you how to use touch, time and silence."},
    goals:[
      "Choose greetings and touch that respect the other person, and follow their lead",
      "Explain how time and timing send messages in conversation",
-     "Recognize what a long gap before an answer can mean, and respond kindly",
-     "Use silence on purpose: wait after a question and after a key point"
+     "Recognize what a long gap before an answer can mean, and respond politely",
+     "Use silence: wait after a question and after a key point"
    ],
    learn:[
     {h:"Touch: the most personal channel", body:[
@@ -970,7 +970,7 @@ ICA.addUnit({
     ]},
     {h:"Greetings without guessing", body:[
       "A simple method works almost everywhere: **let the other person lead.** Watch their hands as you meet. If they offer a hand, shake it. If they bow or nod, do the same. If you aren’t sure, a smile, a nod and your name work in most places.",
-      {ex:"Sergei meets Mariam, a new client, at a trade fair. He starts to raise his hand for a handshake, then sees that Mariam has placed her hand on her heart and nodded. He does the same, smiles, and says, “Very nice to meet you, Mariam. I’m Sergei.” The meeting starts warmly. Nobody had to explain anything.", label:"Example: following the lead"},
+      {ex:"Sergei meets Mariam, a new client, at a trade fair. He starts to raise his hand for a handshake, then sees that Mariam has placed her hand on her heart and nodded. He does the same, smiles, and says, “Very nice to meet you, Mariam. I’m Sergei.” The meeting starts in a friendly way. Nobody had to explain anything.", label:"Example: following the lead"},
       {h:"Your turn 1"},
       "In your notes, plan a greeting for each situation. Say what you will do and say.",
       {ol:[
@@ -1001,7 +1001,7 @@ ICA.addUnit({
     {h:"The gap between turns", body:[
       "The hook showed that, in many languages, people answer each other very quickly. That is why a longer gap is noticed. In 2015, Kobin Kendrick and Francisco Torreira studied gaps in phone calls. When the gap before an answer was about 0.7 seconds or longer, the answer was more often a “no”, a refusal or a disagreement than a simple “yes”. We call this pause the [[turn-gap|turn gap]].",
       {ex:"Ines: “Can you cover my shift on Saturday?”\n(1.5 seconds)\nBen: “Well… I had plans, but… maybe?”", label:"Example: a gap before a “maybe”"},
-      "Ines can hear a problem coming before Ben says it. A kind response gives him an easy way out: “It’s okay if you can’t. I can ask someone else.”",
+      "Ines can hear a problem coming before Ben says it. A good response gives him an easy way out: “It’s okay if you can’t. I can ask someone else.”",
       {warn:"A gap has many causes. People who speak English as a second language, people who think before they speak, and people on a call with a delay may all leave longer gaps. Don’t read every pause as “no”. Use it as a reason to make saying no easy, or to give more time."}
     ]},
     {h:"Silence as a tool", body:[
@@ -1012,17 +1012,17 @@ ICA.addUnit({
         "**After a key point,** pause for two or three seconds before you go on.",
         "**In a difficult conversation,** leave a moment of silence after the other person speaks. They may have more to say."
       ]},
-      "Silence feels much longer to the speaker than to the listener. Five seconds will feel like a long time the first few times. That is normal."
+      "Silence feels much longer to the speaker than to the listener. Five seconds will feel like a long time the first few times."
     ]},
     {h:"Wait for the answer", body:[
       "In this task, you practice asking questions and waiting. The silences will be on your recording, so you can measure them.",
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u5-l7-s1", textLabel:"Your card", t:"Your turn 2: ask, then wait", prompt:"Imagine you are leading a short team or class meeting. Ask the three open questions below. After each one, look around the room and wait silently for five seconds before you continue. Don’t fill the silences or answer your own questions. Keep your voice calm and inviting, and close the meeting in one sentence. The whole take should be about 45 seconds.", text:"**1** What went well this week?\n\n*(wait 5 seconds)*\n\n**2** What got in the way?\n\n*(wait 5 seconds)*\n\n**3** What should we try next?\n\n*(wait 5 seconds)*\n\n**Close** in one sentence.", seconds:45, rubric:["I asked three open questions","After each question, there is a silence of about five seconds on the recording","I didn’t fill the silences with “um”, “so” or “anyone?”","I didn’t answer my own question","My voice stayed calm and inviting","I closed in one clear sentence"], model:"What got in the way this week?"},
+      {lab:"speak", task:"a1u5-l7-s1", textLabel:"Your card", t:"Your turn 2: ask, then wait", prompt:"Imagine you are leading a short team or class meeting. Ask the three open questions below. After each one, look around the room and wait silently for five seconds before you continue. Don’t fill the silences or answer your own questions. Keep your voice friendly, and close the meeting in one sentence. The whole take should be about 45 seconds.", text:"**1** What went well this week?\n\n*(wait 5 seconds)*\n\n**2** What got in the way?\n\n*(wait 5 seconds)*\n\n**3** What should we try next?\n\n*(wait 5 seconds)*\n\n**Close** in one sentence.", seconds:45, rubric:["I asked three open questions","After each question, there is a silence of about five seconds on the recording","I didn’t fill the silences with “um”, “so” or “anyone?”","I didn’t answer my own question","My voice stayed friendly","I closed in one clear sentence"], model:"What got in the way this week?"},
       "Play your recording and time each silence. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"“Okay, let’s look back at the week. First: what went well? (5 seconds) … Thanks. Second: what got in the way? (5 seconds) … Okay. And last: what should we try next week? (5 seconds) … Great. Let’s try the shared checklist for one week and talk again on Friday.”", label:"Model answer to Your turn 2"},
-      "If your silences were under three seconds, that is fine for a first try. Record again and count “one, two, three, four, five” in your head. In real meetings, people often start talking at about second four."
+      "For a first try, silences under three seconds are a good start. Record again and count “one, two, three, four, five” in your head. In real meetings, people often start talking at about second four."
     ]},
     {h:"Reading a silence", body:[
       {h:"Your turn 3"},
@@ -1085,7 +1085,7 @@ ICA.addUnit({
       {t:"“Take a minute to think, then let’s hear from each of you.”", flag:false, why:"Everyone gets time to think, and everyone is invited to speak."}," ",
       {t:"“I’ll take the silence as a yes.”", flag:true, why:"If people are silent, they haven’t said yes. Check with a question."}]}
    ],
-   apply:{intro:"Use time and silence on purpose once this week. You can come back to this lesson later.",
+   apply:{intro:"Plan how you use time and silence once this week. You can come back to this lesson later.",
     tasks:[
      {t:"Five-second wait", how:[
        "Next time you ask a question to a group (at work, in class, at the dinner table), count to five silently before you speak again.",
@@ -1129,7 +1129,7 @@ ICA.addUnit({
     {h:"Microexpressions: what training can and can’t do", body:[
       "A [[microexpression]] is a very brief facial expression, less than half a second long according to *Communication in Practice*, that may show a feeling someone is trying to hide. Paul Ekman made the idea famous, and training tools teach people to spot these expressions.",
       "Some researchers, such as David Matsumoto and Hyisung Hwang (2018), argue that microexpressions could help detect lies about harmful plans. But the evidence is limited. In the test described in the hook, training with the most widely known tool didn’t improve lie detection at all.",
-      "So the honest summary is: microexpressions exist, and they may sometimes show a hidden feeling. **The evidence that training helps people spot lies is weak.** Even if you saw a flash of fear, you still wouldn’t know why: fear of being caught, or fear of not being believed?"
+      "So the summary is: microexpressions exist, and they may sometimes show a hidden feeling. **The evidence that training helps people spot lies is weak.** Even if you saw a flash of fear, you still wouldn’t know why: fear of being caught, or fear of not being believed?"
     ]},
     {h:"A careful method: five steps", body:[
       "You can still notice signals and use them well. Use them to **ask better questions**, not to reach verdicts.",
@@ -1163,7 +1163,7 @@ ICA.addUnit({
         "**Signs of low energy:** many people shift in their seats or look at the clock. Then take a short break, or move to a more active part.",
         "**On calls:** you see fewer signals, so ask more often, and give people time to unmute."
       ]},
-      "Remember that bodies differ. Autistic people, people with a facial paralysis, people with chronic pain and people from different backgrounds may move, look and show feelings in different ways. A fair rule: **respond to signals with a kind question or a small change, never with a judgment about the person.**"
+      "Remember that bodies differ. Autistic people, people with a facial paralysis, people with chronic pain and people from different backgrounds may move, look and show feelings in different ways. A fair rule: **respond to signals with a friendly question or a small change, never with a judgment about the person.**"
     ]},
     {h:"From guess to question", body:[
       {h:"Your turn 2"},
@@ -1187,9 +1187,9 @@ ICA.addUnit({
       "Each model describes something visible, avoids naming the feeling as a fact, and gives the person room to answer however they want. Number 3 drops the eye contact “evidence” completely, because it isn’t evidence."
     ]},
     {h:"Check in out loud", body:[
-      "Saying these questions in a calm, curious voice is harder than writing them. Practice the sound.",
+      "Saying these questions in a curious voice is harder than writing them. Practice the sound.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u5-l8-s1", textLabel:"Your card", t:"Your turn 3: three fair check-ins", prompt:"Say a short check-in for each of the three situations below. In a calm, curious voice, describe what you noticed, then ask an open question that is easy to answer or to decline. Take about 15 seconds for each one, 45 seconds in all.", text:"**1** A colleague who usually jokes has been silent all morning.\n\n**2** During your explanation, a friend frowns and stops writing.\n\n**3** In a video meeting, two people have their cameras off and haven’t spoken for twenty minutes.", seconds:45, rubric:["I described what I noticed, not what I guessed they felt","I asked an open question each time","I gave the other person an easy way to answer or to say no","My voice sounded calm and curious, not accusing","Each check-in took about 15 seconds or less"], model:"You’ve been quiet this morning. How’s your day going?"},
+      {lab:"speak", task:"a1u5-l8-s1", textLabel:"Your card", t:"Your turn 3: three fair check-ins", prompt:"Say a short check-in for each of the three situations below. In a curious voice, describe what you noticed, then ask an open question that is easy to answer or to decline. Take about 15 seconds for each one, 45 seconds in all.", text:"**1** A colleague who usually jokes has been silent all morning.\n\n**2** During your explanation, a friend frowns and stops writing.\n\n**3** In a video meeting, two people have their cameras off and haven’t spoken for twenty minutes.", seconds:45, rubric:["I described what I noticed, not what I guessed they felt","I asked an open question each time","I gave the other person an easy way to answer or to say no","My voice sounded curious, not accusing","Each check-in took about 15 seconds or less"], model:"You’ve been quiet this morning. How’s your day going?"},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1197,7 +1197,7 @@ ICA.addUnit({
       "Listen for your voice on the questions. A falling, flat “Are you okay.” can sound like a complaint. A light, interested voice sounds like an invitation."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["“Looking away means lying.”","Looking away has little connection with lying."],["Reading one cue as proof","Look for clusters, changes and context, then ask"],["“I took a microexpression course, so I can spot liars.”","The evidence that this training helps is weak."],["“You’re clearly upset.”","“You seem quieter than usual. How are you doing?”"],["Judging people whose bodies or habits differ","Respond with a kind question or a small change"]]}
+      {table:[["Mistake","Better"],["“Looking away means lying.”","Looking away has little connection with lying."],["Reading one cue as proof","Look for clusters, changes and context, then ask"],["“I took a microexpression course, so I can spot liars.”","The evidence that this training helps is weak."],["“You’re clearly upset.”","“You seem quieter than usual. How are you doing?”"],["Judging people whose bodies or habits differ","Respond with a friendly question or a small change"]]}
     ]},
     {h:"Key words", body:[
       {terms:["behavior-baseline","cue-cluster","microexpression","othello-error"]},
@@ -1361,7 +1361,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"[to the lens] “Hi everyone, I’m Ana. [to the lens] I work in a small bakery, and I’m joining this group because I’d like to feel more confident speaking in meetings. [glance at notes by the lens] I’m especially hoping to practice explaining ideas clearly and briefly. [to the lens] I’m looking forward to hearing from all of you. See you next week!”", label:"Model answer to Your turn 3"},
-      "Listen to your take. If the first sentence sounds rushed or quiet, that is common: the first words on camera often are. Take a breath, smile slightly, and start again."
+      "Listen to your take. The first words on camera often sound rushed or quiet. If yours do, take a breath, smile slightly, and start again."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Laptop low, filming up from below","Raise the lens to eye level"],["A bright window behind you","Face the light"],["Face filling the whole window","Sit back to about an arm’s length"],["Hands below the frame when you gesture","Sit back so gestures appear at chest height"],["Private papers or photos in view","Check your picture before every call"],["Watching yourself the whole call","Check framing, then hide self-view"]]}
@@ -1493,7 +1493,7 @@ ICA.addUnit({
         "Which one habit from this unit do you most want to keep working on?"
       ]},
       {ex:"1 The after take, because I said “about the size of a shoebox” instead of “this big”. 2 The after take had “first”, “then”, “turn left”. 3 My friend said I looked up much more, and in the mirror my hands came up to chest height; I still shift my weight a bit. 4 My goal is a home base. I’ll put tape on the floor and practice for a week.", label:"Model: Kwabena’s comparison"},
-      "If your two takes sound similar, that is useful to know too. Body habits change slowly. Choose one, and practice it on purpose for a week."
+      "If your two takes sound similar, that is useful to know too. Body habits change slowly. Choose one, and practice it for a week."
     ]},
     {h:"Keep it going", body:[
       "Three small habits keep these skills growing after the unit:",
@@ -1505,7 +1505,7 @@ ICA.addUnit({
       "Unit 6 moves on to conversation itself: opening, small talk, turn-taking and ending well. Everything in this unit, especially eyes, face and timing, will help there."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Holding your hands still to look calm","Let them move; they help you find words"],["Letting gestures replace the facts","Gesture, and say the size or direction in words"],["Planning a gesture for every sentence","Plan four to six cues for the key moments"],["Comparing takes only by feel","Count fillers, vague words and restarts"],["Trying to fix everything at once","Practice one habit on purpose for a week"]]}
+      {table:[["Mistake","Better"],["Holding your hands still to look calm","Let them move; they help you find words"],["Letting gestures replace the facts","Gesture, and say the size or direction in words"],["Planning a gesture for every sentence","Plan four to six cues for the key moments"],["Comparing takes only by feel","Count fillers, vague words and restarts"],["Trying to fix everything at once","Practice one habit for a week"]]}
     ]},
     {h:"Key words from the unit", body:[
       {terms:["gaze-per-thought","illustrator-gesture","home-base","wait-time","cue-cluster","lens-gaze"]},
@@ -1555,11 +1555,11 @@ ICA.addUnit({
     tasks:[
      {t:"One habit, one week", how:[
        "Choose the habit from your comparison (for example: home base, one thought one person, lens for key lines).",
-       "Use it on purpose every day for a week, in real situations."]},
+       "Use it every day for a week, in real situations."]},
      {t:"Mirror minute", how:[
        "Before your next important talk or call, say your first two sentences in front of a mirror or camera preview."]},
      {t:"Reflect", how:[
-       "Did I practice my habit on purpose at least three times?",
+       "Did I practice my habit at least three times?",
        "Did my words still carry the facts when I gestured?",
        "Did I treat other people’s signals as clues and ask?"],
       write:"My habit… · Where I used it… · What changed…"}],

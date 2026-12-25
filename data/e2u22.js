@@ -13,7 +13,7 @@ ICA.addUnit({
   read:[
     {book:"eirt", where:"Introduction “Getting Started with International Relations Theory” and Part One, Chapters 1–10 (Realism to “Towards a Global IR?”)", note:"Companion reading for going further. Each chapter is short, and most include a real-world case study; read each one after the matching lesson."},
     {book:"eir", where:"Chapter 4 “International Relations Theory” (Dana Gold and Stephen McGlinchey)", note:"A brisk one-chapter tour of the same ground: good as a review at the end of the unit."},
-    {book:"ospol", where:"Chapter 14 “International Relations”, sections 14.5 “The Realist Worldview”, 14.6 “The Liberal and Social Worldview” and 14.7 “Critical Worldviews”", note:"The gentlest of the three books. It is written for US students and uses US examples; the lessons add cases from other regions."}
+    {book:"ospol", where:"Chapter 14 “International Relations”, sections 14.5 “The Realist Worldview”, 14.6 “The Liberal and Social Worldview” and 14.7 “Critical Worldviews”", note:"The easiest of the three books. It is written for US students and uses US examples; the lessons add cases from other regions."}
   ],
   lessons:[
   /* ===================== LESSON 1 · Why theory? ===================== */
@@ -40,7 +40,7 @@ ICA.addUnit({
         "“The building contracts went to two large foreign firms. Local dock workers lost their jobs.”"
       ]}
      ]},
-    {h:"A theory is a map, not the territory", body:[
+    {h:"A theory is like a map", body:[
       "**Answer to Your turn 1.** (1) Power and threats: it asks who gains military strength. (2) Rules and cooperation: it notices a shared body that settles disputes. (3) Who wins and loses money: it follows the contracts and the jobs. Later lessons give these lenses their names.",
       "Think of a city’s metro map. It leaves out almost everything: streets, parks, real distances, the shape of the river. That is exactly why it is useful. If it showed every lamp post, you could never find your train. A street map of the same city is useful for a different job.",
       "IR theories simplify in the same way. Realism, for example, leaves out most of what happens inside countries and looks at power between them. Critics say this leaves out too much. Realists reply that a map with everything on it is no map at all. Both sides agree on the real question: **is this map good for the journey you are making?**",
@@ -53,7 +53,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="30" y="10" width="280" height="54" rx="8" stroke-width="2"/><text x="170" y="33" text-anchor="middle">Assumptions</text><text class="s" x="170" y="52" text-anchor="middle">“States want to survive”</text><path class="d-ink" d="M170 66 L170 88" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><rect class="d-gold" x="30" y="90" width="280" height="54" rx="8" stroke-width="2"/><text x="170" y="113" text-anchor="middle">Mechanism</text><text class="s" x="170" y="132" text-anchor="middle">fear → arming → more fear</text><path class="d-ink" d="M170 146 L170 168" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><rect class="d-sage" x="30" y="170" width="280" height="54" rx="8" stroke-width="2"/><text x="170" y="193" text-anchor="middle">Expectations</text><text class="s" x="170" y="212" text-anchor="middle">what we should see if it is right</text><path class="d-ink" d="M170 226 L170 248" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><rect class="d-rose" x="30" y="250" width="280" height="40" rx="8" stroke-width="2"/><text x="170" y="275" text-anchor="middle">Check against evidence</text><path class="d-ink" d="M312 270 L330 270 L330 37 L313 37" fill="none" stroke-width="2" marker-end="url(#e2u22-l1-a)"/></svg>', alt:"Four boxes stacked top to bottom: assumptions, mechanism, expectations, check against evidence. An arrow loops from the evidence box back up to the assumptions box.", cap:"The working parts of a theory. When evidence does not fit, scholars revise the theory, limit what it claims, or look for a better one."},
       "A good theory explains a lot with a little. It fits the evidence across many cases, and it tells you what would prove it wrong. Kenneth Waltz, whom you will meet in Lesson 3, stressed one more limit. A theory of the whole system explains broad, repeated patterns, such as why powerful states keep balancing one another. It does not try to predict what one government will do next Tuesday.",
       {h:"Your turn 2"},
-      "Here is a small practice theory, in mixed-up order. In your notes, label each sentence **assumption**, **mechanism** or **expectation**. The answer is at the start of the next part.",
+      "Here is a short practice theory, in mixed-up order. In your notes, label each sentence **assumption**, **mechanism** or **expectation**. The answer is at the start of the next part.",
       {ol:[
         "So we should see fewer wars between countries that trade a lot with each other.",
         "Governments want to stay in power.",
@@ -147,7 +147,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Practice noticing lenses in the world around you. You need only a news source you already use and your notes.", tasks:[
      {t:"Find the lens in a news story", how:["Pick one news article or broadcast about relations between two or more countries.","Copy one or two sentences that explain why something happened.","Ask: does it stress power and threats, cooperation and rules, ideas and identity, money and inequality, or someone’s missing voice?","Mark each sentence **is**, **means** or **ought**."], write:"The story… The key sentences… The lens it seems to use… Is / means / ought…"},
-     {t:"Draw your own map", how:["Think of a place you know well: your street, workplace or school.","Imagine two maps of it for two different jobs (for example, a fire-safety map and a map for a new visitor).","List what each map would leave out, and why that is fine for its job.","Write one sentence on what this suggests about IR theories."], write:"Map 1 is for… it leaves out… Map 2 is for… it leaves out… What this says about theories…"}
+     {t:"Draw your own map", how:["Think of a place you know well: your street, workplace or school.","Imagine two maps of it for two different jobs (for example, a fire-safety map and a map for a new visitor).","List what each map would leave out, and why its job doesn’t need it.","Write one sentence on what this suggests about IR theories."], write:"Map 1 is for… it leaves out… Map 2 is for… it leaves out… What this says about theories…"}
    ], proof:"Notes naming the lens used in one real news story, with each key sentence marked is, means or ought, and two imagined maps with what each leaves out."},
    read:[
     {book:"eirt", where:"Introduction “Getting Started with International Relations Theory” (Stephen McGlinchey, Rosie Walters and Dana Gold)", note:"Read it after this lesson: it explains why theory matters and how the rest of the book is organized."},
@@ -205,7 +205,7 @@ ICA.addUnit({
         "**A later debate (from the late 1980s):** positivists aim to explain from the outside. Post-positivists question whether that is possible."
       ]},
       "It is a handy outline, but historians of the field warn against taking it literally. In a 1998 article, “The Myth of the ‘First Great Debate’”, Peter Wilson argued that the 1930s scholars later called “idealists” never formed a single school. He also argued that their critics mostly gave them that label. Others note that the story starts in Britain and the United States and leaves out thinkers elsewhere. Lesson 11 comes back to this point.",
-      {key:"Treat the great debates as a rough sketch drawn by the winners of each round, not as a full history of ideas about world politics."}
+      {key:"Treat the great debates as a rough sketch drawn by the winners of each round. They leave out much of the history of ideas about world politics."}
      ]},
     {h:"Using lenses well", body:[
       "Four misunderstandings trip up most beginners:",
@@ -233,7 +233,7 @@ ICA.addUnit({
       ]}
      ]},
     {h:"Key terms", body:[
-      {key:"Two very different cases test every lens. A strong lens explains a lot in both, and is honest about what it misses."},
+      {key:"Two very different cases test every lens. A strong lens explains a lot in both, and admits what it misses."},
       {terms:["analytic-eclecticism","montreal-protocol"]}
      ]}
    ],
@@ -418,7 +418,7 @@ ICA.addUnit({
    ], proof:"Notes with an everyday realist prediction and its limits. One news explanation marked classical or structural, with a reason."},
    read:[
     {book:"eirt", where:"Chapter 1 “Realism” (Sandrina Antunes and Isabel Camisão)", note:"Read it after Lessons 3 and 4: it adds the debate between realism’s branches and applies realism to the Islamic State group."},
-    {book:"ospol", where:"Chapter 14, section 14.5 “The Realist Worldview”", note:"A gentle introduction to realism, game theory and polarity, with US examples."}
+    {book:"ospol", where:"Chapter 14, section 14.5 “The Realist Worldview”", note:"A beginner’s introduction to realism, game theory and polarity, with US examples."}
    ]
   },
   /* ===================== LESSON 4 · Security dilemma and balance of power ===================== */
@@ -457,7 +457,7 @@ ICA.addUnit({
       "**Answer to Your turn 2.** Easier to read as defensive: (1) the fixed guns and (3) the harbor mines, because they can’t easily move or reach another country. Harder to read: (2) the long-range missiles and (4) the landing ships, because they could be used to attack.",
       "If no one is in charge, what stops the strongest state from swallowing the rest? Realists answer: the [[balance-of-power|balance of power]]. When one state grows threatening, others **balance** against it. They build up their own strength (internal balancing) or form alliances (external balancing).",
       "The other choice is **[[bandwagoning]]**: joining the rising power instead, hoping to share in its success or avoid its anger. Stephen Walt studied alliances in *The Origins of Alliances* (1987). He found that states balance more often than they bandwagon.",
-      "Walt also found that states balance against **threats**, not only against raw power. In his view, a threat has four parts: how much power a state has, how near it is, how much offensive capability it has, and how hostile its intentions seem.",
+      "Walt also found that states balance against **threats** as well as against raw power. In his view, a threat has four parts: how much power a state has, how near it is, how much offensive capability it has, and how hostile its intentions seem.",
       {h:"Your turn 3"},
       "Imagine this case: Norland and Southland are equally strong. Norland is far away and friendly. Southland is next door, has just bought landing ships and calls its neighbor’s land “ours by history”. In your notes, write which one Walt expects the neighbor to balance against. Name the parts of threat that decide it. The answer is at the start of the next part."
      ]},
@@ -484,7 +484,7 @@ ICA.addUnit({
         "**It can be self-fulfilling.** If leaders assume everyone is a threat, they may act in ways that create the threats they feared.",
         "**Whose “realism”?** Feminist scholars such as J. Ann Tickner argue that its picture of independent, power-seeking actors reflects one masculine ideal. Postcolonial scholars note that it has little to say about empire, though empire shaped much of the world (Lessons 9 and 10)."
       ]},
-      "Realists reply that they describe the world as it is, not as they would like it. Wars, arms races and great-power rivalry keep returning. On Western Europe, many realists point to the conditions under which its peace grew. A shared Soviet threat and a US-led alliance gave old rivals strong reasons to stick together."
+      "Realists reply that they describe the world as it is, even if they don’t like it. Wars, arms races and great-power rivalry keep returning. On Western Europe, many realists point to the conditions under which its peace grew. A shared Soviet threat and a US-led alliance gave old rivals strong reasons to stick together."
      ]},
     {h:"Both cases through a realist lens", body:[
       "**October 1962.** A realist sees a struggle over the **balance of power**. In 1962 the United States had far more long-range nuclear missiles than the Soviet Union, and it had missiles in Turkey. Missiles in Cuba were a quick, cheap way for the Soviets to narrow that gap and protect an ally. For the United States, nuclear missiles about 150 km from its coast changed the balance in its own region. No great power accepts that lightly.",
@@ -676,7 +676,7 @@ ICA.addUnit({
    ], proof:"Notes on one cross-border institution and what it does for you. Notes on one real shortage: who was hit fast, and who could adjust."},
    read:[
     {book:"eirt", where:"Chapter 2 “Liberalism” (Jeffrey W. Meizer)", note:"Read it after Lessons 5 and 6: it adds more on liberalism’s core ideas and applies the theory to US–Mexico relations in the early 20th century."},
-    {book:"ospol", where:"Chapter 14, section 14.6 “The Liberal and Social Worldview”", note:"A gentle overview of liberalism, collective security and complex interdependence. It calls NATO an example of collective security. NATO itself calls its mutual-defense pledge (Article 5) “collective defense”. Many scholars keep “collective security” for systems that include every state, possible aggressors too, as the League and the UN aimed to."}
+    {book:"ospol", where:"Chapter 14, section 14.6 “The Liberal and Social Worldview”", note:"A beginner’s overview of liberalism, collective security and complex interdependence. It calls NATO an example of collective security. NATO itself calls its mutual-defense pledge (Article 5) “collective defense”. Many scholars keep “collective security” for systems that include every state, possible aggressors too, as the League and the UN aimed to."}
    ]
   },
   /* ===================== LESSON 6 · Gains and the democratic peace ===================== */
@@ -831,7 +831,7 @@ ICA.addUnit({
       ]}
      ]},
     {h:"Anarchy is what states make of it", body:[
-      "**Answer to Your turn 1 (a model).** (1) Ink on paper, or a fence; it matters because governments and people treat it as a border. (2) Printed paper; it matters because everyone accepts it as money. (3) Metal, fuel and explosives; it feels like protection, not a threat, because the owner is seen as a friend.",
+      "**Answer to Your turn 1 (a model).** (1) Ink on paper, or a fence; it matters because governments and people treat it as a border. (2) Printed paper; it matters because everyone accepts it as money. (3) Metal, fuel and explosives; it feels like protection because the owner is seen as a friend.",
       "In 1992 Wendt published an article in the journal *International Organization*. Its title became a slogan: “Anarchy is What States Make of It”. Realists and liberals both treated [[anarchy]] as a fixed fact with fixed effects. Wendt replied that anarchy alone tells you very little. In his view, self-help is not built into anarchy. It develops when states treat each other as threats.",
       "In a 1999 book, *Social Theory of International Politics*, he described three “cultures” of anarchy. Each is named after a philosopher:",
       {fig:'<svg viewBox="0 0 340 296"><rect class="d-rose" x="20" y="10" width="300" height="72" rx="8" stroke-width="2"/><text x="170" y="34" text-anchor="middle">Hobbesian culture</text><text x="170" y="54" text-anchor="middle">Others are enemies</text><text class="s" x="170" y="72" text-anchor="middle">survival by force; no limits on violence</text><rect class="d-gold" x="20" y="102" width="300" height="72" rx="8" stroke-width="2"/><text x="170" y="126" text-anchor="middle">Lockean culture</text><text x="170" y="146" text-anchor="middle">Others are rivals</text><text class="s" x="170" y="164" text-anchor="middle">compete, but accept each other’s right to exist</text><rect class="d-sage" x="20" y="194" width="300" height="72" rx="8" stroke-width="2"/><text x="170" y="218" text-anchor="middle">Kantian culture</text><text x="170" y="238" text-anchor="middle">Others are friends</text><text class="s" x="170" y="256" text-anchor="middle">disputes settled without war; mutual help</text><text class="s" x="170" y="288" text-anchor="middle">All three are anarchy: no world government.</text></svg>', alt:"Three stacked boxes. Hobbesian culture: others are enemies, survival by force, no limits on violence. Lockean culture: others are rivals who compete but accept each other’s right to exist. Kantian culture: others are friends who settle disputes without war and help each other. A note says all three are anarchy, with no world government.", cap:"Wendt’s three cultures of anarchy. The structure is the same; the shared understanding is different, so behavior is different."},
@@ -935,7 +935,7 @@ ICA.addUnit({
    ], proof:"Notes on one leader’s identity language and its effects, and one norm traced through its life cycle."},
    read:[
     {book:"eirt", where:"Chapter 4 “Constructivism” (Sarina Theys)", note:"Read it after this lesson: it adds the different branches of constructivism and an example."},
-    {book:"ospol", where:"Chapter 14, section 14.6 “The Liberal and Social Worldview”, part on constructivism", note:"A short, gentle introduction to constructivism and norms."}
+    {book:"ospol", where:"Chapter 14, section 14.6 “The Liberal and Social Worldview”, part on constructivism", note:"A short beginner’s introduction to constructivism and norms."}
    ]
   },
   /* ===================== LESSON 8 · The English School ===================== */
@@ -1075,7 +1075,7 @@ ICA.addUnit({
         "**Problem-solving theory** takes the world as it is and asks how to make it run smoothly.",
         "**[[critical-theory-ir|Critical theory]]** asks how the current order came about, whose interests it serves and how it could change."
       ]},
-      "Cox did not say problem-solving theory is useless. It is often exactly what a manager or a minister needs. His point was that it hides its own starting point: it treats the present order as natural.",
+      "For Cox, problem-solving theory is useful too. It is often exactly what a manager or a minister needs. His point was that it hides its own starting point: it treats the present order as natural.",
       "The lenses in this lesson and the next share Cox’s starting point but look at different things. Marxist lenses look at **class and the world economy**. Feminist lenses look at **gender**. Postcolonial lenses (Lesson 10) look at **empire and its legacies**.",
       {h:"Your turn 1"},
       "Here are two practice report titles. In your notes, write whether each is **problem-solving** or **critical**. Then write one critical question you could ask about the first one. The answer is at the start of the next part.",
@@ -1176,7 +1176,7 @@ ICA.addUnit({
    ], proof:"Notes listing three kinds of hidden work found by asking Enloe’s question, and one country’s exports read through a world-systems lens."},
    read:[
     {book:"eirt", where:"Chapters 5 “Marxism” (Maïa Pal), 6 “Critical Theory” (Marcos Farias Ferreira) and 8 “Feminism” (Sarah Smith)", note:"Read them after this lesson: each adds the theory’s history and applies it to a recent case."},
-    {book:"ospol", where:"Chapter 14, section 14.7 “Critical Worldviews”", note:"A gentle introduction to Marxist and feminist lenses."}
+    {book:"ospol", where:"Chapter 14, section 14.7 “Critical Worldviews”", note:"A beginner’s introduction to Marxist and feminist lenses."}
    ]
   },
   /* ===================== LESSON 10 · Empire, race and language ===================== */
@@ -1304,7 +1304,7 @@ ICA.addUnit({
       "In his 2014 presidential address, “Global International Relations (IR) and Regional Worlds”, Acharya set out an agenda for **[[global-ir|Global IR]]**. A Global IR should:",
       {ol:[
         "Be universal in a **plural** way: one field that welcomes many perspectives, not one standard that everyone must copy.",
-        "Be grounded in **world history**, not only European history.",
+        "Be grounded in **world history**, with Europe as one part of it.",
         "Add to existing theories rather than throw them away.",
         "Treat **regions** and regionalism as central.",
         "Reject **exceptionalism**: no culture or country should be treated as uniquely special or as the model for all.",
@@ -1333,7 +1333,7 @@ ICA.addUnit({
      ]},
     {h:"Careful with labels, and the critiques", body:[
       {warn:"Be careful with “civilizational” labels. Critics such as William Callahan argue that some new “national schools” can serve a government’s foreign-policy aims. One example is readings of tianxia that make a ranked order sound harmonious. Global IR itself warns against exceptionalism of any kind."},
-      "**Critiques.** Some mainstream scholars say good theory is already universal. Some critical scholars say Global IR is too cautious about who holds power in the field. Acharya replies that it is an agenda for widening the conversation, not a single new theory."
+      "**Critiques.** Some mainstream scholars say good theory is already universal. Some critical scholars say Global IR is too cautious about who holds power in the field. Acharya replies that it is an agenda for widening the conversation."
      ]},
     {h:"One crisis, every lens", body:[
       "Now put all the lenses side by side on October 1962. Each one asks its own first question:",
@@ -2030,11 +2030,11 @@ ICA.addUnit({
    {id:"semi-periphery", term:"Semi-periphery", def:"In world-systems theory, the middle zone of countries with features of both core and periphery.", codex:"marxism-ir"},
    {id:"hegemony", term:"Hegemony", def:"Leadership or dominance that rests on consent and accepted ideas as well as force. In realist use, it often just means one dominant power.", codex:"marxism-ir"},
    {id:"feminist-ir", term:"Feminist IR", def:"Approaches that ask where women are in world politics and how ideas about gender shape power and security.", codex:"feminism-ir"},
-   {id:"gendered-lens", term:"Gendered lens", def:"Looking at how ideas about masculinity and femininity shape what counts as strength, security and serious politics, not only where women are.", codex:"feminism-ir"},
+   {id:"gendered-lens", term:"Gendered lens", def:"Looking at how ideas about masculinity and femininity shape what counts as strength, security and serious politics, as well as where women are.", codex:"feminism-ir"},
    {id:"postcolonialism", term:"Postcolonialism", def:"Approaches that study the lasting effects of colonial rule on world politics and on how IR itself thinks.", codex:"postcolonialism-ir"},
    {id:"orientalism", term:"Orientalism", def:"Edward Said’s term (1978) for a Western style of thought that portrayed “the Orient” as exotic, backward and unchanging, bound up with imperial power.", codex:"postcolonialism-ir"},
    {id:"eurocentrism", term:"Eurocentrism", def:"Treating Europe’s history and experience as the normal or universal pattern for everyone.", codex:"postcolonialism-ir"},
-   {id:"global-ir", term:"Global IR", def:"Amitav Acharya’s agenda for an IR that draws on the histories, ideas and agency of every region, not only the West.", codex:"global-ir"},
+   {id:"global-ir", term:"Global IR", def:"Amitav Acharya’s agenda for an IR that draws on the histories, ideas and agency of every region, including the West.", codex:"global-ir"},
    {id:"standard-of-civilization", term:"Standard of civilization", def:"A test that European powers used in the 1800s to decide which states counted as full, equal members of international society. States that failed it were given unequal treaties (Gerrit Gong, 1984).", codex:"english-school"}
   ],
   bank:[

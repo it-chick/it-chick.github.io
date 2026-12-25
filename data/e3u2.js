@@ -30,7 +30,7 @@ ICA.addUnit({id:"e3u2",
           body:[
             {lead:"In Unit 1 you learned the [[kana]]. From now on, Japanese is written the way Japanese people write it: hiragana, katakana and kanji, without romaji."},
             "Every kanji in this unit has small kana over it, called [[furigana]], so you can always read it: [学生]{がくせい} is read がくせい and means “student”. You don’t need to learn the kanji yet. Unit 4 teaches the N5 kanji, and the Kanji Lab has daily review decks.",
-            "If reading kana still feels slow, that is normal. Go back to {{hiragana}} and {{katakana}} whenever you need to, and do a short kana review in the Kanji Lab each day. Speed comes from short, regular practice, not from one long session.",
+            "If reading kana still feels slow, go back to {{hiragana}} and {{katakana}} whenever you need to, and do a short kana review in the Kanji Lab each day. Speed comes from short, regular practice.",
             "This unit teaches the polite style that ends in です and ます ([[desu-masu-tai]]). It is the safe choice with anyone you don’t know well: store staff, teachers, colleagues, new neighbors. The casual style comes in Units 3 and 5.",
             {tip:"Forgetting is part of learning. You will meet every pattern in this unit again in exercises, in the quiz and in later units. Each time you meet it again, it sticks a little better."}
           ]},
@@ -123,7 +123,7 @@ ICA.addUnit({id:"e3u2",
                 ["✗ Reading the particle は as は", "Read it わ", "The topic particle is pronounced わ."],
                 ["✗ [私]{わたし}は in every sentence", "Leave it out once it’s clear", "Repeating the topic sounds heavy and unnatural."]
               ]},
-            "If one of these mistakes is yours, that is normal. Each one comes back in the exercises and in the quiz, and each time you meet it, the right form gets easier."
+            "Many learners make these mistakes. Each one comes back in the exercises and in the quiz, and each time you meet it, the right form gets easier."
           ]},
         {h:"Key words",
           body:[
@@ -351,7 +351,7 @@ ICA.addUnit({id:"e3u2",
           ]},
         {h:"What the dinner conversation shows",
           body:[
-            "Mariya already thinks Rodrigo is Mexican, so she checks with **ね**, and he agrees with **はい、そうです**. Rodrigo’s **そうですか** means “I see”, not a question. In 「[専攻]{せんこう}は[何]{なん}ですか」 the question word [何]{なん} (what) stands where the answer goes: 「[英語]{えいご}です」. ([専攻]{せんこう} means a major, the main subject you study.)",
+            "Mariya already thinks Rodrigo is Mexican, so she checks with **ね**, and he agrees with **はい、そうです**. Rodrigo’s **そうですか** means “I see”. It isn’t a question. In 「[専攻]{せんこう}は[何]{なん}ですか」 the question word [何]{なん} (what) stands where the answer goes: 「[英語]{えいご}です」. ([専攻]{せんこう} means a major, the main subject you study.)",
             "「ロドリゴさんは？」 is a short way to ask “And you?”: the topic with は and a rising voice. Notice too the two uses of の: [大学]{だいがく}の[二年生]{にねんせい} (a second-year college student) and [日本語]{にほんご}[学校]{がっこう}の[学生]{がくせい} (a student of a Japanese language school)."
           ]},
         {h:"Common mistakes",
@@ -789,14 +789,14 @@ ICA.addUnit({id:"e3u2",
             "だれ has a politer form, どなた, used by staff and in formal situations: 「どなたですか。」 (“Who is it, please?”).",
             "Prices use いくら and [円]{えん} (yen): 「このかさはいくらですか。」「[八百円]{はっぴゃくえん}です。」 (“How much is this umbrella?” “It’s 800 yen.”). Unit 3 teaches numbers and their sound changes.",
             {h:"Your turn 2"},
-            "The reading of 何 is left off below on purpose. Write なん or なに for each one:",
+            "The reading of 何 is left off below so that you can practice it. Write なん or なに for each one:",
             {ol:["それは何ですか。", "何の[本]{ほん}ですか。", "何を[買]{か}いますか。 (What will you buy?)"]},
             "The answers are at the start of the next part."
           ]},
-        {h:"は and が: a gentle first look",
+        {h:"は and が: a first look",
           body:[
             "**Answers to Your turn 2.** (1) なん, before です. (2) なん, before の. (3) なに, before を.",
-            "Japanese has two particles that can come after the “who” or “what” of a sentence: は and が. Learners worry about them for years, so here is a gentle start, enough for N5. You will add more uses later.",
+            "Japanese has two particles that can come after the “who” or “what” of a sentence: は and が. Learners worry about them for years, so here is a start that covers N5. You will add more uses later.",
             "**は marks the topic**: something already in the conversation, which you now say something about. **が marks the** [[subject-marker|subject]] when that subject is the new or important information. It is the thing that answers “who?” or “which?”.",
             {h:"Rule 1: a question word as the subject takes が"},
             "A question word is new information by definition, so it can’t be a topic. It takes が, never は:",
@@ -1691,7 +1691,7 @@ ICA.addUnit({id:"e3u2",
                 ["だれも + negative", "nobody", "だれも[来]{き}ませんでした。 Nobody came."],
                 ["どこにも / どこへも + negative", "nowhere", "どこにも[行]{い}きませんでした。 I didn’t go anywhere."]
               ]},
-            "The verb must be negative. 「✗ [何]{なに}も[食]{た}べました」 doesn’t mean “I ate everything”: it is simply a mistake. (いません in 「だれもいません」 means “is not there”. A later lesson in this unit teaches it.)"
+            "The verb must be negative. 「✗ [何]{なに}も[食]{た}べました」 is a mistake, and it doesn’t mean “I ate everything”. (いません in 「だれもいません」 means “is not there”. A later lesson in this unit teaches it.)"
           ]},
         {h:"から and まで: from… until…",
           body:[
@@ -1922,7 +1922,7 @@ ICA.addUnit({id:"e3u2",
             "**Answers to Your turn 3.** (1) [駅]{えき}で[会]{あ}いましょうか。 (2) [窓]{まど}を[開]{あ}けましょうか。 (3) どこで[食]{た}べましょうか。",
             "To decline politely, Japanese speakers rarely just say “no”. A common pattern is to say sorry and leave the sentence unfinished: 「すみません、[土曜日]{どようび}はちょっと…。」 (“Sorry, Saturday is a little…”). The listener understands.",
             {ex:"かいと: 「[日曜日]{にちようび}、いっしょにテニスをしませんか。」\nチェスカ: 「すみません、[日曜日]{にちようび}はちょっと…。」\nかいと: 「そうですか。じゃあ、また[今度]{こんど}。」\n\nKaito: “Would you like to play tennis on Sunday?” Cheska: “Sorry, Sunday is a little…” Kaito: “I see. Another time, then.”", label:"A polite no"},
-            "ちょっと means “a little”, and here it stands for a reason that is left unsaid. Kaito understands at once and doesn’t ask why. また[今度]{こんど} means “another time”, a kind way to close the topic."
+            "ちょっと means “a little”, and here it stands for a reason that is left unsaid. Kaito understands at once and doesn’t ask why. また[今度]{こんど} means “another time”, a polite way to close the topic."
           ]},
         {h:"A plan, start to finish",
           body:[
@@ -2055,7 +2055,7 @@ ICA.addUnit({id:"e3u2",
             {t:"「はい、そうしましょう。」", why:"そうしましょう means “Let’s do that”, so now the plan is settled."}
           ]}
       ],
-      apply:{intro:"Write real invitations you might send. Keep them short and kind.",
+      apply:{intro:"Write real invitations you might send. Keep them short and polite.",
         tasks:[
           {t:"Invite someone (on paper)", how:["Write a short invitation with ～ませんか to do something on a day of your choice.", "Write an answer that accepts with ～ましょう, and a second answer that declines politely with ちょっと….", "Model: 「[土曜日]{どようび}、いっしょに[昼]{ひる}ごはんを[食]{た}べませんか。」「いいですね。[食]{た}べましょう。」「すみません、[土曜日]{どようび}はちょっと…。」", "Check yours. Use ～ませんか for the invitation and the same verb with ～ましょう to accept. To decline, use すみません and an unfinished ちょっと….", "If you have a Japanese-speaking friend or a language partner who agrees, send them your invitation."], write:"Invitation… Accepting… Declining…"},
           {t:"Fix a time and a place", how:["Continue your accepted plan: write two questions with ～ましょうか, one about the time and one about the place, and an answer to each.", "Model: 「[何時]{なんじ}に[会]{あ}いましょうか。」「[十二時]{じゅうにじ}はどうですか。」「どこで[会]{あ}いましょうか。」「[駅]{えき}で[会]{あ}いましょう。」", "Check yours. に comes after the time, and で after the meeting place."], write:"Time… Place…"}
@@ -2591,7 +2591,7 @@ ICA.addUnit({id:"e3u2",
           ]},
         {h:"Four polite forms: they change like nouns",
           body:[
-            "な-adjectives don’t change themselves. Instead, です changes, exactly as it does after a noun such as [学生]{がくせい}:",
+            "な-adjectives don’t change themselves. です changes, exactly as it does after a noun such as [学生]{がくせい}:",
             {table:[
                 ["", "Form", "Meaning"],
                 ["Present", "[静]{しず}かです", "is quiet"],
@@ -2619,7 +2619,7 @@ ICA.addUnit({id:"e3u2",
           body:[
             "[好]{す}き (liked) and きらい (disliked) are な-adjectives, and the thing you like or dislike takes **が**, not を:",
             {ex:"[私]{わたし}はねこが[好]{す}きです。 I like cats.\nチェスカさんは[料理]{りょうり}がきらいです。 Cheska doesn’t like cooking.\n[好]{す}きな[食]{た}べ[物]{もの}は[何]{なん}ですか。 What’s your favorite food?", label:"が with すき and きらい"},
-            "きらい is a strong word, like “hate” in some contexts. To be gentle, many people say あまり[好]{す}きじゃありません (“I don’t like it much”) instead.",
+            "きらい is a strong word, like “hate” in some contexts. To soften it, many people say あまり[好]{す}きじゃありません (“I don’t like it much”) instead.",
             "In a negative sentence you will often hear は instead of が: 「[魚]{さかな}はあまり[好]{す}きじゃありません。」 The は sets fish apart from other foods (“Fish, I don’t like much”). Both are correct: が simply says what you don’t like, and は adds that contrast.",
             {h:"Your turn 3"},
             "Write three sentences about yourself: one thing you like, one thing you don’t like much, and the question “What’s your favorite food?”",
@@ -2649,7 +2649,7 @@ ICA.addUnit({id:"e3u2",
           body:[
             "You have now met the core of N5 grammar for polite sentences: nouns with です, questions, pointing words, verbs with ます, eight particles, あります and います, and two kinds of adjectives. The full tables are in {{i-and-na-adjectives}} and the other Codex entries for this unit.",
             "Unit 3 builds on all of this: the て-form, requests and permission, ～ています, plain forms, counters, numbers and dates. Unit 4 teaches the N5 kanji and vocabulary you have been reading with furigana.",
-            "The words in these lessons will come back again and again. A short daily review in the Kanji Lab keeps them fresh, and it is normal to need several reviews before a word sticks.",
+            "The words in these lessons will come back again and again. A short daily review in the Kanji Lab keeps them fresh, and most words need several reviews before they stick.",
             {lab:"kl-n5-vocab", t:"Practice: N5 vocabulary, a little every day"},
             {lab:"kl-n5", t:"Practice: the N5 kanji you have been reading with furigana"},
             {terms:["na-adjective"]}
@@ -3491,7 +3491,7 @@ ICA.addUnit({id:"e3u2",
     {id:"e3u2-q16",
       lesson:"e3u2-l7",
       level:1,
-      q:"How is the kanji 何 read in 「それは何ですか。」? (The furigana is left out on purpose.)",
+      q:"How is the kanji 何 read in 「それは何ですか。」? (No furigana here: the reading is part of the task.)",
       options:[
         {t:"なん", ok:true, why:"You read 何 as なん before です (and before の)."},
         {t:"なに", why:"You read 何 as なに before particles such as を and が, but not before です."},

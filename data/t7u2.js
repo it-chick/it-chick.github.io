@@ -249,7 +249,7 @@ ICA.addUnit({
      h:"How engineers agree without voting",
      body:[
       "Imagine that you want to change how email works. There is no office to ask. You write a proposal, publish it, and join an IETF working group. **Anyone may join**, and nobody represents a country. The final documents, called RFCs, are free for everyone to read.",
-      "The groups don’t count votes. If they did, one large company could send 100 people. Instead they look for **[[tas-rough-consensus|rough consensus]]**. An IETF guide from 2014, RFC 7282, explains it. It is fine if some people still disagree. But every serious objection must have been heard and answered. One person with a good technical reason can stop a proposal that 100 people like.",
+      "The groups don’t count votes. If they did, one large company could send 100 people. Instead they look for **[[tas-rough-consensus|rough consensus]]**. An IETF guide from 2014, RFC 7282, explains it. Some people may still disagree. But every serious objection must have been heard and answered. One person with a good technical reason can stop a proposal that 100 people like.",
       "In some meetings, the leader asks people to hum if they agree. A loud hum isn’t a decision. It shows where the discussion is needed.",
       "Engineers also like **running code**: a proposal is much stronger when somebody has built it and it works.",
       {h:"Your turn 1"},
@@ -475,14 +475,14 @@ ICA.addUnit({
      id:"t7u2-l1-x7",
      after:6,
      type:"explain",
-     q:"A friend says, “Someone should call the boss of the internet and get that lie removed.” Explain kindly why this is difficult, and say whom your friend could contact.",
+     q:"A friend says, “Someone should call the boss of the internet and get that lie removed.” Explain why this is difficult, and say whom your friend could contact.",
      size:"3–5 sentences",
      model:"There is no boss of the internet. Groups like ICANN look after the list of names, but they don’t check what pages say. The page is stored by a company in some country. So first use the site’s own report button or contact address. If the page breaks a law, for example because it harms someone’s good name, a court or regulator in that country can act.",
      points:[
       "Says that no single body controls content",
       "Explains what ICANN does, or doesn’t do",
       "Names a contact that can act, such as the site, its host or a national authority",
-      "Is kind and clear"
+      "Is friendly and clear"
      ]
     }
    ],
@@ -1255,7 +1255,7 @@ ICA.addUnit({
         ["4", "Neutral", "You pay for speed. The content makes no difference"]
        ]
       },
-      "Case 4 surprises many people. Net neutrality isn’t about equal speed for all customers. It is about equal treatment of what they choose."
+      "Case 4 surprises many people. Net neutrality means equal treatment of what customers choose. Their speeds can still differ."
      ]
     },
     {
@@ -1670,7 +1670,7 @@ ICA.addUnit({
        ]
       },
       "**A smaller step:** print the exams at each school one hour before the start, or have several versions. **A fair question:** “After last year’s shutdowns, did fewer exams leak than in years without them?” Supporters would want to know that as well.",
-      "Did you find a different answer to question 4? That is fine if you named the area, the time and the people who suffer."
+      "Did you find a different answer to question 4? Your answer works if you named the area, the time and the people who suffer."
      ]
     },
     {
@@ -1815,7 +1815,7 @@ ICA.addUnit({
      id:"t7u2-l5-x7",
      after:5,
      type:"explain",
-     q:"A relative says, “If they switch off the net for exams, that’s fine. It’s only two hours.” Answer in a fair way. Accept one good point, and raise one question from the test.",
+     q:"A relative says, “They can switch off the net for exams. It’s only two hours.” Answer in a fair way. Accept one good point, and raise one question from the test.",
      size:"3–5 sentences",
      model:"I understand the point: a leaked exam is unfair to every student who worked for it. But two hours without internet hits millions of people, also in hospitals and shops. I’d like to know if smaller steps were tried, for example printing the exams on the same morning. If those don’t work, a short, announced pause is easier to defend.",
      points:["Takes the aim seriously", "Names who else is affected", "Asks about a smaller step or proportion", "Stays polite and open"]

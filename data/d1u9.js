@@ -67,7 +67,7 @@ ICA.addUnit({
         "**The AIGA/DOT symbols.** In 1974 the US Department of Transportation and AIGA, a professional association of designers, published 34 symbols for transport places, drawn by Roger Cook and Don Shanosky. Sixteen more followed in 1979, making 50. AIGA says they are free for anyone to use. You have probably seen their figures on restroom doors and their arrows in airports.",
         "**The running exit figure.** The green figure running through a door was designed by Yukio Ota for a competition in Japan in 1979. It later became part of the international safety-sign standard, now ISO 7010."
       ]},
-      "None of these is universal. A figure in a skirt for “women” is a habit, not a fact of nature, and it doesn’t match how everyone dresses. Standards bodies such as ISO describe ways to **test** a symbol before it is used: show it to people from the audience and count how many understand it. A good designer tests too.",
+      "None of these is universal. A figure in a skirt for “women” is a habit, and it doesn’t match how everyone dresses. Standards bodies such as ISO describe ways to **test** a symbol before it is used: show it to people from the audience and count how many understand it. A good designer tests too.",
       {tip:"You may use the AIGA/DOT symbols freely, but you should never copy another designer’s icons and call them your own. In this unit you will draw your own."}
     ]},
     {h:"Icons on screens", body:[
@@ -440,7 +440,7 @@ ICA.addUnit({
       "How many nodes did your leaf need? Or: how did handle length change your curves? Models are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Inkscape leaf: two nodes are enough. A corner node at the tip and a corner node at the stem, each with two handles pointing different ways, make the two curved sides. Beginners often add 6–10 nodes; the result is bumpy. Fewer nodes, longer handles.\nPaper curves: (a) a low, gentle arch; (b) a tall arch that rises steeply from each node; (c) an S-shaped curve that rises on one side and dips on the other.", label:"Models for Your turn 3"},
+      {ex:"Inkscape leaf: two nodes are enough. A corner node at the tip and a corner node at the stem, each with two handles pointing different ways, make the two curved sides. Beginners often add 6–10 nodes; the result is bumpy. Fewer nodes, longer handles.\nPaper curves: (a) a low arch; (b) a tall arch that rises steeply from each node; (c) an S-shaped curve that rises on one side and dips on the other.", label:"Models for Your turn 3"},
       "The S-curve in (c) is the shape of many letters, such as the spine of an S. Type designers spend years learning to control exactly these handles."
     ]},
     {h:"Common mistakes", body:[
@@ -642,7 +642,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Diagram hunt", how:["Find one diagram at home or at work: instructions, a safety card, a label or a manual.","Name its type, write its one message, and note one thing that works and one you would change."]},
-     {t:"Explain one thing", how:["Choose a small task someone you know often asks about (resetting the Wi-Fi router, using the coffee machine at work).","Draw a three-step diagram for it and give it to them. Did they need to ask you anything?"]},
+     {t:"Explain one thing", how:["Choose a task someone you know often asks about (resetting the Wi-Fi router, using the coffee machine at work).","Draw a three-step diagram for it and give it to them. Did they need to ask you anything?"]},
      {t:"Reflect", how:["What was harder: choosing what to leave out, or drawing the steps?","Where would a diagram save time in your life?"]}
    ], proof:"Your list of problems in the laundry diagram, a process diagram on paper, and a saved three-step diagram in the lab."},
    read:[{book:"gdppf", where:"Chapter 3, Section 3.3 “Compositional Principles — Strategies for Arranging Things Better”", note:"Optional. Its parts on hierarchy and grouping apply to the order and labels of a diagram."}],
@@ -734,7 +734,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       {fig:'<svg viewBox="0 0 340 200"><rect class="d-inkf" x="50" y="6" width="240" height="188" rx="6"/><text x="66" y="48" class="d-panel" stroke-width="0" font-weight="bold">↑</text><circle class="d-panel" cx="104" cy="42" r="9" stroke-width="0"/><text x="122" y="48" class="d-panel" stroke-width="0" font-weight="bold">Stage</text><rect class="d-panel" x="66" y="70" width="208" height="1.5" stroke-width="0"/><rect class="d-panel" x="66" y="142" width="208" height="1.5" stroke-width="0"/><circle class="d-panel" cx="76" cy="92" r="9" stroke-width="0"/><text x="94" y="98" class="d-panel" stroke-width="0" font-weight="bold">Food court</text><circle class="d-panel" cx="76" cy="120" r="9" stroke-width="0"/><text x="94" y="126" class="d-panel" stroke-width="0" font-weight="bold">Information</text><text x="272" y="113" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">→</text><text x="66" y="174" class="d-panel" stroke-width="0" font-weight="bold">←</text><circle class="d-panel" cx="104" cy="168" r="9" stroke-width="0"/><text x="122" y="174" class="d-panel" stroke-width="0" font-weight="bold">Bus stop</text></svg>', alt:"A dark sign in three groups divided by thin lines. At the top, an up arrow at the left, a round symbol and Stage. In the middle, Food court and Information, each with a round symbol, and one right arrow at the right edge. At the bottom, a left arrow at the left edge, a round symbol and Bus stop.", cap:"A model layout: straight ahead at the top, right-hand places grouped with their arrow at the right, left-hand place with its arrow at the left."},
       {ex:"Background: #1E2A44. Everything else: #F5F1E8 (contrast 12.67 : 1).\nRow 1: Arrow up (Size 150) at the left, Music note (Size 110), “Stage”, Inter 700, 70 px.\nRows 2–3: Cup and Information (Size 110) with “Food court” and “Information”; one Arrow right (Size 150) at the right edge, centered between the two rows.\nRow 4: Arrow left (Size 150) at the left edge, then Bus (Size 110) and “Bus stop”.\nA thin light Line between the groups.", label:"Model answer to Your turn 2"},
-      "Using one arrow for a group is common: it tells the reader that both places are in the same direction. If you used two right arrows, that is fine too, as long as they line up at the right edge."
+      "Using one arrow for a group is common: it tells the reader that both places are in the same direction. Two right arrows also work, as long as they line up at the right edge."
     ]},
     {h:"Maps and signs for everyone", body:[
       "Wayfinding is part of accessibility. A route with stairs is no route at all for a person using a wheelchair or pushing a stroller. Good systems:",
@@ -832,7 +832,7 @@ ICA.addUnit({
   /* ===================== LESSON 6 · Infographics ===================== */
   {id:"d1u9-l6", title:"Infographics: when they help, when they mislead", minutes:70,
    hook:{q:"A poster shows two coins. One stands for $1 million and the other for $2 million, so the designer draws the second coin twice as wide and twice as tall. How much bigger does the second coin look?", options:["About four times bigger","Exactly twice as big","The same size"], answer:0,
-     reveal:"**About four times bigger.** Our eyes judge a flat picture by its area, and twice the width times twice the height is four times the area. The numbers doubled, but the picture says “four times”. This is one of the most common ways infographics mislead, usually by accident. This lesson shows when infographics help, and how to keep them honest."},
+     reveal:"**About four times bigger.** Our eyes judge a flat picture by its area, and twice the width times twice the height is four times the area. The numbers doubled, but the picture says “four times”. This is one of the most common ways infographics mislead, usually by accident. This lesson shows when infographics help, and how to keep them from misleading people."},
    goals:[
      "Say what an infographic is and when it helps more than a table or text",
      "Weigh the evidence about decoration in charts",
@@ -851,7 +851,7 @@ ICA.addUnit({
     ]},
     {h:"When an infographic helps", body:[
       {table:[["Often works well","Often better as a table or text"],["A few key numbers that readers should remember","Many exact numbers that readers need to look up"],["A process or a timeline","A long argument with conditions and exceptions"],["A comparison of two or three things","Detailed data for analysis"],["Readers who scan quickly, such as on a poster","Readers who will study every line"]]},
-      "Choosing the right chart for the data is a skill of its own. Data Literacy teaches it in {{chart-types|Choosing a chart type}}: bars for comparing amounts, lines for change over time, and when a pie works. This lesson doesn’t repeat it. It is about the graphic design around the numbers.",
+      "Choosing the right chart for the data is a skill of its own. Data Literacy teaches it in {{chart-types|Choosing a chart type}}: bars for comparing amounts, lines for change over time, and when a pie works. This lesson is about the graphic design around the numbers.",
       {key:"Make an infographic when a picture makes the point easier to see. If a sentence does it better, write the sentence."}
     ]},
     {h:"Decoration: junk or useful?", body:[
@@ -875,9 +875,9 @@ ICA.addUnit({
       {list:[
         "Double the width and the height, and the area grows **4 times**.",
         "Draw it in 3D, and the volume seems to grow **8 times**.",
-        "Tufte measured the size of the error with the **[[lie-factor|lie factor]]**: the change shown in the graphic divided by the change in the data, both as percent increases. For the wrong coin, the area grows from 1 to 4, an increase of 300%, while the money grows from 1 to 2, an increase of 100%. Lie factor: 300 ÷ 100 = 3. An honest graphic has a lie factor close to 1."
+        "Tufte measured the size of the error with the **[[lie-factor|lie factor]]**: the change shown in the graphic divided by the change in the data, both as percent increases. For the wrong coin, the area grows from 1 to 4, an increase of 300%, while the money grows from 1 to 2, an increase of 100%. Lie factor: 300 ÷ 100 = 3. An accurate graphic has a lie factor close to 1."
       ]},
-      "There are two honest fixes. You can scale the **area**, not the width (Data Literacy’s {{misleading-charts|Misleading charts}} shows the square-root math). Or, simpler and clearer, use bars, or **repeat** the same picture: two coins for $2 million. Lesson 7 is about that idea, Isotype."
+      "There are two ways to fix it. You can scale the **area**, not the width (Data Literacy’s {{misleading-charts|Misleading charts}} shows the square-root math). Or, simpler and clearer, use bars, or **repeat** the same picture: two coins for $2 million. Lesson 7 is about that idea, Isotype."
     ]},
     {h:"Find the problems", body:[
       {h:"Your turn 1"},
@@ -891,30 +891,30 @@ ICA.addUnit({
         "**A bottle that grows the wrong way.** “2 × more” bottles, but the 2025 bottle is about four times wider and three times taller: twelve times the area. Fix: two bottles of the same size, or bars from zero.",
         "**Two years only.** 2015 and 2025 may hide ups and downs in between. Fix: show every year, or say why only two are shown.",
         "**No source.** Readers can’t check the numbers. Fix: a line such as “Source: Town council waste report, 2025”.",
-        "**A headline that oversells** (a fifth problem if you found it): a rise of 6 percentage points is good news, not a boom. Fix: “Recycling rose from 62% to 68% in ten years.”"
+        "**A headline that oversells** (a fifth problem if you found it): a rise of 6 percentage points is good news, but it is no boom. Fix: “Recycling rose from 62% to 68% in ten years.”"
       ]},
       "None of these needs a false number. Every number here could be true, and the graphic still misleads."
     ]},
     {h:"An honesty checklist", body:[
       "Data Literacy’s {{misleading-charts|field guide to chart tricks}} lists more. For infographics, check these before you publish:",
       {list:[
-        "**Source and date** on the graphic itself, not only in a link.",
+        "**Source and date** on the graphic itself, even if you also give a link.",
         "**Units** are clear: percent or number? Per person or in total?",
         "**Bars start at zero**; pictures scale by area, or repeat instead of growing.",
         "**No 3D** for data.",
-        "**Fair time period**: not just the two years that tell the best story. Choosing only the data that supports a point is [[cherry-picking|cherry-picking]].",
+        "**Fair time period**: show more than the two years that tell the best story. Choosing only the data that supports a point is [[cherry-picking|cherry-picking]].",
         "**The headline matches the data**: if the change is small, say so.",
         "**Same scale** for things that are compared side by side."
       ]},
       {tip:"Read your own infographic as a doubter would. Ask: “What would change if someone else had drawn this from the same numbers?”"}
     ]},
-    {h:"Redraw a picture honestly", body:[
+    {h:"Correct a misleading picture", body:[
       {h:"Your turn 2"},
       "Imagine a bike shop that sold **200** bikes in 2024 and **300** in 2025. Its poster shows a bicycle picture for each year, and the 2025 bicycle is drawn **1.5 times as wide and 1.5 times as tall**.",
       {ol:[
         "Work out how many times bigger the 2025 bicycle **looks** (its area compared with the 2024 one).",
         "Work out the lie factor: the percent increase in the picture’s area divided by the percent increase in sales.",
-        "On paper, redraw the comparison honestly in two ways. (a) Draw two bars that start at zero. (b) Draw rows of bicycle symbols, where each symbol stands for 50 bikes."
+        "On paper, redraw the comparison correctly in two ways. (a) Draw two bars that start at zero. (b) Draw rows of bicycle symbols, where each symbol stands for 50 bikes."
       ]},
       "Answers are at the start of the next part."
     ]},
@@ -970,7 +970,7 @@ ICA.addUnit({
       {t:"Nothing; the chart is correct", why:"The length of a bar must be proportional to its value, and that isn’t true here."}
     ]},
     {id:"d1u9-l6-x5", after:4, type:"number", q:"A value grows from 10 to 30. The designer shows it with a circle and makes the circle’s width 3 times bigger. How many times bigger is the circle’s area?", answer:9, tol:0, unit:"times", why:"The circle is 3 times as wide and 3 times as high, so its area is 3 × 3 = 9 times bigger. The data only tripled. The area grows by 800% while the data grow by 200%, so the lie factor is 800 ÷ 200 = 4.", wrongs:[{v:3, tol:0, why:"The circle is 3 times wider. For the area, you have to think about the width and the height."},{v:27, tol:0, why:"A 3D object would have 27 times the volume. A flat circle’s area grows 9 times."}]},
-    {id:"d1u9-l6-x6", after:4, type:"mcq", q:"Data doubles, and a designer wants a picture to show this honestly. Which is the clearest choice?", options:[
+    {id:"d1u9-l6-x6", after:4, type:"mcq", q:"Data doubles, and a designer wants a picture to show this correctly. Which is the clearest choice?", options:[
       {t:"Show two copies of the picture", ok:true, why:"Each copy has the same size, so readers can count the pictures."},
       {t:"Draw the picture twice as wide and twice as tall as the first one", why:"A picture that’s twice as wide and twice as tall looks four times bigger."},
       {t:"Draw the picture in 3D, twice as big", why:"A 3D picture that’s twice as big in every direction looks about eight times bigger."},
@@ -998,7 +998,7 @@ ICA.addUnit({
      {t:"Infographic check", how:["Find one infographic in the news, on social media or in a flyer.","Go through the honesty checklist. Write one thing it does well and one problem, if any."]},
      {t:"Look at a classic", how:["Look up W. E. B. Du Bois’s 1900 charts on the Library of Congress website, or Florence Nightingale’s rose diagram.","What argument does the graphic make? How does the design help?"]},
      {t:"Reflect", how:["Which trick in this lesson had you seen before without noticing?","Would you now trust a graphic without a source line?"]}
-   ], proof:"Your list of problems in the town graphic, the bike-shop calculation and two honest redraws, and a saved stat panel in the lab."},
+   ], proof:"Your list of problems in the town graphic, the bike-shop calculation and two corrected drawings, and a saved stat panel in the lab."},
    read:[{book:"wilke", where:"Chapter 17, “The principle of proportional ink”, and Chapter 26, “Don’t go 3D”", note:"Optional. The same ideas from a data-visualization point of view."}],
    sources:[
      {t:"Bateman et al. (2010), Useful Junk? The effects of visual embellishment on comprehension and memorability of charts (CHI 2010)", url:"https://vis.csail.mit.edu/classes/6.859/readings/pdfs/Bateman-UsefulJunk.pdf"},
@@ -1013,7 +1013,7 @@ ICA.addUnit({
      "Describe Isotype: who made it, when, and why",
      "Use Isotype’s rules to show amounts with repeated symbols",
      "Explain icon arrays and when they help people understand risk",
-     "Restyle a chart to fit a design without making it less honest"
+     "Restyle a chart to fit a design without making it misleading"
    ],
    learn:[
     {h:"A picture language for numbers", body:[
@@ -1059,17 +1059,17 @@ ICA.addUnit({
     {h:"Icon arrays: risk you can count", body:[
       "Isotype’s idea continues in **[[icon-array|icon arrays]]**: a grid of 100 (or 1,000) small figures, with some of them colored to show a chance. “13 in 100 people” is easier for many people to imagine than “13%”. Data Literacy calls this [[frequency-framing|frequency framing]] and shows it in {{showing-uncertainty|Showing uncertainty}}.",
       {fig:'<svg viewBox="0 0 340 192"><g class="d-softf"><circle cx="80" cy="20" r="5"/><circle cx="100" cy="20" r="5"/><circle cx="120" cy="20" r="5"/><circle cx="140" cy="20" r="5"/><circle cx="160" cy="20" r="5"/><circle cx="180" cy="20" r="5"/><circle cx="200" cy="20" r="5"/><circle cx="220" cy="20" r="5"/><circle cx="240" cy="20" r="5"/><circle cx="260" cy="20" r="5"/><circle cx="80" cy="36" r="5"/><circle cx="100" cy="36" r="5"/><circle cx="120" cy="36" r="5"/><circle cx="140" cy="36" r="5"/><circle cx="160" cy="36" r="5"/><circle cx="180" cy="36" r="5"/><circle cx="200" cy="36" r="5"/><circle cx="220" cy="36" r="5"/><circle cx="240" cy="36" r="5"/><circle cx="260" cy="36" r="5"/><circle cx="80" cy="52" r="5"/><circle cx="100" cy="52" r="5"/><circle cx="120" cy="52" r="5"/><circle cx="140" cy="52" r="5"/><circle cx="160" cy="52" r="5"/><circle cx="180" cy="52" r="5"/><circle cx="200" cy="52" r="5"/><circle cx="220" cy="52" r="5"/><circle cx="240" cy="52" r="5"/><circle cx="260" cy="52" r="5"/><circle cx="80" cy="68" r="5"/><circle cx="100" cy="68" r="5"/><circle cx="120" cy="68" r="5"/><circle cx="140" cy="68" r="5"/><circle cx="160" cy="68" r="5"/><circle cx="180" cy="68" r="5"/><circle cx="200" cy="68" r="5"/><circle cx="220" cy="68" r="5"/><circle cx="240" cy="68" r="5"/><circle cx="260" cy="68" r="5"/><circle cx="80" cy="84" r="5"/><circle cx="100" cy="84" r="5"/><circle cx="120" cy="84" r="5"/><circle cx="140" cy="84" r="5"/><circle cx="160" cy="84" r="5"/><circle cx="180" cy="84" r="5"/><circle cx="200" cy="84" r="5"/><circle cx="220" cy="84" r="5"/><circle cx="240" cy="84" r="5"/><circle cx="260" cy="84" r="5"/><circle cx="80" cy="100" r="5"/><circle cx="100" cy="100" r="5"/><circle cx="120" cy="100" r="5"/><circle cx="140" cy="100" r="5"/><circle cx="160" cy="100" r="5"/><circle cx="180" cy="100" r="5"/><circle cx="200" cy="100" r="5"/><circle cx="220" cy="100" r="5"/><circle cx="240" cy="100" r="5"/><circle cx="260" cy="100" r="5"/><circle cx="80" cy="116" r="5"/><circle cx="100" cy="116" r="5"/><circle cx="120" cy="116" r="5"/><circle cx="140" cy="116" r="5"/><circle cx="160" cy="116" r="5"/><circle cx="180" cy="116" r="5"/><circle cx="200" cy="116" r="5"/><circle cx="220" cy="116" r="5"/><circle cx="240" cy="116" r="5"/><circle cx="260" cy="116" r="5"/><circle cx="140" cy="148" r="5"/><circle cx="160" cy="148" r="5"/><circle cx="180" cy="148" r="5"/><circle cx="200" cy="148" r="5"/><circle cx="220" cy="148" r="5"/><circle cx="240" cy="148" r="5"/><circle cx="260" cy="148" r="5"/><circle cx="80" cy="164" r="5"/><circle cx="100" cy="164" r="5"/><circle cx="120" cy="164" r="5"/><circle cx="140" cy="164" r="5"/><circle cx="160" cy="164" r="5"/><circle cx="180" cy="164" r="5"/><circle cx="200" cy="164" r="5"/><circle cx="220" cy="164" r="5"/><circle cx="240" cy="164" r="5"/><circle cx="260" cy="164" r="5"/></g><g class="d-rose" stroke-width="1.5"><circle cx="80" cy="132" r="5"/><circle cx="100" cy="132" r="5"/><circle cx="120" cy="132" r="5"/><circle cx="140" cy="132" r="5"/><circle cx="160" cy="132" r="5"/><circle cx="180" cy="132" r="5"/><circle cx="200" cy="132" r="5"/><circle cx="220" cy="132" r="5"/><circle cx="240" cy="132" r="5"/><circle cx="260" cy="132" r="5"/><circle cx="80" cy="148" r="5"/><circle cx="100" cy="148" r="5"/><circle cx="120" cy="148" r="5"/></g><text x="170" y="188" text-anchor="middle" class="s">13 in 100</text></svg>', alt:"A grid of 100 small dots in 10 rows of 10. Thirteen dots, grouped together in rows 8 and 9, are outlined in a strong color; the other 87 are pale.", cap:"An icon array: 13 in 100. The colored dots are grouped, so they can be counted."},
-      "Research supports them. In a 2009 study by Mirta Galesic, Rocío García-Retamero and Gerd Gigerenzer, icon arrays helped people with low numeracy understand medical risks more accurately. (Low numeracy means being less comfortable with numbers.) Two design rules matter: **group the colored icons together** (not scattered), and keep the **total** visible, so readers see “13 out of 100”, not just 13."
+      "Research supports them. In a 2009 study by Mirta Galesic, Rocío García-Retamero and Gerd Gigerenzer, icon arrays helped people with low numeracy understand medical risks more accurately. (Low numeracy means being less comfortable with numbers.) Two design rules matter: **group the colored icons together** (not scattered), and keep the **total** visible, so readers see “13 out of 100”."
     ]},
     {h:"Charts as graphics", body:[
-      "Sometimes a page needs a real chart: bars, a line or a scatterplot. Data Literacy teaches how to choose and build one ({{chart-types|Choosing a chart type}}, {{chart-tools|Tools for making charts}}). As a designer, your job is to make the chart fit the page **without making it less honest**.",
+      "Sometimes a page needs a real chart: bars, a line or a scatterplot. Data Literacy teaches how to choose and build one ({{chart-types|Choosing a chart type}}, {{chart-tools|Tools for making charts}}). As a designer, your job is to make the chart fit the page **without making it misleading**.",
       {fig:'<svg viewBox="0 0 340 196"><text x="10" y="16" font-weight="bold">A: default</text><rect class="d-panel" x="10" y="24" width="150" height="150" stroke-width="1"/><path class="d-soft" d="M30 50 H150 M30 80 H150 M30 110 H150 M30 140 H150" stroke-width="1"/><rect class="d-lup" x="40" y="80" width="20" height="74" stroke-width="1"/><rect class="d-gold" x="70" y="60" width="20" height="94" stroke-width="1"/><rect class="d-sage" x="100" y="110" width="20" height="44" stroke-width="1"/><rect class="d-rose" x="130" y="96" width="20" height="58" stroke-width="1"/><path class="d-ink" d="M30 154 H150" stroke-width="1.5"/><text x="18" y="190" class="s">legend: ■ A ■ B ■ C ■ D</text><text x="180" y="16" font-weight="bold">B: restyled</text><text x="180" y="40" class="s" font-weight="bold">B sells most</text><rect class="d-softf" x="180" y="60" width="74" height="16"/><rect class="d-inkf" x="180" y="84" width="94" height="16"/><rect class="d-softf" x="180" y="108" width="58" height="16"/><rect class="d-softf" x="180" y="132" width="44" height="16"/><text x="260" y="73" class="s">A 74</text><text x="280" y="97" class="s" font-weight="bold">B 94</text><text x="244" y="121" class="s">D 58</text><text x="230" y="145" class="s">C 44</text><path class="d-ink" d="M180 56 V152" stroke-width="1.5"/></svg>', alt:"Two versions of the same bar chart. A has vertical bars in four different colors, heavy grid lines and a legend below. B has horizontal bars sorted from top, all gray except bar B in dark ink, with a title B sells most, and labels with values at the end of each bar.", cap:"The same data. B has a title that says the point, direct labels, one highlight color and no legend."},
       {list:[
         "**Title that says the point** (“B sells most”), as Data Literacy teaches in {{annotation-charts|Titles, annotation and accessible charts}}.",
         "**[[direct-label|Direct labels]]** next to the bars or lines, instead of a legend.",
         "**One highlight color** for what matters, gray for the rest, using your palette’s roles (Unit 4).",
         "**Light or no grid lines**, and the page’s typefaces for all text.",
-        "**Never change** what makes it honest: the zero baseline for bars, the scale, the data."
+        "**Never change** what makes it accurate: the zero baseline for bars, the scale, the data."
       ]}
     ]},
     {h:"An Isotype chart in the lab", body:[
@@ -1083,7 +1083,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       {ex:"Page: Square post, Columns 8, Margin 80, Grid on.\nTitle: “How visitors came to the library on Saturday”, Inter 700, 56 px, top left.\nRow labels: “Bus 14”, “Walk 12”, “Bike 8”, Inter 600, 36 px, above each row, left-aligned with the symbols.\nSymbols: Size 90, one per column, all #1F5F5B, rows starting in column 1: 7 Bus, 6 Person, 4 Bicycle.\nKey: “Each symbol = 2 visitors”, Inter 400, 32 px, under the rows.\nSource: “Library door count, one Saturday in May”, Inter 400, 26 px, gray, bottom left.\nTip: after ⧉ Duplicate, type the copy’s X instead of dragging it. Each column is one step to the right, so you only change one number.", label:"Model answer to Your turn 2"},
       "The Bicycle row looks lighter and wider than the Bus and Person rows, because the lab’s Bicycle is drawn with lines and the other two are solid. Isotype’s own symbols were all flat and solid. Lesson 8 shows how to choose a matching set.",
-      "Writing the real number in each label (“Bus 14”) is a kindness: readers who want the exact count don’t have to multiply. The symbols show the comparison; the numbers give the detail."
+      "Writing the real number in each label (“Bus 14”) helps readers: those who want the exact count don’t have to multiply. The symbols show the comparison; the numbers give the detail."
     ]},
     {h:"Restyle a chart", body:[
       {h:"Your turn 3"},
@@ -1194,7 +1194,7 @@ ICA.addUnit({
         "**[[line-icon|Line icons]]** (outline icons) are drawn with strokes. They look light and open, and they suit text-heavy screens.",
         "**[[solid-icon|Solid icons]]** (filled icons) are drawn as filled shapes. They are bolder and easier to see when small or from far away, which is why public signs are usually solid."
       ]},
-      "Choose one style for a set. Some apps use both on purpose, with one clear rule: an outline icon for a tab that is not selected and the solid version for the selected tab. That is consistency too, because the rule is the same everywhere.",
+      "Choose one style for a set. Some apps use both, with one clear rule: an outline icon for a tab that is not selected and the solid version for the selected tab. That is consistency too, because the rule is the same everywhere.",
       "For line icons, keep one **[[stroke-weight|stroke weight]]** (line thickness). A good starting point is to match the weight of the text beside the icons: regular text with regular-weight lines, bold labels with heavier lines.",
       {warn:"The Design Lab’s ＋ Symbol set mixes styles. **Line** symbols: the four arrows, Check mark, Cross, Plus, Clock, Book, Bicycle and Globe. Most others, such as House, Heart, Person, Cup and Information, are **solid**, and a few mix both. Choose from one group for one set."}
     ]},
@@ -1214,7 +1214,7 @@ ICA.addUnit({
       {list:[
         "**View.** Draw everything flat, from the front or the side. One icon in 3D makes the rest look unfinished.",
         "**Detail.** Keep the number of parts similar. A detailed camera next to a three-line menu icon looks like two sets.",
-        "**Metaphors.** Keep the kind of idea the same. If “save” is a down arrow into a tray, then “upload” can be an up arrow out of a tray, not a picture of a cloud with a rocket."
+        "**Metaphors.** Keep the kind of idea the same. If “save” is a down arrow into a tray, then “upload” can be an up arrow out of a tray. A cloud with a rocket would break the set."
       ]},
       "Two habits help sets work in more cultures. Avoid **hand gestures** in icons: a thumbs-up or an OK sign is friendly in some places and rude in others. Avoid **words and letters** inside icons, because they need translating."
     ]},
@@ -1374,7 +1374,7 @@ ICA.addUnit({
       "Models are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"1. Short: “How to rent a bike: 3 steps.” Long: “1. Scan the code on the dock with your phone. 2. Wait for the green light. 3. Pull the bike out.” (If these words are already printed as labels on the page, the short alt is enough.)\n2. Empty alt. It is decoration and says nothing the text doesn’t.\n3. “Settings”. It is a button, so name the action, not the gear.\n4. Short: “Chart: how 34 visitors came to the library on Saturday; most came by bus.” Long: “Bus 14, walk 12, bike 8. Each symbol stands for 2 visitors. Source: library door count, one Saturday in May.”", label:"Models for Your turn 1"},
+      {ex:"1. Short: “How to rent a bike: 3 steps.” Long: “1. Scan the code on the dock with your phone. 2. Wait for the green light. 3. Pull the bike out.” (If these words are already printed as labels on the page, the short alt is enough.)\n2. Empty alt. It is decoration and says nothing the text doesn’t.\n3. “Settings”. It is a button, so name the action.\n4. Short: “Chart: how 34 visitors came to the library on Saturday; most came by bus.” Long: “Bus 14, walk 12, bike 8. Each symbol stands for 2 visitors. Source: library door count, one Saturday in May.”", label:"Models for Your turn 1"},
       "If you wrote “a gear icon” for number 3, you described the look. A blind user doesn’t need to know it is a gear; they need to know it opens the settings."
     ]},
     {h:"Contrast for symbols and shapes", body:[
@@ -1507,7 +1507,7 @@ ICA.addUnit({
    learn:[
     {h:"Everything from this unit", body:[
       {lead:"You have learned the main tools of information graphics. Here they are on one page."},
-      {table:[["Lesson","Check"],["1 Pictograms and icons","Each picture has a label; meanings were tested"],["2 Simple shapes","Few shapes, a strong silhouette, clear gaps"],["3 Vectors","Clean shapes that scale; one stroke"],["4 Diagrams","One message; labels next to parts; numbered steps"],["5 Wayfinding","Same names everywhere; arrows that point the right way"],["6 Infographics","Honest sizes; source and date"],["7 Isotype","More means more symbols, not bigger ones"],["8 Consistent sets","One grid, one stroke, one style"],["9 Accessibility","Text alternatives, 3 : 1 for symbols, never color alone"]]},
+      {table:[["Lesson","Check"],["1 Pictograms and icons","Each picture has a label; meanings were tested"],["2 Simple shapes","Few shapes, a strong silhouette, clear gaps"],["3 Vectors","Clean shapes that scale; one stroke"],["4 Diagrams","One message; labels next to parts; numbered steps"],["5 Wayfinding","Same names everywhere; arrows that point the right way"],["6 Infographics","Correct sizes; source and date"],["7 Isotype","More means more symbols, not bigger ones"],["8 Consistent sets","One grid, one stroke, one style"],["9 Accessibility","Text alternatives, 3 : 1 for symbols, never color alone"]]},
       "Not every check applies to every graphic. The explainer for the community fridge uses lessons 1, 2, 4, 8 and 9 most."
     ]},
     {h:"Plan the explainer", body:[
@@ -1935,7 +1935,7 @@ ICA.addUnit({
    {id:"you-are-here-map", term:"You-are-here map", def:"A map placed in a location that shows the viewer’s position. It should be turned so that what is ahead of the viewer is at the top.", codex:"maps-and-wayfinding"},
    {id:"infographic", term:"Infographic", def:"A graphic that combines words, numbers, pictures and small charts to explain one topic at a glance.", codex:"infographics-honest"},
    {id:"chartjunk", term:"Chartjunk", def:"Edward Tufte’s word for decoration in a chart that carries no data, such as heavy grids or 3D effects.", codex:"infographics-honest"},
-   {id:"lie-factor", term:"Lie factor", def:"Edward Tufte’s measure: the change shown in a graphic divided by the change in the data, each as a percent increase. Honest graphics are close to 1.", codex:"infographics-honest"},
+   {id:"lie-factor", term:"Lie factor", def:"Edward Tufte’s measure: the change shown in a graphic divided by the change in the data, each as a percent increase. Accurate graphics are close to 1.", codex:"infographics-honest"},
    {id:"isotype", term:"Isotype", def:"A picture language for numbers made by Otto Neurath, Marie Neurath and Gerd Arntz from 1925: rows of same-size symbols, each standing for a fixed amount.", codex:"isotype-picture-statistics"},
    {id:"isotype-transformer", term:"Transformer (Isotype)", def:"The Isotype role, led by Marie Neurath, of turning data and a message into a plan for a chart before it is drawn.", codex:"isotype-picture-statistics"},
    {id:"icon-array", term:"Icon array", def:"A grid of 100 or 1,000 small figures with some colored, to show a chance as a count, such as 13 in 100.", codex:"isotype-picture-statistics"},

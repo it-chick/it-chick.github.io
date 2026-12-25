@@ -225,7 +225,7 @@ ICA.addUnit({
         {
           h:"Practice little and often",
           body:[
-            "The て-form is the first big challenge in Japanese grammar, and almost everyone mixes up the rows at first. That is normal. Forgetting and relearning is how memory works; short, spaced review fixes it far better than one long session."
+            "The て-form is the first big challenge in Japanese grammar, and almost everyone mixes up the rows at first. Forgetting and relearning is how memory works; short, spaced review fixes it far better than one long session."
           ]
         },
         {
@@ -804,12 +804,12 @@ ICA.addUnit({
                 ["Answer", "Meaning, and when"],
                 ["はい、どうぞ。", "Yes, go ahead. Very common and friendly."],
                 ["はい、いいですよ。", "Yes, that’s fine. Common and friendly."],
-                ["すみません、ちょっと…。", "Sorry, that’s a bit… (no) The usual polite way to refuse. The sentence is left unfinished on purpose."],
+                ["すみません、ちょっと…。", "Sorry, that’s a bit… (no) The usual polite way to refuse. People leave the sentence unfinished to be polite."],
                 ["いいえ、～てはいけません。", "No, you must not. Strong. It sounds like a rule or a scolding."]
               ]
             },
             {
-              tip:"Japanese speakers often refuse indirectly. An unfinished ちょっと… with an apologetic tone is a clear “no”, and it is kinder than saying いいえ outright. When you hear it, don’t ask again."
+              tip:"Japanese speakers often refuse indirectly. An unfinished ちょっと… with an apologetic tone is a clear “no”, and it is more polite than saying いいえ outright. When you hear it, don’t ask again."
             }
           ]
         },
@@ -3402,7 +3402,7 @@ ICA.addUnit({
           body:[
             "**Answers to Your turn 3.** 1 Until 11:30 a.m.: [午前]{ごぜん}[十一時半]{じゅういちじはん}まで. 2 No: it is closed on Sundays, and on Saturday afternoons. 3 Four days: from August 13 to 16 (13, 14, 15 and 16).",
             "You have now met most of the N5 grammar. That is Unit 2’s sentence basics, particles and ます verbs, and this unit’s て-form, plain forms, counters and time. {{n5-grammar-patterns}} puts all the patterns on one page. {{time-and-dates}} collects this lesson’s words.",
-            "Counters and dates have many irregular readings, and everyone forgets some. That is normal. A short spaced review every day, where you see an item again just as you are about to forget it, works much better than cramming. The Kanji Lab does this for you.",
+            "Counters and dates have many irregular readings, and everyone forgets some. A short spaced review every day, where you see an item again just as you are about to forget it, works much better than cramming. The Kanji Lab does this for you.",
             {lab:"kl-n5", t:"Practice: the N5 kanji, including numbers, days and time words"},
             {lab:"kl-n5-vocab", t:"Practice: N5 vocabulary, including counters and time words"},
             "Unit 4 teaches the N5 kanji themselves, including the kanji for numbers, days of the week and time, so the words in this lesson will soon become easier to read.",
@@ -4818,7 +4818,7 @@ ICA.addUnit({
       id:"e3u3-q55",
       lesson:"e3u3-l8",
       level:3,
-      q:"Your friend messages that she will be a few minutes late, and she is worried about it. You want to be kind. What do you say?",
+      q:"Your friend messages that she will be a few minutes late, and she is worried about it. You want to be polite. What do you say?",
       options:[
         {t:"[心配]{しんぱい}しないでください。", ok:true, why:"～ないでください is a soft way to ask, so this means “Please don’t worry.”"},
         {t:"[心配]{しんぱい}してはいけません。", why:"The grammar is right, but ～てはいけません sounds like a rule or an order. It isn’t kind here."},

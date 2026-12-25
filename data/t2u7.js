@@ -1,11 +1,11 @@
 /* Track 2 · Unit 7 · Git and GitHub */
 ICA.addUnit({
   id:"t2u7", track:"t2", n:7, title:"Git and GitHub", icon:"🌿",
-  blurb:"Git keeps the whole history of a project, so you can save meaningful versions, try ideas on branches and undo mistakes calmly. GitHub is one place to share that history with others. Every lesson has tasks you do on GitHub’s website, on a phone or a computer, and Git commands to type on a computer. You go from your first commit to your first pull request without losing work.",
+  blurb:"Git keeps the whole history of a project, so you can save meaningful versions, try ideas on branches and undo mistakes. GitHub is one place to share that history with others. Every lesson has tasks you do on GitHub’s website, on a phone or a computer, and Git commands to type on a computer. You go from your first commit to your first pull request without losing work.",
   goals:[
     "Explain what version control is, and how Git (a program) differs from GitHub (a website). Set Git up with a private commit email",
     "Make commits with `git add` and `git commit`, read history with `git log` and `git diff`, and undo mistakes with the safe tool for each situation",
-    "Create branches, merge them, and resolve a merge conflict calmly, on a computer and on GitHub’s website",
+    "Create branches, merge them, and resolve a merge conflict, on a computer and on GitHub’s website",
     "Connect a repository to GitHub and sign in safely. Push, clone and pull, and update a GitHub Pages site",
     "Work with others through pull requests, reviews and issues, and keep secrets and clutter out with `.gitignore`"
   ],
@@ -55,7 +55,7 @@ ICA.addUnit({
         ["Bitbucket","Atlassian","Common in companies that use Atlassian’s other tools"]
       ]},
       "All of them store ordinary Git projects, so the Git commands in this unit work with any of them. This unit uses GitHub because you already have an account from Unit 5, where you published a site with [[github-pages|GitHub Pages]].",
-      {tip:"GitHub’s website runs Git for you behind the scenes. In Unit 5, each time you uploaded files and pressed the commit button, GitHub saved a version with Git. In this lesson you do that on purpose, and then you read the history it builds."}
+      {tip:"GitHub’s website runs Git for you behind the scenes. In Unit 5, each time you uploaded files and pressed the commit button, GitHub saved a version with Git. In this lesson you do that yourself, and then you read the history it builds."}
     ]},
     {h:"Repositories and commits", body:[
       "A **[[repository|repository]]** (or **repo**) is a project folder that Git looks after. On your computer it looks like any other folder, with one addition: a hidden folder called `.git` inside it. That is where Git stores the history. If you delete `.git`, the folder becomes an ordinary folder again, with only the current files and no history.",
@@ -220,7 +220,7 @@ ICA.addUnit({
       "Each line prints nothing when it works. Silence is success here. What each part means:",
       {list:[
         "`git config` changes a Git setting. The setting’s name comes next, then its value.",
-        "`--global` means “for every repository on this computer”, not just one.",
+        "`--global` means “for every repository on this computer”.",
         "`user.name` is the name shown on your commits. It doesn’t have to match your GitHub username; most people use the name they’re known by. The quotes keep a name with a space together.",
         "`user.email` is the email shown on your commits. Use your noreply address.",
         "`init.defaultBranch main` gives new repositories a first **branch** called `main`, the same name GitHub uses. A branch is one line of commits; Lesson 5 explains branches. Without this setting, many versions of Git use the name `master` and print a long hint about it."
@@ -327,7 +327,7 @@ ICA.addUnit({
     {h:"Start a repository", body:[
       "Picture Amara starting a repository for her garden club’s website. In her terminal, she makes a folder with [[mkdir|`mkdir`]], moves into it with [[cd|`cd`]] (both from Unit 6), then runs [[git-init|`git init`]]:",
       {code:"mkdir garden-club\ncd garden-club\ngit init", lang:"sh", label:"Three commands, one per line"},
-      {code:"$ git init\nInitialized empty Git repository in /home/amara/garden-club/.git/", lang:"txt", label:"Output", cap:"Your folder’s path will be different. `mkdir` and `cd` print nothing when they work. (In PowerShell, `mkdir` prints a short table about the new folder. That’s fine too.)"},
+      {code:"$ git init\nInitialized empty Git repository in /home/amara/garden-club/.git/", lang:"txt", label:"Output", cap:"Your folder’s path will be different. `mkdir` and `cd` print nothing when they work. (In PowerShell, `mkdir` prints a short table about the new folder.)"},
       "`git init` creates the hidden `.git` folder. That’s all: no files are touched, and nothing is saved yet. Next, ask Git what it sees. **[[git-status|`git status`]] is the command you’ll run most.** It is always safe, it changes nothing, and it usually tells you what to do next.",
       {code:"$ git status\nOn branch main\n\nNo commits yet\n\nnothing to commit (create/copy files and use \"git add\" to track)", lang:"txt", label:"Output"},
       {h:"Where am I?"},
@@ -573,7 +573,7 @@ ICA.addUnit({
     {h:"The dangerous one: git reset --hard", body:[
       "You will see `git reset --hard` in answers online. It makes your folder and your staging area match a commit, and **throws away every uncommitted change** to the files Git tracks. Here Amara had one unstaged and one staged change:",
       {code:"$ git status --short\n M index.html\nM  style.css\n$ git reset --hard HEAD\nHEAD is now at fb3c956 Add a note about footer styles\n$ git status --short", lang:"txt", label:"Output", cap:"The last command printed nothing: both changes are gone. No warning, no question, no undo."},
-      {key:"Prefer the gentle tools: `git restore` for files, `git revert` for commits. Treat `git reset --hard` as “delete my uncommitted work”."}
+      {key:"Prefer the safer tools: `git restore` for files, `git revert` for commits. Treat `git reset --hard` as “delete my uncommitted work”."}
     ]},
     {h:"Undoing on GitHub’s website", body:[
       "GitHub’s website has no `restore` or `revert` button for a single commit. You can still undo things there, by hand, in three similar ways.",
@@ -584,7 +584,7 @@ ICA.addUnit({
       ]},
       "**Expected result:** the README is unchanged, and the commit list has no new commit. Like `git restore`, this threw away edits that were never committed.",
       {h:"Your turn 5"},
-      "Make a mistake on purpose, then undo it with a new commit, as `git revert` does.",
+      "Make a mistake, then undo it with a new commit, as `git revert` does.",
       {ol:[
         "Open `index.html`, tap the **pencil**, and change the heading to `Riverside Garden Clubb`. Commit with the message `Change heading`.",
         "Open the clock icon with **Commits** and tap **Change heading**. Read its red line (the old heading) and its green line (the new one).",
@@ -648,7 +648,7 @@ ICA.addUnit({
       {t:"`git reset --hard`", why:"`git reset --hard` throws away uncommitted work, which is far too strong for what Ana wants."}
     ]}
    ],
-   apply:{intro:"Practice each undo on purpose, so you know what it does before you need it.", tasks:[
+   apply:{intro:"Practice each undo, so you know what it does before you need it.", tasks:[
      {t:"Fix a commit message (needs a computer)", how:["In `garden-club`, change any line, save, and run `git commit -am \"Fix teh footer\"` (with the typo).","Run `git commit --amend -m \"Fix the footer\"`.","Run `git log --oneline`. Only the corrected message appears, with a new hash."], write:"Paste the two newest lines of your `git log --oneline`."},
      {t:"Choose the right tool", how:["Write the command you would use in each of these four situations.","Situation 1: you edited `style.css` and want the committed version back.","Situation 2: you staged `notes.txt` by mistake, after your first commit.","Situation 3: a commit you already shared added a wrong price.","Situation 4: your last commit has a typo in its message, and you haven’t shared it.","Check your answers with the table in **Where is the mistake?**"], write:"Your four commands."}
    ], proof:"A commit message fixed with `--amend`, a revert commit in your history, and the right undo tool for four situations."},
@@ -850,7 +850,7 @@ ICA.addUnit({
         "`>>>>>>> winter-hours` ends the conflict, with the incoming branch’s name."
       ]}
     ]},
-    {h:"Resolve it calmly", body:[
+    {h:"Resolve it", body:[
       {ol:[
         "Run `git status` to see which files have conflicts (**both modified**).",
         "Open each file and search for `<<<<<<<`.",
@@ -910,7 +910,7 @@ ICA.addUnit({
       {tip:"GitHub’s editor can resolve only simple conflicts, where both sides changed the same lines. For other kinds (for example, a file deleted on one side), its **Resolve conflicts** button is not available, and you resolve on a computer."}
     ]},
     {h:"Keeping conflicts small", body:[
-      "Conflicts are normal, not a sign of a mistake. You can make them rarer and smaller:",
+      "Conflicts are normal. You can make them rarer and smaller:",
       {list:[
         "**Keep branches short.** A branch that lasts a day conflicts far less than one that lasts a month.",
         "**Merge `main` into your branch now and then** (`git switch events-page`, then `git merge main`). You meet small conflicts early, on your own branch.",
@@ -988,8 +988,8 @@ ICA.addUnit({
     {h:"Remotes: the same repository, somewhere else", body:[
       {lead:"So far, your `garden-club` repository has been only on your computer. A remote is another copy of it, usually on GitHub, that you can send commits to and get commits from."},
       "Two of the tasks **need a computer**, and sign-in can take a while the first time.",
-      "A **[[remote|remote]]** is a named address of another copy of the repository. The usual name for the main one is **`origin`**. It isn’t a special word: it is just the name most guides use, and the name `git clone` gives automatically.",
-      {fig:'<svg viewBox="0 0 340 346"><defs><marker id="t2u7a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="30" y="10" width="280" height="72" rx="8" stroke-width="2"/><text x="170" y="38" text-anchor="middle">GitHub: garden-club</text><text class="s" x="170" y="58" text-anchor="middle">the remote, called origin</text><text class="s" x="170" y="74" text-anchor="middle">commits + history, online</text><path class="d-ink" d="M55,200 L55,90" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="62" y="140">push</text><path class="d-ink" d="M115,88 L115,198" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="122" y="160">pull</text><path class="d-ink" d="M225,200 L225,90" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="232" y="140">push</text><path class="d-ink" d="M285,88 L285,198" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="292" y="160">pull</text><rect class="d-lup" x="10" y="204" width="150" height="72" rx="8" stroke-width="2"/><text x="85" y="232" text-anchor="middle">Amara’s laptop</text><text class="s" x="85" y="252" text-anchor="middle">full copy</text><text class="s" x="85" y="268" text-anchor="middle">+ all history</text><rect class="d-lup" x="180" y="204" width="150" height="72" rx="8" stroke-width="2"/><text x="255" y="232" text-anchor="middle">Kenji’s laptop</text><text class="s" x="255" y="252" text-anchor="middle">full copy</text><text class="s" x="255" y="268" text-anchor="middle">+ all history</text><text class="s" x="10" y="306">push sends commits the remote doesn’t have;</text><text class="s" x="10" y="322">pull gets commits you don’t have and merges them.</text><text class="s" x="10" y="338">git clone makes the first copy, with origin set.</text></svg>', alt:"A GitHub repository called garden-club, the remote named origin, at the top. Below it, Amara’s laptop and Kenji’s laptop, each with a full copy and all history. From each laptop, an arrow labeled push goes up to GitHub and an arrow labeled pull comes down. Notes: push sends commits the remote doesn’t have; pull gets commits you don’t have and merges them; git clone makes the first copy, with origin set.", cap:"Everyone has a complete repository. GitHub is the shared meeting point, not the only copy."},
+      "A **[[remote|remote]]** is a named address of another copy of the repository. The usual name for the main one is **`origin`**. It is just the name most guides use, and the name `git clone` gives automatically.",
+      {fig:'<svg viewBox="0 0 340 346"><defs><marker id="t2u7a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="30" y="10" width="280" height="72" rx="8" stroke-width="2"/><text x="170" y="38" text-anchor="middle">GitHub: garden-club</text><text class="s" x="170" y="58" text-anchor="middle">the remote, called origin</text><text class="s" x="170" y="74" text-anchor="middle">commits + history, online</text><path class="d-ink" d="M55,200 L55,90" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="62" y="140">push</text><path class="d-ink" d="M115,88 L115,198" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="122" y="160">pull</text><path class="d-ink" d="M225,200 L225,90" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="232" y="140">push</text><path class="d-ink" d="M285,88 L285,198" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="292" y="160">pull</text><rect class="d-lup" x="10" y="204" width="150" height="72" rx="8" stroke-width="2"/><text x="85" y="232" text-anchor="middle">Amara’s laptop</text><text class="s" x="85" y="252" text-anchor="middle">full copy</text><text class="s" x="85" y="268" text-anchor="middle">+ all history</text><rect class="d-lup" x="180" y="204" width="150" height="72" rx="8" stroke-width="2"/><text x="255" y="232" text-anchor="middle">Kenji’s laptop</text><text class="s" x="255" y="252" text-anchor="middle">full copy</text><text class="s" x="255" y="268" text-anchor="middle">+ all history</text><text class="s" x="10" y="306">push sends commits the remote doesn’t have;</text><text class="s" x="10" y="322">pull gets commits you don’t have and merges them.</text><text class="s" x="10" y="338">git clone makes the first copy, with origin set.</text></svg>', alt:"A GitHub repository called garden-club, the remote named origin, at the top. Below it, Amara’s laptop and Kenji’s laptop, each with a full copy and all history. From each laptop, an arrow labeled push goes up to GitHub and an arrow labeled pull comes down. Notes: push sends commits the remote doesn’t have; pull gets commits you don’t have and merges them; git clone makes the first copy, with origin set.", cap:"Everyone has a complete repository. GitHub is the shared meeting point."},
       {table:[
         ["Command","What it copies","Lesson"],
         ["`git push`","Sends your new commits on the current branch to the remote","This one"],
@@ -1126,7 +1126,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 8 · Pull, push and working together (id l9) ===================== */
   {id:"t2u7-l9", title:"Pull, push and working together", minutes:80,
-   hook:{q:"Suppose Amara runs `git fetch`. It downloads two new commits that Kenji pushed. Do the files in her folder change?", options:["Yes: fetch copies Kenji’s changes into her files","No: fetch only downloads the commits; her files change when she merges them","Yes, but only the files Kenji changed","No: fetch only checks whether there are new commits, and downloads nothing"], answer:1, reveal:"No. `git fetch` downloads the new commits into her repository, but leaves her branch and her files alone. `git pull` does a fetch and then a merge, and the merge is what changes her files. This lesson is about the everyday rhythm of working with others: pull first, work, then push. You’ll also meet a rejected push on purpose, so the first real one doesn’t worry you."},
+   hook:{q:"Suppose Amara runs `git fetch`. It downloads two new commits that Kenji pushed. Do the files in her folder change?", options:["Yes: fetch copies Kenji’s changes into her files","No: fetch only downloads the commits; her files change when she merges them","Yes, but only the files Kenji changed","No: fetch only checks whether there are new commits, and downloads nothing"], answer:1, reveal:"No. `git fetch` downloads the new commits into her repository, but leaves her branch and her files alone. `git pull` does a fetch and then a merge, and the merge is what changes her files. This lesson is about the everyday rhythm of working with others: pull first, work, then push. You’ll also cause a rejected push, so that you know what to do with the first real one."},
    goals:[
      "Follow the daily loop: pull, commit, push",
      "Tell `git fetch` from `git pull`, and read “ahead” and “behind” in `git status`",
@@ -1194,7 +1194,7 @@ ICA.addUnit({
       {h:"Your turn 4"},
       {ol:[
         "Open your Unit 5 site’s repository and open `index.html`.",
-        "Tap the **pencil**, make one small change, such as a sentence in a paragraph.",
+        "Tap the **pencil**, make one change, such as a sentence in a paragraph.",
         "Commit directly to `main`, with a clear message.",
         "Tap the **Actions** tab. Wait until the newest run shows a green check mark.",
         "Open your live site and reload it. Your change is there."
@@ -1308,7 +1308,7 @@ ICA.addUnit({
         "**Approve**: “this is ready to merge”.",
         "**Request changes**: “please fix something first”."
       ]},
-      "You can’t approve your own pull request; someone else must. Good reviews are specific and kind. Compare:",
+      "You can’t approve your own pull request; someone else must. Good reviews are specific and polite. Compare:",
       {table:[
         ["Unhelpful","Helpful"],
         ["“This is wrong.”","“This link goes to `About.html`, but the file is `about.html`, so it will give a 404 on Pages.”"],
@@ -1476,12 +1476,12 @@ ICA.addUnit({
       {h:"Your turn 2 · needs a computer"},
       {ol:[
         "In `garden-club`, run `git pull` to get the `.gitignore` from Your turn 1. (If you skipped Your turn 1, create `.gitignore` in your editor with the same lines, and commit it.)",
-        "Create an empty `.env` file. In PowerShell: `New-Item .env -ItemType File` (it prints a short table about the file; that’s fine). In bash or zsh (Mac, Chromebook, Git Bash): `touch .env`.",
+        "Create an empty `.env` file. In PowerShell: `New-Item .env -ItemType File` (it prints a short table about the file). In bash or zsh (Mac, Chromebook, Git Bash): `touch .env`.",
         "Make a folder `drafts` with `mkdir drafts`, and create a file inside it the same way (for example `touch drafts/plan.txt`).",
         "Run `git status --short`. Neither `.env` nor `drafts/` should appear.",
         "Run `git check-ignore -v .env`. You should see `.gitignore`, a line number and `.env`."
       ]},
-      {tip:"**Windows:** create `.env` and `.gitignore` with a command or in VS Code, not in Notepad. Notepad often saves them as `.env.txt`, which Git doesn’t ignore."}
+      {tip:"**Windows:** create `.env` and `.gitignore` with a command or in VS Code. Don’t use Notepad. Notepad often saves them as `.env.txt`, which Git doesn’t ignore."}
     ]},
     {h:"Secrets: never commit them", body:[
       "A **[[secret-key|secret]]** is anything that works like a password: passwords, keys and tokens for online services, and private SSH keys. In a public repository, **anyone** can read it, including programs that scan new commits for exactly this. Even in a private repository, everyone with access, and every clone, has a copy.",
@@ -1490,7 +1490,7 @@ ICA.addUnit({
         "Run `git status` and `git diff --staged` before every commit, and read what you are about to commit.",
         "A static site, such as a GitHub Pages site, can’t keep any secret: everything it sends to the browser is public. If a service gives you a secret key, it doesn’t belong in a Pages site at all."
       ]},
-      "GitHub may block a push that contains a known kind of secret. This is called **push protection**. It is a helpful safety net, not a guarantee: it recognizes only certain formats.",
+      "GitHub may block a push that contains a known kind of secret. This is called **push protection**. It is a helpful safety net, but it recognizes only certain formats.",
       {h:"If a secret was committed"},
       {ol:[
         "**First, at once: cancel or change the secret at the service.** Change the password, or delete the key or token and make a new one. GitHub’s guidance is clear that this comes first, and that it may be all you need to do.",
@@ -1605,7 +1605,7 @@ ICA.addUnit({
     {id:"t2u7-cp01", lesson:"t2u7-l6", level:1, q:"Kofi has just installed Git on a new laptop. Which command sets the name shown on every commit he makes on it?", options:[{t:"None: Git uses his GitHub username automatically", why:"Git runs on Kofi’s computer and knows nothing about his GitHub account. He sets the name himself, and it doesn’t have to match his username."}, {t:"`git config --global user.email \"Kofi Boateng\"`", why:"`user.email` is for an email address, and Kofi wants to set his name."}, {t:"`git config --global user.name \"Kofi Boateng\"`", ok:true, why:"Git records `user.name` as the name on your commits. With `--global`, the setting applies to every repository on this computer."}, {t:"`git commit -m \"Kofi Boateng\"`", why:"With `-m`, you write the commit’s message, which describes the change. It doesn’t set the author."}]},
     {id:"t2u7-cp02", lesson:"t2u7-l1", level:2, q:"Lucía wants version history for her research notes, which are plain text files. She doesn’t want them online anywhere. What does she need?", options:[{t:"Only Git on her computer; GitHub is optional", ok:true, why:"Git keeps the whole history inside Lucía’s project folder, on her own computer. GitHub is only one place where she could share a copy."}, {t:"A GitHub account, because Git stores the history on GitHub", why:"Git stores the history in her project, on her own computer. GitHub is a separate website for sharing."}, {t:"A private GitHub repository, because Git can’t work without one", why:"Git works completely offline. Lucía can commit and use `git log` and `git diff` on her own computer."}, {t:"Nothing: version control only works for program code", why:"Git works well with any plain-text files, such as notes, web pages or data in CSV."}]},
     {id:"t2u7-cp03", lesson:"t2u7-l2", level:1, q:"Which command lists, one line each, only the commits that changed `menu.html`?", options:[{t:"`git diff menu.html`", why:"`git diff` shows the unstaged changes in the file now. It doesn’t list past commits."}, {t:"`git status menu.html`", why:"`git status` shows how your files are right now, but not their history."}, {t:"`git show menu.html`", why:"`git show` needs a commit, such as a hash, and it shows you that one commit in full."}, {t:"`git log --oneline -- menu.html`", ok:true, why:"With `--oneline`, each commit gets one short line. With `-- menu.html`, you see only the commits that changed that file."}]},
-    {id:"t2u7-cp04", lesson:"t2u7-l7", level:2, q:"Mia’s last commit has a typo in its message. She hasn’t pushed it, and she wants to redo the commit while keeping her changes. What fits best?", options:[{t:"`git reset --hard HEAD~1`", why:"With `--hard`, Mia also loses the changes in her files, and she wants to keep them."}, {t:"`git reset --soft HEAD~1`, then commit again", ok:true, why:"Mia hasn’t shared this commit, so she can safely undo it. The command moves back to the commit before (`HEAD~1`) and leaves her changes staged, ready for a better message. (`git commit --amend` would also work.)"}, {t:"`git revert HEAD`", why:"Revert adds a new commit that undoes her changes, which is a good choice for shared commits. Mia hasn’t shared hers, and she wants to keep the changes."}, {t:"Delete the project’s hidden `.git` folder and start again", why:"Without `.git`, Mia loses the whole history. She can redo one unshared commit in a much gentler way."}]},
+    {id:"t2u7-cp04", lesson:"t2u7-l7", level:2, q:"Mia’s last commit has a typo in its message. She hasn’t pushed it, and she wants to redo the commit while keeping her changes. What fits best?", options:[{t:"`git reset --hard HEAD~1`", why:"With `--hard`, Mia also loses the changes in her files, and she wants to keep them."}, {t:"`git reset --soft HEAD~1`, then commit again", ok:true, why:"Mia hasn’t shared this commit, so she can safely undo it. The command moves back to the commit before (`HEAD~1`) and leaves her changes staged, ready for a better message. (`git commit --amend` would also work.)"}, {t:"`git revert HEAD`", why:"Revert adds a new commit that undoes her changes, which is a good choice for shared commits. Mia hasn’t shared hers, and she wants to keep the changes."}, {t:"Delete the project’s hidden `.git` folder and start again", why:"Without `.git`, Mia loses the whole history. She can redo one unshared commit in a much safer way."}]},
     {id:"t2u7-cp05", lesson:"t2u7-l7", level:3, q:"Omar wants `style.css` exactly as it was in commit `a1b2c3d`, without changing any other file. Which command does that?", options:[{t:"`git reset --hard a1b2c3d`", why:"This moves the whole branch back. It also throws away uncommitted work in every tracked file, and Omar only wants to change one."}, {t:"`git revert a1b2c3d`", why:"Revert undoes the changes that this commit made. It doesn’t bring back the file as it was then."}, {t:"`git restore --source a1b2c3d style.css`", ok:true, why:"This command puts the old version of that one file into the working tree. If Omar wants to keep it, he then commits it."}, {t:"`git show a1b2c3d`", why:"`git show` only displays the commit. It doesn’t change any files."}]},
     {id:"t2u7-cp06", lesson:"t2u7-l2", level:2, q:"Nadia created a new file, `contact.html`, and edited `index.html`, which Git already tracks. She runs `git commit -am \"Add contact page\"`. What goes into the commit?", options:[{t:"Both files", why:"The `-a` option skips new, untracked files, so `contact.html` isn’t in the commit."}, {t:"Only `contact.html`", why:"It’s the other way around. Git includes the tracked files and skips the new ones."}, {t:"Nothing, because `-a` needs a `git add` first", why:"With `-a`, Git stages the changes in tracked files by itself. It only skips new files."}, {t:"Only the change to `index.html`", ok:true, why:"With `-a`, Git stages the changes in files it already tracks. It skips new files, so Nadia still needs `git add` for `contact.html`."}]},
     {id:"t2u7-cp07", lesson:"t2u7-l3", level:2, q:"Ivo is on `main` and runs `git branch -d draft-menu`, but that branch has commits that aren’t merged into `main`. What happens?", options:[{t:"The branch and all its commits are deleted", why:"In this case, `-d` doesn’t delete the branch. When it does delete a merged one, only the label goes and the commits stay."}, {t:"Git refuses, to protect the unmerged work", ok:true, why:"With `-d`, Git deletes a branch only if its commits are merged into the branch you’re on. That way, you can’t lose unfinished work by mistake."}, {t:"Git merges it into `main` first, then deletes it", why:"Git never merges on its own. If Ivo wants to merge, he has to run a separate command."}, {t:"Git deletes the branch’s files from his folder but keeps the label", why:"Nothing changes at all, so Ivo still has the label and his files."}]},
@@ -2125,7 +2125,7 @@ ICA.addUnit({
      {t:"Revert deletes the commit completely so nobody can see it", why:"It’s the opposite. The original commit stays in the history, and the revert comes after it."}
    ]},
    {id:"t2u7-q18", lesson:"t2u7-l7", level:3, q:"Amara has an hour of unstaged, uncommitted edits across five files. A forum answer tells her to run `git reset --hard` to fix an unrelated problem. What will happen to her edits?", options:[
-     {t:"They will be thrown away, with no undo", ok:true, why:"With `--hard`, Git makes the working tree and the staging area match a commit, so uncommitted work is lost. Amara should commit or copy her work first, or use a gentler command."},
+     {t:"They will be thrown away, with no undo", ok:true, why:"With `--hard`, Git makes the working tree and the staging area match a commit, so uncommitted work is lost. Amara should commit or copy her work first, or use a safer command."},
      {t:"They’ll be kept, because reset only affects commits", why:"With `--hard`, reset changes the working tree and the staging area too."},
      {t:"Git will ask before deleting anything", why:"Git doesn’t ask first, so this command is dangerous."},
      {t:"They’ll be moved into a new branch", why:"Git doesn’t move the uncommitted changes anywhere. It discards them."}

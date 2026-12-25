@@ -144,7 +144,7 @@ ICA.addUnit({
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Everyone has an accent. That’s normal. An accent is just how your speech sounds. Being hard to understand is different: it means the listener loses words or meaning. For example, if I say “think” a bit like “sink”, people still understand me. But if I say “fifteen” and “fifty” the same way, someone might write down the wrong price. So the test is simple: does the listener lose words or meaning? If not, it’s accent, and I can keep it. If yes, it’s a clarity problem, and I can practice it.", label:"Model answer (about 45 seconds)"},
+      {ex:"Everyone has an accent. An accent is just how your speech sounds. Being hard to understand is different: it means the listener loses words or meaning. For example, if I say “think” a bit like “sink”, people still understand me. But if I say “fifteen” and “fifty” the same way, someone might write down the wrong price. So the test is simple: does the listener lose words or meaning? If not, it’s accent, and I can keep it. If yes, it’s a clarity problem, and I can practice it.", label:"Model answer (about 45 seconds)"},
       "Your answer will use different words and examples. Check it against the five rubric points, not against this model."
     ]},
     {h:"Your turn 3: listen like a listener", body:[
@@ -834,7 +834,7 @@ ICA.addUnit({
     {h:"Marking a script", body:[
       "Before you read something aloud, [[script-marking|mark the script]] with the marks from lesson 1. Put a slash / at each break. Write the stressed syllable of each focus word in capitals, one per group. It is quick to do, and it changes how the reading sounds. (Lesson 8 adds the arrows, and lesson 11 adds bold.)",
       {ex:"Good MORN-ing, everyone. / The fire DRILL / is at eleven THIR-ty today. / When the alarm SOUNDS, / leave by the nearest EX-it / and meet in the PARK-ing lot. / Please don’t use the EL-e-va-tors.", label:"Example: a marked announcement"},
-      "Notice that “eleven THIR-ty” keeps the number together, and every group has exactly one syllable in capitals. Some groups are short. That is fine: short groups are easy to follow."
+      "Notice that “eleven THIR-ty” keeps the number together, and every group has exactly one syllable in capitals. Some groups are short, and short groups are easy to follow."
     ]},
     {h:"Your turn 1: mark a script", body:[
       {h:"Your turn 1"},
@@ -928,7 +928,7 @@ ICA.addUnit({
   /* ===================== LESSON 7 · Connected speech: keep or relax ===================== */
   {id:"a1u4-l7", title:"Connected speech: when to keep, when to relax", minutes:55,
    hook:{q:"In relaxed American English, how might a friend say “What do you want to do tonight?”", options:["What. Do. You. Want. To. Do. Tonight?","Whaddaya wanna do tonight?","What you do want tonight?","Want do tonight?"], answer:1,
-     reveal:"**“Whaddaya wanna do tonight?”** Words join, small words shrink and some sounds disappear. This is normal, and it is not lazy or unclear: it is how fluent speakers of many accents talk. But some moments need every word kept separate. This lesson is about knowing which is which."},
+     reveal:"**“Whaddaya wanna do tonight?”** Words join, small words shrink and some sounds disappear. This is not lazy or unclear: it is how fluent speakers of many accents talk. But some moments need every word kept separate. This lesson is about knowing which is which."},
    goals:[
      "Explain why relaxed connected speech is normal and often fine",
      "Decide which words to keep full and separate: key information, negatives and new terms",
@@ -1103,7 +1103,7 @@ ICA.addUnit({
         "a statement used as a question, to check: “You’re coming ↗?”",
         "a pause in the middle of a sentence, when more is coming: “When you get to the station ↗, call me ↘.”"
       ]},
-      "Yes/no questions can also fall, for example when the speaker expects an answer or sounds businesslike. Wh-questions can rise when the speaker is friendly or checking. The pattern is a tendency, so don’t worry about getting it “wrong” every time. Focus on the cases below, where intonation really changes the meaning."
+      "Yes/no questions can also fall, for example when the speaker expects an answer or sounds businesslike. Wh-questions can rise when the speaker is friendly or checking. The pattern is only a tendency. Focus on the cases below, where intonation really changes the meaning."
     ]},
     {h:"Lists: up, up, down", body:[
       "In a closed list, each item usually **rises** and the last one **falls**. This is [[list-intonation|list intonation]]. The fall tells the listener: that was the last item.",
@@ -1314,7 +1314,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"At slow speed, everything was clean. At normal speed, “texts” became “tex” on the third try, so I stepped down, said it slowly twice, and then it was clean at normal speed again. At quick speed, “helped the” became “help the”. That’s my weak spot: the -ed before “the”.", label:"Model notes on Your turn 2"},
-      "Finding one specific weak spot is the goal. Don’t worry about the quick level. If you could keep the target sound at normal speed, the drill worked."
+      "Finding one specific weak spot is the goal. If you could keep the target sound at normal speed, the drill worked, even if the quick level was too hard."
     ]},
     {h:"Your turn 3: an error log", body:[
       {h:"Your turn 3"},
@@ -1586,7 +1586,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"My hard lines were “thanked the volunteers who moved more than fifteen thousand books” and the phone number. At slow speed, they were clean. At normal speed, “thanked the” lost its t once, so I stepped down. In the full read, the name was slow enough this time, and the phone number had two clear groups. I rushed “three goals to two”, so I’ll slow it down in the final take.", label:"Model notes on Your turn 2"},
-      "One more rehearsal is fine if you want it. Don’t do more than two or three. The final take should sound fresh, not tired."
+      "One more rehearsal is fine if you want it. Don’t do more than two or three. The final take should sound fresh."
     ]},
     {h:"The same task, again", body:[
       {lead:"Now repeat the task from the start of the unit."},

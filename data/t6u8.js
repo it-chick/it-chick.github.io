@@ -7,7 +7,7 @@ ICA.addUnit({
     "Plan systems, accounts and networks that fit a budget",
     "Plan protection, backups and one page for a bad morning",
     "Explain a technical plan to someone who decides about money",
-    "Change a plan when the budget changes, and say honestly what is lost"
+    "Change a plan when the budget changes, and say what is lost"
   ],
   read:[
     {book:"ofis", where:"Section 5.3 “Information Security and Risk Management Strategies”", note:"How larger organizations find, rank and reduce their risks."},
@@ -125,7 +125,7 @@ ICA.addUnit({
       "The line “Looked after by” is the one that people leave empty. Every system needs a **[[it-system-owner|system owner]]**: one role at the co-op that answers for it. The owner doesn’t have to repair anything. The owner knows whom to call, who has access, and when the bill comes."
     ]},
     {h:"What must come back first?", body:[
-      "You can’t repair everything at the same moment. So decide the order on a calm day (see also {{it-when-a-system-stops}}). Ask two questions about each system.",
+      "You can’t repair everything at the same moment. So decide the order before anything stops (see also {{it-when-a-system-stops}}). Ask two questions about each system.",
       {ol:["**How long can we manage without it?** Think of food, wages and safety, not of how modern the system is.","**How much work can we afford to do again?** If the accounts go back to last Friday, can the treasurer type in the missing days?"]},
       "The first answer gives you a **[[it-recovery-order|recovery order]]**. The second tells you how often to make a backup. You will use it in Lesson 3.",
       "The answer can depend on the date. Accounts can wait for two days in the middle of the month. On the 27th, they can’t."
@@ -259,7 +259,7 @@ ICA.addUnit({
       {table:[["Role","Needs","Doesn’t need"],["Shop assistant","Schedule, own email, selling at the cash register","Members’ phone numbers; changing prices"],["Shop manager","Prices, refunds, orders, member list","The wages folder"],["Treasurer","Accounts, wages, who has paid a share","Changing prices"],["General manager","All shared folders, reports","An admin account for daily work"],["Shift leader","A normal account, plus a separate admin account","Opening the wages folder “to check”"]]},
       {ex:"**Part 3: Systems and accounts**\n**Keep** the cash registers and card readers. **Subscribe** to one online office service for email, files, the accounts and the member list. **Stop** using the nine-year-old computer and the treasurer’s own laptop for co-op work: both get new co-op computers. **Set up better** the cold-room messages: they go to two people, and we send a test message on the first Tuesday of each month.\n**Accounts:** 5 full (three managers, the treasurer, the shift leader) and 9 light (the other assistants). A second sign-in step for everyone.\n**Starting:** the shop manager writes to the shift leader three days before.\n**Leaving:** the account is closed at the end of the last working day. The shift leader writes the date in the staff list.\n**Twice a year:** the shift leader and the general manager read the list of accounts together, and close what nobody needs.\n**The former volunteer:** we say thank you, move the website’s name to the co-op, and change every old password.", label:"Model plan, Part 3"},
       "The last line is good for the volunteer as well. If something goes wrong next year, nobody will need to ask whether an old password was the cause.",
-      "An admin could open almost anything. So the shift leader opens other people’s files only when they ask, and writes it down. Unit 7 explains why honest people want that rule too ({{it-support-privacy}})."
+      "An admin could open almost anything. So the shift leader opens other people’s files only when they ask, and writes it down. Unit 7 explains why it also protects people who do nothing wrong ({{it-support-privacy}})."
     ]},
     {h:"Two networks in each shop", body:[
       "Customers, cash registers, tablets and cold-room sensors all use the same Wi-Fi now, with a password on the wall. Unit 2 showed the problem ({{it-subnets}}): on a [[it-flat-network|flat network]], one infected phone can try to reach everything else.",
@@ -345,7 +345,7 @@ ICA.addUnit({
       "The attackers had already copied the names and contact details of all 6.5 million members. The chief executive at the time, Shirine Khoury-Haq, apologized on television. She also said that the attackers were removed before they could use ransomware.",
       "Two lessons fit our small practice co-op. First, **stopping early can limit the damage**, and someone must be allowed to do it. Second, **data that was copied can’t be brought back**. Backups repair lost files, not lost privacy. So the plan needs protection before, and recovery after."
     ]},
-    {h:"Six jobs, one small team", body:[
+    {h:"Six jobs, one team", body:[
       "Unit 5 described six jobs of security ({{it-six-security-jobs}}), from a framework by the US standards institute NIST. Use them as a checklist. An empty row shows you what is missing.",
       {table:[["Job","At the co-op today","In the plan"],["**Govern**: who decides?","Nobody has this job","The general manager decides, and gets a report from the shift leader each month"],["**Identify**: what do we have?","Your map from Lesson 1","Read the map again twice a year"],["**Protect**: make it harder","One shared password","Own accounts, a second sign-in step, updates, two networks"],["**Detect**: notice it","Luck","Alerts go to two people; staff report strange things"],["**Respond**: act","“Ask the old volunteer”","One emergency page at each cash register"],["**Recover**: come back","A USB stick in a bag","Backups, and a test every three months"]]},
       "Most of the right side costs no money. It costs a decision, and an hour of someone’s week."
@@ -389,7 +389,7 @@ ICA.addUnit({
       "In an emergency, people need the first five steps and the phone numbers. Print the page, because the computer may be the thing that is broken ({{it-incident-planning}}).",
       {ex:"**Part 6: If something goes wrong**\n**A screen shows a strange message, or files won’t open:**\n1. Disconnect that device from the network: pull out the cable or turn off its Wi-Fi. Leave it switched on. Delete nothing.\n2. Write down the time and what you see. Take a photo of the screen.\n3. Call the shift leader. No answer in 10 minutes? Call the IT company, and then the general manager.\n4. **Any shop manager may disconnect the whole shop from the internet.** You don’t have to ask first.\n5. Keep selling: open the blue box. It holds the price list, a receipt book, a sign that says “Cash only today”, and the thermometer sheet.\n\n**Money sent to the wrong account?** Call the bank first, in the same minute.\n**Someone may have seen members’ data?** The general manager calls the data protection office. The number and the time limit are written here: ______\n**Only the general manager** speaks to members and the press. We say what we know, what we don’t know, and when we will say more.\n**Never** answer the attackers or pay them on your own.", label:"Model plan, Part 6"},
       "The blue box is a **[[it-paper-day-kit|paper day kit]]**: what a shop needs to work for one day without computers. Step 4 is the small version of the decision on April 30. Without that sentence, a careful manager would lose half an hour looking for permission.",
-      "The rules about reporting stolen data differ between countries, and the time limits can be short. Look them up on a calm day, with the official office or a lawyer, and write the answer on the page."
+      "The rules about reporting stolen data differ between countries, and the time limits can be short. Look them up before you need them, with the official office or a lawyer, and write the answer on the page."
     ]},
     {h:"Practice it in twenty minutes", body:[
       "A plan that nobody has practiced is a guess. The co-op can do a small version of Unit 5’s practice emergency, with coffee, before the shop opens.",
@@ -479,7 +479,7 @@ ICA.addUnit({
     {h:"What a boss needs from you", body:[
       "In 2024, the UK’s National Cyber Security Centre published research with board members and security leaders in medium and large organizations. Board members said that technical language was a barrier. Four in five people weren’t sure who was responsible.",
       "The co-op’s general manager decides about your plan, and needs answers to five questions.",
-      {ol:["**What do you want from me?** Say it first: a sum, some time, a yes.","**Why now?** One real event is better than ten warnings.","**What will change** for customers, members and staff?","**What does it cost,** this year and each month?","**What can still go wrong?** An honest answer makes the other four easier to believe."]},
+      {ol:["**What do you want from me?** Say it first: a sum, some time, a yes.","**Why now?** One real event is better than ten warnings.","**What will change** for customers, members and staff?","**What does it cost,** this year and each month?","**What can still go wrong?** A true answer makes the other four easier to believe."]},
       "None of these is about technology. That is in the written plan, for the day when someone asks."
     ]},
     {h:"The last part: the order of work", body:[
@@ -512,17 +512,17 @@ ICA.addUnit({
     ]},
     {h:"The questions you will be asked", body:[
       "A good manager will find the weak place in a plan in a minute, so prepare.",
-      {table:[["The question","A good answer"],["“Will this stop us from being attacked?”","“No plan can. It makes an attack less likely, and it means that we lose one day of work, not a year.”"],["“What if I give you half?”","“Then we do the free things, the accounts and the backups. The nine-year-old computer would stay another year, and you should know that before you decide.”"],["“Is the cash register company safe?”","“I don’t know yet. I’ve asked them in writing about their backups, and I’ll tell you by Friday.”"]]},
+      {table:[["The question","A good answer"],["“Will this stop us from being attacked?”","“No plan can. It makes an attack less likely, and it means that we lose one day of work instead of a year.”"],["“What if I give you half?”","“Then we do the free things, the accounts and the backups. The nine-year-old computer would stay another year, and you should know that before you decide.”"],["“Is the cash register company safe?”","“I don’t know yet. I’ve asked them in writing about their backups, and I’ll tell you by Friday.”"]]},
       "“I don’t know yet”, with a date, is worth more than a guess ({{handling-questions}})."
     ]},
     {h:"Your turn 2: the budget changes", body:[
       {h:"Your turn 2"},
       "Imagine that the general manager calls two days later. “I like the plan. But the cold room at the small shop needs a repair, and it costs $1,000. So you have **$3,500** for the first year, and at most **$110 a month**. Please keep at least **$200** for surprises.”",
-      "The model plan doesn’t fit any more. Use the price list in Lesson 2. What do you cut or change? For each cut, write one honest sentence: “Without this, …”",
+      "The model plan doesn’t fit any more. Use the price list in Lesson 2. What do you cut or change? For each cut, write one sentence: “Without this, …”",
       "Two possible answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {table:[["","Answer A","Answer B"],["Cut","No mobile internet at the main shop; 6 hours of help, not 8","No password manager; 5 hours of help, not 8"],["Once","$1,960","$2,020"],["Each month","$107","$102"],["First year","$3,264","$3,264"],["Left over","$236","$236"],["The honest sentence","Without it, we take only cash when the line fails, as we do now","Without it, five people must use the free password manager in their browser, and the shift leader has more setup work"]]},
+      {table:[["","Answer A","Answer B"],["Cut","No mobile internet at the main shop; 6 hours of help, not 8","No password manager; 5 hours of help, not 8"],["Once","$1,960","$2,020"],["Each month","$107","$102"],["First year","$3,264","$3,264"],["Left over","$236","$236"],["The sentence about what the plan can’t do","Without it, we take only cash when the line fails, as we do now","Without it, five people must use the free password manager in their browser, and the shift leader has more setup work"]]},
       "Both meet the new limits. We prefer A, because the page and the blue box already help on such a day. If most customers at the main shop pay by card, B may be better: ask its manager. If you chose the member module in Lesson 2, it no longer fits. The accounts, the backup service and the module alone come to $117 a month.",
       "**What we wouldn’t cut** is the backup service. Nobody would miss it until the day they need it. And the plan would still cost $3,384 and leave only $116.",
       "When you present a cut, say what is lost, and let the person with the budget decide. Then the risk isn’t only a line on a list."
@@ -540,8 +540,8 @@ ICA.addUnit({
       "Write first, and then use the checklist in the lab. A different plan with good reasons is a good plan."
     ]},
     {h:"Give the talk", body:[
-      "Use the five steps from the diagram, and your own numbers. Speak from a few notes, not from a full text.",
-      {lab:"speak", task:"t6u8-l4-talk", t:"Final project: two minutes with the general manager", prompt:"In about two minutes, present your plan to the general manager of our practice case, the food co-op. This listener isn’t technical. Begin with your request, tell one story from the notes about the co-op, name three actions, say what the plan can’t do, and end with the first date and your request.", seconds:120, textLabel:"Your card", text:"**Practice case: a food co-op with two shops**\n\n**Your listener:** the general manager, who isn’t technical, and who decides.\n\n**Facts you can use**\n\n- Budget: $3,500 for the first year, $110 a month at most.\n\n- Last spring, the internet failed on a Saturday. The main shop closed, and took $2,400 instead of about $6,000. The cash registers would have worked.\n\n- 14 people share one mailbox password. A volunteer who moved away knows it.\n\n- The accounts are on one laptop. The copy is in the same bag.\n\n- Two member lists: 634 people in one, 612 in the other.\n\n- Work can start on February 1.\n\n**Five steps:** request · one story · three actions · what it can’t do · first date and request", rubric:["I said what I wanted in the first 20 seconds, with an exact sum","I told one story from the notes, with a number","I named three actions and what each one changes for people","I explained or avoided every technical word","I said honestly what the plan can’t do","I ended with a date and a clear request","It took about two minutes (100 to 140 seconds)"]},
+      "Use the five steps from the diagram, and your own numbers. Speak from a few notes.",
+      {lab:"speak", task:"t6u8-l4-talk", t:"Final project: two minutes with the general manager", prompt:"In about two minutes, present your plan to the general manager of our practice case, the food co-op. This listener isn’t technical. Begin with your request, tell one story from the notes about the co-op, name three actions, say what the plan can’t do, and end with the first date and your request.", seconds:120, textLabel:"Your card", text:"**Practice case: a food co-op with two shops**\n\n**Your listener:** the general manager, who isn’t technical, and who decides.\n\n**Facts you can use**\n\n- Budget: $3,500 for the first year, $110 a month at most.\n\n- Last spring, the internet failed on a Saturday. The main shop closed, and took $2,400 instead of about $6,000. The cash registers would have worked.\n\n- 14 people share one mailbox password. A volunteer who moved away knows it.\n\n- The accounts are on one laptop. The copy is in the same bag.\n\n- Two member lists: 634 people in one, 612 in the other.\n\n- Work can start on February 1.\n\n**Five steps:** request · one story · three actions · what it can’t do · first date and request", rubric:["I said what I wanted in the first 20 seconds, with an exact sum","I told one story from the notes, with a number","I named three actions and what each one changes for people","I explained or avoided every technical word","I said what the plan can’t do","I ended with a date and a clear request","It took about two minutes (100 to 140 seconds)"]},
       "Listen to your recording once for content and once for words. If you prefer not to record, give the talk to a friend, and ask what they would say yes or no to."
     ]},
     {h:"The whole track in one plan", body:[
@@ -858,7 +858,7 @@ ICA.addUnit({
   terms:[
     {id:"it-system-map", term:"System map", def:"A list with one row for each system that an organization uses: what it does, what it needs, who looks after it, and what people do when it stops.", codex:"it-system-map-guide"},
     {id:"it-system-owner", term:"System owner", def:"The role inside an organization that answers for a system: whom to call, who may use it, and when the bill comes. The owner doesn’t have to repair it.", codex:"it-system-map-guide"},
-    {id:"it-recovery-order", term:"Recovery order", def:"A list, made on a calm day, that says which systems to bring back first and how long each one can stop.", codex:"it-system-map-guide"},
+    {id:"it-recovery-order", term:"Recovery order", def:"A list, made before anything goes wrong, that says which systems to bring back first and how long each one can stop.", codex:"it-system-map-guide"},
     {id:"it-paper-day-kit", term:"Paper day kit", def:"A box or folder with what people need to work for a day without computers, such as a printed price list, a receipt book and phone numbers.", codex:"it-small-org-plan"}
   ]
 });

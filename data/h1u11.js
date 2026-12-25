@@ -490,7 +490,7 @@ ICA.addUnit({
         ],
         [
          "2 Hook",
-         "A size to try first, not a rule"
+         "A size to try first"
         ],
         [
          "3 Weight and length",
@@ -1013,7 +1013,7 @@ ICA.addUnit({
        ],
        "note": "Watch the yarn hand, not the hook. Where does the yarn go in, and where does it come out?"
       },
-      "The yarn needs a path through your fingers. Each finger that it touches slows it down a little. That gentle brake is called **[[life-yarn-tension|tension]]**. Here are three real hands with three paths.",
+      "The yarn needs a path through your fingers. Each finger that it touches slows it down a little. That light brake is called **[[life-yarn-tension|tension]]**. Here are three real hands with three paths.",
       {
        "fig": "<svg viewBox=\"0 0 340 180\"><g class=\"mirror\"><image href=\"../shared/photos/h1/hold.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"180\"/></g></svg>",
        "alt": "Two hands. One pinches a chain, with purple yarn running over and under the fingers. The other hand holds a blue hook.",
@@ -1166,7 +1166,7 @@ ICA.addUnit({
     {
      "h": "Check Your turn 2",
      "body": [
-      "Your stitches are **smaller**: more of them fit into the same 10 cm. So try a **bigger** hook, such as 5.5 mm, and make a new swatch. Don’t try to crochet more loosely on purpose. You’ll forget after three rows.",
+      "Your stitches are **smaller**: more of them fit into the same 10 cm. So try a **bigger** hook, such as 5.5 mm, and make a new swatch. Don’t force yourself to crochet more loosely. You’ll forget after three rows.",
       {
        "table": [
         [
@@ -1198,7 +1198,7 @@ ICA.addUnit({
         ],
         [
          "Copying somebody’s fingers exactly",
-         "Copy the idea: a path and a gentle brake"
+         "Copy the idea: a path and a light brake"
         ],
         [
          "Holding the ball in your lap, under your arm",
@@ -1418,7 +1418,7 @@ ICA.addUnit({
      "points": [
       "Notices that the count is right",
       "Explains that relaxed hands make bigger stitches",
-      "Gives one small next step"
+      "Gives one next step"
      ],
      "size": "3–5 sentences"
     }
@@ -1601,7 +1601,7 @@ ICA.addUnit({
      "h": "Holding the yarn",
      "body": [
       "Hold the hook like a pencil or like a dinner knife. Both are normal, so choose the one that feels better.",
-      "Your other hand does the quiet work.",
+      "Your other hand has a job too.",
       {
        "fig": "<svg viewBox=\"0 0 340 180\"><g class=\"mirror\"><image href=\"../shared/photos/h1/hold.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"180\"/></g></svg>",
        "alt": "Two hands. One pinches a chain between the thumb and a finger, with purple yarn running through the other fingers. The other hand holds a blue crochet hook.",
@@ -1714,7 +1714,7 @@ ICA.addUnit({
         "**Through both:** one loop."
        ]
       },
-      "Say it quietly while you work: *in, out, over, through*.",
+      "Say it while you work: *in, out, over, through*.",
       {
        "tip": "Patterns write **sc** for this stitch. That’s its US name. In UK patterns, the same stitch is called **double crochet (dc)**. This lesson uses the US name. The next lesson, “One stitch, two names”, has the full table."
       }
@@ -2048,7 +2048,7 @@ ICA.addUnit({
       "Says what the triangle shows: stitches are being lost",
       "Tells the friend to count",
       "Names the first or the last stitch of the row",
-      "Is kind"
+      "Is friendly"
      ],
      "size": "3–5 sentences"
     }
@@ -2849,7 +2849,7 @@ ICA.addUnit({
         "Slip stitch in the next stitch. Cut the yarn, and pull it through."
        ]
       },
-      "It will be 9 to 10 cm wide, and a little six-sided. That’s normal, because the increases stand in lines."
+      "It will be 9 to 10 cm wide, and a little six-sided. The increases stand in lines, so this always happens."
      ]
     },
     {

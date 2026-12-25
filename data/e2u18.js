@@ -147,7 +147,7 @@ ICA.addUnit({
      "Explain clauses that can never be changed, and the debate about them. Name other ways a constitution can change"
    ],
    learn:[
-    {h:"Hard to change, on purpose", body:[
+    {h:"Designed to be hard to change", body:[
       {lead:"If one vote could change the rules of the game, the winners could rewrite the rules to stay in power."},
       "Think again of the members’ football club. The committee can choose this season’s training times by a simple vote. But the club’s rules say a change to how the committee is elected needs two-thirds of all members at a general meeting. The rules about the rules are protected more strongly than everyday decisions.",
       "Most constitutions work the same way. A [[constitutional-amendment|constitutional amendment]] is a formal change to the text of a constitution. Most constitutions require more for an amendment than for an ordinary law. This extra protection is called [[entrenchment]]. An entrenched rule can be changed only by a special, harder procedure.",
@@ -370,7 +370,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Three jobs of government", body:[
-      {lead:"In a football match, the people who write the rules, the players and the referee are different people. That is on purpose."},
+      {lead:"In a football match, the people who write the rules, the players and the referee are different people. It was designed that way."},
       "If one team’s captain could also rewrite the rules during the game and act as referee, the other team would have no chance. Governments face the same problem. Political thinkers describe three main jobs of government:",
       {list:[
         "**Making laws.** This is the job of the [[legislature]]: a parliament, congress, assembly or diet.",
@@ -395,7 +395,7 @@ ICA.addUnit({
       "Countries separate powers to different degrees. The biggest difference is between the two main systems you will meet in Lessons 5 and 6.",
       "Take a **presidential system**, like those of Mexico, Indonesia or the United States. Voters elect the president and the legislature in two separate votes. Neither can normally remove the other. So the two branches are kept well apart.",
       "In a **parliamentary system**, such as those of India, Japan or Canada, the government comes from the legislature and needs its support to stay in office. Ministers usually sit in the legislature too. Political scientists call this the [[fusion-of-powers|fusion of powers]] between executive and legislature. In both systems, courts are meant to stay independent.",
-      {ex:"Imagine Country A, which is presidential. The legislature passes a bill to raise a tax. The president dislikes it and uses a veto. The legislature tries to override, but it needs two-thirds and gets only 60%. The bill dies. Then a citizen challenges an older tax law in court, and the top court rules it unconstitutional.\nChecks used: the veto (executive on legislature), the failed override (legislature on executive), and judicial review (courts on legislature).\n\nNow imagine Country B, which is parliamentary. The government writes the tax bill itself. Its party has a majority, so the bill passes. Here the main check on the government is not a veto. It is the risk of losing a vote of confidence (Lesson 5), plus the courts.", label:"Example: checks in two countries"},
+      {ex:"Imagine Country A, which is presidential. The legislature passes a bill to raise a tax. The president dislikes it and uses a veto. The legislature tries to override, but it needs two-thirds and gets only 60%. The bill dies. Then a citizen challenges an older tax law in court, and the top court rules it unconstitutional.\nChecks used: the veto (executive on legislature), the failed override (legislature on executive), and judicial review (courts on legislature).\n\nNow imagine Country B, which is parliamentary. The government writes the tax bill itself. Its party has a majority, so the bill passes. Here the main check on the government is the risk of losing a vote of confidence (Lesson 5), plus the courts.", label:"Example: checks in two countries"},
       {h:"Your turn 1"},
       "For each event, write which branch is checking which. Answers are at the start of the next section. (a) A senate rejects the president’s choice for the top court. (b) A court cancels a ministry’s decision because it broke the law. (c) A legislature refuses to approve the government’s spending plan."
     ]},
@@ -615,7 +615,7 @@ ICA.addUnit({
       "Because presidents hold so much power in one person, most presidential constitutions limit how long one person can serve. These rules differ widely.",
       {table:[["Country","Term rule (constitution, checked December 2026)"],["Mexico","One six-year term; no re-election"],["Philippines","One six-year term; no re-election"],["United States","Four-year terms; at most two"],["Brazil","Four-year terms; one immediate re-election"],["Indonesia","Five-year terms; at most two"],["Kenya","Five-year terms; at most two"]]},
       "A president cannot be removed by a simple vote of no confidence. Instead, most constitutions allow [[impeachment]] for serious wrongdoing, such as breaking the constitution or committing a crime. The details differ. In Brazil, the Chamber of Deputies accuses the president and the Senate holds the trial. In South Korea, the National Assembly votes to impeach and the Constitutional Court decides whether to remove the president. South Korea’s court removed a president in 2017 and another in 2025. Brazil’s Senate removed a president in 2016.",
-      {warn:"Impeachment is meant to be a legal process for serious wrongdoing, not a vote on policies. In practice, political scientists argue about how often it becomes a political weapon. When you read about an impeachment, look at the legal charge and the process, as well as the politics."}
+      {warn:"Impeachment is meant to be a legal process for serious wrongdoing. It isn’t a vote on policies. In practice, political scientists argue about how often it becomes a political weapon. When you read about an impeachment, look at the legal charge and the process, as well as the politics."}
     ]},
     {h:"Is presidentialism risky? A debate", body:[
       "In 1990 Juan Linz published an essay called “The Perils of Presidentialism”. He looked at Latin America. Many democracies there with a president had broken down into military rule. He gave three reasons why this system might carry more risk:",
@@ -1393,7 +1393,7 @@ ICA.addUnit({
      {t:"A devolved state, like the United Kingdom", why:"Devolved powers come from national law, and in principle the center could change them alone."},
      {t:"A federal state", ok:true, why:"The constitution protects the regions’ powers, and the center can’t change them alone."},
      {t:"A closed autocracy", why:"“Closed autocracy” is a type of regime. The question is about how power is divided between places."}]},
-   {id:"e2u18-cp03", lesson:"e2u18-l8", level:1, q:"In Country C, members of the upper house are chosen by the members of each regional legislature, not by voters directly. Which real chamber is chosen in a similar way?", options:[
+   {id:"e2u18-cp03", lesson:"e2u18-l8", level:1, q:"In Country C, members of the upper house are chosen by the members of each regional legislature, without a direct vote by the people. Which real chamber is chosen in a similar way?", options:[
      {t:"India’s Rajya Sabha", ok:true, why:"The state legislative assemblies elect most of the members of the Rajya Sabha."},
      {t:"Brazil’s Senate, with three directly elected senators per state", why:"Voters elect Brazil’s senators directly."},
      {t:"Canada’s Senate, whose members are appointed on the prime minister’s advice", why:"Canadian senators are appointed. Regional legislatures don’t elect them."},

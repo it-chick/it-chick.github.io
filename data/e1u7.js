@@ -1,7 +1,7 @@
 /* Academic Language · Academic Japanese Unit 7 (e1u7) · Writing reports and theses in Japanese */
 ICA.addUnit({
   id:"e1u7", track:"e1", n:7, title:"Writing reports and theses in Japanese", icon:"✍️",
-  blurb:"From the task to the finished file. The unit covers kinds of レポート, questions and claims, structure and outlines, paragraphs, quoting and reporting sources, reference lists, punctuation, full-width and half-width characters, and 原稿用紙 rules. It also covers how to write honestly when plagiarism rules and AI tools are involved.",
+  blurb:"From the task to the finished file. The unit covers kinds of レポート, questions and claims, structure and outlines, paragraphs, quoting and reporting sources, reference lists, punctuation, full-width and half-width characters, and 原稿用紙 rules. It also covers what plagiarism rules and AI tools mean for your writing.",
   goals:[
     "Tell a レポート from a 感想文, recognize explanatory, argumentative and reporting tasks, and turn a topic into a question (問い) and a claim (主張)",
     "Plan a report in 序論・本論・結論 with an outline, and write paragraphs with a 中心文, supporting sentences and a one-character indent",
@@ -10,7 +10,7 @@ ICA.addUnit({
     "Follow the main 原稿用紙 rules, recognize 剽窃 in its Japanese forms, use AI and translation tools only as your course allows, and check a draft with a checklist"
   ],
   read:[
-    {book:"koyobun", where:"Part Ⅰ「表記の原則」, item 4「数字の使い方」 and item 5「符号の使い方」(1)「句読点や括弧の使い方」", note:"The Japanese government’s 2022 guidance on official writing. It is not a rulebook for university reports, but it is the clearest official statement on 「、」 vs 「，」, brackets and full-width/half-width numbers. In Japanese."},
+    {book:"koyobun", where:"Part Ⅰ「表記の原則」, item 4「数字の使い方」 and item 5「符号の使い方」(1)「句読点や括弧の使い方」", note:"The Japanese government’s 2022 guidance on official writing. It was written for government documents, but it is the clearest official statement on 「、」 vs 「，」, brackets and full-width/half-width numbers. In Japanese."},
     {book:"owg", where:"Section 10.6 “Editing Focus: Paragraphs and Transitions” and Section 12.6 “Editing Focus: Integrating Sources and Quotations”", note:"Background reading in English on paragraphs and on fitting quotations into your writing. The ideas carry over; the Japanese forms are in the lessons."}
   ],
   lessons:[
@@ -26,7 +26,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A report is not an impressions essay", body:[
-      {lead:"Imagine two people back from the same trip. One says “It was wonderful, I’ll never forget it.” The other says “The new train line cut the journey by forty minutes, and here are the schedules.” Both are honest; only the second is a report."},
+      {lead:"Imagine two people back from the same trip. One says “It was wonderful, I’ll never forget it.” The other says “The new train line cut the journey by forty minutes, and here are the schedules.” Only the second is a report."},
       "In Japanese universities, a **[[repooto|レポート]]** (*repōto*) is a written assignment that answers a question using evidence and logical reasoning. It is the most common kind of writing you will do. Examples are weekly short reports, a [期末]{きまつ}レポート at the end of a course, and later perhaps a [卒業]{そつぎょう}[論文]{ろんぶん} (*sotsugyō ronbun*, or 卒論 *sotsuron*). This is the graduation thesis that many, but not all, departments require in the final year. After that comes the [修士]{しゅうし}[論文]{ろんぶん} for a master’s degree.",
       "In a first report, it’s easy to write something closer to a **[感想文]{かんそうぶん}**: a piece about personal impressions and feelings, the kind Japanese students write at school about books they read. Nothing is wrong with a 感想文. It answers a different question (“How did you feel?”).",
       {table:[["","感想文 (impressions essay)","レポート (report)"],["Answers…","How did I feel? What did I learn?","A question about the topic"],["Based on…","Personal experience and feelings","Sources, data and reasoning"],["Typical ending","～と思いました。～したいです。","～といえる。～と考えられる。"],["Style","Often です・ます","Usually [[dearu-tai|である体]]"]]},
@@ -163,9 +163,9 @@ ICA.addUnit({
       "Longer theses add sections: a review of earlier research ([先行研究]{せんこうけんきゅう}), method, results and 考察. Unit 6 shows that fuller structure in {{japanese-paper-structure}}; a short report is a small version of it."
     ]},
     {h:"Phrases that do the jobs", body:[
-      "Japanese reports use a small set of standard phrases for each job. Using them is not copying; it is what readers expect, and it makes your structure visible.",
+      "Japanese reports use a small set of standard phrases for each job. Using them is not copying. Readers expect them, and they make your structure visible.",
       {table:[["Job","Typical phrase"],["Background (背景)","近年、～が注目されている。"],["Question (問い)","では、～はなぜ～のだろうか。"],["Aim (目的)","本レポートの目的は、～を明らかにすることである。"],["Preview (構成の予告)","以下、まず～を整理し、次に～を検討する。"],["Point in the body","第一に、～。第二に、～。"],["Summary (まとめ)","以上、本レポートでは～について検討した。"],["Remaining issues (今後の課題)","今後の課題として、～が挙げられる。"]]},
-      "A question in the introduction can end in 「～のだろうか」. It is a rhetorical question that sets up what the report will answer, and it is normal in Japanese academic writing. The answer must come later, in the body and conclusion.",
+      "A question in the introduction can end in 「～のだろうか」. It is a rhetorical question that sets up what the report will answer, and it is common in Japanese academic writing. The answer must come later, in the body and conclusion.",
       {ex:"　近年、大学生のアルバイト時間が長くなっているといわれる。では、長時間のアルバイトは学業にどのような影響を与えるのだろうか。本レポートの目的は、アルバイト時間と学業成績の関係を明らかにすることである。以下、第2節で先行研究を整理し、第3節で公開されている調査データを分析する。", label:"A short はじめに: background, question, aim, preview"},
       {warn:"The conclusion summarizes and answers; it does not open a new topic. A sentence like 「また、留学生の問題も重要である」 at the end raises something the report never discussed. If it matters, it belongs in the body, or under 今後の課題 as a clearly labeled limitation."}
     ]},
@@ -181,7 +181,7 @@ ICA.addUnit({
       {list:["**[[chuushinbun|中心文]]** (*chūshinbun*): the sentence that states the paragraph’s point, like the [[topic-sentence|topic sentence]] in English. In academic writing it usually comes first.","**[支持文]{しじぶん}** (*shijibun*): supporting sentences, giving evidence, examples, explanation or citations.","Often a closing sentence that sums up or links to the next paragraph."]},
       {table:[["Part","Sentence"],["中心文","アルバイトの長時間化は、学習時間の減少につながる可能性がある。"],["支持文 1","佐藤（2021）の調査では、週20時間以上働く学生は、そうでない学生に比べて授業外の学習時間が短かった。"],["支持文 2","また、深夜のアルバイトは睡眠不足を招き、授業への集中を妨げると指摘されている（田中 2019）。"],["まとめ","したがって、アルバイトの時間だけでなく、時間帯にも注目する必要がある。"]]},
       "(These are practice sources.) Read only the first sentence and you know what the paragraph argues. The rest supports it. The paragraph’s closing 「したがって」 links the evidence to a conclusion, and 「また」 adds a second piece of evidence. These 接続詞 are the signposts from Unit 6 ({{japanese-signposts}}).",
-      "Some Japanese writing, especially essays and newspaper columns, builds up to its point at the end of a paragraph. That is a real style, not an error. But in reports and theses, guides recommend the point first, because readers skim: they read the first sentence of each paragraph to follow the argument."
+      "Some Japanese writing, especially essays and newspaper columns, builds up to its point at the end of a paragraph. That is a style of its own. But in reports and theses, guides recommend the point first, because readers skim: they read the first sentence of each paragraph to follow the argument."
     ]},
     {h:"Paragraphs on the page", body:[
       "Two layout rules matter, and both are widely agreed:",
@@ -290,7 +290,7 @@ ICA.addUnit({
       {lead:"A report is a conversation with other writers. Quoting is how you let them speak; citing is how you tell the reader who said what."},
       "In Japanese, **[引用]{いんよう}** (*in’yō*) means using someone else’s words or ideas in your writing with the source shown. It covers both quoting word for word and reporting an idea in your own words. Research Skills explains why and when to quote, paraphrase or summarize in any language: {{quote-paraphrase-summary}}. This lesson is about the Japanese forms.",
       "Japan’s Copyright Act ([著作権法]{ちょさくけんほう}) allows quotation in Article 32, as long as it fits fair practice and stays within what the purpose justifies. The Agency for Cultural Affairs’ explanation of the law, and many Japanese writing guides, sum up the conditions like this:",
-      {list:["**The quotation is necessary** for your point.","**The quoted part is clearly marked** (with 「」 or as a block), so readers can tell it from your words.","**Your text is the main part**, and the quotation supports it, not the other way around.","**The source is shown** ([出所]{しゅっしょ}の[明示]{めいじ}, required by Article 48)."]},
+      {list:["**The quotation is necessary** for your point.","**The quoted part is clearly marked** (with 「」 or as a block), so readers can tell it from your words.","**Your text is the main part**, and the quotation supports it.","**The source is shown** ([出所]{しゅっしょ}の[明示]{めいじ}, required by Article 48)."]},
       "Universities add their own rule on top: anything you take from a source, words or ideas, must be cited, or it counts as [[hyousetsu|剽窃]] (plagiarism; Lesson 5).",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="u7a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-soft" x="40" y="10" width="260" height="72" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Source: 山田（2020）p. 15</text><text class="s" x="170" y="54" text-anchor="middle">大学の学びは、問いを持つ</text><text class="s" x="170" y="72" text-anchor="middle">ことから始まる。</text><path class="d-ink" d="M110 84 L80 118" stroke-width="2" marker-end="url(#u7a3)"/><path class="d-ink" d="M230 84 L260 118" stroke-width="2" marker-end="url(#u7a3)"/><rect class="d-lup" x="6" y="122" width="160" height="196" rx="8" stroke-width="2"/><text x="86" y="144" text-anchor="middle">直接引用</text><text class="s" x="86" y="164" text-anchor="middle">exact words in 「」</text><text class="s" x="14" y="196">山田（2020）は、</text><text class="s" x="14" y="216">「大学の学びは、問いを</text><text class="s" x="14" y="236">持つことから始まる」</text><text class="s" x="14" y="256">（p. 15）と述べている。</text><rect class="d-sage" x="174" y="122" width="160" height="196" rx="8" stroke-width="2"/><text x="254" y="144" text-anchor="middle">間接引用</text><text class="s" x="254" y="164" text-anchor="middle">your words, no 「」</text><text class="s" x="182" y="196">山田（2020）による</text><text class="s" x="182" y="216">と、大学での学習の</text><text class="s" x="182" y="236">出発点は、自ら問いを</text><text class="s" x="182" y="256">立てることだという。</text><text class="s" x="86" y="296" text-anchor="middle">source shown</text><text class="s" x="254" y="296" text-anchor="middle">source shown</text></svg>', alt:"A source sentence by 山田 (2020), page 15: 大学の学びは、問いを持つことから始まる。 Arrows lead to two boxes. Left, direct quotation: the exact words inside 「」 with the page number, ending と述べている. Right, indirect quotation: the idea restated in different words with ～によると…という, and no 「」. Both show the source.", cap:"Both kinds of 引用 show the source. Only a direct quotation uses 「」 and the exact words."}
     ]},
@@ -311,7 +311,7 @@ ICA.addUnit({
     {h:"Indirect quotation: in your own words", body:[
       "A **[[kansetsu-inyou|間接引用]]** (*kansetsu in’yō*, indirect quotation) reports an idea in your own words, without 「」 but with the source. Most citing in reports is indirect. These patterns are standard:",
       {table:[["Pattern","Example"],["～によると、…という。","山田（2020）によると、大学での学習の出発点は、自ら問いを立てることだという。"],["～は、…と述べている。","山田（2020）は、大学では答えのない問いに取り組む力が求められると述べている。"],["…と指摘されている（～）。","大学での学びには、自ら問いを立てる力が必要であると指摘されている（山田 2020）。"],["～が指摘するように、…","山田（2020）が指摘するように、問いを立てる力は大学での学習の基礎である。"]]},
-      "Two cautions. First, the content must still be accurate: you may change the words, not the meaning. Second, changing a few endings of the original is not your own words; that is [[patchwriting]], and most universities treat it as a form of plagiarism. Read, close the source, write, then check against it ({{summarising-in-japanese}} in Unit 6 shows the method).",
+      "Two cautions. First, the content must still be accurate: you may change the words, but the meaning must stay. Second, changing a few endings of the original is not your own words; that is [[patchwriting]], and most universities treat it as a form of plagiarism. Read, close the source, write, then check against it ({{summarising-in-japanese}} in Unit 6 shows the method).",
       {warn:"Avoid the spoken hearsay forms ～らしい and ～とのことだ in reports. They sound like passing on gossip. Use ～という or ～とされる, with the source."}
     ]},
     {h:"Reporting verbs and their tense", body:[
@@ -547,7 +547,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 ===================== */
   {id:"e1u7-l5", title:"原稿用紙, honesty and the final check", minutes:55,
-   hook:{q:"You are writing on Japanese [原稿用紙]{げんこうようし} (squared manuscript paper). A 「。」 would fall in the first square of a new line. What do you do?", options:["Write it in the first square anyway","Put it in the last square of the line above, with the last character (or just outside the grid)","Leave that line empty and start the next one","Leave the 「。」 out"], answer:1, reveal:"**Put it with the last character of the line above.** On [原稿用紙]{げんこうようし}, 「、」 and 「。」 never start a line. When one would, it shares the last square with the final character, or goes just outside the grid at the end of that line. Japanese students learn this in primary school, and it still matters in handwritten exams and essays in college. This lesson gives the main [原稿用紙]{げんこうようし} rules, then turns to writing honestly: plagiarism in its Japanese forms, AI and translation tools, and a checklist for the final read."},
+   hook:{q:"You are writing on Japanese [原稿用紙]{げんこうようし} (squared manuscript paper). A 「。」 would fall in the first square of a new line. What do you do?", options:["Write it in the first square anyway","Put it in the last square of the line above, with the last character (or just outside the grid)","Leave that line empty and start the next one","Leave the 「。」 out"], answer:1, reveal:"**Put it with the last character of the line above.** On [原稿用紙]{げんこうようし}, 「、」 and 「。」 never start a line. When one would, it shares the last square with the final character, or goes just outside the grid at the end of that line. Japanese students learn this in primary school, and it still matters in handwritten exams and essays in college. This lesson gives the main [原稿用紙]{げんこうようし} rules, then covers plagiarism in its Japanese forms, AI and translation tools, and a checklist for the final read."},
    goals:[
      "Follow the main 原稿用紙 rules: indents, one character per square, small kana, punctuation at line ends",
      "Count how many squares a sentence takes",
@@ -579,7 +579,7 @@ ICA.addUnit({
       "Translation needs a warning because it feels like your own work: you chose the words. But the ideas, structure and evidence belong to someone else. So a translated passage needs a citation, just like a quotation or paraphrase. Universities in Japan treat plagiarism as misconduct ([不正行為]{ふせいこうい}). The consequences depend on the university. They range from failing the assignment to suspension (停学) or, at some universities, losing the credits for every course taken that term.",
       "Facts that are general knowledge (日本の首都は東京である) need no citation ([[common-knowledge]]). Specific figures, findings, arguments and wording do."
     ]},
-    {h:"AI and translation tools, honestly", body:[
+    {h:"Using AI and translation tools within the rules", body:[
       "Generative AI ([生成]{せいせい}AI) and machine translation ([機械]{きかい}[翻訳]{ほんやく}) are everywhere. Universities’ rules differ. Some courses forbid them for assignments. Some allow certain uses if you say so. Some encourage them for specific tasks. Many universities now publish a policy, and individual teachers may set stricter rules. Research Skills covers research policies in {{ai-research-policies}}, and Academic English covers language tools in {{ai-language-tools}}.",
       "Whatever the rules, four principles hold:",
       {ol:["**Follow your course’s rules**, and ask if they are unclear. Not knowing the rule is rarely accepted as an excuse.","**Never submit machine-translated or AI-generated text as your own writing.** Writing in your first language and translating it with a tool is still not your Japanese writing. In most courses it is treated as dishonest unless the course clearly allows it.","**Check everything a tool tells you.** AI tools invent sources ([[hallucinated-citation]]) and make errors of register: a translation may mix です・ます and である, or use 話し言葉 in a report.","**Keep your own voice.** Simple, correct Japanese that is yours is better than polished Japanese that isn’t. Teachers know learners’ writing; they expect, and value, your own words."]},
@@ -664,7 +664,7 @@ ICA.addUnit({
     proof:"A handwritten 400-character piece checked against the 原稿用紙 rules, notes on your course’s AI and plagiarism rules, and a checked draft."
    },
    read:[
-    {book:"owg", where:"Section 12.5 “Writing Process: Integrating Research”", note:"Background reading in English on integrating sources honestly; the same principles apply to Japanese reports."}
+    {book:"owg", where:"Section 12.5 “Writing Process: Integrating Research”", note:"Background reading in English on integrating sources; the same principles apply to Japanese reports."}
    ]
   }
   ],

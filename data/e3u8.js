@@ -57,8 +57,8 @@ ICA.addUnit({id:"e3u8",
         {h:"How to read the kanji tables",
          body:[
             "Each group comes as a table: the kanji, its core meaning, its main readings and two or three common words. [[on-yomi|On readings]] are in katakana and [[kun-yomi|kun readings]] in hiragana, with the [[okurigana]] in parentheses: はや(い) means the word is [早]{はや}い. ★ marks a special reading ([[jukujikun|熟字訓, jukujikun]]).",
-            {tip:"[[furigana|Furigana]] in this unit: N4 kanji, and anything harder, always have furigana in words and sentences. N5 kanji have furigana the first time they appear in a lesson, and none after that, because you know them already. Some exercises leave furigana out on purpose, when the reading is the question."},
-            {warn:"The JLPT has published no official kanji list since 2010, so every “N4 list” is an estimate, and lists differ by a few kanji ({{jlpt-overview|The JLPT}}). If another book puts one of these kanji at N3, don’t worry: you will need it either way."}
+            {tip:"[[furigana|Furigana]] in this unit: N4 kanji, and anything harder, always have furigana in words and sentences. N5 kanji have furigana the first time they appear in a lesson, and none after that, because you know them already. Some exercises leave furigana out when the reading is the question."},
+            {warn:"The JLPT has published no official kanji list since 2010, so every “N4 list” is an estimate, and lists differ by a few kanji ({{jlpt-overview|The JLPT}}). If another book puts one of these kanji at N3, learn it anyway: you will need it."}
           ]},
         {h:"Meaning parts: what the side or the top tells you",
          body:[
@@ -99,10 +99,10 @@ ICA.addUnit({id:"e3u8",
             "Here are four kanji you have not studied. For each one, write its meaning part, the hint it gives, and a guess at what the kanji is about: (a) 泳 (b) 遠 (c) 係 (d) 細. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 1",
-         body:["**Answers to Your turn 1.** (a) 泳: 氵, water. It means “swim”, as in [泳]{およ}ぐ. (b) 遠: 辶, moving or distance. It means “far”, as in [遠]{とお}い. (c) 係: 亻, person. It means “person in charge”, as in [係]{かかり}. (d) 細: 糸, thread. It means “thin, fine”, as in [細]{ほそ}い. If your guess was close, the part did its job. If it wasn’t, that is normal: the next part explains why."]},
+         body:["**Answers to Your turn 1.** (a) 泳: 氵, water. It means “swim”, as in [泳]{およ}ぐ. (b) 遠: 辶, moving or distance. It means “far”, as in [遠]{とお}い. (c) 係: 亻, person. It means “person in charge”, as in [係]{かかり}. (d) 細: 糸, thread. It means “thin, fine”, as in [細]{ほそ}い. If your guess was close, the part did its job. If it wasn’t, the next part explains why."]},
         {h:"Hints, not definitions",
          body:[
-            "Use the meaning part as a memory hook, not as a definition. 待 (wait) has 彳, a part linked to going and roads; 持 (hold) has 扌, the hand; 特 (special) has 牛, the cow. The parts don’t explain what 特 means, but they stop you mixing up three kanji that share the same right side, 寺.",
+            "Use the meaning part as a memory hook. 待 (wait) has 彳, a part linked to going and roads; 持 (hold) has 扌, the hand; 特 (special) has 牛, the cow. The parts don’t explain what 特 means, but they stop you mixing up three kanji that share the same right side, 寺.",
             "Some hints come from history. 英 (English) has 艹 (plants) because in old Chinese it meant a flower or blossom, and later something outstanding, as in [英]{えい}[雄]{ゆう} (hero). It came to mean “English” because it is short for [英吉利]{イギリス}, an old way of writing イギリス (Britain, England) in kanji.",
             {warn:"The part that catches your eye is not always the radical. 問 (question) is inside the gate 門, but dictionaries file it under 口 (mouth). 字 (character) has 宀 on top, but it is filed under 子 (child). If a radical search does not work, try another part, or search by reading or by handwriting (Lesson 13)."}
           ]},
@@ -2787,7 +2787,7 @@ ICA.addUnit({id:"e3u8",
      learn:[
         {h:"A strategy for N4 texts: two passes",
          body:[
-            {lead:"Real texts always contain words you don’t know. The skill is not knowing every word: it is finding the important ones quickly."},
+            {lead:"Real texts always contain words you don’t know. The skill is finding the important ones quickly."},
             "Unit 4 gave you five steps for short texts ({{reading-n5-texts}}). N4 texts are longer, so add one idea: read in two passes. First [[reading-for-gist|read for the gist]], the main idea; then go back for the details the question asks about.",
             {fig:"<svg viewBox=\"0 0 340 336\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Read an N4 text in two passes</text><defs><marker id=\"u8a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 z\"/></marker></defs><rect class=\"d-panel\" x=\"6\" y=\"30\" width=\"328\" height=\"56\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"18\" y=\"52\">Before: read the question</text><text class=\"s\" x=\"18\" y=\"72\">What kind of text is it? What do I need?</text><path class=\"d-ink\" d=\"M170 88 V102\" stroke-width=\"2\" marker-end=\"url(#u8a)\"/><rect class=\"d-lup\" x=\"6\" y=\"106\" width=\"328\" height=\"70\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"18\" y=\"128\">Pass 1: the gist</text><text class=\"s\" x=\"18\" y=\"148\">Title, first sentence, last sentence</text><text class=\"s\" x=\"18\" y=\"166\">Skip words you don’t know</text><path class=\"d-ink\" d=\"M170 178 V192\" stroke-width=\"2\" marker-end=\"url(#u8a)\"/><rect class=\"d-sage\" x=\"6\" y=\"196\" width=\"328\" height=\"70\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"18\" y=\"218\">Pass 2: the details</text><text class=\"s\" x=\"18\" y=\"238\">Scan for numbers, times, names, 以上, 以下</text><text class=\"s\" x=\"18\" y=\"256\">Check each sentence ending</text><path class=\"d-ink\" d=\"M170 268 V282\" stroke-width=\"2\" marker-end=\"url(#u8a)\"/><rect class=\"d-panel\" x=\"6\" y=\"286\" width=\"328\" height=\"42\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"18\" y=\"312\">Answer, then find the proof in the text</text></svg>",
              alt:"A flow of four boxes. Before: read the question; what kind of text is it and what do I need? Pass 1, the gist: title, first sentence, last sentence; skip words you don’t know. Pass 2, the details: scan for numbers, times, names, 以上 and 以下; check each sentence ending. Finally: answer, then find the proof in the text.",
@@ -3064,7 +3064,7 @@ ICA.addUnit({id:"e3u8",
         {h:"Reading the entry",
          body:[
             "When the entry appears, read it like this:",
-            {ol:["**Check the match.** Are the kanji and the reading the same as in your text? Some spellings have several readings (Lesson 11).", "**Read all the meanings**, and choose the one that fits your sentence, not just the first one.", "**Look at the tags.** Common word or rare? Noun, verb or adjective? Does it take する? Is it usually written in kana?", "**Read an example sentence.** It shows the particles the word takes: [電]{でん}[車]{しゃ}に[乗]{の}る, not 電車を[乗]{の}る."]},
+            {ol:["**Check the match.** Are the kanji and the reading the same as in your text? Some spellings have several readings (Lesson 11).", "**Read all the meanings**, and choose the one that fits your sentence, even if it isn’t the first one.", "**Look at the tags.** Common word or rare? Noun, verb or adjective? Does it take する? Is it usually written in kana?", "**Read an example sentence.** It shows the particles the word takes: [電]{でん}[車]{しゃ}に[乗]{の}る, not 電車を[乗]{の}る."]},
             {tip:"Some dictionaries, such as Jisho.org, show a JLPT level on many words. Like every N4 list, these levels are unofficial estimates, so treat them as a guide."},
             {warn:"Camera translation and machine translation give you a quick idea of a sign, but they can get readings, names and polite meanings wrong. For learning, use them as a first look, then check the words that matter in a dictionary ({{japanese-reading-tools}}). Unit 12, Lesson 9 shows why they go wrong and how to check them ({{machine-translation-japanese}})."}
           ]},
@@ -3090,7 +3090,7 @@ ICA.addUnit({id:"e3u8",
          body:["**Answer to Your turn 2.** No. Both sections are above their minimums (40 ≥ 38 and 45 ≥ 19), but the total is 40 + 45 = 85, below the passing score of 90. You need the total and both minimums."]},
         {h:"Your N4 study plan",
          body:[
-            "The plan from Unit 4 still works: a little every day, honest answers, and some real reading. At N4 there is simply more to review, so keep the daily habit small enough to keep.",
+            "The plan from Unit 4 still works: study a little every day, press Again when you didn’t know a card, and do some real reading. At N4 there is simply more to review, so keep the daily habit small enough to keep.",
             {table:[
                 ["When", "What"],
                 ["Every day", "Kanji Lab: the N4 kanji deck, then the N4 words deck"],
@@ -3104,7 +3104,7 @@ ICA.addUnit({id:"e3u8",
          body:["**Graded readers.** The [[graded-reader|graded readers]] from NPO[多]{た}[言]{げん}[語]{ご}[多]{た}[読]{どく} (Tadoku) that you met in Unit 4 have higher levels too; move up a level when a book feels easy ({{n4-study-plan}}). The Japan Foundation’s free course *IRODORI* continues with Elementary 1 and 2 (A2), which matches this stage. You can find it at [irodori.jpf.go.jp](https://www.irodori.jpf.go.jp/en/index.html)."]},
         {h:"How the N4 decks work",
          body:[
-            "The N4 kanji deck has 167 cards and the N4 words deck has 697. Each day a deck shows the cards that are due, then a few new ones (5, 10 or 20 a day, as you choose; 10 is the default). New kanji come in the deck’s own order, which starts with simple, common kanji such as 力, 口, 字 and 手, not in the groups of these lessons. Meeting them in two orders helps.",
+            "The N4 kanji deck has 167 cards and the N4 words deck has 697. Each day a deck shows the cards that are due, then a few new ones (5, 10 or 20 a day, as you choose; 10 is the default). New kanji come in the deck’s own order, which starts with simple, common kanji such as 力, 口, 字 and 手. It is different from the groups in these lessons. Meeting them in two orders helps.",
             "A new kanji card asks for its meaning; on later reviews it alternates between its meaning and one of its main readings. Word cards alternate between “How do you read this word?” and “Which word is this?”, where you pick the word that matches a reading and a meaning. After you answer, the card shows everything: meanings, readings and example words with furigana, and for a word its tags, such as “takes する”.",
             "Then you rate the card. **Again** brings it back tomorrow, and once more at the end of today’s session; **Good** moves it up one box; **Easy** skips a box. The boxes come back after 1, 3, 7, 14, 30, 60 and 120 days. If you don’t know a card at all, tap “I don’t know: show me” instead of guessing.",
             {list:["**At 10 new kanji a day, you meet all 167 N4 kanji in 17 days.** The words deck takes about ten weeks at the same pace. Reviews grow as you add cards, so don’t raise the number if your daily reviews already feel heavy.", "**Missed a few days?** Due cards wait for you, and each session shows them before any new cards. Do the reviews first and stop there if there are many."]},

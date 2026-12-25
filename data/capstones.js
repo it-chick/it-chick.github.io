@@ -118,7 +118,7 @@ ICA.addCapstone({
      how:[
       "Write each page’s skeleton (doctype, `lang`, charset, viewport, a specific title) and structure it with `header`, `nav`, `main` and `footer`, headings in order, and alt text on every image (Unit 2).",
       "Style it from one linked stylesheet: colors as custom properties that pass WCAG contrast (note the ratios), `rem` sizes, flexbox or grid, and a mobile-first media query (Unit 3).",
-      "Add the JavaScript feature with a `defer` script: find elements, read inputs with `Number()`, change text with `textContent` or toggle a class, and show a kind message for empty or impossible input (Unit 4, Lesson 5).",
+      "Add the JavaScript feature with a `defer` script: find elements, read inputs with `Number()`, change text with `textContent` or toggle a class, and show a helpful message for empty or impossible input (Unit 4, Lesson 5).",
       "Turn the folder into a Git repository and commit after each working step, with messages that say what and why (Unit 7, Lesson 2). On a phone, save your Web Lab code in a notes app as you go.",
       "Check each page with the W3C validator and fix every error (Unit 2, Lesson 5)."
      ],
@@ -128,7 +128,7 @@ ICA.addCapstone({
       "Make a small, invented sample data file (or practice folder for option D) and keep it in the repository so others can try the program.",
       "Write the program as small functions with clear names and docstrings: one to read, one to calculate, one to write or print (Unit 8, Lesson 5; Unit 11, Lesson 1).",
       "Read files with `pathlib` and `encoding=\"utf-8\"`, use `csv` or `json` (Unit 10, Lessons 1–2), and write results to a **new** file so the input is never overwritten.",
-      "Handle bad input calmly: skip or report a line that isn’t a number instead of crashing. If the program moves or renames files, add a dry run that prints the plan first (Unit 10, Lesson 3).",
+      "Handle bad input: skip or report a line that isn’t a number instead of crashing. If the program moves or renames files, add a dry run that prints the plan first (Unit 10, Lesson 3).",
       "Run it from the command line (`python3 tally.py`; on Windows `py tally.py` or `python tally.py`) or in the Python Lab, and commit each working step (Unit 6, Unit 7)."
      ],
      write:"What your program reads and writes, and the command that runs it."},
@@ -170,7 +170,7 @@ ICA.addCapstone({
   ],
   rubric:[
     {c:"Purpose and reader", d:"The home page and the README each say in their first two sentences what the project does and who it’s for, and every must-have from your plan works."},
-    {c:"A live site that works everywhere", d:"The site loads over HTTPS on a phone and a computer with no broken links or missing styles and no sideways scrolling at 360 px, and its JavaScript feature handles good input and rejects bad input kindly."},
+    {c:"A live site that works everywhere", d:"The site loads over HTTPS on a phone and a computer with no broken links or missing styles and no sideways scrolling at 360 px, and its JavaScript feature handles good input and rejects bad input with a helpful message."},
     {c:"Python that runs and is tested", d:"A stranger can run the program by following the README alone; it never overwrites its input; and at least five tests pass, including two edge cases."},
     {c:"Readable code and a clear history", d:"Names and docstrings explain the code, the formatter and linter (on a computer) are clean, and the Git history shows at least ten commits with useful messages and at least one merged pull request."},
     {c:"Valid and accessible", d:"The validator shows no errors, text contrast is at least 4.5:1 (3:1 for large text), images have suitable alt text, headings are in order, and everything works with the keyboard alone."},
@@ -182,7 +182,7 @@ ICA.addCapstone({
 /* Track 3 · Capstone · A reproducible report on open data */
 ICA.addCapstone({
   id:"t3-capstone", track:"t3", title:"Your open-data report", icon:"📊", hours:"15–25",
-  blurb:"Ask one clear question of a real open dataset, and answer it in a short, honest report that anyone could rebuild from your files.",
+  blurb:"Ask one clear question of a real open dataset, and answer it in a short report that anyone could rebuild from your files.",
   after:["t3u3","t3u4","t3u5","t3u6","t3u8","t3u10"],
   brief:[
     "You’ll make a short report that answers **one question** with **one open dataset**. It has a clear question, the data’s source with its license and citation, a {{cleaning-log|cleaning log}}, summary statistics, one honest chart (up to three if you really need them), a plain statement of how sure you can be, and the limits of the data. Next to the report sits a folder that rebuilds every number from the untouched download. This is the investigation that ends most statistics and data courses: question → data → analysis → report.",
@@ -243,7 +243,7 @@ ICA.addCapstone({
         "Rebuild test: copy the folder to a new place (or a new Posit Cloud project, or a fresh copy of the workbook) and rebuild from the raw file using only your README. Fix anything you had to remember rather than read.",
         "Recheck two or three key numbers a second way: a pivot table, a calculator, a different function, or `summary()`.",
         "Audit your chart with the field guide to chart tricks (baseline, scale, color, labels, uncertainty), and view it in grayscale and at phone size.",
-        "Score yourself on the rubric below, honestly. Then ask one reader to read only the title, the summary and the chart, and tell you the finding and how sure it is in their own words (see “Show it to someone”).",
+        "Score yourself on the rubric below. Then ask one reader to read only the title, the summary and the chart, and tell you the finding and how sure it is in their own words (see “Show it to someone”).",
         "Revise wherever their words differ from what you meant, and keep a short list of what you changed and why."
       ],
       write:"Rebuild test: what broke and how I fixed it… Numbers I double-checked, and how… Chart audit… My reader’s version of the finding… What I changed…" },
@@ -286,7 +286,7 @@ ICA.addCapstone({
       how:[
         "Write your topic, your reader and what they need to decide. Note what you already have access to (a workplace, a community, public documents, an open dataset): access often decides which question is doable.",
         "Narrow the topic step by step into one research question, as in Unit 6. Name its type (descriptive, comparative, relational or exploratory) and, for health or intervention questions, its PICO parts.",
-        "Check it against [[finer-criteria|FINER]]: feasible, interesting, novel, ethical, relevant. Rewrite it until “feasible” is honestly yes.",
+        "Check it against [[finer-criteria|FINER]]: feasible, interesting, novel, ethical, relevant. Rewrite it until the answer to “feasible” is yes.",
         "Write one aim and two or three objectives that together would answer the question.",
         "Treat the question as a draft: the literature may change it. Keep a short change log from now on."
       ],
@@ -374,7 +374,7 @@ ICA.addCapstone({
     { t:"Choose a question, a reader and a plan", units:["e1u1", "e1u3"],
       how:[
         "Write down three topics you know a little about and could read about for free. For each one, write one possible essay question. Decode each question as in Unit 3, Lesson 1: underline the task word, circle the topic words, box the limits. Then choose the question you could answer well in 1,500 words. A narrow question (one country, one group, one decade) is easier to answer well than a wide one.",
-        "Name your essay type, and write a working [[thesis-statement]] in one sentence. Give it a [[hedging|hedge]] if your evidence will be limited (“is likely to”, “may help to explain”). It will change as you read. That is normal.",
+        "Name your essay type, and write a working [[thesis-statement]] in one sentence. Give it a [[hedging|hedge]] if your evidence will be limited (“is likely to”, “may help to explain”). It will change as you read.",
         "Write two sentences about your reader: what they already know, and what they need from you (definitions, background, a clear answer).",
         "Make a paragraph plan with a word budget. For example: introduction 200 words (context, problem or gap, thesis, map of the essay); three body paragraphs of about 250 words, each with its topic sentence written out in full; one [[counterargument]] and [[rebuttal]] paragraph of 200 words; conclusion 150 words.",
         "Set up your workspace. Create one folder for the project, a document with your chosen spelling variety set (Unit 1, Lesson 1), and a second document called “Revision log”. Plan three to five weeks of short sittings, and put them in your calendar."
@@ -432,7 +432,7 @@ ICA.addCapstone({
         "Make the final files: the essay as a PDF (in Google Docs, File → Download → PDF; in LibreOffice, File → Export as PDF; in Word, File → Save As, then choose PDF as the file type), with a title, your word count and the reference list; the talk recording, or your Japanese piece; and your plan, source log and revision log.",
         "Add a short **tools statement** at the end of the essay: which tools you used and for what (a spelling checker, a dictionary, a reference manager, any AI feedback), and a sentence confirming that the words and ideas not cited are your own.",
         "Name the files with the date (for example “2026-12-essay-final.pdf”), keep them in one folder, and keep a second copy somewhere else. Before you share anything, remove other people’s names from your feedback notes. Your recordings are private unless you choose to share them.",
-        "Go through the rubric below honestly. Compare the final essay with your first can-do self-check (Unit 1, Lesson 1) and your personal error list: which errors have gone, and which remain? Then print your capstone record from the Printer if you want a copy.",
+        "Go through the rubric below. Compare the final essay with your first can-do self-check (Unit 1, Lesson 1) and your personal error list: which errors have gone, and which remain? Then print your capstone record from the Printer if you want a copy.",
         "Write a short reflection: what improved most, what you will practice next, and how. If you did the English talk and have time later, the Japanese strand is a good next project, and so is the reverse."
       ],
       write:"Files in my folder… My tools statement… Rubric: my ratings and the evidence for each… Errors that have gone, and errors that remain… What I’ll practice next, and when…" }
@@ -511,7 +511,7 @@ ICA.addCapstone({
       write:"Working title… Words per section… The one sentence that states my main finding… Where each lens does real work… My AI disclosure line (or “No AI tools used”)…" },
     { t:"Check it, get a reader, revise", units:["e2u1"],
       how:[
-        "Leave the draft for at least a day. Then score it yourself against every rubric point on this page, and be honest.",
+        "Leave the draft for at least a day. Then score it yourself against every rubric point on this page.",
         "Make a reverse outline: write one sentence for what each paragraph does. Mark any paragraph with no evidence, any repeated paragraph, and any lens that is named but never used.",
         "**Anonymity sweep:** search the draft for names, street names, workplaces, ages and job titles. A combination like “the retired nurse on the corner” can identify someone even without a name, so make details general until no one could be recognized.",
         "Check the facts: every number has a source and a year, and every quotation or paraphrase has a citation.",
@@ -612,7 +612,7 @@ ICA.addCapstone({
       how:[
         "Put everything in the dated folder: both takes of each recording, the scripts, the email, a photo or scan of the form, the diary, the reading log, the test with its key and your result, and your notes on the official samples.",
         "Before you share anything, check it for real personal details and take them out. Recordings stay private unless you decide otherwise.",
-        "Go through the rubric below honestly, then print your capstone record from the Printer if you want a copy.",
+        "Go through the rubric below, then print your capstone record from the Printer if you want a copy.",
         "Listen to your first and final takes one after the other. Then write five sentences about what you can now do in Japanese, as in Unit 12, Lesson 5, and choose your next goal: the next JLPT level, Academic Japanese ({{from-n3-onward}}), work, travel or reading for pleasure. Put a date in your calendar to repeat this capstone at the next level."
       ],
       write:"What is in my folder… Rubric: my ratings and evidence… Five things I can do now… My next goal and the date I’ll repeat the capstone…" }
@@ -644,7 +644,7 @@ ICA.addCapstone({
     { t:"Pick the reader, the decision and the moment", units:["e4u3", "e4u13"],
       how:[
         "Pick an issue you have studied in this track, then find the office that actually decides on it. Check the office’s own website to make sure it exists, see what it is responsible for, and note its current stated priorities, with the date you checked.",
-        "Write the decision as a question your reader can answer: “Should [office] do A, B or C by [date or event]?” If the honest answer is “that isn’t their decision”, change the reader or the question.",
+        "Write the decision as a question your reader can answer: “Should [office] do A, B or C by [date or event]?” If the answer is “that isn’t their decision”, change the reader or the question.",
         "Name the moment that makes it urgent (a summit, a budget, a vote, a review), and check its date on an official page.",
         "Profile your reader in three lines. What do they already know? What do they care about most (cost, legality, reputation, voters, partners)? How much time will they give you?",
         "Write one sentence on why this is a real puzzle with a real trade-off and not an obvious choice, using the puzzle-versus-topic test from Unit 3."
@@ -684,7 +684,7 @@ ICA.addCapstone({
         "Keep the total at 1,500–2,000 words, not counting sources and appendix. Real briefs are often shorter: the advice cited in Unit 8 is about two pages or 1,500 words. Yours is a little longer to show your evidence, and the summary page does the short version’s job.",
         "Include one chart or table that you made yourself from official data in your spreadsheet, with a title that states its message, the units, the years and the source under it.",
         "Write the **one-page summary last**, in 300–400 words. It should give the decision, the key messages, each option in one line, the recommendation and the next step.",
-        "Follow the style rules from Unit 8: plain words, short paragraphs, headings that tell the story, every number with its source and date, honest [[hedging]], and evidence kept visibly separate from recommendation. Date every changeable fact “as of [month year]”.",
+        "Follow the style rules from Unit 8: plain words, short paragraphs, headings that tell the story, every number with its source and date, clear [[hedging]], and evidence kept visibly separate from recommendation. Date every changeable fact “as of [month year]”.",
         "If you used AI tools, add a one-line [[ai-disclosure|AI disclosure]] saying which tool and what for."
       ],
       write:"Title… Key messages… Words per section… My chart or table and its source… What goes on the summary page… My AI disclosure line (or “No AI tools used”)…" },

@@ -11,7 +11,7 @@ ICA.addUnit({
   "Make room in your mind when a task is too much at one time",
   "Explain why we forget, and what helps a memory come back",
   "Check what you really know with a short check after a wait",
-  "Answer popular learning myths kindly, with evidence",
+  "Answer popular learning myths with evidence",
   "Look at how you study now, and choose one thing to change"
  ],
  "read": [],
@@ -340,7 +340,7 @@ ICA.addUnit({
     "Say what learning is, in your own words",
     "Tell the difference between doing well today and having learned",
     "Name something you’ve already learned as an adult, and how you did it",
-    "Choose one small thing that you’d like to learn next"
+    "Choose one thing that you’d like to learn next"
    ],
    "hook": {
     "q": "London’s taxi drivers have to learn the city’s streets by heart. It usually takes years. Researchers scanned the brains of trainees before and after. What did they see in the people who qualified?",
@@ -467,7 +467,7 @@ ICA.addUnit({
     {
      "h": "What this course promises, and what it doesn’t",
      "body": [
-      "It promises plain words, small steps and honest evidence. When many good studies support a method, you’ll hear it. When experts disagree, you’ll hear that too.",
+      "It promises plain words, small steps and evidence. When many good studies support a method, you’ll hear it. When experts disagree, you’ll hear that too.",
       "It can’t promise that learning will be fast, or always fun. It also can’t give you more hours. What it can do is help the time you have leave more behind.",
       "This first unit looks at what happens when you learn. The next units turn that into methods: remembering, reading, planning, practicing, and learning with other people. You can go slowly, stop, and come back. The lesson pages will wait for you."
      ]
@@ -491,10 +491,10 @@ ICA.addUnit({
      "body": [
       "Here’s how it might look for someone who moved to a new country:",
       {
-       "ex": "**Then:** I couldn’t talk to the pharmacist. I pointed at things. **Now:** I can say what I need, and understand most of the answer. **How:** I prepared one sentence before each visit. I got it wrong a few times. She corrected me kindly. I went about every two weeks.",
+       "ex": "**Then:** I couldn’t talk to the pharmacist. I pointed at things. **Now:** I can say what I need, and understand most of the answer. **How:** I prepared one sentence before each visit. I got it wrong a few times. She corrected me politely. I went about every two weeks.",
        "label": "Example"
       },
-      "Look at the third line. There’s no talent in it, and no special trick. There’s a clear need, real tries, a kind correction, and some time between visits. You’ll meet every one of these again in this course, with the research behind it.",
+      "Look at the third line. There’s no talent in it, and no special trick. There’s a clear need, real tries, a polite correction, and some time between visits. You’ll meet every one of these again in this course, with the research behind it.",
       "Does your third line name something that you **did**, beyond reading or listening? Underline it. You already have one method that suits your life."
      ]
     },
@@ -822,7 +822,7 @@ ICA.addUnit({
        "lead": "From an earlier lesson: learning has three parts. Look away from the page, and try to say them."
       },
       "Ready? A **change**, that **lasts**, and that you can **use later**. If you found one or two, good. Pulling them out was useful, even if it felt slow.",
-      "Now a small experiment. Read the next line **once**, at normal speed. Then cover it and write down what you remember.",
+      "Now an experiment. Read the next line **once**, at normal speed. Then cover it and write down what you remember.",
       {
        "ex": "R 8 K 3 V 6 P 1 M 9",
        "mono": true,
@@ -909,7 +909,7 @@ ICA.addUnit({
         ],
         [
          "One new thing at a time",
-         "Learn the new machine with an easy order, not with the hardest one."
+         "Learn the new machine with an easy order."
         ],
         [
          "Learn the pieces first",
@@ -917,7 +917,7 @@ ICA.addUnit({
         ],
         [
          "Put things that belong together side by side",
-         "Write the label on the picture, not on another page."
+         "Write the label on the picture itself."
         ],
         [
          "Finish, then switch",
@@ -1314,7 +1314,7 @@ ICA.addUnit({
       },
       "What’s in the middle? Which way does the face look, if there’s a face? Where’s the number? What’s written along the edge? Then take out a real one and compare. If you rarely use cash, draw the front of your favorite app or your bus card.",
       "It’s funny how little is there, isn’t it? And there’s nothing wrong with you. You know the color and the size, because those help you pay. The rest probably never got into the storeroom.",
-      "There’s a hopeful side too. In a later study, people looked at an unfamiliar coin for one minute, on purpose. They remembered it better than the coin that they saw all the time, even a week later.",
+      "There’s a hopeful side too. In a later study, people looked at an unfamiliar coin for one minute, trying to remember it. They remembered it better than the coin that they saw all the time, even a week later.",
       "This small drawing shows the first rule of memory. **A memory has to be made. It doesn’t appear by itself because something was in front of your eyes.**"
      ]
     },
@@ -1375,7 +1375,7 @@ ICA.addUnit({
       },
       "What can you take from it? Forgetting starts quickly and then slows down. So the first days after learning are a good time to come back, and a short visit is enough to help. Unit 2 shows you how to plan those visits.",
       "What can’t you take from it? A number for your own life. This was **one** person, with syllables that mean nothing. You learn things with meaning, links and use, so your curve will look different. If a website tells you exactly what percent everybody forgets in a day, be careful.",
-      "There’s a kind message here too. Ebbinghaus measured how fast he could *relearn*. Something that seems gone can often be learned again in less time. Did you speak a language as a child, or play the drums at sixteen? You may not be starting from zero."
+      "Ebbinghaus also measured how fast he could *relearn*. Something that seems gone can often be learned again in less time. Did you speak a language as a child, or play the drums at sixteen? You may not be starting from zero."
      ]
     },
     {
@@ -1398,7 +1398,7 @@ ICA.addUnit({
      "h": "Lost and changed memories",
      "body": [
       "Forgetting has a good side. You don’t need every parking space that you’ve ever used, only today’s. A store that kept everything would be hard to search.",
-      "Memories also change. When you remember, you don’t press *play* on a video. You build the scene again from pieces, and sometimes a wrong piece gets in. So two honest sisters can remember the same wedding differently, and both feel sure. For anything important, a note made on the day is a good friend.",
+      "Memories also change. When you remember, you don’t press *play* on a video. You build the scene again from pieces, and sometimes a wrong piece gets in. So two sisters can remember the same wedding differently, and both feel sure. For anything important, a note made on the day is a good friend.",
       "All of this is ordinary forgetting. If your memory has changed in a way that worries you, or it’s making daily life hard, talk to a health professional. No online lesson can do that job."
      ]
     },
@@ -1442,7 +1442,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Real life isn’t always this neat, and two steps can go wrong together. The question is still useful. *Did I make it, keep it, or can’t I find it?* It’s a kinder question than “What’s wrong with me?”, and it gives you something to do."
+      "Real life isn’t always this neat, and two steps can go wrong together. The question is still useful. *Did I make it, keep it, or can’t I find it?* It’s a more useful question than “What’s wrong with me?”, and it gives you something to do."
      ]
     },
     {
@@ -1718,7 +1718,7 @@ ICA.addUnit({
       "write": "The cue was… It brought back…"
      }
     ],
-    "proof": "One small memory that you made, visited and used, with a note about what helped, or a few lines about a cue."
+    "proof": "One memory that you made, visited and used, with a note about what helped, or a few lines about a cue."
    },
    "read": [
     {
@@ -2223,7 +2223,7 @@ ICA.addUnit({
     "Explain three popular learning myths, and the true part inside each one",
     "Choose a method by looking at the task, not at your “type”",
     "Say what research has found about adults and older people who learn",
-    "Ask three calm questions about any claim on learning"
+    "Ask three questions about any claim on learning"
    ],
    "hook": {
     "q": "In 2012, a study gave teachers in parts of the United Kingdom and the Netherlands a list of statements about the brain. Some of them were popular myths. About how many of the myths did the teachers believe?",
@@ -2233,7 +2233,7 @@ ICA.addUnit({
      "All of them"
     ],
     "answer": 1,
-    "reveal": "**About half: 49%.** There were 242 teachers, and they were *interested* in the brain. That’s the surprising part. Caring about a subject brings you a lot of information about it, and some of that information is wrong. So this lesson isn’t about silly people. It’s about good stories that spread easily."
+    "reveal": "**About half: 49%.** There were 242 teachers, and they were *interested* in the brain. That’s the surprising part. Caring about a subject brings you a lot of information about it, and some of that information is wrong. So this lesson is about good stories that spread easily."
    },
    "learn": [
     {
@@ -2289,7 +2289,7 @@ ICA.addUnit({
       "In this story, left-brained people are logical and good with numbers. Right-brained people are creative and warm. It makes a fun quiz.",
       "The true part is this: some jobs in the brain use one side more than the other. For most people, language uses the left side more.",
       "But does a *person* use one side more? In 2013, researchers looked at brain scans of 1,011 people between 7 and 29 years old. Some networks did lean to one side. But they found no sign of people whose whole brain leaned left or right.",
-      "So the accountant who paints and the poet who loves spreadsheets aren’t exceptions. They’re using a whole brain, like you. “I’m not a math person” isn’t written in one half of your head."
+      "So the accountant who paints and the poet who loves spreadsheets are both using a whole brain, like you. “I’m not a math person” isn’t written in one half of your head."
      ]
     },
     {
@@ -2310,7 +2310,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Three calm questions for any claim",
+     "h": "Three questions for any claim",
      "body": [
       "You’ll meet new learning myths, because people keep making them. These questions help, and they work without a computer:",
       {
@@ -2343,7 +2343,7 @@ ICA.addUnit({
        "label": "One good answer"
       },
       "The preference stayed, and so did the real difficulty. The label went, and a plan took its place. A label closes a door. *“I lose the thread”* is a problem that you can work on.",
-      "Now go back to your four statements. The research doesn’t support any of them as they’re written. Did an answer change? That’s learning, and you did it on purpose."
+      "Now go back to your four statements. The research doesn’t support any of them as they’re written. Did an answer change? That’s learning, and you planned it."
      ]
     },
     {
@@ -2384,7 +2384,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Let the task choose the method, not a label. You have a whole brain, and it can still learn."
+       "key": "Let the task choose the method. You have a whole brain, and it can still learn."
       },
       "Read more in {{study-learning-myths}}.",
       {
@@ -2556,7 +2556,7 @@ ICA.addUnit({
      "id": "s1u1-l5-x6",
      "after": 5,
      "type": "order",
-     "q": "Someone sends you a poster: “Drink water through the left side of your mouth to wake up your logical brain!” Put the calm check from this lesson in order.",
+     "q": "Someone sends you a poster: “Drink water through the left side of your mouth to wake up your logical brain!” Put the check from this lesson in order.",
      "items": [
       {
        "t": "Say in plain words what the poster claims",
@@ -2580,11 +2580,11 @@ ICA.addUnit({
      "id": "s1u1-l5-x7",
      "after": 3,
      "type": "explain",
-     "q": "A neighbor of seventy says, “I’d love to learn the accordion, but I’m too old.” Write a kind and honest answer.",
+     "q": "A neighbor of seventy says, “I’d love to learn the accordion, but I’m too old.” Write a truthful answer.",
      "size": "3–4 sentences",
-     "model": "It may take more repeats than it did at twenty, and that’s fine. In one study, older adults learned quilting and photography, and their memory for events got better too. It was a small study, but people your age do learn new things. What song would you play first?",
+     "model": "It may take more repeats than it did at twenty. In one study, older adults learned quilting and photography, and their memory for events got better too. It was a small study, but people your age do learn new things. What song would you play first?",
      "points": [
-      "Is kind and doesn’t promise too much",
+      "Doesn’t promise too much",
       "Says that slower isn’t the same as too late",
       "Gives a reason, an example or a first step"
      ]
@@ -2659,7 +2659,7 @@ ICA.addUnit({
    "goals": [
     "Describe how you learn at the moment, with three real examples",
     "See which parts take things in, and which parts bring them back out",
-    "Choose one small change, and tie it to a moment in your day",
+    "Choose one change, and tie it to a moment in your day",
     "Set a day to look back"
    ],
    "hook": {
@@ -2677,11 +2677,11 @@ ICA.addUnit({
      "h": "What you’ll make today",
      "body": [
       {
-       "lead": "Find one sheet of paper. When you finish, it’ll show how you learn now, and one small thing you’ll try."
+       "lead": "Find one sheet of paper. When you finish, it’ll show how you learn now, and one thing you’ll try."
       },
       "Before we start, one question from an earlier lesson. In Lesson 4, what was the **feeling of knowing**, and why can it mislead you? Say it aloud in a sentence. Then read on.",
       "You might have said: *It’s the feeling that something is familiar and easy. It comes from following along, so it can’t show me what I can do alone.* If you said something close, good. If nothing came, you’ve found a place for a second visit. That’s useful too.",
-      "Today isn’t an inspection. You’re drawing a map of what you do now, so that you can choose where to go. If you haven’t studied for years, that’s fine. Use anything that you learned lately: a phone, a recipe, a route, a job."
+      "Today isn’t an inspection. You’re drawing a map of what you do now, so that you can choose where to go. If you haven’t studied for years, use anything that you learned lately: a phone, a recipe, a route, a job."
      ]
     },
     {
@@ -2693,7 +2693,7 @@ ICA.addUnit({
         "**What** did you want to learn?",
         "**What did you do?** Write verbs: *read, watched, copied, asked, tried, repeated.*",
         "**When and where?** On the bus, at midnight, in the break.",
-        "**How did you check?** If you didn’t, write *no check*. Most honest tables have a few of those."
+        "**How did you check?** If you didn’t, write *no check*. Most tables have a few of those."
        ]
       },
       "You don’t need exact times. A rough memory is enough."
@@ -2763,7 +2763,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Step 3: choose one small change",
+     "h": "Step 3: choose one change",
      "body": [
       "Choose **one** line from this table, the one that fits your circle. Leave the others for later.",
       {
@@ -2794,7 +2794,7 @@ ICA.addUnit({
         ],
         [
          "Phone messages in between",
-         "Finish one small part, then look."
+         "Finish one part, then look."
         ]
        ]
       },
@@ -3009,7 +3009,7 @@ ICA.addUnit({
      "id": "s1u1-l6-x5",
      "after": 4,
      "type": "match",
-     "q": "Somebody has noted how they study. Match each problem with a small change that fits.",
+     "q": "Somebody has noted how they study. Match each problem with a change that fits.",
      "pairs": [
       [
        "Only reading, no trying",

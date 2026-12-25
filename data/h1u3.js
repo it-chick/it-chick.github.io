@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 3,
  "title": "Choosing, Renting and Sharing a Home",
  "icon": "🔑",
- "blurb": "From the first ad to the first shared dinner: find a home that fits, read the agreement, see the real cost, share it kindly, and keep everyone in it safe.",
+ "blurb": "From the first ad to the first shared dinner: find a home that fits, read the agreement, see the real cost, share it fairly, and keep everyone in it safe.",
  "goals": [
   "Compare ways to have a home, without ranking them",
   "Read a rental agreement, and find its hidden costs and its most important date",
@@ -462,11 +462,11 @@ ICA.addUnit({
         [
          "With family",
          "Help close by, shared meals and care",
-         "Clear talk about money, space and quiet"
+         "Clear talk about money, space and noise"
         ]
        ]
       },
-      "Look at the word “often.” Laws, buildings and people change the answer. A kind landlord and a leaking roof can both turn up anywhere.",
+      "Look at the word “often.” Laws, buildings and people change the answer. A friendly landlord and a leaking roof can both turn up anywhere.",
       {
        "h": "Your turn"
       },
@@ -497,7 +497,7 @@ ICA.addUnit({
     {
      "h": "Find your own “must” and “nice”",
      "body": [
-      "A home search is calmer with two short lists. A **must** is something you can’t live without. A **nice** is something you’d enjoy.",
+      "A home search is easier with two short lists. A **must** is something you can’t live without. A **nice** is something you’d enjoy.",
       "Musts are often plain: a trip to work of under 40 minutes, no stairs, a landlord who accepts the cat. Nices can be lovely: morning sun, a balcony for basil, a kitchen window.",
       {
        "tip": "Keep the must list to five things or fewer. If everything is a must, nothing helps you choose."
@@ -802,7 +802,7 @@ ICA.addUnit({
        "lead": "You’ve found a place you like. The light is lovely, and somebody hands you nine pages and a pen."
       },
       "This is a good moment for a sentence you can use anywhere: **“Thank you. I’d like to read it at home, and I’ll answer tomorrow.”** A fair landlord will usually understand. Someone who can’t wait a day has told you something useful.",
-      "A [[life-lease|rental agreement]], also called a lease, isn’t a test of your character. It’s a list of promises in two directions. You only need to find out what they are.",
+      "A [[life-lease|rental agreement]], also called a lease, is a list of promises in two directions. You only need to find out what they are.",
       {
        "tip": "If the agreement is in a language that you read slowly, ask for time and for a translation. Sign only what you understand. A tenants’ association, a legal aid office or a student housing office may read it with you."
       },
@@ -904,7 +904,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "That is 240 units more than the ad said. The train pass isn’t in any agreement. It’s still part of this home’s cost, because another home would need another pass.",
+      "That is 240 units more than the ad said. No agreement mentions the train pass, but it’s part of this home’s cost, because another home would need another pass.",
       {
        "h": "Small words that can cost money"
       },
@@ -1407,8 +1407,8 @@ ICA.addUnit({
        "ol": [
         "**Ask which costs can be paid later.** A deposit in two or three parts is a normal question.",
         "**Ask what each fee is for.** Some countries limit agency fees, or say who must pay them.",
-        "**Borrow the van, not the money.** Three friends, a handcart and a pot of soup have moved many homes.",
-        "**Buy for three days, not for ten years.** Bed, light, soap, one pan, one curtain. The rest can wait for a secondhand find.",
+        "**Borrow a van instead of money.** Three friends, a handcart and a pot of soup have moved many homes.",
+        "**Buy for the first three days.** Bed, light, soap, one pan, one curtain. The rest can wait for a secondhand find.",
         "**Take over what’s there.** The last tenant may be happy to leave a shelf or a washing machine."
        ]
       },
@@ -1529,7 +1529,7 @@ ICA.addUnit({
          "It may take weeks to come back. Don’t plan the next move with it."
         ],
         [
-         "Skipping photos because the landlord is kind",
+         "Skipping photos because the landlord is friendly",
          "Kind people forget, too. A page helps both of you."
         ],
         [
@@ -1804,7 +1804,7 @@ ICA.addUnit({
      "More than 100%: both claimed a bit extra"
     ],
     "answer": 2,
-    "reveal": "**More than 100%.** Michael Ross and Fiore Sicoly explained it with memory. You remember the pan you scrubbed, because you were there. You may never have seen the other person take out the trash. So “I do everything here!” can be an honest feeling on both sides of the kitchen."
+    "reveal": "**More than 100%.** Michael Ross and Fiore Sicoly explained it with memory. You remember the pan you scrubbed, because you were there. You may never have seen the other person take out the trash. So “I do everything here!” can be a real feeling on both sides of the kitchen."
    },
    "learn": [
     {
@@ -1822,7 +1822,7 @@ ICA.addUnit({
      "h": "Put the invisible work on paper",
      "body": [
       "Sit down together with snacks. For ten minutes, everybody writes jobs on small pieces of paper, one job per piece. Don’t discuss yet.",
-      "You’ll find the usual ones: dishes, floors, trash. Then the quiet ones appear.",
+      "You’ll find the usual ones: dishes, floors, trash. Then the hidden ones appear.",
       {
        "list": [
         "Noticing that the soap is nearly finished",
@@ -1984,7 +1984,7 @@ ICA.addUnit({
         ],
         [
          "Counting every spoon",
-         "Look at the whole month. Leave some room for kindness."
+         "Look at the whole month. Leave some room for exceptions."
         ]
        ]
       },
@@ -2192,7 +2192,7 @@ ICA.addUnit({
     "intro": "This works for a family, a couple, housemates, or your own life alone. You don’t need to write names.",
     "tasks": [
      {
-      "t": "Make the quiet work visible",
+      "t": "Make the hidden work visible",
       "how": [
        "For one day, note each small job that you do for your home.",
        "Mark the ones that nobody else would notice.",
@@ -2204,7 +2204,7 @@ ICA.addUnit({
      {
       "t": "Write one line for a house agreement",
       "how": [
-       "Choose one small thing that causes friction at home, or in a shared place you know.",
+       "Choose one thing that causes friction at home, or in a shared place you know.",
        "Write what, when and who, in one sentence.",
        "Check it: would a guest understand it?"
       ],
@@ -2254,12 +2254,12 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "One calm hour",
+     "h": "One hour",
      "body": [
       {
        "lead": "Safety at home is mostly small and boring: a button to press, a door to keep clear, a bag on a shelf."
       },
-      "You can do most of this lesson in one calm hour, with a cup of something warm next to you. Then you can forget about it for a month.",
+      "You can do most of this lesson in one hour, with a cup of something warm next to you. Then you can forget about it for a month.",
       "We’ll go through the home in the order that matters: alarms, ways out, gas and air, electricity, and the bag."
      ]
     },
@@ -2350,7 +2350,7 @@ ICA.addUnit({
       {
        "warn": "**If you smell gas:** put out flames, and don’t light anything. Don’t touch switches or plugs, because a spark is enough. Don’t ring a doorbell or use a phone inside. Get everyone out, and call the gas emergency line or the fire service **from outside**."
       },
-      "Should you open the windows, or close the gas valve? Official advice differs. Ireland’s gas network says yes to both. Some services in the United States say to leave at once and touch nothing. So go first, and don’t lose time. Read your own gas company’s advice today, while everything is calm.",
+      "Should you open the windows, or close the gas valve? Official advice differs. Ireland’s gas network says yes to both. Some services in the United States say to leave at once and touch nothing. So go first, and don’t lose time. Read your own gas company’s advice today, before anything happens.",
       "Gas pipes, boilers and wiring in the wall are jobs for a qualified professional. That’s true even if you’re handy.",
       "For electricity, your eyes, ears and nose are good tools.",
       {
@@ -2705,7 +2705,7 @@ ICA.addUnit({
      "id": "h1u3-l5-x7",
      "after": 1,
      "type": "explain",
-     "q": "A neighbor wants to use a charcoal grill in the kitchen, because it’s raining. Explain kindly why that’s dangerous.",
+     "q": "A neighbor wants to use a charcoal grill in the kitchen, because it’s raining. Explain why that’s dangerous.",
      "model": "I know you were looking forward to it! But charcoal gives off carbon monoxide, and you can’t see it or smell it. An open window isn’t enough. People get a headache, feel sick, and can pass out before they understand why. Let’s cook it on the stove tonight, and grill outside when the rain stops.",
      "points": [
       "Names carbon monoxide",
@@ -2919,7 +2919,7 @@ ICA.addUnit({
        "warn": "**Call the emergency number** after a blow to the head if the person: passed out, even for a moment · is very sleepy or hard to wake · is confused, or can’t remember what happened · vomits more than once · has a seizure · has trouble seeing, speaking, walking or understanding · has clear liquid or blood coming from the ears or nose · has a very bad headache, or one that gets worse · has a numb or weak arm or leg · suddenly behaves in a strange way · fell from more than a meter (3 ft) or five stairs. Call for a baby under one with any bruise, swelling or large cut on the head, too."
       },
       "Get medical advice the same day for a small child, an older person, anyone who takes blood thinners, and anyone who has been drinking alcohol. Get it for dizziness or a single time of vomiting, too.",
-      "It’s fine to rest and sleep, if there are no warning signs and someone is close by. Driving and sports wait until they feel fully well. Ask a doctor about contact sports."
+      "The person can rest and sleep, if there are no warning signs and someone is close by. Driving and sports wait until they feel fully well. Ask a doctor about contact sports."
      ]
     },
     {

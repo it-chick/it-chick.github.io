@@ -63,7 +63,7 @@ ICA.addUnit({
     {h:"Where to find the words experts use", body:[
       "You can’t list synonyms you’ve never met. Good places to find the vocabulary of a field:",
       {list:[
-        "**Background sources**: an encyclopedia article, a textbook chapter, or an overview from a reputable organization. {{using-wikipedia|Wikipedia}} is fine for this. You are collecting words, not citing it.",
+        "**Background sources**: an encyclopedia article, a textbook chapter, or an overview from a reputable organization. You can use {{using-wikipedia|Wikipedia}} for this, because you are only collecting words.",
         "**Titles, abstracts and keywords of good papers.** Once you find one relevant paper, notice how it names your concepts and add its words to your table. Google Scholar’s own help page makes the same suggestion: if you’re new to a subject, pick up the terminology from secondary sources.",
         "**A database’s thesaurus.** Many databases tag every record with a fixed set of [[subject-heading|subject headings]] (a [[controlled-vocabulary|controlled vocabulary]]). Lesson 3 shows how to use them.",
         "**Librarians, teachers and colleagues.** Finding the right words is part of a librarian’s training, and many public and university libraries answer questions by chat or email.",
@@ -233,7 +233,7 @@ ICA.addUnit({
       {tip:"Title searches are good for a quick, precise first look. For a thorough search, title-and-abstract is the usual compromise: abstracts mention concepts that titles leave out."}
     ]},
     {h:"Same idea, different syntax", body:[
-      "Here is how four free tools handle the same ideas. The information comes from their help pages and documentation (checked November 2026). Google Scholar’s `OR` and minus sign are documented in university library guides, not in Scholar’s own help. The ideas carry over to other tools. The details don’t.",
+      "Here is how four free tools handle the same ideas. The information comes from their help pages and documentation (checked November 2026). Google Scholar’s `OR` and minus sign are documented only in university library guides. The ideas carry over to other tools. The details don’t.",
       {table:[
         ["Tool","Combining words","Phrases","Truncation"],
         ["Google Scholar","Spaces act as AND; `OR` works; a minus sign excludes. Parentheses aren’t documented.","Quotation marks","None (some word forms matched automatically)"],
@@ -408,7 +408,7 @@ ICA.addUnit({
       {h:"Common misconceptions"},
       {list:[
         "**“Google Scholar has everything.”** It’s broad, but it doesn’t say what it covers, and it misses things subject databases index carefully.",
-        "**“Free tools are low quality.”** PubMed and ERIC are free and carefully indexed. Quality depends on how a tool is built, not on its price.",
+        "**“Free tools are low quality.”** PubMed and ERIC are free and carefully indexed. Quality depends on how a tool is built.",
         "**“A database is just a website with articles.”** Most databases hold descriptions (records) of articles and link to the full text elsewhere.",
         "**“If my library doesn’t have it, I can’t get it.”** Interlibrary loan and open copies often solve that (Lesson 5)."
       ]}
@@ -611,7 +611,7 @@ ICA.addUnit({
       " ",
       {t:"Alerts can bring new matching papers to my inbox.", flag:false, why:"Dmitri got this one right. Google Scholar, PubMed and Semantic Scholar all offer alerts."}
     ]},
-    {id:"t4u2-l4-x8", type:"explain", q:"You have found one excellent 2018 paper on your topic. Explain how you could use it to find both older and newer relevant work, and why this can turn up papers your keyword searches missed.", size:"3–4 sentences", hint:"Citations point in two directions.", model:"I’d chase its citations in both directions. Backward: I’d read its introduction and reference list to find the earlier work it builds on, especially works several good papers cite. Forward: I’d use “Cited by” in Google Scholar or Semantic Scholar to see newer papers that cite it, and search within them for my concepts. This finds papers keyword searches miss, because it follows what researchers actually read and used, not the words in their titles.", points:["Describes backward chasing through the reference list (older work)", "Describes forward chasing with a “Cited by” feature (newer work)", "Explains that citations follow what researchers used, not the words they chose"]}
+    {id:"t4u2-l4-x8", type:"explain", q:"You have found one excellent 2018 paper on your topic. Explain how you could use it to find both older and newer relevant work, and why this can turn up papers your keyword searches missed.", size:"3–4 sentences", hint:"Citations point in two directions.", model:"I’d chase its citations in both directions. Backward: I’d read its introduction and reference list to find the earlier work it builds on, especially works several good papers cite. Forward: I’d use “Cited by” in Google Scholar or Semantic Scholar to see newer papers that cite it, and search within them for my concepts. This finds papers keyword searches miss, because it follows what researchers actually read and used.", points:["Describes backward chasing through the reference list (older work)", "Describes forward chasing with a “Cited by” feature (newer work)", "Explains that citations follow what researchers used"]}
    ],
    apply:{intro:"Grow your list from one good paper, then set things up so new work comes to you.", tasks:[
      {t:"Chase citations from a seed paper", how:["Pick the most relevant paper you’ve found so far.","Backward: read its introduction, pick three key works it cites, and look each one up in Google Scholar, Semantic Scholar or OpenAlex.","Forward: open its “Cited by” list in Google Scholar or the citations on its Semantic Scholar page. Note how many there are, then filter or search within them and pick three relevant newer papers.","Compare the citation counts the tools show for the seed paper."], write:"Seed paper… Backward finds… Forward finds… Citation counts in each tool…"},
@@ -695,7 +695,7 @@ ICA.addUnit({
         "Your library: university login or public library card.",
         "Interlibrary loan through your library.",
         "Email the corresponding author.",
-        "Still nothing? Use what you can read (the abstract, other papers that cite it), and be honest. Never cite a paper as though you had read it in full when you have only seen the abstract."
+        "Still nothing? Use what you can read (the abstract, other papers that cite it), and say which parts you couldn’t read. Never cite a paper as though you had read it in full when you have only seen the abstract."
       ]},
       {h:"Common misconceptions"},
       {list:[
@@ -828,7 +828,7 @@ ICA.addUnit({
      {t:"PubMed’s Free full text filter, then library databases, interlibrary loan and authors", ok:true, why:"PubMed is free, carefully indexed for health, and has a filter for free copies. After that, Thandiwe can legally try her library’s databases, then interlibrary loan, then the authors."},
      {t:"Buy every paywalled article she finds, since public libraries can’t help with research", why:"Many public libraries give cardholders access to databases and interlibrary loan. There are often free copies too."},
      {t:"Read only abstracts, and cite the papers as if she had read them in full", why:"Thandiwe would mislead her readers if she cited a paper as if she’d read all of it. She also has legal ways to get the full text."}]},
-   {id:"t4u2-cp12", lesson:"t4u2-l5", level:3, q:"Yuki has tried every legal route for a key paper: no free copy, no library access, interlibrary loan failed and the author hasn’t replied. She can read only the abstract. What is the honest way forward?", options:[
+   {id:"t4u2-cp12", lesson:"t4u2-l5", level:3, q:"Yuki has tried every legal route for a key paper: no free copy, no library access, interlibrary loan failed and the author hasn’t replied. She can read only the abstract. What can Yuki do without misleading readers?", options:[
      {t:"Cite the paper as usual, adding details she guesses from the abstract", why:"If Yuki guesses details and cites the paper as if she’d read it, she misleads her readers. An abstract leaves out much of the method and the limits."},
      {t:"Use a shadow library just this once, since every legal route has failed", why:"Shadow libraries infringe copyright, and that doesn’t become acceptable because Yuki couldn’t find a legal copy."},
      {t:"Drop the whole topic, because she can’t read every paper on it", why:"Yuki doesn’t need to go that far. She can still use what she can read and be open about it."},

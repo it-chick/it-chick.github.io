@@ -5,14 +5,14 @@ ICA.addUnit({
   n:10,
   title:"Automating and debugging",
   icon:"🔧",
-  blurb:"Put Python to work on real files, then learn to find bugs calmly. In thirteen short lessons you save and read text files, find files by their paths, and total up spreadsheet data. You rename and sort many files with a program that shows its plan before it changes anything. Then you read errors from the bottom up, look inside running code with print and a debugger, and learn what to do when you are stuck. Every lesson shows an example first, then asks you to type and run code yourself, on a phone or a computer.",
+  blurb:"Put Python to work on real files, then learn to find bugs. In thirteen short lessons you save and read text files, find files by their paths, and total up spreadsheet data. You rename and sort many files with a program that shows its plan before it changes anything. Then you read errors from the bottom up, look inside running code with print and a debugger, and learn what to do when you are stuck. Every lesson shows an example first, then asks you to type and run code yourself, on a phone or a computer.",
   goals:[
    "Save and read text files with `with open(…)` and `encoding=\"utf-8\"`, and choose the mode `\"w\"`, `\"a\"`, `\"x\"` or `\"r\"` without wiping a file by accident",
    "Find files by their paths: absolute and relative paths, the working directory, and `pathlib`’s `Path`",
    "Read, total, group and write CSV files with the `csv` module, read spreadsheet exports safely, and save simple data as JSON",
    "Rename and sort many files safely: a dry run first, a backup, checks for name clashes, and a program that is safe to run twice",
    "Run a Python program from the command line and give it an option such as `--go`",
-   "Debug calmly: read a whole traceback, reproduce the bug, look inside with `print` and `repr`, explain the code to a rubber duck, and narrow it down by halves",
+   "Debug step by step: read a whole traceback, reproduce the bug, look inside with `print` and `repr`, explain the code to a rubber duck, and narrow it down by halves",
    "Check assumptions with `assert`, test edge cases, and step through code with a debugger",
    "Get unstuck: search errors well, read the documentation and `help()`, ask a clear question with a minimal example, and use AI assistants without handing over your thinking or your secrets"
   ],
@@ -646,7 +646,7 @@ ICA.addUnit({
     {
      h:"When the file isn’t there",
      body:[
-      "Reading a file that doesn’t exist stops the program. In the Lab you see `FileNotFoundError: [Errno 44] No such file or directory: 'todo.txt'`; on a computer it says `[Errno 2]`. There are two calm ways to deal with it.",
+      "Reading a file that doesn’t exist stops the program. In the Lab you see `FileNotFoundError: [Errno 44] No such file or directory: 'todo.txt'`; on a computer it says `[Errno 2]`. There are two ways to deal with it.",
       {h:"Check first with .exists()"},
       {
        code:"from pathlib import Path\n\np = Path(\"todo.txt\")\nif p.exists():\n    with open(p, encoding=\"utf-8\") as f:\n        print(f.read())\nelse:\n    print(\"No file yet:\", p)",
@@ -676,7 +676,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"In the Lab: `Saved in /home/pyodide/lab/notes/todo.txt`."
       },
-      "`mkdir` means “make directory”, like the shell command in Unit 6. `exist_ok=True` means “if the folder is already there, that’s fine”. Without it, a second run would stop with `FileExistsError`."
+      "`mkdir` means “make directory”, like the shell command in Unit 6. `exist_ok=True` means “if the folder is already there, continue without an error”. Without it, a second run would stop with `FileExistsError`."
      ]
     },
     {
@@ -709,7 +709,7 @@ ICA.addUnit({
         "**“If I read with UTF-8, the text is always right.”** Not if the file was saved garbled earlier."
        ]
       },
-      {key:"`\"a\"` adds, `\"x\"` refuses to overwrite, `.strip()` cleans each line, and `.exists()`, or `try` and `except`, handle a missing file calmly."}
+      {key:"`\"a\"` adds, `\"x\"` refuses to overwrite, `.strip()` cleans each line, and `.exists()`, or `try` and `except`, handle a missing file."}
      ]
     }
    ],
@@ -1630,7 +1630,7 @@ ICA.addUnit({
       },
       {
        list:[
-        "`DRY_RUN = True` at the top is a **switch**. Writing a setting’s name in capitals is a common habit: it tells readers “this is a setting, not a value that changes as the program runs”. While it is `True`, the script only prints.",
+        "`DRY_RUN = True` at the top is a **switch**. Writing a setting’s name in capitals is a common habit: it tells readers “this is a setting, and it doesn’t change while the program runs”. While it is `True`, the script only prints.",
         "`old.with_name(…)` gives a new path in the **same folder** with a different name. It doesn’t touch the disk: it is only a path.",
         "The `if new.exists()` check comes **first**, so a name clash is reported and skipped, in a dry run and in a real run.",
         "`old.rename(new)` renames the file on the disk. It only runs when `DRY_RUN` is `False`.",
@@ -1827,7 +1827,7 @@ ICA.addUnit({
        table:[
         ["Call", "If the new name is free", "If the new name is taken"],
         ["`old.rename(new)`", "Renames", "macOS, Linux and the Lab: silently replaces it. Windows: `FileExistsError`"],
-        ["`old.replace(new)`", "Renames", "Replaces it on every system, on purpose"]
+        ["`old.replace(new)`", "Renames", "Replaces it on every system"]
        ]
       },
       "So a renaming script should **check `new.exists()` itself** and decide what to do: skip, or stop. Don’t rely on whatever the operating system happens to do. And two of your **own** planned names can be the same, for example two photos taken in the same second that both become `2026-08-14-10-31.jpg`. The dry run is where you spot that.",
@@ -2036,7 +2036,7 @@ ICA.addUnit({
      "It asks whether to move the files"
     ],
     answer:1,
-    reveal:"No. `sys.argv` holds the words typed after `python3`, and `--go` isn’t among them, so `DRY_RUN` is `True`. Forgetting the option is safe: you have to ask for the real run on purpose. This lesson builds a folder-tidying script with this switch, and shows how to run scripts from a terminal."
+    reveal:"No. `sys.argv` holds the words typed after `python3`, and `--go` isn’t among them, so `DRY_RUN` is `True`. Forgetting the option is safe: you have to ask for the real run. This lesson builds a folder-tidying script with this switch, and shows how to run scripts from a terminal."
    },
    goals:[
     "Read a folder-sorting script that uses `iterdir()`, `is_file()`, `continue` and a dictionary of file types",
@@ -2273,7 +2273,7 @@ ICA.addUnit({
     ],
     proof:"A dry run and a real run of tidy.py from a terminal, and a second real run that changed nothing."
    },
-   read:[{book:"swc", where:"Chapter 1, section 1.6 “Shell Scripts”", note:"Shell scripts, not Python, but the idea of passing options to a script is the same."}, {book:"atbs", where:"Chapter 12, “Designing and Deploying Command Line Programs”: “Using the Terminal” and “Command Line Arguments”"}]
+   read:[{book:"swc", where:"Chapter 1, section 1.6 “Shell Scripts”", note:"These are shell scripts, but the idea of passing options to a script is the same."}, {book:"atbs", where:"Chapter 12, “Designing and Deploying Command Line Programs”: “Using the Terminal” and “Command Line Arguments”"}]
   },
   {
    id:"t2u9-l4",
@@ -2288,10 +2288,10 @@ ICA.addUnit({
      "Nothing: a program with no error message has no bug"
     ],
     answer:1,
-    reveal:"Print the values as the program runs. Some bugs stop a program with an error; others let it finish with a wrong answer, and only looking inside shows where it goes wrong. This lesson starts a calm routine for finding any bug: read the whole error, make the bug happen again, and look inside with `print`."
+    reveal:"Print the values as the program runs. Some bugs stop a program with an error; others let it finish with a wrong answer, and only looking inside shows where it goes wrong. This lesson starts a routine for finding any bug: read the whole error, make the bug happen again, and look inside with `print`."
    },
    goals:[
-    "Tell syntax errors, runtime errors and logic errors apart, and follow a calm debugging routine",
+    "Tell syntax errors, runtime errors and logic errors apart, and follow a debugging routine",
     "Read a whole traceback, including the calls that led to the error, and find where a bad value came from",
     "Reproduce a bug with the smallest input you can",
     "Look inside running code with `print(f\"{x=}\")` and `repr()`, and explain code line by line to a rubber duck"
@@ -2300,7 +2300,7 @@ ICA.addUnit({
     {
      h:"Bugs are normal: have a routine",
      body:[
-      {lead:"Every programmer writes bugs every day. The skill is not avoiding them; it is finding them calmly."},
+      {lead:"Every programmer writes bugs every day. The skill to learn is finding them."},
       "Think Python (section 1.7) warns that debugging can bring out strong feelings: anger, sadness, embarrassment. Expecting that helps. The computer isn’t being difficult; it does exactly what the code says, and your job is to find where that differs from what you meant. Bugs come in three kinds:",
       {
        table:[
@@ -2313,7 +2313,7 @@ ICA.addUnit({
       "Logic errors are the hardest to notice: nothing tells you they are there, so you only notice them if you know what the right answer should be. Whatever the kind, the same routine works:",
       {
        ol:[
-        "**Reproduce it**: make it happen again on purpose, with the smallest input you can.",
+        "**Reproduce it**: make it happen again, with the smallest input you can.",
         "**Read** the whole error message.",
         "**Locate** the line or step where things first go wrong.",
         "**Guess** why, then **test the guess**, for example with a `print`.",
@@ -2509,13 +2509,13 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Debug a program of your own on purpose, in the Python Lab.",
+    intro:"Debug a program of your own in the Python Lab.",
     tasks:[
      {
       t:"Break it, then find it",
       how:[
        "Take a program you wrote in this unit, such as the CSV total from Lesson 4 or the summary from Lesson 5.",
-       "Put one logic error in it on purpose (for example `=` instead of `+=`, or the wrong column name in an `if`), then put it aside for a while.",
+       "Put one logic error in it (for example `=` instead of `+=`, or the wrong column name in an `if`), then put it aside for a while.",
        "Come back, run it, and find the bug only with `print(f\"{x=}\")` lines and `repr()`. Explain each line out loud as you go.",
        "Write down the three things you printed and what each one showed."
       ],
@@ -2611,7 +2611,7 @@ ICA.addUnit({
        cap:"Prints `All tests passed`."
       },
       {h:"Your turn 2"},
-      "Type `tests.py` and run it: `All tests passed`. Now break `average` on purpose: change `len(numbers)` to `2`. Run it. Expected: `AssertionError` on **line 5**. The first test still passes (6 / 2 is 3), but `average([5])` gives 2.5, not 5. There is no message after `AssertionError:`, because these asserts have none. Put `len(numbers)` back.",
+      "Type `tests.py` and run it: `All tests passed`. Now break `average`: change `len(numbers)` to `2`. Run it. Expected: `AssertionError` on **line 5**. The first test still passes (6 / 2 is 3), but `average([5])` gives 2.5, not 5. There is no message after `AssertionError:`, because these asserts have none. Put `len(numbers)` back.",
       {
        lab:"pl-test",
        t:"The **Write tests with assert** challenge: this challenge decides that `average([])` should give 0, a third way to handle an empty list"
@@ -2641,7 +2641,7 @@ ICA.addUnit({
     {
      h:"Edge cases",
      body:[
-      "**[[edge-case|Edge cases]]** are the inputs at the edges of what a program expects. Many bugs hide there, so test them on purpose:",
+      "**[[edge-case|Edge cases]]** are the inputs at the edges of what a program expects. Many bugs hide there, so always test them:",
       {
        table:[
         ["Edge case", "What often happens"],
@@ -2896,7 +2896,7 @@ ICA.addUnit({
        list:[
         "Each pause shows the next line with `->` in front. As in Your turn 1, that line has **not run yet**.",
         "`l` lists the code around you, with `->` at the line you are paused on. `[EOF]` means “end of file”.",
-        "`q` quits. Python 3.14 and later first ask “Quitting pdb will kill the process. Quit anyway? [y/n]”: type `y`. Python 3.13 and earlier quit at once and print a short traceback ending in `bdb.BdbQuit`. That is normal: it only means you quit the debugger."
+        "`q` quits. Python 3.14 and later first ask “Quitting pdb will kill the process. Quit anyway? [y/n]”: type `y`. Python 3.13 and earlier quit at once and print a short traceback ending in `bdb.BdbQuit`. It only means you quit the debugger."
        ]
       },
       {h:"Your turn 3 · needs a computer, or Termux on Android"},
@@ -3073,7 +3073,7 @@ ICA.addUnit({
      h:"Being stuck is part of the work",
      body:[
       {lead:"Everyone who writes code gets stuck, many times a week. What differs is how quickly they get moving again."},
-      "Getting unstuck is a skill with steps, not a matter of being clever. The steps go from things you can do alone in a minute to things that need someone else’s time. Work down the ladder, and notice that several of the steps solve the problem on their own, before you ever ask anyone:",
+      "Getting unstuck is a skill with steps. The steps go from things you can do alone in a minute to things that need someone else’s time. Work down the ladder, and notice that several of the steps solve the problem on their own, before you ever ask anyone:",
       {
        fig:"<svg viewBox=\"0 0 340 380\"><defs><marker id=\"t2u9a3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0,0 L10,5 L0,10 z\"/></marker></defs><rect class=\"d-sage\" x=\"10\" y=\"10\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"28\">1. Read the whole error</text><text class=\"s\" x=\"22\" y=\"44\">bottom line first</text><rect class=\"d-sage\" x=\"10\" y=\"58\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"76\">2. Reproduce, print, explain</text><text class=\"s\" x=\"22\" y=\"92\">to a rubber duck</text><rect class=\"d-lup\" x=\"10\" y=\"106\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"124\">3. Search the error</text><text class=\"s\" x=\"22\" y=\"140\">shared words, not your names</text><rect class=\"d-lup\" x=\"10\" y=\"154\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"172\">4. Read the documentation</text><text class=\"s\" x=\"22\" y=\"188\">docs.python.org, help()</text><rect class=\"d-gold\" x=\"10\" y=\"202\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"220\">5. Make a minimal example</text><text class=\"s\" x=\"22\" y=\"236\">this often solves it by itself</text><rect class=\"d-gold\" x=\"10\" y=\"250\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"268\">6. Ask a person or an AI</text><text class=\"s\" x=\"22\" y=\"284\">code, error, expected vs got</text><path class=\"d-ink\" d=\"M300,22 L300,286\" stroke-width=\"2\" marker-end=\"url(#t2u9a3)\"/><text class=\"s\" x=\"286\" y=\"150\" text-anchor=\"middle\" transform=\"rotate(-90 286 150)\">more help, more time</text><rect class=\"d-rose\" x=\"10\" y=\"306\" width=\"320\" height=\"56\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"326\">At any step: stuck and tense?</text><text class=\"s\" x=\"22\" y=\"344\">Undo back to code that worked, or take</text><text class=\"s\" x=\"22\" y=\"358\">a break. Come back with fresh eyes.</text></svg>",
        alt:"A ladder of six steps. 1: read the whole error, bottom line first. 2: reproduce, print, explain to a rubber duck. 3: search the error, using shared words, not your own names. 4: read the documentation at docs.python.org or with help(). 5: make a minimal example, which often solves it by itself. 6: ask a person or an AI. Give the code, the error, and what you expected versus what you got. An arrow along the side shows the steps going from quick and alone to more help and more time. A box at the bottom says: at any step, if you’re stuck and tense, undo back to code that worked or take a break. Come back with fresh eyes.",
@@ -4923,7 +4923,7 @@ ICA.addUnit({
     id:"t2u9-q49",
     lesson:"t2u9-l7",
     level:3,
-    q:"Hana’s program reads `settings.txt`. The first time anyone runs it, the file doesn’t exist yet, and she wants a friendly message, not a crash. Which code fits?",
+    q:"Hana’s program reads `settings.txt`. The first time anyone runs it, the file doesn’t exist yet, and she wants a friendly message instead of a crash. Which code fits?",
     options:[
      {
       t:"`try:` around the `open()` and reading, then `except FileNotFoundError:` with the message",

@@ -60,7 +60,7 @@ ICA.addUnit({
       "Many studies combine sources: interviews with teachers plus the school’s policy documents plus a week of classroom observation. Comparing them is one form of [[triangulation|triangulation]], covered in Lesson 5."
     ]},
     {h:"Who takes part, and how many", body:[
-      "Qualitative studies rarely draw random samples. They choose participants **on purpose**, because those people know something about the question. They may be people who have lived the experience, people in different roles, or cases that differ in a revealing way. This is usually called purposive sampling (Unit 6 covers sampling designs). Imagine a study of how families manage a parent’s dementia. You might deliberately include spouses and adult children, urban and rural families, and families who do and don’t use paid care.",
+      "Qualitative studies rarely draw random samples. They choose **particular participants**, because those people know something about the question. They may be people who have lived the experience, people in different roles, or cases that differ in a revealing way. This is usually called purposive sampling (Unit 6 covers sampling designs). Imagine a study of how families manage a parent’s dementia. You might deliberately include spouses and adult children, urban and rural families, and families who do and don’t use paid care.",
       "How many? There is no formula. Hurst’s textbook says there are “no hard-and-fast rules”. The number should be whatever suits the particular study. The book also notes that beginning researchers rarely include more than thirty to fifty people. Many researchers stop recruiting when new interviews stop adding anything new. This idea is called [[data-saturation|saturation]]. Lesson 5 explains it and the debate around it.",
       {warn:"Don’t judge a qualitative study only by its sample size. Ask instead: did the participants suit the question, did the researcher describe them clearly, and are the claims limited to what that group can support?"}
     ]},
@@ -68,7 +68,7 @@ ICA.addUnit({
       "A thermometer works the same whoever holds it. An interview doesn’t: what people tell you depends partly on who you are, how you ask and how you listen. A young researcher and an older one may hear different stories from the same retired miners. For this reason qualitative researchers often describe themselves as part of the research instrument.",
       "Researchers do not hide this. They explain it. [[reflexivity|Reflexivity]] means examining how your own background, assumptions and relationships shape the research at every stage, and telling readers about it. Your [[positionality|positionality]] is where you stand in relation to the people and the topic. It includes whether you are an insider or an outsider, and your age, gender, class, language and professional role.",
       {ex:"Lucía, a former teacher, is interviewing teachers about a new curriculum. Being an insider helps her build trust and understand jargon. It also means teachers may assume she already knows things and leave them unsaid, and she may share their frustrations. She keeps a reflexive journal, asks “what would an outsider not understand here?” and reports her background in the methods section.", label:"Example: positionality"},
-      {key:"In qualitative research, the aim isn’t to remove the researcher from the study. It’s to be open and systematic about how the researcher shaped it."}
+      {key:"In qualitative research, the aim is to be open and systematic about how the researcher shaped the study."}
     ]},
     {h:"Ethics from the start", body:[
       "Qualitative research is close to people. Participants share personal stories, sometimes painful ones. A few vivid details can make someone recognizable even without their name. So ethics shapes every decision, from recruitment to publication. The sociology primer introduced the basics: [[informed-consent|informed consent]], [[confidentiality|confidentiality]], [[anonymity|anonymity]] and [[ethics-committee|ethics review]] (see {{research-ethics}}). Unit 9 covers ethics and data protection in depth.",
@@ -129,12 +129,12 @@ ICA.addUnit({
       {t:"You need to estimate the proportion of adults who own a bicycle", why:"To estimate a proportion, you need a representative survey, and that’s a quantitative design."},
       {t:"You want to see how a policy is carried out day to day in real workplaces", ok:true, why:"Observation and interviews are good ways to see how something happens in its real setting."}
     ]},
-    {id:"t4u7-l1-x7", type:"explain", q:"A critic says: “Your study only interviewed 18 nurses about night shifts, so the findings are useless.” Explain how you would answer, saying what your study can and can’t claim.", size:"3–4 sentences", hint:"What kind of question is a qualitative study trying to answer?", model:"A qualitative study isn’t trying to estimate how common something is, so a small sample isn’t a flaw in itself. Interviews with 18 nurses chosen on purpose can show in depth how night shifts disrupt family life and which mechanisms matter. What the study can’t claim is a percentage, such as “40% of nurses feel this way”. By describing the participants and setting clearly, it lets readers judge whether the findings fit their own setting.", points:["Says qualitative research aims at depth and understanding, not population estimates", "Says what the study can show (how or why, mechanisms, meanings)", "Says what it can’t claim (percentages or how common)", "Mentions readers judging fit with their own setting, or purposive choice of participants"]}
+    {id:"t4u7-l1-x7", type:"explain", q:"A critic says: “Your study only interviewed 18 nurses about night shifts, so the findings are useless.” Explain how you would answer, saying what your study can and can’t claim.", size:"3–4 sentences", hint:"What kind of question is a qualitative study trying to answer?", model:"A qualitative study isn’t trying to estimate how common something is, so a small sample isn’t a flaw in itself. Interviews with 18 nurses, chosen because they know night work, can show in depth how night shifts disrupt family life and which mechanisms matter. What the study can’t claim is a percentage, such as “40% of nurses feel this way”. By describing the participants and setting clearly, it lets readers judge whether the findings fit their own setting.", points:["Says qualitative research aims at depth and understanding, not population estimates", "Says what the study can show (how or why, mechanisms, meanings)", "Says what it can’t claim (percentages or how common)", "Mentions readers judging fit with their own setting, or purposive choice of participants"]}
    ],
    apply:{intro:"Practice thinking like a qualitative researcher. Nothing here involves collecting data from strangers.", tasks:[
      {t:"Turn a “how many” question into a “how” question", how:["Pick a topic you care about (for example, public transport, learning a language, caring for a pet, starting a small business).","Write one quantitative question about it (“How many…?”, “What percentage…?”).","Now write two qualitative questions about the same topic (“How do… experience…?”, “How do… decide…?”).","For each qualitative question, note which kind of data you’d collect (interviews, observation, documents…) and who you’d want to hear from, and why."], write:"Topic… Quantitative question… Qualitative question 1, data and participants… Qualitative question 2, data and participants…"},
      {t:"Read the methods of a published qualitative study", how:["Search Google Scholar, or an open-access index such as DOAJ or PubMed Central (for health topics). Search for your topic plus “qualitative” or “interviews” or “thematic analysis”.","Choose one free full-text article. A university login gives access to more, but plenty are open access.","Find these things: the research question, who took part and how they were chosen, how data were collected, how they were analyzed, and anything the authors say about their own position.","Note one claim the study can support and one it can’t."], write:"Article (authors, year, title)… Question… Participants and how chosen… Data… Analysis… Researcher position… A claim it supports… A claim it can’t…"},
-     {t:"Write a short positionality note", how:["Choose a topic you might research one day.","Write five sentences. What experience do you have of it? What do you already believe about it? How might participants see you? What might you notice easily? What might you miss?","Keep it private. This is practice in reflexivity, not a confession."], write:"My topic… My experience… What I already believe… How participants might see me… What I might miss…"}
+     {t:"Write a short positionality note", how:["Choose a topic you might research one day.","Write five sentences. What experience do you have of it? What do you already believe about it? How might participants see you? What might you notice easily? What might you miss?","Keep it private. This is practice in reflexivity."], write:"My topic… My experience… What I already believe… How participants might see me… What I might miss…"}
    ], proof:"A pair of quantitative and qualitative questions on one topic. Notes on the methods and limits of a real qualitative article. A short positionality note."},
    read:[
     {book:"hurst", where:"Chapter 1, “Introduction”, and Chapter 10, “Introduction to Data Collection Techniques”"},
@@ -152,7 +152,7 @@ ICA.addUnit({
       "The sociology primer introduced interview formats (see {{survey-research}}). Here is a fuller picture.",
       {table:[["Type","How it works","Best for"],["Structured","The same questions, in the same order and wording, for everyone","Comparing answers across many people; close to a spoken questionnaire"],["Semi-structured","A guide of questions and topics, with freedom to change order and follow up","Most qualitative studies: comparable topics plus depth and surprises"],["Unstructured","An open conversation around a theme, with few or no set questions","Early exploration, life histories, informal talk during fieldwork"]]},
       "The [[semi-structured-interview|semi-structured interview]] is the most used method in qualitative research. Hurst’s textbook calls it the main form used by qualitative social scientists. You know the topics you want to cover, but you let the participant take you to places that you didn’t expect.",
-      {tip:"A closed-answer questionnaire read out loud is a survey, not a qualitative interview. Even structured qualitative interviews use open questions so people can answer in their own words."}
+      {tip:"A closed-answer questionnaire read out loud is still a survey. Even structured qualitative interviews use open questions so people can answer in their own words."}
     ]},
     {h:"Writing an interview guide", body:[
       "An [[interview-guide-term|interview guide]] is your plan for the conversation: the main questions, possible follow-ups and reminders. Hurst suggests a guide usually has between five and ten questions or question areas. It **guides** the conversation without controlling it: you can change the order, skip what’s already been answered and follow a promising thread.",
@@ -181,7 +181,7 @@ ICA.addUnit({
         "**Listen more than you talk.** Your job is to understand, not to share your views or correct theirs.",
         "**Show you’re following:** brief nods, “mm”, using their words in your follow-ups.",
         "**Don’t judge.** If a view surprises you, stay curious: “What led you to that?”",
-        "**Notice power and difference.** A manager interviewing staff, or a researcher interviewing someone in a second language, needs extra care to make honest answers feel safe.",
+        "**Notice power and difference.** A manager interviewing staff, or a researcher interviewing someone in a second language, needs extra care so that people feel safe to say what they think.",
         "**Respect limits.** If someone becomes upset, offer a pause or to stop, and have information about support ready when the topic is sensitive."
       ]},
       "Interviews can happen face to face, by video call or by phone. Remote interviews save travel and can reach people far away. But you lose some body language, and connections can fail. You also need to check where the call platform stores recordings and transcripts."
@@ -240,7 +240,7 @@ ICA.addUnit({
       ["“Could you say a bit more about that?”","Elaboration probe","This probe invites the person to say more and lets them choose the direction."],
       ["“When you say ‘they’, who do you mean?”","Clarification probe","This probe checks who “they” are, so the meaning is also clear to anyone who reads the transcript later."],
       ["“How did that compare with your previous school?”","Contrast probe","This probe asks for a comparison, and comparing often shows what mattered to the person."],
-      ["A calm pause of a few seconds","Silent probe","A short silence gives the person room to continue, and it doesn’t suggest an answer."]
+      ["A pause of a few seconds","Silent probe","A short silence gives the person room to continue, and it doesn’t suggest an answer."]
     ]},
     {id:"t4u7-l2-x4", type:"order", q:"Put these parts of an interview in a sensible order.", items:[
       {t:"Explain the study, confirm consent, and ask separately about recording", why:"Before anything starts, the person has to know what they’re agreeing to and say yes."},
@@ -269,7 +269,7 @@ ICA.addUnit({
     ]},
     {id:"t4u7-l2-x8", type:"explain", q:"An interviewer asks: “Don’t you think the new shift schedule is unfair?” Explain what’s wrong with this question, and how a probe can get depth without leading.", size:"3–4 sentences", hint:"Compare a leading question with an open one, and think about where a probe’s words come from.", model:"It’s a leading question: it suggests the answer the interviewer expects, so the participant may agree just to be polite, and you learn the interviewer’s view rather than theirs. An open, neutral version would be “What do you make of the new schedule?” Depth then comes from probes that follow the participant’s own words, such as “Could you say more about that?”, an echo (“A test?”) or a pause, rather than suggesting reasons like “Is it because the manager is unfriendly?”", points:["Identifies it as a leading question", "Explains why leading is a problem (pushes toward an answer)", "Gives a neutral open alternative", "Says probes should follow the participant’s words, with an example"]}
    ],
-   apply:{intro:"Build a small interview guide and try it with someone who agrees. These are practice tasks, not a research study.", tasks:[
+   apply:{intro:"Build a short interview guide and try it with someone who agrees. These are practice tasks, not a research study.", tasks:[
      {t:"Write an interview guide", how:["Choose a topic most adults could talk about, such as how they learned to cook, how their working life has changed, or how they keep in touch with family far away.","Write five or six main open questions in a sensible order: easy and present first, then past, then thoughts about the future.","Under each main question, add two possible probes (detail, elaboration, clarification or contrast).","Check every question: open? one thing at a time? everyday words? not leading?","Add an opening script (purpose, right to skip or stop, recording only with permission) and a closing question."], write:"Topic… Opening script… Main questions with probes… Closing question… Problems I fixed…"},
      {t:"Run a short practice interview", how:["Ask a friend or family member if they’re willing to help you practice. Tell them it’s practice, nothing will be published, and they can skip any question or stop at any time.","Ask separately whether you may record it. If not, take notes.","Use your guide, but follow interesting threads. Try at least one silent probe and one echo.","Afterwards, ask them which questions felt easy or awkward.","If you recorded, store the file somewhere private and delete it once you’ve finished the transcription task in Lesson 4."], write:"How I explained consent… Recorded? (only with permission)… One moment a probe worked… One question I’d change… What my practice partner said…"},
      {t:"Plan (don’t run) a focus group", how:["Using the same topic, decide who would be in two or three groups and why (similar or mixed groups?).","Write three discussion prompts that invite people to respond to each other (for example, “What do people your age usually say about…?”).","Write what you’d tell the group about confidentiality and its limits."], write:"Groups and why… Three prompts… What I’d say about confidentiality…"}
@@ -323,7 +323,7 @@ ICA.addUnit({
     ]},
     {h:"Thick description", body:[
       "[[thick-description|Thick description]] is a term the anthropologist Clifford Geertz made famous in a 1973 essay, borrowing it from the philosopher Gilbert Ryle. Ryle’s example: two boys contract an eyelid. One has a twitch; the other is winking at a friend. A camera records the same movement. Only a description that includes context and meaning (who, to whom, what it signals here) tells them apart.",
-      "So thick description is not just *long* description. It is a detailed description of what happened **and** the context and meanings that make it understandable: “He’s family,” the line’s silence and the vendor’s laugh together suggest a local rule about kinship and fairness.",
+      "So thick description is more than *long* description. It covers what happened **and** the context and meanings that make it understandable: “He’s family,” the line’s silence and the vendor’s laugh together suggest a local rule about kinship and fairness.",
       "Thick description matters twice. In analysis, it keeps interpretations anchored in evidence. In reporting, it gives readers enough detail to judge whether findings might apply to their own setting, which Lesson 5 calls transferability."
     ]},
     {h:"Documents and other existing data", body:[
@@ -335,7 +335,7 @@ ICA.addUnit({
         "Online material: forums, blogs, reviews, social media posts, websites."
       ]},
       "Remember that someone made every document. It doesn’t simply show you the truth. Ask: who made it, for whom, and why? What did it need to say or avoid saying? What’s missing? A company’s annual report and its staff’s anonymous reviews describe the same workplace for different audiences.",
-      {warn:"Public online posts were written for a particular audience, not for your study. Quoting them word for word can let anyone find the author with a search engine. Researchers often paraphrase, ask permission, or avoid quoting identifiable people. Platform rules and ethics guidance vary, so check your institution’s rules."},
+      {warn:"Public online posts were written for a particular audience. The authors didn’t expect to be in a study. Quoting them word for word can let anyone find the author with a search engine. Researchers often paraphrase, ask permission, or avoid quoting identifiable people. Platform rules and ethics guidance vary, so check your institution’s rules."},
       {tip:"Existing data is “nonreactive”: it can’t be changed by your presence. That makes it a good partner for interviews and observation (see [[secondary-data|secondary data]])."}
     ]}
    ],
@@ -427,7 +427,7 @@ ICA.addUnit({
     {h:"What coding is", body:[
       "A [[code-qual|code]] is a short label you attach to a piece of data to capture what it is about or what it means. Hurst calls coding the iterative process of assigning meaning to the data you have collected, and the main tool for analyzing qualitative data.",
       "Here is an analogy. A book’s index lets you find every page about a topic. Coding builds an index to your data, but an interpretive one. You decide that this sentence is about “asking for help” and that one is about “hiding things from the boss”. Then you can pull together every passage on each topic and compare them.",
-      "Coding is a way into analysis, not the analysis itself. After coding, you still have to compare, question and interpret: what patterns are there, how do codes relate, and what do they mean for the research question?",
+      "Coding is only a way into analysis. After coding, you still have to compare, question and interpret: what patterns are there, how do codes relate, and what do they mean for the research question?",
       "Codes come from two directions, and most projects mix them:",
       {list:[
         "[[deductive-coding|Deductive coding]] starts with codes that you decide in advance. They come from theory, earlier research or the research question, for example categories from a framework.",
@@ -461,7 +461,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t4u7-l4-x1", type:"mcq", q:"Hana is studying how people describe their recovery after a stroke. She is interested in themes in what they say, not in pauses or speech patterns. Which transcription style fits best?", options:[
+    {id:"t4u7-l4-x1", type:"mcq", q:"Hana is studying how people describe their recovery after a stroke. She is interested in themes in what they say. Pauses and speech patterns don’t matter for her study. Which transcription style fits best?", options:[
       {t:"Intelligent (clean) verbatim, keeping participants’ own words but removing fillers and false starts", ok:true, why:"Hana’s analysis is about what people say. Clean verbatim keeps their meaning and their words, and the transcripts are easier to read."},
       {t:"A summary of each interview in her own words", why:"A summary would replace the participants’ words with Hana’s. She’d lose data, and she couldn’t use quotes or in vivo codes."},
       {t:"Detailed Jefferson-style notation of pauses and intonation", why:"This style suits conversation analysis. Hana is looking for themes, so she’d spend a lot of time on detail she won’t use. (Speech features might matter in some stroke research, but not for her stated question.)"},
@@ -552,7 +552,7 @@ ICA.addUnit({
         "**3 Generating initial themes:** group codes into candidate themes, each with a possible central idea.",
         "**4 Developing and reviewing:** check candidates against the coded extracts and the whole dataset. Do they hold together? Are two really one? Is a theme too thin?",
         "**5 Refining, defining and naming:** write what each theme is about and what it isn’t, and give it a name that conveys its meaning.",
-        "**6 Writing up:** weave together the analytic story, data extracts and the wider literature. Writing is part of the analysis, not an afterthought."
+        "**6 Writing up:** weave together the analytic story, data extracts and the wider literature. Writing is part of the analysis."
       ]}
     ]},
     {h:"Three kinds of thematic analysis", body:[
@@ -562,7 +562,7 @@ ICA.addUnit({
     ]},
     {h:"When to stop: saturation and the debate", body:[
       "[[data-saturation|Saturation]] began in grounded theory (Glaser and Strauss, 1967). It meant the point at which new data no longer develop the properties of a category. Today people more often use it loosely: stop collecting when new interviews add no new codes or themes.",
-      "It became popular partly because it seems to answer the question “how many interviews?”. In a well-known study, Guest, Bunce and Johnson (2006) coded 60 interviews with women in two West African countries. Almost all of their codes had appeared within the first twelve interviews. But the participants were fairly similar, and all of them were asked the same questions. The authors tied their conclusion to studies like that, not to every project.",
+      "It became popular partly because it seems to answer the question “how many interviews?”. In a well-known study, Guest, Bunce and Johnson (2006) coded 60 interviews with women in two West African countries. Almost all of their codes had appeared within the first twelve interviews. But the participants were fairly similar, and all of them were asked the same questions. The authors tied their conclusion only to studies like that.",
       "Critics raise several problems:",
       {list:[
         "**It assumes meaning is out there to be used up.** Braun and Clarke (2021) argue that in reflexive TA, meaning is generated through interpretation, so there is no fixed point where it runs out. Decisions on sample size are judgments made in context.",
@@ -580,14 +580,14 @@ ICA.addUnit({
     ]},
     {h:"Reflexivity, member checking and triangulation", body:[
       "**[[reflexivity|Reflexivity]]** goes through the whole study. It includes a reflexive journal of decisions, reactions and changing ideas. It also includes a short statement in the report about the researcher’s position and how it may have shaped the work.",
-      "**[[member-checking|Member checking]]** means giving data or findings back to participants. They may get a transcript to check, or a summary of themes to comment on. Lincoln and Guba saw it as a main credibility technique. It has limits. Participants may disagree with an analysis that is still sound, because a theme draws on many people, not one. They may have changed since the interview. They may not feel able to disagree with a researcher. So treat their responses as more data to think about, not as a vote.",
-      "**[[triangulation|Triangulation]]** means checking findings from more than one angle. The sociologist Norman Denzin (1970) described four kinds: different **data** sources (people, times, places), different **investigators**, different **theories** and different **methods**. Agreement increases confidence. Disagreement is not a failure. It is a reason to look deeper.",
+      "**[[member-checking|Member checking]]** means giving data or findings back to participants. They may get a transcript to check, or a summary of themes to comment on. Lincoln and Guba saw it as a main credibility technique. It has limits. Participants may disagree with an analysis that is still sound, because a theme draws on many people. They may have changed since the interview. They may not feel able to disagree with a researcher. So treat their responses as more data to think about.",
+      "**[[triangulation|Triangulation]]** means checking findings from more than one angle. The sociologist Norman Denzin (1970) described four kinds: different **data** sources (people, times, places), different **investigators**, different **theories** and different **methods**. Agreement increases confidence. Disagreement is a reason to look deeper.",
       "Other common strategies are these. **Negative case analysis** means actively looking for data that contradict a theme. **Peer debriefing** means talking your analysis through with a colleague outside the project. An **audit trail** means keeping the codebook versions, memos and decision notes that show how you got from data to claims.",
       {warn:"These techniques aren’t a checklist that guarantees quality. Doing member checks or triangulation without thinking about what they mean in your approach adds little. Explain why you used each one."}
     ]},
-    {h:"Writing it up honestly", body:[
+    {h:"Writing it up clearly", body:[
       {list:[
-        "Use quotes as evidence, labeled with IDs or pseudonyms (P7, “Amina”). Take them from many participants, not only the most eloquent one.",
+        "Use quotes as evidence, labeled with IDs or pseudonyms (P7, “Amina”). Take them from many participants.",
         "Be careful with quantity words. “Most participants” may be fine; precise percentages from a small purposive sample are easy to misunderstand.",
         "Show the analytic story as well as quotes: what each theme means and how it answers the question.",
         "Report your approach (which kind of TA), your sampling and stopping decisions, your position, and the limits of your claims.",

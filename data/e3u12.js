@@ -136,7 +136,7 @@ ICA.addUnit({
             },
             "An essay in the [尾括型]{びかつがた} shape often builds up like this. It starts with a common view or the writer’s experience. Then comes a doubt or a change. Then come reasons and examples. Then comes a concession (もちろん…). Finally comes the point (大切なのは…, …のではないだろうか).",
             {
-              warn:"Not every text follows a shape, and the shapes are a first guess, not a rule. A sentence in the middle that starts with しかし or つまり can carry the point too, and a detail question can be about any paragraph."
+              warn:"Not every text follows a shape, and the shapes are only a first guess. A sentence in the middle that starts with しかし or つまり can carry the point too, and a detail question can be about any paragraph."
             }
           ]
         },
@@ -784,9 +784,9 @@ ICA.addUnit({
                 "**Other details:** you pay at the first session ([初回]{しょかい}), and a class closes as soon as it is full ([定員]{ていいん}になり[次第]{しだい}、[締]{し}め切ります), so applying early matters."
               ]
             },
-            "Strategy check: Hiroyuki-san’s three conditions (time, price, who may join) each removed a class, and a note, not the table, decided the last one. This is typical of information retrieval. The table gives you the candidates, and the notes decide between them.",
+            "Strategy check: Hiroyuki-san’s three conditions (time, price, who may join) each removed a class, and a note below the table decided the last one. This is typical of information retrieval. The table gives you the candidates, and the notes decide between them.",
             {
-              tip:"The notes matter most in price questions. Here, [全]{ぜん}[回]{かい}分 tells you the price is for the whole course, not for each session. If it said 1[回]{かい} 1,000円, a four-session class would cost 4,000 yen."
+              tip:"The notes matter most in price questions. Here, [全]{ぜん}[回]{かい}分 tells you the price is for the whole course. If it said 1[回]{かい} 1,000円, a four-session class would cost 4,000 yen."
             }
           ]
         },
@@ -1169,7 +1169,7 @@ ICA.addUnit({
         {
           h:"Reading what a story doesn’t say",
           body:[
-            "Stories leave things out on purpose. N3 questions often ask how someone feels or why they act, and the answer is in actions, speech and grammar, not in a word like “happy”.",
+            "Stories leave things out. N3 questions often ask how someone feels or why they act, and the answer is in actions, speech and grammar. You won’t often find a word like “happy”.",
             {
               table:[
                 ["Clue", "In the story", "What it tells you"],
@@ -1498,7 +1498,7 @@ ICA.addUnit({
               cap:"The usual shape of a plan that changes. Transcript 1, in the next section, follows it."
             },
             {
-              warn:"In JLPT-style conversations the first plan is often changed. That is not a trick: it is how real planning sounds. Keep listening until the speakers settle on something."
+              warn:"In JLPT-style conversations the first plan is often changed. That is how real planning sounds. Keep listening until the speakers settle on something."
             }
           ]
         },
@@ -1775,7 +1775,7 @@ ICA.addUnit({
           h:"Your turn 1",
           body:[
             "Write the main point of Transcript 3 in one Japanese sentence that begins with この人が[一番]{いちばん}言いたいのは.",
-            "Check yours. The point is the speaker’s present view, not the old habit. It ends with 〜ことだ or 〜ということだ.",
+            "Check yours. The point is the speaker’s present view. It ends with 〜ことだ or 〜ということだ.",
             "A model answer is at the start of the next part."
           ]
         },
@@ -2140,7 +2140,7 @@ ICA.addUnit({
         {
           h:"Unfinished sentences and soft refusals",
           body:[
-            "**Answers to Your turn 2.** 1 はい or ええ. 2 へえ or そうなんだ. 3 そうなんですね (or そうですか). Avoid なるほど here: with friends and colleagues it is fine, but to a teacher many people hear it as judging what they said. Remember that none of these says “I agree”: they say “I’m with you”.",
+            "**Answers to Your turn 2.** 1 はい or ええ. 2 へえ or そうなんだ. 3 そうなんですね (or そうですか). Avoid なるほど here: it works with friends and colleagues, but to a teacher many people hear it as judging what they said. Remember that none of these says “I agree”: they say “I’m with you”.",
             "Japanese speakers often leave the end of a sentence unsaid, and let the listener complete it. The unsaid part is often a refusal or a request.",
             {
               table:[
@@ -2160,7 +2160,7 @@ ICA.addUnit({
           body:[
             "In [即時]{そくじ}[応答]{おうとう} (quick response) items, this is exactly what is tested: does the reply fit what the speaker really means? To 「それはちょっと……。」 a natural reply is 「そうですか。じゃあ、また今度。」, not a cheerful 「よかったです。」",
             {
-              warn:"These are tendencies, not fixed rules. Context and tone decide. 「ちょっと……いいよ、行く！」 said with a laugh is a yes. When the meaning matters, a kind line such as 「[無理]{むり}しなくていいですよ。」 (“You don’t have to push yourself.”) makes it easy for the other person to say no clearly."
+              warn:"These are only tendencies. Context and tone decide. 「ちょっと……いいよ、行く！」 said with a laugh is a yes. When the meaning matters, a friendly line such as 「[無理]{むり}しなくていいですよ。」 (“You don’t have to push yourself.”) makes it easy for the other person to say no clearly."
             }
           ]
         },
@@ -2406,7 +2406,7 @@ ICA.addUnit({
           h:"Shadowing: practicing with real audio",
           body:[
             "**Answers to Your turn 2.** 1 [週末]{しゅうまつ}は何をしていましたか。 2 来週はアルバイトを入れてしまったんです。 3 電車の時間を[調]{しら}べておきます。 The particles come back (は, を), the contractions open up, and the endings become です・ます.",
-            "[[shadowing|Shadowing]] (シャドーイング) means listening to a recording and repeating it out loud almost at the same time, a fraction of a second behind, like a shadow. You copy the sounds, rhythm and intonation, not just the words.",
+            "[[shadowing|Shadowing]] (シャドーイング) means listening to a recording and repeating it out loud almost at the same time, a fraction of a second behind, like a shadow. You copy the sounds, rhythm and intonation as well as the words.",
             "Its roots are usually traced to psychology experiments on attention, to speech therapy and to interpreter training. Today it is widely used in language classes, including in Japan for both Japanese and English.",
             {
               fig:"<svg viewBox=\"0 0 340 396\"><defs><marker id=\"u12c\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">Shadowing, step by step</text><rect class=\"d-panel\" x=\"8\" y=\"30\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"52\">1. Listen 2–3 times</text><text class=\"s\" x=\"20\" y=\"70\">No script. Get the gist.</text><path class=\"d-ink\" d=\"M170 82 V94\" stroke-width=\"2\" marker-end=\"url(#u12c)\"/><rect class=\"d-panel\" x=\"8\" y=\"98\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"120\">2. Read the script</text><text class=\"s\" x=\"20\" y=\"138\">Check every word you missed</text><path class=\"d-ink\" d=\"M170 150 V162\" stroke-width=\"2\" marker-end=\"url(#u12c)\"/><rect class=\"d-lup\" x=\"8\" y=\"166\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"188\">3. Read along with the audio</text><text class=\"s\" x=\"20\" y=\"206\">Script in front of you, same speed</text><path class=\"d-ink\" d=\"M170 218 V230\" stroke-width=\"2\" marker-end=\"url(#u12c)\"/><rect class=\"d-gold\" x=\"8\" y=\"234\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"20\" y=\"256\">4. Shadow</text><text class=\"s\" x=\"20\" y=\"274\">No script, a little behind the voice</text><path class=\"d-ink\" d=\"M170 286 V298\" stroke-width=\"2\" marker-end=\"url(#u12c)\"/><rect class=\"d-sage\" x=\"8\" y=\"302\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"324\">5. Record and compare</text><text class=\"s\" x=\"20\" y=\"342\">Privately. Fix one thing next time.</text><text x=\"170\" y=\"380\" text-anchor=\"middle\" class=\"s\">30–60 seconds of audio, a little every day</text></svg>",
@@ -2424,7 +2424,7 @@ ICA.addUnit({
               ]
             },
             {h:"What the research says"},
-            "Studies, many of them with Japanese learners of English, suggest that shadowing can help learners hear words in fast speech. It can also improve the rhythm, intonation and fluency of their speaking. Learners usually find it useful. The evidence has limits. A 2024 systematic review (a University of Oxford master’s research paper) looked at 44 studies on shadowing for pronunciation. It found benefits for how easy learners were to understand, and for fluency and intonation. But it called the effect on individual sounds inconclusive. It also noted that many studies used controlled tasks. A 2025 study in *JALT Journal* found that learners who repeated more got higher listening scores, but it had no control group. So treat shadowing as a useful practice with promising evidence, not a magic method ({{natural-japanese-input}}).",
+            "Studies, many of them with Japanese learners of English, suggest that shadowing can help learners hear words in fast speech. It can also improve the rhythm, intonation and fluency of their speaking. Learners usually find it useful. The evidence has limits. A 2024 systematic review (a University of Oxford master’s research paper) looked at 44 studies on shadowing for pronunciation. It found benefits for how easy learners were to understand, and for fluency and intonation. But it called the effect on individual sounds inconclusive. It also noted that many studies used controlled tasks. A 2025 study in *JALT Journal* found that learners who repeated more got higher listening scores, but it had no control group. So treat shadowing as a useful practice with promising evidence ({{natural-japanese-input}}).",
             {
               warn:"Shadowing is tiring. If you can’t keep up, slow the audio down (many players have a speed setting), choose an easier text, or go back to reading along. A short, focused session does more than a long one spent mumbling."
             }
@@ -2991,8 +2991,8 @@ ICA.addUnit({
           body:[
             "Asking for “N3 level” helps, but the tool’s idea of N3 is a guess. The JLPT has published no official word or kanji lists since its 2010 revision, so every “N3 list” is an estimate (Unit 8, Lesson 13). Check new words in a dictionary.",
             {
-              ex:"Cheska: [週末]{しゅうまつ}、海に行きました。✗ 水がつめたいでした。 Which sentence has a mistake? Give me a hint, not the answer.\nTutor: The second one. Look at the past form of the い-adjective.\nCheska: 水がつめたかったです。\nTutor: Correct. い-adjectives make the past with 〜かった; です only adds politeness.\n\nCheska found the form herself, so she is more likely to remember it. She adds ✗ つめたいでした → ✓ つめたかったです to her error list.",
-              label:"A hint, not an answer"
+              ex:"Cheska: [週末]{しゅうまつ}、海に行きました。✗ 水がつめたいでした。 Which sentence has a mistake? Give me a hint without the answer.\nTutor: The second one. Look at the past form of the い-adjective.\nCheska: 水がつめたかったです。\nTutor: Correct. い-adjectives make the past with 〜かった; です only adds politeness.\n\nCheska found the form herself, so she is more likely to remember it. She adds ✗ つめたいでした → ✓ つめたかったです to her error list.",
+              label:"Only a hint"
             }
           ]
         },
@@ -3031,7 +3031,7 @@ ICA.addUnit({
         {
           h:"Leaning on it",
           body:[
-            "**Leaning on it.** If the tool does the thinking, you practice watching, not doing. A large study with math students found that practice with a plain chatbot went very well, and the exam without it went worse. The study is in the Working with AI lesson *Keeping your skills sharp, and staying current calmly*. *Learning with AI without handing over the thinking* (How Learning Works, Unit 7) shows the same habit for any subject.",
+            "**Leaning on it.** If the tool does the thinking, you only practice watching. A large study with math students found that practice with a plain chatbot went very well, and the exam without it went worse. The study is in the Working with AI lesson *Keeping your skills sharp, and staying current calmly*. *Learning with AI without handing over the thinking* (How Learning Works, Unit 7) shows the same habit for any subject.",
             {
               warn:"In a voice conversation, a chatbot may understand you even when your pronunciation is off. Being understood is not proof that you said it right. Compare yourself with real recordings, as in shadowing (Lesson 8)."
             }
@@ -3058,7 +3058,7 @@ ICA.addUnit({
             "What you type, paste or photograph goes to the company’s servers. In June 2023, Japan’s Personal Information Protection Commission ([個人情報]{こじんじょうほう}[保護]{ほご}[委員会]{いいんかい}) warned users of generative AI services that personal information they enter may be used for machine learning. It advised them to read the service’s terms and privacy policy first. Whether your chats are kept, read by staff or used for training depends on the service and your settings ({{ai-privacy-disclosure}}).",
             {
               list:[
-                "**Other people’s details:** names with addresses or phone numbers, photos, and private messages or letters they sent you. A message from a friend was written for you, not for a company.",
+                "**Other people’s details:** names with addresses or phone numbers, photos, and private messages or letters they sent you. A message from a friend was written only for you.",
                 "**Your own ID details:** your residence card, passport or My Number, bank details and address. Before asking about a letter from the city office, cover or crop them, or type only the sentence you need.",
                 "**Material that isn’t yours to share:** your workplace’s documents, other students’ work, or interview notes.",
                 "**Settings:** check whether your chats are used for training and how long they are kept, and change what you don’t want."
@@ -3087,7 +3087,7 @@ ICA.addUnit({
             "The rule is simple: you first, the tool second, you last.",
             {
               fig:"<svg viewBox=\"0 0 340 400\"><defs><marker id=\"u12l6b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">You first, the tool second, you last</text><rect class=\"d-sage\" x=\"8\" y=\"30\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"52\">1. You: try first</text><text class=\"s\" x=\"20\" y=\"70\">Write it, or guess the meaning</text><path class=\"d-ink\" d=\"M170 82 V94\" stroke-width=\"2\" marker-end=\"url(#u12l6b)\"/><rect class=\"d-lup\" x=\"8\" y=\"98\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"120\">2. Tool: a hint, not the answer</text><text class=\"s\" x=\"20\" y=\"138\">Which line? What kind of mistake?</text><path class=\"d-ink\" d=\"M170 150 V162\" stroke-width=\"2\" marker-end=\"url(#u12l6b)\"/><rect class=\"d-sage\" x=\"8\" y=\"166\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"188\">3. You: fix it, then compare</text><text class=\"s\" x=\"20\" y=\"206\">Ask why for each difference</text><path class=\"d-ink\" d=\"M170 218 V230\" stroke-width=\"2\" marker-end=\"url(#u12l6b)\"/><rect class=\"d-sage\" x=\"8\" y=\"234\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"256\">4. You: check it</text><text class=\"s\" x=\"20\" y=\"274\">Dictionary, textbook, real texts</text><path class=\"d-ink\" d=\"M170 286 V298\" stroke-width=\"2\" marker-end=\"url(#u12l6b)\"/><rect class=\"d-gold\" x=\"8\" y=\"302\" width=\"324\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"20\" y=\"324\">5. You: keep it and use it</text><text class=\"s\" x=\"20\" y=\"342\">Error list; again from memory tomorrow</text><text x=\"170\" y=\"380\" text-anchor=\"middle\" class=\"s\">The tool appears once, in the middle</text></svg>",
-              alt:"Five steps going down. 1, you: try first, write it or guess the meaning. 2, tool: a hint, not the answer; which line, what kind of mistake. 3, you: fix it, then compare, and ask why for each difference. 4, you: check it in a dictionary, a textbook or real texts. 5, you: keep it and use it, with an error list and writing it again from memory tomorrow. Below: the tool appears once, in the middle.",
+              alt:"Five steps going down. 1, you: try first, write it or guess the meaning. 2, tool: only a hint; which line, what kind of mistake. 3, you: fix it, then compare, and ask why for each difference. 4, you: check it in a dictionary, a textbook or real texts. 5, you: keep it and use it, with an error list and writing it again from memory tomorrow. Below: the tool appears once, in the middle.",
               cap:"Your attempt is what you learn from, so it comes first."
             }
           ]
@@ -3098,7 +3098,7 @@ ICA.addUnit({
             {
               ol:[
                 "**Try first.** Write the sentence, or guess what a text means, before you open any tool.",
-                "**Ask for a hint, not the answer.** “Which sentence has a particle mistake?” teaches more than “Correct this.”",
+                "**Ask only for a hint.** “Which sentence has a particle mistake?” teaches more than “Correct this.”",
                 "**Fix it yourself, then compare** your version with the tool’s. For each difference, ask why.",
                 "**Check** anything you are still unsure of in a dictionary, in a lesson or in real Japanese texts.",
                 "**Keep it and use it.** Add the mistake to an error list, write the sentence again from memory the next day, and use it in a real message."
@@ -3428,7 +3428,7 @@ ICA.addUnit({
                 ["6. Listening", "Podcasts and videos with Japanese subtitles", "Shadow a short part"]
               ]
             },
-            "On a computer, pop-up readers show the reading of a word when you point at it; Academic Japanese explains these tools ({{japanese-reading-tools}}). On a phone, copy a word into a dictionary. Use them on steps 4 and 5, not on graded readers."
+            "On a computer, pop-up readers show the reading of a word when you point at it; Academic Japanese explains these tools ({{japanese-reading-tools}}). On a phone, copy a word into a dictionary. Use them on steps 4 and 5. Graded readers don’t need them."
           ]
         },
         {
@@ -3677,7 +3677,7 @@ ICA.addUnit({
                 "**Use this unit’s strategies on every text**: question first, the point at the end, the turn after しかし, the last decision in a conversation."
               ]
             },
-            "If you don’t pass the first time, the score report shows exactly which section was weak. That is useful information, not a judgment. Many people take a level more than once."
+            "If you don’t pass the first time, the score report shows exactly which section was weak. That is useful information for your next try. Many people take a level more than once."
           ]
         },
         {
@@ -3780,7 +3780,7 @@ ICA.addUnit({
           body:[
             "**A model answer for Your turn 3.** ひらがなとカタカナが読めるようになった。[簡単]{かんたん}なメールが書けるようになった。日本語のニュースが少しわかるようになった。友だちと日本語で話すことができる。店で[敬語]{けいご}を聞いても、あまり[困]{こま}らなくなった。 Keep yours, and read them again in six months.",
             "You started this track with あ, い, う. You have now met the kana, more than 600 kanji, the grammar of three JLPT levels, plain and polite speech, and keigo. You have also learned strategies to read and listen to real Japanese.",
-            "Some of it you will forget, and that is normal. Spaced review brings it back, which is why the Kanji Lab keeps your cards waiting for you. Come back to any lesson, any time; the Codex keeps a reference entry for every topic.",
+            "You will forget some of it. Spaced review brings it back, which is why the Kanji Lab keeps your cards waiting for you. Come back to any lesson, any time; the Codex keeps a reference entry for every topic.",
             "Most of all, use your Japanese: read something you enjoy, talk with someone, write a few lines. Every real use makes the next one easier.",
             {ex:"ここまで、[本当]{ほんとう}によくがんばりました。\nこれからも、少しずつ、楽しんで日本語を使ってください。", label:"From all of us"}
           ]

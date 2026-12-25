@@ -55,7 +55,7 @@ ICA.addUnit({
         "**[[point-size|Points]]** (pt) are used for print. There are 72 points in an inch, so 12 pt is one sixth of an inch. Most apps that make documents and posters use points.",
         "**[[pixel|Pixels]]** (px) are used for screens. On the web, a pixel is a fixed unit set by the browser, not one dot of the screen, so 16 px looks about the same size on most screens. Phone apps use similar units: iPhones measure in points, and Android in units called dp and sp."
       ]},
-      "The size of a font is the size of an invisible box around the letters, not the size of the letters themselves. Each typeface puts its letters in that box differently. So two typefaces at the same size can look very different. The height of the small letters, the **[[x-height|x-height]]** (Unit 5 explains the parts of a letter), matters most.",
+      "The size of a font is the size of an invisible box around the letters. The letters themselves are usually smaller. Each typeface puts its letters in that box differently. So two typefaces at the same size can look very different. The height of the small letters, the **[[x-height|x-height]]** (Unit 5 explains the parts of a letter), matters most.",
       {fig:'<svg viewBox="0 0 340 196"><rect class="d-panel" x="10" y="10" width="150" height="140" rx="4" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="140" rx="4" stroke-width="2"/><path class="d-ink" d="M22 120 H148 M192 120 H318" stroke-width="1.5"/><path class="d-soft" d="M22 30 H148 M192 30 H318" stroke-width="1.5" stroke-dasharray="4 4"/><rect class="d-lup" x="34" y="66" width="26" height="54" stroke-width="2"/><rect class="d-lup" x="66" y="66" width="26" height="54" stroke-width="2"/><rect class="d-lup" x="98" y="66" width="26" height="54" stroke-width="2"/><rect class="d-gold" x="204" y="84" width="26" height="36" stroke-width="2"/><rect class="d-gold" x="236" y="84" width="26" height="36" stroke-width="2"/><rect class="d-gold" x="268" y="84" width="26" height="36" stroke-width="2"/><path class="d-ink" d="M140 66 V120 M310 84 V120" stroke-width="1.5"/><text class="s" x="146" y="142" text-anchor="end">baseline</text><text x="85" y="172" text-anchor="middle" font-weight="bold">Typeface A, 12 pt</text><text class="s" x="85" y="189" text-anchor="middle">tall small letters</text><text x="255" y="172" text-anchor="middle" font-weight="bold">Typeface B, 12 pt</text><text class="s" x="255" y="189" text-anchor="middle">short small letters</text></svg>', alt:"Two panels with the same dashed top line and the same baseline, showing the same type size. In panel A, the three blocks that stand for small letters are tall, about half the box. In panel B, the blocks are much shorter. A looks bigger, although both are 12 point.", cap:"Same size, different look. The typeface with taller small letters looks bigger."},
       {tip:"When you compare typefaces, compare them at the size that **looks** the same, not the same number."}
     ]},
@@ -181,7 +181,7 @@ ICA.addUnit({
     {h:"A type scale", body:[
       "A page usually needs several sizes: a title, headings, body text and captions. If you pick each size separately, they often look random. A **[[type-scale|type scale]]** fixes this. You choose a body size and a **ratio**, then multiply.",
       {ex:"Body size: 16 px. Ratio: 1.25.\nOne step up: 16 × 1.25 = 20 px (small heading)\nTwo steps up: 20 × 1.25 = 25 px (section heading)\nThree steps up: 25 × 1.25 = 31.25, about 31 px (main title)\nOne step down: 16 ÷ 1.25 = 12.8, about 13 px (caption)", label:"Example"},
-      {fig:'<svg viewBox="0 0 340 226"><text x="10" y="18" font-weight="bold">Ratio 1.2</text><text x="180" y="18" font-weight="bold">Ratio 1.5</text><text transform="translate(10 52) scale(1.22)">Aa</text><text class="s" x="60" y="50">16</text><text transform="translate(10 84) scale(1.47)">Aa</text><text class="s" x="66" y="82">19</text><text transform="translate(10 122) scale(1.77)">Aa</text><text class="s" x="74" y="120">23</text><text transform="translate(10 168) scale(2.12)">Aa</text><text class="s" x="82" y="166">28</text><text transform="translate(180 52) scale(1.22)">Aa</text><text class="s" x="230" y="50">16</text><text transform="translate(180 90) scale(1.84)">Aa</text><text class="s" x="246" y="88">24</text><text transform="translate(180 138) scale(2.77)">Aa</text><text class="s" x="266" y="136">36</text><text transform="translate(180 204) scale(4.15)">Aa</text><text class="s" x="300" y="202">54</text></svg>', alt:"Two ladders of the letters Aa, growing from bottom to top of each ladder. With ratio 1.2, the sizes are 16, 19, 23 and 28 pixels: a gentle climb. With ratio 1.5, they are 16, 24, 36 and 54 pixels: the top size is much bigger.", cap:"Four steps of two scales. A small ratio gives gentle steps; a big ratio gives drama."},
+      {fig:'<svg viewBox="0 0 340 226"><text x="10" y="18" font-weight="bold">Ratio 1.2</text><text x="180" y="18" font-weight="bold">Ratio 1.5</text><text transform="translate(10 52) scale(1.22)">Aa</text><text class="s" x="60" y="50">16</text><text transform="translate(10 84) scale(1.47)">Aa</text><text class="s" x="66" y="82">19</text><text transform="translate(10 122) scale(1.77)">Aa</text><text class="s" x="74" y="120">23</text><text transform="translate(10 168) scale(2.12)">Aa</text><text class="s" x="82" y="166">28</text><text transform="translate(180 52) scale(1.22)">Aa</text><text class="s" x="230" y="50">16</text><text transform="translate(180 90) scale(1.84)">Aa</text><text class="s" x="246" y="88">24</text><text transform="translate(180 138) scale(2.77)">Aa</text><text class="s" x="266" y="136">36</text><text transform="translate(180 204) scale(4.15)">Aa</text><text class="s" x="300" y="202">54</text></svg>', alt:"Two ladders of the letters Aa, growing from bottom to top of each ladder. With ratio 1.2, the sizes are 16, 19, 23 and 28 pixels: a slow climb. With ratio 1.5, they are 16, 24, 36 and 54 pixels: the top size is much bigger.", cap:"Four steps of two scales. A small ratio gives steps that are close in size; a big ratio gives drama."},
       "Small ratios (1.2 or 1.25) suit long documents, apps and phones, where headings shouldn’t take over. Big ratios (1.5 or 1.618) suit posters and title pages, where one line must shout.",
       "The ratios in the Design Lab have names from music, such as “major third” and “perfect fourth”, because music intervals are also ratios. The last one, 1.618, is the **golden ratio**. You may read that it is beautiful because it is “everywhere in nature”. That claim is exaggerated, and studies of whether people prefer it have given mixed results. Here it is one more option: a big ratio for dramatic pages."
     ]},
@@ -250,7 +250,7 @@ ICA.addUnit({
       {t:"16, 18, 20, 22 px", why:"These sizes go up by 2 each time. In a scale, you multiply by the ratio."},
       {t:"12, 16, 24, 48 px", why:"The steps aren’t the same: first × 1.33, then × 1.5, then × 2."}
     ]},
-    {id:"d1u6-l1-x7", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="10" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-panel" x="180" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-inkf" x="22" y="22" width="90" height="12"/><rect class="d-softf" x="22" y="44" width="70" height="9"/><rect class="d-softf" x="22" y="62" width="120" height="6"/><rect class="d-softf" x="22" y="74" width="120" height="6"/><rect class="d-softf" x="22" y="86" width="100" height="6"/><rect class="d-inkf" x="192" y="20" width="126" height="34"/><rect class="d-softf" x="192" y="64" width="80" height="12"/><rect class="d-softf" x="192" y="88" width="120" height="6"/><rect class="d-softf" x="192" y="100" width="90" height="6"/><text x="85" y="140" text-anchor="middle" font-weight="bold">B</text><text x="255" y="140" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two page sketches. B has a heading only a little bigger than the text below it, in gentle steps. A has a very large, heavy title, a medium subtitle and small text, in big steps.", q:"Which scale suits a concert poster that must be noticed from across a street?", options:[
+    {id:"d1u6-l1-x7", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="10" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-panel" x="180" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-inkf" x="22" y="22" width="90" height="12"/><rect class="d-softf" x="22" y="44" width="70" height="9"/><rect class="d-softf" x="22" y="62" width="120" height="6"/><rect class="d-softf" x="22" y="74" width="120" height="6"/><rect class="d-softf" x="22" y="86" width="100" height="6"/><rect class="d-inkf" x="192" y="20" width="126" height="34"/><rect class="d-softf" x="192" y="64" width="80" height="12"/><rect class="d-softf" x="192" y="88" width="120" height="6"/><rect class="d-softf" x="192" y="100" width="90" height="6"/><text x="85" y="140" text-anchor="middle" font-weight="bold">B</text><text x="255" y="140" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two page sketches. B has a heading only a little bigger than the text below it. A has a very large, heavy title, a medium subtitle and small text, in big steps.", q:"Which scale suits a concert poster that must be noticed from across a street?", options:[
       {t:"A", ok:true, why:"With a big ratio, the title is so much bigger than the rest that people notice it from a distance."},
       {t:"B", why:"Gentle steps are good for long reading on a phone, but nobody would see this title from far away."}
     ]},
@@ -289,9 +289,9 @@ ICA.addUnit({
    ],
    learn:[
     {h:"What leading is", body:[
-      {lead:"The space between lines decides whether a paragraph feels calm or crowded."},
+      {lead:"The space between lines decides whether a paragraph feels comfortable or crowded."},
       "Designers call it **[[leading|leading]]** (it rhymes with “heading”). The name comes from metal type: printers put thin strips of lead between the rows of letters. Apps call it **line spacing** or **line height**.",
-      "Leading is measured from one **baseline** to the next. The **[[type-baseline|baseline]]** is the invisible line that letters stand on. So it includes the letters themselves, not only the gap.",
+      "Leading is measured from one **baseline** to the next. The **[[type-baseline|baseline]]** is the invisible line that letters stand on. So it includes the letters themselves as well as the gap.",
       {fig:'<svg viewBox="0 0 340 176"><path class="d-soft" d="M20 52 H320 M20 98 H320 M20 144 H320" stroke-width="1.5" stroke-dasharray="5 4"/><text x="24" y="52">Leading is measured from one</text><text x="24" y="98">baseline to the next, so it</text><text x="24" y="144">includes the letters as well.</text><path class="d-ink" d="M300 52 V98" stroke-width="2"/><path class="d-ink" d="M294 52 H306 M294 98 H306" stroke-width="2"/><text class="s" x="296" y="80" text-anchor="end">leading</text><text class="s" x="24" y="166">dashed lines: baselines</text></svg>', alt:"Three lines of text with a dashed baseline under each. A bracket on the right spans from one baseline to the next and is labeled leading.", cap:"Leading runs from baseline to baseline."},
       "Designers write size and leading together: **10/13**, said “ten on thirteen”, means 10-point type with 13 points from baseline to baseline. Many apps show the same idea as a multiple: 13 ÷ 10 = 1.3."
     ]},
@@ -371,7 +371,7 @@ ICA.addUnit({
       "The model gives the largest text the smallest multiple and the body text the largest. The body at 1.45 matches the long-standing range. The caption is short, so it can be a little tighter than the body. Your numbers can differ by 0.1 and still be good; check them by eye at 100% zoom."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Leaving every app at its default","Check line spacing on purpose: body about 1.3–1.5"],["The same line height for headings and body","Tighter headings, about 1.0–1.2"],["Tight leading to fit more text","Cut words or use a bigger page instead"],["Indent and space between paragraphs","Choose one and use it everywhere"],["Indenting the first paragraph after a heading","Start it flush with the margin"]]}
+      {table:[["Mistake","Better"],["Leaving every app at its default","Set the line spacing yourself: body about 1.3–1.5"],["The same line height for headings and body","Tighter headings, about 1.0–1.2"],["Tight leading to fit more text","Cut words or use a bigger page instead"],["Indent and space between paragraphs","Choose one and use it everywhere"],["Indenting the first paragraph after a heading","Start it flush with the margin"]]}
     ]},
     {h:"Key words", body:[
       {terms:["leading","first-line-indent","paragraph-spacing"]},
@@ -464,7 +464,7 @@ ICA.addUnit({
         "**Preference:** readers usually **like** medium lines best, even when long lines were faster."
       ]},
       "So the evidence doesn’t say that 66 characters is a magic number. It says that medium lines feel easiest, that very long lines can hurt understanding, and that speed alone is not the whole story.",
-      {key:"Use about 45–75 characters for body text as a comfort guideline, not a law. Avoid very long and very short lines."}
+      {key:"Use about 45–75 characters for body text as a guideline for comfortable reading. Avoid very long and very short lines."}
     ]},
     {h:"Watch the meter", body:[
       {h:"Your turn 1"},
@@ -487,7 +487,7 @@ ICA.addUnit({
     {h:"Phones, wide screens and print", body:[
       "Different media push the measure in different directions.",
       {list:[
-        "**Phones:** a phone held upright is narrow. With body text at 16–18 px, a line usually holds about 35 to 45 characters. That is below the guideline, but it is fine: don’t make the text smaller to fit more. Keep one column and generous leading.",
+        "**Phones:** a phone held upright is narrow. With body text at 16–18 px, a line usually holds about 35 to 45 characters. That is below the guideline, but don’t make the text smaller to fit more. Keep one column and generous leading.",
         "**Wide screens:** on a computer, text that runs across the whole window can reach 150 characters or more. Limit the width of the text column and use the extra space for margins, pictures or a side column. In CSS this is done with a maximum width (Making with Code covers CSS).",
         "**Print:** pages are fixed, so designers split wide pages into columns. A magazine page often has two or three columns of 40 to 55 characters."
       ]},
@@ -691,7 +691,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Label: “COMMUNITY WORKSHOP”, 28 px, weight 700, capitals, tracking +120, same color as the title, placed one line above it.\nTitle: “Repair Café”, 110 px, tracking −30. At −60, the letters still didn’t touch, but the word started to look cramped.\nSentence and date line: tracking 0.", label:"Model answer to Your turn 3"},
-      "The label and the title now contrast in two ways: size and spacing. The small tracked capitals feel calm and precise, and the tight title feels strong. If your title looked best at 0, that’s fine too; some typefaces are already tight at big sizes. Always judge by eye."
+      "The label and the title now contrast in two ways: size and spacing. The small tracked capitals look precise, and the tight title feels strong. Your title may look best at 0, because some typefaces are already tight at big sizes. Always judge by eye."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Tracking body text to fill a line","Keep body text at 0; edit the words or the box"],["Capitals with no tracking","Add about +50 to +120"],["Huge tracking on labels, so words fall apart","Keep word gaps clearly bigger than letter gaps"],["Tracking Arabic or Devanagari","Don’t: it breaks the connected letters"],["Kerning by measuring distances","Kern by eye: aim for even areas of space"]]}
@@ -778,7 +778,7 @@ ICA.addUnit({
       {key:"Give the reader a straight edge where each line starts. Center only short texts."}
     ]},
     {h:"The rag", body:[
-      "The uneven edge of a flush left paragraph is called the **[[text-rag|rag]]**. A good rag goes gently in and out. A bad rag has shapes that pull the eye away from the words:",
+      "The uneven edge of a flush left paragraph is called the **[[text-rag|rag]]**. A good rag goes in and out only a little. A bad rag has shapes that pull the eye away from the words:",
       {list:[
         "a deep hole, where one line is much shorter than the lines around it;",
         "a staircase or a wedge, where lines get shorter and shorter;",
@@ -801,7 +801,7 @@ ICA.addUnit({
         "**Left** is easy to read in both columns.",
         "**Center** and **Right** make each line start in a new place. Reading feels slow after two or three lines.",
         "**Justify** in the narrow column shows big gaps. Some lines have only two or three words spread across the whole width, and white paths may appear.",
-        "**Justify** at about 65 characters looks much calmer, because each line has more spaces to share the extra width."
+        "**Justify** at about 65 characters looks much more even, because each line has more spaces to share the extra width."
       ]},
       "The browser in the lab doesn’t break words with hyphens in justified text. Book and magazine apps do, and that helps justified text a lot."
     ]},
@@ -840,18 +840,18 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       {ex:"1. Free bike repair workshop / for all ages / this Saturday\n2. How to grow tomatoes / on a small balcony\n3. The library is open late / on Thursdays / from next month", label:"Models for Your turn 2"},
       "Each line in the models is a phrase you could say on one breath. Weak versions usually split a phrase: “Free bike / repair workshop for all / ages this Saturday”. Readers then hold half a phrase in mind while their eyes jump to the next line.",
-      "For a **centered** headline, also check the shape. Lines of similar length, or a gentle pyramid, look calmer than one long line between two short ones."
+      "For a **centered** headline, also check the shape. Lines of similar length, or a low pyramid, look better than one long line between two short ones."
     ]},
     {h:"Re-align a flyer", body:[
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u6-l5-s2", start:"flyer-plain", textLabel:"Your brief", t:"Your turn 3: re-align a plain flyer",
        prompt:"The lab opens a plain flyer with every line centered. Choose an alignment for each part, so the long text is easy to read. Break the title by meaning and check the rag. Then save.",
        text:"**Re-align a plain flyer.**\n\nThe lab opens a flyer for a community garden open day. Everything is centered, including a long paragraph.\n\n1. Decide one main alignment for the flyer: flush left is the safest for the long paragraph.\n2. Set the long paragraph flush left. Check the rag: is there a hole or a staircase? If so, change the block width a little.\n3. Decide whether the title stays centered or goes flush left with the rest. Don’t mix centered and flush left blocks at random.\n4. If the title breaks onto two lines, break it by meaning. In a title, pressing Enter in the **Words** box to choose the break is fine. The rule against forced breaks is for body text.\n5. Make sure all flush left blocks start on the same left edge. Save.",
-       rubric:["The long paragraph is flush left, not centered or justified","All flush left blocks share one left edge","If anything stays centered, it is short and centered on purpose","The title breaks by meaning","The rag of the paragraph has no deep holes or staircases","I saved my flyer"]},
+       rubric:["The long paragraph is flush left, not centered or justified","All flush left blocks share one left edge","If anything stays centered, it is short, and there is a reason to center it","The title breaks by meaning","The rag of the paragraph has no deep holes or staircases","I saved my flyer"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Every block flush left, on the left margin of the grid.\nTitle on two lines: “Community Garden / Open Day”, bigger and bold.\nDate and place: two lines, grouped under the title.\nLong paragraph: flush left. Its rag is already gentle, so the block width only needed checking. If yours shows a deep hole or a staircase, change the width a little.\nCall to action: flush left, bold, at the bottom.", label:"Model answer to Your turn 3"},
+      {ex:"Every block flush left, on the left margin of the grid.\nTitle on two lines: “Community Garden / Open Day”, bigger and bold.\nDate and place: two lines, grouped under the title.\nLong paragraph: flush left. Its rag is already even, so the block width only needed checking. If yours shows a deep hole or a staircase, change the width a little.\nCall to action: flush left, bold, at the bottom.", label:"Model answer to Your turn 3"},
       "With one shared left edge, the flyer gets a strong vertical line that the eye follows from top to bottom. A fully centered version can also work for a short invitation, but here the long paragraph makes flush left the better choice. If you kept a centered title over flush left text, check that it looks intended, not accidental."
     ]},
     {h:"Common mistakes", body:[
@@ -959,7 +959,7 @@ ICA.addUnit({
       {list:[
         "**Use the steps of a type scale** from lesson 2. Neighboring levels should be at least one step apart.",
         "**Change size or weight, not both by a little.** A subheading that is bold and only 1 px bigger reads as “bold body text”. Bold at the same size, or one clear step bigger, is clearer.",
-        "**Keep body text the most comfortable,** not the most styled. It is where people spend their time.",
+        "**Keep body text the most comfortable.** It is where people spend their time.",
         "**Don’t underline for emphasis.** On screens, underlines mean links. Use bold or italic instead.",
         "**Give each style one job.** If gray means “note”, don’t also use gray for subheadings."
       ]},
@@ -979,7 +979,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**What you might find in Your turn 1.** A typical news article uses four to six styles:",
       {table:[["Level","Usual tools"],["Kicker","Small, capitals, tracking, a color"],["Headline","Biggest size, bold, sometimes a different typeface"],["Standfirst","Between headline and body in size, sometimes lighter"],["Byline and captions","Small, often gray or italic"],["Subheadings","Bold, body size or one step bigger, space above"],["Body","Regular, comfortable size and leading"]]},
-      "Many news sites give the byline and the caption the same style, because both are “small notes”. That keeps the number of styles low. If two levels looked almost the same in your example, ask whether that was on purpose."
+      "Many news sites give the byline and the caption the same style, because both are “small notes”. That keeps the number of styles low. If two levels looked almost the same in your example, ask whether you wanted that."
     ]},
     {h:"Space shows structure", body:[
       "Space is one of the strongest hierarchy tools, and the cheapest. The [[proximity-principle|proximity principle]] from Unit 3 applies to headings: a heading belongs to the text **below** it, so it should be closer to that text than to the text above.",
@@ -996,7 +996,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Styles (six):\n1. Kicker: 9 pt Inter bold, capitals, tracking +120, rust color.\n2. Headline: 26 pt Baskervville bold, line height 1.1.\n3. Standfirst: 13 pt Open Sans, dark gray.\n4. Subheadings: 10.5 pt Open Sans bold, near-black; about 20 pt of space above, 4 pt below.\n5. Body: 10.5 pt Open Sans regular, line height 1.45.\n6. Notes: 9 pt Open Sans, gray, for both the byline and the caption.", label:"Model answer to Your turn 2"},
-      "The model keeps the subheadings at body size and uses bold, so the columns stay calm. The byline uses the caption style that was already on the page, which keeps the number of styles low. If you made the subheadings bigger as well as bold, check that they don’t compete with the standfirst."
+      "The model keeps the subheadings at body size and uses bold, so the columns look even. The byline uses the caption style that was already on the page, which keeps the number of styles low. If you made the subheadings bigger as well as bold, check that they don’t compete with the standfirst."
     ]},
     {h:"Hierarchy without size", body:[
       "On a phone, there is little room for big jumps in size. Apps often build hierarchy with **weight, color and space** at almost the same size.",
@@ -1147,7 +1147,7 @@ ICA.addUnit({
       "If your quotes came out straight, turn on “Smart Punctuation” or “smart quotes” in your keyboard or app settings, or touch and hold the quote key. Many people find the dashes hardest at first; after a week, it becomes a habit."
     ]},
     {h:"Lists", body:[
-      "Lists help readers scan steps, items and choices. Set them so the **text** lines up, not only the bullets.",
+      "Lists help readers scan steps, items and choices. Set them so the **text** lines up as well as the bullets.",
       {fig:'<svg viewBox="0 0 340 146"><circle class="d-inkf" cx="16" cy="18" r="3"/><rect class="d-softf" x="26" y="15" width="124" height="6"/><rect class="d-softf" x="10" y="27" width="110" height="6"/><circle class="d-inkf" cx="16" cy="45" r="3"/><rect class="d-softf" x="26" y="42" width="124" height="6"/><rect class="d-softf" x="10" y="54" width="80" height="6"/><circle class="d-inkf" cx="196" cy="18" r="3"/><rect class="d-softf" x="206" y="15" width="124" height="6"/><rect class="d-softf" x="206" y="27" width="104" height="6"/><circle class="d-inkf" cx="196" cy="45" r="3"/><rect class="d-softf" x="206" y="42" width="124" height="6"/><rect class="d-softf" x="206" y="54" width="74" height="6"/><path class="d-rose" d="M204 10 V64" stroke-width="1.5" stroke-dasharray="3 3"/><text x="80" y="94" text-anchor="middle" font-weight="bold">Wrapped under the bullet</text><text class="s" x="80" y="112" text-anchor="middle">items blur together</text><text x="260" y="94" text-anchor="middle" font-weight="bold">Hanging indent</text><text class="s" x="260" y="112" text-anchor="middle">text lines up; bullets hang</text></svg>', alt:"Two short bulleted lists of two items, each item two lines long. On the left, the second line of each item wraps back under the bullet, so the items blur together. On the right, the second line lines up with the text of the first line, leaving the bullets hanging out to the left, with a dashed line showing the shared text edge.", cap:"A hanging indent keeps each item’s text on one edge."},
       {list:[
         "Use a **[[hanging-indent|hanging indent]]**: wrapped lines start under the first word, not under the bullet.",
@@ -1160,7 +1160,7 @@ ICA.addUnit({
     {h:"Quotations on the page", body:[
       {list:[
         "A **[[block-quote|block quote]]** sets a long quotation apart as its own paragraph, usually indented or with a thin line beside it. It doesn’t need quotation marks, because the setting already shows it is a quote.",
-        "A **[[pull-quote|pull quote]]** repeats a short, striking line from the article in large type, to catch the eye. It is display type, not a new quote, so take it word for word from the text."
+        "A **[[pull-quote|pull quote]]** repeats a short, striking line from the article in large type, to catch the eye. It repeats what the article says, so take it word for word from the text."
       ]},
       "In big quotes, **[[hanging-punctuation|hanging punctuation]]** helps: the opening quotation mark is placed outside the text edge, so the letters line up with the text above and below.",
       {fig:'<svg viewBox="0 0 340 128"><path class="d-rose" d="M30 8 V112 M200 8 V112" stroke-width="1.5" stroke-dasharray="3 3"/><text transform="translate(30 40) scale(1.6)">“People come</text><text transform="translate(30 68) scale(1.6)">for a tool.”</text><text x="30" y="98" class="s">quote mark inside: letters</text><text x="30" y="112" class="s">don’t line up</text><text transform="translate(190 40) scale(1.6)">“People come</text><text transform="translate(200 68) scale(1.6)">for a tool.”</text><text x="200" y="98" class="s">quote mark hangs: the</text><text x="200" y="112" class="s">letters line up</text></svg>', alt:"The quote People come for a tool, twice, with a dashed line showing the text edge. On the left, the opening quote mark starts at the edge, so the P is to the right of the f below it. On the right, the quote mark hangs outside the edge, so the P and the f line up.", cap:"Hanging punctuation in a pull quote."}
@@ -1345,7 +1345,7 @@ ICA.addUnit({
         "**Avoid long text in light-on-dark** when you control the setting, such as on a printed poster or a slide with a lot of reading. Research found dark on light easier to read in lit conditions.",
         "**Respect the reader’s choice** on screens: if your app or site offers dark mode, design it as carefully as light mode."
       ]},
-      {key:"Design screen type for the reader’s settings, not only for your own screen."}
+      {key:"Design screen type for the reader’s settings as well as your own screen."}
     ]},
     {h:"Type for small and wide screens", body:[
       "The same text often appears on a phone and on a computer. Change more than the size:",
@@ -1362,7 +1362,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Phone: Open Sans, 17 px, line height 1.5, line length 340 px: about 38 characters per line.\nComputer: Open Sans, 18 px, line height 1.55, line length 640 px: about 68 characters per line.\nLightest weight (300 in Open Sans) at 14 px: the strokes look thinner and paler, and a long paragraph takes a little more effort. Typefaces with weights of 100 or 200 get much worse.", label:"Model answer to Your turn 2"},
-      "The phone version has short lines, and that is fine. Making the text smaller to reach 45 characters would hurt more than the short lines do. On the computer, the column is limited so the line stays comfortable. The thin weight shows why screen body text is usually regular or a little heavier."
+      "The phone version has short lines. Making the text smaller to reach 45 characters would hurt more than the short lines do. On the computer, the column is limited so the line stays comfortable. The thin weight shows why screen body text is usually regular or a little heavier."
     ]},
     {h:"A screen that survives bigger text", body:[
       {h:"Your turn 3"},
@@ -1374,7 +1374,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Restaurant name: 20 → 27 px, still one line.\nDetails line: 14 → 19 px, now wraps to three lines; the block below moved down by 26 px.\nBooking details: 15 → 20 px, line height 1.6; the group is taller, so the Reserve button moved down.\nTitle “Book a table”: 22 → 29 px, still fits in the dark top bar.\nReserve: 16 → 21 px, white, semibold; the pill is 64 px tall instead of 52, filled with dark green #1F6F5C (6.02 : 1).\nCancel: 14 → 19 px.\nDetails line and Cancel: gray #595959 (7.00 : 1) instead of the paler grays they started with.\nThe screen no longer fits without scrolling, so the picture at the top was made 40 px shorter.", label:"Model answer to Your turn 3"},
-      "With bigger text, the screen got longer. That is normal: real apps scroll. What matters is that nothing is cut off and the most important action, Reserve, is still easy to find and to tap. Designs that work at large text sizes usually work better for everyone."
+      "With bigger text, the screen got longer. Real apps scroll too. What matters is that nothing is cut off and the most important action, Reserve, is still easy to find and to tap. Designs that work at large text sizes usually work better for everyone."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Designing only at your own phone’s text size","Test at the largest text setting too"],["Fixed-height boxes and buttons","Let boxes grow with their text"],["Thin weights for small screen text","Regular or medium weights for body text"],["Checking contrast only in light mode","Check both modes"],["The same huge headings on phones and computers","A smaller scale ratio on phones"]]}
@@ -1530,7 +1530,7 @@ ICA.addUnit({
        {lab:"design", tool:"poster", task:"d1u6-l9-s4", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a notice in English and Arabic",
         prompt:"Make an A4 notice for a library in English and Arabic. Put each language on its own side with its own alignment, use a font made for Arabic, and give the Arabic enough line height and no tracking. Then save.",
         text:"**A notice in English and Arabic.**\n\nSuppose the Elm Street Library serves many families who read Arabic. Make an A4 notice for its front desk. Copy and paste the Arabic exactly.\n\n**English:**\nCommunity Library\nQuiet, please\nEveryone is welcome\n\n**Arabic:**\nمكتبة الحي\nيرجى الهدوء\nمرحبًا بالجميع\n\n**Rules:**\n- Put the English on the left half of the page, flush left, and the Arabic on the right half, flush right.\n- Use **Noto Naskh Arabic** for the Arabic. Choose any Latin font for the English.\n- Make the first line of each language the heading, with size or weight. Don’t use capitals, underlines or italics for this. Keep each heading on one line, so the English and Arabic lines can line up.\n- Set the Arabic tracking to 0 and its line height to at least 1.5.\n- Zoom in: do the Arabic letters join? Compare every word with the brief, letter by letter.",
-        rubric:["The Arabic is set in Noto Naskh Arabic, and its letters join","The English is flush left on the left, and the Arabic is flush right on the right","The Arabic has tracking 0 and a line height of at least 1.5","Each heading stands out by size or weight, not by capitals or underlines","The Arabic matches the brief letter by letter","I saved my notice"]},
+        rubric:["The Arabic is set in Noto Naskh Arabic, and its letters join","The English is flush left on the left, and the Arabic is flush right on the right","The Arabic has tracking 0 and a line height of at least 1.5","Each heading stands out by size or weight, without capitals or underlines","The Arabic matches the brief letter by letter","I saved my notice"]},
        "A model is at the start of the next part."
      ]},
      {h:"Check Your turn 3", body:[
@@ -1679,7 +1679,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 196"><rect class="d-panel" x="10" y="8" width="320" height="150" rx="6" stroke-width="2"/><text x="24" y="44" font-weight="bold">Welcome</text><text x="316" y="44" text-anchor="end" font-weight="bold">أهلاً وسهلاً</text><path class="d-soft" d="M24 60 H316" stroke-width="1"/><text x="24" y="96" font-weight="bold">ようこそ</text><text x="316" y="96" text-anchor="end" font-weight="bold">स्वागत है</text><path class="d-soft" d="M24 112 H316" stroke-width="1"/><text class="s" x="24" y="140">each script in a font made for it,</text><text class="s" x="24" y="152">balanced in size and weight</text><text class="s" x="170" y="180" text-anchor="middle">English and Japanese flush left; Arabic flush right</text></svg>', alt:"A sign with Welcome in four languages: English and Japanese on the left, Arabic and Hindi on the right, all in the same weight and similar visual size, with thin lines between the rows.", cap:"A welcome sign in English, Arabic, Japanese and Hindi."}
     ]},
     {h:"Respect, not decoration", body:[
-      "A script is how real people read their own language. Treat it as text, not as decoration.",
+      "A script is how real people read their own language. Treat it as text that people need to read.",
       {list:[
         "**Don’t use fake scripts.** Latin letters dressed up to look “Asian”, “Arabic” or “Indian”, or Cyrillic letters used for their shape (Я for R, Д for A), rely on stereotypes and are hard or impossible to read for people who use those scripts.",
         "**Don’t copy text you can’t read without checking it.** Common real-world errors include Arabic shown with separated letters in reverse order (from software that can’t join them), characters upside down or mirrored, and machine translations that say something different.",
@@ -1718,7 +1718,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Layout: four rows, all centered, with a thin line between rows: a **Line** shape (↔ Across) with **Thickness** turned down to 1 or 2 and a light gray color, instead of the thick colored line it starts as.\nEnglish “Welcome”: Open Sans bold (700), 60 pt, the same weight as the other three.\nArabic “أهلاً وسهلاً”: Noto Naskh Arabic bold, 60 pt, line height 1.6. It looked about the same size as the English.\nJapanese “ようこそ”: Noto Sans JP bold, 52 pt. At 60 pt it looked bigger than the English, because each character fills its square.\nHindi “स्वागत है”: Noto Sans Devanagari bold, 56 pt, line height 1.6.\nSmall text at the bottom: Open Sans 14 pt, centered.", label:"Model answer to Your turn 3"},
-      "The sizes in the model differ, but the words look equal. That is the point: you match what readers see, not the numbers. Centering all four avoids a mix of directions on one sign. If you set two columns instead, with English and Japanese flush left and Arabic and Hindi grouped on the right, make sure the Arabic lines start from a straight right edge."
+      "The sizes in the model differ, but the words look equal. That is the point: you match what readers see. Centering all four avoids a mix of directions on one sign. If you set two columns instead, with English and Japanese flush left and Arabic and Hindi grouped on the right, make sure the Arabic lines start from a straight right edge."
     ]},
      {h:"Common mistakes", body:[
        {table:[["Mistake","Better"],["Using a Latin font and hoping other scripts appear","Choose fonts made for every script you set"],["The same point size for every script","Match the visual size by eye"],["Tracking Devanagari, or underlining it","Tracking 0; bold or color for emphasis"],["Typing spaces between Japanese and Latin text","Let the layout add a small gap"],["Fake scripts or unchecked text","Real fonts, and a native reader’s check"]]}
@@ -1822,7 +1822,7 @@ ICA.addUnit({
       "For print, there is no zoom button, so choose sizes that work for your readers from the start. The British Dyslexia Association suggests 12–14 point for body text in documents (16–19 px on screens), and some readers will ask for larger. A notice for older readers, or for people reading from a distance, needs more."
     ]},
     {h:"Clear text for more readers", body:[
-      "The British Dyslexia Association’s style guide collects advice that helps many readers, not only those with dyslexia. Most of it matches this unit:",
+      "The British Dyslexia Association’s style guide collects advice that helps many readers, with or without dyslexia. Most of it matches this unit:",
       {list:[
         "Line spacing of about **1.5**, and text **left-aligned without justification** (lessons 3 and 6).",
         "Headings at least **20% bigger** than body text, and bold for emphasis.",
@@ -1856,7 +1856,7 @@ ICA.addUnit({
         "With tracking +120, each line holds about a fifth fewer characters: in Open Sans at 16 px, a line of about 63 characters drops to about 49. So the paragraph needs one or two more lines. With line height 1.5, each line is also taller.",
         "Together, the paragraph grows by about a quarter: in the same test, 6 lines became 7, and the paragraph got about 25% taller.",
         "A box with a fixed height would cut off the last lines or let them spill over other content. That fails 1.4.12.",
-        "You may find the spaced version slower but calmer. Some readers may prefer it, which is why the rule lets them choose."
+        "You may find the spaced version slower but more relaxing. Some readers may prefer it, which is why the rule lets them choose."
       ]},
       "The design lesson: never size text boxes exactly to their text. Leave room, or let them grow."
     ]},
@@ -1888,7 +1888,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Title: “Community Garden Open Day”, 26 pt bold, dark green (#1F4D3A, 9.63 : 1 on white), two lines, flush left.\nDate and place: 14 pt bold, near-black.\nParagraph: shortened from 32 to 25 words (“Free seedlings, a composting demonstration, a children’s planting corner, and tea and cake. Everyone is welcome; no experience needed. Bring gloves if you have them.”), 12.5 pt Atkinson Hyperlegible, line height 1.45, flush left.\nCall to action: “Sign up for a free plot at the welcome tent.” 13 pt bold, near-black (#222222) in a pale green box (#E3F1E6), contrast 13.63 : 1. The box was added with ＋ Shape and sent behind the text with ↓ Send backward.\nNo capitals, no underlines, no picture behind any text.", label:"Model answer to Your turn 3"},
-      "The model gained space by shortening the paragraph, not by shrinking it. It uses one typeface designed for legibility, but Open Sans or Inter at the same settings would work almost as well. What made the biggest difference was size, spacing and alignment."
+      "The model gained space by shortening the paragraph. The type size stayed the same. It uses one typeface designed for legibility, but Open Sans or Inter at the same settings would work almost as well. What made the biggest difference was size, spacing and alignment."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Shrinking text to fit everything","Cut words, or use more space"],["Boxes sized exactly to their text","Leave room, or let boxes grow"],["Important text in a picture","Real text, styled with type"],["Warnings in capitals, underlined","Bold, sentence case, perhaps in a box"],["Promising that a special font fixes dyslexia","Good defaults, and let readers choose"]]}
@@ -1973,7 +1973,7 @@ ICA.addUnit({
    learn:[
     {h:"The unit as a checklist", body:[
       {lead:"You now have a question for each part of setting text."},
-      {table:[["Lesson","Ask yourself"],["1 Text size","Right size for the job and the distance?"],["2 Type scales","One scale with clear steps?"],["3 Line spacing","Body about 1.3–1.5, headings tighter?"],["4 Line length","About 45–75 characters per line?"],["5 Tracking and kerning","Capitals tracked a little, body at 0?"],["6 Alignment","A straight starting edge, a gentle rag?"],["7 Hierarchy","Four to six clear styles? Headings close to their text?"],["8 Small marks","Right dashes, quotes and numbers?"],["9 Screens","Works at bigger text and in dark mode?"],["10–11 Writing systems","A font for each script, the right direction?"],["12 Accessibility","Passes contrast, spacing and size checks?"]]},
+      {table:[["Lesson","Ask yourself"],["1 Text size","Right size for the job and the distance?"],["2 Type scales","One scale with clear steps?"],["3 Line spacing","Body about 1.3–1.5, headings tighter?"],["4 Line length","About 45–75 characters per line?"],["5 Tracking and kerning","Capitals tracked a little, body at 0?"],["6 Alignment","A straight starting edge, an even rag?"],["7 Hierarchy","Four to six clear styles? Headings close to their text?"],["8 Small marks","Right dashes, quotes and numbers?"],["9 Screens","Works at bigger text and in dark mode?"],["10–11 Writing systems","A font for each script, the right direction?"],["12 Accessibility","Passes contrast, spacing and size checks?"]]},
       "Not every question applies to every page. This article is in English and printed, so lessons 9 to 11 matter less here. Use the table as a checklist when a page feels hard to read and you don’t know why."
     ]},
     {h:"Plan before you set", body:[
@@ -2027,7 +2027,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Body: EB Garamond 19 px (it looks small, so it needs more than Open Sans would), line height 1.5, one column the width of the screen, about 35–40 characters per line, flush left, space between paragraphs.\nScale: ratio 1.2 from 19 px: 22.8, 27.4 and 32.8 px.\nHeadline: 33 px, line height 1.15, about three lines on a phone.\nStandfirst: 23 px. Kicker and byline: 14 px, the smallest size on the page.\nPull quote: 23 px between paragraphs, or left out, because on a phone it can look like a repeated paragraph.\nInformation box: full width, after the last paragraph.", label:"Model answer to Your turn 3"},
-      "The print plan and the phone plan share the typefaces, the order of styles and the small marks. Only the numbers change. That is normal: each medium gets its own plan."
+      "The print plan and the phone plan share the typefaces, the order of styles and the small marks. Only the numbers change, because each medium gets its own plan."
     ]},
     {h:"Common mistakes in planning", body:[
       {table:[["Mistake","Better"],["Starting with the headline","Plan the body first, then build the rest from it"],["Choosing every number by eye, one at a time","Write a plan with one scale"],["Using the print plan on a phone","Make a plan for each medium"],["A plan with no reasons","Give each number a reason you can explain"]]}
@@ -2118,11 +2118,11 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Start: the headline was 18 pt, only a little bigger than the body, centered. The body was one block across the whole page, 10 pt, about 110 characters per line, line height 1.2, with an empty line and an indent between paragraphs. No kicker style; the byline looked like body text. Straight quotes and hyphens in the hours.\nFinal: a type plan with one scale; two columns of about 55 characters; line height 1.4; space between paragraphs only; four clear levels; a tracked kicker; curly quotes and en dashes.\nBiggest difference: line length. The first version was tiring after two lines.\nStill hard: tracking the headline by eye. I tried −10, then went back to 0.", label:"Example comparison"},
-      "If your two versions look similar, that is fine too: maybe you already set text well. Then look for the small things: the rag, the dashes, the space around the headline. Typography is mostly many small decisions, each made on purpose."
+      "If your two versions look similar, maybe you already set text well. Then look for the small things: the rag, the dashes, the space around the headline. Typography is mostly many small decisions, and each one needs a reason."
     ]},
     {h:"A reader test", body:[
       {h:"Your turn 3"},
-      "Designers test pages with real readers. Do a small test with one friend or family member.",
+      "Designers test pages with real readers. Do a test with one friend or family member.",
       {ol:[
         "Print or export both versions. Don’t say which one is new.",
         "Ask them to read the first paragraph of each at a normal reading distance.",
@@ -2136,7 +2136,7 @@ ICA.addUnit({
       {list:[
         "Most readers choose the version with a comfortable size, line length and spacing, even if they can’t say why. Good setting is mostly invisible.",
         "Their reasons are often feelings: “calmer”, “less tiring”, “looks more professional”. Turn them into settings. “Calmer” often means more line spacing or fewer styles.",
-        "If your reader chose the first version, ask what they liked. A bigger size or bolder text may suit their eyes better. That is useful information, not a failure.",
+        "If your reader chose the first version, ask what they liked. A bigger size or bolder text may suit their eyes better. That is useful information.",
         "One reader is not research. It is a quick check that catches problems you have stopped seeing."
       ]}
     ]},
@@ -2540,7 +2540,7 @@ ICA.addUnit({
     checked:"2026-12"}
   ],
   terms:[
-   {id:"body-text", term:"Body text", def:"The main text that people read for a long time, such as the paragraphs of an article. It is set for comfort, not for attention.", codex:"type-size-scale"},
+   {id:"body-text", term:"Body text", def:"The main text that people read for a long time, such as the paragraphs of an article. It is set for comfortable reading.", codex:"type-size-scale"},
    {id:"display-type", term:"Display type", def:"Text set big and short to be noticed, such as headlines and signs. The name describes the text’s job, not a kind of font; compare [[display-typeface]] from Unit 5.", codex:"type-size-scale"},
    {id:"type-scale", term:"Type scale", def:"A set of text sizes made by multiplying a body size by one ratio, such as 1.25, so that the sizes on a page relate to each other.", codex:"type-size-scale"},
    {id:"leading", term:"Leading (line spacing)", def:"The distance from one baseline to the next. It is written with the size, as in 10/13, or as a multiple such as 1.3. It is named after the strips of lead in metal type.", codex:"leading-line-spacing"},
@@ -2555,7 +2555,7 @@ ICA.addUnit({
    {id:"flush-right", term:"Flush right", def:"Text lined up on the right edge, with an uneven left edge. It is used for short items in English and as the normal alignment for right-to-left scripts.", codex:"text-alignment-rag"},
    {id:"centered-type", term:"Centered text", def:"Text with each line centered, so both edges are uneven. It suits short texts such as invitations and titles, not long paragraphs.", codex:"text-alignment-rag"},
    {id:"justified-text", term:"Justified text", def:"Text with both edges straight, made by stretching the spaces between words. It needs long enough lines and hyphenation.", codex:"text-alignment-rag"},
-   {id:"text-rag", term:"Rag", def:"The uneven edge of text that is not justified, such as the right edge of flush left text. A good rag goes gently in and out.", codex:"text-alignment-rag"},
+   {id:"text-rag", term:"Rag", def:"The uneven edge of text that is not justified, such as the right edge of flush left text. A good rag goes in and out only a little.", codex:"text-alignment-rag"},
    {id:"hyphenation", term:"Hyphenation", def:"Breaking a word at the end of a line with a hyphen. It helps justified text and evens out a ragged edge.", codex:"text-alignment-rag"},
    {id:"typographic-river", term:"River", def:"A white path of word gaps that line up down a paragraph, usually in justified text with short lines.", codex:"text-alignment-rag"},
    {id:"widow-line", term:"Widow", def:"In many books, the last line of a paragraph left alone at the top of a column or page. Some books swap the names widow and orphan.", codex:"text-alignment-rag"},

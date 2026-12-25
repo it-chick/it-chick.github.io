@@ -5,7 +5,7 @@ ICA.addUnit({
   goals:[
     "Make clear, useful contributions in meetings, and chair a meeting that ends with decisions",
     "Give short spoken updates that put the main point first",
-    "Answer interview questions with the STAR method, and handle hard or unfair questions calmly",
+    "Answer interview questions with the STAR method, and handle hard or unfair questions",
     "Introduce yourself and your work in a 60-second pitch that ends with a clear ask",
     "Present online, and leave voice and video messages that people can act on",
     "Prepare for a negotiation with interests, a walk-away option and fair standards",
@@ -94,7 +94,7 @@ ICA.addUnit({
     ]},
     {h:"Airtime and fairness", body:[
       "[[meeting-airtime|Airtime]] is the share of speaking time each person gets. In many meetings, a few people do most of the talking. Unit 11 gave tips for people who tend to stay quiet and people who tend to speak a lot ({{joining-discussions}}). Three more situations are common at work.",
-      {list:["**You are speaking in a second language.** Ask for a moment: “Give me a second to find the word.” Most people will wait. A short point in plain words counts as much as a long one.","**You are new or junior.** A question is a safe first contribution, and it is often a useful one. You can also send your point to the chair before the meeting.","**Someone repeats your idea as theirs.** Stay calm and connect it: “Thanks, Jordan, for coming back to the split-shift idea I raised. To add one thing…”"]},
+      {list:["**You are speaking in a second language.** Ask for a moment: “Give me a second to find the word.” Most people will wait. A short point in plain words counts as much as a long one.","**You are new or junior.** A question is a safe first contribution, and it is often a useful one. You can also send your point to the chair before the meeting.","**Someone repeats your idea as theirs.** Thank them and connect it to your idea: “Thanks, Jordan, for coming back to the split-shift idea I raised. To add one thing…”"]},
       {tip:"If you lead meetings, notice who has not spoken yet. A simple “Amira, you work nights. What do you see?” brings in knowledge the group needs."}
     ]},
     {h:"Your turn 3: make your point", body:[
@@ -361,7 +361,7 @@ ICA.addUnit({
     {h:"Bad news early", body:[
       "The hardest update to give is a problem. Many people wait, hoping to fix it first. When it comes out later, there are fewer options and more surprise. Report early, in four steps.",
       {table:[["Step","Example"],["Fact","“The printer can’t deliver the brochures until the 14th.”"],["Impact","“That’s two days after the fair starts.”"],["What I’m doing","“I’ve asked two other printers for quotes today.”"],["What I need","“Can you approve up to $300 extra if one can do it faster?”"]]},
-      "This shape is calm and specific. It shows that you are handling the problem, and it gives your listener a clear decision. Unit 7 covered harder conversations about mistakes and apologies ({{apologizing-well}})."
+      "This shape is specific. It shows that you are handling the problem, and it gives your listener a clear decision. Unit 7 covered harder conversations about mistakes and apologies ({{apologizing-well}})."
     ]},
     {h:"Example: Ji-ho’s weekly update", body:[
       "Ji-ho manages the move of a small dental clinic’s patient records to a new system. Here is his update to the clinic owner, before and after he used the four parts.",
@@ -637,7 +637,7 @@ ICA.addUnit({
     {h:"When you don’t know", body:[
       "Sometimes you don’t know the answer, or you need a moment. Don’t guess wildly. Three moves help.",
       {list:["**Ask to clarify:** “Do you mean the budget for the whole project, or for my part?”","**Take a moment:** “That’s a good question. Let me think for a second.” Unit 12 called this a [[holding-phrase|holding phrase]].","**Say what you would do:** “I haven’t used that system, but I’ve learned two similar ones. I’d start with the training material and ask a colleague to check my first reports.”"]},
-      "An honest “I don’t know, but here’s how I’d find out” often makes a better impression than a confident guess that turns out to be wrong."
+      "“I don’t know, but here’s how I’d find out” often makes a better impression than a confident guess that turns out to be wrong."
     ]},
     {h:"Pay questions", body:[
       "“What are your salary expectations?” is a normal question in many places, and it can feel hard. Prepare for it.",
@@ -657,7 +657,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 2: answer the concern", body:[
       {h:"Your turn 2"},
-      "Write a calm reply to each question. Answer the job-related concern behind it, or politely decline.",
+      "Write a reply to each question. Answer the job-related concern behind it, or politely decline.",
       {ol:["For a delivery job: “You have young children, don’t you? How will you manage early starts?”","For a hotel reception job: “That’s an unusual name. Where are your parents from?”"]},
       "Models are at the start of the next part."
     ]},
@@ -734,11 +734,11 @@ ICA.addUnit({
      {t:"Three hard questions, prepared", how:[
        "Write short answers to three questions. What is your greatest weakness? Why did you leave (or want to leave) a job or course? Is there a gap or change in your history?",
        "Check each answer: is it true, short, without blame, and does it bridge to the job?",
-       "Write one calm reply you could use if an interviewer asked something unfair.",
+       "Write one reply you could use if an interviewer asked something unfair.",
        "Write three questions you would ask the interviewer.",
        "Say the weakness answer out loud with a timer."],
       write:"Weakness answer… Leaving answer… Gap or change answer… My reply to an unfair question… My three questions for them…"}],
-    proof:"Short, true answers to three hard questions, one calm reply to an unfair question, and three questions for the interviewer."},
+    proof:"Short, true answers to three hard questions, one reply to an unfair question, and three questions for the interviewer."},
    read:[{book:"commprac", where:"Chapter 9 “Credibility”, Section 9.2 “The Dimensions of Credibility”", note:"Background reading: knowledge and trustworthiness, the two sides of credibility that hard questions test."}]
   },
   /* ===================== LESSON 6 · The 60-second pitch ===================== */
@@ -755,7 +755,7 @@ ICA.addUnit({
     {h:"What a pitch is", body:[
       {lead:"A short pitch, often called an [[elevator-pitch|elevator pitch]], is a spoken introduction to you and your work that takes about 30 to 60 seconds."},
       "The name comes from the idea of meeting someone important in an elevator and having only the ride to make your point. In real life you use a pitch in many places. You might use one at a career fair, at the start of an interview or when you meet a new team. You might also use one at a networking event, for your small business, or to ask a community group for support.",
-      "A pitch is not a speech or a sales trick. It is a clear answer to the question “So, what do you do?”, with a reason for the other person to keep talking with you."
+      "A pitch is a clear answer to the question “So, what do you do?”, with a reason for the other person to keep talking with you."
     ]},
     {h:"Short because the first sentences matter", body:[
       "The goldfish number is a myth, but the first few sentences of a pitch still matter. Listeners decide quickly whether something is relevant to them. If you start with a list of job titles and dates, they may stop listening before you reach the interesting part.",
@@ -882,7 +882,7 @@ ICA.addUnit({
      "Describe what changes when you present online, and prepare for it",
      "Use your voice and face for the camera: energy, the lens, pauses and signposts",
      "Plan regular, simple interaction, and give clear instructions for it",
-     "Handle chat, questions and technical problems calmly"
+     "Handle chat, questions and technical problems"
    ],
    learn:[
     {h:"What changes online", body:[
@@ -936,7 +936,7 @@ ICA.addUnit({
     {h:"When the technology fails", body:[
       "Something will go wrong one day: frozen video, lost sound, slides that won’t share. Plan for it.",
       {table:[["Problem","What to do"],["Your sound drops","The producer tells people in the chat; you rejoin, perhaps from your phone"],["Slides won’t share","Talk without them: “Let me describe the chart while we fix it.”"],["Your video freezes","Turn it off and keep talking; sound matters most"],["A loud noise near you","Mute, wait, and say briefly what happened"]]},
-      "Stay calm and say what is happening: “I’ve lost my slides for a moment. Let me tell you the main point while Diego fixes it.” Listeners forgive technical problems. They notice how you handle them."
+      "Say what is happening: “I’ve lost my slides for a moment. Let me tell you the main point while Diego fixes it.” Listeners forgive technical problems. They notice how you handle them."
     ]},
     {h:"Your turn 3: open an online session", body:[
       {h:"Your turn 3"},
@@ -1159,7 +1159,7 @@ ICA.addUnit({
       {lead:"A negotiation is a conversation in which people who want different things try to reach an agreement."},
       "You negotiate a salary, a deadline, the price of a used car, rent, who does which chores, or which tasks a project includes. Many people dislike negotiating because they picture a fight with a winner and a loser. Many negotiations don’t have to work that way.",
       "In *Getting to Yes* (1981), Roger Fisher and William Ury of the Harvard Negotiation Project described what they called [[principled-negotiation|principled negotiation]]. Later editions added Bruce Patton as an author. The book gives four main ideas.",
-      {table:[["Idea","In plain words"],["Separate the people from the problem","Be kind to the person and clear about the issue"],["Focus on interests, not positions","Ask why people want what they ask for"],["Invent options for mutual gain","Look for several solutions before choosing"],["Insist on using objective criteria","Decide by fair standards, not by pressure"]]},
+      {table:[["Idea","In plain words"],["Separate the people from the problem","Be polite to the person and clear about the issue"],["Focus on interests, not positions","Ask why people want what they ask for"],["Invent options for mutual gain","Look for several solutions before choosing"],["Insist on using objective criteria","Decide by fair standards, not by pressure"]]},
       "The book is a practical guide built on the authors’ experience, not a set of tested laws. It is widely taught, and parts of it fit later research well, as the hook showed. This lesson takes its most useful tools."
     ]},
     {h:"Positions and interests", body:[
@@ -1209,7 +1209,7 @@ ICA.addUnit({
       "Ji-woo’s BATNA is not terrible, which gives some confidence. And a reliable tenant who stays two years meets the landlord’s interest in avoiding an empty month."
     ]},
     {h:"Words for the conversation", body:[
-      {table:[["To…","Say"],["Start warmly","“Thanks for the offer. I’d really like to make this work.”"],["Share your interests","“What matters most to me is…”"],["Use a standard","“Based on…, would… be fair?”"],["Propose options","“What if we…? Or would… work better for you?”"],["Find their interests","“What’s most important to you about the timing?”"],["Take time","“Let me think about this overnight and get back to you.”"],["Confirm","“So we’ve agreed… I’ll send an email to confirm.”"]]},
+      {table:[["To…","Say"],["Start with something friendly","“Thanks for the offer. I’d really like to make this work.”"],["Share your interests","“What matters most to me is…”"],["Use a standard","“Based on…, would… be fair?”"],["Propose options","“What if we…? Or would… work better for you?”"],["Find their interests","“What’s most important to you about the timing?”"],["Take time","“Let me think about this overnight and get back to you.”"],["Confirm","“So we’ve agreed… I’ll send an email to confirm.”"]]},
       "The first five rows are in the order Priya uses in the example below. You can change the order: some people ask about the other side’s interests early. Pauses are fine. After you make a proposal, stop and wait. Many people fill the silence by lowering their own offer. And always confirm the agreement in writing."
     ]},
     {h:"Example: Priya’s offer", body:[
@@ -1235,7 +1235,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u13-l9-x1", after:0, type:"match", q:"Match each idea from *Getting to Yes* with its meaning.", pairs:[
-      ["Separate the people from the problem","Be kind to the person and clear about the issue","You can be kind to the person and still speak clearly about the problem."],
+      ["Separate the people from the problem","Be polite to the person and clear about the issue","You can be kind to the person and still speak clearly about the problem."],
       ["Focus on interests, not positions","Ask why people want what they ask for","When you know why people want something, you can find new options."],
       ["Invent options for mutual gain","Look for several solutions before choosing","If you have more options, there’s a better chance that one of them suits everyone."],
       ["Insist on objective criteria","Decide by fair standards, not by pressure","A fair standard is something that both sides can accept."]]},
@@ -1277,7 +1277,7 @@ ICA.addUnit({
       {t:"Make a reasoned proposal", why:"Once she has given a standard, Priya asks for 54 thousand and a March 1 start."},
       {t:"Ask about their interests", why:"At the end, Priya asks, “What matters most to you on the start date?”"}]}
    ],
-   apply:{intro:"Prepare for one small real negotiation this week: a deadline, a price, a shared task at home, or a plan with friends. You can do this at any time and come back to the lesson later. Keep your notes private.",
+   apply:{intro:"Prepare for one real negotiation this week: a deadline, a price, a shared task at home, or a plan with friends. You can do this at any time and come back to the lesson later. Keep your notes private.",
     tasks:[
      {t:"One prepared negotiation", how:[
        "Write your interests, and the other side’s likely interests.",
@@ -1437,7 +1437,7 @@ ICA.addUnit({
        "Choose one area: feedback, deadlines, decisions, or the start of calls.",
        "Explain your own habit in one sentence.",
        "Ask how the other person prefers to work.",
-       "Agree on one small habit you will both try.",
+       "Agree on one habit you will both try.",
        "Afterward, note what you learned. Describe habits, not nationalities, and don’t write names or private details."],
       write:"The area… My habit… Their habit… What we agreed… What I learned…"}],
     proof:"One conversation in which you explained your habit, asked about theirs and agreed on one change."},
@@ -1475,7 +1475,7 @@ ICA.addUnit({
       "Your plan will be different. Check that every answer links to a word on the job card, and that question 2 has more action than background."
     ]},
     {h:"On the day: small things that help", body:[
-      {list:["**Arrive, or log in, ten minutes early.** For video, test sound and camera first ({{on-camera-presence}}).","**Keep a short note card,** but glance at it; don’t read from it.","**Pause before you answer.** A two-second pause looks thoughtful, not slow.","**If you didn’t understand, ask:** “Could you say that again?” or “Do you mean in a work setting?”","**Use your preparation from this unit:** STAR for “tell me about a time,” the weakness shape, a calm reply to unfair questions, and questions for them.","**Afterward,** in many workplaces it is common to send a short thank-you email. Customs vary, and it is rarely a problem to send one."]},
+      {list:["**Arrive, or log in, ten minutes early.** For video, test sound and camera first ({{on-camera-presence}}).","**Keep a short note card,** but glance at it; don’t read from it.","**Pause before you answer.** A two-second pause looks thoughtful, not slow.","**If you didn’t understand, ask:** “Could you say that again?” or “Do you mean in a work setting?”","**Use your preparation from this unit:** STAR for “tell me about a time,” the weakness shape, a reply to unfair questions, and questions for them.","**Afterward,** in many workplaces it is common to send a short thank-you email. Customs vary, and it is rarely a problem to send one."]},
       "Nerves are normal. Unit 12 covered methods for managing them that research supports ({{speech-anxiety-methods}})."
     ]},
     {h:"Your turn 2: the mock interview", body:[

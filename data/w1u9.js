@@ -7,7 +7,7 @@ ICA.addUnit({
     "Write a one-sentence summary and a one-paragraph summary of the same text",
     "Write an executive summary that a busy reader can act on without reading the rest",
     "Write a short progress report or incident report that keeps facts, interpretations and recommendations apart",
-    "Write a short proposal with a clear problem, a costed solution, honest risks and a specific request",
+    "Write a short proposal with a clear problem, a costed solution, its risks and a specific request",
     "Take meeting notes that record decisions and action items: who does what, by when"
   ],
   read:[
@@ -26,8 +26,8 @@ ICA.addUnit({
   /* ===================== LESSON 1 · Summarize fairly ===================== */
   {id:"w1u9-l1", title:"Summarize fairly", minutes:65,
    hook:{q:"Imagine that a friend summarizes a news article for you: “The study proved that coffee is good for your heart.” The article said the study “found a small link” and “can’t show cause and effect.” What went wrong?", options:["Nothing: a summary is meant to make things simpler","The summary made the claim stronger than the article did","The summary is too short"], answer:1,
-     reveal:"**The summary made the claim stronger.** “Found a small link” became “proved,” and the warning about cause and effect disappeared. The summary is shorter, and that is fine. But it now says something the article did not say. A fair summary is shorter and simpler, and it still means what the original means. This lesson shows how to write one."},
-   goals:["Find the main point of a text and the job of each part","Write a one-sentence summary that gives the point, not only the topic","Check a summary for fairness: balance, hedges, numbers and whose view it is","Summarize in your own words and say where the ideas come from"],
+     reveal:"**The summary made the claim stronger.** “Found a small link” became “proved,” and the warning about cause and effect disappeared. The summary is shorter, as it should be. But it now says something the article did not say. A fair summary is shorter and simpler, and it still means what the original means. This lesson shows how to write one."},
+   goals:["Find the main point of a text and the job of each part","Write a one-sentence summary that gives the point","Check a summary for fairness: balance, hedges, numbers and whose view it is","Summarize in your own words and say where the ideas come from"],
    learn:[
     /* 0 */
     {h:"What a summary is for", body:[
@@ -96,7 +96,7 @@ ICA.addUnit({
     ]},
     /* 9 */
     {h:"Check Your turn 2", body:[
-      {list:["**“Proved … more productive”** drops two hedges: the managers wrote “probably helped,” and the survey measured what people felt, not what they produced. (Hedges)","**“38 of the 60 staff”** is the wrong base. It was 38 of the 52 who answered. (Numbers)","**“A few team leaders complained, but that is normal”** adds the writer’s own judgment and makes a real problem sound small. (Opinion and balance)","**The new staff who felt cut off** are missing. That was one of the two main costs. (Balance)","**“Made the rule permanent”** is wrong. The company is keeping it for now and will check again in the fall. (The main point)","**“Clearly, every office should try this”** is the summary writer’s opinion, not the source’s. (Opinion)"]},
+      {list:["**“Proved … more productive”** drops two hedges: the managers wrote “probably helped,” and the survey measured what people felt, not what they produced. (Hedges)","**“38 of the 60 staff”** is the wrong base. It was 38 of the 52 who answered. (Numbers)","**“A few team leaders complained, but that is normal”** adds the writer’s own judgment and makes a real problem sound unimportant. (Opinion and balance)","**The new staff who felt cut off** are missing. That was one of the two main costs. (Balance)","**“Made the rule permanent”** is wrong. The company is keeping it for now and will check again in the fall. (The main point)","**“Clearly, every office should try this”** is only the summary writer’s opinion. (Opinion)"]},
       "If you found four or more, you are reading carefully. These problems are common in summaries people share every day, often without any wish to mislead. The writer liked the idea, and the summary drifted toward it."
     ]},
     /* 10 */
@@ -120,7 +120,7 @@ ICA.addUnit({
       {lab:"write", tool:"draft", task:"w1u9-l1-s3", words:[60,110], textLabel:"Your brief", t:"Your turn 3: a fair summary for a newsletter",
        prompt:"Summarize the bike-share report in the brief in 60 to 110 words for your neighborhood newsletter. Start with a one-sentence summary. Keep both sides, the hedges, and the numbers with what they count. Write from notes, then check your summary against the source.",
        text:"**A fair summary for a newsletter.**\n\nYour neighborhood newsletter wants a short, fair summary of this report. Readers have different views on bike-share, so fairness matters.\n\n**The source (practice text):** imagine a city called Port Ellis. Its transport office has published this first-year report.\n\nPort Ellis started a bike-share program last April, with 300 bikes at 40 stations. In its first year, riders took about 210,000 trips. Most trips were short: the average was 12 minutes.\n\nThe city says the program is a success. Use was highest near the train station and the university. In a survey of 1,200 riders, one in four said they had used a bike instead of a car at least once a week.\n\nNot everyone agrees. Some store owners on Harbor Street say the stations took parking spaces their customers needed. Bikes were also often missing from stations on the hilly east side. Riders there said they could find a bike to ride down, but not one to ride back.\n\nThe program cost $1.1 million in its first year. Fares covered about 40 percent; the rest came from the city and a sponsor. The city council will decide in March whether to add 20 stations.\n\n**Your job:** 60 to 110 words. Start with one sentence that gives the point. Then add what the reader needs. Name the source (the city transport office’s report).",
-       rubric:["My first sentence gives the point of the report, not only the topic","I kept the city’s view and the store owners’ and riders’ problems","Numbers say what they count (for example, riders surveyed, not all residents)","I kept the source’s hedges and added no opinion of my own","I used my own words and said where the facts come from","My summary is 60 to 110 words"]},
+       rubric:["My first sentence gives the point of the report","I kept the city’s view and the store owners’ and riders’ problems","Numbers say what they count (for example, riders surveyed, not all residents)","I kept the source’s hedges and added no opinion of my own","I used my own words and said where the facts come from","My summary is 60 to 110 words"]},
       "A model is at the start of the next part."
     ]},
     /* 13 */
@@ -246,7 +246,7 @@ ICA.addUnit({
     {h:"A summary that stands on its own", body:[
       "Someone may read only the executive summary, or forward it without the report. So it must make sense alone.",
       {list:["**Write it last.** You only know the findings when the report is done.","**Add nothing new.** Every fact in the summary is also in the report.","**Don’t point elsewhere.** Don’t write “see section 4” or “as Table 2 shows.” Give the fact itself.","**Spell out abbreviations** the reader may not know, or avoid them.","**Keep it short.** For a short report, one paragraph is enough. For a long one, many organizations ask for a page or less.","**Keep it fair.** The checks from lesson 1 apply: if the results were mixed, the summary says so."]},
-      {warn:"**A myth:** “A report should build up to its recommendation, so readers follow the reasoning first.” That suits a mystery story, not a report. Readers follow reasoning more easily when they know where it leads. Put the recommendation first, then the reasons."}
+      {warn:"**A myth:** “A report should build up to its recommendation, so readers follow the reasoning first.” That suits a mystery story. Readers follow reasoning more easily when they know where it leads. Put the recommendation first, then the reasons."}
     ]},
     /* 7 */
     {h:"Summarize a dense report", body:[
@@ -356,7 +356,7 @@ ICA.addUnit({
   {id:"w1u9-l3", title:"Short reports: progress and incidents", minutes:65,
    hook:{q:"Your manager asks for “a quick report” on a two-day trade fair you went to for work. What does she most likely want to read first?", options:["What happened on day 1, then on day 2","What you learned and what you recommend","A list of everyone you met"], answer:1,
      reveal:"**What you learned and what you recommend.** The order of events is how you experienced the fair, not what your manager needs. She wants to know what it means for the team, and whether she should do anything. The same is true of most short reports: put the point and the next step first, and the story after, if you include it at all."},
-   goals:["Name common kinds of short report and what each one is for","Use one shape for most short reports, with the point first","Keep facts, interpretations and recommendations apart, and label them","Write a progress report and an incident report that are clear, honest and free of blame"],
+   goals:["Name common kinds of short report and what each one is for","Use one shape for most short reports, with the point first","Keep facts, interpretations and recommendations apart, and label them","Write a progress report and an incident report that are clear, true and free of blame"],
    learn:[
     /* 0 */
     {h:"What a short report does", body:[
@@ -435,7 +435,7 @@ ICA.addUnit({
     /* 11 */
     {h:"Check Your turn 3", body:[
       {ex:"1. The May 4 schedule listed two people for the morning shift and nobody for the evening. It was corrected on May 5.\n\n2. In the week of June 3, 14 customers called or emailed about orders that were two to four days late.\n\n3. The printer stopped on Tuesday. The technician found dust blocking a fan. There is no cleaning schedule for the printer.", label:"Models"},
-      {list:["**“Messed up” and “as usual”** judged a person. The facts describe the schedule. If the cause matters, look at the process: does anyone check the schedule before it goes out?","**“Furious”** guessed at feelings. The number of contacts and the length of the delay are facts the reader can use.","**“Nobody ever cleans it”** became a fact: there is no cleaning schedule. A fix, such as making one, belongs in the report’s recommendations, not in the facts."]}
+      {list:["**“Messed up” and “as usual”** judged a person. The facts describe the schedule. If the cause matters, look at the process: does anyone check the schedule before it goes out?","**“Furious”** guessed at feelings. The number of contacts and the length of the delay are facts the reader can use.","**“Nobody ever cleans it”** became a fact: there is no cleaning schedule. A fix, such as making one, belongs in the report’s recommendations."]}
     ]},
     /* 12 */
     {h:"Numbers, tables, and “we”", body:[
@@ -519,7 +519,7 @@ ICA.addUnit({
   {id:"w1u9-l4", title:"Proposals that get a clear answer", minutes:65,
    hook:{q:"A neighbor writes to the residents’ committee: “Bikes in the hallways are a real problem. Something needs to be done!” What would most help the committee say yes to a change?", options:["Stronger words, so the committee sees how upset people are","A longer history of the problem since the building opened","A clear solution, its cost, and the exact decision needed"], answer:2,
      reveal:"**A clear solution, its cost and a specific decision.** The committee may agree that there is a problem and still do nothing, because nobody has said what to do, what it costs or what they must decide. A proposal turns a complaint into a choice that the reader can make. This lesson shows how."},
-   goals:["Explain what a proposal is, and the difference between a solicited and an unsolicited one","Build a short proposal: the ask, the problem, the solution, the cost and plan, the risks","Support a proposal with specific evidence and honest costs","Answer the strongest objection before the reader asks it"],
+   goals:["Explain what a proposal is, and the difference between a solicited and an unsolicited one","Build a short proposal: the ask, the problem, the solution, the cost and plan, the risks","Support a proposal with specific evidence and all its costs","Answer the strongest objection before the reader asks it"],
    learn:[
     /* 0 */
     {h:"What a proposal is", body:[
@@ -566,7 +566,7 @@ ICA.addUnit({
       "Readers decide on facts. Feelings and general claims (“everyone wants this,” “it would be great”) give them nothing to weigh.",
       {list:["**Evidence:** one or two specific facts beat many general ones. Use numbers, dates, complaints, a small test or an example from a similar group.","**Costs:** give money **and** time, one-time **and** ongoing costs, and say who pays if a plan fails.","**Options:** say briefly what happens if nothing changes, and whether a smaller version is possible. Readers trust a proposal more when they can see the choice.","**Scope:** say what is included and what isn’t. Otherwise people add small extra requests later, and the project grows. This is called [[scope-creep]]."]},
       {warn:"**A myth:** “A longer proposal looks more serious.” Busy readers don’t reward length. The length should fit the decision: a short email for a small change, a few pages for a large one. Many funders set strict word limits, and readers skim proposals that run long."},
-      "Be honest about risks and costs. A reader who finds a hidden cost later stops trusting the writer, and the next proposal is harder."
+      "Name the risks and costs. A reader who finds a hidden cost later stops trusting the writer, and the next proposal is harder."
     ]},
     /* 8 */
     {h:"Answer the objection first", body:[
@@ -600,7 +600,7 @@ ICA.addUnit({
       {lab:"write", tool:"draft", task:"w1u9-l4-s3", start:"proposal-notes", words:[150,280], textLabel:"Your brief", t:"Your turn 3: a short proposal",
        prompt:"Write a short proposal to the café owner from the notes in the brief, in 150 to 280 words. Put the ask in the first two sentences. Then give the problem with facts, the solution, the cost and plan, one risk with your answer, and what you need by when.",
        text:"**A short proposal.**\n\nYou work at Crumb & Co., a small bakery-café. The owner, Rosa Mendes, makes all decisions. She reads email between customers, so keep it short.\n\n**Your notes:**\nCustomers order birthday and party cakes by phone. Many calls come at the busiest times (8–10 a.m. and 12–2 p.m.). The person at the counter has to stop serving.\nLast month, 3 cake orders were wrong because of handwritten phone notes (a name, a date, a flavor). We remade them for free: about $140 in ingredients and time.\nIdea: an online order form for cakes, linked from the café’s website and social media page. Orders go to the shared email. Staff check it at 7 a.m. and 3 p.m.\nThe café already pays for a website tool that includes forms. Extra cost: $0. My time: about 6 hours to set up and test.\nKeep phone orders from 2 to 5 p.m. for customers who prefer to call.\nRisk: some customers may not know about the form. Answer: a sign at the counter.\nAsk: a two-month trial from March 1. Decision by February 20. At the end, count online orders and wrong orders.\n\n**Your job:** an email of 150 to 280 words, with a subject line. The lab opens these notes on the sheet. Write your email above them, and delete the notes when you finish (they stay here in your brief).",
-       rubric:["The ask (a two-month trial from March 1, decided by February 20) is in the first two sentences","The problem has facts: busy times, 3 wrong orders, about $140","The cost includes my 6 hours, not only the money","I named one risk and my answer to it","I said how we will judge the trial","The email is 150 to 280 words"]},
+       rubric:["The ask (a two-month trial from March 1, decided by February 20) is in the first two sentences","The problem has facts: busy times, 3 wrong orders, about $140","The cost includes my 6 hours as well as the money","I named one risk and my answer to it","I said how we will judge the trial","The email is 150 to 280 words"]},
       "A model is at the start of the next part."
     ]},
     /* 13 */
@@ -609,7 +609,7 @@ ICA.addUnit({
     ]},
     /* 14 */
     {h:"Why the café proposal works", body:[
-      {list:["**The ask and the date are in the first two sentences.** Rosa can answer between two customers.","**The problem has numbers**, so it is clear this is not just a wish.","**“Nothing extra” is honest:** the 6 hours are named.","**The last paragraph says how success will be judged.** A trial with a check at the end is easier to say yes to."]}
+      {list:["**The ask and the date are in the first two sentences.** Rosa can answer between two customers.","**The problem has numbers**, so readers can see that it is real.","**“Nothing extra” is true:** the 6 hours are named.","**The last paragraph says how success will be judged.** A trial with a check at the end is easier to say yes to."]}
     ]},
     /* 15 */
     {h:"Common mistakes", body:[
@@ -682,12 +682,12 @@ ICA.addUnit({
   /* ===================== LESSON 5 · Meeting notes, and the final summary ===================== */
   {id:"w1u9-l5", title:"Meeting notes, and your final summary", minutes:65,
    hook:{q:"A week after a meeting, which notes are most useful to the people who were there?", options:["The decisions, and who will do what by when","A full record of who said what, in order","A copy of the agenda"], answer:0,
-     reveal:"**The decisions, and who will do what by when.** A week later, few people need to know who said what. They need to know what was agreed and what they promised to do. Good meeting notes are a short summary of results, not a transcript. This lesson shows how to write them, and then you write your final summary for the unit."},
+     reveal:"**The decisions, and who will do what by when.** A week later, few people need to know who said what. They need to know what was agreed and what they promised to do. Good meeting notes are a short summary of results. This lesson shows how to write them, and then you write your final summary for the unit."},
    goals:["Explain what meeting notes and formal minutes are for","Write action items with a person, a task and a date","Record decisions, open items and disagreement fairly and briefly","Compare your final summary with your starting summary"],
    learn:[
     /* 0 */
     {h:"What meeting notes are for", body:[
-      {lead:"Meeting notes are a short record of what a meeting decided and who will do what. They are a summary, not a transcript."},
+      {lead:"Meeting notes are a short record of what a meeting decided and who will do what. They don’t repeat every word."},
       "Notes do three jobs. They help people remember what was agreed. They tell people who missed the meeting what they need to know. And they make it easy to check, at the next meeting, whether the promised work was done.",
       "Many clubs, boards and committees keep formal [[meeting-minutes|minutes]]: an official record of a meeting, usually with who attended, the motions, the votes and the decisions. Minutes are often approved at the next meeting, and the group’s own rules say what they must include. Everyday notes for a team or a project are less formal, but they follow the same idea: record what was **done**, not everything that was **said**.",
       "Taking notes while you listen is its own skill. The Codex entry {{meeting-notes}} covers it. This lesson is about the notes you write up and send afterward."
@@ -725,7 +725,7 @@ ICA.addUnit({
     /* 6 */
     {h:"Check Your turn 1", body:[
       {ex:"1. [Name]: get a repair quote for the printer, by [date].\n2. [Name] from marketing: send the team three ideas for the website’s home page, by [date].\n3. [Name]: put the budget on the agenda for the next meeting, on [date].\n4. Tomás: send the May newsletter to members, by [date].", label:"Models"},
-      {list:["**Every item now starts with a person**, even if the notes can only say [name] for now.","**“Look into” and “think about” became tasks with an end:** a quote, three ideas.","**Item 4 had a name but no task.** “Newsletter” could mean write it, edit it or send it. The model guesses “send,” and in real notes you would check.","**The brackets are honest.** They show what is missing, instead of inventing it."]}
+      {list:["**Every item now starts with a person**, even if the notes can only say [name] for now.","**“Look into” and “think about” became tasks with an end:** a quote, three ideas.","**Item 4 had a name but no task.** “Newsletter” could mean write it, edit it or send it. The model guesses “send,” and in real notes you would check.","**The brackets show what is missing,** instead of inventing it."]}
     ]},
     /* 7 */
     {h:"Fair, neutral notes", body:[
@@ -876,7 +876,7 @@ ICA.addUnit({
       {t:"An apology for the long thread", why:"An apology is polite, but it doesn’t tell your colleague what to do."},
       {t:"A full history of the thread, message by message, in the order it was written", why:"Your colleague would have to read the whole story again, only in a shorter version."},
       {t:"What is decided, what is still open, and what you need from them by when", ok:true, why:"With a short summary like this, your colleague can act without reading the whole thread."}]},
-    {id:"w1u9-cp07", lesson:"w1u9-l3", level:2, q:"Which sentence is an interpretation, not a finding?", options:[
+    {id:"w1u9-cp07", lesson:"w1u9-l3", level:2, q:"Which sentence is an interpretation?", options:[
       {t:"The store sold 120 umbrellas in March, twice as many as in February.", why:"The store counted these sales, so this is a finding."},
       {t:"Sales fell on the three days the card reader was down.", why:"The records show this, so it’s a finding."},
       {t:"We recommend a second card reader.", why:"The sentence says what the store should do, so it’s a recommendation."},

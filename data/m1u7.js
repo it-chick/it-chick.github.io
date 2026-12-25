@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 7,
  "title": "Final Project: Write a Small Tune",
  "icon": "🎶",
- "blurb": "Make one small tune of your own, step by step: a mood, four bars, an answer, a few chords. At the end, you’ll have a page of sheet music with your title on it.",
+ "blurb": "Make a tune of your own, step by step: a mood, four bars, an answer, a few chords. At the end, you’ll have a page of sheet music with your title on it.",
  "goals": [
   "Choose a mood, a home note, a beat and a speed for a tune",
   "Write a melody of eight bars that asks a question and answers it",
@@ -1932,7 +1932,7 @@ ICA.addUnit({
        "Tap your tempo on the table while you think of your moment.",
        "Hum, whistle or tap anything over it for half a minute. If you hum on your phone’s recorder, keep the memo. You may like it tomorrow."
       ],
-      "write": "One small bit that I liked was…"
+      "write": "One bit that I liked was…"
      }
     ],
     "proof": "Your two words and your five settings."
@@ -1957,7 +1957,7 @@ ICA.addUnit({
    "title": "Four bars: a small idea and a breath",
    "minutes": 50,
    "goals": [
-    "Make one small idea, and repeat it with a change",
+    "Make one idea, and repeat it with a change",
     "Mix steps with a few skips",
     "Leave a place to breathe",
     "Write the first four bars of your tune"
@@ -2754,7 +2754,7 @@ ICA.addUnit({
         "tuneDone": "**Thirteen notes.** Did you feel that it isn’t quite finished?"
        }
       },
-      "It stops on **D**, one step above home. The door is still open. That’s on purpose: the next four bars will answer."
+      "It stops on **D**, one step above home. The door is still open. The next four bars will answer."
      ]
     },
     {
@@ -2806,7 +2806,7 @@ ICA.addUnit({
         "Is there a moment that you’d like to hear again? Keep that one, whatever else you change."
        ]
       },
-      "If you broke one of these on purpose, and you like it, it’s right."
+      "If you broke one of these because you like the sound, it’s right."
      ]
     },
     {
@@ -3941,7 +3941,7 @@ ICA.addUnit({
         "**Bar 8:** your **home note** on beat 1, 2 or 4 beats long. Its letter is colored at the side of the grid."
        ]
       },
-      "Press ▶ Play after each bar, not only at the end.",
+      "Press ▶ Play after each bar.",
       {
        "h": "If you’re using Surprise me"
       },
@@ -3953,7 +3953,7 @@ ICA.addUnit({
        "list": [
         "Does bar 5 remind you of bar 1?",
         "Is something new in the second half?",
-        "Close your eyes in bar 8. Are you home? Or did you leave the door open on purpose?"
+        "Close your eyes in bar 8. Are you home? Or did you want to leave the door open?"
        ]
       },
       {

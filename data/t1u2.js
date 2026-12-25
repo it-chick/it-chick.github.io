@@ -4,7 +4,7 @@ ICA.addUnit({
   blurb:"What a file really is, and what its name and extension tell you. How folders and paths work on your phone and computer, and how to copy, move and get deleted files back. How cloud sync differs from a backup, and how to build a backup you have actually tested. Ten short lessons, each with tasks you do on your own device.",
   goals:[
     "Explain what a file is and read its extension to know what it is and what opens it",
-    "Find your way around the folder tree, read a path, and move, copy and recover files on purpose",
+    "Find your way around the folder tree, read a path, and move, copy and recover files with confidence",
     "Name and organize files so you and others can find the right version years later",
     "Use cloud storage and sharing links safely, with the right permissions",
     "Set up backups that survive deletion, theft and ransomware, and prove they work"
@@ -402,7 +402,7 @@ ICA.addUnit({
     {id:"t1u2-l2-x8", after:4, type:"explain", q:"A colleague says “the file’s in Documents”, but you can’t find it. Explain why that isn’t enough, and how a path fixes the problem.", size:"2–3 sentences", hint:"How many folders called Documents might you have?", model:"“Documents” is vague, because there may be several folders with that name: one on the computer, one in OneDrive, one on a USB stick. A path is the file’s full address. It lists every folder from the top down to the file itself, in order, with a separator between each. The top is a drive letter such as `C:` on Windows, or `/` on a Mac or Chromebook. A path is like a postal address from country to apartment number. It points to exactly one place, so a person or a program can find it.", points:["Says several folders can share the same name","Says a path lists every folder from the top down to the file","Says a path points to exactly one place (or compares it to a postal address)"]}
    ],
    apply:{
-    intro:"Tidy one small corner of your device. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
+    intro:"Tidy one folder on your device. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
     tasks:[
      {t:"Sort your ten newest downloads", how:{
        phone:["**Android:** open **Files by Google** (or **My Files**) → **Downloads**. Tap the sort button and choose newest first (**Date**, newest on top). Names vary by app.","**iPhone:** open **Files** → **Browse** → **Downloads** (in **On My iPhone** or **iCloud Drive**). Tap **⋯** and sort by **Date**.","Look at the ten newest files only. For each one, decide: keep it (it goes into a proper folder in Lesson 5), delete it, or leave it for later.","Write down how many you will keep and how many you will delete. Don’t move anything yet: Lesson 5 shows how."],
@@ -421,7 +421,7 @@ ICA.addUnit({
   /* ================= LESSON 5 · Copy, move, delete and restore (new, split from the old Lesson 2) ================= */
   {id:"t1u2-l9", title:"Copy, move, delete and get it back", minutes:70,
    hook:{q:"Dragging a file with the mouse sometimes moves it and sometimes copies it. How can you tell which will happen before you let go?", options:["You can’t: you find out afterwards","From the small label next to the pointer as you drag","From the file’s size","From the color of the file’s icon"], answer:1, reveal:"**From the small label next to the pointer.** While you drag, it says something like “Move to Documents” or “Copy to …” (on a Mac, a green plus sign means copy). Which one you get depends on where you drop the file. This lesson explains that rule, how copy and move work on a phone, and how to get a deleted file back."},
-   goals:["Tell copying from moving, and do each on purpose on a phone and a computer","Undo a wrong move, rename or delete","Restore a deleted file from the bin on your device","Know which deletions skip the bin"],
+   goals:["Tell copying from moving, and do each one on a phone and a computer","Undo a wrong move, rename or delete","Restore a deleted file from the bin on your device","Know which deletions skip the bin"],
    learn:[
     {h:"Copy or move?", body:[
       {lead:"**Copying** makes a second, separate file; the original stays where it was. **Moving** changes a file’s place; afterwards there is still only one."},
@@ -1035,7 +1035,7 @@ ICA.addUnit({
         ["Mac","[[time-machine|Time Machine]], to an external drive","System Settings → General → Time Machine"],
         ["Chromebook","No built-in drive backup; keep files in Google Drive, and copy **My files** to a drive","Files app"]
       ]},
-      "Windows Backup works by syncing to OneDrive, and the free 5 GB fills quickly. Treat it as the off-site copy, not the only one.",
+      "Windows Backup works by syncing to OneDrive, and the free 5 GB fills quickly. Treat it as the off-site copy, and keep another one.",
       {list:[
         "**Unplug the drive when the backup is finished.** The NCSC warns that ransomware can spread to attached drives. A drive that isn’t connected can’t be infected.",
         "**Eject before unplugging**, so nothing is half-written. Windows: right-click the drive in File Explorer → **Eject**. Mac: the eject button next to the drive in Finder. Chromebook: **Eject** in Files.",
@@ -1045,7 +1045,7 @@ ICA.addUnit({
       {tip:"The first computer backup can take hours. Start it in the evening and leave the computer on, plugged in, overnight."}
     ]},
     {h:"Test a restore: the step most people skip", body:[
-      "A backup you have never restored from is a hope, not a plan. Drives fail without warning, settings switch off after updates, accounts fill up, and backups sometimes leave out the folder you care about. The only proof is to [[restore]] something: get a file back from the backup and open it.",
+      "You can’t trust a backup until you have restored something from it. Drives fail without warning, settings switch off after updates, accounts fill up, and backups sometimes leave out the folder you care about. The only proof is to [[restore]] something: get a file back from the backup and open it.",
       {ol:["Pick one or two files you know well (a photo, a document).","Check the date of the last backup in the tool. Is it recent?","Restore the files to a **different** place, such as a new folder called `restore-test`, so nothing current is replaced. In Windows File History, use **Restore to…**: Microsoft warns that a plain **Restore** replaces the current file and can’t be undone.","Open each restored file. Does it open? Is it the right version?","Write down the date and what you checked, then delete the test folder.","Repeat every few months, and after any big change (new computer, new phone, new cloud plan)."]},
       {ex:"Mei’s calendar note, every three months:\n☐ Phone backup: last date ______\n☐ Today’s photo visible on photos.google.com\n☐ File History: restored 2 files to restore-test, both opened\n☐ External drive ejected and back in the drawer", label:"Example: a restore-test checklist"},
       {h:"Your turn 3"},

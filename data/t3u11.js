@@ -1556,7 +1556,7 @@ ICA.addUnit({
               mono:true
             },
             "Real lotteries have more prize levels and jackpots that change, but the pattern is typical: on average, a large share of the ticket price isn’t paid back. That doesn’t make playing silly for everyone, since people buy fun and hope. Expected value tells you the price of that hope.",
-            {key:"Expected value = each value × its probability, all added up. It is the long-run average over many repeats, not a prediction for one."}
+            {key:"Expected value = each value × its probability, all added up. It is the long-run average over many repeats. It doesn’t predict one result."}
           ]
         }
       ],
@@ -2642,7 +2642,7 @@ ICA.addUnit({
             write:"Simulated share with seed 1… seed 2… with 17 or fewer…"
           }
         ],
-        proof:"A claim of your own checked with a binomial probability, with an honest note on the conditions, and a simulation that agrees with the exact answer."
+        proof:"A claim of your own checked with a binomial probability, with a note on the conditions, and a simulation that agrees with the exact answer."
       }
     },
     {
@@ -2984,7 +2984,7 @@ ICA.addUnit({
         {
           h:"When is a normal model reasonable?",
           body:[
-            "A normal model is a tool, not a fact about the world. Look at the data first, with a histogram, before you trust normal areas.",
+            "A normal model is a tool. Real data only come close to it. Look at the data first, with a histogram, before you trust normal areas.",
             {
               table:[
                 ["Often roughly normal", "Usually not normal"],

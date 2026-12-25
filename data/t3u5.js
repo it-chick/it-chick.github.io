@@ -93,7 +93,7 @@ ICA.addUnit({
       {list:[
         "Try two or three bin widths before you choose. If a feature appears with every width, it’s probably real.",
         "Use round, sensible boundaries, and say which bin a boundary value goes in.",
-        "Somewhere between about 5 and 20 bins is a common starting point. That’s a rule of thumb, not a standard.",
+        "Somewhere between about 5 and 20 bins is a common starting point. That’s only a rule of thumb.",
         "When you show a histogram to others, say what the bin width is."
       ]},
       {key:"A distribution is every value at once. Dot plots show each value; frequency tables and histograms group values into bins of one width. Count carefully, check the total, and try more than one bin width."}
@@ -176,13 +176,13 @@ ICA.addUnit({
       "Here are three small data sets. For each one, find the mean and the median with a calculator, and look at the values to name the shape. Write down your answers, then compare with the answers on the next card.",
       {ex:"a) 11 values:  4 5 6 6 7 7 7 8 8 9 10\nb) 20 call lengths, in minutes (from Lesson 1):\n   1 2 2 3 3 3 4 4 5 5 6 7 7 8 9 11 12 15 19 26\nc) 11 quiz scores out of 10:  3 6 8 8 9 9 9 10 10 10 10", label:"Your turn 1", mono:true}
     ]},
-    {h:"Shape pulls the mean, not the median", body:[
+    {h:"Shape pulls the mean more than the median", body:[
       {h:"Answers to Your turn 1"},
       {table:[["Data set","Mean","Median","Shape"],["a)","77 ÷ 11 = 7","7 (the 6th value)","Symmetric"],["b) calls","152 ÷ 20 = 7.6","(5 + 6) ÷ 2 = 5.5","Skewed right"],["c) quiz","92 ÷ 11 ≈ 8.4","9 (the 6th value)","Skewed left"]]},
       "Unit 1’s lesson “Mean, median and mode” showed that one big value pulls the mean toward it, while the median hardly moves. Shape tells you which way the pull goes. The median only depends on the **order** of the values. The mean uses their **sizes**, so a long tail drags it out toward the tail.",
       {table:[["Shape","Usual pattern","In Your turn 1"],["Symmetric","mean ≈ median","7 and 7"],["Skewed right","mean > median","7.6 and 5.5"],["Skewed left","mean < median","8.4 and 9"]]},
       "This explains the warm-up: the incomes were strongly skewed right, so the mean (9,000) was far above the median (3,000). It is also why reports of “average” income or house prices usually give the median.",
-      {warn:"“Mean above median means right skew” is a usual pattern, not a law. It can fail, especially with whole-number counts. Use the gap between the mean and the median as a clue, and confirm with a picture."}
+      {warn:"“Mean above median means right skew” is only a usual pattern. It can fail, especially with whole-number counts. Use the gap between the mean and the median as a clue, and confirm with a picture."}
     ]},
     {h:"See the pull in a spreadsheet", body:[
       {lab:"fl-average", t:"Practice: AVERAGE in the Formula Lab"},
@@ -233,7 +233,7 @@ ICA.addUnit({
       {v:4.125, tol:0.03, why:"You left out the 30, because 33 ÷ 8 = 4.125. Include all nine values: 63 ÷ 9 = 7."},
       {v:6.3, tol:0.01, why:"You divided 63 by 10. There are 9 values, so divide by 9."}
     ]},
-    {id:"t3u5-l1-x7", after:4, type:"explain", q:"A café plots the arrival time of every customer over a day, and the histogram has two clear peaks. Explain what that shape probably means, and why a single average arrival time would mislead.", model:"Two peaks, a bimodal shape, usually mean two groups are mixed together: here probably a breakfast rush and a lunch rush. The mean arrival time would fall in the quiet gap between the peaks, a time when hardly anyone arrives, so it describes no real customer. It’s better to describe each peak separately, or split the data by group, and to show the histogram so the two rushes are visible.", points:["Names the shape as bimodal (two peaks)", "Says it suggests two groups mixed together", "Explains that the average falls between the peaks, where few values are", "Suggests describing the groups separately or showing the picture"]},
+    {id:"t3u5-l1-x7", after:4, type:"explain", q:"A café plots the arrival time of every customer over a day, and the histogram has two clear peaks. Explain what that shape probably means, and why a single average arrival time would mislead.", model:"Two peaks, a bimodal shape, usually mean two groups are mixed together: here probably a breakfast rush and a lunch rush. The mean arrival time would fall in the gap between the peaks, a time when hardly anyone arrives, so it describes no real customer. It’s better to describe each peak separately, or split the data by group, and to show the histogram so the two rushes are visible.", points:["Names the shape as bimodal (two peaks)", "Says it suggests two groups mixed together", "Explains that the average falls between the peaks, where few values are", "Suggests describing the groups separately or showing the picture"]},
     {id:"t3u5-l1-x6", after:5, type:"mcq", q:"Kenji is analyzing the times volunteers took to sort a box of donations. One entry says 410 minutes; every other entry is between 15 and 60. What should he do first?", options:[
       {t:"Check where the value came from before deciding.", ok:true, why:"The 410 could be a typing error for 41, or a real case that needs explaining. If the original record says 41, Kenji should fix it and note the change. If 410 is real, he should keep it and report it."},
       {t:"Delete it, because outliers always distort the analysis.", why:"Kenji could throw away a real and important case if he doesn’t check first. And if he deletes it without saying so, nobody knows what he did."},
@@ -274,7 +274,7 @@ ICA.addUnit({
       "Here are two tiny data sets with the same mean, 5. Set A is 1, 5, 9. Set B is 4, 5, 6. The red lines show how far each value is from the mean.",
       {fig:'<svg viewBox="0 0 340 250"><text x="30" y="24">A: 1, 5, 9   mean 5</text><path class="d-soft" d="M170 34 L170 76" stroke-width="1.5" stroke-dasharray="4 3"/><path class="d-rose" d="M170 56 L58 56" stroke-width="2"/><text class="s" x="114" y="50" text-anchor="middle">−4</text><circle class="d-lup" cx="58" cy="70" r="6" stroke-width="1.5"/><circle class="d-lup" cx="170" cy="70" r="6" stroke-width="1.5"/><path class="d-rose" d="M170 56 L282 56" stroke-width="2"/><text class="s" x="226" y="50" text-anchor="middle">+4</text><circle class="d-lup" cx="282" cy="70" r="6" stroke-width="1.5"/><path class="d-ink" d="M30 80 L310 80" stroke-width="1.5"/><path class="d-ink" d="M30 80 L30 85" stroke-width="1"/><text class="s" x="30" y="99" text-anchor="middle">0</text><path class="d-ink" d="M58 80 L58 85" stroke-width="1"/><path class="d-ink" d="M86 80 L86 85" stroke-width="1"/><text class="s" x="86" y="99" text-anchor="middle">2</text><path class="d-ink" d="M114 80 L114 85" stroke-width="1"/><path class="d-ink" d="M142 80 L142 85" stroke-width="1"/><text class="s" x="142" y="99" text-anchor="middle">4</text><path class="d-ink" d="M170 80 L170 85" stroke-width="1"/><path class="d-ink" d="M198 80 L198 85" stroke-width="1"/><text class="s" x="198" y="99" text-anchor="middle">6</text><path class="d-ink" d="M226 80 L226 85" stroke-width="1"/><path class="d-ink" d="M254 80 L254 85" stroke-width="1"/><text class="s" x="254" y="99" text-anchor="middle">8</text><path class="d-ink" d="M282 80 L282 85" stroke-width="1"/><path class="d-ink" d="M310 80 L310 85" stroke-width="1"/><text class="s" x="310" y="99" text-anchor="middle">10</text><text x="330" y="24" text-anchor="end">SD = 4</text><text x="30" y="154">B: 4, 5, 6   mean 5</text><path class="d-soft" d="M170 164 L170 206" stroke-width="1.5" stroke-dasharray="4 3"/><path class="d-rose" d="M170 186 L142 186" stroke-width="2"/><text class="s" x="156" y="180" text-anchor="middle">−1</text><circle class="d-lup" cx="142" cy="200" r="6" stroke-width="1.5"/><circle class="d-lup" cx="170" cy="200" r="6" stroke-width="1.5"/><path class="d-rose" d="M170 186 L198 186" stroke-width="2"/><text class="s" x="184" y="180" text-anchor="middle">+1</text><circle class="d-lup" cx="198" cy="200" r="6" stroke-width="1.5"/><path class="d-ink" d="M30 210 L310 210" stroke-width="1.5"/><path class="d-ink" d="M30 210 L30 215" stroke-width="1"/><text class="s" x="30" y="229" text-anchor="middle">0</text><path class="d-ink" d="M58 210 L58 215" stroke-width="1"/><path class="d-ink" d="M86 210 L86 215" stroke-width="1"/><text class="s" x="86" y="229" text-anchor="middle">2</text><path class="d-ink" d="M114 210 L114 215" stroke-width="1"/><path class="d-ink" d="M142 210 L142 215" stroke-width="1"/><text class="s" x="142" y="229" text-anchor="middle">4</text><path class="d-ink" d="M170 210 L170 215" stroke-width="1"/><path class="d-ink" d="M198 210 L198 215" stroke-width="1"/><text class="s" x="198" y="229" text-anchor="middle">6</text><path class="d-ink" d="M226 210 L226 215" stroke-width="1"/><path class="d-ink" d="M254 210 L254 215" stroke-width="1"/><text class="s" x="254" y="229" text-anchor="middle">8</text><path class="d-ink" d="M282 210 L282 215" stroke-width="1"/><path class="d-ink" d="M310 210 L310 215" stroke-width="1"/><text class="s" x="310" y="229" text-anchor="middle">10</text><text x="330" y="154" text-anchor="end">SD = 1</text></svg>', alt:"Two dot plots on a 0 to 10 scale with a dashed line at the mean of 5. Set A has dots at 1, 5 and 9, with red lines showing deviations of minus 4 and plus 4; its SD is 4. Set B has dots at 4, 5 and 6, with deviations of minus 1 and plus 1; its SD is 1.", cap:"Same mean, different spread. The SD summarizes the lengths of the red deviation lines."},
       "The simplest measure of spread is the [[range-stat|range]]: the largest value minus the smallest. Set A has range 9 − 1 = 8. Set B has range 6 − 4 = 2. For our practice clinic’s 15 waits from Lesson 1, the range is 41 − 4 = **37** minutes.",
-      "The range is easy to explain, but it depends on just two values: the two most extreme ones. Remove the 41-minute wait, and the clinic range falls from 37 to 18, less than half. The range also tends to grow when you collect more data, because you have more chances to meet an extreme value. So report it together with another measure, not on its own.",
+      "The range is easy to explain, but it depends on just two values: the two most extreme ones. Remove the 41-minute wait, and the clinic range falls from 37 to 18, less than half. The range also tends to grow when you collect more data, because you have more chances to meet an extreme value. So report it together with another measure.",
       {lab:"fl-minmax", t:"Practice: the range with MAX and MIN (Formula Lab)"}
     ]},
     {h:"The standard deviation, step by step", body:[
@@ -483,7 +483,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 · Percentiles and quartiles ===================== */
   {id:"t3u5-l3", title:"Percentiles and quartiles", minutes:85,
-   hook:{q:"A doctor tells a parent that their 9-year-old is at the 90th percentile for height. What does that mean?", options:["About 90% of children of the same age and sex in the chart’s comparison group are as tall as the child or shorter","The child has reached 90% of their expected adult height","The child is 90% likely to be tall as an adult","The child scored 90 out of 100 on a health check"], answer:0, reveal:"**About 90%** of the children the chart compares them with are the same height or shorter. A [[percentile]] tells you where a value stands within a group, not a percentage of anything else. This lesson shows how percentiles and quartiles are found, by hand, in a spreadsheet and in Python, and why the three don’t always agree."},
+   hook:{q:"A doctor tells a parent that their 9-year-old is at the 90th percentile for height. What does that mean?", options:["About 90% of children of the same age and sex in the chart’s comparison group are as tall as the child or shorter","The child has reached 90% of their expected adult height","The child is 90% likely to be tall as an adult","The child scored 90 out of 100 on a health check"], answer:0, reveal:"**About 90%** of the children the chart compares them with are the same height or shorter. A [[percentile]] tells you only where a value stands within a group. This lesson shows how percentiles and quartiles are found, by hand, in a spreadsheet and in Python, and why the three don’t always agree."},
    goals:[
      "Explain what a percentile and a percentile rank tell you, and what they don’t",
      "Find the quartiles and the IQR by hand with the textbook method",
@@ -719,7 +719,7 @@ ICA.addUnit({
    goals:[
      "Show, with numbers, which summaries react strongly to one extreme value",
      "Choose the right pair to report: mean with SD, or median with IQR",
-     "Calculate a trimmed mean, and round results honestly",
+     "Calculate a trimmed mean, and round results sensibly",
      "Avoid common misreadings of spread"
    ],
    learn:[
@@ -742,7 +742,7 @@ ICA.addUnit({
     {h:"Which pair to report", body:[
       "A center and a spread belong together. These pairs match:",
       {table:[["The data look like…","Report","Why"],["Roughly symmetric, no strong outliers","Mean and SD","Uses all the information; for roughly normal data the 68–95–99.7 rule helps readers"],["Skewed, or with outliers","Median and IQR (or the two quartiles)","Both are robust; they describe the typical case"],["Only a few values","The values themselves, or a dot plot","With five numbers, a summary hides more than it shows"]]},
-      {ex:"Clinic waits (15 patients): median 11 minutes (quartiles 8 and 15); one patient waited 41 minutes.\nExam scores (120 students, roughly symmetric): mean 64.8 (SD 11.2).", label:"Example: two honest summaries (practice data)", mono:true},
+      {ex:"Clinic waits (15 patients): median 11 minutes (quartiles 8 and 15); one patient waited 41 minutes.\nExam scores (120 students, roughly symmetric): mean 64.8 (SD 11.2).", label:"Example: two summaries (practice data)", mono:true},
       {tip:"When readers might not know your data are skewed, give both centers: “mean 13.1, median 11”. The gap itself tells them there is a long tail."},
       {h:"Your turn 2"},
       "The 20 call lengths are skewed right. Run this program to see both pairs. `q[0]` means the first item in the list `q`, and `q[2]` the third, because Python counts list places from 0.",
@@ -760,7 +760,7 @@ ICA.addUnit({
       {ex:"=TRIMMEAN(A2:A16,0.2)   11.69…\n=TRIMMEAN(A2:A16,0.4)   11", label:"Expected result", mono:true},
       "The second one is the mean of the middle 9 waits: 8, 8, 9, 10, 11, 12, 12, 14, 15. Check it with your calculator: they add up to 99, and 99 ÷ 9 = 11."
     ]},
-    {h:"Round honestly", body:[
+    {h:"How much to round", body:[
       "A mean of 13.1333 minutes claims more precision than 15 waiting times can give. 13.1 or 13 is enough. A common rule of thumb is to report at most one more decimal place than the raw data have.",
       "Formatting a cell to show one decimal place only **hides** the extra digits; the cell still holds 13.1333…, and later formulas use it. The function `ROUND(value, places)` really rounds the number. Use it when a rounded result will be reused or exported.",
       {lab:"fl-round", t:"Practice: round a result with ROUND (Formula Lab)"},
@@ -806,18 +806,18 @@ ICA.addUnit({
       {t:"Formatting to one decimal place rounds the value down", why:"Formatting changes only what you see. The value in the cell stays the same."}
     ]}
    ],
-   apply:{intro:"Choose and write an honest summary of your own data.", tasks:[
+   apply:{intro:"Choose and write a summary that fits your own data.", tasks:[
      {t:"Two pairs, one choice", app:{all:[
        "Open the sheet with your own numbers from Lesson 1.",
        "Find the mean and SD, and the median and IQR, with the formulas from this lesson.",
        "Remove your most extreme value (in a copy of the column) and find all four again.",
        "Decide which pair suits your data, using the shape from Lesson 2 and what happened without the extreme value."
      ]}, write:"Mean and SD… Median and IQR… Without the extreme value… My choice and why…"},
-     {t:"Write two honest summary sentences", how:[
+     {t:"Write two summary sentences", how:[
        "Write one sentence about your data with the pair you chose, rounded sensibly, and with the number of values.",
        "If you have an unusual value, mention it in the sentence, as in the clinic example."
      ], write:"My summary sentence…"}
-   ], proof:"Both summary pairs for your own data, with and without the extreme value, and one honest summary sentence."},
+   ], proof:"Both summary pairs for your own data, with and without the extreme value, and one summary sentence that fits the data."},
    read:[
      {book:"ostat", where:"Chapter 2, Section 2.5 “Measures of the Center of the Data” and Section 2.7 “Measures of the Spread of the Data”"},
      {book:"openintro", where:"Chapter 2, Section 2.1.6 “Robust statistics”"}
@@ -972,7 +972,7 @@ ICA.addUnit({
       "In your streetlight sheet, type `=COUNTIF(B2:B13,\">5\")` and `=COUNTIF(A2:A13,\">8.5\")` in two empty cells.",
       {lab:"practice", t:"Your turn 3: count across the two districts (practice sheet)"},
       {ex:"=COUNTIF(B2:B13,\">5\")     10   (10 of B’s 12 repairs took longer than A’s median)\n=COUNTIF(A2:A13,\">8.5\")   2    (2 of A’s 12 took longer than B’s median)", label:"Expected result", mono:true},
-      "10 of 12 against 2 of 12 is a clear difference. It also shows the overlap: some of A’s repairs were slower than many of B’s. Saying how much two groups overlap keeps a comparison honest."
+      "10 of 12 against 2 of 12 is a clear difference. It also shows the overlap: some of A’s repairs were slower than many of B’s. Say how much two groups overlap, too, so that your comparison doesn’t mislead."
     ]},
     {h:"Describe, don’t overclaim", body:[
       "Be careful what you claim from a comparison like this:",
@@ -1023,7 +1023,7 @@ ICA.addUnit({
        "Write one sentence each about center, spread and unusual values, with numbers and the number of values in each group.",
        "Write one sentence about what your data can’t show: the cause, or whether the difference is more than chance."
      ], write:"My comparison… What I can’t conclude…"}
-   ], proof:"Five-number summaries and side-by-side boxplots of two groups of your own, overlap counts, and a written comparison with one honest limitation."},
+   ], proof:"Five-number summaries and side-by-side boxplots of two groups of your own, overlap counts, and a written comparison with one limitation."},
    read:[
      {book:"openintro", where:"Chapter 2, Section 2.2.6 “Comparing numerical data across groups”"},
      {book:"ostat", where:"Chapter 2, Section 2.4 “Box Plots”"}
@@ -1056,7 +1056,7 @@ ICA.addUnit({
     {h:"Pearson’s r, built from z-scores", body:[
       {h:"Answer to Your turn 1"},
       {fig:'<svg viewBox="0 0 340 282"><path class="d-ink" d="M56 230 L312 230" stroke-width="1.5"/><path class="d-ink" d="M56 230 L56 40" stroke-width="1.5"/><path class="d-ink" d="M77.3 230 L77.3 235" stroke-width="1"/><text class="s" x="77.3" y="249" text-anchor="middle">1</text><path class="d-ink" d="M120 230 L120 235" stroke-width="1"/><text class="s" x="120" y="249" text-anchor="middle">2</text><path class="d-ink" d="M162.7 230 L162.7 235" stroke-width="1"/><text class="s" x="162.7" y="249" text-anchor="middle">3</text><path class="d-ink" d="M205.3 230 L205.3 235" stroke-width="1"/><text class="s" x="205.3" y="249" text-anchor="middle">4</text><path class="d-ink" d="M248 230 L248 235" stroke-width="1"/><text class="s" x="248" y="249" text-anchor="middle">5</text><path class="d-ink" d="M290.7 230 L290.7 235" stroke-width="1"/><text class="s" x="290.7" y="249" text-anchor="middle">6</text><path class="d-ink" d="M51 216.4 L56 216.4" stroke-width="1"/><text class="s" x="48" y="220.4" text-anchor="end">50</text><path class="d-ink" d="M51 148.6 L56 148.6" stroke-width="1"/><text class="s" x="48" y="152.6" text-anchor="end">60</text><path class="d-ink" d="M51 80.7 L56 80.7" stroke-width="1"/><text class="s" x="48" y="84.7" text-anchor="end">70</text><path class="d-soft" d="M184 40 L184 230" stroke-width="1.5" stroke-dasharray="4 3"/><path class="d-soft" d="M56 133.9 L312 133.9" stroke-width="1.5" stroke-dasharray="4 3"/><text class="s" x="235.2" y="56" text-anchor="middle">+ × + = +</text><text class="s" x="124.3" y="222" text-anchor="middle">− × − = +</text><text class="s" x="115.7" y="56" text-anchor="middle">− × + = −</text><text class="s" x="260.8" y="222" text-anchor="middle">+ × − = −</text><circle class="d-rose" cx="77.3" cy="202.9" r="5.5" stroke-width="2"/><circle class="d-rose" cx="120" cy="162.1" r="5.5" stroke-width="2"/><circle class="d-rose" cx="162.7" cy="182.5" r="5.5" stroke-width="2"/><circle class="d-rose" cx="205.3" cy="107.9" r="5.5" stroke-width="2"/><circle class="d-rose" cx="248" cy="80.7" r="5.5" stroke-width="2"/><circle class="d-rose" cx="290.7" cy="67.1" r="5.5" stroke-width="2"/><text class="s" x="184" y="30" text-anchor="middle">mean x = 3.5</text><text class="s" x="312" y="127.9" text-anchor="end">mean y = 62.2</text><text class="s" x="190" y="272" text-anchor="middle">hours of practice per week</text><text class="s" x="8" y="30">score</text></svg>', alt:"A scatterplot of six learners: hours of practice per week from 1 to 6 on the x-axis and score from 50 to 75 on the y-axis. Dashed lines mark the mean of x at 3.5 and the mean of y at 62.2. They divide the plot into four regions, labeled with the sign of the z-score product. Top right is plus times plus equals plus. Bottom left is minus times minus equals plus. Top left and bottom right are negative. Three points are in the bottom left and three in the top right.", cap:"Every point here lies in a region where the product of z-scores is positive, so r is positive."},
-      "Your plot should show a **positive**, roughly **linear** and fairly **strong** pattern: the points rise from left to right, close to a straight line, with one small dip at 3 hours. The dashed lines in the figure mark the two means. You need them next.",
+      "Your plot should show a **positive**, roughly **linear** and fairly **strong** pattern: the points rise from left to right, close to a straight line, with one dip at 3 hours. The dashed lines in the figure mark the two means. You need them next.",
       "The [[pearson-r|Pearson correlation coefficient]], **r**, measures the direction and strength of a **straight-line** pattern with one number from −1 to +1. ([[correlation|Correlation]] means that two variables tend to move together.) It is built from z-scores:",
       {ol:[
         "Turn every x into a z-score, and every y into a z-score, using the **sample** SD (STDEV.S) as in Lesson 8.",
@@ -1196,7 +1196,7 @@ ICA.addUnit({
         "**The direction** may run the other way. A strong r between exercise and good health doesn’t tell you whether exercise improves health, or healthy people exercise more.",
         "**Chance**: compare enough pairs of unrelated variables, and some will show a high r by luck, most of all with few data points."
       ]},
-      "A strong r is a reason to look further, not a conclusion. Showing [[causation]] needs a study designed for it, such as an experiment, or careful comparisons that rule out other explanations. Codex page: {{correlation-causation}}.",
+      "A strong r is a reason to look further. Showing [[causation]] needs a study designed for it, such as an experiment, or careful comparisons that rule out other explanations. Codex page: {{correlation-causation}}.",
       {tip:"Unit 7, “Samples, uncertainty and inference”, goes from r to the best-fit line, and asks when a correlation is too large to be chance."}
     ]}
    ],

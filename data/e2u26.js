@@ -9,7 +9,7 @@ ICA.addUnit({
  "goals": [
   "Explain learning by association, by consequences and by watching, with an everyday case of each",
   "Say how strong the evidence is for famous studies, who was studied, and what later research found",
-  "Explain how honest memories can be wrong, and how good questions protect them",
+  "Explain how sincere memories can be wrong, and how good questions protect them",
   "Explain how children learn language, and give evidence that thinking doesn’t always need words",
   "Say what an intelligence test score can and can’t show, and describe how such tests were misused",
   "Compare ideas about what moves people: needs, goals, rewards and curiosity"
@@ -56,8 +56,8 @@ ICA.addUnit({
        "lead": "Think of the sound your phone makes when a message arrives. If you keep it silent, think of the buzz against your leg, or the light on the screen."
       },
       "The first time you met that signal, it meant nothing. Now your hand may move before you’ve decided anything. Perhaps you feel a small lift of hope, or a small drop in your stomach. Some people even react when a stranger’s phone makes the same sound.",
-      "Here’s a second one to try. Imagine a fresh lemon. You cut it, you smell it, and you bite into a slice. Did your mouth get wetter? For many people it does, though there’s no lemon in the room. If nothing happened, that’s fine too. People differ.",
-      "Nobody taught you these reactions on purpose. Your nervous system noticed that one thing often comes before another, and it started to get ready early. This lesson is about that kind of learning. It begins with dogs, saliva and a puzzled scientist."
+      "Here’s a second one to try. Imagine a fresh lemon. You cut it, you smell it, and you bite into a slice. Did your mouth get wetter? For many people it does, though there’s no lemon in the room. Or perhaps nothing happened. People differ.",
+      "Nobody planned to teach you these reactions. Your nervous system noticed that one thing often comes before another, and it started to get ready early. This lesson is about that kind of learning. It begins with dogs, saliva and a puzzled scientist."
      ]
     },
     {
@@ -137,7 +137,7 @@ ICA.addUnit({
        "cap": "A reaction can fade and return. The old learning is still there."
       },
       "The psychologist Mark Bouton has studied this for decades, mostly with rats and pigeons. His view, shared by many researchers, is that extinction adds a **second** lesson beside the first one. “This sound means food” is joined by “but not here, and not now”. The new lesson is tied more tightly to its place and time. So in a new room, or after a long break, the old reaction can return.",
-      "That’s a kind thing to know about yourself. If an old fear comes back one day after months of calm, it doesn’t mean that you’re back at the start. It’s how this sort of learning works."
+      "That’s useful to know about yourself. If an old fear comes back one day after months without it, you aren’t back at the start. This sort of learning works that way."
      ]
     },
     {
@@ -165,7 +165,7 @@ ICA.addUnit({
        "ol": [
         "What’s the conditioned stimulus, and what’s the conditioned response?",
         "Sione moves the food to another cupboard. The drawer still squeaks many times a day. What will probably happen, and what’s it called?",
-        "Two weeks later, after a quiet weekend away, the drawer squeaks and the cat runs again. Has she forgotten what she learned?"
+        "Two weeks later, after a weekend away, the drawer squeaks and the cat runs again. Has she forgotten what she learned?"
        ]
       },
       "Answer the three questions before you read on.",
@@ -208,7 +208,7 @@ ICA.addUnit({
       {
        "list": [
         "**In advertising,** a product appears beside music and faces that people already like, so that some of the feeling may move over.",
-        "**In a hospital,** a kind nurse and an unhurried first visit can make the next visit easier.",
+        "**In a hospital,** a friendly nurse and an unhurried first visit can make the next visit easier.",
         "**With pets,** some people spell out the word “walk”, so that the dog won’t get excited."
        ]
       },
@@ -425,7 +425,7 @@ ICA.addUnit({
       "Says that fading isn’t deleting",
       "Mentions a new place or a break as a reason",
       "Says that the reaction can fade again",
-      "Is kind, and doesn’t play doctor"
+      "Is friendly, and doesn’t play doctor"
      ]
     }
    ],
@@ -497,7 +497,7 @@ ICA.addUnit({
      "h": "What happens next changes what we do",
      "body": [
       "In Lesson 1, a signal came first and the reaction followed. Here it’s the other way around. You act, something follows, and that changes how likely you are to act that way again. This is learning from consequences, or **operant conditioning**.",
-      "Edward Thorndike studied it in New York in the 1890s, with cats in puzzle boxes. A cat that pressed the right loop or lever got out and found food. Over many tries, the useless moves dropped away. B. F. Skinner, also in the United States, built on this from the 1930s, mostly with rats and pigeons in small, quiet boxes where every press of a lever could be counted.",
+      "Edward Thorndike studied it in New York in the 1890s, with cats in puzzle boxes. A cat that pressed the right loop or lever got out and found food. Over many tries, the useless moves dropped away. B. F. Skinner, also in the United States, built on this from the 1930s, mostly with rats and pigeons in small boxes where every press of a lever could be counted.",
       "Two questions sort the consequences:",
       {
        "ol": [
@@ -549,14 +549,14 @@ ICA.addUnit({
         ]
        ]
       },
-      "Slot machines use the second pattern, and phone apps borrow something like it: most of the time there’s nothing new, and sometimes there’s something lovely. But the pattern isn’t the whole story of gambling harm. In a 2019 study, rats trained on such a schedule didn’t become problem gamblers. Money worries, easy access, the design of the games and a person’s health all matter as well. People for whom gambling has become a problem need support, not a lecture about willpower."
+      "Slot machines use the second pattern, and phone apps borrow something like it: most of the time there’s nothing new, and sometimes there’s something lovely. But the pattern isn’t the whole story of gambling harm. In a 2019 study, rats trained on such a schedule didn’t become problem gamblers. Money worries, easy access, the design of the games and a person’s health all matter as well. People for whom gambling has become a problem need support. A lecture about willpower doesn’t help."
      ]
     },
     {
      "h": "What the brain does with a surprise",
      "body": [
       "In the 1990s, Wolfram Schultz and his colleagues recorded single brain cells in monkeys that were waiting for drops of juice. These cells use the chemical messenger **dopamine**.",
-      "At first the cells answered the juice. Then the monkeys learned that a light came before it. Now the cells answered the *light*, and stayed calm when the expected juice arrived. If the juice failed to come, the cells went quieter than usual, at exactly that moment.",
+      "At first the cells answered the juice. Then the monkeys learned that a light came before it. Now the cells answered the *light*, and didn’t react when the expected juice arrived. If the juice failed to come, the cells went quieter than usual, at exactly that moment.",
       "So they weren’t reporting “juice!”. They were reporting “better than expected” or “worse than expected”. Researchers call this a **[[psych-prediction-error|prediction error]]**. It fits well with Lesson 1, where only news was worth learning.",
       "You may read that dopamine is “the pleasure chemical”, or that you can “fast” from it. Both are too simple. Dopamine also takes part in movement, attention and effort, and its exact job in learning is still being studied."
      ]
@@ -574,8 +574,8 @@ ICA.addUnit({
      "h": "Punishment, and rewards that backfire",
      "body": [
       "Punishment can stop an action, above all when it’s quick and certain. A hot pan is an excellent teacher. But punishment only says “not this”. It doesn’t show what to do instead. And people learn more than the lesson you planned: to hide it better, or to fear the one who punishes.",
-      "This matters most for children. In 2016, Elizabeth Gershoff and Andrew Grogan-Kaylor combined 75 studies with more than 160,000 children. Spanking went together with more aggression and more problems later, and not with better behavior in the long run. Such studies can’t rule out every other cause. Still, the results point the same way again and again. In 2025, the World Health Organization called physical punishment a danger to children’s health, with no benefits for them. What helps is calmer: notice what goes well, set few clear limits, and let consequences be small, fair and connected to what happened.",
-      "Rewards have limits too. In 1973, Mark Lepper and his colleagues watched preschool children in California who loved drawing. Some were promised a certificate for it. Later, when no certificate was on offer, those children drew less than before. Children who got a surprise certificate, or none, went on happily. A 1999 review of 128 experiments found a similar pattern for expected prizes for things that people already enjoyed. Honest praise mostly didn’t do this harm. Why a prize can have this effect, and when it matters, is a story for “What moves us”, later in this unit."
+      "This matters most for children. In 2016, Elizabeth Gershoff and Andrew Grogan-Kaylor combined 75 studies with more than 160,000 children. Spanking went together with more aggression and more problems later, and not with better behavior in the long run. Such studies can’t rule out every other cause. Still, the results point the same way again and again. In 2025, the World Health Organization called physical punishment a danger to children’s health, with no benefits for them. What helps is this: notice what goes well, set few clear limits, and let consequences be small, fair and connected to what happened.",
+      "Rewards have limits too. In 1973, Mark Lepper and his colleagues watched preschool children in California who loved drawing. Some were promised a certificate for it. Later, when no certificate was on offer, those children drew less than before. Children who got a surprise certificate, or none, went on happily. A 1999 review of 128 experiments found a similar pattern for expected prizes for things that people already enjoyed. Sincere praise mostly didn’t do this harm. Why a prize can have this effect, and when it matters, is a story for “What moves us”, later in this unit."
      ]
     },
     {
@@ -586,7 +586,7 @@ ICA.addUnit({
        "ol": [
         "Lucía’s back hurts. She stretches, and the pain goes away. She stretches more often now.",
         "Kenji sings on the bus. Everybody stares at him. He doesn’t sing on the bus again.",
-        "Fatima writes a kind note to a coworker. The coworker lights up. Fatima writes more notes.",
+        "Fatima writes a thank-you note to a coworker. The coworker lights up. Fatima writes more notes.",
         "A child shouts for a toy in a shop. The tired father buys it, and there’s peace. Look at the child **and** at the father."
        ]
       }
@@ -853,7 +853,7 @@ ICA.addUnit({
       "Names what the dog gets for barking",
       "Names what the neighbor gets for the biscuit",
       "Says why both do it more",
-      "Suggests rewarding quiet, perhaps in small steps"
+      "Suggests rewarding quiet, perhaps step by step"
      ]
     }
    ],
@@ -940,9 +940,9 @@ ICA.addUnit({
       "A version from 1965 is even more useful. Now the children watched a film with one of three endings. The adult was praised, or was told off, or nothing happened. Children who saw the adult told off copied less.",
       "Had they learned less? The researchers then offered juice and stickers to every child who could show what the adult had done. The difference mostly disappeared. All three groups **knew** it. One group had only kept it to themselves.",
       {
-       "key": "Learning something and showing it are two different things. A quiet child, or a quiet colleague, may have learned much more than you can see."
+       "key": "Learning something and showing it are two different things. A child or a colleague who says little may have learned much more than you can see."
       },
-      "What can’t these studies tell us? The doll was made to be hit. The children came from one nursery school, and they were tested right after watching. So the studies show that children **can** learn new ways to act by watching. They don’t show that a film makes a child violent in life. Studies of violent video games find at most a small link with aggressive behavior, and researchers still argue about how much it means. A study that made children angry on purpose, as one of Bandura’s did, would face hard questions from an ethics committee today."
+      "What can’t these studies tell us? The doll was made to be hit. The children came from one nursery school, and they were tested right after watching. So the studies show that children **can** learn new ways to act by watching. They don’t show that a film makes a child violent in life. Studies of violent video games find at most a small link with aggressive behavior, and researchers still argue about how much it means. A study that deliberately made children angry, as one of Bandura’s did, would face hard questions from an ethics committee today."
      ]
     },
     {
@@ -1021,7 +1021,7 @@ ICA.addUnit({
     {
      "h": "Your turn, and an answer",
      "body": [
-      "You’re going to teach a new volunteer how to fold the big banner of your community garden. You could explain it by phone, send a video, or fold it together. You have one quiet half hour. **Plan it with the four steps.** Stop here, and make a few notes before you read on.",
+      "You’re going to teach a new volunteer how to fold the big banner of your community garden. You could explain it by phone, send a video, or fold it together. You have one free half hour. **Plan it with the four steps.** Stop here, and make a few notes before you read on.",
       {
        "ex": "**Attention:** Fold it slowly once. Say, “Watch my left hand. It never lets go.”\n**Memory:** Three steps with names: *half, half, roll*.\n**Doing:** The volunteer folds it at once, while you’re there. The first roll looks like a sad pancake, and that’s fine.\n**Wanting:** Show how easily a well-rolled banner opens on a windy day.\nA video is a good reminder afterward. By itself, it would mostly make the volunteer feel sure.",
        "label": "One possible plan"
@@ -1267,7 +1267,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "A manager says, “We showed the new software in a video, and everyone said that it was easy. Now nobody can use it!” Explain what happened, and suggest one better step.",
      "size": "3–5 sentences",
-     "model": "Watching something done smoothly makes it look easy, so people became confident without becoming skilled. The video took care of attention at most. Nobody tried it, so the hands and the memory got no practice. I’d keep the video as a reminder, and let each person do one small real task with someone nearby. Then they’ll find out what’s hard while help is there.",
+     "model": "Watching something done smoothly makes it look easy, so people became confident without becoming skilled. The video took care of attention at most. Nobody tried it, so the hands and the memory got no practice. I’d keep the video as a reminder, and let each person do one real task with someone nearby. Then they’ll find out what’s hard while help is there.",
      "points": [
       "Says that watching raises confidence more than skill",
       "Uses at least one of the four steps",
@@ -1298,7 +1298,7 @@ ICA.addUnit({
       "write": "I tried… My guess was… In reality it was… The hard part was…"
      }
     ],
-    "proof": "One step with its story, and one honest pair of numbers: your guess and what happened."
+    "proof": "One step with its story, and one real pair of numbers: your guess and what happened."
    },
    "read": [
     {
@@ -1323,7 +1323,7 @@ ICA.addUnit({
     "reveal": "**They changed about as much as ordinary memories did.** The surprise was in the feeling: the memories of that day stayed vivid, and people were very sure of them. So a strong feeling of “I’ll never forget this” isn’t a guarantee that every detail is right."
    },
    "goals": [
-    "Explain how an honest person can remember something that never happened",
+    "Explain how a person who isn’t lying can remember something that never happened",
     "Describe two studies of false memory, with their limits",
     "Say what makes an eyewitness’s identification more, or less, trustworthy",
     "Ask questions that don’t put an answer into somebody’s memory"
@@ -1390,7 +1390,7 @@ ICA.addUnit({
     {
      "h": "The witness who was sure",
      "body": [
-      "In 1984, in North Carolina, a student named Jennifer Thompson survived a violent crime. She had studied the man’s face on purpose, so that she could help the police. When she looked at photos, she hesitated and then chose Ronald Cotton. The police told her that she’d done well. In court, she was completely sure.",
+      "In 1984, in North Carolina, a student named Jennifer Thompson survived a violent crime. She had studied the man’s face carefully so that she could help the police. When she looked at photos, she hesitated and then chose Ronald Cotton. The police told her that she’d done well. In court, she was completely sure.",
       "She was wrong. Cotton spent more than ten years in prison. In 1995, a DNA test showed that another man had done it. Thompson and Cotton later met, became friends, and wrote a book together. Both have worked for better police methods.",
       "She hadn’t lied, and she hadn’t been careless. Her memory had been given small pushes: a photo test, then a lineup with the same man in it, and praise for her choice. Each push made her surer, and none made her more right.",
       "The Innocence Project, an American organization, says that mistaken identification played a part in about **69 percent** of the 375 convictions that DNA tests had overturned in the United States by 2020. That doesn’t mean that 69 percent of witnesses are wrong. It means that when an innocent person **was** convicted, a mistaken witness was often one reason."
@@ -1469,7 +1469,7 @@ ICA.addUnit({
         ],
         [
          "“If a detail is wrong, the whole story is false.”",
-         "Honest memories often keep the gist and lose details."
+         "Memories often keep the gist and lose details."
         ],
         [
          "“Anyone can be made to remember anything.”",
@@ -1484,7 +1484,7 @@ ICA.addUnit({
        "list": [
         "**At a family party,** three people tell the same story, and there are three different dogs in it.",
         "**In the news,** “several witnesses say…” Had they talked to one another first?",
-        "**In a disagreement,** “I remember it differently” is often truer, and kinder, than “You’re lying.”"
+        "**In a disagreement,** “I remember it differently” is often truer, and friendlier, than “You’re lying.”"
        ]
       },
       {
@@ -1693,12 +1693,12 @@ ICA.addUnit({
      "type": "explain",
      "q": "In a courtroom film, a witness points and says, “I’ll never forget that face. I’m one hundred percent sure.” The jury is convinced. What would you like to ask before you believe it?",
      "size": "3–5 sentences",
-     "model": "I’d ask how sure the witness was the very first time, before anyone said “well done”. I’d also ask how that first test was done. Did the officer know who the suspect was, and was the witness told that the person might not be there? Had the witness seen the face again since then, in photos or in the news? The witness may be completely honest and still be wrong, so I’d look for other evidence as well.",
+     "model": "I’d ask how sure the witness was the very first time, before anyone said “well done”. I’d also ask how that first test was done. Did the officer know who the suspect was, and was the witness told that the person might not be there? Had the witness seen the face again since then, in photos or in the news? The witness may be telling the truth as they remember it and still be wrong, so I’d look for other evidence as well.",
      "points": [
       "Asks about confidence at the first test",
       "Asks how the photos or lineup were shown",
       "Mentions something that could have raised confidence later",
-      "Treats the witness as honest"
+      "Doesn’t call the witness a liar"
      ]
     }
    ],
@@ -1724,7 +1724,7 @@ ICA.addUnit({
       "write": "The question was… My open version is…"
      }
     ],
-    "proof": "A small comparison of two honest memories, and one open question that you’re pleased with."
+    "proof": "A small comparison of two different memories, and one open question that you’re pleased with."
    },
    "read": [
     {
@@ -1896,7 +1896,7 @@ ICA.addUnit({
         ],
         [
          "“Always trust your gut”, or “never trust your gut”",
-         "Trust it where there are steady patterns, practice and quick feedback."
+         "Trust it where there are stable patterns, practice and quick feedback."
         ]
        ]
       },
@@ -2114,7 +2114,7 @@ ICA.addUnit({
      "id": "e2u26-l5-x7",
      "after": 6,
      "type": "explain",
-     "q": "Amara wants to open a small café. She says, “My friend’s café is always full, so most cafés must do well.” What would you say to her? Be kind and useful.",
+     "q": "Amara wants to open a café. She says, “My friend’s café is always full, so most cafés must do well.” What would you say to her? Be polite and useful.",
      "size": "3–5 sentences",
      "model": "Your friend’s café is easy to remember because you see it, and because it’s still there. The ones that closed are harder to think of. It would help to find out how many cafés opened in our town five years ago, and how many of those are open today. You could also ask one owner who closed what went wrong. Your idea may be a good one, and then you’ll know what to watch for.",
      "points": [
@@ -2250,24 +2250,24 @@ ICA.addUnit({
      "body": [
       {
        "list": [
-        "**Name the parts, not the use.** Don’t say “candle”. Say “wax, and a string”. Don’t say “box of tacks”. Say “small tray”.",
+        "**Name the parts and forget the use.** Don’t say “candle”. Say “wax, and a string”. Don’t say “box of tacks”. Say “small tray”.",
         "**Take something away.** You’ve met this in the first question. A shorter meeting, one rule less, an empty shelf.",
         "**Say the goal in a new way.** “How do we get people to read our sign?” may really be “How do people find the door?”",
-        "**Show it to somebody from another field.** They don’t know how it’s always been done. That’s why they can help.",
+        "**Show it to somebody from another field.** They can help because they don’t know how it’s always been done.",
         "**Ask where you’ve seen a problem like this before.** The next part shows why."
        ]
       },
       "In 1980, Mary Gick and Keith Holyoak gave students a difficult medical problem. A ray can destroy a tumor, but a ray that’s strong enough also harms healthy tissue on the way. What can the doctor do? Only about 1 in 10 found the elegant answer: many weak rays from different sides that meet at one point.",
       "Other students first read a story about a general who sends small groups along many roads to one fortress. Now about 3 in 10 found that answer. When they were told, “The story may help you,” it was about 3 in 4. They’d already had the answer, and most didn’t notice.",
       {
-       "key": "A comparison helps only if we think of it. So ask on purpose: “Where else do many small things arrive at one place?”"
+       "key": "A comparison helps only if we think of it. So ask yourself: “Where else do many small things arrive at one place?”"
       }
      ]
     },
     {
      "h": "The moment of “Aha!”",
      "body": [
-      "Sometimes a solution doesn’t come step by step. It’s suddenly there, whole, perhaps in the shower. Psychologists call it **[[psych-insight|insight]]**. In the 1910s, Wolfgang Köhler watched chimpanzees on the island of Tenerife. One of them, Sultan, sat with two short sticks and a banana that was out of reach. After a long time he pushed one stick into the other, and had a long one. (These animals were taken from the wild and kept in cages, which few would defend today.) Later research with other chimpanzees suggested that earlier play with sticks matters a great deal. Insight needs something to work with.",
+      "Sometimes a solution is suddenly there, whole, perhaps in the shower. Psychologists call it **[[psych-insight|insight]]**. In the 1910s, Wolfgang Köhler watched chimpanzees on the island of Tenerife. One of them, Sultan, sat with two short sticks and a banana that was out of reach. After a long time he pushed one stick into the other, and had a long one. (These animals were taken from the wild and kept in cages, which few would defend today.) Later research with other chimpanzees suggested that earlier play with sticks matters a great deal. Insight needs something to work with.",
       "Can you trust the feeling? Partly. In a 2016 paper, Carola Salvi and her colleagues found that answers that came with an “Aha!” were right more often than answers that people had worked out step by step. That was with small word and picture puzzles, though. A wrong idea can feel brilliant too. So enjoy the moment, and then check it.",
       "And the famous break? When you stop working on a problem and return to it later, that’s **[[psych-incubation|incubation]]**. In 2009, Ut Na Sio and Thomas Ormerod combined 117 studies. On average, a break helped. It helped most when people had worked on the problem for a good while first, when they needed many ideas, and when they did something light in the break, such as an easy task.",
       "Walking is a nice candidate. In experiments at Stanford University in 2014, people had more new ideas while they walked than while they sat or were pushed outdoors in a wheelchair. The study didn’t test other ways of moving, such as pushing your own wheels. These were small studies of quick idea tasks. For finding one correct answer, walking didn’t help."
@@ -2530,7 +2530,7 @@ ICA.addUnit({
       "Says that breaks help after real effort",
       "Suggests something light",
       "Mentions a limit: averages, or small puzzles",
-      "Is friendly, not a lecture"
+      "Is friendly and doesn’t lecture"
      ]
     }
    ],
@@ -2603,12 +2603,12 @@ ICA.addUnit({
      "h": "How babies find the words",
      "body": [
       "Written words have spaces between them. Spoken words don’t. Listen to a language that you don’t know, and the words seem to run together like water. A baby starts there, with every language.",
-      "In 1996, Jenny Saffran, Richard Aslin and Elissa Newport played a steady stream of syllables to babies of eight months. It had no pauses. Some syllables always came together, and others only now and then. After two minutes, the babies listened differently to the groups that belonged together. This is **[[psych-statistical-learning|statistical learning]]**: picking up what usually follows what. A 2017 analysis by Alexis Black and Christina Bergmann put many such studies together. Close repeats of the 1996 study showed a small effect. Across all the studies, no clear effect was left. It’s probably one tool among several.",
+      "In 1996, Jenny Saffran, Richard Aslin and Elissa Newport played a stream of syllables to babies of eight months. It had no pauses. Some syllables always came together, and others only now and then. After two minutes, the babies listened differently to the groups that belonged together. This is **[[psych-statistical-learning|statistical learning]]**: picking up what usually follows what. A 2017 analysis by Alexis Black and Christina Bergmann put many such studies together. Close repeats of the 1996 study showed a small effect. Across all the studies, no clear effect was left. It’s probably one tool among several.",
       "Babies also tune their ears. Janet Werker and Richard Tees tested babies in Canada who were growing up with English. At six to eight months, most could hear a difference between two sounds of Hindi that English doesn’t separate. By about one year, few could. Babies who grew up with Hindi kept it. The ear gets better at the language it needs.",
       {
        "fig": "<svg viewBox=\"0 0 340 244\"><text x=\"170\" y=\"16\" text-anchor=\"middle\" font-weight=\"700\">The first three years, roughly</text><text class=\"s\" x=\"20\" y=\"40\">Hears many languages’ sounds</text><rect class=\"d-gold\" x=\"20.0\" y=\"44\" width=\"82.0\" height=\"11\" rx=\"5\" stroke-width=\"2\"/><text class=\"s\" x=\"20\" y=\"74\">Babbles, by voice or hand</text><rect class=\"d-sage\" x=\"69.2\" y=\"78\" width=\"49.2\" height=\"11\" rx=\"5\" stroke-width=\"2\"/><text class=\"s\" x=\"20\" y=\"108\">First words or signs</text><rect class=\"d-lup\" x=\"102.0\" y=\"112\" width=\"65.6\" height=\"11\" rx=\"5\" stroke-width=\"2\"/><text class=\"s\" x=\"20\" y=\"142\">Two words together</text><rect class=\"d-rose\" x=\"167.6\" y=\"146\" width=\"73.8\" height=\"11\" rx=\"5\" stroke-width=\"2\"/><text class=\"s\" x=\"20\" y=\"176\">Longer sentences</text><rect class=\"d-gold\" x=\"216.8\" y=\"180\" width=\"98.4\" height=\"11\" rx=\"5\" stroke-width=\"2\"/><path class=\"d-soft\" d=\"M20 204 L315 204\" stroke-width=\"2\"/><path class=\"d-soft\" d=\"M20.0 200 L20.0 208\" stroke-width=\"2\"/><text class=\"s\" x=\"20.0\" y=\"222\" text-anchor=\"middle\">0</text><path class=\"d-soft\" d=\"M69.2 200 L69.2 208\" stroke-width=\"2\"/><text class=\"s\" x=\"69.2\" y=\"222\" text-anchor=\"middle\">6</text><path class=\"d-soft\" d=\"M118.4 200 L118.4 208\" stroke-width=\"2\"/><text class=\"s\" x=\"118.4\" y=\"222\" text-anchor=\"middle\">12</text><path class=\"d-soft\" d=\"M167.6 200 L167.6 208\" stroke-width=\"2\"/><text class=\"s\" x=\"167.6\" y=\"222\" text-anchor=\"middle\">18</text><path class=\"d-soft\" d=\"M216.8 200 L216.8 208\" stroke-width=\"2\"/><text class=\"s\" x=\"216.8\" y=\"222\" text-anchor=\"middle\">24</text><path class=\"d-soft\" d=\"M266.0 200 L266.0 208\" stroke-width=\"2\"/><text class=\"s\" x=\"266.0\" y=\"222\" text-anchor=\"middle\">30</text><path class=\"d-soft\" d=\"M315.2 200 L315.2 208\" stroke-width=\"2\"/><text class=\"s\" x=\"315.2\" y=\"222\" text-anchor=\"middle\">36</text><text class=\"s\" x=\"170\" y=\"235\" text-anchor=\"middle\">age in months</text></svg>",
        "alt": "A chart of ages in months, with wide, overlapping bars. Babies hear the sound differences of many languages from birth to about ten months. They babble by voice or hand from about six to twelve months. First words or signs come at about ten to eighteen months. Two words together come at about eighteen to twenty-seven months. Longer sentences come from about two to three years.",
-       "cap": "A sketch with rounded ages, not a test. Healthy children differ a lot."
+       "cap": "A sketch with rounded ages. Don’t use it as a test. Healthy children differ a lot."
       },
       "Then come mistakes that are really progress. A child who used to say *went* starts to say *goed*. This is **[[psych-overgeneralization|overgeneralization]]**: the child has found the rule and uses it everywhere. The exceptions come later.",
       "How much of this is born with us? Noam Chomsky argued that children bring knowledge of grammar with them. Others, such as Michael Tomasello, say that general skills are enough: finding patterns, and reading what people mean. The debate is still open. Both sides agree that children need people who talk or sign **with** them."
@@ -2657,8 +2657,8 @@ ICA.addUnit({
      "body": [
       "Try this. Imagine your front door. Which side is the handle on? Many people *see* or *feel* the answer before they say it. Now plan what you’ll do after this lesson. This time, you may hear a voice in your head.",
       "That voice is called **[[psych-inner-speech|inner speech]]**. It varies more than people expect. In 2024, Johanne Nedergaard and Gary Lupyan compared adults who report a lot of it with adults who report very little. The second group found it harder to remember lists of words and to judge rhymes from pictures. On other tasks, such as switching between two jobs, the groups were alike. Both kinds of mind work.",
-      "Stronger evidence comes from people with **aphasia**, a loss of language after an injury to the brain. In 2005, Rosemary Varley and colleagues tested three men who could hardly use grammar any more. They still solved sums, including sums where the order of the steps mattered. Three people are very few, but later work with brain scans points the same way. The brain areas that respond to sentences are mostly quiet during arithmetic or logic.",
-      "In 2024, Evelina Fedorenko and two colleagues reviewed this evidence. In their view, language is mainly a tool for sharing thoughts, not for having them. Not everybody agrees. Some researchers think that words help to build certain thoughts in the first place."
+      "Stronger evidence comes from people with **aphasia**, a loss of language after an injury to the brain. In 2005, Rosemary Varley and colleagues tested three men who could hardly use grammar any more. They still solved sums, including sums where the order of the steps mattered. Three people are very few, but later work with brain scans points the same way. The brain areas that respond to sentences are mostly inactive during arithmetic or logic.",
+      "In 2024, Evelina Fedorenko and two colleagues reviewed this evidence. In their view, language is mainly a tool for sharing thoughts. We can think without it. Not everybody agrees. Some researchers think that words help to build certain thoughts in the first place."
      ]
     },
     {
@@ -2927,7 +2927,7 @@ ICA.addUnit({
      "id": "e2u26-l7-x7",
      "after": 6,
      "type": "explain",
-     "q": "A friend says: “My baby can’t talk yet, so talking to her is a waste of breath.” Answer kindly, and use two findings from this lesson.",
+     "q": "A friend says: “My baby can’t talk yet, so talking to her is a waste of breath.” Answer your friend using two findings from this lesson.",
      "size": "3–5 sentences",
      "model": "She’s already working on it! Babies of eight months can notice which syllables often go together, and they can only do that if they hear people. In the first year their ears also tune in to the language around them. So your chatting about the laundry really helps her. You can sign, sing or use any language you like.",
      "points": [
@@ -3064,7 +3064,7 @@ ICA.addUnit({
       },
       "In 1904, the British psychologist Charles Spearman noticed something that has been found many times since. People who do well on one kind of task tend to do somewhat better on the others too. Psychologists call what the tasks share **[[psych-general-ability|general ability]]**, or *g*. That pattern is one of the best-supported findings in this field. What *explains* it is still debated: one common ability, many skills that help each other grow, or shared living conditions.",
       "You may also have heard of **multiple intelligences**, such as musical or bodily intelligence. Howard Gardner proposed them in 1983. The idea reminds us that people are good at many things, which is true. But there’s little evidence that these are separate intelligences, or that teaching should be matched to them. It’s often mixed up with learning styles, which have their own place in the lesson *Learning myths* in How Learning Works.",
-      "And look at what’s missing from the table. The tests don’t ask about kindness, humor, courage, judgment, or knowing when to be quiet."
+      "And look at what’s missing from the table. The tests don’t ask about kindness, humor, courage, judgment, or knowing when to say nothing."
      ]
     },
     {
@@ -3076,7 +3076,7 @@ ICA.addUnit({
        "alt": "A bell-shaped curve of test scores from 55 to 145. The highest point is at 100. The middle part, from 85 to 115, is shaded and holds about 68 of every 100 people. About 95 of every 100 people have scores from 70 to 130.",
        "cap": "The shape comes from how the scale is built. It isn’t a law about people."
       },
-      "Two words help you to judge any test. **[[reliability|Reliability]]** asks: would you get about the same result again? Good intelligence tests do quite well here, although a tired, ill or nervous person can score lower. That’s why a careful report gives a range, not a single number. **[[validity|Validity]]** asks: does it measure what it says it does, and is it right for *this* use?",
+      "Two words help you to judge any test. **[[reliability|Reliability]]** asks: would you get about the same result again? Good intelligence tests do quite well here, although a tired, ill or nervous person can score lower. That’s why a careful report gives a range instead of a single number. **[[validity|Validity]]** asks: does it measure what it says it does, and is it right for *this* use?",
       "Scores are linked with school results quite clearly, and with success at work less strongly. In 2022, a team led by Paul Sackett found that the link with work had been overestimated for decades. A link across thousands of people still leaves room for great differences between persons with the same score.",
       "A good use today is close to Binet’s. A psychologist may use a test, with much other information, to understand why a child finds school hard, or what a person needs after a brain injury. An intellectual disability is never judged from a score alone. How someone manages daily life, and which support helps, count as well."
      ]
@@ -3087,7 +3087,7 @@ ICA.addUnit({
       "If a score showed a fixed inborn amount, it shouldn’t change much with the times. It does.",
       "**Across generations.** During the 20th century, average results rose in many countries. This is the **[[psych-flynn-effect|Flynn effect]]**, named after James Flynn, who worked in New Zealand. Genes can’t change that fast. Longer schooling, better health and a life full of abstract puzzles are likely reasons. In some countries, the rise has stopped or turned around. In 2018, Bernt Bratsberg and Ole Rogeberg looked at Norwegian brothers. Both the rise and the fall appeared *inside* families, so the causes must lie in the surroundings.",
       "**Across school years.** Stuart Ritchie and Elliot Tucker-Drob combined studies with more than 600,000 people. Each extra year of school raised scores by about one to five points. So a test measures schooling as well.",
-      "**Across cultures.** In the 1960s, researchers in Liberia asked Kpelle farmers to sort tools, food and clothes. The farmers put a knife with a potato, because you cut a potato with a knife. A wise man would do it this way, they said. According to Joseph Glick, a researcher finally asked how a *fool* would do it. The answer was four neat groups, with tools here and food there: just what the test counted as clever. It’s one much-repeated story, not a measurement. But it makes the point well.",
+      "**Across cultures.** In the 1960s, researchers in Liberia asked Kpelle farmers to sort tools, food and clothes. The farmers put a knife with a potato, because you cut a potato with a knife. A wise man would do it this way, they said. According to Joseph Glick, a researcher finally asked how a *fool* would do it. The answer was four neat groups, with tools here and food there: just what the test counted as clever. It’s only one much-repeated story. But it makes the point well.",
       "In a village in western Kenya, Elena Grigorenko and colleagues asked Luo people what makes a child intelligent. They named four things. School skills were in only one of them. The others were about respect, practical understanding and taking initiative."
      ]
     },
@@ -3135,7 +3135,7 @@ ICA.addUnit({
        "ol": [
         "The child did better on that day than most children of the same age in the comparison group.",
         "“Born clever” goes too far. A score can’t show where it comes from.",
-        "For example, books and talk at home, the language of the test, good health, practice with similar tasks, or a calm morning."
+        "For example, books and talk at home, the language of the test, good health, practice with similar tasks, or a morning without stress."
        ]
       },
       "You could also ask what happens to a child with 119. The result isn’t exact enough to justify such a strict cut-off."
@@ -3368,11 +3368,11 @@ ICA.addUnit({
      "id": "e2u26-l8-x7",
      "after": 6,
      "type": "explain",
-     "q": "A cousin sends you a result: “An app says my IQ is 87! I knew I was stupid.” Write a kind reply that’s also correct.",
+     "q": "A cousin sends you a result: “An app says my IQ is 87! I knew I was stupid.” Write a friendly reply that’s also correct.",
      "size": "3–5 sentences",
-     "model": "Please don’t believe that app. A real test takes a trained person and a big comparison group, and most online tests have neither. Even a real score only says how someone did on certain tasks on one day. It says nothing about how you calm a crying child or fix an engine in the rain. And you did that last week!",
+     "model": "Please don’t believe that app. A real test takes a trained person and a big comparison group, and most online tests have neither. Even a real score only says how someone did on certain tasks on one day. It says nothing about how you comfort a crying child or fix an engine in the rain. And you did that last week!",
      "points": [
-      "Is kind and takes the feeling seriously",
+      "Is friendly and takes the feeling seriously",
       "Explains why an online score means little",
       "Says that a score is a comparison on certain tasks",
       "Names something the test doesn’t measure"
@@ -3572,7 +3572,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "A goal gives a direction. For the moment of starting, a different tool helps: the if-then plan in the lesson *Why we put things off, and how to make starting easier*. And if a goal has stopped being yours, you may put it down. That’s a decision, not a weakness."
+      "A goal gives a direction. For the moment of starting, a different tool helps: the if-then plan in the lesson *Why we put things off, and how to make starting easier*. And if a goal has stopped being yours, you may put it down. That’s a decision too."
      ]
     },
     {
@@ -3608,7 +3608,7 @@ ICA.addUnit({
       },
       {
        "ol": [
-        "It could make singing feel like a duty with a price. A surprise thank-you, or honest praise for the sound of the altos, is less risky.",
+        "It could make singing feel like a duty with a price. A surprise thank-you, or sincere praise for the sound of the altos, is less risky.",
         "**Autonomy:** singers choose two of the songs. **Competence:** a short part that everybody can master by the end of the evening. **Relatedness:** tea afterward, and a message to those who were missing, without pressure.",
         "“By spring, we can sing three songs without paper, and every new person knows at least two names.”"
        ]
@@ -3856,7 +3856,7 @@ ICA.addUnit({
       "Stays friendly to the father and fair to the son",
       "Notices that motivation depends on the task",
       "Uses autonomy, competence, relatedness or interest",
-      "Suggests a question or a small step"
+      "Suggests a question or an easy step"
      ]
     }
    ],
@@ -3870,7 +3870,7 @@ ICA.addUnit({
        "For each, write what moved you: interest, a result, a person, a habit or a need of the body.",
        "Circle one that you’d like to feel more like your own choice."
       ],
-      "write": "1… 2… 3… The one I circled, and a small change…"
+      "write": "1… 2… 3… The one I circled, and one change…"
      },
      {
       "t": "Open a gap",
@@ -4423,7 +4423,7 @@ ICA.addUnit({
      "body": [
       "Does each emotion at least have its own pattern in the body? In 2018, Erika Siegel and colleagues put together about 200 studies of heart rate, sweating and similar signs. The body did react during emotions. But no emotion had one fixed pattern. Anger looked different from study to study and from person to person.",
       "The brain gives a similar picture. As the hook showed, the amygdala isn’t a fear button. It also reacts to new, important and pleasant things. Emotions use many areas, and these areas also do other work.",
-      "Faces are no simple code either: see {{facial-expression}}. That’s why lie detectors have a problem. They record a racing heart and sweat. An honest person who’s frightened has those too.",
+      "Faces are no simple code either: see {{facial-expression}}. That’s why lie detectors have a problem. They record a racing heart and sweat. A person who’s telling the truth but is frightened has those too.",
       "From findings like these, two camps draw different conclusions, and both have serious researchers in them:",
       {
        "list": [
@@ -4490,7 +4490,7 @@ ICA.addUnit({
         ],
         [
          "A lie detector finds lies",
-         "It records body signals, which honest people have as well"
+         "It records body signals, which people who tell the truth have as well"
         ]
        ]
       },
@@ -4724,7 +4724,7 @@ ICA.addUnit({
       "write": "The word… the situation… close words… what they miss…"
      }
     ],
-    "proof": "One small emotion in five parts, or one word with its situation."
+    "proof": "One emotion in five parts, or one word with its situation."
    },
    "read": [
     {
@@ -4790,10 +4790,10 @@ ICA.addUnit({
     {
      "h": "The white bear",
      "body": [
-      "Here’s a small experiment. For one minute, think about anything you like, but **not about a white bear**. Each time the bear appears, tap the table.",
+      "Here’s an experiment. For one minute, think about anything you like, but **not about a white bear**. Each time the bear appears, tap the table.",
       "Most people tap. In 1987, Daniel Wegner and his colleagues asked students in Texas to do this. The bear kept coming back. When the students were later allowed to think of it, they thought of it *more* than people who had been asked to think of it from the start. Many later studies have found a rebound of this kind, although it isn’t always large.",
       "One explanation is simple. To avoid a thought, a part of your mind has to keep checking for it. And the check brings it back.",
-      "Strong feelings can be like that. “Don’t be nervous.” “Stop being sad.” It rarely works as an order, not even when we give it to ourselves. So what does work? The honest answer is: different things, at different moments. This lesson gives you a small collection. None of it is a duty."
+      "Strong feelings can be like that. “Don’t be nervous.” “Stop being sad.” It rarely works as an order, even when we give it to ourselves. So what does work? The answer is: different things, at different moments. This lesson gives you a collection. None of it is a duty."
      ]
     },
     {
@@ -4852,7 +4852,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Hiding the signs of a feeling is called **[[psych-expressive-suppression|expressive suppression]]**. It has a poor name in much of the research, but much of that research comes from North America. In 2011, José Soto and colleagues compared students there with students in Hong Kong. For the European American students, hiding feelings often went together with lower well-being. For the students in Hong Kong it didn’t. Where a quiet face is a form of respect, it may cost less. And sometimes it’s simply wise, for example in front of an angry customer.",
+      "Hiding the signs of a feeling is called **[[psych-expressive-suppression|expressive suppression]]**. It has a poor name in much of the research, but much of that research comes from North America. In 2011, José Soto and colleagues compared students there with students in Hong Kong. For the European American students, hiding feelings often went together with lower well-being. For the students in Hong Kong it didn’t. Where a face without emotion is a form of respect, it may cost less. And sometimes it’s simply wise, for example in front of an angry customer.",
       "Going around and around in the same painful thoughts is called **[[psych-rumination|rumination]]**. It feels like solving the problem. One way to tell the difference is to ask: “Do I have a new idea, or the same one for the tenth time?” If it’s the tenth time, get up, move, or call someone."
      ]
     },
@@ -4867,10 +4867,10 @@ ICA.addUnit({
         "**Move or change rooms.** A walk around the house counts.",
         "**Wait before you send it.** Write the angry message, and read it again tomorrow.",
         "**Look after the basics.** Sleep, food, water and warmth make most feelings easier to carry.",
-        "**Find a person.** People calm each other. A quiet neighbor on a bench can be enough."
+        "**Find a person.** People calm each other. A neighbor who sits next to you on a bench can already help."
        ]
       },
-      "Some people like to write. In studies where people wrote about a hard experience for a few short sessions, the benefits were small on average. For some, writing brings up too much. Then it’s fine to stop.",
+      "Some people like to write. In studies where people wrote about a hard experience for a few short sessions, the benefits were small on average. For some, writing brings up too much. Then you can stop.",
       "Crying is a similar case. Many people feel better afterward, and some don’t. It may help more when somebody kind is there."
      ]
     },
@@ -4888,7 +4888,7 @@ ICA.addUnit({
       },
       "You don’t need to know what it’s called, and you don’t need to be “ill enough”. “I haven’t been feeling well, and I’d like to talk about it” is a complete first sentence. If you or someone else is in danger, call your local emergency number. The last lesson of this primer, *Getting help*, explains the kinds of support, what they may cost, and what to do if the first place you try isn’t right.",
       {
-       "key": "You don’t have to win against a feeling. You can make room for it, do one small thing, and let somebody know."
+       "key": "You don’t have to win against a feeling. You can make room for it, do one thing, and let somebody know."
       }
      ]
     },
@@ -5142,7 +5142,7 @@ ICA.addUnit({
       "Doesn’t judge and doesn’t tell the friend to stop feeling",
       "Says that the feeling makes sense",
       "Offers company in a concrete way",
-      "Mentions, gently, that more help exists if it stays heavy"
+      "Mentions that more help exists if it stays heavy"
      ]
     }
    ],
@@ -5152,7 +5152,7 @@ ICA.addUnit({
      {
       "t": "Write your own small kit",
       "how": [
-       "Think of three ordinary bad moods in the past, not the hardest days of your life.",
+       "Think of three ordinary bad moods in the past. Leave out the hardest days of your life.",
        "For each, note one thing that made it a little easier.",
        "Write the three things on a card, and put it where you’ll find it."
       ],
@@ -8574,7 +8574,7 @@ ICA.addUnit({
    "id": "e2u26-q64",
    "lesson": "e2u26-l11",
    "level": 2,
-   "q": "In a meeting, a visitor says calmly, “I’m very happy with this.” Your colleague thinks that he’s unhappy. What should you say?",
+   "q": "In a meeting, a visitor says without a smile, “I’m very happy with this.” Your colleague thinks that he’s unhappy. What should you say?",
    "options": [
     {
      "t": "“You’re right. Happy people always smile and speak loudly.”",

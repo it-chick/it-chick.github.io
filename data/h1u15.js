@@ -11,7 +11,7 @@ ICA.addUnit({
   "Lay out a month that has rest and empty space in it",
   "Plan suppers in which leftovers have a job",
   "Balance a budget, before and after a surprise",
-  "Plan a small project and care for everyone, and look back kindly"
+  "Plan a project and care for everyone, and look back at it"
  ],
  "read": [],
  "checkpoint": [
@@ -233,7 +233,7 @@ ICA.addUnit({
    "id": "h1u15-cp09",
    "lesson": "h1u15-l5",
    "level": 2,
-   "q": "A page says: “The neighbor helps with everything.” How can you make it kinder and more realistic?",
+   "q": "A page says: “The neighbor helps with everything.” How can you make it fairer and more realistic?",
    "options": [
     {
      "t": "Ask the neighbor for one clear thing, with a day",
@@ -348,7 +348,7 @@ ICA.addUnit({
    },
    "goals": [
     "Say what goes on a month page, and where you learned each part",
-    "Write a household card from facts, not from guesses",
+    "Write a household card from facts",
     "Name what matters in a home, and what’s hard right now",
     "Choose the household for your own project"
    ],
@@ -360,8 +360,8 @@ ICA.addUnit({
        "lead": "It’s early evening. You’re walking down a street that you’ve never seen before, and one by one the lights come on."
       },
       "Behind the first window, somebody stirs a pot and argues with the radio. Behind the next, two people are folding a sheet, badly. On the third floor, someone eats noodles alone, in perfect peace.",
-      "All of these homes have the same month ahead: thirty mornings, a few bills, a lot of soup, and a sock with a hole in it. In this unit, you’ll choose one home, and plan one cozy month for it.",
-      "You already have the skills. You’ve drawn a week, planned suppers, made a budget and threaded a needle. Now you’ll use them all together. This isn’t an exam. It’s like an evening when you cook with everything that you’ve learned to chop."
+      "All of these homes have the same month ahead: thirty mornings, a few bills, a lot of soup, and a sock with a hole in it. In this unit, you’ll choose one home, and plan one month for it.",
+      "You already have the skills. You’ve drawn a week, planned suppers, made a budget and threaded a needle. Now you’ll use them all together. It’s like an evening when you cook with everything that you’ve learned to chop."
      ]
     },
     {
@@ -547,7 +547,7 @@ ICA.addUnit({
      "body": [
       {
        "list": [
-        "**A new housemate, a new baby, a parent who moves in:** seven lines on a card start a calm talk.",
+        "**A new housemate, a new baby, a parent who moves in:** seven lines on a card start a useful talk.",
         "**A volunteer or a social worker** often begins with the same questions: who’s here, what matters, what’s hard?",
         "**A letter to yourself:** keep the card. In a year, it’s a small photograph in words."
        ]
@@ -806,7 +806,7 @@ ICA.addUnit({
       "write": "One guess I found… Now it says…"
      }
     ],
-    "proof": "A card with seven lines, and at least one honest question mark or one guess that you’ve changed."
+    "proof": "A card with seven lines, and at least one question mark or one guess that you’ve changed."
    },
    "sources": [
     {
@@ -842,7 +842,7 @@ ICA.addUnit({
     "Choose one change to a room that helps every day",
     "Read a week for crowded spots, and hand over one whole job",
     "Lay out a month: fixed dates, rest, food, making",
-    "Leave breathing room on purpose, and plan for a hard day"
+    "Leave some evenings free, and plan for a hard day"
    ],
    "learn": [
     {
@@ -931,8 +931,8 @@ ICA.addUnit({
         "**Fixed dates.** Payday, rent, appointments, visits.",
         "**Rest.** The same time each week is easiest.",
         "**Food days.** The market, or the big shop.",
-        "**Making.** One small, regular slot.",
-        "**[[life-breathing-room|Breathing room]].** At least one evening a week with nothing in it. Yes, on purpose."
+        "**Making.** One short, regular slot.",
+        "**[[life-breathing-room|Breathing room]].** At least one evening a week with nothing in it."
        ]
       },
       {
@@ -1218,7 +1218,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "In one home, the same person cooks, does the dishes and helps with the homework every Wednesday. Suggest one whole job that could move to somebody else, and say how to ask.",
      "size": "3–5 sentences",
-     "model": "The kitchen after supper could move to the son, who is twelve. It would be his whole job on Wednesdays: he clears the table, does the dishes and notices when the soap runs out. I’d ask him on a calm day, and let him choose between this and another job. We’d try it for two weeks, and in weeks when he has school tests, I’d do it again myself.",
+     "model": "The kitchen after supper could move to the son, who is twelve. It would be his whole job on Wednesdays: he clears the table, does the dishes and notices when the soap runs out. I’d ask him on a day without stress, and let him choose between this and another job. We’d try it for two weeks, and in weeks when he has school tests, I’d do it again myself.",
      "points": [
       "Names one whole job, not a small piece",
       "Asks, or offers a choice",
@@ -1281,7 +1281,7 @@ ICA.addUnit({
      "Two"
     ],
     "answer": 2,
-    "reveal": "**Four.** On two evenings, supper began the day before. One evening is open, for whatever is in the use-first box. The table is full all week, and the cook sits down, too. Most of the work in a meal plan happens on paper, in a calm moment, before anyone chops an onion."
+    "reveal": "**Four.** On two evenings, supper began the day before. One evening is open, for whatever is in the use-first box. The table is full all week, and the cook sits down, too. Most of the work in a meal plan happens on paper, before anyone chops an onion."
    },
    "goals": [
     "Sort a pantry into what’s there, what’s low and what comes first",
@@ -1368,7 +1368,7 @@ ICA.addUnit({
        "cap": "Follow the arrows. Every leftover knows where it’s going."
       },
       "Each leftover waits for one night only. Sunday’s stew goes into shallow boxes, and into the fridge within two hours. On Wednesday, they cook only enough rice for Wednesday, because cooked rice doesn’t keep for long. The details are in {{life-food-storage}}.",
-      "And look at Thursday. In Lesson 2, the granddaughter took over that evening. She doesn’t start with an empty pan. She starts with lentils that are already cooked. That’s a kind plan."
+      "And look at Thursday. In Lesson 2, the granddaughter took over that evening. She doesn’t start with an empty pan. She starts with lentils that are already cooked. That makes her evening easier."
      ]
     },
     {
@@ -1504,7 +1504,7 @@ ICA.addUnit({
         "**No pork** needed no extra cooking. The dumplings are filled with potato, and all three can eat from one pot."
        ]
       },
-      "The cabbage isn’t in the plan at all. It’s a cabbage. It can wait until next week."
+      "The cabbage isn’t in the plan at all. It can wait until next week."
      ]
     },
     {
@@ -1904,7 +1904,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 300\"><defs><marker id=\"h1u15-l4-a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-rose\" x=\"20\" y=\"8\" width=\"300\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\">1 How soon?</text><text class=\"s\" x=\"170\" y=\"51\" text-anchor=\"middle\">Danger comes first. Many things can wait</text><rect class=\"d-gold\" x=\"20\" y=\"84\" width=\"300\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">2 Can it be smaller?</text><text class=\"s\" x=\"170\" y=\"127\" text-anchor=\"middle\">Repair, borrow, second-hand, guarantee</text><rect class=\"d-lup\" x=\"20\" y=\"160\" width=\"300\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"184\" text-anchor=\"middle\">3 What’s the full price?</text><text class=\"s\" x=\"170\" y=\"203\" text-anchor=\"middle\">With the trip, the parts and the fee</text><rect class=\"d-sage\" x=\"20\" y=\"236\" width=\"300\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"260\" text-anchor=\"middle\">4 Which money?</text><text class=\"s\" x=\"170\" y=\"279\" text-anchor=\"middle\">Jar, what’s left, small lines, then ask</text><path class=\"d-ink\" d=\"M170 64 V82\" stroke-width=\"2\" marker-end=\"url(#h1u15-l4-a)\"/><path class=\"d-ink\" d=\"M170 140 V158\" stroke-width=\"2\" marker-end=\"url(#h1u15-l4-a)\"/><path class=\"d-ink\" d=\"M170 216 V234\" stroke-width=\"2\" marker-end=\"url(#h1u15-l4-a)\"/></svg>",
        "alt": "Four questions in a column. 1, how soon? Danger comes first, and many things can wait. 2, can it be smaller? Repair, borrow, second-hand, guarantee. 3, what’s the full price? With the trip, the parts and the fee. 4, which money? The jar, what’s left, small lines, and then ask.",
-       "cap": "The money is the last question, not the first."
+       "cap": "The money is the last question."
       },
       {
        "list": [
@@ -2466,7 +2466,7 @@ ICA.addUnit({
    "goals": [
     "Choose a craft or mending project that fits the time you have",
     "Plan care for everyone in the home, with a backup",
-    "Finish the month page, and check it kindly",
+    "Finish the month page, and check it",
     "Look back: keep it, change it or let it go"
    ],
    "learn": [
@@ -2485,7 +2485,7 @@ ICA.addUnit({
      "body": [
       "Ask three questions. *Does somebody want it?* *Do we have the things?* *Does it fit the slots that we have?*",
       {
-       "ex": "**Project:** a patch behind the knee, with rows of running stitch, visible on purpose\n**Cloth:** the hole is 3 × 4 cm. The patch reaches 2 cm past it on every side, so it’s 7 × 8 cm when it’s finished\n**Cost:** thread 2, needles 3, cloth from the scrap bag: 5 units\n**When:** Tuesdays after supper. 1: look and cut. 2: pin, and sew around the edge. 3: the rows. 4: secure the hole, and check\n**Spare:** the 30th\n**Because:** the trousers are good for another year, and he wants to learn",
+       "ex": "**Project:** a patch behind the knee, with rows of running stitch, meant to be visible\n**Cloth:** the hole is 3 × 4 cm. The patch reaches 2 cm past it on every side, so it’s 7 × 8 cm when it’s finished\n**Cost:** thread 2, needles 3, cloth from the scrap bag: 5 units\n**When:** Tuesdays after supper. 1: look and cut. 2: pin, and sew around the edge. 3: the rows. 4: secure the hole, and check\n**Spare:** the 30th\n**Because:** the trousers are good for another year, and he wants to learn",
        "label": "Main model, room 5: the patch"
       },
       "The steps are in *Patching, darning and the joy of visible mending*, and {{life-hand-stitches}} has the stitches. If thin cloth around the hole looks weak too, make the patch bigger. If the patch cloth frays, cut 1 cm more on each side, and fold the edges under.",
@@ -2534,7 +2534,7 @@ ICA.addUnit({
         ],
         [
          "The granddaughter",
-         "Two quiet evenings before her exam",
+         "Two evenings to study before her exam",
          "The 24th and 25th. Grandmother takes Thursday’s supper back"
         ],
         [
@@ -2561,13 +2561,13 @@ ICA.addUnit({
       {
        "h": "Your turn"
       },
-      "Rain on the roof in New Zealand. The father has his children, 6 and 9, in weeks 1 and 3. Weeks 2 and 4 are very quiet. He’s learning to crochet, and he’d like to make a blanket of **40 granny squares** this month.",
+      "Rain on the roof in New Zealand. The father has his children, 6 and 9, in weeks 1 and 3. Weeks 2 and 4 are nearly empty. He’s learning to crochet, and he’d like to make a blanket of **40 granny squares** this month.",
       "He has two evenings a week, and he makes one square in an evening. Suppose that each square is 10 cm wide.",
       {
        "ol": [
         "How many squares can he make in four weeks?",
         "What could he make with that number? Write a smaller project.",
-        "Suggest one thing for care in a week with the children, and one in a quiet week."
+        "Suggest one thing for care in a week with the children, and one in a week without them."
        ]
       }
      ]
@@ -2580,7 +2580,7 @@ ICA.addUnit({
         "2 squares a week × 4 weeks = **8 squares**. The blanket would take 20 weeks, plus some evenings for joining the squares.",
         "**Smaller:** six squares, joined in a ring, make a warm collar about 60 cm around. The last two evenings are for joining them. Or he makes eight now, and calls them “the first corner of the blanket”. A blanket is allowed to arrive later, when winter comes.",
         "**With the children:** each of them chooses the colors of one square. The day they change homes can be hard, so supper on that day is easy and always the same.",
-        "**In a quiet week:** a fixed evening with a friend or a choir. The home is quieter then, and he needs company, too."
+        "**In a week without the children:** a fixed evening with a friend or a choir. The home is quieter then, and he needs company, too."
        ]
       },
       "Did you keep the blanket, and give it about five months? That’s a good plan as well. It has a real number in it."
@@ -2591,7 +2591,7 @@ ICA.addUnit({
      "body": [
       "Here’s the whole month, on one page. Each room has at least one *because*.",
       {
-       "ex": "**1 Who’s home.** A grandmother and two grandchildren, 14 and 8. What matters: supper together, school, sewing.\n\n**2 Space and rhythm.** The sewing table moves to the window, because daylight is free. Thursday supper belongs to the granddaughter, so that Thursday has some rest in it. Sundays are slow. Tiny evening: bread and eggs, bed.\n\n**3 Meals.** Market on Saturday, fish and leaves first. Sunday’s stew feeds Monday, and Wednesday’s lentils feed Thursday. Friday is open. One box of stew waits for a hard day. Food: 25 + 4 × 35 = 165.\n\n**4 Money.** In 480, out 460, left 20. On the 17th, the glasses: 90 units, from the jar 40, the jar’s 25, the 20 that were left, and 5 from fun. Then 520 in, 520 out. We protected food and school, because they’re on the card.\n\n**5 Making and care.** A patch on Tuesdays, finished on the 30th. Friday afternoons are Grandmother’s. The neighbor is the backup, because one person can’t be the whole plan.\n\n**Looking back.** Keep: Thursdays. Change: buy half a cabbage, not a whole one. Let go: ironing.",
+       "ex": "**1 Who’s home.** A grandmother and two grandchildren, 14 and 8. What matters: supper together, school, sewing.\n\n**2 Space and rhythm.** The sewing table moves to the window, because daylight is free. Thursday supper belongs to the granddaughter, so that Thursday has some rest in it. Sundays are slow. Tiny evening: bread and eggs, bed.\n\n**3 Meals.** Market on Saturday, fish and leaves first. Sunday’s stew feeds Monday, and Wednesday’s lentils feed Thursday. Friday is open. One box of stew waits for a hard day. Food: 25 + 4 × 35 = 165.\n\n**4 Money.** In 480, out 460, left 20. On the 17th, the glasses: 90 units, from the jar 40, the jar’s 25, the 20 that were left, and 5 from fun. Then 520 in, 520 out. We protected food and school, because they’re on the card.\n\n**5 Making and care.** A patch on Tuesdays, finished on the 30th. Friday afternoons are Grandmother’s. The neighbor is the backup, because one person can’t be the whole plan.\n\n**Looking back.** Keep: Thursdays. Change: buy half a cabbage. Let go: ironing.",
        "label": "Main model: a cozy month"
       }
      ]
@@ -2653,13 +2653,13 @@ ICA.addUnit({
         "Reasons: the look back names something to keep and something to change"
        ]
       },
-      "**A kind way to check:** read the ten lines slowly, and put a dot beside each one that you can find on your page. No dot? Add one sentence, or leave it for next month. If you can, trade pages with a friend, and begin with what you’d love to borrow."
+      "**One way to check:** read the ten lines slowly, and put a dot beside each one that you can find on your page. No dot? Add one sentence, or leave it for next month. If you can, trade pages with a friend, and begin with what you’d love to borrow."
      ]
     },
     {
      "h": "Before you close the door",
      "body": [
-      "Think back to the first unit. There was a map of a week, and one small change. Since then, you’ve learned to:",
+      "Think back to the first unit. There was a map of a week, and one change. Since then, you’ve learned to:",
       {
        "table": [
         [
@@ -2708,7 +2708,7 @@ ICA.addUnit({
          "Better"
         ],
         [
-         "Waiting for a calm month to begin",
+         "Waiting for a month without problems",
          "Begin in this one, with one room of the page"
         ],
         [
@@ -2863,7 +2863,7 @@ ICA.addUnit({
      "id": "h1u15-l5-x5",
      "after": 7,
      "type": "order",
-     "q": "A household talks about how its month went. Put these sentences in a kind and useful order.",
+     "q": "A household talks about how its month went. Put these sentences in a useful order.",
      "items": [
       {
        "t": "“The Sunday soups were the best part.”",
@@ -2942,7 +2942,7 @@ ICA.addUnit({
      {
       "t": "Finish the page",
       "how": [
-       "Write room 5: one small project with its days, and a care line for each person, with a backup.",
+       "Write room 5: one project with its days, and a care line for each person, with a backup.",
        "Put all five rooms together, on paper or in the Writing Lab.",
        "Read it once as a friend would. Is something missing? Add one sentence.",
        "Hang it up, or put it in your notebook."
@@ -3909,7 +3909,7 @@ ICA.addUnit({
   {
    "id": "life-breathing-room",
    "term": "Breathing room",
-   "def": "Something that you leave empty on purpose, such as an evening, a supper or a few units, so that a surprise has a place to go.",
+   "def": "Something that you choose to leave empty, such as an evening, a supper or a few units, so that a surprise has a place to go.",
    "codex": "life-cozy-month"
   },
   {

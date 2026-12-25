@@ -889,7 +889,7 @@ ICA.addUnit({
     {
      "h": "When somebody else writes the test",
      "body": [
-      "Many teachers can’t choose box 2. A national exam decides what counts, seventy pupils are waiting, and families need the certificate. That’s a real goal, and it deserves honest work.",
+      "Many teachers can’t choose box 2. A national exam decides what counts, seventy pupils are waiting, and families need the certificate. That’s a real goal, and it deserves good work.",
       "You can still plan backward, with two proofs side by side. The exam is one of them. The other is a small proof of your own, once a month perhaps, for the thing that the exam doesn’t ask. In a large class, it can be done in pairs, with three questions on the board, while you listen at two or three desks."
      ]
     },
@@ -1167,7 +1167,7 @@ ICA.addUnit({
      "id": "c1u2-l2-x7",
      "after": 6,
      "type": "explain",
-     "q": "A teacher has seventy pupils. The national exam tests reading and writing. The teacher also wants pupils to *speak* clearly. Suggest one small proof for speaking that could work in this class, and say how the teacher can see it.",
+     "q": "A teacher has seventy pupils. The national exam tests reading and writing. The teacher also wants pupils to *speak* clearly. Suggest one proof for speaking that could work in this class, and say how the teacher can see it.",
      "size": "3–4 sentences",
      "model": "Once a month, pupils work in pairs. Each one explains to the other how to get from school to the market, and the partner draws the way. The drawing shows whether the explanation was clear, so the teacher can collect ten drawings and look at them later. While pairs talk, the teacher listens at three desks, and chooses three others next time.",
      "points": [
@@ -1380,7 +1380,7 @@ ICA.addUnit({
       },
       "**Where you’ll see this:** in a museum that shows forty objects and keeps thousands in the store, in a good set of instructions, and in a welcome email that people really read.",
       {
-       "key": "Decide what your course leaves out, on purpose. Keep what the proof and people’s safety need, add one or two things that people will love, and give the rest a place to go."
+       "key": "Decide what your course leaves out. Keep what the proof and people’s safety need, add one or two things that people will love, and give the rest a place to go."
       },
       {
        "h": "Key terms"
@@ -2150,7 +2150,7 @@ ICA.addUnit({
     {
      "h": "If this, then that",
      "body": [
-      "You can’t foresee everything. But a few troubles come again and again, and you can decide about them on a calm afternoon. It’s the same tool that helps people to start a task ({{study-if-then-plan}}), used for a class.",
+      "You can’t foresee everything. But a few troubles come again and again, and you can decide about them in advance. It’s the same tool that helps people to start a task ({{study-if-then-plan}}), used for a class.",
       {
        "table": [
         [

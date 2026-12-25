@@ -8,7 +8,7 @@ ICA.addUnit({
   blurb:"How English verbs show time, and where they do not. You separate tense (a form of the verb) from time (the world), see why many grammars say English has only two tenses, and learn what aspect adds. Then you use the perfect, the progressive and the main ways of talking about the future, and you learn how to explain them to learners from other languages without mapping forms one to one.",
   goals:[
     "Separate tense (a verb form) from time (when something happens), and explain why many descriptive grammars say English has two tenses, present and past",
-    "Explain the teaching label “future tense” kindly, and name the forms English uses to talk about the future",
+    "Explain the teaching label “future tense” to a learner, and name the forms English uses to talk about the future",
     "Describe aspect, and use the simple and progressive forms, including stative verbs and their real exceptions",
     "Choose between the present perfect and the past simple, including the US and UK differences",
     "Explain why forms in other languages rarely map one to one onto English tense and aspect, and use timelines that help rather than mislead"
@@ -23,7 +23,7 @@ ICA.addUnit({
    goals:[
      "Say what tense is, and name the two tenses that English marks on the verb",
      "Show with examples that tense and time are different things",
-     "Explain, kindly, why many grammars say English has no future tense, and what the teaching label means",
+     "Explain why many grammars say English has no future tense, and what the teaching label means",
      "Name the forms that English uses instead, and say how 2 tenses, the perfect and the progressive make 8 verb forms"
    ],
    learn:[
@@ -64,13 +64,13 @@ ICA.addUnit({
     {h:"The label “future tense”", body:[
       "You will see “future tense” or “future simple” in many textbooks, exams and apps, for *will + verb*. A teacher of English will meet both ways of speaking. It helps to understand why.",
       {table:[["","Descriptive grammar","Teaching label"],["Idea","Tense is a verb form. English has present and past.","Tense is a way to show time. English has past, present and future."],["*will go*","Present tense of *will*, plus a base form","The future tense (“future simple”)"],["Strength","Matches how the verbs really work","Easy to teach, and matches what learners expect from their own language"],["Risk","Can sound like it denies that English talks about the future","Hides that *will* is not the only way, and not always future"]]},
-      "Neither side is foolish. The teaching label is a useful shortcut, and the descriptive view is more exact. A kind way to put it: “English talks about the future in several ways. Many books call *will + verb* the future tense. In descriptive grammar it is a present-tense auxiliary, and *future* names the time, not the tense.”",
+      "Neither side is foolish. The teaching label is a useful shortcut, and the descriptive view is more exact. A clear way to put it: “English talks about the future in several ways. Many books call *will + verb* the future tense. In descriptive grammar it is a present-tense auxiliary, and *future* names the time, not the tense.”",
       {tip:"With learners, use **future time** or **ways to talk about the future** when you can. If a student says “future tense,” there is no need to correct them. Say: “Yes, many books call it that.” Then show the forms."}
     ]},
     {h:"2 tenses, 2 aspects, 8 forms", body:[
       "After tense comes **aspect**. Lesson 2 explains it fully. For now, English has two aspects that you can add to any tense: the **perfect** (*have* + past participle) and the **progressive** (*be* + *-ing*). Each one is optional. That gives 2 × 2 × 2 = 8 combinations, shown here with *walk*.",
       {table:[["","Present tense","Past tense"],["Simple","she walks","she walked"],["Progressive","she is walking","she was walking"],["Perfect","she has walked","she had walked"],["Perfect + progressive","she has been walking","she had been walking"]]},
-      "Many textbooks list 12 “tenses”: three times (past, present, future) with four kinds each. In the descriptive count, these are not 12 tenses. They are 8 forms of the verb (present or past, each simple, progressive, perfect or perfect progressive), plus 4 forms with *will* (*will walk, will be walking, will have walked, will have been walking*). The textbook list and the descriptive list describe the same sentences with different names.",
+      "Many textbooks list 12 “tenses”: three times (past, present, future) with four kinds each. In the descriptive count, these are 8 forms of the verb (present or past, each simple, progressive, perfect or perfect progressive), plus 4 forms with *will* (*will walk, will be walking, will have walked, will have been walking*). The textbook list and the descriptive list describe the same sentences with different names.",
       {h:"Common misconceptions"},
       {list:[
         "**“The present tense means now.”** It often does not: *Water boils at 212 °F (100 °C). The train leaves tomorrow.*",
@@ -195,7 +195,7 @@ ICA.addUnit({
       "Some verb senses describe **states**: they are not things that happen in steps. Others describe **events or activities**. The first kind is called [[hew-stative-verb|stative]]. The second is [[hew-dynamic-verb|dynamic]]. A stative sense does not normally take the progressive.",
       {table:[["Group","Stative examples","Natural"],["Knowing and believing","know, believe, understand, doubt, remember","*I know the answer.*"],["Feeling and wanting","like, love, hate, want, need, prefer","*She needs a break.*"],["Having and being","own, belong, contain, cost, be, have (possess)","*The box contains six cups.*"],["Seeming","seem, appear, resemble","*It seems easy.*"]]},
       "Learners from many languages say *I’m knowing*, *I’m having a car* or *She’s owning a store*. These are not standard English. The simple present is the right form for a state: *I know, I have, she owns*.",
-      "There is no short rule that sorts every verb. The question is about the **sense** in the sentence, not the word. Two checks help: Does the sense describe something that goes on in steps, or something that just is? And can you stop it and start it again? You can stop eating lunch. You cannot stop knowing your name for a minute.",
+      "There is no short rule that sorts every verb. Look at the **sense** that the verb has in the sentence. Two checks help: Does the sense describe something that goes on in steps, or something that just is? And can you stop it and start it again? You can stop eating lunch. You cannot stop knowing your name for a minute.",
       {key:"Stative or dynamic is a property of a verb’s sense in a sentence, not of the word itself. Many common verbs have both kinds of sense."}
     ]},
     {h:"The exceptions are the interesting part", body:[
@@ -248,12 +248,12 @@ ICA.addUnit({
       {t:"If you chose the simple form for a state, check whether a special effect (change over time, strong feeling, or politeness) makes the progressive natural after all.", why:"This check comes last because it can only change a choice that you’ve already made. The special effects explain exceptions such as *I’m loving it* and *I was wondering*."}
     ]},
     M("e5u7-l2-x7","Why is *I’m loving it* acceptable in informal English when *love* is normally stative?",3,[
-      ["Because it is a mistake that has become common in English advertising.","*I’m loving it* isn’t a mistake. Speakers use this pattern on purpose."],
+      ["Because it is a mistake that has become common in English advertising.","*I’m loving it* isn’t a mistake. Speakers choose this pattern for a reason."],
       ["Because *love* is not a real verb in this phrase.","*Love* is a real verb in this phrase. In most uses it’s a state verb."],
       ["Because the progressive always means “very much.”","The progressive doesn’t always mean “very much.” Most of its uses have nothing to do with strength."],
       ["Because it shows a fresh, in-the-moment feeling in informal speech.","A fresh feeling is one reason to use the progressive with a state verb. Two other reasons are a changed sense and politeness."]
     ]),
-    {id:"e5u7-l2-x8", type:"explain", q:"Sione, a learner, asks: “Why can I say *I’m having lunch* but not *I’m having a car*? It is the same verb.” Explain what you would tell him.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say that the sense is different, and give a short test.", model:"It is the same word but two different senses. In *I’m having lunch*, *have* means *eat*, which is an activity that goes on for some time. It can be in progress, so the progressive is natural. In *I have a car*, *have* means *own*, which is a state. A state is not an activity in progress, so we use the simple form: *I have a car*. A quick test is to replace *have* with a clearer verb. *I’m eating lunch* works, but *I’m owning a car* does not. English has many verbs like this: *think, see* and *taste* also have a state sense and an activity sense.", points:["Says that the two uses of *have* have different senses", "Explains that the first is an activity and the second is a state", "Gives a test, such as replacing *have* with *eat* or *own*", "Mentions that other verbs behave in the same way, or that the rule is about sense, not the word"]}
+    {id:"e5u7-l2-x8", type:"explain", q:"Sione, a learner, asks: “Why can I say *I’m having lunch* but not *I’m having a car*? It is the same verb.” Explain what you would tell him.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say that the sense is different, and give a short test.", model:"It is the same word but two different senses. In *I’m having lunch*, *have* means *eat*, which is an activity that goes on for some time. It can be in progress, so the progressive is natural. In *I have a car*, *have* means *own*, which is a state. A state is not an activity in progress, so we use the simple form: *I have a car*. A quick test is to replace *have* with a clearer verb. *I’m eating lunch* works, but *I’m owning a car* does not. English has many verbs like this: *think, see* and *taste* also have a state sense and an activity sense.", points:["Says that the two uses of *have* have different senses", "Explains that the first is an activity and the second is a state", "Gives a test, such as replacing *have* with *eat* or *own*", "Mentions that other verbs behave in the same way, or that the rule is about sense"]}
    ],
    apply:{
     intro:"These tasks use a free dictionary and a short text or video with spoken English. Nothing needs an account.",
@@ -334,7 +334,7 @@ ICA.addUnit({
         "**“The present perfect is a past tense.”** The form is present (*has*), and the meaning links with now.",
         "**“The perfect means finished.”** *I’ve lived here for ten years* is not finished.",
         "**“American English has no present perfect.”** It has the same forms. It uses the simple past a little more with *already, yet* and *just*.",
-        "**“If you use the perfect with *yesterday*, people will not understand.”** They will understand. But it is non-standard, and teachers should correct it kindly."
+        "**“If you use the perfect with *yesterday*, people will not understand.”** They will understand. But it is non-standard, and teachers should correct it politely."
       ]}
     ]}
    ],
@@ -378,7 +378,7 @@ ICA.addUnit({
       ["It is natural, everyday American English.","Mei’s friend could also say *Have you eaten yet?* Both are standard in the US, and the simple past with *yet* is common in speech."],
       ["It asks about the distant past.","The friend is asking about a recent event, as in *Have you eaten yet?*"]
     ]),
-    {id:"e5u7-l3-x8", type:"explain", q:"Aoi says: “In Japanese I can say *kyonen Nara ni itta* (去年奈良に行った, “I went to Nara last year”), so why is *I have visited Nara last year* wrong in English?” (In Japanese, the *-ta* form covers both a finished past event and a result that matters now.) Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what English forces the speaker to choose, and give a rule of thumb with an example.", model:"Japanese *-ta* covers both a finished past event and a result that matters now, so one form is enough. English splits them. The present perfect connects a situation with now, and it cannot be used with a finished time such as *last year*. A simple rule: if you say *when*, use the simple past (*I visited Nara last year*). If you do not name a time, but the experience matters now, use the perfect (*I’ve visited Nara twice*). The English rule is a choice that Japanese does not ask you to make, so the mistake is a normal transfer from her first language.", points:["Says that Japanese *-ta* covers both meanings and English separates them", "Says that the present perfect links with now and does not go with a finished time", "Gives a simple rule and an example for each form", "Is kind, and says the error is a normal result of her first language"]}
+    {id:"e5u7-l3-x8", type:"explain", q:"Aoi says: “In Japanese I can say *kyonen Nara ni itta* (去年奈良に行った, “I went to Nara last year”), so why is *I have visited Nara last year* wrong in English?” (In Japanese, the *-ta* form covers both a finished past event and a result that matters now.) Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what English forces the speaker to choose, and give a rule of thumb with an example.", model:"Japanese *-ta* covers both a finished past event and a result that matters now, so one form is enough. English splits them. The present perfect connects a situation with now, and it cannot be used with a finished time such as *last year*. A simple rule: if you say *when*, use the simple past (*I visited Nara last year*). If you do not name a time, but the experience matters now, use the perfect (*I’ve visited Nara twice*). The English rule is a choice that Japanese does not ask you to make, so the mistake is a normal transfer from her first language.", points:["Says that Japanese *-ta* covers both meanings and English separates them", "Says that the present perfect links with now and does not go with a finished time", "Gives a simple rule and an example for each form", "Is polite, and says the error is a normal result of her first language"]}
    ],
    apply:{
     intro:"These tasks use free collections of real English and a free dictionary. The Corpus of Contemporary American English (COCA) and GloWbE, which has web English from many countries, are at english-corpora.org, and are free after you register.",
@@ -437,7 +437,7 @@ ICA.addUnit({
     ]},
     {h:"The present progressive and the present simple", body:[
       "The **present progressive** is used for **arrangements**: things that are fixed by someone, with the time known. *I’m flying to Osaka on Friday. She’s meeting her tutor at four. We’re having dinner with Sione tonight.* It usually needs a time word or a clear context, so the learner can tell that the sentence is about the future. It usually does not suit predictions: many speakers find *It’s raining tomorrow* odd.",
-      "The **present simple** is used for **schedules and timetables** (Americans usually say *schedule*; British speakers often say *timetable*). It is used when the events are fixed by a calendar or an institution, not by a person’s decision: *The film starts at nine. The train leaves at 6:40. Tomorrow is Friday.*",
+      "The **present simple** is used for **schedules and timetables** (Americans usually say *schedule*; British speakers often say *timetable*). It is used when the events are fixed by a calendar or an institution: *The film starts at nine. The train leaves at 6:40. Tomorrow is Friday.*",
       {warn:"The present simple is also the normal form for future time in clauses of time and condition. Say *When she arrives, call me* and *If it rains, we’ll stay home*. Do not say *When she will arrive* or *If it will rain*. The main clause can have *will*, but the clause with *when, if, as soon as, before, after* or *until* uses the present."},
       "There are a few exceptions. The most common is a polite use of *will* in an *if* clause: *If you’ll wait here, the doctor will see you now.* Here *will* means *are willing to*. Unit 8 returns to this."
     ]},
@@ -499,7 +499,7 @@ ICA.addUnit({
       ["*Should I open the window?*","For this offer, Americans tend to use *should*, or a phrase such as *Do you want me to open the window?* You can hear *shall* in the US, but it’s less common in speech."],
       ["*Did I open the window?*","*Did I open the window?* asks about the past, so it isn’t an offer."]
     ]),
-    {id:"e5u7-l4-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, says: “I told my friend *I will go to the festival*, and she asked *Is that a promise?* I only wanted to say that I plan to go. What should I say?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what *will* often sounds like, and give her two other ways to say it.", model:"Your sentence is correct. But *will* often sounds like a decision or a promise, especially when you say it with feeling, so your friend heard a promise. To say it more lightly, you can say *I’m going to the festival* or *I’m planning to go*. These suggest a plan. In speech, *I’ll be there* sounds friendly and light, and a natural voice makes a big difference. This is a tendency and not a rule, so there is no need to worry about it.", points:["Says that her sentence is correct and kindly reassures her", "Says that *will* can sound like a promise or a firm decision", "Gives at least two other forms for a plan, such as *be going to* or the present progressive", "Says that this is a tendency, not a strict rule"]}
+    {id:"e5u7-l4-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, says: “I told my friend *I will go to the festival*, and she asked *Is that a promise?* I only wanted to say that I plan to go. What should I say?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what *will* often sounds like, and give her two other ways to say it.", model:"Your sentence is correct. But *will* often sounds like a decision or a promise, especially when you say it with feeling, so your friend heard a promise. To say it more lightly, you can say *I’m going to the festival* or *I’m planning to go*. These suggest a plan. In speech, *I’ll be there* sounds friendly and light, and a natural voice makes a big difference. This is a tendency and not a rule, so there is no need to worry about it.", points:["Says that her sentence is correct and reassures her", "Says that *will* can sound like a promise or a firm decision", "Gives at least two other forms for a plan, such as *be going to* or the present progressive", "Says that this is only a tendency"]}
    ],
    apply:{
     intro:"These tasks use real examples from the Corpus of Contemporary American English (COCA), a free online collection of real American English. It is at english-corpora.org and is free after you register.",
@@ -530,7 +530,7 @@ ICA.addUnit({
    goals:[
      "Explain why forms in another language rarely map one to one onto English tenses and aspects (with Japanese *-ta* and *-te iru* as an optional example)",
      "Choose timelines that help learners, and spot timelines and rules that mislead",
-     "Diagnose common tense and aspect errors, and explain each one kindly in a few plain sentences",
+     "Diagnose common tense and aspect errors, and explain each one in a few plain sentences",
      "Give a short, clear explanation of a tense or aspect point to a learner"
    ],
    learn:[
@@ -546,7 +546,7 @@ ICA.addUnit({
     {h:"What goes wrong for learners", body:[
       "When a form in a learner’s first language covers several English forms, the errors are predictable. They are not careless. Most of them follow a pattern from the first language. The notes in parentheses show the Japanese form, for readers who know Japanese. One error, *If it will rain*, is about where English marks the future.",
       {table:[["Error","What is behind it","Natural English"],["*I am knowing him.*","*Know* is treated as an activity, but in English it is a state (Japanese *shitte iru* looks like a progressive)","*I know him.*"],["*My sister is marrying.*","A state after a change is read as an action in progress (Japanese *kekkon shite iru*)","*My sister is married.*"],["*I have seen him yesterday.*","The first language does not separate a finished time from a link to now (Japanese *-ta* covers both)","*I saw him yesterday.*"],["*I live here since 2020.*","A present form with *since* seems right (Japanese *2020-nen kara sunde iru*, 2020年から住んでいる, uses a non-past form)","*I’ve lived here since 2020.*"],["*If it will rain, we stay home.*","The learner marks the future in the *if* clause, and leaves it out in the main clause","*If it rains, we’ll stay home.*"],["*She is married since 2019.*","A present form with a starting point (Japanese *2019-nen kara kekkon shite iru*, 2019年から結婚している)","*She’s been married since 2019.*"]]},
-      "Use these patterns to **explain**, not to scold. A good explanation names the English rule in plain words and, when it helps, says what the learner’s first language does. A learner who sees why the mistake was reasonable will remember the rule better than one who is only corrected."
+      "Use these patterns to **explain** the error. A good explanation names the English rule in plain words and, when it helps, says what the learner’s first language does. A learner who sees why the mistake was reasonable will remember the rule better than one who is only corrected."
     ]},
     {h:"Timelines that help, and timelines that mislead", body:[
       "Teachers draw timelines on boards and in slides. A good timeline shows the form and the meaning. A poor one teaches a rule that is false. Here is how to tell them apart.",
@@ -562,7 +562,7 @@ ICA.addUnit({
         "Ask: **what time frame?** Is it finished, or does it include now?",
         "Ask: **what view?** Is the situation seen as a whole, or in progress?",
         "Say it in one or two sentences, with one example from the learner’s own sentence.",
-        "If you know the learner’s first language, check whether a form there explains the error (for Japanese, *-ta* or *-te iru*). If it does, say so kindly.",
+        "If you know the learner’s first language, check whether a form there explains the error (for Japanese, *-ta* or *-te iru*). If it does, say so.",
         "End with a corrected version, and ask the learner to say one new sentence."
       ]},
       {h:"Common misconceptions"},

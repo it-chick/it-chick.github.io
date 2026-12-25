@@ -40,7 +40,7 @@ ICA.addUnit({
     {
      "h": "A garlic stew and a new law",
      "body": [
-      "In April 2015 a small change took effect in Japan’s laws. The country on the Black Sea that had been *Gurujia* became *Jōjia*. The old name came through Russian, where the country is *Gruziya*. Georgia’s government had asked Japan several times to stop using it. The change came with an amendment to the law on Japan’s embassies, which fixes the names of the countries they are in.",
+      "In April 2015 a change took effect in Japan’s laws. The country on the Black Sea that had been *Gurujia* became *Jōjia*. The old name came through Russian, where the country is *Gruziya*. Georgia’s government had asked Japan several times to stop using it. The change came with an amendment to the law on Japan’s embassies, which fixes the names of the countries they are in.",
       "A few years later, in January 2020, a Japanese chain best known for beef bowls put *shkmeruli* on its menus. This is a Georgian dish of chicken in garlic and milk. By then its customers were reading about *Jōjia*.",
       "But neither name is what Georgians say. At home, their country is **Sakartvelo**, “the place of the Kartvelians”. The English word probably goes back to Persian, as the Russian one does. Lithuania went further than Japan: its officials now write *Sakartvelas*."
      ]
@@ -948,7 +948,7 @@ ICA.addUnit({
       "Kerkenj is a village in the hills of Azerbaijan. In the 1980s most people there were Armenian. Kyzyl-Shafag, in northern Armenia, was an Azerbaijani village. In 1988, as the conflict over Karabakh grew, people in both places began to feel unsafe.",
       "In 1989, their representatives visited each other and made an unusual agreement. The two villages would change places, house for house. They discussed which family would take which home. They also agreed that each side would care for the graves the other left behind.",
       "The sociologists and anthropologists Sevil Huseynova, Arsen Hakobyan and Sergey Rumyantsev studied this exchange together. Their book is called *Beyond the Karabakh Conflict*. Years after the move, people were glad of the safety. They also still spoke with pain about the homes and the village they had left.",
-      "Most people had no such chance to plan. This is a quiet lesson. Read it at your own speed, and leave out any part that is too close to home."
+      "Most people had no such chance to plan. Read this lesson at your own speed, and leave out any part that is too close to home."
      ]
     },
     {
@@ -1238,7 +1238,7 @@ ICA.addUnit({
      "id": "e4u30-l3-x6",
      "after": 8,
      "type": "explain",
-     "q": "A friend says, “Only one side suffered in the Karabakh conflict.” Reply calmly, with facts about more than one group.",
+     "q": "A friend says, “Only one side suffered in the Karabakh conflict.” Reply politely, with facts about more than one group.",
      "size": "4–6 sentences",
      "model": "I understand why it can look like that, because each side mostly tells its own story. In the early 1990s, hundreds of thousands of Azerbaijanis had to leave Karabakh and the districts around it when Armenian forces took the land. In the same years, Armenians had to leave Baku and other towns in Azerbaijan. In September 2023, almost all of Karabakh’s Armenians fled to Armenia. In 2015, a European court found that both states had violated the rights of people who had lost their homes. Saying this doesn’t make every event the same. It only means that nobody’s family is left out.",
      "points": [
@@ -2644,7 +2644,7 @@ ICA.addUnit({
      "Türkiye"
     ],
     "answer": 2,
-    "reveal": "**Kyrgyzstan.** It held the first three Games, in 2014, 2016 and 2018. Türkiye and Kazakhstan came next, and in September 2026 the Games returned to Kyrgyzstan. Suppose a friend sees a video of them and asks you, “So what is that country like?” In this lesson you learn to answer in one honest page."
+    "reveal": "**Kyrgyzstan.** It held the first three Games, in 2014, 2016 and 2018. Türkiye and Kazakhstan came next, and in September 2026 the Games returned to Kyrgyzstan. Suppose a friend sees a video of them and asks you, “So what is that country like?” In this lesson you learn to answer in one page."
    },
    "goals": [
     "Ask what a reader needs before you collect facts",

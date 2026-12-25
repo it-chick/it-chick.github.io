@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 3,
  "title": "Reading, Listening and Notes",
  "icon": "📝",
- "blurb": "How to get more out of a page, a video or a talk: ask first, pause on purpose, choose notes that fit, and turn them into questions that you’ll use again.",
+ "blurb": "How to get more out of a page, a video or a talk: ask first, pause often, choose notes that fit, and turn them into questions that you’ll use again.",
  "goals": [
   "Ask and guess before you read, and say the main point after",
   "Name exactly what’s stopping you in a hard text",
@@ -49,7 +49,7 @@ ICA.addUnit({
       },
       "The title did that work. It told you what the text was about, so each sentence had a place to go. Without it, you had to hold every line in your head and hope that it would make sense later.",
       "A lot of reading begins like the first try. We open a leaflet, a chapter or a long email, start at the first word, and push on. Halfway down, we notice that our eyes are moving and nothing is staying.",
-      "This lesson adds one small step before the first word, and one after the last. Before, you ask the page something. After, you close it and say what you found."
+      "This lesson adds one step before the first word, and one after the last. Before, you ask the page something. After, you close it and say what you found."
      ]
     },
     {
@@ -515,7 +515,7 @@ ICA.addUnit({
     "Move from watching a skill to trying it"
    ],
    "hook": {
-    "q": "In 2013, researchers published a study about online lectures. One small change made students’ minds wander less and helped them learn more. What was it?",
+    "q": "In 2013, researchers published a study about online lectures. One change made students’ minds wander less and helped them learn more. What was it?",
     "options": [
      "A livelier speaker, with more jokes",
      "Short tests between the parts",
@@ -1330,7 +1330,7 @@ ICA.addUnit({
      "after": 6,
      "type": "explain",
      "q": "Turn this into notes of about ten words, and name the form that you used: “The clinic is open on weekdays from eight to four. On Saturdays it closes at noon. It’s closed on Sundays.”",
-     "size": "One small set of notes",
+     "size": "One set of notes",
      "model": "A small table. Mon–Fri: 8–4. Sat: until noon. Sun: closed. I left out the full sentences, because the days and hours are what I’ll look for.",
      "points": [
       "Keeps the weekday hours, the Saturday change and the Sunday closing",
@@ -1362,7 +1362,7 @@ ICA.addUnit({
       "write": "First form… Second form… I’d use… because…"
      }
     ],
-    "proof": "One small page of notes with a date, a topic and a form that you chose for a reason."
+    "proof": "One page of notes with a date, a topic and a form that you chose for a reason."
    },
    "read": [
     {
@@ -1523,7 +1523,7 @@ ICA.addUnit({
        ]
       },
       "Why another day? You’ve met that idea in *Spread it out*, also in Unit 2. For remembering later, a few short visits with days between them usually beat one long evening.",
-      "And be kind to the ✗. It isn’t a grade. It tells you where your next few minutes will do the most good.",
+      "The ✗ tells you where your next few minutes will do the most good.",
       {
        "key": "Write the question once. Answer it many times, with the notes covered."
       }

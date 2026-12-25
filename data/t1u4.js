@@ -38,7 +38,7 @@ ICA.addUnit({
         ["WAN","A network over long distances","Your ISP’s national network"],
         ["Internet","All these networks joined together","The whole system"]
       ]},
-      {key:"The internet isn’t one thing in one place. It is a huge number of separately owned networks that agree to carry each other’s data."}
+      {key:"The internet is a huge number of separately owned networks that agree to carry each other’s data."}
     ]},
     {h:"The internet and the web are different things", body:[
       "People often use “the internet” and “the web” as if they meant the same. They don’t. The internet is the **delivery system**: the cables, radio links, machines and rules that move data. Examples are the undersea cables between continents, the cell towers that link phones to a mobile network, and **routers**, the machines that pass data from one network to the next. Lesson 2 shows them all. The World Wide Web is one **service** that uses it: the pages you open in a [[web-browser|web browser]] such as Chrome or Safari. Lesson 7 looks at the web in detail.",
@@ -101,7 +101,7 @@ ICA.addUnit({
         ["You notice a lost envelope and complain","Software notices by itself. For a file or a web page, a missing packet is sent again automatically. A protocol called **TCP** does this job: it numbers the data, checks what arrived and asks again for gaps."],
         ["Every envelope matters","In live video calls, a late packet is useless, so the app often skips it. That causes the short glitch or frozen picture you sometimes see."]
       ]},
-      "Why split data at all? Small packets let many people share the same cables fairly. Your call’s packets go between someone else’s download packets, instead of waiting for the whole download to finish. And when something goes wrong, only one small piece needs to be sent again, not the whole file.",
+      "Why split data at all? Small packets let many people share the same cables fairly. Your call’s packets go between someone else’s download packets, instead of waiting for the whole download to finish. And when something goes wrong, only one small piece needs to be sent again.",
       {h:"Your turn 3"},
       "Priya uploads a **45 MB** video. Each packet carries **1,500 bytes**. On her busy network, about **1 packet in every 1,000** is lost and must be sent again. Use two `print( )` lines in the Python Lab:",
       {ol:[
@@ -111,7 +111,7 @@ ICA.addUnit({
       "Write both results down. The answers are on the next card."
     ]},
     {h:"Common misconceptions", body:[
-      {ex:"print(45000000 / 1500)\nprint(30000 / 1000)\nOutput:\n30000.0\n30.0\nSo 30,000 packets, and about 30 of them are sent again. Only 30 small pieces are repeated, not the whole 45 MB.", label:"Check your answer: Your turn 3", mono:true},
+      {ex:"print(45000000 / 1500)\nprint(30000 / 1000)\nOutput:\n30000.0\n30.0\nSo 30,000 packets, and about 30 of them are sent again. The rest of the 45 MB is not repeated.", label:"Check your answer: Your turn 3", mono:true},
       "You can also put both lines in the editor at once. Python runs them from top to bottom and prints two results.",
       {list:[
         "**“The web and the internet are the same.”** The web is one service on the internet. Email, calls and apps are others.",
@@ -193,7 +193,7 @@ ICA.addUnit({
       {ex:"Tracing route to example.org [192.0.2.10]\nover a maximum of 30 hops:\n\n  1     2 ms     1 ms     2 ms  192.168.1.1\n  2    11 ms    10 ms    12 ms  203.0.113.1\n  3    13 ms    12 ms    14 ms  203.0.113.45\n  4     *        *        *     Request timed out.\n  5    15 ms    14 ms    15 ms  198.51.100.9\n  6    88 ms    87 ms    89 ms  198.51.100.77\n  7    90 ms    89 ms    91 ms  192.0.2.10\n\nTrace complete.", label:"A sample trace on Windows", mono:true},
       {list:[
         "Line 1 is almost always your home router. It answers in 1 or 2 ms because it is in the same room.",
-        "A line of `*` means that router chose not to answer. That is normal. The packets still passed through it.",
+        "A line of `*` means that router chose not to answer. That happens often. The packets still passed through it.",
         "The last line is the server itself."
       ]},
       {h:"Your turn 1"},
@@ -249,7 +249,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u4-l1-x8", after:0, type:"explain", q:"Explain to a friend how a photo she sends gets across the internet. Use the words “packet” and “router”.", hint:"Think of the book split into numbered envelopes, then add the routers.", model:"The photo isn’t sent as one piece. It is split into many small packets. Each has a header, like the writing on an envelope, with the sender’s and receiver’s IP addresses and a number saying where that piece fits. Each packet also has a payload: the piece of the photo itself. Routers pass each packet along. A router reads the destination address and sends the packet one step closer, without knowing the whole route. Packets may take different routes and arrive out of order. So the receiver puts them back together by number, and any missing ones are sent again.", points:["Says the photo is split into many small packets", "Says each packet carries addresses and a number in its header", "Says routers pass packets on step by step toward the destination", "Says the packets are put back in order at the other end (missing ones sent again)"]},
+    {id:"t1u4-l1-x8", after:0, type:"explain", q:"Explain to a friend how a photo she sends gets across the internet. Use the words “packet” and “router”.", hint:"Think of the book split into numbered envelopes, then add the routers.", model:"The photo is split into many small packets. Each has a header, like the writing on an envelope, with the sender’s and receiver’s IP addresses and a number saying where that piece fits. Each packet also has a payload: the piece of the photo itself. Routers pass each packet along. A router reads the destination address and sends the packet one step closer, without knowing the whole route. Packets may take different routes and arrive out of order. So the receiver puts them back together by number, and any missing ones are sent again.", points:["Says the photo is split into many small packets", "Says each packet carries addresses and a number in its header", "Says routers pass packets on step by step toward the destination", "Says the packets are put back in order at the other end (missing ones sent again)"]},
     {id:"t1u4-l6-x1", after:3, type:"spot", q:"Here is another trace, to a server in a city nearby. Tap the hop where the delay grows the most.", ask:"is where the delay grows the most", mono:true, parts:[
       "1  ", {t:"1 ms  192.168.0.1", flag:false, why:"Hop 1 is the home router. A delay of 1 ms is normal for a device in the same room."},
       "\n2  ", {t:"9 ms  203.0.113.1", flag:false, why:"The delay goes up by 8 ms here, from 1 to 9 ms, on the line from the home to the ISP. That’s a clear step up, but a bigger one comes later."},
@@ -332,7 +332,7 @@ ICA.addUnit({
     {h:"Public and private addresses", body:[
       "Your home probably has many devices but only one internet connection. How do they all get addresses? There are two kinds.",
       {list:[
-        "A [[private-ip-address|private IP address]] works only **inside** a local network. Three IPv4 ranges are kept for this by an internet standard: `10.0.0.0` to `10.255.255.255`, `172.16.0.0` to `172.31.255.255`, and `192.168.0.0` to `192.168.255.255`. Millions of homes use the same private addresses. That is fine, because they never appear on the internet itself.",
+        "A [[private-ip-address|private IP address]] works only **inside** a local network. Three IPv4 ranges are kept for this by an internet standard: `10.0.0.0` to `10.255.255.255`, `172.16.0.0` to `172.31.255.255`, and `192.168.0.0` to `192.168.255.255`. Millions of homes use the same private addresses. This causes no problem, because they never appear on the internet itself.",
         "A [[public-ip-address|public IP address]] is unique on the whole internet. Your ISP gives your router one. It is the address websites see when you visit them."
       ]},
       "Your [[router]] stands between the two. It hands out private addresses to the devices in your home automatically. When your laptop sends a packet out, the router swaps the private sender address for its own public one. It notes which device the packet came from, and swaps the address back when the reply arrives. This is called **network address translation (NAT)**. It works like an office switchboard: callers outside know only the main number, and the receptionist puts them through to the right desk.",
@@ -354,7 +354,7 @@ ICA.addUnit({
         "Turn Wi-Fi off, so the phone uses mobile data. Search again and write down the new address. Then turn Wi-Fi back on."
       ]},
       "**What you should see:** the public address on Wi-Fi is different from your private one. On mobile data, it changes again, because a different provider now carries your traffic.",
-      {tip:"You may see a long address with colons, such as `2001:db8:4f2a::17`. That is your **IPv6** address. With IPv6, each device usually gets its own public address, so there is no shared address to compare. Look for a line marked **IPv4** to see the address your home shares. If the site shows only IPv6, that is fine too."},
+      {tip:"You may see a long address with colons, such as `2001:db8:4f2a::17`. That is your **IPv6** address. With IPv6, each device usually gets its own public address, so there is no shared address to compare. Look for a line marked **IPv4** to see the address your home shares. If the site shows only IPv6, use that."},
       "People are often surprised that their IP address isn’t fixed. Several normal things change it:",
       {table:[
         ["What happened","Which address changes"],
@@ -371,7 +371,7 @@ ICA.addUnit({
         "**“My IP address shows my exact home.”** It usually shows your ISP and a rough area. Your ISP can link it to you, though.",
         "**“I have one IP address.”** You usually have at least two: a private one inside your network and the router’s public one. Often IPv6 addresses too.",
         "**“IPv6 is a separate internet.”** It is a newer way of writing addresses, used on the same internet, alongside IPv4.",
-        "**“Someone with the same private address as me copied it.”** Private addresses are reused in millions of homes on purpose."
+        "**“Someone with the same private address as me copied it.”** Private addresses are meant to be reused, and millions of homes have the same ones."
       ]},
       {key:"Inside your home: private addresses. To the rest of the internet: your router’s public address. Both are normal, and both can change."}
     ]}
@@ -419,7 +419,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · DNS and domain names (new id l7) ===================== */
   {id:"t1u4-l7", title:"DNS: turning names into addresses", minutes:70,
-   hook:{q:"You type `example.org` into your browser. Before it can ask for the page, what does your device need?", options:["Nothing: the name is the address","The site’s IP address, which it gets by asking DNS","Your password for the website","A copy of the page saved yesterday"], answer:1, reveal:"**The site’s IP address.** Packets travel by number, not by name. So before anything else, your device asks the Domain Name System (DNS) to turn the name into an address. This lesson shows how that works, what you see when it fails, and how to read a domain name from right to left."},
+   hook:{q:"You type `example.org` into your browser. Before it can ask for the page, what does your device need?", options:["Nothing: the name is the address","The site’s IP address, which it gets by asking DNS","Your password for the website","A copy of the page saved yesterday"], answer:1, reveal:"**The site’s IP address.** Packets travel by number. So before anything else, your device asks the Domain Name System (DNS) to turn the name into an address. This lesson shows how that works, what you see when it fails, and how to read a domain name from right to left."},
    goals:[
      "Explain DNS simply, then accurately: resolvers, the chain of servers and caching",
      "Recognize a DNS error, and tell when “the internet is down” is really DNS",
@@ -437,7 +437,7 @@ ICA.addUnit({
       "Most lookups are instant because of **caching**: keeping recent answers for a while. Your browser, your device and the resolver all keep answers for a time that the domain’s owner sets, often from a few minutes to a day.",
       {key:"DNS turns names into IP addresses. A resolver does the work, asks a chain of servers, and keeps (caches) the answers for a while."}
     ]},
-    {h:"See DNS fail, on purpose", body:[
+    {h:"Make DNS fail, and see what happens", body:[
       "Almost everything you do online starts with a DNS lookup. So what happens when a lookup fails? You can see it safely. The ending `.invalid` is kept by internet standards so that it never exists. Any name ending in `.invalid` always fails.",
       {h:"Your turn 1"},
       {ol:[
@@ -486,7 +486,7 @@ ICA.addUnit({
       ]},
       "Some countries add a second level, as in `.co.uk` or `.co.jp`. The TLD is still only the last part (`.uk`, `.jp`), but `.co.uk` counts as one ending. So the registered domain of `www.bbc.co.uk` is `bbc.co.uk`, not `co.uk`. Some country codes are popular worldwide because of how they look: `.tv` belongs to Tuvalu and `.io` to the British Indian Ocean Territory, yet businesses everywhere use them.",
       "Nobody buys a domain name forever. You pay a company called a **registrar** for the right to use it, usually a year at a time, and renew it to keep it. If an organization forgets to renew, someone else can register the name. That is one reason an old link can suddenly lead somewhere unexpected.",
-      {warn:"A TLD tells you very little about trust. A `.com` site can be a scam and a `.xyz` site can be honest. What matters is the **whole** registered domain, and whether it is the one you expected (see {{url-anatomy}})."},
+      {warn:"A TLD tells you very little about trust. A `.com` site can be a scam and a `.xyz` site can be real. What matters is the **whole** registered domain, and whether it is the one you expected (see {{url-anatomy}})."},
       {h:"Your turn 3"},
       "Open your browser’s history (Chrome on Android: **⋮ → History**; Chrome on iPhone: **…** at the bottom right, then **History**; Safari on iPhone: the book icon, then the clock). Pick three different websites you visited. For each one, write down its TLD and its registered domain.",
       "**Check yourself:** for `mail.google.com`, the TLD is `.com` and the registered domain is `google.com`. For `www.bbc.co.uk`, the TLD is `.uk`, the ending is `.co.uk`, and the registered domain is `bbc.co.uk`."
@@ -936,7 +936,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 8 · Cookies, cache and private windows (new id l9) ===================== */
   {id:"t1u4-l9", title:"Cookies, the cache and private windows", minutes:70,
-   hook:{q:"A website looks broken on your laptop but fine on your phone. Which is the gentlest first fix?", options:["Delete everything in the browser, for all time","Reload the page with fresh files, or clear only the saved copies of files","Reinstall the browser","Restart the router"], answer:1, reveal:"**Get fresh copies of the files.** Your browser keeps copies of website files in its **cache**, and an old copy can break a new page. Clearing only those copies doesn’t sign you out. This lesson explains the cache and cookies, what clearing each one does, and what a private window does and doesn’t hide."},
+   hook:{q:"A website looks broken on your laptop but fine on your phone. Which first fix changes the least?", options:["Delete everything in the browser, for all time","Reload the page with fresh files, or clear only the saved copies of files","Reinstall the browser","Restart the router"], answer:1, reveal:"**Get fresh copies of the files.** Your browser keeps copies of website files in its **cache**, and an old copy can break a new page. Clearing only those copies doesn’t sign you out. This lesson explains the cache and cookies, what clearing each one does, and what a private window does and doesn’t hide."},
    goals:[
      "Explain cookies in plain terms, and why deleting them signs you out",
      "Explain the browser cache, and fix a misbehaving page without losing sign-ins",
@@ -946,7 +946,7 @@ ICA.addUnit({
    learn:[
     {h:"Cookies: the site’s ticket", body:[
       {lead:"HTTP has no memory. Each request reaches the server on its own, as if from a stranger. So how does a store remember your cart?"},
-      "A [[cookie]] is a small piece of text that a website asks your browser to store. Your browser sends it back with every later request to the same site. Think of a coat-check ticket: the site gives you a numbered ticket, you show it each time you come back, and the site finds your coat. Here, the coat is your cart, your sign-in or your settings.",
+      "A [[cookie]] is a short piece of text that a website asks your browser to store. Your browser sends it back with every later request to the same site. Think of a coat-check ticket: the site gives you a numbered ticket, you show it each time you come back, and the site finds your coat. Here, the coat is your cart, your sign-in or your settings.",
       {table:[
         ["What cookies do","Example"],
         ["Keep you signed in","You don’t type your password on every page"],
@@ -977,7 +977,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Fixing a misbehaving page", body:[
-      "Start with the gentlest fix, and clear more only if you need to. Clear for **one site** and a **short time range** if you can.",
+      "Start with the fix that changes the least, and clear more only if you need to. Clear for **one site** and a **short time range** if you can.",
       {ex:"Kenji’s online banking page looks scrambled after the bank changed its design, and the Log in button does nothing. On his phone, the site works.\nStep 1: Reload with fresh files (a hard refresh). On a Windows computer or Chromebook, press Ctrl + Shift + R. On a Mac, press Cmd + Shift + R in Chrome, Edge or Firefox.\nStep 2: Still broken? Clear only **Cached images and files**. This doesn’t sign him out.\nStep 3: Only if that fails, clear that one site’s **cookies and site data** too. He will need to sign in again.", label:"Example: an old copy in the cache"},
       "Phones have no hard refresh key. On a phone, do this instead:",
       {list:[
@@ -985,7 +985,7 @@ ICA.addUnit({
         "**Safari on iPhone:** **Settings → Apps → Safari → Advanced → Website Data**. Swipe left on the problem site and tap **Delete**. This removes that one site’s cookies too, so you may need to sign in to it again. Use **Remove All Website Data** only if that doesn’t work."
       ]},
       {h:"Your turn 2"},
-      "Practice the gentle fix safely.",
+      "Practice that fix safely.",
       {list:[
         "**Android:** in Chrome, tap **⋮ → Delete browsing data → More options**. Set the time range to **Last hour** and check only **Cached images and files**. Tap **Delete data**.",
         "**iPhone:** in **Website Data**, find a site you are **not** signed in to (an old news or store site). Swipe left on it and tap **Delete**."
@@ -1018,7 +1018,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u4-l4-x8", after:0, type:"explain", q:"Explain why clearing your browser’s cookies signs you out of websites.", size:"2–3 sentences", hint:"Does HTTP remember you between requests? Think of a coat-check ticket.", model:"HTTP has no memory. Each request reaches the server on its own, as if from a stranger. To recognize you, a site asks your browser to store a cookie. A cookie is a small piece of text, like a coat-check ticket. Your browser sends it back with every later request to that site. So the server knows it is you and that you are signed in. If you delete the cookies, the browser has no ticket to show. The site then treats you as a stranger: you are signed out and your choices are reset.", points:["Says HTTP has no memory between requests", "Says a cookie is small text the site stores in your browser", "Says the browser sends it back with each request so the site recognizes you", "Says deleting it means the site no longer knows you"]},
+    {id:"t1u4-l4-x8", after:0, type:"explain", q:"Explain why clearing your browser’s cookies signs you out of websites.", size:"2–3 sentences", hint:"Does HTTP remember you between requests? Think of a coat-check ticket.", model:"HTTP has no memory. Each request reaches the server on its own, as if from a stranger. To recognize you, a site asks your browser to store a cookie. A cookie is a short piece of text, like a coat-check ticket. Your browser sends it back with every later request to that site. So the server knows it is you and that you are signed in. If you delete the cookies, the browser has no ticket to show. The site then treats you as a stranger: you are signed out and your choices are reset.", points:["Says HTTP has no memory between requests", "Says a cookie is small text the site stores in your browser", "Says the browser sends it back with each request so the site recognizes you", "Says deleting it means the site no longer knows you"]},
     {id:"t1u4-l4-x3", after:1, type:"sort", q:"Where is each thing usually kept: in the browser’s cache, or in a cookie?", buckets:["Cache (copies of files)","Cookie (a small note the site asked to store)"], items:[
       {t:"A copy of a website’s logo image", b:0, why:"A logo is a file. The browser keeps a copy, so it doesn’t have to download the logo again."},
       {t:"A copy of a site’s style sheet", b:0, why:"A style sheet is a file that rarely changes, so the browser keeps a copy of it."},
@@ -1096,12 +1096,12 @@ ICA.addUnit({
       {table:[
         ["Activity","Mostly needs","Why"],
         ["Downloading a big file, backing up photos","Bandwidth","Lots of data; a short delay at the start doesn’t matter"],
-        ["Streaming a film","Bandwidth","A steady flow; the app loads ahead (buffers)"],
+        ["Streaming a film","Bandwidth","A continuous flow; the app loads ahead (buffers)"],
         ["Video calls","Both, and steadiness","Live sound and video can’t be loaded ahead"],
         ["Online games","Low latency","Each action needs a quick reply"]
       ]},
       "Satellites are a special case. Satellites far above the equator (geostationary, about 36,000 km up) add a long delay to every request, even when downloads are fast. Newer low-orbit satellite services fly much lower and add far less.",
-      "Two more measures appear in some speed tests. **Jitter** is how much the latency jumps around; calls need it steady. **Packet loss** is the share of packets that never arrive (Lesson 1). In calls, even a little can make voices sound robotic or freeze the picture.",
+      "Two more measures appear in some speed tests. **Jitter** is how much the latency jumps around; calls need it to stay the same. **Packet loss** is the share of packets that never arrive (Lesson 1). In calls, even a little can make voices sound robotic or freeze the picture.",
       {key:"Bandwidth decides how quickly big things arrive. Latency decides how quickly anything starts, and how responsive live things feel."}
     ]},
     {h:"Megabits, megabytes and download times", body:[
@@ -1184,7 +1184,7 @@ ICA.addUnit({
       {t:"Sending a 2 GB video to a colleague takes 40 minutes", b:0, why:"A 2 GB video is a large file, so it depends on how much the connection can upload per second."},
       {t:"A connection through a geostationary satellite feels slow when clicking links, even though big downloads are quick", b:1, why:"A geostationary satellite is about 36,000 km up. Every click has to wait for a long round trip, even when the bandwidth is high."}
     ]},
-    {id:"t1u4-l5-x9", after:0, type:"explain", q:"Hana upgraded from a 100 Mbps plan to a 500 Mbps plan, but her online game still feels laggy. Explain why, and what is more likely to help.", hint:"A wider road versus a shorter trip.", model:"There are two kinds of “fast”. Bandwidth is how much data a connection carries per second, like the width of a road, and it is what plans advertise. Latency is the delay for a small piece of data to get there and back, like the length of the trip, measured in milliseconds. A game sends small amounts of data and needs quick replies, so it depends on latency and steady timing (jitter), not bandwidth. A bigger plan widened the road but didn’t shorten the trip. A cable instead of Wi-Fi, or pausing busy uploads, is more likely to help.", points:["Explains bandwidth as how much data per second", "Explains latency as the delay of a round trip", "Says games depend on latency (or jitter), not bandwidth", "Suggests a fix that targets latency, such as using a cable"]},
+    {id:"t1u4-l5-x9", after:0, type:"explain", q:"Hana upgraded from a 100 Mbps plan to a 500 Mbps plan, but her online game still feels laggy. Explain why, and what is more likely to help.", hint:"A wider road versus a shorter trip.", model:"There are two kinds of “fast”. Bandwidth is how much data a connection carries per second, like the width of a road, and it is what plans advertise. Latency is the delay for a small piece of data to get there and back, like the length of the trip, measured in milliseconds. A game sends small amounts of data and needs quick replies, so it depends on latency and even timing (jitter), not bandwidth. A bigger plan widened the road but didn’t shorten the trip. A cable instead of Wi-Fi, or pausing busy uploads, is more likely to help.", points:["Explains bandwidth as how much data per second", "Explains latency as the delay of a round trip", "Says games depend on latency (or jitter), not bandwidth", "Suggests a fix that targets latency, such as using a cable"]},
     {id:"t1u4-l5-x1", after:4, type:"number", q:"Tomás downloads a **2 GB** file on a **50 Mbps** connection. In the best case, how many **seconds** will it take? (Use 1 GB = 1,000 MB.)", answer:320, tol:1, unit:"seconds", why:"2 GB is 2,000 MB, and 2,000 MB × 8 = 16,000 megabits. 16,000 ÷ 50 = 320 seconds (5 minutes 20 seconds). In Python, `print(2000 * 8 / 50)` shows `320.0`. Real downloads are usually a little slower.", wrongs:[
       {v:40, tol:0.5, why:"You divided megabytes by megabits. Connection speeds are in bits, so multiply the megabytes by 8 first."},
       {v:327.68, tol:0.5, why:"You used 1 GB = 1,024 MB (binary units). The question uses decimal units: 1 GB = 1,000 MB."},

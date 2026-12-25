@@ -738,7 +738,7 @@ ICA.addUnit({
       "write": "My question: … It comes after: … I’ll wait for … seconds"
      }
     ],
-    "proof": "One honest story about an old promise, and one pause for the people who listen to you."
+    "proof": "One true story about an old promise, and one pause for the people who listen to you."
    },
    "sources": [
     {
@@ -883,7 +883,7 @@ ICA.addUnit({
        ]
       },
       "For a skill, you need one more step. No quiz can show that somebody washes their hands well. The nurse who trains new staff watches each person do it once, and writes that down. The platform keeps the record. The person does the checking.",
-      "Reports are most useful as a first sign. If nobody has opened page 4, perhaps the link is broken. If one learner has been silent for two weeks, write a kind message. Don’t use minutes on the site as a grade. Some people print everything and read it on the bus."
+      "Reports are most useful as a first sign. If nobody has opened page 4, perhaps the link is broken. If one learner has been silent for two weeks, write a friendly message. Don’t use minutes on the site as a grade. Some people print everything and read it on the bus."
      ]
     },
     {
@@ -1711,7 +1711,7 @@ ICA.addUnit({
      "It did worse"
     ],
     "answer": 2,
-    "reveal": "**It did worse.** Michael Hanus and Jesse Fox reported this in 2015. Over the semester, motivation and satisfaction also fell more in the class with badges. It’s one study with about 80 students, and chance didn’t decide who was in which class. Many other studies are kinder to games. So the useful question isn’t *whether* games help. It’s *which part*, for *whom* and for *how long*."
+    "reveal": "**It did worse.** Michael Hanus and Jesse Fox reported this in 2015. Over the semester, motivation and satisfaction also fell more in the class with badges. It’s one study with about 80 students, and chance didn’t decide who was in which class. Many other studies are kinder to games. So the useful question is *which part* helps, for *whom* and for *how long*."
    },
    "learn": [
     {
@@ -2117,7 +2117,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Try the change from “outside” to “inside” on one small thing.",
+    "intro": "Try the change from “outside” to “inside” on one thing.",
     "tasks": [
      {
       "t": "From payment to play",
@@ -2302,7 +2302,7 @@ ICA.addUnit({
       {
        "h": "Check Your turn"
       },
-      "Answer B is wrong. In a fridge, yeast slows down, and it goes on working when the dough gets warm again. Bakers use this on purpose. As it stands, the quiz would teach ten people to throw away good dough.",
+      "Answer B is wrong. In a fridge, yeast slows down, and it goes on working when the dough gets warm again. Bakers use this. As it stands, the quiz would teach ten people to throw away good dough.",
       {
        "ex": "Q: What happens to the yeast in dough in the fridge overnight?\nA) It dies. B) It works more slowly. C) It works faster. D) Nothing changes.\nCorrect answer: B",
        "label": "One way to fix it"
@@ -3158,8 +3158,8 @@ ICA.addUnit({
       "The call went to the phone of a parent, or of a grandparent or an aunt. An instructor went through the week’s math problems with the family, step by step.",
       "Noam Angrist, Peter Bergman and Moitshepi Matsheng published the results in 2022. About 4,500 families took part. The gain was modest, and it cost very little. A phone that can only call and send texts was enough.",
       "Did it work elsewhere? Here the story gets more interesting. In **Sierra Leone**, teachers called pupils too. The children did more learning activities, but their test results didn’t improve. Then a much larger project tested phone tutoring with almost 17,000 families in **India, Kenya, Nepal, the Philippines and Uganda**. The results, published in *Nature* in 2026, were good across these different places, also when government teachers made the calls. Texts alone had mixed results.",
-      "Why the difference? Nobody can be sure. In the five countries, the calls were fitted to each child’s level. In Sierra Leone, they were meant to support radio lessons, and one child in three never listened to those. That may be part of the answer. The honest version is: *phone tutoring can work well, and it depends on how it’s done.*",
-      "Teaching with simple, widely available tools like these is called **[[teach-low-tech|low-tech]]**. It isn’t second best. It’s a choice of the tool that everybody can reach."
+      "Why the difference? Nobody can be sure. In the five countries, the calls were fitted to each child’s level. In Sierra Leone, they were meant to support radio lessons, and one child in three never listened to those. That may be part of the answer. So the version to remember is: *phone tutoring can work well, and it depends on how it’s done.*",
+      "Teaching with simple, widely available tools like these is called **[[teach-low-tech|low-tech]]**. It means that you choose the tool that everybody can reach."
      ]
     },
     {
@@ -3825,7 +3825,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Job first, musts as gates, an honest “no new tool”, two testers, one page and a date."
+       "key": "Job first, musts as gates, the option of “no new tool”, two testers, one page and a date."
       },
       "Look back over the unit. Which question will you ask first when the next big promise arrives?",
       {

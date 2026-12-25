@@ -196,13 +196,13 @@ ICA.addUnit({
           "A former worker published it online"
         ],
         answer:2,
-        reveal:"**Samsung’s own staff put it into ChatGPT.** According to news reports, they were trying to get work done, not to harm anyone. Nobody stole anything. That is why this kind of leak is easy to miss: it looks like ordinary work. This lesson gives you a short list of things to keep out of an AI chat, and a check that is quick enough for a busy day."
+        reveal:"**Samsung’s own staff put it into ChatGPT.** According to news reports, they were only trying to get work done. Nobody stole anything. That is why this kind of leak is easy to miss: it looks like ordinary work. This lesson gives you a short list of things to keep out of an AI chat, and a check that is quick enough for a busy day."
       },
       goals:[
         "Name five kinds of information to keep out of an AI chat",
         "Use three quick questions to decide what is safe to paste",
         "Ask for the same help without the private details",
-        "Act quickly and calmly if something private has already been pasted"
+        "Act quickly if something private has already been pasted"
       ],
       learn:[
         {
@@ -274,7 +274,7 @@ ICA.addUnit({
         {
           h:"Example: a busy Monday at a clinic",
           body:[
-            "Imagine that you work at the front desk of a small clinic. The doctor is ill, and 14 patients must be moved to another day. You want a kind, clear message, fast. Here is a first idea.",
+            "Imagine that you work at the front desk of a small clinic. The doctor is ill, and 14 patients must be moved to another day. You want a polite, clear message, fast. Here is a first idea.",
             {
               ex:"Write a text message to Mrs. Jovana Ilić, born 4 May 1961, telling her that her diabetes check on Tuesday at 9:40 is canceled because the doctor is ill.",
               label:"Example: the first request (don’t send this one)"
@@ -317,13 +317,13 @@ ICA.addUnit({
                 ["Item", "Light", "Why"],
                 ["1. Opening hours", "Green", "Public information"],
                 ["2. Parent’s email", "Yellow", "The problem can be described without the family. Lesson 2 shows how"],
-                ["3. Bank card", "Red", "Identity and money. Use the card machine, not a chat"],
+                ["3. Bank card", "Red", "Identity and money. Use only the card machine"],
                 ["4. Public web page", "Green", "Already public, and nobody’s private details are in it"],
                 ["5. Wi-Fi password", "Red", "A key. Ask for a sign with a blank space, and add the password by hand"],
                 ["6. Event ideas", "Green", "General, with nobody in it"]
               ]
             },
-            "Did you mark number 2 as red? That is a careful answer, and it is fine if you leave the email out completely. Yellow means that a safe version exists, not that you must use it."
+            "Did you mark number 2 as red? That is a careful answer, and you can also leave the email out completely. Yellow only means that a safe version exists."
           ]
         },
         {
@@ -339,7 +339,7 @@ ICA.addUnit({
                 "**Photos.** A picture of a repaired bicycle can show an address label behind it."
               ]
             },
-            {key:"Copy only the lines you need, not the whole file. Small pieces are easier to check."}
+            {key:"Copy only the lines you need. Small pieces are easier to check."}
           ]
         },
         {
@@ -356,7 +356,7 @@ ICA.addUnit({
             },
             {
               ex:"Hi [name], I made a mistake this morning and want to tell you right away. At about 10:15 I pasted an email from a customer into a free AI chat. It had the customer’s name and phone number, but no payment details. I have deleted the chat. What should I do next?",
-              label:"Example: a calm message to a manager"
+              label:"Example: a message to a manager"
             },
             "If you manage people, remember this message. A person who is thanked for telling you will tell you again. A person who is shamed may hide the next one."
           ]
@@ -379,7 +379,7 @@ ICA.addUnit({
                 ["“It’s only a draft, so it doesn’t matter.”", "The draft travels to the maker like any other text"],
                 ["“I’ll delete the chat afterward.”", "Deleting helps, but copies may stay for some time"],
                 ["“The person will never know.”", "Ask if they would mind, not if they will find out"],
-                ["“I need to give all the details for a good answer.”", "Most writing help needs the situation, not the identity"],
+                ["“I need to give all the details for a good answer.”", "Most writing help needs only the situation"],
                 ["“AI is too risky, so I’ll use nothing.”", "Plenty of work is green. Let the traffic light decide, not fear"]
               ]
             }
@@ -490,8 +490,8 @@ ICA.addUnit({
           id:"t5u4-l1-x7",
           after:4,
           type:"explain",
-          q:"A coworker says, “I have to give the AI the patient’s name and illness, or the message will sound cold.” Explain kindly why this isn’t true, and suggest what to do.",
-          model:"The warmth comes from the words, not from the patient’s details. You can ask for a kind message about a canceled appointment and use [NAME] and [DAY] for the gaps. Then you add the real details in our own system. The patient gets the same friendly message, and their health information stays here.",
+          q:"A coworker says, “I have to give the AI the patient’s name and illness, or the message will sound cold.” Explain politely why this isn’t true, and suggest what to do.",
+          model:"The warmth comes from the words, so the patient’s details aren’t needed. You can ask for a friendly message about a canceled appointment and use [NAME] and [DAY] for the gaps. Then you add the real details in our own system. The patient gets the same friendly message, and their health information stays here.",
           points:[
             "Says that tone doesn’t depend on private details",
             "Suggests blanks such as [NAME]",
@@ -508,7 +508,7 @@ ICA.addUnit({
             t:"A red list for your own week",
             how:[
               "Think of a normal week: work, study, a club or home.",
-              "Write three things you handle that are red. Name the kind, not the content: “members’ phone numbers,” not the numbers.",
+              "Write three things you handle that are red. Name only the type of information, for example “members’ phone numbers.”",
               "Write two things that are yellow, and what you would take out.",
               "Write two things that are green, so that the list doesn’t only say no.",
               "Add the name or job of the person you would tell if something went wrong."
@@ -589,7 +589,7 @@ ICA.addUnit({
                 ["Points to one person alone", "Points to one person when joined with others"]
               ]
             },
-            "At work, the reader may be a coworker, a neighbor or the person’s cousin. They already know half of the story, so a small clue is enough. See {{anonymisation}} for research data."
+            "At work, the reader may be a coworker, a neighbor or the person’s cousin. They already know half of the story, so they need only a small clue. See {{anonymisation}} for research data."
           ]
         },
         {
@@ -614,7 +614,7 @@ ICA.addUnit({
         {
           h:"Example: draft 1, a reply to a parent",
           body:[
-            "Imagine that you manage the office of a language school. A parent is upset, and you want help with a calm reply.",
+            "Imagine that you manage the office of a language school. A parent is upset, and you want help with a polite reply.",
             {
               ex:"Hello, this is Soo-jin Park, Min-ho’s mother. Min-ho was moved from Level 3 to Level 2 on Tuesday without a word to us. His father lost his job in June, and Min-ho has been anxious since then. This is the second time your school has forgotten to inform us. I want an explanation. 010-5550-198",
               label:"Practice email: a message from a parent"
@@ -663,7 +663,7 @@ ICA.addUnit({
                 ["24 ordered, 9 missing, parts or refund", "Keep. Without them, the message has no point"]
               ]
             },
-            "If you kept the words “brake sets,” that is fine. It points to nobody."
+            "You can keep the words “brake sets.” It points to nobody."
           ]
         },
         {
@@ -676,7 +676,7 @@ ICA.addUnit({
                 ["Too special", "General question"],
                 [
                   "“Our only driver who uses a wheelchair is getting divorced…”",
-                  "“How can I reply kindly when a volunteer asks for fewer shifts for personal reasons?”"
+                  "“How can I reply politely when a volunteer asks for fewer shifts for personal reasons?”"
                 ],
                 ["“The mayor’s son failed his English test…”", "“How do I tell a parent that a student needs to repeat a level?”"],
                 ["“A patient fainted at our desk on Monday…”", "“What should a front-desk checklist for sudden illness include?”"]
@@ -703,7 +703,7 @@ ICA.addUnit({
           body:[
             "The four moves aren’t enough. The fire, the twins and “our youngest team leader” are clues, and so is the event itself. If you remove all of them, almost nothing is left. And the draft makes a serious claim about a person, which hasn’t been checked.",
             {
-              ex:"I need to invite a volunteer to a private talk about a possible problem. I don’t know yet if it is true. How can I write a short invitation that is kind, doesn’t accuse anyone and doesn’t put the details in writing? Give me three opening sentences.",
+              ex:"I need to invite a volunteer to a private talk about a possible problem. I don’t know yet if it is true. How can I write a short invitation that is polite, doesn’t accuse anyone and doesn’t put the details in writing? Give me three opening sentences.",
               label:"Model: a general question"
             },
             {
@@ -1093,7 +1093,7 @@ ICA.addUnit({
                 ["4. Poem", "Personal", "It is private life. Leave work accounts out of it"]
               ]
             },
-            "For number 2, the best answer isn’t an account at all. It is a different tool."
+            "For number 2, the best answer is a different tool."
           ]
         },
         {
@@ -1202,7 +1202,7 @@ ICA.addUnit({
           id:"t5u4-l3-x6",
           after:3,
           type:"mcq",
-          q:"A coworker pays for a personal AI plan and uses it for your employer’s contracts. The coworker says, “It’s fine, it’s a paid account.” What is the best reply?",
+          q:"A coworker pays for a personal AI plan and uses it for your employer’s contracts. The coworker says, “We can use it, it’s a paid account.” What is the best reply?",
           options:[
             {
               t:"“Paid is still personal. Does our employer allow it?”",
@@ -1219,7 +1219,7 @@ ICA.addUnit({
           after:6,
           type:"explain",
           q:"A relative says, “I turned on incognito mode in my AI app, so now I can type anything.” Explain in plain words what is right and what is wrong in this idea.",
-          model:"Incognito or temporary chats are useful, because they usually stay out of your history and aren’t used for training. But the text still travels to the company, and a copy may be kept for some time, for example for safety checks. So it is fine for a small question. It is still not a place for passwords or other people’s private details.",
+          model:"Incognito or temporary chats are useful, because they usually stay out of your history and aren’t used for training. But the text still travels to the company, and a copy may be kept for some time, for example for safety checks. So I can use it for a small question. It is still not a place for passwords or other people’s private details.",
           points:[
             "Says something true about temporary chats",
             "Says that a copy may still be kept for a time",
@@ -1238,7 +1238,7 @@ ICA.addUnit({
               "Choose one app or tool. Find its privacy page or its data settings.",
               "Find the date of the page. If there isn’t one, note that.",
               "Answer the three questions: how long, who can read it, and is it used for training?",
-              "Copy down one small word that changes the meaning, such as “new,” “except” or “may.”",
+              "Copy down one word that changes the meaning, such as “new,” “except” or “may.”",
               "Write one thing that you will change, or one reason to leave it as it is."
             ],
             write:"Tool and page date… How long… Who can read it… Training… The small word… My decision…"
@@ -1448,7 +1448,7 @@ ICA.addUnit({
               ex:"Hi [name], I would like to use an AI assistant for one job: first drafts of the “your bike is ready” texts. I would use [NAME] and [PRICE], so no customer details go into the tool. I would read every text before it goes out. Is that OK with you? Until you answer, I’ll keep writing them by hand.",
               label:"Model message"
             },
-            "The message is still friendly, but now the owner can see what a yes would mean. It answers the six questions for one small task. If the owner says yes, the shop has the first line of its policy.",
+            "The message is still friendly, but now the owner can see what a yes would mean. It answers the six questions for one task. If the owner says yes, the shop has the first line of its policy.",
             "The owner might answer, “Yes for ready texts, no for complaints.” That is a good answer too. A small, clear yes is worth more than a big, unclear one."
           ]
         },
@@ -1468,7 +1468,7 @@ ICA.addUnit({
               table:[
                 ["Mistake", "Better"],
                 ["“Nobody told me not to.”", "Silence isn’t permission. Ask"],
-                ["“It’s free, so it doesn’t count.”", "The risk is in the information, not in the price"],
+                ["“It’s free, so it doesn’t count.”", "The risk is in the information"],
                 ["Reading “should” as “must,” or as “ignore this”", "It is strong advice. Follow it, or have a reason"],
                 ["Saving the policy and never opening it again", "Check the date, and read what is new"],
                 ["Breaking a rule because it seems too strict", "Say what it stops you from doing, and suggest a change"]
@@ -1668,7 +1668,7 @@ ICA.addUnit({
             {
               table:[
                 ["Habit", "Ask yourself", "Example"],
-                ["Narrow the place", "Which folder, not which account?", "One folder of photos, not the whole drive"],
+                ["Narrow the place", "Which folder, not which account?", "One folder of photos"],
                 ["Narrow the power", "Is reading enough?", "“Read only” for a summary"],
                 ["Narrow the time", "When does this access end?", "Turn it off on Friday, when the job is done"],
                 ["Keep the yes", "What needs my yes each time?", "Send, pay, delete, publish, share"]
@@ -1956,7 +1956,7 @@ ICA.addUnit({
         q:"In 13 experiments, people trusted someone less after that person said, “I used AI for this.” What made trust fall even more?",
         options:["The person said it twice", "Someone else revealed the AI use first", "The person used AI only for spelling", "The reader knew a lot about AI"],
         answer:1,
-        reveal:"**Someone else revealed the AI use first.** Oliver Schilke and Martin Reimann published these experiments in 2025. Telling people had a cost. Being found out had a bigger one. So honesty isn’t free, but silence is a risk that grows. This lesson shows how to say it in a way that is short, useful and fair to the people who depend on your work."
+        reveal:"**Someone else revealed the AI use first.** Oliver Schilke and Martin Reimann published these experiments in 2025. Telling people had a cost. Being found out had a bigger one. So telling people has a price, but silence is a risk that grows. This lesson shows how to say it in a way that is short, useful and fair to the people who depend on your work."
       },
       goals:[
         "Describe what one set of studies found about AI disclosure and trust, and what it can’t tell us",
@@ -1979,7 +1979,7 @@ ICA.addUnit({
               ]
             },
             "The researchers tried softer words too, such as “AI only checked the text” or “a person reviewed it.” Trust still fell. It also fell among people who used AI often. But the biggest drop came when a third party revealed the AI use.",
-            "So the honest person pays a price. That is uncomfortable, and it would be wrong to hide it from you in a lesson about honesty."
+            "So the person who tells the truth pays a price. That is uncomfortable, and it would be wrong to hide it from you in a lesson about honesty."
           ]
         },
         {
@@ -1995,7 +1995,7 @@ ICA.addUnit({
                 "**Being found out is worse.** The same study says so."
               ]
             },
-            {key:"A note about AI use isn’t a confession. It is information for the next person who depends on the work."}
+            {key:"A note about AI use is information for the next person who depends on the work."}
           ]
         },
         {
@@ -2052,7 +2052,7 @@ ICA.addUnit({
               ex:"An AI assistant made a first grouping of the 48 comments, which had no names on them. I read every card, changed the grouping and wrote the summary. I calculated the percentages again after the changes.",
               label:"Model note"
             },
-            "Look at the last sentence. In the facts, the percentages were old, because you had moved four cards. A note that said “the percentages haven’t been checked” would be honest, but you can do better. You can count again and then say so.",
+            "Look at the last sentence. In the facts, the percentages were old, because you had moved four cards. A note that said “the percentages haven’t been checked” would be true, but you can do better. You can count again and then say so.",
             "This happens often. When you write the “check” part, you see what you haven’t checked. The note improves the work before anybody reads it."
           ]
         },
@@ -2121,7 +2121,7 @@ ICA.addUnit({
               ]
             },
             {
-              ex:"“Thanks for telling me. It’s fine that the assistant wrote it. Could you ask the teacher who welcomes the families every September to read it?”",
+              ex:"“Thanks for telling me. I don’t mind that the assistant wrote it. Could you ask the teacher who welcomes the families every September to read it?”",
               label:"Example: the office manager’s reply to Teacher A"
             }
           ]
@@ -2268,7 +2268,7 @@ ICA.addUnit({
             write:"The work (label)… My note… What I checked after writing it… Log row 1… Row 2… Row 3… Still open…"
           }
         ],
-        proof:"A note of two to four sentences with all four parts, and a log with at least one honest “still open.”"
+        proof:"A note of two to four sentences with all four parts, and a log with at least one “still open.”"
       },
       read:[{book:"missing", where:"Chapter 8, section 8.4 “AI etiquette”", note:"Why and how programmers say that they used AI. Written in 2026."}, {book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"How people and AI tools work together, and how that can go wrong."}],
       sources:[
@@ -2388,7 +2388,7 @@ ICA.addUnit({
             "It sounds good, so now check it. There is no piano: nobody said that there would be one. The quotation is a bigger problem. Which director? If a real person said these words, you need the name and the source. If the words are invented, the library is printing a false quotation. Search for the exact sentence. If you find no reliable source, remove it, and remove the piano too.",
             "Before you publish, look for four things: **words** that may be somebody’s (quotations, slogans, song lines), **pictures** that look like a known character or artist, **names** of real people, and **logos**. For words, put a striking sentence in quotation marks in a search engine. For pictures, use a reverse image search.",
             {
-              tip:"Ask for a mood or a technique, not for a living artist. “Soft watercolor, warm colors, few details” works well. It is also fairer than “in the style of” a person who earns a living from that style."
+              tip:"Ask for a mood or a technique, and don’t name a living artist. “Soft watercolor, warm colors, few details” works well. It is also fairer than “in the style of” a person who earns a living from that style."
             }
           ]
         },
@@ -3105,7 +3105,7 @@ ICA.addUnit({
       id:"t5u4-q35",
       lesson:"t5u4-l6",
       level:3,
-      q:"A manager wants honest AI-use notes but answers each one with, “Couldn’t you write that yourself?” What will probably happen?",
+      q:"A manager wants people to write AI-use notes but answers each one with, “Couldn’t you write that yourself?” What will probably happen?",
       options:[
         {t:"People will write longer and better notes", why:"People who are blamed rarely become more open."},
         {t:"People will stop using AI completely", why:"Some people may stop using AI. Others will still use it but won’t say so."},

@@ -276,7 +276,7 @@ ICA.addUnit({
             {h:"Your turn 1"},
             "Imagine that you visit a café to make its asset list. You write this in your notebook.",
             {
-              ex:"Two cash registers. One small card reader for payments, rented from a payment company. A tablet on the wall that shows the menu. The staff play music from the manager’s own phone. Everyone signs in to the registers as “cafe.” Food orders go to a supplier’s website, and only the manager has the password.",
+              ex:"Two cash registers. One card reader for payments, rented from a payment company. A tablet on the wall that shows the menu. The staff play music from the manager’s own phone. Everyone signs in to the registers as “cafe.” Food orders go to a supplier’s website, and only the manager has the password.",
               label:"Example: notes from a café"
             },
             "On paper, make a list with the four columns: *what, where, who depends on it, date or question.* Include at least one line that you can’t touch. Then mark the line that worries you most. A model is at the start of the next part."
@@ -431,8 +431,8 @@ ICA.addUnit({
           id:"t6u1-l1-x6",
           after:6,
           type:"explain",
-          q:"A friend says, “Nothing broke this month, so what do we pay the IT person for?” Answer kindly, with one example.",
-          model:"It may be a quiet month because of the work, not in spite of it. The IT person installs updates, tests the backups and renews things before their dates. For example, a web address has to be renewed every year, or the website and the email can stop. If nobody does that work, you save a little money now and get a bad day later.",
+          q:"A friend says, “Nothing broke this month, so what do we pay the IT person for?” Answer politely, with one example.",
+          model:"It may be a quiet month because of the work. The IT person installs updates, tests the backups and renews things before their dates. For example, a web address has to be renewed every year, or the website and the email can stop. If nobody does that work, you save a little money now and get a bad day later.",
           points:["Says that upkeep prevents problems", "Gives one concrete example", "Stays friendly"],
           size:"3–4 sentences"
         }
@@ -582,7 +582,7 @@ ICA.addUnit({
           body:[
             "When a system doesn’t fit the work, people find another way. This is a **[[it-workaround|workaround]]**: an unofficial way to get a job done when the official way is broken or too slow. Queensland’s thousand workers were one very large workaround.",
             "Most are small. Imagine a booking system with no field for “needs a chair with arms.” So the front desk types it after the person’s name: *[name] CHAIR*. It works. Then a letter goes out to “Dear [name] CHAIR.”",
-            "Don’t laugh at a workaround, and don’t forbid it before you understand it. It is a message: here is something people need, and the system doesn’t do it. Ask three questions.",
+            "Don’t laugh at a workaround, and don’t forbid it before you understand it. It shows you something that people need and that the system doesn’t do. Ask three questions.",
             {ol:["What need does it meet?", "What could go wrong, and who would notice?", "Can we change the system or the process so that nobody needs it?"]},
             "The answer is sometimes close. Ask the company that makes the system. There may already be a “notes” field, hidden in the settings."
           ]
@@ -1173,7 +1173,7 @@ ICA.addUnit({
               table:[
                 ["Request", "A good answer", "Why"],
                 ["The class list", "Yes", "The teacher’s role already has it."],
-                ["The café and February", "Ask first", "The café manager needs one number, not the whole program. The finance manager can send a short report each month."],
+                ["The café and February", "Ask first", "The café manager needs only one number. The finance manager can send a short report each month."],
                 ["Deleting bookings", "No, but help", "The teacher can tell the front desk which bookings are wrong. That is their role."],
                 ["The brother", "No", "He has no role here, and the number belongs to the student. Offer to pass on a message."]
               ]
@@ -1204,7 +1204,7 @@ ICA.addUnit({
                 "**Shared documents.** *Viewer, commenter, editor* are three small roles. Choose the smallest one that works.",
                 "**Family accounts.** A child’s profile is a role with fewer permissions.",
                 "**Group chats and club pages.** Who is an admin? Do you still know all of them?",
-                "**A bank for a small business.** One person prepares a payment, and another approves it. The two permissions are kept apart on purpose."
+                "**A bank for a small business.** One person prepares a payment, and another approves it. The two permissions are kept apart so that no one person can do both."
               ]
             },
             {h:"Common mistakes"},
@@ -1354,7 +1354,7 @@ ICA.addUnit({
       goals:[
         "Follow a work account from the first day to the last",
         "Explain how access grows when people change jobs",
-        "Write a leaving checklist that is safe and kind",
+        "Write a leaving checklist that is safe and respectful",
         "Compare two lists to find accounts that nobody needs"
       ],
       hook:{
@@ -1386,7 +1386,7 @@ ICA.addUnit({
                 ["**Leaving**", "The account is closed at an agreed time; the work is handed over", "Nobody tells IT"]
               ]
             },
-            "In all three, IT is not the first to know. The person who keeps the staff list knows first. The most useful tool here isn’t a program. It is a message that always goes from that person to IT: *who, which role, from what date.*"
+            "In all three, IT is not the first to know. The person who keeps the staff list knows first. The most useful tool here is a message that always goes from that person to IT: *who, which role, from what date.*"
           ]
         },
         {
@@ -1434,7 +1434,7 @@ ICA.addUnit({
             "Notice the word *disabled*. IT people usually **disable** an account first and delete it later. A disabled account can’t be used, but the files are still there, and a mistake can be undone. Imagine that somebody sent IT the wrong name!",
             "Then check everything that the main account doesn’t reach: door cards, the supplier’s website, the club’s social media page, the shared code for the alarm.",
             {
-              tip:"Be kind about it. Tell the person when the account will close, and help them save personal photos and contacts that are theirs. Closing an account on time is routine, like giving back a key. It isn’t an accusation."
+              tip:"Be respectful about it. Tell the person when the account will close, and help them save personal photos and contacts that are theirs. Closing an account on time is routine, like giving back a key. It isn’t an accusation."
             }
           ]
         },
@@ -1600,7 +1600,7 @@ ICA.addUnit({
           id:"t6u1-l5-x6",
           after:3,
           type:"explain",
-          q:"You work in IT. A coworker who moved from the front desk to finance says, “Why are you taking away my front desk access? Don’t you trust me?” Write a kind and clear answer.",
+          q:"You work in IT. A coworker who moved from the front desk to finance says, “Why are you taking away my front desk access? Don’t you trust me?” Write a polite and clear answer.",
           model:"I trust you, and this has nothing to do with your work. Everyone gets the access that their job needs now, and I do the same with my own accounts. If somebody stole your password, they could open three systems today. After the change, it would be one. If you still need something at the front desk, tell me what and until when, and we’ll set it up.",
           points:["Says that it isn’t about trust", "Explains how it protects the coworker or the organization", "Offers a way to get access again"],
           size:"3–4 sentences"
@@ -1772,11 +1772,11 @@ ICA.addUnit({
         {
           h:"An exit plan, before you sign",
           body:[
-            "When you enter a theater, you see the exit signs. Nobody thinks that the owner expects a fire. An **[[it-exit-plan|exit plan]]** is the same idea: how you would leave a system, written down on a calm day.",
+            "When you enter a theater, you see the exit signs. Nobody thinks that the owner expects a fire. An **[[it-exit-plan|exit plan]]** is the same idea: how you would leave a system, written down long before you need it.",
             {
               ol:[
                 "**Can we get our information out?** In which format? An open one, such as a [[csv]] table, can be read by other programs.",
-                "**Is anything missing?** Try it now, not on the last day.",
+                "**Is anything missing?** Try it now. Don’t wait for the last day.",
                 "**How long would we have?** Look in the contract for the number of days.",
                 "**Who else offers this?** One name is enough for a start.",
                 "**What must be deleted afterward,** and who confirms it?"
@@ -1794,7 +1794,7 @@ ICA.addUnit({
               ex:"An events manager needs a quick survey about a spring festival. He finds a free tool, signs up with his private email and types in 60 volunteers’ names and phone numbers. It works in ten minutes. He is proud of it, and he has a right to be.",
               label:"Example: a quick survey"
             },
-            "Suppose that you notice it by chance. Don’t scold him. Ask three questions: *Who can see the list? What happens to it when you leave? What does the company do with the numbers?* An honest answer to all three is often “I don’t know.”",
+            "Suppose that you notice it by chance. Don’t scold him. Ask three questions: *Who can see the list? What happens to it when you leave? What does the company do with the numbers?* The answer to all three is often “I don’t know.”",
             "Then look for a checked way to do the same job. The organization’s own online office programs may have a survey form. The questions can move there, and the list can be deleted from the free tool. People choose their own tools when the official way is slow or unknown. The best answer is a quick, friendly official way.",
             {h:"Where you’ll see this"},
             {
@@ -1986,7 +1986,7 @@ ICA.addUnit({
         {
           h:"Dependencies: what needs what",
           body:[
-            "A **[[it-dependency|dependency]]** is something that another thing needs in order to work. A lamp depends on a switch, a wire and a power station. When the power station stops, the lamp is not broken, but the room is dark.",
+            "A **[[it-dependency|dependency]]** is something that another thing needs in order to work. A lamp depends on a switch, a wire and a power station. When the power station stops, the lamp still works, but the room is dark.",
             "If many things depend on one part, and there is no second one, that part is a **[[it-single-point-of-failure|single point of failure]]**. It can be a machine, a supplier, a password or a person.",
             "**Practice case:** a community center has three buildings. The main building has the offices, the old file server and an internet line. The café is across the street, and it uses the same line. The annex, two kilometers away, has classrooms and its own line. The booking system and email are online. You’ll use this case until the end of the lesson.",
             {
@@ -2128,7 +2128,7 @@ ICA.addUnit({
                 ["“Everything is down!”", "Check what still works. Then say both."],
                 ["Keeping the emergency plan only on the shared drive", "Print it. The drive may be down too."],
                 ["Waiting to write until there is a solution", "Say what you know, and when you’ll write again."],
-                ["Using a plan that nobody has tried", "Practice for one hour on a calm day."]
+                ["Using a plan that nobody has tried", "Practice for one hour before you need it."]
               ]
             },
             {h:"Key terms"},
@@ -2227,7 +2227,7 @@ ICA.addUnit({
           id:"t6u1-l7-x7",
           after:7,
           type:"explain",
-          q:"After a day without its booking system, a center has started to print its class lists. The director asks, “We have had one bad day in five years. Why should we print lists every evening?” Give an honest answer with the cost and the benefit.",
+          q:"After a day without its booking system, a center has started to print its class lists. The director asks, “We have had one bad day in five years. Why should we print lists every evening?” Give an answer with the cost and the benefit.",
           model:"You’re right that it is rare, and the paper costs a little each evening. But on that day, the hard part was that nobody could see who was coming. With a printed list, classes can start on time, even if the system is down for hours. It takes one person a few minutes. We could try it for three months, and stop if you think that it isn’t worth it.",
           points:["Accepts that bad days are rare", "Names the cost and the benefit", "Suggests something concrete"],
           size:"3–4 sentences"

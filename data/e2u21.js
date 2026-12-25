@@ -11,7 +11,7 @@ ICA.addUnit({
   ],
   read:[
     {book:"eir", where:"“Getting Started”, Chapter 1 “The Making of the Modern World” (Erik Ringmar), Chapter 2 “Diplomacy” (Stephen McGlinchey) and Chapter 3 “One World, Many Actors” (Carmen Gebhard)", note:"Short chapters that move quickly. Each lesson says which part to read and what to look for. The reading is extra: it isn’t counted in a lesson’s time estimate."},
-    {book:"ospol", where:"Chapter 14 “International Relations”, sections 14.2 “Understanding the Different Types of Actors in the International System”, 14.3 “Sovereignty and Anarchy” and 14.4 “Using Levels of Analysis to Understand Conflict”", note:"A gentler textbook with many United States examples. The lessons add cases from other regions."}
+    {book:"ospol", where:"Chapter 14 “International Relations”, sections 14.2 “Understanding the Different Types of Actors in the International System”, 14.3 “Sovereignty and Anarchy” and 14.4 “Using Levels of Analysis to Understand Conflict”", note:"A simpler textbook with many United States examples. The lessons add cases from other regions."}
   ],
   lessons:[
   /* ===================== LESSON 1 · What IR studies ===================== */
@@ -53,7 +53,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"IR and its neighbors", body:[
-      "**Answers to Your turn 2.** (1) Why do wars start, and how do they end? (2) Who gains from the world economy? (3) How is power shifting? (4) Why do states cooperate when no one can force them to? Some headlines touch two questions. For example, a race for chips is also about the world economy. That is normal: the questions overlap.",
+      "**Answers to Your turn 2.** (1) Why do wars start, and how do they end? (2) Who gains from the world economy? (3) How is power shifting? (4) Why do states cooperate when no one can force them to? Some headlines touch two questions. For example, a race for chips is also about the world economy. The questions overlap.",
       "IR borrows from many other subjects, which is one reason it can feel big at first. History gives it cases. Law gives it treaties and courts. Economics gives it trade and money. Sociology and anthropology give it identity, culture and [[norm|norms]]. Geography gives it territory and resources.",
       "Inside political science, IR’s closest neighbor is **[[comparative-politics|comparative politics]]**. It compares what happens *inside* different countries: elections, parties, courts and the basic laws that set up each government. IR looks mostly at what happens *between* them.",
       "The line is blurry, and that blur is useful. A country’s election can change its foreign policy. A war abroad can change who wins an election at home. Many researchers work on both sides of the line.",
@@ -162,7 +162,7 @@ ICA.addUnit({
    },
    read:[
     {book:"eir", where:"“Getting Started” (the book’s opening section, before Chapter 1)", note:"Read it after this lesson. As you read, look for: how the book separates “international relations” from “International Relations”, and its advice on reading sources critically."},
-    {book:"ospol", where:"Chapter 14 “International Relations”, Introduction", note:"A short, gentle opening to the chapter, for a second explanation of what the field covers."}
+    {book:"ospol", where:"Chapter 14 “International Relations”, Introduction", note:"A short opening to the chapter, for a second explanation of what the field covers."}
    ]
   },
   /* ===================== LESSON 2 · Where the field came from ===================== */
@@ -330,7 +330,7 @@ ICA.addUnit({
       "Suppose a country took a loan from a foreign bank in 2015. In 2020 there was a coup, and in 2024 an election brought in another new government. The loan is due in 2026. In your notes, answer: who must repay it, and why? The answer is at the start of the next part."
     ]},
     {h:"The Montevideo criteria", body:[
-      "**Answer to Your turn 1.** The state must repay it. The loan was taken by the state, not by the people in power in 2015. Governments changed twice, but the state, with its debts and treaties, continued.",
+      "**Answer to Your turn 1.** The state must repay it. The loan was taken by the state, whoever was in power in 2015. Governments changed twice, but the state, with its debts and treaties, continued.",
       "The most quoted legal checklist comes from the **Montevideo Convention on the Rights and Duties of States**. States of the Americas signed it in Montevideo, Uruguay, on December 26, 1933. Its Article 1 says a state “should possess the following qualifications”:",
       {ol:[
         "**A permanent population.** People who live there long-term. There’s no minimum size: some states have only a few thousand people.",
@@ -353,7 +353,7 @@ ICA.addUnit({
         "The **declaratory view** says a state exists as soon as it meets the criteria. Recognition only *declares* a fact. Montevideo’s Article 3 takes this view.",
         "The **constitutive view** says recognition *constitutes*, or creates, the state. Without it, an entity isn’t a full member of the club."
       ]},
-      "Most international lawyers lean toward the declaratory view. But practice keeps the constitutive view alive. Without wide recognition, an entity usually can’t join the UN or have its passports accepted. And recognition is a political choice: governments’ interests shape it, not only the legal checklist.",
+      "Most international lawyers lean toward the declaratory view. But practice keeps the constitutive view alive. Without wide recognition, an entity usually can’t join the UN or have its passports accepted. And recognition is a political choice: governments’ interests shape it as well as the legal checklist.",
       {ex:"In 1931 Japan’s army occupied Manchuria in north-east China. In 1932 Japan set up a new state there called Manchukuo. On paper it had a population, territory and a government. In practice, Japan’s army, not Manchukuo’s own leaders, ran its affairs, including its dealings with other states.\n\nIn 1933 the League of Nations accepted a report that found Manchukuo did not come from a genuine independence movement. The League called on members not to recognize it. Japan then announced it was leaving the League.\n\nMost of the world never recognized Manchukuo. The few governments that did were mostly Japan’s allies and partners. It disappeared at the end of the Second World War in 1945.", label:"Case: Manchukuo, 1932–1945"},
       {h:"Your turn 3"},
       "In your notes, answer two questions about Manchukuo: (a) Which Montevideo criterion did the League’s report call into doubt? (b) What did the League ask its members to do, and why would that matter for Manchukuo’s future? The answers are at the start of the next part."
@@ -496,7 +496,7 @@ ICA.addUnit({
       "A politician says: “By joining this regional trade court, we have given away our sovereignty.” In your notes, write 3–4 sentences giving **both** views from this part. Checklist: (1) what the court can do to the country; (2) the view that joining is an act of sovereignty; (3) the critics’ reply; (4) no side taken unless you give a reason. A model answer is at the start of the next part."
     ]},
     {h:"Westphalia, 1648: the standard story", body:[
-      "**Answer to Your turn 3 (a model).** By joining, the country accepts that the court’s rulings on trade cases bind it, so it has less freedom to act alone in that area. Many lawyers would say this is an exercise of sovereignty, not a loss: the country chose to join and could, in principle, leave. Critics reply that leaving may be so costly that the choice is not real, so some control has been lost in practice. Which view is stronger depends on how easy it would be to leave.",
+      "**Answer to Your turn 3 (a model).** By joining, the country accepts that the court’s rulings on trade cases bind it, so it has less freedom to act alone in that area. Many lawyers would say this is an exercise of sovereignty: the country chose to join and could, in principle, leave. Critics reply that leaving may be so costly that the choice is not real, so some control has been lost in practice. Which view is stronger depends on how easy it would be to leave.",
       "The standard story says the modern system of sovereign states began in 1648. That year, peace treaties were signed in the towns of Münster and Osnabrück, in the region of Westphalia in today’s Germany.",
       "The treaties ended the Thirty Years’ War in the Holy Roman Empire. The Empire was a loose union of hundreds of small lands in today’s Germany and central Europe, under an emperor. They also ended the Eighty Years’ War between Spain and the Dutch Republic.",
       "In the standard story, the **Peace of Westphalia** ended a world in which church, emperor and local rulers all claimed power over the same places. In its place came a world of separate, equal, sovereign states that didn’t interfere in each other’s religion or politics. That is why non-interference is called “Westphalian sovereignty”."
@@ -510,7 +510,7 @@ ICA.addUnit({
         "Sovereign states took shape slowly. They spread worldwide mainly through European empires and, later, decolonization (Lessons 9 and 10)."
       ]},
       "“Westphalian” is still a handy short label for a system of territorial states that claim sovereignty and equality. Just remember it names an idea that grew slowly, not one born in a single year.",
-      {warn:"If a source says “the Peace of Westphalia created the modern state system”, read it as the traditional textbook story, not a settled fact. A more careful version: 1648 became a *symbol* of a system that developed over centuries."}
+      {warn:"If a source says “the Peace of Westphalia created the modern state system”, read it only as the traditional textbook story. A more careful version: 1648 became a *symbol* of a system that developed over centuries."}
     ]},
     {h:"Sovereignty after empire", body:[
       "For most of the world, sovereignty arrived when empires ended in the 20th century. Many new states valued non-interference very highly. It protected them from their former colonial rulers. That is one reason many governments in Africa, Asia and Latin America still defend it strongly.",
@@ -878,7 +878,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"NGOs and global civil society", body:[
-      "**Answers to Your turn 1.** (1) IGO: its members are African states. (2) Not an IGO: its members are football associations, not states. (3) IGO: its members are states. (4) Not an IGO: it is a private, not-for-profit body, not a body of states.",
+      "**Answers to Your turn 1.** (1) IGO: its members are African states. (2) Not an IGO: its members are football associations. (3) IGO: its members are states. (4) Not an IGO: it is a private, not-for-profit body.",
       "A [[ngo|non-governmental organization]] (NGO) is a private, not-for-profit group that is independent of governments and works on a cause. Some work across borders. Examples are the International Committee of the Red Cross (Geneva, 1863), Amnesty International (1961) and Doctors Without Borders (Médecins Sans Frontières, 1971).",
       "NGOs deliver aid, monitor human rights, campaign for new rules and give states expert advice. Together with social movements, they are often called **global civil society**.",
       {warn:"Watch the label. Some groups that call themselves NGOs are in fact set up or funded by governments (sometimes nicknamed GONGOs, “government-organized NGOs”). Ask who funds a group and to whom it answers before trusting the label."}
@@ -984,7 +984,7 @@ ICA.addUnit({
    },
    read:[
     {book:"eir", where:"Chapter 3 “One World, Many Actors” (Carmen Gebhard)", note:"Read it after this lesson. As you read, look for the difference between an “inter-national” and a “trans-national” view of the world."},
-    {book:"ospol", where:"Chapter 14, section 14.2 “Understanding the Different Types of Actors in the International System”", note:"A second, gentler explanation of the different actors."}
+    {book:"ospol", where:"Chapter 14, section 14.2 “Understanding the Different Types of Actors in the International System”", note:"A second, simpler explanation of the different actors."}
    ]
   },
   /* ===================== LESSON 8 · Levels of analysis ===================== */
@@ -1056,7 +1056,7 @@ ICA.addUnit({
         "The state level gives rich detail, but tends to exaggerate how different each state is."
       ]},
       "His “problem” is that you can’t simply add the two pictures together. You need to choose a level for your question, and be clear when you move between them.",
-      {tip:"Levels are not theories. They are places to look. Theories (Unit 25) make claims about which level matters most. Neorealism stresses the system, for example, while some liberal and constructivist theories look closely at what happens inside states."}
+      {tip:"Levels are places to look. Theories (Unit 25) make claims about which level matters most. Neorealism stresses the system, for example, while some liberal and constructivist theories look closely at what happens inside states."}
     ]},
     {h:"Your turn: the end of the Cold War", body:[
       "The Cold War was the long rivalry between the United States and the Soviet Union (Lesson 11 tells its story). Between 1989 and 1991 it ended, without a war between the two. Historians still debate why.",
@@ -1082,7 +1082,7 @@ ICA.addUnit({
         "**Remember who is missing.** A focus on leaders, states and great powers can leave many people out. Feminist and postcolonial scholars point to soldiers, civilians, women, colonized peoples and the everyday work that keeps states running ({{feminism-ir}}, {{postcolonialism-ir}}, Unit 25)."
       ]},
       {warn:"A level of analysis is not a verdict. Saying “the system made war likely” doesn’t excuse the leaders who chose it. And saying “a leader chose war” doesn’t mean the system played no part."},
-      {table:[["Misconception","Closer to the truth"],["Only one level can be right.","Most big events have causes at several levels. The question is how much each matters."],["The system level ignores people.","It sets them aside on purpose, to see patterns that hold whoever is in charge."],["Levels and theories are the same thing.","Levels are where you look. Theories claim which level matters most and why."]]}
+      {table:[["Misconception","Closer to the truth"],["Only one level can be right.","Most big events have causes at several levels. The question is how much each matters."],["The system level ignores people.","It sets them aside to see patterns that hold whoever is in charge."],["Levels and theories are the same thing.","Levels are where you look. Theories claim which level matters most and why."]]}
     ]},
     {h:"Key terms", body:[
       "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
@@ -1349,11 +1349,11 @@ ICA.addUnit({
       "Many newly independent states did not want to be forced to choose sides in the Cold War (Lesson 11). That aim led to the **[[non-aligned-movement|Non-Aligned Movement]]**. Its first summit met in Belgrade, Yugoslavia, in 1961. Its founding leaders included Josip Broz Tito of Yugoslavia, Jawaharlal Nehru of India, Gamal Abdel Nasser of Egypt, Sukarno of Indonesia and Kwame Nkrumah of Ghana. In 1964 developing countries also formed the Group of 77 (G77) at the UN to work together on economic issues.",
       "The new states used their votes in the General Assembly to push against colonialism and racism. They helped put apartheid in South Africa on the UN’s agenda. In 1965 the Assembly adopted a treaty against racial discrimination.",
       "Today people often speak of the [[global-south|Global South]]. The term covers the countries of Africa, Latin America and the Caribbean, and much of Asia and the Pacific. Many of them were once colonies, and most are not among the richest economies.",
-      "It is a political and economic idea, not a strict map. Australia and New Zealand lie in the south but aren’t usually counted, while some countries north of the equator are. Its members differ hugely from each other, so the label is a starting point, not a description of any one country.",
+      "It is a political and economic idea. Australia and New Zealand lie in the south but aren’t usually counted, while some countries north of the equator are. Its members differ hugely from each other, so the label is only a starting point.",
       {key:"In about three decades, a world of empires became a world of many sovereign states. The new states then changed the UN’s agenda."}
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Decolonization happened all at once in 1945.","It came in waves: Asia in the late 1940s, Africa from the 1950s, the Caribbean and the Pacific into the 1980s, and Namibia in 1990."],["Wilson’s self-determination freed the colonies in 1919.","The victors applied it mainly in Europe. Most colonies waited decades."],["Most new states redrew their borders to match their nations.","Most kept colonial borders, partly to avoid endless wars."],["“Global South” is a geographic term.","It is a political and economic grouping, not a line on the map."]]}
+      {table:[["Misconception","Closer to the truth"],["Decolonization happened all at once in 1945.","It came in waves: Asia in the late 1940s, Africa from the 1950s, the Caribbean and the Pacific into the 1980s, and Namibia in 1990."],["Wilson’s self-determination freed the colonies in 1919.","The victors applied it mainly in Europe. Most colonies waited decades."],["Most new states redrew their borders to match their nations.","Most kept colonial borders, partly to avoid endless wars."],["“Global South” is a geographic term.","It is a political and economic grouping."]]}
     ]},
     {h:"Key terms", body:[
       "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",

@@ -584,7 +584,7 @@ ICA.addUnit({
         ],
         [
          "You buy “satin” sheets and feel hot",
-         "You read the cloth name, not the fiber",
+         "You read only the cloth name",
          "Look for the percentages"
         ],
         [
@@ -804,7 +804,7 @@ ICA.addUnit({
      "id": "h1u9-l1-x7",
      "after": 7,
      "type": "explain",
-     "q": "A friend says, “I only buy natural fibers, because synthetic is always bad.” Give a kind, useful answer.",
+     "q": "A friend says, “I only buy natural fibers, because synthetic is always bad.” Give a useful answer.",
      "model": "I love natural fibers too, especially cotton on hot nights. But each fiber has its own jobs. My rain jacket is polyester, and a cotton one would soak through. Synthetic clothes also last long and dry fast. On the other hand, polyester holds smells, and a hot iron can melt it. So I ask what the thing has to do, and then I read the label.",
      "points": [
       "Agrees with something real in the friend’s view",
@@ -1842,7 +1842,7 @@ ICA.addUnit({
       "Says that sizes differ between brands or countries",
       "Says nothing about the friend’s body",
       "Suggests a test by moving",
-      "Is kind, and perhaps a little funny"
+      "Is friendly, and perhaps a little funny"
      ],
      "size": "4–6 sentences"
     }
@@ -2123,7 +2123,7 @@ ICA.addUnit({
         "**C. A US blouse:** “Machine wash cold, gentle cycle. Only non-chlorine bleach when needed. Line dry in shade. Cool iron.”"
        ]
       },
-      "Then answer this: you have one small machine load, and you want to wash **B and C together**. What do you choose?"
+      "Then answer this: you have one machine load, and you want to wash **B and C together**. What do you choose?"
      ]
     },
     {
@@ -2415,7 +2415,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Turn your own labels into one small, friendly guide.",
+    "intro": "Turn your own labels into one guide.",
     "tasks": [
      {
       "t": "Decode three labels",
@@ -2575,7 +2575,7 @@ ICA.addUnit({
     {
      "h": "Pressing without fear",
      "body": [
-      "Ironing is optional. If you like a smooth collar, this is the calm way.",
+      "Ironing is optional. If you like a smooth collar, this is an easy way.",
       {
        "ol": [
         "Check the iron sign on the label. Begin with the lowest heat, and go up.",
@@ -2711,7 +2711,7 @@ ICA.addUnit({
         "Also in 2020, scientists reported on fibers from sea water around the world. Most were natural fibers, such as cotton. Only about 8% were synthetic."
        ]
       },
-      "Research goes on about what they all do there. The easy steps are kind to your clothes anyway:",
+      "Research goes on about what they all do there. The easy steps are good for your clothes anyway:",
       {
        "list": [
         "**Air first.** Hang a sweater or jeans at the window overnight. Wool gets fresh surprisingly well.",
@@ -3035,7 +3035,7 @@ ICA.addUnit({
     "Follow a garment’s day to find where something went wrong",
     "Name the cause from the clues: fiber, heat, movement, time",
     "Choose a fair rescue, or a new use",
-    "Set up one small habit that prevents the next mystery"
+    "Set up one habit that prevents the next mystery"
    ],
    "hook": {
     "q": "A white tablecloth was clean when you put it away in spring. In fall, it has a yellow-brown spot. Nobody has touched it. What’s the best suspect?",
@@ -3101,7 +3101,7 @@ ICA.addUnit({
       },
       "**The cause:** The iron was too hot, or it stayed too long. The surface of the fibers melted a little and became flat, so it reflects light.",
       "**A fair rescue:** Steam and a soft brush may lift the fibers a bit. If they’ve really melted, the shine stays. **The habit:** inside out, low heat, and a thin cloth on top.",
-      "Do you see the pattern? Clues first, then the cause, then the rescue, then a habit. And the ending is honest. Not everything can be saved, and that’s useful to know before you scrub for an hour."
+      "Do you see the pattern? Clues first, then the cause, then the rescue, then a habit. Not everything can be saved, and that’s useful to know before you scrub for an hour."
      ]
     },
     {
@@ -3129,7 +3129,7 @@ ICA.addUnit({
         "**Clues:** What are the two strongest ones?",
         "**Cause:** What happened, and at which step of the trail?",
         "**Rescue:** What would you try first? What wouldn’t you do?",
-        "**Habit:** What one small change prevents it?"
+        "**Habit:** What one change prevents it?"
        ]
       },
       "You may look at the other lessons. Detectives have notebooks. The table “What each stain needs” and the section “Why wool turns into felt” are good places to start.",
@@ -3449,7 +3449,7 @@ ICA.addUnit({
      "points": [
       "Names felting, with warmth and rubbing as the cause",
       "Explains the white fluff separately",
-      "Is honest that it can’t go back",
+      "Says that it can’t go back",
       "Offers a new use or a habit"
      ],
      "size": "4–6 sentences"
@@ -3472,7 +3472,7 @@ ICA.addUnit({
      {
       "t": "One habit for one month",
       "how": [
-       "Look at your case, and choose one small habit that would prevent it.",
+       "Look at your case, and choose one habit that would prevent it.",
        "Tie it to something you already do. For example: “When I take off my sports shirt, I hang it up at once.”",
        "Write it on a clothespin or a piece of paper near your laundry."
       ],
