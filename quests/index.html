@@ -24,17 +24,17 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
-<script src="../shared/catalog.js?v=h72e5391c5f"></script>
-<script src="../shared/engine.js?v=h05c4f07f75"></script>
+<script src="../shared/catalog.js?v=h0f621c68dc"></script>
+<script src="../shared/engine.js?v=h4980555274"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
 <script src="../shared/score.js?v=hf9848f8c26"></script>
 <script src="../shared/theme.js?v=h86a89d2234"></script>
 <script src="../shared/prizes.js?v=hd9f3f3c9c7"></script>
 <link rel="stylesheet" href="../shared/adventure.css?v=hfc1b411977">
-<script src="../shared/gamesystem.js?v=hdd7a44ad26"></script>
+<script src="../shared/gamesystem.js?v=hf484cd3583"></script>
 <script src="../shared/advpick.js?v=h5ea13cd4bb"></script>
-<script src="../shared/advlink.js?v=h082e414af3"></script>
+<script src="../shared/advlink.js?v=he19e04febc"></script>
 <script src="props.js?v=hb47f118aba"></script>
 <script src="../data/story.js?v=hdf45bac84b"></script>
 <script src="../data/story-audio.js?v=hdacab736b4"></script>
@@ -83,6 +83,15 @@
 .unithero .icon.cic{width:64px;height:64px;font-size:inherit}
 .ptable{width:100%;border-collapse:collapse}.ptable td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.ptable .pmark{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
 .dkgo .btn{justify-content:center;text-align:center}
+.nxs{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:100%;box-sizing:border-box;padding:11px 16px 13px;text-align:center;line-height:1.3;font-size:1.08em;text-wrap:balance}
+.nxs small{font-size:.76em;font-weight:600;opacity:.95}.nxs .nw{white-space:nowrap}
+.nxend{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.nxq{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:8px;text-align:center}
+.nxq a,.nxq button{background:none;border:0;padding:8px 10px;min-height:40px;box-sizing:border-box;font:inherit;font-size:.95em;color:var(--lupine);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ctr{text-align:center}.almost{text-align:center;border:1.5px solid var(--line);border-radius:14px;background:var(--panel);padding:12px 14px}
+.stp{display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap;font-size:.86em;margin:0 0 6px;color:var(--soft)}
+.stp .d{color:var(--ok);font-weight:700}.stp .n{background:var(--espresso);color:var(--bg);border-radius:99px;padding:3px 11px;font-weight:700}.stp i{opacity:.5;font-style:normal}
+@media(max-width:600px){.partnav .tabs{display:flex;gap:4px}.partnav .tabs button{flex:1 1 auto;padding:7px 5px;font-size:.8em;gap:3px;white-space:nowrap}#dkgame .gs-panel button{padding-top:10px;padding-bottom:10px}}
 .printlink{justify-self:center;text-align:center}
 </style>
 </head>
@@ -96,7 +105,7 @@ var OS = [["win","Windows"],["mac","Mac"],["chromeos","Chromebook"],["phone","Ph
 /* First visit: show steps for the device in hand (the learner's own choice is remembered after that). */
 function guessOS(){ var u = navigator.userAgent || ""; if (/Android|iPhone|iPad|iPod|Mobile/i.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1)) return "phone"; if (/CrOS/.test(u)) return "chromeos"; if (/Macintosh|Mac OS X/.test(u)) return "mac"; return "win"; }
 var APPS = [["ms","Microsoft 365"],["google","Google"],["libre","LibreOffice"],["apple","Apple"]];
-var PART = [["learn","Learn"],["try","Try"],["apply","Apply"],["check","Check"],["read","Read"]];
+var PART = [["learn","Learn"],["try","Practice"],["apply","Apply"],["check","Quiz"],["read","Read"]];
 var curPart = "learn";
 
 function setTitle(t){ document.title = t === "Courses" ? "Courses · IT CHICK Academy" : t + " · Courses"; bar.querySelector(".title").textContent = t; }
@@ -106,7 +115,7 @@ function lessonIndex(l){ var ls = ICA.unitLessons(l.unit); return ls.indexOf(l);
 /* ---------- track list ---------- */
 function home(){
   setTitle("Courses");
-  var st = ICA.load(), chosen = st.tracks, h = '<div class="stack"><div><div class="eyebrow">Courses</div><h1>Your courses</h1><p class="muted">Most lessons have five parts: Learn, Try, Apply, Check and Read. The reading is from free textbooks.</p></div><div class="row"><button type="button" class="btn" id="chcourses">Change my courses</button></div>';
+  var st = ICA.load(), chosen = st.tracks, h = '<div class="stack"><div><div class="eyebrow">Courses</div><h1>Your courses</h1><p class="muted">Most lessons have five parts: Learn, Practice, Apply, Quiz and Read. The reading is from free textbooks.</p></div><div class="row"><button type="button" class="btn" id="chcourses">Change my courses</button></div>';
   var ids = Object.keys(ICA.tracks).sort(function(a,b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
   var mine = ids.filter(function(id){ return chosen.indexOf(id) > -1; }), rest = ids.filter(function(id){ return chosen.indexOf(id) < 0; });
   if (!mine.length) h += '<div class="card">You haven’t chosen any courses yet. Every course is listed below. Tap <b>Change my courses</b> to choose yours.</div>';
@@ -433,44 +442,63 @@ document.addEventListener("click", function(e){
   a.play().catch(function(){});
   img.classList.remove("meow"); void img.offsetWidth; img.classList.add("meow");
 });
-/* "Before you start" opens once per lesson: the first time the learner opens it (Dec 2026). A lesson they have
-   already started (cards, Learn, Try, Apply or Check) or seen the pop-up for never shows it again; the reading
-   card or chip at the top of the lesson stays. It lists only the lesson's own `read:` entries. */
-/* the very first lesson of a new learner opens without the pop-up (24 Dec 2026) */
-function firstEver(id){ var ls = ICA.load().lessons; return !Object.keys(ls).some(function(k){ return k !== id && !firstOpen(ICA.lessonState(k)); }); }
-function firstOpen(s){ return !s.readSeen && !s.readDone && !s.learn && !s.card && !s.done && !s.check && !s.applyDone && !Object.keys(s.tries || {}).length && !Object.keys(s.apply || {}).some(function(k){ return s.apply[k]; }); }
-function readingSheet(l, first){
+/* The reading sheet opens from the reading card or chip at the top of a lesson. (It used to open by itself before each new lesson; removed 25 Dec 2026: the reading is optional.) */
+function readingSheet(l){
   var s = ICA.lessonState(l.id), gs = readGroups(l);
   var note = l.guide ? '<p class="small muted">The lesson here is a study guide written to go with this reading: the same ideas in plain words, plus practice. Reading the book gives you the full version.</p>' : '<p class="small muted">The lesson here teaches everything you need. The reading is the textbook’s version of the same topic: a second explanation, and a stable reference to come back to.</p>';
-  var mark = '<button class="btn'+(first ? '' : ' primary')+'" data-readmark="'+l.id+'">'+(s.readDone ? "Read ✓" : "I’ve done the reading")+'</button>';
-  ICA.sheet('<div class="eyebrow">'+(first ? "Before you start" : "Reading")+'</div><h2>'+(first ? 'Reading for' : 'Read this for')+' “'+esc(l.title)+'”</h2>'+(first ? note + '<div class="row"><button class="btn primary" data-close>Start the lesson</button>'+mark+'</div>' : '')+
+  var mark = '<button class="btn'+' primary'+'" data-readmark="'+l.id+'">'+(s.readDone ? "Read ✓" : "I’ve done the reading")+'</button>';
+  ICA.sheet('<div class="eyebrow">'+"Reading"+'</div><h2>'+'Read this for'+' “'+esc(l.title)+'”</h2>'+
     gs.map(function(g){ var b = g.b; return '<div class="card stack"><b>'+esc(b.title||"")+'</b><span class="small muted">'+esc(b.by||"")+' · '+esc(b.ed||"")+' · '+esc(b.fmt||"")+'</span><ol class="readlist">'+g.items.map(function(r){ return "<li>"+md(r.where)+(r.note ? '<br><span class="small muted">'+md(r.note)+"</span>" : "")+readHere(r, l)+"</li>"; }).join("")+'</ol>'+(b.url ? '<a class="small" href="'+esc(b.url)+'" target="_blank" rel="noopener">Open the book’s official page</a>' : '')+'</div>'; }).join("")+
     /* searching in a PDF only matters for books that don't open in the Reader */
     (function(){ var out = l.read.some(function(r){ return !readSecs(r).length; }), tips = (out ? '<li>In the PDF, use the contents page, or search (Ctrl+F, or the search button in your reader) for the section title.</li><li>Audiobook narrations usually follow the same chapter numbers.</li>' : '')+(l.read.some(function(r){ return /Background reading/i.test(r.where); }) ? '<li>“Background reading” means the book only touches on this topic: useful context, but the lesson doesn’t depend on it.</li>' : ''); return tips ? '<div class="howfind"><b>'+(out ? 'How to find it' : 'Good to know')+'</b><ul style="margin:6px 0 0;padding-left:18px">'+tips+'</ul></div>' : ''; })()+
-    (first ? '' : note + '<div class="row">'+mark+'<button class="btn" data-close>Close</button></div>')+
-    (first ? '<label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="noreadpop"> Don’t show this pop-up when lessons open (the reading card stays at the top)</label>' : ''), function(sh){
+    note + '<div class="row">'+mark+'<button class="btn" data-close>Close</button></div>',
+    function(sh){
       sh.addEventListener("click", function(e){
         var m = e.target.closest("[data-readmark]"); if (m){ s.readDone = Date.now(); ICA.save(); ICA.closeSheet(); ICA.toast("Reading marked as done"); lesson(l.id, curPart); }
       });
-      var nb = sh.querySelector("#noreadpop"); if (nb) nb.addEventListener("change", function(){ ICA.load().settings.readPop = nb.checked ? "off" : "on"; ICA.save(); });
     });
-  if (first){ s.readSeen = 1; ICA.save(); }
 }
 
 /* ---------- one lesson ---------- */
+/* The practice is done when every question is solved OR the lesson's games are won (owner, 25 Dec 2026: the games are an alternative to the questions).
+   A win is kept by shared/advlink.js in arcade.adv[unit].clear[lesson] */
+function allTried(l){ var s = ICA.lessonState(l.id); return (l.try||[]).every(function(x){ return s.tries[x.id]; }); }
+function played(l){ var a = ((ICA.load().arcade || {}).adv || {})[l.unit]; return !!(a && a.clear && a.clear[l.id]); }
 function partDone(l, k){
   var s = ICA.lessonState(l.id);
   if (k === "learn") return !!s.learn;
-  if (k === "try") return (l.try||[]).every(function(x){ return s.tries[x.id]; });
+  if (k === "try") return allTried(l) || played(l);
   if (k === "apply") return !!s.applyDone;
   if (k === "check") return !!s.check;
   return false;
 }
-function maybeComplete(l){
+function maybeComplete(l, shown){   /* shown: the page itself says "Lesson complete", so no message on top of it */
   var s = ICA.lessonState(l.id);
-  if (!s.done && partDone(l,"learn") && partDone(l,"try") && partDone(l,"check")){ s.done = Date.now(); ICA.save(); ICA.toast("Lesson complete ✓"); if (ICA.lessonCompleted) ICA.lessonCompleted(l.id); if (window.ICATheme) ICATheme.flourish(); return true; }
+  if (!s.done && partDone(l,"learn") && partDone(l,"try") && partDone(l,"check")){ s.done = Date.now(); ICA.save(); if (!shown) ICA.toast("Lesson complete ✓"); if (ICA.lessonCompleted) ICA.lessonCompleted(l.id); if (window.ICATheme) ICATheme.flourish(); return true; }
   return false;
 }
+/* ---------- "Next step": one brown button that looks the same everywhere and names where it goes (owner, 25 Dec 2026) ---------- */
+function nxLabel(small, t){ var a = String(t).trim().split(" "), last = a.pop(); return '<small>'+small+'</small><span>'+esc(a.join(" "))+(a.length ? " " : "")+'<span class="nw">'+esc(last)+' <span aria-hidden="true">→</span></span></span>'; }
+function nxBtn(attr, t, small){ return '<button type="button" class="btn primary nxs" '+attr+'>'+nxLabel(small || "Next step", t)+'</button>'; }
+function nxLink(href, t){ return '<a class="btn primary nxs" href="'+href+'">'+nxLabel("Next step", t)+'</a>'; }
+function quiet(items){ items = items.filter(Boolean); return items.length ? '<div class="nxq">'+items.join("")+'</div>' : ''; }
+var STEP = {learn:"The cards", "try":"Practice", apply:"Apply it in your world", check:"Quiz"};
+/* what comes after each part. After the quiz, Apply is not asked for again: it is optional */
+var AFTER = {learn:["try","apply","check"], "try":["apply","check","learn"], apply:["check","try","learn"], check:["learn","try"], read:["learn","try","apply","check"]};
+function stepAfter(l, at){ return (AFTER[at] || []).filter(function(k){ return !partDone(l, k); })[0] || null; }
+/* the lesson after this one: {href, t, less: "Lesson 2"}; then the unit checkpoint, the next unit, the capstone, and last the other courses */
+function afterLesson(l){ var ls = ICA.unitLessons(l.unit), nx = ls[lessonIndex(l) + 1], u = ICA.unitById[l.unit]; if (nx) return {href:"#"+nx.id, t:"Lesson "+nx.n+": "+nx.title, less:"Lesson "+nx.n};
+  if (u.checkpoint && !ICA.lessonState(u.id+"-cp").check) return {href:"#"+u.id+"-cp", t:"Unit checkpoint", less:"the unit checkpoint"}; return afterUnit(u); }
+function afterUnit(u){ var nx = Object.keys(ICA.unitById).map(function(k){ return ICA.unitById[k]; }).filter(function(x){ return x.track === u.track && x.n > u.n; }).sort(function(a, b){ return a.n - b.n; })[0], c = (ICA.capstones || {})[u.track];
+  if (nx) return {href:"#"+nx.id, t:"Unit "+nx.n+": "+nx.title, less:"Unit "+nx.n}; if (c) return {href:"#"+c.id, t:"Capstone: "+c.title, less:"the capstone"}; return {href:"#", t:"Choose another course", less:"other courses"}; }
+function nextStep(l, at){ var k = stepAfter(l, at); if (k) return nxBtn('data-go="'+k+'"', STEP[k]); var n = afterLesson(l); return nxLink(n.href, n.t); }
+function stepLine(l, now){ return '<div class="stp" role="img" aria-label="Steps in this lesson: Learn, Practice, Apply, Quiz">'+["learn","try","apply","check"].map(function(k){ return '<span class="'+(k === now ? "n" : partDone(l, k) ? "d" : "")+'">'+(k !== now && partDone(l, k) ? "✓ " : "")+({learn:"Learn","try":"Practice",apply:"Apply",check:"Quiz"})[k]+'</span>'; }).join("<i>›</i>")+'</div>'; }
+/* under the quiz result (and on the Read page): is the lesson done, and if not, what is left */
+function lessonEnd(l, at){ var u = ICA.unitById[l.unit], n = afterLesson(l), h;
+  if (ICA.lessonDone(l.id)){ var p = ICA.unitProgress(l.unit); h = '<div class="done-banner ctr"><b>Lesson complete ✓</b><br>'+p.done+' of '+p.total+' lessons done in this unit</div>'+nxLink(n.href, n.t)+quiet(['<a href="#'+u.id+'">Back to the unit</a>']); }
+  else { var left = ["learn","try","check"].filter(function(k){ return !partDone(l, k); }), nm = {learn:"the cards", "try":"the practice", check:"the quiz"}, few = left.map(function(k){ return nm[k]; }), what = few.length > 1 ? few.slice(0, -1).join(", ")+" and "+few[few.length - 1]+" are" : few[0]+" is";
+    h = (at === "check" ? '<div class="almost"><b>Almost done!</b><br>Only '+what+' left in this lesson.</div>' : '')+nextStep(l, at)+quiet([at === "check" ? '<a href="'+n.href+'">Go to '+esc(n.less)+' without '+(few.length > 1 ? "them" : "it")+'</a>' : '', '<a href="#'+u.id+'">Back to the unit</a>']); }
+  return '<div class="nxend">'+h+'</div>'; }
 function lesson(id, part){
   var l = ICA.lessons[id], u = ICA.unitById[l.unit], t = trackOf(u.track);
   setTitle(l.exit ? "Unit "+u.n+", Lesson "+l.n : l.title);   /* exit: a lesson about an unsafe home; keep its title out of the browser tab and history */
@@ -483,20 +511,9 @@ function lesson(id, part){
   h += '<button class="report" data-report="Lesson: '+esc(l.title)+' ('+curPart+')">Report a mistake in this lesson</button></div>';
   app.innerHTML = h;
   renderPart(l);
+  if (maybeComplete(l)) renderPart(l);   /* won its games and passed its quiz before the games counted as practice */
 }
-function nextPartBtn(l, after){
-  var order = ["learn","try","apply","check"].concat(hasRead(l) ? ["read"] : []), i = order.indexOf(after);
-  if (i < order.length-1) return '<div class="lessonnav"><span></span><button class="btn primary" data-go="'+order[i+1]+'">Next: '+PART.filter(function(p){ return p[0] === order[i+1]; })[0][1]+' →</button></div>';
-  return nextLessonNav(l);
-}
-function nextLessonNav(l){
-  var ls = ICA.unitLessons(l.unit), i = lessonIndex(l), nx = ls[i+1];
-  return '<div class="lessonnav"><a class="btn" href="#'+l.unit+'">Back to the unit</a>'+(nx ? '<a class="btn primary" href="#'+nx.id+'">Next lesson: '+esc(nx.title)+' →</a>' : (ICA.unitById[l.unit].checkpoint ? '<a class="btn primary" href="#'+l.unit+'-cp">Unit checkpoint →</a>' : ''))+'</div>';
-}
-function completeBanner(l){
-  if (!ICA.lessonDone(l.id)) return "";
-  return '<div class="done-banner"><b>Lesson complete ✓</b> You can come back to any part whenever you like.</div>';
-}
+function nextPartBtn(l, after){ return '<div class="nxend">'+nextStep(l, after)+'</div>'; }
 function renderPart(l){
   var el = document.getElementById("part"), s = ICA.lessonState(l.id), h = "";
   el.onclick = null;
@@ -506,25 +523,28 @@ function renderPart(l){
   if (curPart === "learn" && cardMode()){ deck(l, el); return; }
   if (curPart === "learn"){
     h = '<div class="spread small"><span></span><button class="linkbtn" data-view="cards">Show as cards</button></div>' + (l.guide ? '<div class="guidehead"><b>'+ICA.cic("ui-read", "bare")+' Study guide</b><span class="small">This guide goes with the textbook reading above. Read the guide’s first box, then the book section, then the rest of the guide. Or use the guide on its own as a quick summary.</span></div>' : '')+'<div class="prose">'+l.learn.map(function(sec){ return (sec.h ? "<h3>"+md(sec.h)+"</h3>" : "")+ICA.blocks(sec.body); }).join("")+'</div>';
-    h += s.learn ? nextPartBtn(l,"learn") : '<div class="lessonnav"><span class="small muted">'+(l.guide ? "Done with the guide?" : "Finished reading?")+'</span><button class="btn primary" data-readdone>'+(l.guide ? "Done. On to Try →" : "I’ve read this. On to Try →")+'</button></div>';
+    h += s.learn ? nextPartBtn(l,"learn") : '<div class="nxend">'+nxBtn("data-readdone", STEP[stepAfter(l, "learn") || "try"], l.guide ? "Done with the guide? Next step" : "Finished reading? Next step")+'</div>';
     el.innerHTML = h;
   } else if (curPart === "try"){
     var n = (l.try||[]).length, done = (l.try||[]).filter(function(x){ return s.tries[x.id]; }).length;
-    el.innerHTML = '<div id="trygame"></div><div id="tryall"><p class="muted">Practice with instant feedback. Wrong answers explain what went wrong, and there’s no penalty for trying again.</p><p class="small"><b id="trycount">'+done+'</b> of '+n+' done</p><div id="tries" class="stack"></div><div id="trynav"></div></div>';
+    el.innerHTML = '<div id="trygame"></div><div id="trytop"></div><div id="tryall"><p class="muted">Practice with instant feedback. Wrong answers explain what went wrong, and there’s no penalty for trying again.</p><p class="small"><b id="trycount">'+done+'</b> of '+n+' done</p><div id="tries" class="stack"></div><div id="trynav"></div></div>';
     var box = document.getElementById("tries"), all = document.getElementById("tryall"), at = {};
     /* first the choice: the game system (shared/advlink.js) or the normal questions. Once something is done, both are there */
-    var game = window.AdvLink && AdvLink.panel(document.getElementById("trygame"), l, {done:s.tries, normal:done ? 0 : n, onNormal:function(){ all.hidden = false; var b = document.querySelector("#trygame [data-normal]"); if (b) b.remove(); all.scrollIntoView({block:"start"}); }, onEnd:function(){ all.hidden = false; }, onSolved:function(ex, first){ if (at[ex.id]) at[ex.id](first); }});
-    if (game && !done) all.hidden = true;
+    var game = window.AdvLink && AdvLink.panel(document.getElementById("trygame"), l, {done:s.tries, again:played(l), normal:done || played(l) ? 0 : n, onNormal:function(){ all.hidden = false; var b = document.querySelector("#trygame [data-normal]"); if (b) b.remove(); all.scrollIntoView({block:"start"}); }, onEnd:function(){ markTabs(l); maybeComplete(l); top(); }, onSolved:function(ex, first){ if (at[ex.id]) at[ex.id](first); }});
+    if (game && (!done || (played(l) && !allTried(l)))) all.hidden = true;
+    /* practice done (games or questions): the next step comes right under the game system; the questions stay one tap away */
+    function top(){ if (!partDone(l, "try")) return; var t = document.getElementById("trytop"); t.innerHTML = '<div class="nxend">'+nextStep(l, "try")+(all.hidden ? quiet(['<button type="button" data-showall>Answer the questions, too</button>']) : '')+'</div>'; document.getElementById("trynav").innerHTML = "";
+      var sh = t.querySelector("[data-showall]"); if (sh) sh.onclick = function(){ all.hidden = false; sh.parentNode.remove(); all.scrollIntoView({block:"start"}); }; }
     /* what is still open comes first ("Practice (1 left)" used to show it at the very end); solved questions follow under a line of their own */
     var isDone = function(x){ return s.tries[x.id]; }, some = done && done < n;
     (some ? l.try.filter(function(x){ return !isDone(x); }).concat(l.try.filter(isDone)) : l.try||[]).forEach(function(ex, k){
       if (some && k === n - done) box.insertAdjacentHTML("beforeend", '<h3 class="trydone">'+(done === 1 ? "You already solved this one" : "You already solved these")+'</h3>');
       var d = document.createElement("div"); box.appendChild(d);
-      var solvedEx = function(first){ s.tries[ex.id] = first ? 1 : 2; ICA.save(); var c = (l.try||[]).filter(function(x){ return s.tries[x.id]; }).length; document.getElementById("trycount").textContent = c; if (c === n){ document.getElementById("trynav").innerHTML = nextPartBtn(l,"try"); maybeComplete(l); markTabs(l); } };
+      var solvedEx = function(first){ s.tries[ex.id] = first ? 1 : 2; ICA.save(); var c = (l.try||[]).filter(function(x){ return s.tries[x.id]; }).length; document.getElementById("trycount").textContent = c; if (c === n && !played(l)){ document.getElementById("trytop").innerHTML = ""; maybeComplete(l); document.getElementById("trynav").innerHTML = nextPartBtn(l,"try"); } markTabs(l); };
       ICA.exercise(d, ex, {onSolved:solvedEx});
       at[ex.id] = function(first){ if (!s.tries[ex.id]) solvedEx(first); d.innerHTML = '<div class="card" style="text-align:center"><b>Done on your game system ✓</b><br><button class="linkbtn" type="button">See the normal question</button></div>'; d.querySelector("button").onclick = function(){ d.innerHTML = ""; ICA.exercise(d, ex, {onSolved:solvedEx}); }; };
     });
-    if (done === n) document.getElementById("trynav").innerHTML = nextPartBtn(l,"try");
+    top();
   } else if (curPart === "apply"){
     var a = l.apply || {tasks:[]}, os = ICA.load().settings.os || guessOS();
     h = '<div class="prose"><p>'+md(a.intro||"Now do it for real on your own device.")+'</p></div>';
@@ -544,12 +564,13 @@ function renderPart(l){
     if (a.proof){ var pv = s.proof == null ? -1 : s.proof;
       h += '<div class="callout key"><b class="h">Proof for yourself</b>'+md(a.proof)+'<div class="selfcheck"><span class="small">Could you show this now?</span><div class="seg3" role="group" aria-label="Could you show this now?">'+
         [["0","Not yet"],["1","Partly"],["2","Yes"]].map(function(o){ return '<button type="button" data-proof="'+o[0]+'" aria-pressed="'+(+o[0] === pv)+'">'+o[1]+'</button>'; }).join("")+'</div><span class="small muted">Just for you: it goes into <a href="../forge/index.html#portfolio/'+l.unit+'">your portfolio</a>.</span></div></div>'; }
-    h += '<div class="lessonnav"><button class="btn" data-later>I’ll do this later</button><button class="btn primary" data-applydone>'+(s.applyDone ? "Done ✓ · Next: Check →" : "Done. Next: Check →")+'</button></div>';
+    var ak = stepAfter(l, "apply"), an = afterLesson(l), at2 = ak ? STEP[ak] : an.t;
+    h += '<div class="nxend">'+nxBtn("data-applydone", at2, s.applyDone ? "Next step" : "All done? Next step")+(s.applyDone ? '' : quiet(['<button type="button" data-later>Do this later, go to '+(ak === "check" ? "the quiz" : ak === "try" ? "the practice" : ak === "learn" ? "the cards" : esc(an.less))+'</button>']))+'</div>';
     el.innerHTML = h;
   } else if (curPart === "check"){
-    checkQuiz(el, l.id, ICA.lessonBank(l.id), function(score, of){ s.check = {best:Math.max(score, s.check ? s.check.best : 0), of:of, last:score}; ICA.save(); var c = maybeComplete(l); markTabs(l); return c; }, function(){ return completeBanner(l) + nextLessonNav(l); });
+    checkQuiz(el, l.id, ICA.lessonBank(l.id), function(score, of){ s.check = {best:Math.max(score, s.check ? s.check.best : 0), of:of, last:score}; ICA.save(); var c = maybeComplete(l, true); markTabs(l); return c; }, function(){ return lessonEnd(l, "check"); });
   } else if (curPart === "read"){
-    el.innerHTML = (l.read && l.read.length ? '<p class="muted">This lesson is based on free, legal textbooks. Reading the section below gives you the same ideas in more depth.</p><div class="stack">'+l.read.map(bookRef).join("")+'</div>' : '')+srcList(l.sources)+completeBanner(l)+nextLessonNav(l);
+    el.innerHTML = (l.read && l.read.length ? '<p class="muted">This lesson is based on free, legal textbooks. Reading the section below gives you the same ideas in more depth.</p><div class="stack">'+l.read.map(bookRef).join("")+'</div>' : '')+srcList(l.sources)+lessonEnd(l, "read");
   }
 }
 function markTabs(l){ ICA.$$(".tabs [data-part]").forEach(function(b){ var k = b.getAttribute("data-part"), ck = b.querySelector(".ck"); if (partDone(l,k) && !ck) b.insertAdjacentHTML("afterbegin",'<span class="ck" aria-label="done">✓</span>'); }); }
@@ -570,7 +591,7 @@ var ANS_RE = /^\s*(\*\*)?\s*Answers? (to|for) (Your turn|Try it)/i, TURN_RE = /^
 function blockHead(b){ if (b == null) return ""; if (typeof b === "string") return b; if (b.h) return b.h; if (b.ex != null || b.code !== undefined) return b.label || ""; return ""; }
 function isAnswer(b){ return ANS_RE.test(blockHead(b)); }
 function isTurn(b){ return TURN_RE.test(blockHead(b)); }
-window.ICA_buildDeck = function(l){ return buildDeck(l); };   /* for tools/tests */
+window.ICA_buildDeck = function(l){ return buildDeck(l); }; window.ICA_afterUnit = function(u){ return afterUnit(u); };   /* for tools/tests */
 function buildDeck(l){
   var cards = [{k:"intro"}];
   if (l.hook) cards.push({k:"hook"});
@@ -618,15 +639,28 @@ function deck(l, el){
   function slim(on, open){ page.classList.toggle("dkslim", on && !open); page.classList.toggle("dkopen", on && !!open); menu.hidden = !on; menu.setAttribute("aria-expanded", on && open ? "true" : "false"); menu.lastElementChild.textContent = open ? "▴" : "▾"; }
   menu.onclick = function(){ slim(true, menu.getAttribute("aria-expanded") !== "true"); window.scrollTo(0, 0); };
   /* Mugi at the end of the cards. The questions can be played on the game system or answered one by one, so she names both (owner, 24 Dec 2026). game: this lesson has games; played: they come back from one */
-  function endSay(left, game, played){ var t, sp, q = left === 1 ? "the last question" : "the "+left+" questions";
-    if (!left) t = sp = "That’s all the practice! Next: try it for real, then take a short quiz.";
+  function endSay(left, game, played, k){ var t, sp, q = left === 1 ? "the last question" : "the "+left+" questions";
+    if (!left && (k !== "apply" || partDone(l, "check"))){ t = k === "check" ? "That’s all the practice! Next: a short quiz." : k === "apply" ? "That’s all the practice! Next: try it for real." : "That’s all the practice!"; sp = ""; }
+    else if (!left) t = sp = "That’s all the practice! Next: try it for real, then take a short quiz.";
     else if (played){ t = (left === 1 ? "1 practice question is" : left+" practice questions are")+" left. Then take a short quiz."; sp = "There’s a little practice left. Then take a short quiz."; }
     else if (game){ t = "Now practice! Play on your game system, or answer "+q+" one by one. Then take a short quiz."; sp = "Now practice! Play on your game system, or answer the questions one by one. Then take a short quiz."; }
     else { t = "Now answer "+q+", then take a short quiz."; sp = "There’s a little practice left. Then take a short quiz."; }
     if (left === 1 && game && !played) t = "Now practice! Play on your game system, or answer the last question. Then take a short quiz.";
     var head = played ? "Nice playing! 🎉" : "You finished the cards! 🎉";
-    return ICA.mugi("yay", '<p><b>'+head+'</b></p><p class="small">'+t+'</p>', {cls:"mpop", say:[head.replace(" 🎉", ""), sp]}); }
+    return ICA.mugi("yay", '<p><b>'+head+'</b></p><p class="small">'+t+'</p>', {cls:"mpop", say:[head.replace(" 🎉", ""), sp].filter(Boolean)}); }
   function nTries(){ return (l.try || []).filter(function(x){ return !s.tries[x.id]; }).length; }
+  /* the card after the last one: first the practice (game system or questions), then one "Next step" button */
+  function endCard(back){
+    var G = document.getElementById("dkgame"), go = box.querySelector(".dkgo"), done = partDone(l, "try"), left = nTries(), can = !!window.AdvLink && AdvLink.list(l, s.tries).length > 0, k = stepAfter(l, "learn");
+    document.getElementById("dkend").innerHTML = stepLine(l, k)+endSay(done ? 0 : left, can, back, k);
+    function panel(){ return AdvLink.panel(G, l, {done:s.tries, again:played(l), normal:done ? 0 : left, onNormal:function(){ curPart = "try"; renderPart(l); var b = document.querySelector("#trygame [data-normal]"); if (b) b.click(); else window.scrollTo(0, 0); },
+      onSolved:function(ex, first){ s.tries[ex.id] = s.tries[ex.id] || (first ? 1 : 2); ICA.save(); }, onEnd:function(){ markTabs(l); maybeComplete(l); endCard(true); window.scrollTo(0, 0); }}); }
+    G.innerHTML = ""; if (can && !done) panel();
+    go.innerHTML = (done ? nextStep(l, "learn") : can ? '' : nxBtn('data-go="try"', left === 1 ? "Practice: 1 question" : "Practice: "+left+" questions"))+
+      quiet([done && k === "apply" ? '<button type="button" data-go="check">Apply it later, go to the quiz</button>' : !done ? '<button type="button" data-go="check">Skip to the quiz</button>' : '', done && can ? '<button type="button" id="dkplay">'+(played(l) ? "Play again" : "Play it on your game system")+'</button>' : '', '<button type="button" id="dkagain">Go through the cards again</button>']);
+    var pl = document.getElementById("dkplay"); if (pl) pl.onclick = function(){ panel(); var b = G.querySelector("[data-play]"); if (b) b.click(); };
+    document.getElementById("dkagain").onclick = function(){ show(0, -1); };
+  }
   function show(k, dir){
     i = Math.max(0, Math.min(cards.length - 1, k)); s.card = i; ICA.save();
     var c = cards[i], h = "";
@@ -646,8 +680,7 @@ function deck(l, el){
     } else {
       s.learn = 1; ICA.save(); markTabs(l);
       var left = nTries();
-      h = '<div id="dkend">'+endSay(left, false)+'</div>' +
-        '<div id="dkgame" style="margin:0 0 12px"></div><div class="stack dkgo">'+(left ? '<button class="btn primary" data-go="try">Practice ('+left+' left) →</button>' : '')+'<button class="btn'+(left ? '' : ' primary')+'" data-go="apply">Apply it in your world →</button><button class="btn" data-go="check">Quiz yourself →</button><button class="btn" id="dkagain">↺ Go through the cards again</button></div>';
+      h = '<div id="dkend"></div><div id="dkgame"></div><div class="dkgo"></div>';
     }
     box.innerHTML = '<div class="card lcard">'+h+'</div>';
     if (c.k === "ex"){
@@ -657,13 +690,12 @@ function deck(l, el){
       };
       ICA.exercise(document.getElementById("dkex"), c.ex, {onSolved:solvedEx});
     }
-    if (c.k === "end" && window.AdvLink && AdvLink.panel(document.getElementById("dkgame"), l, {done:s.tries, onSolved:function(ex, first){ s.tries[ex.id] = s.tries[ex.id] || (first ? 1 : 2); ICA.save(); markTabs(l); maybeComplete(l); }, onEnd:function(){ var b = box.querySelector('[data-go="try"]'), n = nTries(); if (b){ if (n) b.textContent = "Practice (" + n + " left) →"; else b.remove(); } document.getElementById("dkend").innerHTML = endSay(n, true, true); }}) && nTries()) document.getElementById("dkend").innerHTML = endSay(nTries(), true);
+    if (c.k === "end"){ maybeComplete(l); endCard(false); }
     slim(i > 0, false);
     document.getElementById("dkbar").style.width = (100 * i / (cards.length - 1)) + "%";
     document.getElementById("dkpos").textContent = (i + 1) + " / " + cards.length;
     document.getElementById("dkprev").disabled = i === 0;
     document.getElementById("dkstart").style.visibility = i === 0 ? "hidden" : "visible";
-    var ag = document.getElementById("dkagain"); if (ag) ag.onclick = function(){ show(0, -1); };
     var nx = document.getElementById("dknext"); nx.style.visibility = i === cards.length - 1 ? "hidden" : "visible";
     nx.textContent = i === 0 ? "Let’s go →" : i === cards.length - 2 ? "Finish ✓" : "Next →";
     if (dir) { var top = el.getBoundingClientRect().top + window.scrollY - 70; if (window.scrollY > top) window.scrollTo(0, top); }
@@ -697,7 +729,8 @@ function checkQuiz(el, key, qs, onFinish, after){
   function finish(){
     onFinish(score, order.length);
     var pct = Math.round(score/order.length*100);
-    el.innerHTML = '<div class="card stack"><div class="eyebrow">Result</div><h2>'+score+' of '+order.length+'</h2><p>'+(pct === 100 ? "Every one right." : pct >= 70 ? "Solid. Review the ones you missed whenever you like." : "Good start. Each explanation is worth a second read, and you can retake this any time.")+'</p><p class="small muted">Every question also goes into the Arcade, so you’ll meet them again in review.</p><div class="row"><button class="btn" data-qagain>Retake</button></div></div>'+(after ? after() : "");
+    el.innerHTML = '<div class="card stack ctr"><div class="eyebrow">Result</div><h2>'+score+' of '+order.length+'</h2><p>'+(pct === 100 ? "Every one right." : pct >= 70 ? "Solid. Review the ones you missed whenever you like." : "Good start. Each explanation is worth a second read, and you can retake this any time.")+'</p><div class="row" style="justify-content:center"><button class="btn" data-qagain>Retake</button></div></div>'+(after ? after() : "");
+    var nb = el.querySelector(".nxs"); if (nb) ICA.reveal(nb);   /* the next step is never below the edge of the screen */
   }
   show();
 }
@@ -706,7 +739,7 @@ function checkpoint(uid){
   var qs = ICA.checkpointQs(uid);
   app.innerHTML = '<div class="stack"><a href="#'+uid+'" class="small">← Unit '+u.n+': '+esc(u.title)+'</a><div><div class="eyebrow">Unit checkpoint</div><h1>'+esc(u.title)+'</h1></div><div id="cp"></div></div>';
   var s = ICA.lessonState(uid+"-cp");
-  checkQuiz(document.getElementById("cp"), uid+"-cp", qs, function(score, of){ s.check = {best:Math.max(score, s.check ? s.check.best : 0), of:of}; ICA.save(); }, function(){ return '<div class="lessonnav"><a class="btn" href="#'+uid+'">Back to the unit</a><a class="btn primary" href="../arcade/index.html">Practice more in the Arcade →</a></div>'; });
+  checkQuiz(document.getElementById("cp"), uid+"-cp", qs, function(score, of){ s.check = {best:Math.max(score, s.check ? s.check.best : 0), of:of}; ICA.save(); }, function(){ var p = ICA.unitProgress(uid), all = p.total && p.done >= p.total, n = afterUnit(u); return '<div class="nxend"><div class="done-banner ctr"><b>'+(all ? 'Unit '+u.n+' complete ✓' : 'Checkpoint done ✓')+'</b><br>'+(all ? 'You did all '+p.total+' lessons and the checkpoint.' : p.done+' of '+p.total+' lessons done in this unit')+'</div>'+nxLink(n.href, n.t)+quiet(['<a href="../arcade/index.html">Practice more in the Arcade</a>', '<a href="#'+uid+'">Back to Unit '+u.n+'</a>'])+'</div>'; });
 }
 
 /* ---------- events ---------- */
@@ -718,9 +751,9 @@ app.addEventListener("click", function(e){
   if (e.target.closest("[data-readdone]")){ var l = ICA.lessons[location.hash.slice(1)]; ICA.lessonState(l.id).learn = 1; ICA.save(); markTabs(l); curPart = "try"; renderPart(l); window.scrollTo(0,0); return; }
   if ((t = e.target.closest("[data-app]"))){ ICA.load().settings.app = t.getAttribute("data-app"); ICA.save(); renderPart(ICA.lessons[location.hash.slice(1)]); return; }
   if ((t = e.target.closest("[data-os]"))){ ICA.load().settings.os = t.getAttribute("data-os"); ICA.save(); renderPart(ICA.lessons[location.hash.slice(1)]); return; }
-  if (e.target.closest("[data-applydone]") || e.target.closest("[data-later]")){ var l2 = ICA.lessons[location.hash.slice(1)]; if (e.target.closest("[data-applydone]")){ ICA.lessonState(l2.id).applyDone = 1; ICA.save(); markTabs(l2); } curPart = "check"; renderPart(l2); window.scrollTo(0,0); return; }
+  if (e.target.closest("[data-applydone]") || e.target.closest("[data-later]")){ var l2 = ICA.lessons[location.hash.slice(1)]; if (e.target.closest("[data-applydone]")){ ICA.lessonState(l2.id).applyDone = 1; ICA.save(); markTabs(l2); } var k2 = stepAfter(l2, "apply"); if (!k2){ location.hash = afterLesson(l2).href; return; } curPart = k2; renderPart(l2); window.scrollTo(0,0); return; }
   if ((t = e.target.closest("[data-report]"))){ ICA.report(t.getAttribute("data-report")); return; }
-  if ((t = e.target.closest("[data-readinfo]"))){ readingSheet(ICA.lessons[t.getAttribute("data-readinfo")], false); return; }
+  if ((t = e.target.closest("[data-readinfo]"))){ readingSheet(ICA.lessons[t.getAttribute("data-readinfo")]); return; }
 });
 app.addEventListener("input", function(e){
   var t = e.target.closest("[data-write]"); if (!t) return;
@@ -906,7 +939,7 @@ function show(){
   else if (/^place-/.test(h) && ICA.tracks[h.slice(6)]) placement(h.slice(6));
   else if (capById(h)) capstone(capById(h));
   else if (/^story-/.test(h) && storyEp(h.replace(/^story-|\?draft$/g, ""), /\?draft$/.test(h))) story(h.replace(/^story-|\?draft$/g, ""), /\?draft$/.test(h));
-  else if (ICA.lessons[h]){ var L0 = ICA.lessons[h], S0 = ICA.lessonState(h), fresh = firstOpen(S0); curPart = "learn"; lesson(h); if (fresh && L0.read && L0.read.length && ICA.load().settings.readPop !== "off" && !firstEver(h)) readingSheet(L0, true); else if (!S0.readSeen){ S0.readSeen = 1; ICA.save(true); } }
+  else if (ICA.lessons[h]){ var L0 = ICA.lessons[h], S0 = ICA.lessonState(h); curPart = "learn"; lesson(h); if (!S0.readSeen){ S0.readSeen = 1; ICA.save(true); } }
   else home();
   window.scrollTo(0, 0);
 }

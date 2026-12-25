@@ -32,7 +32,7 @@ ICA.addUnit({id:"e3u2",
             "Every kanji in this unit has small kana over it, called [[furigana]], so you can always read it: [学生]{がくせい} is read がくせい and means “student”. You don’t need to learn the kanji yet. Unit 4 teaches the N5 kanji, and the Kanji Lab has daily review decks.",
             "If reading kana still feels slow, that is normal. Go back to {{hiragana}} and {{katakana}} whenever you need to, and do a short kana review in the Kanji Lab each day. Speed comes from short, regular practice, not from one long session.",
             "This unit teaches the polite style that ends in です and ます ([[desu-masu-tai]]). It is the safe choice with anyone you don’t know well: store staff, teachers, colleagues, new neighbors. The casual style comes in Units 3 and 5.",
-            {tip:"Forgetting is part of learning. You will meet every pattern in this unit again in exercises, in the Check questions and in later units. Each time you meet it again, it sticks a little better."}
+            {tip:"Forgetting is part of learning. You will meet every pattern in this unit again in exercises, in the quiz and in later units. Each time you meet it again, it sticks a little better."}
           ]},
         {h:"The basic sentence: X は Y です",
           body:[
@@ -123,7 +123,7 @@ ICA.addUnit({id:"e3u2",
                 ["✗ Reading the particle は as は", "Read it わ", "The topic particle is pronounced わ."],
                 ["✗ [私]{わたし}は in every sentence", "Leave it out once it’s clear", "Repeating the topic sounds heavy and unnatural."]
               ]},
-            "If one of these mistakes is yours, that is normal. Each one comes back in the exercises and in the Check, and each time you meet it, the right form gets easier."
+            "If one of these mistakes is yours, that is normal. Each one comes back in the exercises and in the quiz, and each time you meet it, the right form gets easier."
           ]},
         {h:"Key words",
           body:[
