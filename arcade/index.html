@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=h0e57898549">
 <script src="../shared/catalog.js?v=h240913e74a"></script>
-<script src="../shared/engine.js?v=h380e2de21f"></script>
+<script src="../shared/engine.js?v=h2ee60df592"></script>
 <script src="../shared/icons.js?v=had9941e4d2"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
 <script src="../shared/score.js?v=hf9848f8c26"></script>
@@ -1122,26 +1122,23 @@ var TPIC = {
   /* Survival: three eggs on the coop's straw, the last one cracked */
   survival: function(CP, x, W, x0){ var L = LessonScenes.P; CP.px(0, 0, W, 22, "#262d58"); for (var X = 3; X < W; X += 9) CP.px(X, (X * 5) % 12, 1, 1, "#fff6d6"); CP.px(0, 22, W, 6, "#34584a"); CP.px(0, 22, W, 1, "#4f7a60"); CP.px(0, 1, W, 1, CP.C.K);
     L.use(x, CP); L.lantern(x0 + 30, 6, true); L.nest(x0 + 31, 27, 3); tchick(CP, x, x0 - 4, 6); },
-  /* Kana Rain: kana bubbles drift down past the chick, who holds up the Dye Shed basket */
-  rain: function(CP, x, W, x0, J){ tday(CP, W, 19); var K = CP.C.K, cx = x0 + 21, by = 3;
-    tbubble(x, x0 + 5, 8, 5.5, T_TINTS[0]); tbubble(x, x0 + 37, 14, 5.5, T_TINTS[1]); J("あ", x0 + 5, 8, 12); J("か", x0 + 37, 14, 12);
-    tchick(CP, x, cx - 10, 8);
-    CP.px(cx - 9, by, 18, 5, "#b0773f"); for (var w = cx - 7; w < cx + 8; w += 3) CP.px(w, by + 1, 1, 3, "#8a5636"); CP.px(cx - 8, by + 2, 16, 1, "#8a5636");
-    CP.px(cx - 9, by, 18, 1, K); CP.px(cx - 9, by + 4, 18, 1, K); CP.px(cx - 9, by, 1, 5, K); CP.px(cx + 8, by, 1, 5, K); },
+  /* Kana Rain: Dewey the frog under his leaf umbrella, a drop with a kana falls toward the chick */
+  rain: function(CP, x, W, x0, J){ var K = CP.C.K, i, cx = x0 + 33; ["#6f9cb8", "#82aec6", "#96bfd2", "#a9cfdc"].forEach(function(c, j){ CP.px(0, j * 5, W, 5, c); }); for (i = 0; i < W; i += 9) CP.blob(i + 3, 19, 6, 5, i % 2 ? "#5f9468" : "#6ea574"); CP.px(0, 20, W, 8, "#7fae66"); CP.px(0, 20, W, 1, "#a9d18e");
+    for (i = 0; i < 16; i++) CP.px((i * 17 + 3) % W, (i * 11) % 24, 1, 3, "#d6ecf6"); CP.px(cx, 8, 1, 12, "#4f7a3c"); tcr(CP, x, "frog", cx, 27, false, true);
+    for (i = 0; i < 5; i++){ var h = [5, 8, 9, 9, 9][i]; CP.px(cx - h - 1, 3 + i, h * 2 + 3, 1, K); CP.px(cx - h, 3 + i, h * 2 + 1, 1, i ? "#6fae58" : "#a9d18e"); } CP.px(cx - 4, 2, 9, 1, K); CP.px(cx - 9, 8, 19, 1, K); CP.px(cx, 4, 1, 4, "#4f8a42");
+    for (i = 0; i < 13; i++){ var r = i < 6 ? i * .75 + .6 : Math.sqrt(Math.max(0, 31 - (i - 7) * (i - 7))); r = Math.round(r); CP.px(x0 + 17 - r - 1, i, r * 2 + 3, 1, "#2f6f9c"); } for (i = 1; i < 12; i++){ r = i < 6 ? i * .75 : Math.sqrt(Math.max(0, 25 - (i - 6.5) * (i - 6.5))); r = Math.round(r); CP.px(x0 + 17 - r, i, r * 2 + 1, 1, "#c4e8f8"); } J("あ", x0 + 17.5, 8, 13); tchick(CP, x, x0 - 5, 8, CP.sprites().happy); },
   /* Kana Keys: the chick fires a seed at the fox trotting in along the path */
   type: function(CP, x, W, x0){ tday(CP, W, 17, 22);
     tchick(CP, x, x0 - 1, 7); CP.px(x0 + 15, 13, 2, 2, "rgba(255,214,92,.55)"); CP.px(x0 + 18, 12, 3, 3, "#f2cf6b"); CP.px(x0 + 19, 13, 1, 1, CP.C.K);
     CP.shadow(x0 + 32, 26, 9, 1); tgridR(CP, T_FOX, x0 + 20, 8, T_FOXPAL); },
-  /* Word Sprint: a word on Kana Keys' hanging sign, the chick racing to answer */
-  sprint: function(CP, x, W, x0, J){ tday(CP, W, 18, 22);
-    tsign(CP, x0, 3, 24, 13, true); J("ことば", x0 + 12, 9.5, 10);
-    [[15, 5], [19, 7]].forEach(function(l){ CP.px(x0 + 22 - l[1], l[0] + 3, l[1], 1, "#fffcf0"); });
-    tchick(CP, x, x0 + 22, 6, CP.sprites().step); },
-  /* Kanji Match: a kanji card and its readings on Pair Up's plates, the right one picked */
-  match: function(CP, x, W, x0, J){ tbarn(CP, W, 22);
-    tsign(CP, x0 + 1, 3, 19, 19); J("字", x0 + 10.5, 12, 22);
-    tplate(CP, x0 + 23, 2, 18, 7, false); tplate(CP, x0 + 23, 10, 18, 7, true); tplate(CP, x0 + 23, 18, 18, 7, false);
-    CP.px(x0 + 27, 5, 10, 1, "#a99d95"); CP.px(x0 + 27, 21, 10, 1, "#a99d95"); J("じ", x0 + 32, 13.5, 11); },
+  /* Word Sprint: Dash the stoat races the chick, the word on a sign */
+  sprint: function(CP, x, W, x0, J){ tday(CP, W, 15); var K = CP.C.K, i; CP.px(0, 17, W, 11, "#dcc188"); CP.px(0, 17, W, 1, "#b08d5c"); for (i = 2; i < W; i += 9) CP.px(i, 20 + i % 5, 4, 1, "#c0a068");
+    CP.px(x0 + 12, 1, 18, 9, K); CP.px(x0 + 13, 2, 16, 7, "#fff6e0"); J("ねこ", x0 + 21, 5.5, 11); [[13, 7], [18, 5], [23, 8]].forEach(function(l){ CP.px(x0 - 5, l[0], l[1], 1, "#fffcf0"); });
+    tcr(CP, x, "stoat", x0 + 34, 26); tchick(CP, x, x0 + 3, 8, CP.sprites().step); },
+  /* Kanji Match: the real kanji on its card; the other one was Poko the tanuki */
+  match: function(CP, x, W, x0, J){ lgrass(CP, W); var K = CP.C.K, i; [[-4, 3], [17, 5], [20, 24], [44, 20], [1, 25]].forEach(function(q, i){ CP.px(x0 + q[0], q[1], 3, 2, i % 2 ? "#e08a3c" : "#d9644a"); });
+    CP.px(x0 - 2, 3, 20, 22, K); CP.px(x0 - 1, 4, 18, 20, "#c8e6b0"); CP.px(x0 - 1, 22, 18, 2, "#9ac880"); J("海", x0 + 8, 13, 26);
+    tcr(CP, x, "tanuki", x0 + 32, 27); CP.px(x0 + 30, 0, 5, 3, "#5e9e58"); CP.px(x0 + 32, 2, 1, 3, "#3f7a46"); [[20, 9], [43, 8], [19, 17], [45, 16]].forEach(function(q){ CP.blob(x0 + q[0], q[1], 2, 2, "#fffcf4"); }); },
   /* Pair Up: a nest box with a baby chick peeking out and its kanji on the nameplate, an egg on the straw */
   pairs: function(CP, x, W, x0, J){ tbarn(CP, W, 17); var K = CP.C.K, bx = x0 + 1, bw = 22;
     CP.px(bx - 1, 0, bw + 2, 20, K); CP.px(bx, 0, bw, 19, "#a8744f"); CP.px(bx + 2, 1, bw - 4, 15, "#2b1a12"); CP.px(bx + 2, 1, bw - 4, 1, "#1e120c");
@@ -1173,25 +1170,21 @@ var TPIC = {
   prep: function(CP, x, W, x0){ tday(CP, W, 19); var K = CP.C.K;
     tbubble(x, x0 + 6, 9, 6.5, T_TINTS[3]); tbubble(x, x0 + 36, 7, 6.5, T_TINTS[2]); tbubble(x, x0 + 21, 3, 2.5, T_TINTS[1]);
     pword(CP, "in", x0 + 6 - Math.floor(pwid("in") / 2), 7, K); pword(CP, "on", x0 + 36 - Math.floor(pwid("on") / 2), 5, K); tchick(CP, x, x0 + 11, 8, CP.sprites().happy); },
-  /* Sentence Builder: word crates in a row, the middle one hopping into its place (Syllable Stomp's crates and hop) */
-  build: function(CP, x, W, x0, J){ tday(CP, W, 17); tfence(CP, W, 9);
-    tcrate(CP, x0, 17, 15, 9, false); tcrate(CP, x0 + 27, 17, 15, 9, false); tcrate(CP, x0 + 16, 7, 10, 9, true);
-    CP.px(x0 + 16, 25, 10, 1, "rgba(59,36,25,.35)");
-    for (var t = .2; t < .9; t += .2) CP.px(Math.round(x0 + 15 - 6 * Math.cos(Math.PI * t)), Math.round(16 - 6 * Math.sin(Math.PI * t)), 1, 1, "#ffd65c");
-    J("ねこ", x0 + 7.5, 21.5, 10); J("が", x0 + 21, 11.5, 10); J("いる", x0 + 34.5, 21.5, 10); },
-  /* Listening Booth: music notes over the chick, and the answer plates, the right one picked */
-  listen: function(CP, x, W, x0, J){ tbarn(CP, W, 21);
-    tchick(CP, x, x0, 8, CP.sprites().happy); tnote(CP, x0 + 15, 1); tnote(CP, x0 + 19, 6);
-    tplate(CP, x0 + 25, 4, 16, 8, false); tplate(CP, x0 + 25, 14, 16, 8, true); J("いぬ", x0 + 33, 8, 10); J("ねこ", x0 + 33, 18, 10); },
-  /* Echo Booth: Mugi says a line from behind Kana Keys' fence, the chick says it back */
-  echo: function(CP, x, W, x0){ tday(CP, W, 17);
-    x.drawImage(CP.sprites().mugi, x0 + 1, 1); tfence(CP, W, 13);
-    tnote(CP, x0 + 20, 2); tnote(CP, x0 + 15, 7); tchick(CP, x, x0 + 22, 8, CP.sprites().wings); },
-  /* Beat Challenge: Syllable Stomp's count-in lamps (1, 2, 3 lit, 4 orange) and the chick hopping on the beat */
-  beat: function(CP, x, W, x0){ tnight(CP, W, true); var K = CP.C.K;
-    for (var i = 0; i < 4; i++){ var X = x0 + 21 + i * 5; CP.px(X, 3, 5, 6, K); CP.px(X + 1, 4, 3, 4, i === 3 ? "#f28434" : "#ffd65c"); }
-    tnote(CP, x0 + 25, 13); tnote(CP, x0 + 33, 16);
-    CP.shadow(x0 + 10, 25, 6, 1); worn(x, CP.sprites().wings, x0, 3); },
+  /* Sentence Builder: three words are lit lanterns on the string, Button the flying squirrel and the chick below */
+  build: function(CP, x, W, x0, J){ var K = CP.C.K, i; CP.px(0, 0, W, 28, "#262d58"); for (i = 0; i < 12; i++) CP.px((i * 23 + 4) % W, (i * 7) % 18, 1, 1, "#fff6d6"); CP.px(0, 22, W, 6, "#34584a"); CP.px(0, 22, W, 1, "#4f7a60"); for (i = 0; i < W; i++) CP.px(i, 1 + Math.round(Math.sin(i / W * Math.PI) * 2), 1, 1, "#c98f5c");
+    [["ねこ", 5, 15], ["が", 21, 11], ["いる", 37, 15]].forEach(function(q){ var X = x0 + q[1], w = q[2]; x.globalAlpha = .3; CP.blob(X, 8, w / 2 + 3, 7, "#ffd65c"); x.globalAlpha = 1; CP.px(X - w / 2, 4, w, 9, K); CP.px(X - w / 2 + 1, 5, w - 2, 7, "#ffe08a"); CP.px(X - w / 2 + 1, 11, w - 2, 1, "#f0a848"); J(q[0], X, 8.5, 11); });
+    tchick(CP, x, x0 - 2, 14, CP.sprites().happy); tcr(CP, x, "momonga", x0 + 32, 27); },
+  /* Listening Booth: the old radio on a hay bale, Henrietta the hen and the chick listen */
+  listen: function(CP, x, W, x0, J){ tbarn(CP, W, 20); var K = CP.C.K, i; CP.px(x0 + 30, 0, 1, 5, K); CP.px(x0 + 31, 0, 1, 2, K); CP.px(x0 + 15, 4, 18, 14, K); CP.px(x0 + 16, 5, 16, 12, "#c0503c"); CP.px(x0 + 16, 5, 16, 1, "#e8806a"); CP.blob(x0 + 21, 11, 4, 4, K); CP.blob(x0 + 21, 11, 3, 3, "#f3dcae"); CP.blob(x0 + 21, 11, 1, 1, "#8c5c3e"); CP.px(x0 + 27, 7, 4, 3, "#ffe08a"); CP.px(x0 + 27, 12, 2, 2, "#ffd65c"); CP.px(x0 + 30, 12, 1, 2, "#ffd65c");
+    CP.px(x0 + 13, 18, 22, 10, K); CP.px(x0 + 14, 19, 20, 8, "#d9ba71"); for (i = 0; i < 6; i++) CP.px(x0 + 15 + i * 3, 20 + i * 5 % 6, 2, 1, "#b88c4a"); tchick(CP, x, x0 - 6, 7, CP.sprites().happy); tcr(CP, x, "hen", x0 + 40, 27, false, true); tnote(CP, x0 + 34, 1); tnote(CP, x0 + 9, 0); },
+  /* Echo Booth: the chick calls across the valley, Kinako the shiba listens on the other side */
+  echo: function(CP, x, W, x0){ var i, y, b; ["#8fd0f0", "#a6daf3", "#bde3f6", "#d1ecf8"].forEach(function(c, j){ CP.px(0, j * 5, W, 5, c); }); [[9, 14, "#9ab8d8"], [31, 17, "#86a8cc"]].forEach(function(m){ for (y = 0; y < m[1]; y++) CP.px(x0 + m[0] - y, 20 - m[1] + y, y * 2 + 1, 1, y < 4 ? "#fffcf4" : m[2]); });
+    CP.px(0, 19, W, 9, "#7fb069"); for (i = 0; i < W; i++){ b = Math.abs(i - x0 - 21); if (b < 5) CP.px(i, 19, 1, 9, "#5a8fc0"); else if (b < 7) CP.px(i, 19, 1, 9, "#5e9a4c"); }
+    [4, 7, 10].forEach(function(r, j){ for (y = -r; y <= r; y += 1) CP.px(x0 + 14 + j * 4 + Math.round(Math.sqrt(1 - y * y / (r * r + 1)) * 3), 13 + y * .8, 1, 1, "#ffd65c"); }); tchick(CP, x, x0 - 6, 7, CP.sprites().wings); tcr(CP, x, "shiba", x0 + 37, 27, false, true); },
+  /* Beat Challenge: Cocoa at her piano and the chick on the barn stage */
+  beat: function(CP, x, W, x0){ var K = CP.C.K, i; CP.px(0, 0, W, 20, "#7a4e34"); for (i = 5; i < 19; i += 6) CP.px(0, i, W, 1, "#66402a"); CP.px(0, 19, W, 9, "#b07a50"); CP.px(0, 19, W, 1, "#dcae7c"); for (i = 3; i < W; i += 10) CP.px(i, 20, 1, 8, "#8c5c3e");
+    for (i = 0; i < 4; i++){ CP.px(i * 3, 0, 3, 20 - i * 4, i % 2 ? "#b84a34" : "#d9644a"); CP.px(W - i * 3 - 3, 0, 3, 20 - i * 4, i % 2 ? "#b84a34" : "#d9644a"); } CP.px(0, 0, W, 3, "#b84a34"); CP.px(0, 3, W, 1, K);
+    tcr(CP, x, "poodle", x0 + 8, 24, true); CP.px(x0 - 3, 20, 23, 7, K); CP.px(x0 - 2, 21, 21, 5, "#5a3826"); for (i = 0; i < 7; i++) CP.px(x0 - 2 + i * 3, 21, 2, 3, "#fffcf0"); tchick(CP, x, x0 + 22, 7, CP.sprites().wings); tnote(CP, x0 + 19, 5); tnote(CP, x0 + 38, 4); },
   /* Syllable Stomp: its own picture made short (picStress): the crates pho · TOG · ra · pher at night with the fence
      behind, TOG lit gold and the chick landing on it, the hop from PHO dotted in */
   stress: function(CP, x, W, x0){ tnight(CP, W, true); var K = CP.C.K, gold = "#ffd65c", syl = ["pho", "TOG", "ra", "pher"],
@@ -1291,7 +1284,7 @@ function langTiles(){
   return card("rain","Kana Rain","rain","Catch the kana","c1",{href:"lang.html#rain"})+
       card("type","Kana Keys","type","Type readings","c3",{href:"keys.html"})+
       card("sprint","Word Sprint","sprint","Word to meaning","c5",{href:"lang.html#sprint"})+
-      card("match","Kanji Match","match","Kanji to reading","c2",{href:"lang.html#match"})+
+      card("match","Kanji Match","match","Find the real kanji","c2",{href:"lang.html#match"})+
       card("pairs","Pair Up","pairs","Kanji pairs","c4",{href:"pairs.html"})+
       card("pop","Particle Pop","pop",'<span lang="ja">は・が・を…</span>',"c6",{href:"pop.html"})+
       card("build","Sentence Builder","build","Put the tiles in order","c1",{href:"lang.html#build"})+
