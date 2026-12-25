@@ -8,14 +8,14 @@
 <title>Lesson games · Arcade · IT CHICK Academy</title>
 <link rel="icon" href="../favicon.ico">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
-<link rel="stylesheet" href="../shared/style.css?v=h0e57898549">
-<link rel="stylesheet" href="retro.css?v=16">
-<link rel="stylesheet" href="../shared/adventure.css?v=h7178f3fe74">
+<link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
+<link rel="stylesheet" href="retro.css?v=h26c63c393d">
+<link rel="stylesheet" href="../shared/adventure.css?v=hfc1b411977">
 <script src="../shared/catalog.js?v=h240913e74a"></script>
-<script src="../shared/engine.js?v=h2ee60df592"></script>
+<script src="../shared/engine.js?v=h5a0a427ab7"></script>
 <script src="../shared/icons.js?v=had9941e4d2"></script>
 <script src="../data/tracks.js?v=h1a91b98377"></script>
-<script src="../shared/arcadefx.js?v=h5a7bf4e1d5"></script>
+<script src="../shared/arcadefx.js?v=h0a67403ac3"></script>
 <script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
 <script src="../shared/prizes.js?v=hfbba0fdf8e"></script>
 <script src="../shared/mosaics.js?v=h7327160323"></script>
@@ -24,15 +24,15 @@
 <script src="lesson-scenes.js?v=h9d44dacf21"></script>
 <script src="../shared/advart.js?v=he7c4737057"></script>
 <script src="../shared/advpick.js?v=h5ea13cd4bb"></script>
-<script src="../shared/advmusic.js?v=h4331943905"></script>
-<script src="../shared/adventure.js?v=h89ce29c5b1"></script>
+<script src="../shared/advmusic.js?v=ha14e89ae4b"></script>
+<script src="../shared/adventure.js?v=h85f91f1673"></script>
 <script src="../shared/games/swing.js?v=h927133e52a"></script>
 <script src="../shared/games/post.js?v=he18d91eb9e"></script>
 <script src="../shared/games/train.js?v=h5a6e2ef58c"></script>
 <script src="../shared/games/scale.js?v=h5977fba424"></script>
 <script src="../shared/advlink.js?v=he151064157"></script>
-<script src="retro.js?v=16"></script>
-<script src="lessonstart.js?v=h8ee851300c"></script>
+<script src="retro.js?v=h19671f8dfb"></script>
+<script src="lessonstart.js?v=h4514352295"></script>
 <style>
 html,body{background:var(--bg)}
 /* the start screen on the retro shell (lessonstart.js): one cabinet in the middle, nothing beside it, and every text centered */
@@ -79,12 +79,14 @@ function pick(n){ var seen = M.seen || (M.seen = []), out = [], left = Adventure
       if (!first || !has) M.u = n ? "done" : units[0].id; fill(); if (!of(k).length && (M.u === "done" || !first || !has)){ M.u = "all"; fill(); } ICA.save(); UI.refresh(); }
     if (D[t]) return ok(); var s = document.createElement("script"); s.src = ICA.base + "data/lg/" + t + ".js?v=" + ICA.dataV("data/lg/" + t + ".js"); s.onload = ok; s.onerror = no; document.head.appendChild(s); }
   function unitName(){ if (!ready) return bad ? "" : "Loading…"; if (M.u === "all") return "Whole course"; if (M.u === "done") return "Finished lessons"; var u = units.filter(function(x){ return x.id === M.u; })[0]; return u ? "Unit " + u.n : ""; }
+  /* readings over kanji only where a course has them */
+  function sw(){ return ready && of(k).some(function(p){ return /\]\{[\u3041-\u30ff]/.test(p._j || (p._j = JSON.stringify(p.ex))); }) ? ["furi"] : []; }
   function rounds(n){ return n + (n === 1 ? " round" : " rounds"); }
   function go(){ if (bad){ open(true); return; } if (!ready) return; if (!of(k).length){ UI.options(); return; } var run = pick(M.n); if (!run.length) return; ICA.save(); last = null; UI.refresh();
-    Adventure.play({title: name, theme: AP.themeOf(M.c), steps: run.map(function(p){ return AP.step(p, M.c); }), endLabel: "Done", onQuit: function(){ UI.focus(); }, onDone: function(r){ var good = run.length - r.missed.length, t = window.ICAPrizes ? ICAPrizes.earn("lesson." + k, run.length * 40 + good * 60) : null;
+    Adventure.play({title: name, pause: LessonStart.pausing(sw), lines: Retro.crt, theme: AP.themeOf(M.c), steps: run.map(function(p){ return AP.step(p, M.c); }), endLabel: "Done", onQuit: function(){ UI.focus(); }, onDone: function(r){ var good = run.length - r.missed.length, t = window.ICAPrizes ? ICAPrizes.earn("lesson." + k, run.length * 40 + good * 60) : null;
       last = {first: r.first, big: r.first ? "PERFECT!" : "WELL DONE!", say: r.first ? (run.length > 1 ? run.length + " rounds without a mistake." : "Not one mistake.") : run.length > 1 ? good + " of " + run.length + " rounds without a mistake." : "You got there.", tickets: t ? "+" + ICAPrizes.tk(t.n) : ""};
       UI.result(last); UI.focus(); }}); }
-  UI = LessonStart.mount(k, name, {
+  UI = LessonStart.mount(k, name, {sw: sw,
     result: function(){ return last; },
     trouble: function(){ return bad ? ["This course didn’t load.", "Check your connection."] : ready && !of(k).length ? ["Not in these lessons.", "Pick other ones!"] : null; },
     card: {id: "go", start: go, off: function(){ return !ready && !bad; },

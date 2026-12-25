@@ -195,7 +195,7 @@ AFX.MUGI["prep.relaxed"] = 3401; AFX.MUGI["prep"] = 10501; AFX.MUGI["prep.endles
   "sprint.endless": 99999,
   "match.relaxed": 271,     /* 15 × (10 + 2 a streak step, max +10) = 270 */
   "match.timed": 513,       /* 20 × (10 + streak + whole seconds left on the bar, 9 down to 6) = 512 */
-  "rain.relaxed": 1086,     /* 25 × (20 + 3 a streak step, max +30) = 1,085 */
+  "rain.relaxed": 1121,     /* 20 × (20 + 4 a streak step, max +60) = 1,120 */
   "rain.timed": 3676,       /* 90 s at a strong human pace, 1.2 s a catch = 75 caught × about 49: 3,675 */
   rain: 99999, build: 1034, /* 8 × 100 + (240 - 7 s, the game's own waits) = 1,033 */
   listen: 1001, echo: 801});  /* 10 × 100; 8 × 100 */

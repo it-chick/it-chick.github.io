@@ -40,7 +40,7 @@ function levelOf(){ var e = cfg().lv; return LEVELS.some(function(x){ return x[0
 function setLevel(l){ cfg().lv = l; ICA.save(); }
 function lvName(){ return LEVELS.filter(function(x){ return x[0] === levelOf(); })[0][1]; }
 function modeRow(){ var m = modeOf(); return MODES.filter(function(x){ return x[0] === m; })[0]; }
-function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
+function crtOn(){ return R.crt(); }
 function jaOn(){ return !!cfg().ja; }
 function setJa(b){ cfg().ja = b ? 1 : 0; ICA.save(); }
 function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
@@ -615,7 +615,7 @@ function mount(){
     if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
     if (e.target.closest("#back, #back2")){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
-  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); } });
+  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ R.set("crt", e.target.checked); sizeCrt(); } });
 }
 /* the song: "pop", the Arcade's own bouncy tune in F major (free since Particle Pop took "drive") */
 function song(){ return "pop"; }

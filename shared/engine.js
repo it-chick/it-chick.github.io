@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v353";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v354";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -1701,3 +1701,49 @@ setTimeout(function(){
 
 
 document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-copycode]"); if (!b) return; var t = (ICA.codes || {})[b.getAttribute("data-copycode")] || ""; ICA.copy ? ICA.copy(t) : (navigator.clipboard && navigator.clipboard.writeText(t)); b.textContent = "Copied ✓"; setTimeout(function(){ b.textContent = "Copy"; }, 1500); });
+
+/* ---------- our own drop-down list, on every page (owner, 25 Dec 2026: nicer than the phone's own) ----------
+   A button stands in front of every <select>. The select stays in the page, hidden, and keeps the value: a page reads it, sets it and hears "input" and "change" as before. New lists are found by themselves; data-native keeps the browser's own.
+   Two looks: the site's (dd-…, style.css) and the Arcade's wooden board (rg-…, arcade/retro.css: Retro.dropify). */
+(function(){
+"use strict";
+if (!window.MutationObserver || !window.HTMLDialogElement) return;   /* a very old browser keeps its own lists */
+var N = 0, VAL = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, "value"), IDX = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, "selectedIndex");
+function esc(t){ return String(t).replace(/[&<>"]/g, function(c){ return {"&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;"}[c]; }); }
+function title(s){ var a = s.getAttribute("aria-label"), l = s.getAttribute("aria-labelledby"), e = l && document.getElementById(l.split(" ")[0]), L = s.labels && s.labels[0]; if (a) return a; if (e) return e.textContent.trim(); if (!L) return "Choose"; L = L.cloneNode(true); [].forEach.call(L.querySelectorAll("select,button,input"), function(x){ x.remove(); }); return L.textContent.trim() || "Choose"; }
+function dress(s, look){
+  if (s._drop || s.multiple || s.size > 1 || s.hasAttribute("data-native")) return; look = look || "dd";
+  var b = document.createElement("button"), l = s.getAttribute("aria-labelledby"), L = s.labels && s.labels[0], box = s.closest("label"), d = s.style.display, cs, w, k;
+  s.style.display = "none"; cs = getComputedStyle(s); w = {width: cs.width, minWidth: cs.minWidth, maxWidth: cs.maxWidth, flex: cs.flex, gridArea: cs.gridArea, alignSelf: cs.alignSelf, justifySelf: cs.justifySelf, marginTop: cs.marginTop, marginRight: cs.marginRight, marginBottom: cs.marginBottom, marginLeft: cs.marginLeft}; if (look === "dd") for (k in w) if (k !== "width" || w.width !== "auto") b.style[k] = w[k]; s.style.display = d;
+  b.type = "button"; b.className = look + "-drop"; b.setAttribute("aria-haspopup", "listbox"); b.id = "drop" + (++N); s._drop = b;
+  if (l) b.setAttribute("aria-labelledby", l + " " + b.id); else if (L && !box){ if (!L.id) L.id = b.id + "l"; b.setAttribute("aria-labelledby", L.id + " " + b.id); }
+  function face(){ var o = s.options[IDX.get.call(s)], t = o ? o.textContent : "", st = o && o.getAttribute("style"); if (b._t !== t + st){ b._t = t + st; b.innerHTML = "<span" + (st ? ' style="' + esc(st) + '"' : "") + ">" + esc(t) + '</span><i aria-hidden="true"></i>'; } if (!l && (!L || box)) b.setAttribute("aria-label", title(s) + ": " + t); b.disabled = s.disabled; b.hidden = s.hidden || s.style.display === "none"; b.style.borderColor = s.style.borderColor; }
+  s.classList.add("dd-native"); s.tabIndex = -1; s.setAttribute("aria-hidden", "true"); face(); s.parentNode.insertBefore(b, s);
+  Object.defineProperty(s, "value", {configurable: true, get: function(){ return VAL.get.call(s); }, set: function(v){ VAL.set.call(s, v); face(); }}); Object.defineProperty(s, "selectedIndex", {configurable: true, get: function(){ return IDX.get.call(s); }, set: function(v){ IDX.set.call(s, v); face(); }});
+  new MutationObserver(face).observe(s, {childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ["disabled", "hidden", "style", "selected", "label"]});
+  s.addEventListener("focus", function(){ b.focus({preventScroll: true}); }); s.addEventListener("change", face); if (s.form) s.form.addEventListener("reset", function(){ setTimeout(face, 0); });
+  b.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); if (window.Retro && Retro.sfx && look === "rg") Retro.sfx("tick"); list(s, b, look); });
+}
+function list(s, back, look){
+  var d = document.createElement("dialog"), O = [].slice.call(s.options), at = Math.max(0, s.selectedIndex), typed = "", tt = 0, grp = null, h = "", B, ol;
+  O.forEach(function(o, i){ var g = o.parentNode.tagName === "OPTGROUP" ? o.parentNode : null, m = /^(Unit \d+): (.+)$/.exec(o.textContent), st = o.getAttribute("style"); if (g !== grp){ grp = g; if (g) h += '<p class="gr" role="presentation">' + esc(g.label) + "</p>"; }
+    h += '<button type="button" role="option" tabindex="-1" data-i="' + i + '" aria-selected="' + (i === at) + '"' + (o.disabled || g && g.disabled ? " disabled" : "") + (o.hidden ? " hidden" : "") + "><span" + (st ? ' style="' + esc(st) + '"' : "") + ">" + (m ? "<small>" + esc(m[1]) + "</small>" + esc(m[2]) : esc(o.textContent) || "&nbsp;") + "</span></button>"; });
+  d.className = look + "-list"; d.setAttribute("data-nosay", ""); d.setAttribute("aria-label", title(s)); d.innerHTML = '<div class="in"><h2>' + esc(title(s)) + '</h2><div class="ol" role="listbox" aria-label="' + esc(title(s)) + '">' + h + '</div><button type="button" class="cl">Close</button></div>';
+  document.body.appendChild(d); d.showModal(); B = [].slice.call(d.querySelectorAll("[data-i]")); ol = d.querySelector(".ol");
+  /* on a wide screen the site's list opens right at its button; on a phone it stands in the middle */
+  if (look === "dd" && innerWidth >= 700){ var r = back.getBoundingClientRect(), n = d.querySelector(".in"), w = Math.min(420, Math.max(r.width, 260)), under = innerHeight - r.bottom - 16, over = r.top - 16, up = under < 260 && over > under; d.classList.add("at"); n.style.width = w + "px"; n.style.left = Math.max(8, Math.min(r.left + (r.width - w) / 2, innerWidth - w - 8)) + "px"; n.style.maxHeight = Math.min(480, up ? over : under) + "px"; if (up) n.style.bottom = innerHeight - r.top + 8 + "px"; else n.style.top = r.bottom + 8 + "px"; }
+  function can(i){ return B[i] && !B[i].disabled && !B[i].hidden; }
+  function go(i, dir){ while (i >= 0 && i < B.length && !can(i)) i += dir || 1; if (!can(i)) return; at = i; B[i].focus({preventScroll: true}); B[i].scrollIntoView({block: "nearest"}); }
+  function off(){ removeEventListener("keydown", key, true); if (d.open) d.close(); d.remove(); if (back.isConnected) back.focus({preventScroll: true}); }
+  function take(i){ var ch = i !== s.selectedIndex; off(); if (window.Retro && Retro.sfx && look === "rg") Retro.sfx("tick"); if (ch){ s.selectedIndex = i; s.dispatchEvent(new Event("input", {bubbles: true})); s.dispatchEvent(new Event("change", {bubbles: true})); } }
+  function key(e){ var k = e.key, c = d.querySelector(".cl"); if (k === "Escape") off(); else if (k === "ArrowDown") go(at + 1, 1); else if (k === "ArrowUp") go(at - 1, -1); else if (k === "Home") go(0, 1); else if (k === "End") go(B.length - 1, -1); else if (k === "Tab"){ if (document.activeElement === c) go(at); else c.focus(); }
+    else if (k.length === 1 && k !== " " && !e.ctrlKey && !e.metaKey && !e.altKey){ typed = Date.now() - tt < 900 ? typed + k.toLowerCase() : k.toLowerCase(); tt = Date.now(); for (var i = 0; i < O.length; i++) if (can(i) && O[i].textContent.trim().toLowerCase().indexOf(typed) === 0){ go(i); break; } } else { e.stopPropagation(); return; } e.preventDefault(); e.stopPropagation(); }
+  addEventListener("keydown", key, true); d.addEventListener("cancel", function(e){ e.preventDefault(); off(); });
+  ["pointerdown", "touchstart", "mousedown"].forEach(function(ev){ d.addEventListener(ev, function(e){ e.stopPropagation(); }, {passive: true}); });
+  d.addEventListener("click", function(e){ e.stopPropagation(); var b = e.target.closest("[data-i]"); if (b) take(+b.dataset.i); else if (e.target === d || e.target.closest(".cl")) off(); });
+  if (can(at)){ B[at].focus({preventScroll: true}); ol.scrollTop = B[at].offsetTop - ol.offsetTop - (ol.clientHeight - B[at].offsetHeight) / 2; }
+}
+ICA.dropify = function(box, look){ if (box.tagName === "SELECT") dress(box, look); else [].forEach.call(box.querySelectorAll("select"), function(s){ dress(s, look); }); };
+new MutationObserver(function(L){ L.forEach(function(m){ [].forEach.call(m.addedNodes, function(n){ if (n.nodeType === 1 && n.isConnected && (n.tagName === "SELECT" || n.firstElementChild)) ICA.dropify(n); }); }); }).observe(document.documentElement, {childList: true, subtree: true});
+ICA.dropify(document.documentElement);
+})();

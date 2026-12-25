@@ -62,3 +62,15 @@ button.adv-l:active{box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,
 .advoffer button{display:block;width:100%;text-align:center;border:3px solid #3b2419;border-radius:12px;background:#fff6e0;color:#3b2419;padding:0 0 12px;overflow:hidden;font:inherit;cursor:pointer}
 .advoffer button b{display:block;font-size:20px;margin-top:10px}.advoffer button.plain{padding:12px;background:#fffdf6}.advoffer button.plain b{margin-top:0}
 .advoffer canvas{display:block;width:100%;height:auto;image-rendering:pixelated;border-bottom:3px solid #3b2419}
+
+/* pause and the retro screen lines (only in the Arcade's games) */
+.adv-top>[data-pz]{justify-self:start;width:44px;padding:0;display:grid;place-items:center}
+.adv-crt{display:none;position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.2) 0 1px,transparent 1px 3px),radial-gradient(ellipse at center,transparent 60%,rgba(0,0,0,.34))}.adv.crt .adv-crt{display:block}
+.adv-pause{position:absolute;left:0;right:0;bottom:0;top:64px;z-index:8;display:grid;overflow:auto;padding:12px;box-sizing:border-box;background:rgba(20,10,6,.78)}
+.adv-pause>div{margin:auto;box-sizing:border-box;width:min(100%,430px);padding:14px 16px 18px;background:#fff8e8;box-shadow:0 -4px 0 #3b2419,0 4px 0 #3b2419,4px 0 0 #3b2419,-4px 0 0 #3b2419,inset 0 0 0 4px #c98f5c;font-size:16px;line-height:1.45}
+.adv-pause h2{margin:6px 0 10px;font:700 24px/1 Silkscreen,"Comic Relief",monospace;letter-spacing:.1em;color:#8a4a2c}
+.adv-pause .adv-next{min-height:46px;padding:4px 22px 8px;border:0;background:#ffd65c;color:#2b1a12;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #e0a030,inset 0 3px 0 #fff0b0;font:700 18px/1.2 "Comic Relief",sans-serif;cursor:pointer}.adv-pause [data-go]{min-width:200px}
+.adv-pause .adv-next.no{background:#e6d2a8;font-size:16px;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #c4a878,inset 0 3px 0 #f6e8c8}
+.adv-pause .how{margin:16px 0 0}.adv-pause .how p{margin:0 0 8px;text-wrap:pretty}
+.adv-pause .sw{display:grid;justify-items:center;gap:2px;margin:6px 0 16px}.adv-pause label{display:flex;gap:10px;align-items:center;min-height:46px;text-align:center;cursor:pointer}.adv-pause input{flex:none;width:22px;height:22px;margin:0;accent-color:#b84a34}.adv-pause small{display:block;font-size:14px;line-height:1.25;color:#6e4a36}
+@media (max-height:640px){.adv-pause{top:60px;padding:8px}.adv-pause>div{padding:8px 12px 14px;font-size:15px}}

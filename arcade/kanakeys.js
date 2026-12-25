@@ -60,7 +60,7 @@ function setLevel(l){ if (EN){ cfg().lv = l; ICA.save(); return; } var j = jp();
 function showOf(){ if (EN) return "see"; var m = (jp().md2 || {}).type; return m === "hear" ? "hear" : "see"; }
 function setShow(m){ var j = jp(); j.md2 = j.md2 || {}; j.md2.type = m; ICA.save(); }
 function nameOf(list, v){ var r = list.filter(function(x){ return x[0] === v; })[0]; return r ? r[1] : ""; }
-function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
+function crtOn(){ return R.crt(); }
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
 function txt(s, x, y, col, o){ return R.text(g, s, x, y, col, o); }
@@ -664,7 +664,7 @@ function renderSign(){
       (w.kana ? '<span lang="ja">' + esc(w.w) + '</span> is <b class="ro">' + esc(w.ro) + '</b>' : '<span lang="ja">' + esc(w.r) + '</span>' + (w.m ? ' · ' + esc(w.m) : '')) +
       ' <button type="button" class="kk-hear" aria-label="Hear it again">' + HEAR_SVG + '</button></p>';
   } else {
-    sub = '<p class="kk-m">' + (w.m ? esc(w.m) : (w.kana ? "Type it in romaji." : "")) + '</p>' +
+    sub = '<p class="kk-m' + (w.m ? " rgen" : "") + '">' + (w.m ? esc(w.m) : (w.kana ? "Type it in romaji." : "")) + '</p>' +
       '<p class="kk-h' + (G.hinted ? " on" : "") + '"><span class="kk-hint"' + (G.hinted ? ' aria-live="polite"' : '') + '>' + (G.hinted ? 'Hint: <span lang="ja">' + esc(w.kana ? w.ro : w.r) + '</span>' : '') + '</span>' +
       /* Show me: only before the hint (after it, the reading is already there), and it says what it costs */
       (G.hinted ? '' : '<button type="button" class="kk-show">Show me <span class="kk-cost">(' + (G.mode === "timed" ? "no points" : "the " + (G.foe && G.foe.kind === "crow" ? "crow" : "fox") + " takes an egg") + ')</span></button>') + '</p>';
@@ -723,6 +723,7 @@ function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
     '<p class="rg-keys">' + T.pause + '</p>' +
+    (EN ? '' : '<div class="rg-opts">' + R.enOpt("Off: you see them after your answer.") + '</div>') +
     '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 function start(){
@@ -756,7 +757,7 @@ function panelTitle(){
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button></div>' +
     '<p class="intro">' + T.intro + '</p>' +
     (EN ? '<p class="intro small">The Eiken grades (<span lang="ja">英検</span>) are a rough guide, not a list of what is on the test. <span lang="ja">英検®は、公益財団法人 日本英語検定協会の登録商標です。</span> This site is not connected with the Eiken Foundation.</p>' : '') +
-    '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
+    '<div class="rg-opts">' + (EN ? '' : R.enOpt("Off: you see them after your answer.")) + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
 }
 function panelPlay(){ document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG; document.getElementById("panel").innerHTML = ""; }
@@ -883,7 +884,7 @@ function mount(){
     if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
     if (e.target.closest("#back, #back2")){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
-  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); } });
+  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ R.set("crt", e.target.checked); sizeCrt(); } });
 }
 /* the song: the Arcade's own "keys" (the one Kana Keys always had) */
 function song(){ return "keys"; }

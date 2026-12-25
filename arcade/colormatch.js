@@ -241,7 +241,7 @@ function kindOf(){ return cfg().kind === "play" ? "play" : "rules"; }   /* Color
 function setKind(k){ cfg().kind = k === "play" ? "play" : "rules"; ICA.save(); }
 function boardOf(m, play){ return (play ? PLAY_BOARD : BOARD)[m]; }
 function shapesOn(){ return !!cfg().shapes; }
-function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
+function crtOn(){ return R.crt(); }
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 /* the screen reader hears ratios as "4.5 to 1" (not "4.5 colon 1") and the minus sign as a word */
 function sayText(t){ return String(t).replace(/(\d+(?:\.\d+)?) ?: ?(\d+)/g, "$1 to $2").replace(/−(\d)/g, "minus $1"); }
@@ -917,7 +917,7 @@ function mount(){
   });
   app.addEventListener("change", function(e){
     if (e.target.id === "optsh"){ cfg().shapes = e.target.checked; ICA.save(); if (G) G.banner = null; }
-    if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); }
+    if (e.target.id === "optcrt"){ R.set("crt", e.target.checked); sizeCrt(); }
   });
 }
 

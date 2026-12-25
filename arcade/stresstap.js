@@ -146,7 +146,7 @@ function stageNum(){ var v = stageOf(); return v === "all" ? 0 : +v; }
 function setStage(v){ cfg().stage = v; ICA.save(); }
 function stageHint(){ var n = stageNum(); return n ? " One stage: " + (modeOf() === "endless" ? "words from that stage only." : "12 words" + (modeOf() === "timeattack" ? " and 60 seconds." : ".")) + " Practice only: the score isn’t saved." : ""; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.stress = m; ICA.save(); }
-function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
+function crtOn(){ return R.crt(); }
 function mugiTop(key){ return AFX.mugiScore(store(), key); }   /* Mugi's rung today (arcadefx.js) */
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
@@ -827,7 +827,7 @@ function mount(){
     if ((t = e.target.closest("#back, #back2"))){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
   app.addEventListener("change", function(e){
-    if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); }
+    if (e.target.id === "optcrt"){ R.set("crt", e.target.checked); sizeCrt(); }
     if (e.target.id === "optvoice" || e.target.id === "optvoice2"){ cfg().voice = e.target.checked; ICA.save(); if (!e.target.checked && SPEECH) try { root.speechSynthesis.cancel(); } catch(x){} }
   });
 }

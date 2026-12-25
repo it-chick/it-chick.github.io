@@ -17,7 +17,7 @@ function lerp(a, b, k){ return a + (b - a) * clamp(k, 0, 1); }
 /* ---------- what is saved ---------- */
 var NOR = "Normal", TA = "Time Attack", EN = "Endless";
 var MODES = {
-  rain: [["relaxed", NOR, "25 kana. The drops wait for you."], ["timed", TA, "90 seconds. A drop that lands is a miss."], ["endless", EN, "3 eggs. A drop that lands costs one."]],
+  rain: [["relaxed", NOR, "20 kana. The drops wait for you."], ["timed", TA, "90 seconds. A drop that lands is a miss."], ["endless", EN, "3 eggs. A drop that lands costs one."]],
   sprint: [["relaxed", NOR, "20 words. No time limit."], ["timed", TA, "60 seconds. Run as far as you can!"], ["endless", EN, "No time limit. 3 misses and it’s over."]],
   match: [["relaxed", NOR, "15 cards. No time limit."], ["timed", TA, "20 cards against the gold bar. 3 eggs."], ["endless", EN, "Race the gold bar. 3 misses and it’s over."]]
 };
@@ -53,9 +53,9 @@ function flow(L, y, maxW, gap, W){ var rows = [[]], w = 0; L.forEach(function(l)
 function glide(l, x, y, dt, S){ if (S.rm || dt == null || l.gx == null){ l.gx = x; l.gy = y; } else { var k = Math.min(1, dt * 11); l.gx += (x - l.gx) * k; l.gy += (y - l.gy) * k; } l.at(l.gx, l.gy); }
 /* sm = a small phone, lgx = a tall one: the words grow with the space */
 function big(S){ S.small(S.H < 300); var e = document.querySelector(".adv"); if (e) e.classList.toggle("lgx", S.H > 345); }
-function add(id, title, make){ Adv.add(id, {title: title, make: function(S, st, H){ LG.H = H; H.css("lang", CSS); if (!LG.furi()) document.documentElement.classList.add("nofuri"); else document.documentElement.classList.remove("nofuri"); var G = make(S, st, H); LG.cur = G; return G; }}); }
+function add(id, title, make){ Adv.add(id, {title: title, make: function(S, st, H){ LG.H = H; H.css("lang", CSS); var G = make(S, st, H); LG.cur = G; return G; }}); }
 var CSS = ".lgh{display:flex;gap:14px;align-items:center;justify-content:center;font:700 19px/1 'Silkscreen','Comic Relief',monospace;color:#fff6e0;white-space:nowrap}.lgh .lgs{color:#ffd65c}.lgh .lge{font-size:17px;letter-spacing:-1px}.lgh .low{color:#ff9a86}" +
-  ".nofuri .adv rt,.nofuri .lgfuri{visibility:hidden}.nofuri .adv ruby:active rt{visibility:visible}" +
+  ".lgno,.noen .lgen,.noen .adv-l.plate .rgen{display:none}.noen .lgno{display:inline}.nofuri .adv rt,.nofuri .lgfuri{visibility:hidden}.nofuri .adv ruby:active rt{visibility:visible}" +
   ".adv.adv .adv-l.drop{background:none;box-shadow:none;margin:0;min-width:64px;min-height:72px;padding:14px 0 0;font-size:34px;line-height:1;color:#123a5c;animation:none}.adv.adv .adv-l.drop .two{font-size:.68em;letter-spacing:-.06em;padding-top:.2em}.adv.adv .adv-l.drop.good{color:#1f5a2a}.adv.adv .adv-l.drop.bad{color:#8a2a1c}" +
   ".adv.adv .adv-l.bigp{font-size:33px;line-height:1.1;letter-spacing:.02em;padding:6px 16px 10px;min-height:0}.adv.adv .adv-l.bigp small{font-size:17px;color:#ffe9b0;opacity:.85;letter-spacing:0;margin-top:2px}.adv.adv.sm .adv-l.bigp{font-size:28px}" +
   ".adv.adv .adv-l.lane{width:100%;font-size:18px;min-height:0;padding:7px 10px 10px}.adv.adv.sm .adv-l.lane{font-size:16px;padding:4px 8px 7px;line-height:1.2}" +
@@ -74,9 +74,17 @@ var BLUE = ["#a6dcf6", "#eefaff", "#6ab4d8"], GREENC = ["#c8f0b0", "#f4fff0", "#
 function rainBg(S, A, P, W, H, gy){ P.sky({W: W, H: H}, ["#8fa8c8", "#9db6d2", "#aec4dc", "#c0d2e4"], gy); P.hill(-20, gy, W * .6, 34, "#7fae78"); P.hill(W * .4, gy, W * .75, 26, "#6f9f6a"); [[8, 14], [W * .4, 7], [W - 40, 16]].forEach(function(c){ A.box(c[0], c[1], 34, 9, "#dfe6f0"); A.box(c[0] + 6, c[1] - 5, 16, 6, "#dfe6f0"); A.box(c[0] + 18, c[1] - 8, 11, 9, "#dfe6f0"); A.box(c[0] + 2, c[1] + 9, 30, 2, "#b4c2d6"); }); P.lawn({W: W, H: H}, gy, H); }
 function streaks(S, A, W, H, n){ for (var i = 0; i < n; i++){ var y = ((i * 53 + (S.rm ? 0 : S.t * 170)) % (H + 20)) - 10; A.box((i * 37 + 11) % W, y, 1, 5, "#e4f2ff"); } }
 function umbrella(A, x, y){ x = Math.round(x); y = Math.round(y); A.box(x, y, 1, 13, K); A.disc(x, y, 12, 5, K); A.disc(x, y, 11, 4, "#5e9e58"); A.box(x - 12, y + 1, 25, 5, "rgba(0,0,0,0)"); A.box(x - 7, y - 2, 9, 1, "#a3d38a"); A.box(x, y - 3, 1, 6, "#3f7a46"); }
+/* puddles and splashes: rings that grow on the grass, drops that jump up */
+function ring(A, x, y, u, c){ if (u < 0 || u > 1) return; var w = 2 + u * 9; A.g().globalAlpha = 1 - u; A.box(x - w, y, 3, 1, c); A.box(x + w - 2, y, 3, 1, c); A.box(x - w * .6, y - 2, w * 1.2, 1, c); A.box(x - w * .6, y + 2, w * 1.2, 1, c); A.g().globalAlpha = 1; }
+/* rain with wind: heat 0 to 1 makes it denser, faster and more slanted */
+function pour(S, A, W, H, gy, heat, off){ var n = Math.round(22 + heat * 44), sp = 170 + heat * 190, sl = heat * .42, i; for (i = 0; i < n; i++){ var y = ((i * 53 + (S.rm ? 0 : off)) % (H + 20)) - 10, x = ((i * 37 + 11 - y * sl) % (W + 20) + W + 20) % (W + 20) - 10, k; for (k = 0; k < 3; k++) A.box(x - k * sl * 2, y + k * 2, 1, 2, i % 3 ? "#d6e8f6" : "#f4fbff"); }
+  if (!S.rm) for (i = 0; i < 5 + heat * 9; i++){ var u = (S.t * (1.1 + heat * .8) + i * .37) % 1, s = Math.floor(S.t * (1.1 + heat * .8) + i * .37); ring(A, (i * 61 + s * 43) % W, gy + 6 + (i * 17 + s * 11) % Math.max(8, H - gy - 10), u, "#cfe6f4"); } }
+function rainbow(A, x, y, r, k){ var C = ["#e8604c", "#f59a4a", "#ffd65c", "#7cc46a", "#5aaee0", "#9a7ad0"], g = A.g(); g.globalAlpha = .85; for (var a = 0; a <= 180 * k; a += 1.2){ var c = -Math.cos(a / 180 * Math.PI), s = Math.sin(a / 180 * Math.PI); C.forEach(function(q, i){ A.box(x + c * (r - i * 3), y - s * (r - i * 3) * .82, 3, 3, q); }); } g.globalAlpha = 1; }
 add("rain", ["Kana Rain", "Run to the right drop"], function(S, st, H){
-  var A = H.A, P = H.P, mode = LG.mode("rain"), calm = mode === "relaxed", pool = kana(LG.lv("rain", "h")), D = [], it = null, me = {x: 100, y: 0, tx: 100, ty: 0}, pick = null, fall = calm ? 5 : 6.5, minF = calm ? 4 : mode === "timed" ? 3 : 2.8, t0 = 0, sad = -9, joy = -9, sign, G = {yay: ""}, r = run(S, st, {n: calm ? 25 : 0, secs: mode === "timed" ? 90 : 0, eggs: mode === "endless"}), gy = 0, last = "";
+  var A = H.A, P = H.P, mode = LG.mode("rain"), calm = mode === "relaxed", pool = kana(LG.lv("rain", "h")), D = [], it = null, me = {x: 100, y: 0, tx: 100, ty: 0}, pick = null, heat = 0, show = 0, off = 0, t0 = 0, t1 = 0, sad = -9, joy = -9, flash = -9, nextFlash = 0, end = 0, puffs = [], sign, G = {yay: ""}, r = run(S, st, {n: calm ? 20 : 0, secs: mode === "timed" ? 90 : 0, eggs: mode === "endless"}), gy = 0, last = "";
   S.who = "frog"; S.ask("Find the kana for the sound on the sign.<br>Tap its drop, and the chick runs!"); sign = S.lab("<span>…</span>", "plate bigp");
+  /* the rain gets faster with every kana in a row (heat, 0 to 12); a mistake takes 4 steps back. Seconds from the sign to the grass */
+  function fall(){ var t = calm ? 3.6 : mode === "timed" ? 5 : 5.6; return Math.max(calm ? 1.5 : 2.1, t * Math.pow(.925, heat) * (mode === "endless" ? Math.pow(.988, r.right) : 1)); }
   function lay(){ big(S); gy = S.H - 46; me.y = me.ty = S.H - 9; sign.fit(); sign.at(S.W / 2, 25); D.forEach(function(d, i){ d.x = lane(i); }); if (!it) me.x = me.tx = S.W / 2; }
   function lane(i){ return (i + .5) * S.W / 4; }
   function round(){
@@ -85,21 +93,35 @@ add("rain", ["Kana Rain", "Run to the right drop"], function(S, st, H){
     shuffle(o).forEach(function(x, i){ var d = {it: x, ok: x === it, x: lane(i), y: 74 - (i * 37 % 4) * 5, w: i * 1.7}; d.l = S.lab('<span lang="ja"' + (x.q.length > 1 ? ' class="two"' : "") + ">" + esc(x.q) + "</span>", "drop", function(){ tap(d); }, "Drop " + (i + 1) + ": " + x.q); D.push(d); });
     sign.html("<span>" + esc(it.ro) + "</span>"); sign.at(S.W / 2, 25); t0 = S.t; r.hud();
   }
-  function tap(d){ if (pick || r.over) return; pick = d; S.busy = true; me.tx = d.x; H.snd.run(); }
+  function tap(d){ if (pick || r.over) return; pick = d; t1 = S.t; S.busy = true; me.tx = d.x; H.snd.run(); D.forEach(function(x){ if (x !== d) splash(x.x, x.y, 7); }); }
+  function splash(x, y, n){ S.burst(x, y, ["#a6dcf6", "#eefaff", "#6ab4d8"], n); }
   function judge(d){
-    if (d && d.ok){ var p = 10 + Math.min(r.streak, 10) * 3 + Math.max(0, Math.round((1 - (S.t - t0) / fall) * 10)); joy = S.t; d.l.cls("drop good"); d.st = "yes"; r.good(p, d.x, me.y - 40); fall = Math.max(minF, fall * .98); wait(S, .55, go); }
-    else { sad = S.t; var out = r.bad(it); D.forEach(function(x){ if (x.ok){ x.st = "yes"; x.l.cls("drop good"); } }); if (d){ d.st = "no"; d.l.cls("drop bad"); } S.say((d ? '<span lang="ja" class="lgbig">' + esc(d.it.q) + "</span> is <b>" + esc(d.it.ro) + "</b>. " : "It landed! ") + '<span lang="ja" class="lgbig">' + esc(it.q) + "</span> is <b>" + esc(it.ro) + "</b>.", "oops"); wait(S, out ? .8 : 1.5, function(){ if (out) r.end(); else go(); }); }
+    if (d && d.ok){ var p = 10 + (calm ? Math.min(r.streak, 15) * 4 : Math.min(r.streak, 10) * 3) + Math.max(0, Math.round((1 - (t1 - t0) / fall()) * 10)); joy = S.t; d.l.cls("drop good"); d.st = "yes"; splash(d.x, me.y - 26, 16); r.good(p, d.x, me.y - 60); var was = heat; heat = Math.min(12, heat + 1);
+      if (heat !== was && heat % 4 === 0) r.fl.push({s: heat === 4 ? "FASTER!" : heat === 8 ? "STORM!" : "WILD STORM!", x: S.W / 2, y: Math.round(S.H * .45), t: S.t, big: 2}); wait(S, .24, go); }
+    else { sad = S.t; heat = Math.max(0, heat - 4); var out = r.bad(it); splash(me.x, me.y - 12, 22); D.forEach(function(x){ if (x.ok){ x.st = "yes"; x.l.cls("drop good"); } }); if (d){ d.st = "no"; d.l.cls("drop bad"); } S.say((d ? '<span lang="ja" class="lgbig">' + esc(d.it.q) + "</span> is <b>" + esc(d.it.ro) + "</b>. " : "It landed! ") + '<span lang="ja" class="lgbig">' + esc(it.q) + "</span> is <b>" + esc(it.ro) + "</b>.", "oops"); wait(S, out ? .8 : 1.4, function(){ if (out) finish(); else go(); }); }
   }
-  function go(){ if (r.over) return; if (r.done()) r.end(); else round(); }
+  function go(){ if (r.over) return; if (r.done()) finish(); else round(); }
+  /* the sun comes out when most of it was right */
+  function finish(big){ if (r.over || end) return; if (r.eggs === 0 || r.right < r.seen * .7 || !r.right) return r.end(big); D.forEach(function(d){ d.l.off(); }); D = []; sign.off(); S.busy = true; end = S.t; heat = 0; H.snd.cheer(); S.say("<b>Ribbit! Look, a rainbow!</b>", "yay"); me.tx = S.W / 2; wait(S, S.rm ? .8 : 2.2, function(){ r.end(big); }); }
   G.begin = round; G.lay = lay; G.pick = function(n){ if (D[n] && !S.busy) tap(D[n]); };
   G.next = function(){ var d = D.filter(function(x){ return x.ok; })[0]; return d && !pick ? d.l.el : null; };
-  G.step = function(dt){ if (!r.over && it) r.tick(dt); me.mv = !S.go(me, dt, 260); if (r.over) return; var stop = gy - 62, v = (gy - 52) / fall;
-    D.forEach(function(d){ if (d.st) return; if (pick === d){ d.y += dt * 230; if (d.y > me.y - 30 && !me.mv){ d.y = me.y - 30; d.st = "at"; judge(d); } else d.y = Math.min(d.y, me.y - 30); return; } if (pick) return; if (calm && d.y > stop) d.y = stop + (S.rm ? 0 : Math.sin(S.t * 2 + d.w) * 3); else d.y += v * dt; });
+  G.step = function(dt){ if (!r.over && !end && it){ if (mode === "timed" && r.left <= dt && r.left > 0){ r.left = 0; r.hud(); finish("TIME UP!"); if (r.over) return; } else r.tick(dt); } var h = heat / 12; show += (h - show) * Math.min(1, dt * 2.5); off += dt * (170 + show * 190); me.mv = !S.go(me, dt, end ? 90 : 430 + h * 120); if (r.over || end) return; var f = fall(), stop = gy - 62, v = (gy - 52) / f, near = clamp((S.t - t0) / .22, 0, 1);
+    /* lightning far away: soft, never more often than every 7 seconds, and not for people who asked for less motion */
+    if (heat >= 8 && !S.rm && S.t > nextFlash){ flash = S.t; nextFlash = S.t + 7 + Math.random() * 5; wait(S, .5, function(){ if (!r.over) AFX.noise(0, 1.1, .22, 260); }); }
+    D.forEach(function(d){ if (d.st) return; if (pick === d){ d.vy = (d.vy || 240) + dt * 1500; d.y += dt * d.vy; if (d.y >= me.y - 30){ d.y = me.y - 30; if (!me.mv){ d.st = "at"; judge(d); } } return; } if (pick) return; if (calm && d.y > stop) d.y = stop + (S.rm ? 0 : Math.sin(S.t * 2 + d.w) * 3); else d.y += v * dt; });
     if (!calm && !pick && it){ var d = D.filter(function(x){ return x.ok; })[0]; if (d && !d.st && d.y > gy + 8){ pick = d; S.busy = true; judge(null); } } };
-  G.draw = function(g){ g.drawImage(A.still(S, "rain", function(){ rainBg(S, A, P, S.W, S.H, gy); A.use(A.g()); A.lily(18, S.H - 14, 1); }), 0, 0); A.use(g); streaks(S, A, S.W, gy + 20, 26);
-    S.critter("frog", S.t - joy < .9 ? "happy" : "rest", S.W - 17, gy + 12, {flip: true, fx: false}); umbrella(A, S.W - 17, gy - 14);
-    D.forEach(function(d){ if (pick && d !== pick && !d.st){ return; } dropArt(A, d.x, d.y, d.st === "yes" ? GREENC : d.st === "no" ? REDC : BLUE); d.l.at(d.x, d.y - 3); }); if (pick) D.forEach(function(d){ d.l.el.style.visibility = d === pick || d.st ? "" : "hidden"; });
-    S.chick(S.t - sad < 1 ? "sad" : S.t - joy < .6 ? "cheer" : me.mv ? "walk" : "rest", me.x, me.y); A.use(g); r.draw(); };
+  G.draw = function(g){ var i, gone = clamp((S.t - end) / .8, 0, 1); g.drawImage(A.still(S, "rain", function(){ rainBg(S, A, P, S.W, S.H, gy); A.use(A.g()); A.lily(18, S.H - 14, 1); }), 0, 0); A.use(g);
+    if (end){ g.globalAlpha = gone * .55; A.box(0, 0, S.W, gy, "#bfe6fb"); g.globalAlpha = 1; A.disc(S.W - 34, 34, 13, 13, "#fff0a0"); A.disc(S.W - 34, 34, 10, 10, "#ffd65c"); rainbow(A, S.W / 2, gy + 2, Math.min(S.W * .46, gy * .8), S.rm ? 1 : clamp((S.t - end) / 1.1, 0, 1)); }
+    else { if (show > .05){ g.globalAlpha = show * .42; A.box(0, 0, S.W, S.H, "#1f2f56"); g.globalAlpha = 1; }
+      var fl = S.t - flash; if (fl < .5){ g.globalAlpha = .34 * (1 - fl / .5); A.box(0, 0, S.W, gy, "#fff6d0"); g.globalAlpha = 1; if (fl < .22){ var bx = (Math.floor(flash * 7) % 5 + 1) * S.W / 6, by = 0; for (i = 0; i < 9; i++){ var nx = bx + ((i * 7 + Math.floor(flash)) % 3 - 1) * 5; A.box(Math.min(bx, nx), by, Math.abs(nx - bx) + 2, 2, "#fffbe0"); A.box(nx, by, 2, gy / 13, "#fffbe0"); by += gy / 13; bx = nx; } } }
+      pour(S, A, S.W, S.H, gy, show, off); }
+    /* Dewey dances: a hop for every catch, and to the beat of the rain */
+    var jd = S.t - joy, hop = S.rm ? 0 : jd < .4 ? Math.sin(jd / .4 * Math.PI) * 9 : end ? Math.abs(Math.sin(S.t * 6)) * 6 : Math.abs(Math.sin(S.t * (2 + show * 5))) * (1 + show * 3), sway = S.rm ? 0 : Math.round(Math.sin(S.t * (2 + show * 5)) * (1 + show * 2));
+    S.critter("frog", jd < .9 || end ? "happy" : "rest", S.W - 17, gy + 12 - hop, {flip: true, fx: false}); umbrella(A, S.W - 17 + sway, gy - 14 - hop);
+    D.forEach(function(d){ if (pick && d !== pick && !d.st) return; var loose = !pick && !d.st, a = clamp((S.t - t0) / .22, 0, 1), sx = S.rm || !loose ? 0 : Math.sin(S.t * (1.6 + show * 2.2) + d.w) * (1.5 + show * 4), yy = loose && !S.rm ? d.y + 4 - (1 - a) * 14 : d.y; if (pick === d && !d.st && !S.rm) for (i = 1; i < 4; i++){ g.globalAlpha = .32 - i * .08; A.box(d.x - 9 + i * 2, yy - 20 - i * 9, 18 - i * 4, 8, "#dff3ff"); } g.globalAlpha = 1; dropArt(A, d.x + sx, yy, d.st === "yes" ? GREENC : d.st === "no" ? REDC : BLUE); d.l.at(d.x + sx, yy - 3); }); if (pick) D.forEach(function(d){ d.l.el.style.visibility = d === pick || d.st ? "" : "hidden"; });
+    var up = S.rm ? 0 : jd < .3 ? Math.sin(jd / .3 * Math.PI) * 7 : end ? Math.abs(Math.sin(S.t * 7 + 1)) * 5 : 0; S.chick(S.t - sad < 1 ? "sad" : jd < .5 || end ? "cheer" : me.mv ? "walk" : "rest", me.x, me.y, {dy: Math.round(up)}); A.use(g);
+    if (S.t - sad < .7) ring(A, me.x, me.y, (S.t - sad) / .7, "#eefaff"); if (jd < .4) ring(A, me.x, me.y, jd / .4, "#eefaff"); r.draw(); };
+  G._heat = function(n){ if (n != null){ heat = n; show = n / 12; } return heat; };
   return G;
 });
 
@@ -147,7 +169,7 @@ add("match", ["Kanji Match", "Which one is not Poko?"], function(S, st, H){
   function lay(){ big(S); plate.fit(S.W - 12); plate.at(S.W / 2, 6 + plate.ah() / 2); y0 = plate.ah() + (bar ? 18 : 10); var h = (S.H - 32 - y0) / 2; L.forEach(function(x, k){ x.l.fit(S.W * .46); x.x = S.W * (k % 2 ? .74 : .26); x.y = y0 + h * ((k >> 1) + .5) - 5; x.l.at(x.x, x.y); }); if (!pick){ me.x = me.tx = S.W / 2; me.y = me.ty = S.H - 6; } }
   function round(){ L.forEach(function(x){ x.l.off(); }); L = []; pick = null; gone = null; S.busy = false; if (i >= deck.length){ i = 0; deck = shuffle(all); } it = deck[i++]; var dir = dir0 === "mix" ? (Math.random() < .5 ? "kr" : "rk") : dir0, q, o;
     if (dir === "kr"){ q = JG.kanjiQ(it, "kr"); o = q.opts; plate.html('<span lang="ja">' + esc(it.c) + "</span><small>" + (q.readType === "on" ? "on reading" : "kun reading") + "?</small>"); }
-    else { q = JG.kanjiQ(it, "rk"); var k = KL.rnorm(q.prompt), vs = KL.variants(q.prompt), fair = known.filter(function(x){ return !x.xr[k] && !vs.some(function(v){ return x.xr[v]; }) && x.m[0] !== it.m[0]; }); o = shuffle([{t: it.c, ok: true}].concat(LG.twins(it, fair, 3).map(function(x){ return {t: x.c, ok: false, it: x}; }))); plate.html('<span lang="ja">' + esc(q.prompt) + "</span><small>" + esc(it.m[0]) + "</small>"); }
+    else { q = JG.kanjiQ(it, "rk"); var k = KL.rnorm(q.prompt), vs = KL.variants(q.prompt), fair = known.filter(function(x){ return !x.xr[k] && !vs.some(function(v){ return x.xr[v]; }) && x.m[0] !== it.m[0]; }); o = shuffle([{t: it.c, ok: true}].concat(LG.twins(it, fair, 3).map(function(x){ return {t: x.c, ok: false, it: x}; }))); plate.html('<span lang="ja">' + esc(q.prompt) + "</span><small class=\"rgen\">" + esc(it.m[0]) + "</small>"); }
     o.forEach(function(q, k){ var x = {o: q, k: k, cls: "kan" + (dir === "kr" ? " rd" : "")}; x.l = S.lab('<span lang="ja">' + esc(q.t) + "</span>", x.cls, function(){ tap(x); }, "Card " + (k + 1) + ": " + q.t); L.push(x); }); lay(); full = left = Math.max(4.5, 9 - r.streak * .15); r.hud(); }
   function tap(x){ if (pick || r.over) return; pick = x; S.busy = true; me.tx = clamp(x.x + (x.x < S.W / 2 ? 30 : -30), 12, S.W - 12); me.ty = x.y + x.l.ah() / 2 + 10; H.snd.run(); wait(S, .28, function(){ judge(x); }); }
   function judge(x){ var ok = x && x.o.ok; gone = S.t; H.snd.poof(); L.forEach(function(q){ if (q.o.ok) q.l.cls(q.cls + " good"); else if (ok || q !== x) q.l.el.style.visibility = "hidden"; });
@@ -172,7 +194,7 @@ add("build", ["Sentence Builder", "Light the lanterns in order"], function(S, st
   big(S); S.who = "momonga"; S.ask("Read the sentence. Then hang the words in the right order!");
   function ok(o){ return b.orders.some(function(q){ return q.join() === o.join(); }); }
   function round(){ T.forEach(function(x){ x.l.off(); }); T = []; put = []; tries = 0; lit = 0; S.busy = false; b = deck[i++]; var o = b.tiles.map(function(_, k){ return k; }), g = 0; do { o = shuffle(o); } while (ok(o) && g++ < 20);
-    o.forEach(function(k){ var x = {k: k}; x.l = S.lab('<span lang="ja">' + md(b.tiles[k]) + "</span>", "tl", function(){ tap(x); }); T.push(x); }); S.ask("<b>" + esc(b.en) + "</b>"); lay(); r.hud(); }
+    o.forEach(function(k){ var x = {k: k}; x.l = S.lab('<span lang="ja">' + md(b.tiles[k]) + "</span>", "tl", function(){ tap(x); }); T.push(x); }); S.ask("<b class=\"lgen\">" + esc(b.en) + "</b><b class=\"lgno\">Hang the words in the right order!</b>"); lay(); r.hud(); }
   function lay(){ big(S); gy = S.H - 30; T.forEach(function(x){ x.l.fit(S.W - 16); }); place(null); bat.y = Math.min(bat.y, S.H); }
   function place(dt){ var y = Math.max(26, Math.round(S.H * .15)), a = flow(put.map(function(x){ return x.l; }), y, S.W - 20, 7, S.W); ropes = a.rows || []; a.forEach(function(q){ glide(q[0], q[1], q[2], dt, S); }); var f = T.filter(function(x){ return put.indexOf(x) < 0; }), c = flow(f.map(function(x){ return x.l; }), 0, S.W - 14, 7, S.W), base = Math.max((a.y || y) + 12, gy - 6 - c.y); c.forEach(function(q){ glide(q[0], q[1], base + q[2], dt, S); }); }
   function tap(x){ if (S.busy || r.over) return; var k = put.indexOf(x); if (k > -1){ put.splice(k, 1); x.l.cls("tl"); H.snd.tap(); return; } put.push(x); x.l.cls("lan"); H.snd.pick(); bat.go = x; if (put.length === T.length){ S.busy = true; wait(S, .4, check); } }
@@ -180,7 +202,7 @@ add("build", ["Sentence Builder", "Light the lanterns in order"], function(S, st
   function check(){ var o = put.map(function(x){ return x.k; });
     if (ok(o)){ if (!tries) first++; joy = S.t + .5; light(function(){ r.right = first; go(); }); r.seen++; r.add(tries ? 50 : 100, S.W / 2, S.H * .55); S.say("<b>" + esc(b.en) + "</b><br>" + (tries ? "There it is!" : "Beautiful!"), "yay"); return; }
     tries++; sad = S.t; S.slip(null); put.forEach(function(x){ x.l.shake(); });
-    if (tries < 2){ S.say("<b>" + esc(b.en) + "</b><br>Not quite. One more try!", "oops"); wait(S, .9, function(){ put.forEach(function(x){ x.l.cls("tl"); }); put = []; S.busy = false; }); return; }
+    if (tries < 2){ S.say("<span class=\"lgen\"><b>" + esc(b.en) + "</b><br></span>Not quite. One more try!", "oops"); wait(S, .9, function(){ put.forEach(function(x){ x.l.cls("tl"); }); put = []; S.busy = false; }); return; }
     r.missed.push(b); r.seen++; r.streak = 0; wait(S, .9, function(){ put = b.orders[0].map(function(k){ return T.filter(function(x){ return x.k === k; })[0]; }); light(function(){}); S.say((b.why ? md(b.why) : "This is the usual order."), "", "momonga", i < deck.length ? "Next" : "Finish", go); }); }
   function go(){ if (r.over) return; if (i >= deck.length){ r.secs = Math.round(secs); r.score += Math.max(0, 240 - r.secs); r.right = first; r.end(); } else round(); }
   G.begin = round; G.lay = lay; G.pick = function(n){ var f = T.filter(function(x){ return put.indexOf(x) < 0; }); if (f[n]) tap(f[n]); }; G.next = function(){ if (!b || S.busy) return null; var o = b.orders[0], k = o[put.length], x = T.filter(function(q){ return q.k === k; })[0]; return x && x.l.el; };
@@ -236,7 +258,7 @@ add("echo", ["Echo Booth", "Call across the valley"], function(S, st, H){
   quietMusic(); big(S); S.who = "shiba"; S.ask("I say it, you call it back across the valley!"); board = S.lab("<span>…</span>", "say");
   B.listen = S.lab("<span>▶ Listen</span>", "btn2 q", play, "Listen to the line"); if (SR) B.say = S.lab("<span>🎤 Say it</span>", "btn2", say, "Say it"); if (can) B.rec = S.lab("<span>⏺ Record</span>", "btn2 q", record, "Record yourself"); B.skip = S.lab("<span>Skip</span>", "btn2 q", function(){ miss(); next(); }, "Skip this line");
   function lay(){ big(S); board.fit(S.W - 12); var bt = Math.max(8, Math.round((S.H - 230) * .28)); board.at(S.W / 2, bt + board.ah() / 2); var L = [B.listen, B.say, B.rec, B.skip].filter(Boolean); L.forEach(function(l){ l.fit(); }); var f = flow(L, 0, S.W - 12, 7, S.W), y = Math.min(S.H - 48 - f.y, bt + board.ah() + 16); f.forEach(function(q){ q[0].at(q[1], y + q[2]); }); gy = S.H - 26; }
-  function show(open){ board.html(hide && !open ? "<span>Ears only</span><small>Listen, then say it</small>" : '<span lang="ja">' + md(x[3] || x[0]) + "</span>" + (x[4] ? "<small>" + esc(x[4]) + "</small>" : "")); lay(); }
+  function show(open){ board.html(hide && !open ? "<span>Ears only</span><small>Listen, then say it</small>" : '<span lang="ja">' + md(x[3] || x[0]) + "</span>" + (x[4] ? "<small" + (open ? "" : ' class="rgen"') + ">" + esc(x[4]) + "</small>" : "")); lay(); }
   function play(){ if (!x) return; if (ICA.say("ja", x[0]) === false) ICA.toast("That clip isn’t available offline."); }
   function nextB(){ return i < deck.length ? "Next line" : "Finish"; }
   function cmp(){ return mine ? '<span class="lgcmp"><button type="button" class="adv-next no" data-eo>▶ Kinako</button><button type="button" class="adv-next no" data-ey>▶ You</button></span>' : can && !SHARE && SR ? "<br><small>To hear yourself, tap Record and say it again.</small>" : ""; }
@@ -261,7 +283,7 @@ add("echo", ["Echo Booth", "Call across the valley"], function(S, st, H){
   function release(){ try { if (stream) stream.getTracks().forEach(function(t){ t.stop(); }); } catch(e){} stream = null; }
   function stopRec(){ try { if (rec && rec.state === "recording") rec.stop(); } catch(e){} }
   function stopAll(){ if (!done && x){ miss(); } if (sr) try { sr.abort(); } catch(e){} stopRec(); release(); }
-  G.begin = round; G.lay = lay; G.next = function(){ return B.skip.el; }; G.win = win; G.judge = judge; G.stop = function(){ dead = true; if (sr) try { sr.abort(); } catch(e){} stopRec(); release(); if (mine) URL.revokeObjectURL(mine); try { ICA.stopAudio(); } catch(e){} };
+  G.begin = round; G.lay = lay; G.next = function(){ return B.skip.el; }; G.win = win; G.judge = judge; G.pause = function(on){ if (on){ if (sr) try { sr.abort(); } catch(e){} stopRec(); } }; G.stop = function(){ dead = true; if (sr) try { sr.abort(); } catch(e){} stopRec(); release(); if (mine) URL.revokeObjectURL(mine); try { ICA.stopAudio(); } catch(e){} };
   G.step = function(){}; G.draw = function(g){ var W = S.W, k, on = talking(), you = !!sr || rec && rec.state === "recording"; g.drawImage(A.still(S, "valley", function(){ valley(S, A, P, W, S.H, gy); }), 0, 0); A.use(g);
     S.critter("shiba", S.t - joy < 1.5 ? "happy" : "rest", W - 26, S.H - 9, {flip: true, fx: false}); S.chick(S.t - sad < 1.2 ? "sad" : S.t - joy < 1.5 ? "cheer" : you ? "happy" : "rest", 24, S.H - 8); A.use(g);
     function rings(x0, d, n, c){ for (k = 0; k < n; k++){ var u = S.rm ? .2 + k * .2 : (S.t * .9 + k / n) % 1, X = x0 + d * (12 + u * (W * .5)), h = 5 + u * 13; g.globalAlpha = 1 - u * .8; for (var q = -h; q <= h; q += 2) A.box(X + d * Math.sqrt(1 - q * q / (h * h + 1)) * 6, S.H - 18 + q * .7, 2, 2, c); } g.globalAlpha = 1; }
@@ -293,11 +315,10 @@ add("beat", ["Beat Challenge", "Say it on the beat!"], function(S, st, H){
   function start(){ vol(); a.playbackRate = speed; a.play().catch(function(){ S.say("Tap here to start the band!", "", "poodle", "Start", function(){ a.play().catch(function(){}); }); }); if (a.muted) ICA.toast("Sound is off. Turn it on to hear the beat."); }
   a.onerror = function(){ ICA.toast("The song didn’t load. Check your connection."); };
   function lay(){ big(S); var w = (S.W - 10) / 4, fl = S.floor() - 16 / S.z, h = Math.min(104, (fl - 57) / 2), room; sy = Math.min(fl - 37, h * 2 + 32); room = fl - 37 - sy; sy = Math.round(sy); by = Math.round(sy + 24 + room * .4); cy = Math.round(Math.min(fl - 3, by + 10 + room * .3)); L.forEach(function(l, k){ l.el.style.width = Math.floor((w - 5) * S.z) + "px"; l.el.style.height = Math.floor((h - 6) * S.z) + "px"; l.fit(); l.at(5 + w * (k % 4 + .5), 14 + h * ((k >> 2) + .5)); }); }
-  function cards(n){ L.forEach(function(l){ l.off(); }); L = rows[n].map(function(w){ return S.lab('<i aria-hidden="true">' + BS.pic(w[0]) + "</i>" + (recall ? "" : '<span lang="ja">' + esc(w[1]) + "</span>") + "<small>" + esc(w[2]) + "</small>", "bc"); }); lay(); r.seen = n; r.hud(); }
-  G.begin = start; G.lay = lay; G.next = function(){ return null; }; G.stop = function(){ a.pause(); }; G.song = a;
+  function cards(n){ L.forEach(function(l){ l.off(); }); L = rows[n].map(function(w){ return S.lab('<i aria-hidden="true">' + BS.pic(w[0]) + "</i>" + (recall ? "" : '<span lang="ja">' + esc(w[1]) + "</span>") + "<small class=\"rgen\">" + esc(w[2]) + "</small>", "bc"); }); lay(); r.seen = n; r.hud(); }
+  G.begin = start; G.lay = lay; G.next = function(){ return null; }; G.stop = function(){ a.pause(); }; G.pause = function(on){ if (on) a.pause(); else a.play().catch(function(){}); }; G.song = a;
   G.step = function(){ if (over) return; vol(); if (document.hidden){ a.pause(); return; } var t = a.currentTime, n = -1, i, c = 0; if (t >= BEAT.out || a.ended){ over = true; joyEnd(); return; } for (i = 0; i < 6; i++) if (t >= BEAT.sets[i]) n = i; if (n < 0) return; if (n !== shown){ shown = n; lit = -1; cards(n); } for (i = 0; i < 8; i++) if (BEAT.beats[n * 8 + i] <= t) c = i + 1; if (c - 1 !== lit){ lit = c - 1; L.forEach(function(l, k){ l.cls("bc" + (k < c ? " lit" : "")); }); if (lit >= 0) S.burst(L[lit].x, L[lit].y - 14, ["#ffd65c", "#fffcf0"], 5); } };
   function joyEnd(){ var s = ICA.load().arcade; s.beatPlays = (s.beatPlays || 0) + 1; ICA.save(); r.seen = 6; r.right = 6; r.big = "GREAT SHOW!"; r.over = true; S.busy = true; wait(S, 2.5 / speed, function(){ a.pause(); H.snd.cheer(); st.out(r); S.skip(); }); }   /* the last notes of the song ring out first */
-  document.addEventListener("visibilitychange", function vis(){ if (over || LG.cur !== G) return document.removeEventListener("visibilitychange", vis); if (!document.hidden && shown > -1) a.play().catch(function(){}); });
   G.draw = function(g){ g.drawImage(A.still(S, "stage", function(){ stageBg(S, A, P, S.W, S.H, sy); }), 0, 0); A.use(g); band(S, A, S.W, by, over ? 9 : lit); S.chick(over ? "cheer" : lit >= 0 ? "happy" : "rest", S.W / 2, cy, {dy: !over && lit >= 0 && lit % 2 && !S.rm ? 3 : 0}); A.use(g); r.draw(); };
   return G;
 });

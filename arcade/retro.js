@@ -308,6 +308,19 @@ R.store = function(fn){ try { return fn(); } catch(e){ return null; } };
 R.local = {get: function(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set: function(k, v){ try { localStorage.setItem(k, v); } catch(e){} }};
 /* the CRT switch in every retro game's options: its label and a short hint under it (owner, Dec 2026: "Scanlines" was unclear) */
 R.crtOpt = function(on){ return '<label><input type="checkbox" id="optcrt"' + (on ? " checked" : "") + '><span>Retro screen lines<span class="rg-sub">Adds thin lines, like an old TV.</span></span></label>'; };
+/* the switches that count for every game (owner, 25 Dec 2026: "all of the games to have them"): retro screen lines, English meanings, readings over kanji. Saved in arcade.crt, arcade.en, arcade.furi (the hub's ふ button uses the same one) */
+function arc(){ try { var a = root.ICA.load(); a.arcade = a.arcade || {}; return a.arcade; } catch(e){ return {}; } }
+function flags(){ var h = document.documentElement.classList; h.toggle("noen", !R.en()); h.toggle("nofuri", !R.furi()); }
+R.crt = function(def){ var a = arc(), k; if (a.crt != null) return !!a.crt; for (k in a) if (a[k] && typeof a[k] === "object" && a[k].crt === false) return false; return def == null ? !R.reduced() : !!def; };   /* never chosen: off if you turned it off in one of the games before, else on */
+R.en = function(){ return arc().en !== false; }; R.furi = function(){ return arc().furi !== false; };
+R.set = function(k, on){ arc()[k] = !!on; try { root.ICA.save(); } catch(e){} flags(); };
+function sw(id, on, name, sub){ return '<label><input type="checkbox" id="' + id + '"' + (on ? " checked" : "") + '><span>' + name + (sub ? '<span class="rg-sub">' + sub + '</span>' : "") + '</span></label>'; }
+R.enOpt = function(sub, id){ return sw(id || "opten", R.en(), "English meanings", sub || "Turn them off for a harder game."); };
+R.furiOpt = function(sub, id){ return sw(id || "optfuri", R.furi(), "Readings over kanji", sub || "The small kana (furigana)."); };
+document.addEventListener("change", function(e){ var t = e.target; if (t && t.id === "opten") R.set("en", t.checked); else if (t && t.id === "optfuri") R.set("furi", t.checked); });
+
+/* our own drop-down list with the Arcade's look; the code is in shared/engine.js (ICA.dropify), the look in retro.css (.rg-drop, .rg-list) */
+R.dropify = function(box){ if (root.ICA && root.ICA.dropify) root.ICA.dropify(box, "rg"); };
 R.clamp = function(v, a, b){ return v < a ? a : v > b ? b : v; };
 /* a seeded random number generator, so a round can be rebuilt (tests) */
 R.rng = function(seed){ var s = (seed >>> 0) || 1; return function(){ s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; };
@@ -358,7 +371,7 @@ R.StartCard = function(scr, cv, o){
     var hint = o.hint ? o.hint() : "";
     if (hint) h += '<p class="rg-thint" aria-live="polite">' + esc(hint) + '</p>';
     h += '</div><button type="button" class="rg-tdone">Done</button>';
-    opt.innerHTML = h; opt._gs = gs;
+    opt.innerHTML = h; opt._gs = gs; R.dropify(opt);
   }
   function setOpen(on){
     open = on; opt.hidden = !on; bar.hidden = on || !shown;
@@ -418,5 +431,5 @@ R.StartCard = function(scr, cv, o){
   return card;
 };
 
-root.Retro = R;
+root.Retro = R; flags();
 })(window);

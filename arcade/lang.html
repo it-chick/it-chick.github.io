@@ -7,14 +7,14 @@
 <title>Language games · Arcade · IT CHICK Academy</title>
 <link rel="icon" href="../favicon.ico">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
-<link rel="stylesheet" href="../shared/style.css?v=h0e57898549">
-<link rel="stylesheet" href="retro.css?v=16">
-<link rel="stylesheet" href="../shared/adventure.css?v=h7178f3fe74">
+<link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
+<link rel="stylesheet" href="retro.css?v=h26c63c393d">
+<link rel="stylesheet" href="../shared/adventure.css?v=hfc1b411977">
 <script src="../shared/catalog.js?v=h240913e74a"></script>
-<script src="../shared/engine.js?v=h2ee60df592"></script>
+<script src="../shared/engine.js?v=h5a0a427ab7"></script>
 <script src="../shared/icons.js?v=had9941e4d2"></script>
 <script src="../data/tracks.js?v=h1a91b98377"></script>
-<script src="../shared/arcadefx.js?v=h5a7bf4e1d5"></script>
+<script src="../shared/arcadefx.js?v=h0a67403ac3"></script>
 <script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
 <script src="../shared/prizes.js?v=hfbba0fdf8e"></script>
 <script src="../shared/mosaics.js?v=h7327160323"></script>
@@ -25,12 +25,12 @@
 <script src="../shared/kanjilab.js?v=hdce0828619"></script>
 <script src="../shared/jpgames.js?v=hbd8cf6a270"></script>
 <script src="../shared/advpick.js?v=h5ea13cd4bb"></script>
-<script src="../shared/advmusic.js?v=h4331943905"></script>
-<script src="../shared/adventure.js?v=h89ce29c5b1"></script>
-<script src="retro.js?v=16"></script>
-<script src="lessonstart.js?v=h8ee851300c"></script>
+<script src="../shared/advmusic.js?v=ha14e89ae4b"></script>
+<script src="../shared/adventure.js?v=h85f91f1673"></script>
+<script src="retro.js?v=h19671f8dfb"></script>
+<script src="lessonstart.js?v=h4514352295"></script>
 <script src="beatsets.js?v=he4654c787d"></script>
-<script src="langgames.js?v=h318b01c236"></script>
+<script src="langgames.js?v=he90be136d5"></script>
 <style>
 html,body{background:var(--bg)}
 /* the start screen on the retro shell (lessonstart.js): one cabinet in the middle, nothing beside it, and every text centered */
@@ -103,7 +103,6 @@ function groups(){ var L = [], j = jp(), n;
   if (LG.MODES[g]) L.push(pick("Mode", LG.MODES[g].map(function(x){ return [x[0], x[1]]; }), LG.mode(g), function(v){ LG.setMode(g, v); }));
   if (g === "match") L.push(pick("Find", [["rk", "The kanji"], ["kr", "The reading"], ["mix", "Mixed"]], j.dir || "rk", function(v){ j.dir = v; ICA.save(); }));
   if (g === "echo") L.push(pick("Words", [["show", "Words shown"], ["hide", "Ears only"]], LG.md("echo", "show"), function(v){ LG.setMd("echo", v); }));
-  if (/^(sprint|build|echo)$/.test(g)) L.push(pick("Small readings over kanji", [["on", "Show"], ["off", "Hide"]], LG.furi() ? "on" : "off", function(v){ ICA.load().arcade.furi = v === "on"; ICA.save(); }, {quiet: true}));
   return L; }
 var armed = false;
 function hint(){ if (bad) return "The words didn’t load. Check your connection, then tap Try again."; if (LG.MODES[g]) return LG.MODES[g].filter(function(x){ return x[0] === LG.mode(g); })[0][2] + (g === "sprint" || g === "match" ? " Words you miss go to the Kanji Lab." : "");
@@ -120,10 +119,11 @@ function over(r){ var st = ICA.load(), k = LG.board(g), was = best(), off = (g =
   var top = k && !off && r.score > 0 && (was == null || r.score > was); last.first = all; last.big = r.big || (top && was != null ? "NEW BEST!" : all ? "PERFECT!" : r.right / Math.max(1, r.seen) >= .7 ? "WELL DONE!" : "GOOD TRY!"); if (top && was != null && r.big !== "GREAT SHOW!") last.big = "NEW BEST!";
   last.lines = g === "beat" ? ["Did you keep up", "with the beat?"] : [AFX.num(r.score) + " points", r.right + " of " + r.seen + " right" + (g === "sprint" && r.ahead ? ", you beat Dash!" : "")]; last.say = g === "beat" ? "Did your mouth keep up with the beat?" : AFX.num(r.score) + " points. " + r.right + " of " + r.seen + " right." + (g === "sprint" && r.ahead ? " You beat Dash!" : ""); draw(); UI.result({first: false, say: last.say, big: last.big}); UI.focus(); }
 function go(){ if (bad){ load(); UI.refresh(); return; } if (!ready) return; if ((g === "sprint" || g === "match") && JG.pool(kind(), level(), jp()).length < 4) return; last = null; draw(); UI.refresh(); LG.fresh(); R.session.on(); var out = null;
-  Adventure.play({title: NAME[g], theme: "farm", steps: [{kind: g, out: function(r){ out = r; }}], onQuit: function(){ LG.stop(); R.session.off(); UI.focus(); }, onDone: function(){ LG.stop(); if (out) over(out); }}); }
-UI = LessonStart.mount(g, NAME[g], {result: function(){ return last; }, trouble: function(){ return bad ? ["The words didn’t load.", "Check your connection."] : null; },
+  Adventure.play({title: NAME[g], pause: LessonStart.pausing(sw), lines: R.crt, theme: "farm", steps: [{kind: g, out: function(r){ out = r; }}], onQuit: function(){ LG.stop(); R.session.off(); UI.focus(); }, onDone: function(){ LG.stop(); if (out) over(out); }}); }
+function sw(){ return {sprint: ["furi"], match: ["en:match"], build: ["en:build", "furi"], echo: ["en:echo", "furi"], beat: ["en:beat"]}[g] || []; }
+UI = LessonStart.mount(g, NAME[g], {sw: sw, result: function(){ return last; }, trouble: function(){ return bad ? ["The words didn’t load.", "Check your connection."] : null; },
   card: {id: "go", start: go, off: function(){ return !ready && !bad; }, label: function(){ return bad ? "Try again" : last ? "Play again" : "Start"; }, note: function(){ var b = best(); return b != null ? "Your best: " + AFX.num(b) : ""; }, groups: groups, hint: hint}});
-panel = document.createElement("section"); panel.className = "rg-panel lgres"; panel.hidden = true; document.getElementById("app").appendChild(panel);
+panel = document.createElement("section"); panel.className = "rg-panel lgres"; panel.hidden = true; document.getElementById("app").insertBefore(panel, UI.panel);
 panel.addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; if (b.dataset.hear) ICA.say("ja", b.dataset.hear, b); else if (b.dataset.knew){ LG.unmiss(b.dataset.knew); b.disabled = true; b.textContent = "Removed"; b.parentNode.classList.add("gone"); } else if (b.hasAttribute("data-brk")){ R.session.reset(); draw(); } });
 load(); UI.refresh();
 })();

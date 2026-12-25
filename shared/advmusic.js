@@ -6,7 +6,7 @@
 (function(root){
 "use strict";
 var HOME = {chicks: "farm", scale: "farm", swing: "forest", paws: "forest", post: "town", gate: "town", bridge: "harbor", train: "workshop", cave: "night"};
-var want = null, ready = null, desk = false, M = {HOME: HOME};
+var held = false, want = null, ready = null, desk = false, M = {HOME: HOME};
 function st(){ try { return root.ICA.load(); } catch(e){ return {}; } }
 function FX(){ return root.ArcadeFX; }
 M.on = function(){ var a = st(); return !(a.arcade && a.arcade.music === false); };
@@ -20,9 +20,9 @@ function bind(){ var F = FX(); if (!F || F._adv || !root.ICA || !root.ICA.vol) r
 M.bind = bind;
 function sync(){
   var F = FX(); if (!F) return; bind();
-  if (!want || !M.on() || silent() || document.hidden || !F.musicVol()){ if (root.ChipStyles && /^wt-/.test(root.ChipStyles.current() || "")) F.musicStop(); return; }
+  if (held || !want || !M.on() || silent() || document.hidden || !F.musicVol()){ if (root.ChipStyles && /^wt-/.test(root.ChipStyles.current() || "")) F.musicStop(); return; }
   load().then(function(){
-    if (!want || !M.on() || silent() || document.hidden) return; var id = want, now = root.ChipStyles.current(); if (now === id) return;
+    if (held || !want || !M.on() || silent() || document.hidden) return; var id = want, now = root.ChipStyles.current(); if (now === id) return;
     if (now && now.split("-")[1] === id.split("-")[1] && F.musicPlaying()){ root.ChipStyles.swap(id, .5, true); F.song = id; return; }
     if (root.ICATheme && root.ICATheme.playing()){ desk = true; root.ICATheme.stop(); }   /* the desk music waits */
     F.musicStop(); F.musicStart(id);
@@ -30,7 +30,8 @@ function sync(){
 }
 M.sync = sync;
 M.play = function(world, v){ want = "wt-" + world + "-" + (v || "game"); sync(); };
-M.stop = function(){ want = null; sync(); if (desk){ desk = false; try { root.ICATheme.loop("soft"); } catch(e){} } };
+M.hold = function(on){ held = !!on; sync(); };   /* a paused game */
+M.stop = function(){ held = false; want = null; sync(); if (desk){ desk = false; try { root.ICATheme.loop("soft"); } catch(e){} } };
 /* one step of Adventure.play: the map, a game or a boss */
 M.step = function(o, s){
   var w = /^boss-(.+)/.exec(s.kind), B = w && root.AdvBoss && root.AdvBoss.DEF[w[1]]; if (B && B.music === "own"){ want = null; sync(); return; }   /* Cocoa's band plays its own music */

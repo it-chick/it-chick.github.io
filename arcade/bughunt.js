@@ -419,7 +419,7 @@ function store(){ return ICA.load(); }
 function cfg(){ var a = store().arcade; a.bug = a.bug || {}; return a.bug; }
 function modeOf(){ var m = (store().arcade.modes || {}).bug; return BOARD[m] ? m : "normal"; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.bug = m; ICA.save(); }
-function crtOn(){ var c = cfg(); return !!c.crt; }   /* the garden look: screen lines off unless chosen */
+function crtOn(){ return R.crt(false); }   /* the garden look: screen lines off unless chosen */
 function mugiTop(key){ return AFX.mugiScore(store(), key); }   /* Mugi's rung today (arcadefx.js) */
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
@@ -1320,7 +1320,7 @@ function mount(){
     if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
     if ((t = e.target.closest("#back, #back2"))){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
-  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); } });
+  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ R.set("crt", e.target.checked); sizeCrt(); } });
 }
 
 /* the music (owner, 11 Dec 2026): her mix "mix-amber" from shared/chipmusic-styles.js; the game's own tune "swarm" if that file is missing */

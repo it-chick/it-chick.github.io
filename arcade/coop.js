@@ -429,7 +429,7 @@ function kindOf(){ return cfg().kind === "play" ? "play" : "quiz"; }   /* Quiz r
 function setKind(k){ cfg().kind = k === "play" ? "play" : "quiz"; ICA.save(); }
 function boardOf(){ return kindOf() === "play" ? PLAY_BOARD : BOARD[modeOf()]; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.coop = m; ICA.save(); }
-function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
+function crtOn(){ return R.crt(); }
 function mugiTop(key){ return AFX.mugiScore(store(), key); }   /* Mugi's rung today (arcadefx.js) */
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function md(s){ s = CORE.clean(s); return ICA.md ? ICA.md(s) : esc(s); }
@@ -1649,6 +1649,7 @@ function panelTitle(){
     '<div class="rg-go"><button class="btn primary" id="start">START <span aria-hidden="true">▶</span></button></div>' +
     '<p class="intro">Choose a course, then answer questions from the lessons you have finished in it. The field <b>freezes</b> while you read. The four answers hang on signs by the four coops: <b>A</b> top left, <b>B</b> top right, <b>C</b> bottom left, <b>D</b> bottom right. Then run the IT Chick to the right corner before the <b>cats</b> catch her, pecking seeds on the way!</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
+  R.dropify(document.getElementById("panel"));
   syncStart();
   if (startCard) startCard.refresh();
 }
@@ -1886,7 +1887,7 @@ function mount(){
     if ((t = e.target.closest("#back, #back2"))){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
   app.addEventListener("change", function(e){
-    if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); }
+    if (e.target.id === "optcrt"){ R.set("crt", e.target.checked); sizeCrt(); }
     if (e.target.id === "optpeck"){ setPeck(e.target.checked); if (peckOn) sfx("peck"); }
     if (e.target.id === "crs"){ cfg().course = e.target.value; ICA.save(); syncHint(); ensure(courseTracks()); syncStart(); }
   });

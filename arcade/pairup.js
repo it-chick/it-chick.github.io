@@ -63,7 +63,7 @@ function nMissed(){ return ready && !EN ? JG.pool("kanji", "missed", jp()).lengt
 function levelOf(){ if (EN){ var e = cfg()[COL ? "set" : "lv"]; return LEVELS.some(function(x){ return x[0] === e; }) ? e : COL ? "mix" : "B2"; } var l = jp().level; if (l === "missed" && ready && nMissed() < 4) l = "N5"; return LEVELS.some(function(x){ return x[0] === l; }) ? l : "N5"; }
 function setLevel(l){ if (EN){ cfg()[COL ? "set" : "lv"] = l; ICA.save(); return; } var s = store(); JG.store(s).level = l; ICA.save(); }
 function nameOf(list, v){ var r = list.filter(function(x){ return x[0] === v; })[0]; return r ? r[1] : ""; }
-function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
+function crtOn(){ return R.crt(); }
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
 function txt(s, x, y, col, o){ return R.text(g, s, x, y, col, o); }
@@ -701,7 +701,7 @@ function mount(){
     if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
     if (e.target.closest("#back, #back2")){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
-  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); } });
+  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ R.set("crt", e.target.checked); sizeCrt(); } });
 }
 
 root.PairUp = {mount: mount, TUNE: TUNE,

@@ -45,7 +45,7 @@ function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes[KE
 function jp(){ var s = store(); s.jp = s.jp || {}; return s.jp; }
 function levelOf(){ if (EN){ var e = cfg().lv; return LEVELS.some(function(x){ return x[0] === e; }) ? e : "B2"; } var l = (jp().lv2 || {}).pop; return /^N[345]$/.test(l) ? l : "N5"; }
 function setLevel(l){ if (EN){ cfg().lv = l; ICA.save(); return; } var j = jp(); j.lv2 = j.lv2 || {}; j.lv2.pop = l; ICA.save(); }
-function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
+function crtOn(){ return R.crt(); }
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
 function txt(s, x, y, col, o){ return R.text(g, s, x, y, col, o); }
@@ -548,7 +548,7 @@ function renderSign(){
   var p = G.cur, done = G.sub === "result" && G.filled;
   var len = plain(p.ja).length;   /* a long sentence gets a smaller size, so no lone character wraps onto a line of its own */
   if (EN) signEl.innerHTML = '<p class="pp-ja en' + (len > 62 ? ' l' : '') + '" lang="en">' + sentHTML(p, done ? p.ok : null, done && !G.judge.ok ? "fix" : "in") + '</p>';
-  else signEl.innerHTML = '<p class="pp-ja' + (len > 24 ? ' xl' : len > 18 ? ' l' : '') + '" lang="ja">' + sentHTML(p, done ? p.ok : null, done && !G.judge.ok ? "fix" : "in") + '</p><p class="pp-en">' + esc(p.en) + '</p>';
+  else signEl.innerHTML = '<p class="pp-ja' + (len > 24 ? ' xl' : len > 18 ? ' l' : '') + '" lang="ja">' + sentHTML(p, done ? p.ok : null, done && !G.judge.ok ? "fix" : "in") + '</p><p class="pp-en' + (done ? "" : " rgen") + '">' + esc(p.en) + '</p>';
 }
 function renderBubbles(){
   var box = layer.querySelector(".pp-bs");
@@ -602,6 +602,7 @@ function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
     '<p class="rg-keys">' + T.how + '</p>' +
+    (LA === "ja" ? '<div class="rg-opts">' + (LA === "ja" ? R.enOpt("Off: you see them after your answer.") + R.furiOpt() : '') + '</div>' : '') +
     '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 function start(){
@@ -630,7 +631,7 @@ function panelTitle(){
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button></div>' +
     '<p class="intro">' + T.intro + '</p>' +
     (EN ? '<p class="intro small">The Eiken grades (<span lang="ja">英検</span>) are a rough guide, not a list of what is on the test. <span lang="ja">英検®は、公益財団法人 日本英語検定協会の登録商標です。</span> This site is not connected with the Eiken Foundation.</p>' : '') +
-    '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
+    '<div class="rg-opts">' + (LA === "ja" ? R.enOpt("Off: you see them after your answer.") + R.furiOpt() : '') + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
 }
 function panelPlay(){ document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG; document.getElementById("panel").innerHTML = ""; }
@@ -732,7 +733,7 @@ function mount(){
     if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
     if (e.target.closest("#back, #back2")){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
-  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); } });
+  app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ R.set("crt", e.target.checked); sizeCrt(); } });
 }
 /* the song: the Arcade's own "drive" for now (the owner hears new music before it goes live) */
 function song(){ return "drive"; }
