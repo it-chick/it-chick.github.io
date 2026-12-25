@@ -341,7 +341,7 @@ var WHY = {
   repeat:"The same word twice in a short space can sound clumsy. But repeating a key word on purpose is good, especially in instructions: don’t switch from “password” to “passcode” and leave the reader wondering if they are different things.",
   grade:"The Flesch–Kincaid grade counts only two things: how long your sentences are and how many syllables your words have. It can’t tell whether a text is clear, correct, kind or well organized, and short words can still confuse. Use it as a rough signal. Much writing for the public aims for about grade 8 or lower."
 };
-var RUBRIC = ["The main point is clear in the first few lines", "Each paragraph does one job", "Sentences are mostly short and clear", "Every word earns its place", "It sounds right when read aloud"];
+var RUBRIC = ["The main point is clear in the first few lines", "Each paragraph does one job", "Sentences are mostly short and clear", "Every word is necessary", "It sounds right when read aloud"];
 
 /* ---------- the task, from a lesson link ---------- */
 var IDRE = /^[a-z0-9][a-z0-9-]{0,60}$/;
@@ -518,6 +518,7 @@ function bindShell(){
   document.documentElement.classList.toggle("wl-still", lst().motion === "off");
   if (TASK){
     var L = lst(), tk = L.tasks[TASK.id] = L.tasks[TASK.id] || {}, rub = TASK.rubric && TASK.rubric.length ? TASK.rubric : RUBRIC, k = rub.join("|");
+    if (tk.rubKey === k.replace("Every word is necessary", "Every word earns its place")) tk.rubKey = k; /* the same line in plainer words: keep the ticks */
     if (tk.rubKey !== k){ tk.rubKey = k; tk.rubric = []; }
     qa("[data-rub]").forEach(function(c){ var i = +c.getAttribute("data-rub"); c.checked = !!tk.rubric[i]; c.onchange = function(){ tk.rubric[i] = c.checked; ICA.save(); }; });
   }

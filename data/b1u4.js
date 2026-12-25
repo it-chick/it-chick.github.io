@@ -877,7 +877,7 @@ ICA.addUnit({
         ],
         [
          "South Korea",
-         "If you’ll stay for more than 90 days, register within 90 days. Later, report a new address within 14 days",
+         "If you’ll stay for more than 90 days, register within 90 days. Later, report a new address within 15 days (14 days for overseas Koreans with an F-4 visa)",
          "At entry; then at each move"
         ],
         [
@@ -1171,12 +1171,12 @@ ICA.addUnit({
      "id": "b1u4-l2-x6",
      "after": 3,
      "type": "mcq",
-     "q": "In December 2026, a person had lived in South Korea for a year and then moved to another flat. What did the country’s rules ask for?",
+     "q": "In December 2026, a registered foreign resident had lived in South Korea for a year and then moved to another apartment. What did the country’s rules ask most foreign residents to do?",
      "options": [
       {
-       "t": "Reporting the new address within 14 days",
+       "t": "Reporting the new address within 15 days",
        "ok": true,
-       "why": "When you move, a new and shorter deadline starts."
+       "why": "When you move, a new and shorter deadline starts. Overseas Koreans with an F-4 visa had 14 days."
       },
       {
        "t": "Nothing, because the person is already registered",
@@ -1241,8 +1241,8 @@ ICA.addUnit({
      "url": "https://www.incheon.go.kr/en/EN050102"
     },
     {
-     "t": "Gangdong-gu Office, Seoul: Stay of foreigners (90 days, and 14 days after a move)",
-     "url": "https://www.gangdong.go.kr/web/eng/contents/gde_040_040_010"
+     "t": "Hanam City: Reporting changes of address (15 days, or 14 days for overseas Koreans with an F-4 visa)",
+     "url": "https://www.hanam.go.kr/english/contents.do?key=9642"
     },
     {
      "t": "Government of Brazil: Registering as a foreigner in Brazil (in Portuguese)",
@@ -4219,7 +4219,7 @@ ICA.addUnit({
     ],
     "pro": [
      "The legal deadline isn’t always the one that matters. If a bank needs 5 days and your employer needs the number by day 20, the bank visit has to happen by day 15. Any paper that the bank wants must be ready by then. This is the **[[abroad-real-deadline|real deadline]]**.",
-     "After you arrive, changes count too. In South Korea, for example, a new address had to be reported within 14 days (December 2026). Other countries ask for news about a new passport, a new employer or a birth.",
+     "After you arrive, changes count too. In South Korea, for example, most foreign residents had to report a new address within 15 days, and overseas Koreans with an F-4 visa within 14 (December 2026). Other countries ask for news about a new passport, a new employer or a birth.",
      "Check that each office writes your name as in your passport. Different spellings, or a different order of names, can cause trouble at banks, schools and borders. Keep receipts with dates.",
      "If you’re late, go as soon as you can. If your permission to stay may be in danger, talk to a registered adviser first."
     ]
