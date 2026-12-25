@@ -22,6 +22,7 @@ R.reduced = function(){ return !!(MQ && MQ.matches); };
 R.PAL = {ink:"#3b2419", night:"#1c1636", night2:"#120e24", dot:"#2d2450", wood:"#8c5c3e", wood2:"#a8744f", woodDk:"#6e4630",
   gold:"#ffd65c", gold2:"#ecaa3e", orange:"#f28434", pink:"#f6968c", cream:"#fffcf0", paper:"#f6ead2", paper2:"#e2cfae",
   stone:"#8d8079", stone2:"#6f635d", stone3:"#a99d95", teal:"#7cc4c2", sage:"#a3c79a", red:"#e0583a"};
+if (window.ICAPrizes && ICAPrizes.shade) ["night", "night2", "dot"].forEach(function(k){ R.PAL[k] = ICAPrizes.shade(R.PAL[k]); });   /* the skin of the Arcade */
 
 /* ---------- bitmap font ----------
    Capitals and digits are 7 rows tall; lowercase has a 5-row x-height and 2-row descenders (9 rows in all).

@@ -20,9 +20,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
-<link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
+<link rel="stylesheet" href="../shared/style.css?v=hf844dcb1e1">
 <script src="../shared/catalog.js?v=h07acebe303"></script>
-<script src="../shared/engine.js?v=h915c700d6c"></script>
+<script src="../shared/engine.js?v=h5b7fac20c2"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
 <script src="../shared/score.js?v=hf36b87ed02"></script>
@@ -30,13 +30,14 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=h86a89d2234"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
-<script src="../shared/arcadefx.js?v=h30c0dab661"></script>
+<script src="../shared/arcadefx.js?v=h2cd57dbf5c"></script>
+<script src="clicks.js?v=hd98b90dc2a"></script>
 <script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
-<link rel="stylesheet" href="prizes.css?v=h735b8ca063">
-<script src="../shared/mosaics.js?v=hce40c58cb0"></script>
-<script src="../shared/gamesystem.js?v=h7d89397754"></script>
-<script src="../shared/prizes.js?v=hd7aa2eaa2c"></script>
+<link rel="stylesheet" href="prizes.css?v=h12883400af">
+
+<script src="../shared/gamesystem.js?v=h9bb481003e"></script>
+<script src="../shared/prizes.js?v=hc2edbd6d1b"></script>
 <script src="../shared/critters.js?v=h66c6faf01c"></script>
 <script src="../shared/friends.js?v=hfca9cf11e4"></script>
 <script src="../shared/arcadebank.js?v=h2d1fa90525"></script>
@@ -566,10 +567,11 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .rt button:focus-visible{outline:3px solid #7cc4c2;outline-offset:2px}
 .rt.optsOpen{min-height:520px}
 </style>
-<link rel="stylesheet" href="os.css?v=h5ff719852c">
+<link rel="stylesheet" href="os.css?v=ha00b0c2827">
 </head>
 <body class="os">
-<script src="os.js?v=h207f8c2fa4"></script>
+<script src="skins.js?v=h606d42dd57"></script>
+<script src="os.js?v=h29198d1051"></script>
 <main class="wrap" id="app" aria-live="polite"><p class="muted">Loading…</p></main>
 <script>
 (function(){
@@ -676,8 +678,8 @@ function learnCard(mode, name, key, sub, acc, tag, o){
 function bigCard(name, kind, sub, href, key, pic){
   var t = AFX.top(ICA.load(), key), mg = AFX.mugiScore(ICA.load(), key), id = "jb-"+pic;
   return '<a class="gc jbig" href="'+href+'" aria-labelledby="'+id+'-n" aria-describedby="'+id+'-k '+id+'-s '+id+'-p"><span class="art"><canvas width="160" height="60" data-pic="'+pic+'" aria-hidden="true"></canvas></span>'+
-    '<span class="bd"><span class="tt"><span class="nm" id="'+id+'-n">'+esc(name)+'</span><span class="kd" id="'+id+'-k">'+kind+'</span></span><span class="sub" id="'+id+'-s">'+sub+'</span>'+
-    '<span class="hi" id="'+id+'-p"><span class="yu">'+(t == null ? '<span class="sr-only">You have not played yet. </span><i aria-hidden="true">You · not played</i>' : '<span class="sr-only">Your best: </span><i aria-hidden="true">Your best</i> <b>'+AFX.num(t)+'</b>')+'</span>'+
+    '<span class="bd"><span class="tt"><span class="nm" id="'+id+'-n">'+esc(name.split(":")[0])+'</span><span class="kd" id="'+id+'-k">'+kind+'</span></span><span class="sub" id="'+id+'-s">'+sub+'</span>'+
+    '<span class="hi" id="'+id+'-p"><span class="yu">'+(t == null ? '<span class="sr-only">You have not played yet. </span><i aria-hidden="true">Not played yet</i>' : '<span class="sr-only">Your best: </span><i aria-hidden="true">Your best</i> <b>'+AFX.num(t)+'</b>')+'</span>'+
     '<span class="mg"><span class="sr-only">Mugi’s best: </span><i aria-hidden="true">Mugi’s best</i> <b>'+AFX.num(mg)+'</b></span></span></span></a>';
 }
 /* the hub's pixel pictures, drawn with ChickPix (shared/chickpix.js): the fence under the sign and the two Just for fun
@@ -817,7 +819,7 @@ function picRules(CP, x, W, x0){
   CP.px(cx - 11, by, 22, 1, K); CP.px(cx - 11, by + 4, 22, 1, K); CP.px(cx - 11, by, 1, 5, K); CP.px(cx + 10, by, 1, 5, K);
 }
 /* the arcade's night screen (Bug Hunt, Which Came First?, Syllable Stomp as they look now): dark brown with a dotted sky */
-function lnight(CP, W, h){ CP.px(0, 0, W, LH, "#1c1636"); for (var y = 2; y < h; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, "#2d2450"); }
+function lnight(CP, W, h){ var tn = window.ICAPrizes && ICAPrizes.shade || String; CP.px(0, 0, W, LH, tn("#1c1636")); for (var y = 2; y < h; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, tn("#2d2450")); }
 function picBug(CP, x, W, x0){
   /* Bug Hunt as it plays now (stationary beds, Dec 2026): three code lines on wooden signs over raised beds that stay put,
      with a strip of grass between them; under each sign a bug crawls along its bed from left to right, leaving a chewed
@@ -1276,8 +1278,8 @@ function home(){
     /* the meadow: the animals you have made friends with (arcade/meadow.html, 25 Dec 2026) */
     '<a class="pz-hub md-hub" href="meadow.html"><canvas width="44" height="52" aria-hidden="true"></canvas><span class="pz-hb"><span class="pz-hl">Cheep Town</span><span class="pz-hint" data-md></span></span><span class="pz-go" aria-hidden="true">Visit ▶</span></a>'+
     '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just for fun</h2><span class="tagc tg-g">No questions</span></div>'+tokHub()+
-    '<div class="games jgrid">'+bigCard("Coop Corners: Just for fun", "Maze", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to make them fall asleep.", "coop.html#play", "coopplay.normal", "coop")+
-      bigCard("Dye Shed: Just for fun", "Catch", "A color appears in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("colorplay"), "color")+'</div></section>'+
+    '<div class="games jgrid">'+bigCard("Coop Corners: Just for fun", "Maze", "Eat all the seeds and stay away from the cats", "coop.html#play", "coopplay.normal", "coop")+
+      bigCard("Dye Shed: Just for fun", "Catch", "Catch the yarn that has the color of the pot", "color.html#play", "colorplay." + modeOf("colorplay"), "color")+'</div></section>'+
     '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Your lessons</h2></div>'+
     /* every lesson game has its own tile here (owner, 24 Dec 2026); the games that ask quiz questions come after them, with the units they ask about */
     '<div class="games kgrid lggrid">'+LGAMES.map(function(g, i){ return card("lg-"+g[0], g[1], null, g[2], "c"+(i % 6 + 1), {href:"lessongames.html#"+g[0], row:'Play<span aria-hidden="true"> ▶</span>'}); }).join("")+'</div>'+
@@ -1463,7 +1465,7 @@ app.addEventListener("click", function(e){
   if ((t = e.target.closest("[data-grp]"))){ var gk = t.getAttribute("data-grp"), on = t.getAttribute("aria-expanded") !== "true", gb = document.getElementById(t.getAttribute("aria-controls"));
     try { localStorage.setItem("itchick-arcade-grp-" + gk, on ? "1" : "0"); } catch(x){}
     t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = gk === "jp" ? grpLabel(on) : (on ? "Hide" : "Show"); if (gb) gb.hidden = !on; if (on) drawTiles(); beep("tap"); return; }
-  if (e.target.closest("[data-today]")){ location.href = "today.html"; return; }
+  if (e.target.closest("[data-today]")){ AFX.leave("today.html"); return; }
   if ((t = e.target.closest("[data-brk]"))){ var bs = sessGet(); bs.t = 0; sessPut(bs); var bc = t.closest(".brk"), nx = bc.parentNode.querySelector("[data-again], #start, .today"); bc.parentNode.removeChild(bc); if (nx) nx.focus(); return; }
   if (e.target.closest("[data-home]")){ goHome(); return; }
 });

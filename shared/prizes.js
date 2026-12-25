@@ -131,16 +131,16 @@ P.FX = [
    classic handheld are free and always owned. Colors: dv body, ds body shade, dk inner dark (screen frame), dp the d-pad. */
 P.DEVICE = [
   {id: "d-lilac", slot: "dcolor", name: "Lilac", price: 0, dv: "#9a85cf", ds: "#7e69b6", dk: "#3d3456", dp: "#2b2440"},
-  {id: "d-mint", slot: "dcolor", name: "Mint", price: 30, dv: "#8fd3b6", ds: "#6bb597", dk: "#2d5a4a", dp: "#1f4236"},
-  {id: "d-peach", slot: "dcolor", name: "Peach", price: 30, dv: "#f3ad8e", ds: "#d98a6a", dk: "#6b3a2a", dp: "#4a2418"},
-  {id: "d-teal", slot: "dcolor", name: "Teal", price: 30, dv: "#3f9a9b", ds: "#2f7879", dk: "#163f40", dp: "#0f2d2e"},
-  {id: "d-sunny", slot: "dcolor", name: "Sunny yellow", price: 30, dv: "#f2c94c", ds: "#d3a92c", dk: "#5c4515", dp: "#3f2f0c"},
-  {id: "d-wood", slot: "dcolor", name: "Wood", price: 30, dv: "#b47c4a", ds: "#8f5c32", dk: "#4a2e1a", dp: "#33200f", grain: true},
-  {id: "d-midnight", slot: "dcolor", name: "Midnight", price: 30, dv: "#3a4170", ds: "#2a3058", dk: "#12142a", dp: "#0c0e1e"},
+  {id: "d-mint", slot: "dcolor", name: "Mint", price: 100, dv: "#8fd3b6", ds: "#6bb597", dk: "#2d5a4a", dp: "#1f4236"},
+  {id: "d-peach", slot: "dcolor", name: "Peach", price: 100, dv: "#f3ad8e", ds: "#d98a6a", dk: "#6b3a2a", dp: "#4a2418"},
+  {id: "d-teal", slot: "dcolor", name: "Teal", price: 100, dv: "#3f9a9b", ds: "#2f7879", dk: "#163f40", dp: "#0f2d2e"},
+  {id: "d-sunny", slot: "dcolor", name: "Sunny yellow", price: 100, dv: "#f2c94c", ds: "#d3a92c", dk: "#5c4515", dp: "#3f2f0c"},
+  {id: "d-wood", slot: "dcolor", name: "Wood", price: 100, dv: "#b47c4a", ds: "#8f5c32", dk: "#4a2e1a", dp: "#33200f", grain: true},
+  {id: "d-midnight", slot: "dcolor", name: "Midnight", price: 100, dv: "#3a4170", ds: "#2a3058", dk: "#12142a", dp: "#0c0e1e"},
   {id: "ds-classic", slot: "dstyle", name: "Classic handheld", price: 0, style: "classic"},
-  {id: "ds-cabinet", slot: "dstyle", name: "Mini arcade cabinet", price: 80, style: "cabinet"},
-  {id: "ds-flip", slot: "dstyle", name: "Flip handheld", price: 80, style: "flip"},
-  {id: "ds-cart", slot: "dstyle", name: "Retro console", price: 80, style: "cart"}
+  {id: "ds-cabinet", slot: "dstyle", name: "Mini arcade cabinet", price: 100, style: "cabinet"},
+  {id: "ds-flip", slot: "dstyle", name: "Flip handheld", price: 100, style: "flip"},
+  {id: "ds-cart", slot: "dstyle", name: "Retro console", price: 100, style: "cart"}
 ];
 /* colorful animals for the meadow (25 Dec 2026; shared/friends.js draws them): of = the animal, c = fur [dark, middle, light], lo and hi = how bright the fur is that changes. The player gives them a name */
 P.PALS = [
@@ -156,7 +156,20 @@ P.PALS = [
 ];
 /* the house in the meadow (owner: 1,000 tickets, 25 Dec 2026) with the room inside */
 P.PLACES = [{id: "house", name: "IT CHICK Academy", price: 1000}];
+/* Arcade skins (owner, 26 Dec 2026): each color of the game system brings its own Arcade: other colors and another world behind everything (arcade/skins.js paints it). Not sold alone: who owns the color owns the skin; system and skin are switched
+   separately. h, s, l: the purples of the evening look (P.TINT) turned to this hue; gold, cream and the games keep their colors. */
+P.SKINS = [
+  {id: "skin-evening", dev: "d-lilac", name: "Farm evening"},
+  {id: "skin-forest", dev: "d-mint", name: "Fern forest", h: 152, s: .92, l: .92},
+  {id: "skin-blossom", dev: "d-peach", name: "Cherry blossom", h: 334, s: .95, l: 1.04},
+  {id: "skin-sea", dev: "d-teal", name: "Under the sea", h: 184, s: 1.2, l: .92},
+  {id: "skin-sunny", dev: "d-sunny", name: "Sunny farm", h: 208, s: 1.2, l: 1.12},
+  {id: "skin-autumn", dev: "d-wood", name: "Autumn woods", h: 20, s: .95, l: .98},
+  {id: "skin-snow", dev: "d-midnight", name: "Snowy night", h: 226, s: 1.05, l: .9}
+];
+P.TINT = "0c0918 120e24 17132b 1c1636 211a3d 2a2250 2f2657 2d2450 3a2f63 372c60 4b3f7a 564889 5d4f92 6b5fa0 7c6db4 8f7cc4 a596d4 c3b6e6 cfc3e6 e6dcf4 2a1a38 241a3c".split(" ");
 var BY = {};
+P.SKINS.forEach(function(x){ x.kind = "skin"; x.price = 0; BY[x.id] = x; });
 P.MUSIC.forEach(function(x){ x.kind = "music"; BY[x.id] = x; });
 P.STICKERS.forEach(function(x){ x.kind = "sticker"; BY[x.id] = x; });
 P.HATS.forEach(function(x){ x.kind = "hat"; BY[x.id] = x; });
@@ -167,7 +180,7 @@ P.PALS.forEach(function(x){ x.kind = "pal"; BY[x.id] = x; });
 P.PLACES.forEach(function(x){ x.kind = "place"; BY[x.id] = x; });
 /* free things everyone owns, and the defaults for the one-at-a-time slots */
 var FREE = ["drive", "c-yellow", "d-lilac", "ds-classic"];
-var DEF = {color: "c-yellow", dcolor: "d-lilac", dstyle: "ds-classic"};
+var DEF = {color: "c-yellow", dcolor: "d-lilac", dstyle: "ds-classic", skin: "skin-evening"};
 P.DEF = DEF;
 P.item = function(id){ return BY[id] || null; };
 /* the old "Mugi's mixes" that became the game tunes above: owning one now means owning the game tune; anyone who
@@ -184,7 +197,7 @@ P.TOK = TOK;
 P.FUN = {coopplay: "Coop Corners: Just for fun", colorplay: "Dye Shed: Just for fun"};
 
 /* ---------- store ---------- */
-function blankWear(){ return {hat: null, stickers: [], color: DEF.color, fx: null, dcolor: DEF.dcolor, dstyle: DEF.dstyle}; }
+function blankWear(){ return {hat: null, stickers: [], color: DEF.color, fx: null, dcolor: DEF.dcolor, dstyle: DEF.dstyle, skin: DEF.skin}; }
 /* play tokens (Dec 2026): tok = earned tokens (never expire), free = free tokens left on freeDay (back to 3 each local day),
    gift = the starter gift was given (1), paidL / paidU = lesson and unit ids that already paid a token, chalDay = the day
    Today's Challenge used its free start, tlog = the last token changes */
@@ -208,6 +221,7 @@ function fill(s){
   if (!okFor(s.wear.fx, "fx")) s.wear.fx = null;
   if (!okFor(s.wear.dcolor, "device", "dcolor")) s.wear.dcolor = DEF.dcolor;
   if (!okFor(s.wear.dstyle, "device", "dstyle")) s.wear.dstyle = DEF.dstyle;
+  if (!(BY[s.wear.skin] && BY[s.wear.skin].kind === "skin" && s.own[BY[s.wear.skin].dev])) s.wear.skin = DEF.skin;
   if (!Array.isArray(s.log)) s.log = [];
   /* Dec 2026: play tokens (saves from before have none: no earned tokens, the 3 free ones arrive today, the gift not given yet) */
   s.tok = int(s.tok); s.free = Math.min(TOK.free, int(s.free)); s.gift = s.gift ? 1 : 0;
@@ -322,7 +336,7 @@ P.startChallenge = function(){
 };
 
 /* ---------- spending and wearing ---------- */
-P.owns = function(id){ return !!P.load().own[id]; };
+P.owns = function(id){ var it = BY[id]; if (it && it.kind === "skin") id = it.dev; return !!P.load().own[id]; };
 P.canBuy = function(id){ var it = BY[id]; return !!it && !P.owns(id) && P.load().tickets >= it.price; };
 P.buy = function(id){
   var it = BY[id], st = P.load(); if (!it || st.own[id] || st.tickets < it.price) return false;
@@ -333,9 +347,10 @@ P.buy = function(id){
   if (it.kind === "color" && st.wear.color === DEF.color) st.wear.color = id;
   if (it.kind === "fx" && !st.wear.fx) st.wear.fx = id;
   if (it.kind === "device" && st.wear[it.slot] === DEF[it.slot]) st.wear[it.slot] = id;
+  if (it.slot === "dcolor" && st.wear.skin === DEF.skin) P.SKINS.forEach(function(k){ if (k.dev === id) st.wear.skin = k.id; });   /* its Arcade skin comes with it */
   P.save(); return true;
 };
-P.wearing = function(){ var w = P.load().wear; return {hat: w.hat, stickers: w.stickers.slice(), color: w.color, fx: w.fx, dcolor: w.dcolor, dstyle: w.dstyle}; };
+P.wearing = function(){ var w = P.load().wear; return {hat: w.hat, stickers: w.stickers.slice(), color: w.color, fx: w.fx, dcolor: w.dcolor, dstyle: w.dstyle, skin: w.skin}; };
 /* is this item worn / used now? */
 P.isOn = function(id){
   var it = BY[id], w = P.load().wear; if (!it) return false;
@@ -344,8 +359,9 @@ P.isOn = function(id){
   return w[it.kind] === id;
 };
 P.wear = function(id){
-  var it = BY[id], st = P.load(); if (!it || !st.own[id]) return false;
+  var it = BY[id], st = P.load(); if (!it || !P.owns(id)) return false;
   if (it.kind === "hat") st.wear.hat = id;
+  else if (it.kind === "skin") st.wear.skin = id;
   else if (it.kind === "sticker"){ if (st.wear.stickers.indexOf(id) < 0){ if (st.wear.stickers.length >= 3) st.wear.stickers.shift(); st.wear.stickers.push(id); } }
   else if (it.kind === "color" || it.kind === "fx") st.wear[it.kind] = id;
   else if (it.kind === "device") st.wear[it.slot] = id;
@@ -361,6 +377,12 @@ P.unwear = function(id){
   if (it && it.kind === "device" && st.wear[it.slot] === id) st.wear[it.slot] = DEF[it.slot];
   P.save(); return true;
 };
+/* the skin in use, one evening purple in its color, and all of them as CSS colors on the page (--a-<hex>, used by arcade/os.css and osgame.css) */
+P.skin = function(){ return BY[P.load().wear.skin] || BY[DEF.skin]; };
+P.shade = function(hex, k){ k = k || P.skin(); if (k.h === undefined) return hex; var n = parseInt(hex.slice(1), 16), r = (n >> 16) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255, M = Math.max(r, g, b), m = Math.min(r, g, b), L = (M + m) / 2, S = M === m ? 0 : (M - m) / (1 - Math.abs(2 * L - 1));
+  S = Math.min(1, S * k.s); L = L < .6 ? L * k.l : L; var c = (1 - Math.abs(2 * L - 1)) * S, h = k.h / 60, x = c * (1 - Math.abs(h % 2 - 1)), q = h < 1 ? [c, x, 0] : h < 2 ? [x, c, 0] : h < 3 ? [0, c, x] : h < 4 ? [0, x, c] : h < 5 ? [x, 0, c] : [c, 0, x]; return "#" + q.map(function(v){ v = Math.round((v + L - c / 2) * 255); return (v < 16 ? "0" : "") + v.toString(16); }).join(""); };
+P.applySkin = function(k){ var R = root.document && document.documentElement, t; if (!R) return; k = k || P.skin(); P.TINT.forEach(function(x){ if (k.h === undefined) R.style.removeProperty("--a-" + x); else R.style.setProperty("--a-" + x, P.shade("#" + x, k)); }); R.setAttribute("data-skin", k.id.slice(5)); t = document.querySelector('meta[name="theme-color"]'); if (t) t.setAttribute("content", P.shade("#120e24", k)); };
+if (root.location && /\/arcade\//.test(location.pathname)) try { P.applySkin(); } catch(e){}
 /* the data hook for the games (Coop Corners): the hat the chick wears, or null */
 P.hat = function(){ var id = P.load().wear.hat, it = id && BY[id]; return it ? {id: it.id, name: it.name, rows: it.rows, pal: PAL, anchor: {headRow: 4, centerX: 10}} : null; };
 

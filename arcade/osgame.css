@@ -1,45 +1,45 @@
 /* The game pages in the Arcade's evening look (owner, 26 Dec 2026: every game should fit the new Arcade). Loaded after retro.css and os.css by every game page: <body class="os og">.
    Always dark, in both display modes. The frame around the game is the system's own purple plastic; the games themselves keep their places and colors. */
 body.og{
-  --rg-cab:#4b3f7a;--rg-cabDk:#0c0918;--rg-cabInk:#f6ead2;--rg-cabSoft:#cfc3e6;--rg-bezel:#0c0918;--rg-glow:#ffd65c;--rg-mqInk:#17132b;
-  --rg-scr:#211a3d;--rg-scr2:#2a2250;--rg-line:#4b3f7a;--rg-ink:#f6ead2;--rg-soft:#cfc3e6;--rg-gY:#ffd65c;--rg-gT:#8fe0d8;--rg-gR:#ffb79a;--rg-gG:#b8e89c;--rg-gP:#f6a8b4;
-  --rg-on:#ffd65c;--rg-onT:#4a3a1c;--rg-hi:rgba(255,214,92,.12);--rg-scan:rgba(255,255,255,.03);--panel2:#2a2250}
-.og .rg-bar .bk,.og .rg-bar .iconbtn{background:#211a3d;border:2px solid #4b3f7a;border-radius:8px;color:#f6ead2}
-.og .rg-bar .gt{color:#ffe07a;text-shadow:2px 2px 0 #7a2d3a}
+  --rg-cab:var(--a-4b3f7a,#4b3f7a);--rg-cabDk:var(--a-0c0918,#0c0918);--rg-cabInk:#f6ead2;--rg-cabSoft:var(--a-cfc3e6,#cfc3e6);--rg-bezel:var(--a-0c0918,#0c0918);--rg-glow:#ffd65c;--rg-mqInk:var(--a-17132b,#17132b);
+  --rg-scr:var(--a-211a3d,#211a3d);--rg-scr2:var(--a-2a2250,#2a2250);--rg-line:var(--a-4b3f7a,#4b3f7a);--rg-ink:#f6ead2;--rg-soft:var(--a-cfc3e6,#cfc3e6);--rg-gY:#ffd65c;--rg-gT:#8fe0d8;--rg-gR:#ffb79a;--rg-gG:#b8e89c;--rg-gP:#f6a8b4;
+  --rg-on:#ffd65c;--rg-onT:#4a3a1c;--rg-hi:rgba(255,214,92,.12);--rg-scan:rgba(255,255,255,.03);--panel2:var(--a-2a2250,#2a2250)}
+.og .rg-bar .bk,.og .rg-bar .iconbtn{background:var(--a-211a3d,#211a3d);border:2px solid var(--a-4b3f7a,#4b3f7a);border-radius:8px;color:#f6ead2}
+.og .rg-bar .gt{flex:0 1 auto;margin:0 auto;padding:7px 10px;background:var(--a-211a3d,#211a3d);border:2px solid var(--a-4b3f7a,#4b3f7a);border-radius:8px;min-width:0;color:#ffe07a;text-shadow:2px 2px 0 #7a2d3a}
 /* the frame: plastic with a dark edge, four screws, and grips under the screen */
-.og .rg-cab{padding:9px 9px 17px;border:3px solid #0c0918;border-radius:16px 16px 22px 22px;box-shadow:inset 0 3px 0 #7c6db4,inset 0 -5px 0 #372c60,0 5px 0 #0c0918;
-  background:repeating-linear-gradient(90deg,#372c60 0 4px,transparent 4px 9px) center calc(100% - 7px)/67px 6px no-repeat,#564889}
-.og .rg-cab .rg-scr{background:#120e24;border-radius:8px;box-shadow:0 0 0 3px #0c0918}
-html.rg-playing body.og .rg-cab{padding:0;border:0;border-radius:0;box-shadow:none;background:#0c0918}
+.og .rg-cab{padding:9px 9px 17px;border:3px solid var(--a-0c0918,#0c0918);border-radius:16px 16px 22px 22px;box-shadow:inset 0 3px 0 var(--a-7c6db4,#7c6db4),inset 0 -5px 0 var(--a-372c60,#372c60),0 5px 0 var(--a-0c0918,#0c0918);
+  background:repeating-linear-gradient(90deg,var(--a-372c60,#372c60) 0 4px,transparent 4px 9px) center calc(100% - 7px)/67px 6px no-repeat,var(--a-564889,#564889)}
+.og .rg-cab .rg-scr{background:var(--a-120e24,#120e24);border-radius:8px;box-shadow:0 0 0 3px var(--a-0c0918,#0c0918)}
+html.rg-playing body.og .rg-cab{padding:0;border:0;border-radius:0;box-shadow:none;background:var(--a-0c0918,#0c0918)}
 html.rg-playing body.og .rg-scr{border-radius:0;box-shadow:none}
 html.rg-playing body.og #os-sky{display:none}
 /* panels under the game: windows of the system */
-.og .rg-panel,.og .rg-res{border:3px solid #4b3f7a;border-radius:10px;box-shadow:0 0 0 3px #0c0918,0 5px 0 3px #0c0918}
-.og .rg-panel{background:#120e24 radial-gradient(rgba(159,140,220,.16) 1.4px,transparent 1.5px) 0 0/16px 16px}
+.og .rg-panel,.og .rg-res{border:3px solid var(--a-4b3f7a,#4b3f7a);border-radius:10px;box-shadow:0 0 0 3px var(--a-0c0918,#0c0918),0 5px 0 3px var(--a-0c0918,#0c0918)}
+.og .rg-panel{background:var(--a-120e24,#120e24) radial-gradient(color-mix(in srgb,var(--a-8f7cc4,#8f7cc4) 16%,transparent) 1.4px,transparent 1.5px) 0 0/16px 16px}
 .og .segs button{border-width:2px;border-radius:8px}
 .og .segs button[aria-pressed=true]{background:#ffd65c;border-color:#ffd65c;color:#3b2419}
-.og .rg-rules,.og .rg-learn,.og .rg-board,.og .rg-res .mline{border:2px solid #4b3f7a;border-radius:8px}
-.og .btn:not(.ghost):not(.sec){box-shadow:3px 3px 0 #0c0918}
-.og .brk{background:#211a3d;color:#f6ead2;border-color:#ffd65c}
-.og .rg-menu{background:rgba(12,9,24,.86)}.og .rg-menu .in{border-color:#6b5fa0;box-shadow:0 0 0 3px #0c0918}
-.og dialog.rg-dlg{background:#211a3d;color:#f6ead2;border:3px solid #6b5fa0;box-shadow:0 0 0 3px #0c0918,0 18px 50px rgba(0,0,0,.5)}.og dialog.rg-dlg::backdrop{background:rgba(12,9,24,.7)}
+.og .rg-rules,.og .rg-learn,.og .rg-board,.og .rg-res .mline{border:2px solid var(--a-4b3f7a,#4b3f7a);border-radius:8px}
+.og .btn:not(.ghost):not(.sec){box-shadow:3px 3px 0 var(--a-0c0918,#0c0918)}
+.og .brk{background:var(--a-211a3d,#211a3d);color:#f6ead2;border-color:#ffd65c}
+.og .rg-menu{background:color-mix(in srgb,var(--a-0c0918,#0c0918) 86%,transparent)}.og .rg-menu .in{border-color:var(--a-6b5fa0,#6b5fa0);box-shadow:0 0 0 3px var(--a-0c0918,#0c0918)}
+.og dialog.rg-dlg{background:var(--a-211a3d,#211a3d);color:#f6ead2;border:3px solid var(--a-6b5fa0,#6b5fa0);box-shadow:0 0 0 3px var(--a-0c0918,#0c0918),0 18px 50px rgba(0,0,0,.5)}.og dialog.rg-dlg::backdrop{background:color-mix(in srgb,var(--a-0c0918,#0c0918) 70%,transparent)}
 /* the START strip and the options */
-.og .rg-tmenu{background:#17132b;border-top-color:#0c0918}.og .rg-tmenu .rg-tbest{text-shadow:0 2px 0 #0c0918}
-.og .rg-tmenu .rg-tgo,.og .rg-topts .rg-tdone{border-color:#0c0918;box-shadow:inset 0 -6px 0 #ecaa3e,inset 0 3px 0 #fff0b8,0 4px 0 #0c0918}
-.og .rg-tmenu .rg-tnow{border-color:#5d4f92;background:#2a2250;color:#ffe07a;text-shadow:0 2px 0 #0c0918}.og .rg-tmenu .rg-tnow i{color:#a596d4}
-.og .rg-tmenu .rg-topt{background:#211a3d}
-.og .rg-topts{background:rgba(18,14,36,.97)}.og .rg-topts h3{color:#c3b6e6}.og .rg-topts .rg-thint{color:#e6dcf4}
-.og .rg-topts .rg-tchoice button,.og .rg-topts select{background:#211a3d;border-color:#5d4f92}
+.og .rg-tmenu{background:var(--a-17132b,#17132b);border-top-color:var(--a-0c0918,#0c0918)}.og .rg-tmenu .rg-tbest{text-shadow:0 2px 0 var(--a-0c0918,#0c0918)}
+.og .rg-tmenu .rg-tgo,.og .rg-topts .rg-tdone{border-color:var(--a-0c0918,#0c0918);box-shadow:inset 0 -6px 0 #ecaa3e,inset 0 3px 0 #fff0b8,0 4px 0 var(--a-0c0918,#0c0918)}
+.og .rg-tmenu .rg-tnow{border-color:var(--a-5d4f92,#5d4f92);background:var(--a-2a2250,#2a2250);color:#ffe07a;text-shadow:0 2px 0 var(--a-0c0918,#0c0918)}.og .rg-tmenu .rg-tnow i{color:var(--a-a596d4,#a596d4)}
+.og .rg-tmenu .rg-topt{background:var(--a-211a3d,#211a3d)}
+.og .rg-topts{background:color-mix(in srgb,var(--a-120e24,#120e24) 97%,transparent)}.og .rg-topts h3{color:var(--a-c3b6e6,#c3b6e6)}.og .rg-topts .rg-thint{color:var(--a-e6dcf4,#e6dcf4)}
+.og .rg-topts .rg-tchoice button,.og .rg-topts select{background:var(--a-211a3d,#211a3d);border-color:var(--a-5d4f92,#5d4f92)}
 .og .rg-topts .rg-tchoice button[aria-pressed="true"]{background:#4a3a1c;border-color:#ffd65c}
 /* Mugi: her pictures are drawn in big square pixels already, so the browser may shrink them smoothly */
 .og img[src*="mugi-px"],.os img[src*="mugi-px"]{image-rendering:auto}
 .og .rg-res .mline img,.og .brk img{border-radius:8px;background:#ffcf8a;box-shadow:0 0 0 2px #f6ead2}
 .og .rg-res .mline img{width:72px;height:72px}.og .brk img{width:56px;height:56px}.og .rg-board .brow img{border-radius:4px;background:#ffcf8a}
 /* the review screens (flashcards, lesson games): their shells follow, the boards and signs stay warm */
-.og .std .adv-in,.og.std .adv-in{background:#17132b}.og .std-foot{background:#2a2250}.og .std-sc{border-bottom-color:#0c0918}
-.og .dk-new{border-color:#8f7cc4!important}
+.og .std .adv-in,.og.std .adv-in{background:var(--a-17132b,#17132b)}.og .std-foot{background:var(--a-2a2250,#2a2250)}.og .std-sc{border-bottom-color:var(--a-0c0918,#0c0918)}
+.og .dk-new{border-color:var(--a-8f7cc4,#8f7cc4)!important}
 /* the bar on top of the lesson games and the maps */
-.og .adv-top{background:#211a3d;border-bottom-color:#0c0918;box-shadow:inset 0 -4px 0 #4b3f7a}
-.og .adv-top button{background:#3a2f63;border-color:#7c6db4;color:#f6ead2}.og .adv-pips i{background:#17132b;border-color:#7c6db4}.og .adv-pips i.on{background:#ffd65c;border-color:#ff9a4a}
-.og .btn.pri,.og .btn.primary{background:#ffd65c;border-color:#0c0918;color:#3b2419}
-.og .ttsb.mugib{color:#ffb79a;border-color:#ffb79a}.og .ttsb.mugib.playing{background:#ffb79a;color:#17132b}
+.og .adv-top{background:var(--a-211a3d,#211a3d);border-bottom-color:var(--a-0c0918,#0c0918);box-shadow:inset 0 -4px 0 var(--a-4b3f7a,#4b3f7a)}
+.og .adv-top button{background:var(--a-3a2f63,#3a2f63);border-color:var(--a-7c6db4,#7c6db4);color:#f6ead2}.og .adv-pips i{background:var(--a-17132b,#17132b);border-color:var(--a-7c6db4,#7c6db4)}.og .adv-pips i.on{background:#ffd65c;border-color:#ff9a4a}
+.og .btn.pri,.og .btn.primary{background:#ffd65c;border-color:var(--a-0c0918,#0c0918);color:#3b2419}
+.og .ttsb.mugib{color:#ffb79a;border-color:#ffb79a}.og .ttsb.mugib.playing{background:#ffb79a;color:var(--a-17132b,#17132b)}

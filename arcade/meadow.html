@@ -10,13 +10,14 @@
 <link rel="icon" type="image/png" href="../shared/icons/favicon.png">
 <link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
-<link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
-<link rel="stylesheet" href="prizes.css?v=h735b8ca063">
-<script src="../shared/engine.js?v=h915c700d6c"></script>
+<link rel="stylesheet" href="../shared/style.css?v=hf844dcb1e1">
+<link rel="stylesheet" href="prizes.css?v=h12883400af">
+<script src="../shared/engine.js?v=h5b7fac20c2"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
-<script src="../shared/arcadefx.js?v=h30c0dab661"></script>
+<script src="../shared/arcadefx.js?v=h2cd57dbf5c"></script>
+<script src="clicks.js?v=hd98b90dc2a"></script>
 <script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
-<script src="../shared/prizes.js?v=hd7aa2eaa2c"></script>
+<script src="../shared/prizes.js?v=hc2edbd6d1b"></script>
 <script src="../shared/critters.js?v=h66c6faf01c"></script>
 <script src="../shared/friends.js?v=hfca9cf11e4"></script>
 <script src="../shared/advart.js?v=he7c4737057"></script>
@@ -49,8 +50,8 @@
 .md-who{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}.md-who .pz-act{text-transform:none;font-family:inherit;font-weight:400;font-size:.95em}
 /* the Arcade's evening look (owner, 26 Dec 2026): the town is a window of the system */
 .md .pz-sign{margin:3px 3px 6px}.md .pz-sign h1{text-wrap:balance}
-.md .md-f{border-color:#4b3f7a;box-shadow:0 0 0 3px #0c0918,0 5px 0 3px #0c0918;margin:3px 3px 8px}
-.md-map li .shut,.md-map li .shut.sel{background:repeating-linear-gradient(45deg,#2a2250 0 8px,#241c47 8px 16px);color:#b9abdc;border-color:#4b3f7a}.md-map li .shut.sel{border-color:#ffd65c}
+.md .md-f{border-color:var(--a-4b3f7a,#4b3f7a);box-shadow:0 0 0 3px var(--a-0c0918,#0c0918),0 5px 0 3px var(--a-0c0918,#0c0918);margin:3px 3px 8px}
+.md-map li .shut,.md-map li .shut.sel{background:repeating-linear-gradient(45deg,var(--a-2a2250,#2a2250) 0 8px,#241c47 8px 16px);color:#b9abdc;border-color:var(--a-4b3f7a,#4b3f7a)}.md-map li .shut.sel{border-color:#ffd65c}
 .md [hidden]{display:none!important}
 </style>
 </head>
@@ -69,8 +70,9 @@
   <dialog class="pz-dlg md-map" id="mapd" aria-labelledby="map-h"><h2 id="map-h">Cheep Town</h2><p id="map-p" role="status"></p><ul id="map-g"></ul><button type="button" class="pz-act" id="map-x">Close</button></dialog>
 </main>
 <noscript><p style="padding:16px">Cheep Town needs JavaScript to run.</p></noscript>
-<script src="../shared/gamesystem.js?v=h7d89397754"></script>
+<script src="../shared/gamesystem.js?v=h9bb481003e"></script>
+<script src="skins.js?v=h606d42dd57"></script>
 <script src="os.js"></script>
-<script src="meadow.js?v=hb21c24aa4e"></script>
+<script src="meadow.js?v=heaeceb7212"></script>
 </body>
 </html>
