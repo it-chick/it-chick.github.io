@@ -7,6 +7,7 @@
              head row 4 of the 20 x 20 ChickPix chick, centered on x = 10). The games draw it with ICAPrizes.dress() / drawWorn().
      color   the chick's color, one at a time (Yellow chick is free): a palette swap in drawWorn() / dress() / tint()
      fx      peck sparkles, one at a time or none: the games call ICAPrizes.sparkle() and ICAPrizes.sparkles()
+     pal     a colorful animal for the meadow (arcade/meadow.html); named animals are never for sale (shared/friends.js)
      device  the game device on the home page desk: a color (slot dcolor) and a style (slot dstyle), ICAPrizes.paintDevice()
    Earning (one hook: ArcadeFX.add() in shared/arcadefx.js calls ICAPrizes.earn(boardKey, score, {best, mugi}) after every scored run):
      1 ticket for the run + score tickets (score / the game's unit, at most 6) + 2 for a new personal best
@@ -141,6 +142,20 @@ P.DEVICE = [
   {id: "ds-flip", slot: "dstyle", name: "Flip handheld", price: 80, style: "flip"},
   {id: "ds-cart", slot: "dstyle", name: "Retro console", price: 80, style: "cart"}
 ];
+/* colorful animals for the meadow (25 Dec 2026; shared/friends.js draws them): of = the animal, c = fur [dark, middle, light], lo and hi = how bright the fur is that changes. The player gives them a name */
+P.PALS = [
+  {id: "p-cat", of: "cat1", name: "Pistachio", what: "Mint cat", price: 150, c: ["#76b09c", "#a9d6c4", "#e2f5ed"], lo: .42, hi: .86},
+  {id: "p-rabbit", of: "rabbitw", name: "Bluebell", what: "Sky blue rabbit", price: 150, c: ["#86b2cc", "#b8d8ea", "#eef8fd"], lo: .5, hi: 1},
+  {id: "p-shiba", of: "shiba", name: "Matcha", what: "Green tea Shiba", price: 200, c: ["#8aa878", "#aec79a", "#dce9cd"], lo: .3, hi: .8, warm: 60},
+  {id: "p-sheep", of: "sheep", name: "Plum", what: "Lavender sheep", price: 250, c: ["#a692c4", "#cabbe0", "#f0e9f9"], lo: .72, hi: 1, cool: 36},
+  {id: "p-fox", of: "fox", name: "Sherbet", what: "Pink fox", price: 300, c: ["#d2899c", "#ecb0bc", "#fadbe0"], lo: .3, hi: .78, warm: 60, pink: 1},
+  {id: "p-owl", of: "owl", name: "Twilight", what: "Night sky owl", price: 300, c: ["#4f5a86", "#7c89b8", "#ccd4ec"], lo: .24, hi: .84, warm: 12},
+  {id: "p-bear", of: "bear", name: "Marshmallow", what: "Pastel pink bear", price: 400, c: ["#d6a0ac", "#ecc3ca", "#fae8ea"], lo: .2, hi: .72, warm: 12, pink: 1},
+  {id: "p-cow", of: "cow", name: "Sundae", what: "Strawberry cow", price: 400, c: ["#d78a98", "#eaabb3", "#f6cdd1"], lo: .2, hi: .62, warm: 12, pink: 1},
+  {id: "p-goose", of: "goose", name: "Goldie", what: "Golden goose", price: 500, c: ["#d6ab5a", "#eed28c", "#fdf4d2"], lo: .66, hi: 1, cool: 60}
+];
+/* the house in the meadow (owner: 1,000 tickets, 25 Dec 2026) with the room inside */
+P.PLACES = [{id: "house", name: "The house", price: 1000}];
 var BY = {};
 P.MUSIC.forEach(function(x){ x.kind = "music"; BY[x.id] = x; });
 P.STICKERS.forEach(function(x){ x.kind = "sticker"; BY[x.id] = x; });
@@ -148,6 +163,8 @@ P.HATS.forEach(function(x){ x.kind = "hat"; BY[x.id] = x; });
 P.COLORS.forEach(function(x){ x.kind = "color"; BY[x.id] = x; });
 P.FX.forEach(function(x){ x.kind = "fx"; BY[x.id] = x; });
 P.DEVICE.forEach(function(x){ x.kind = "device"; BY[x.id] = x; });
+P.PALS.forEach(function(x){ x.kind = "pal"; BY[x.id] = x; });
+P.PLACES.forEach(function(x){ x.kind = "place"; BY[x.id] = x; });
 /* free things everyone owns, and the defaults for the one-at-a-time slots */
 var FREE = ["drive", "c-yellow", "d-lilac", "ds-classic"];
 var DEF = {color: "c-yellow", dcolor: "d-lilac", dstyle: "ds-classic"};
@@ -627,7 +644,7 @@ P.paintTokens = function(){
 /* ---------- the strip on the Arcade home: <a class="pz-hub" href="prizes.html"> ... </a> is filled here ---------- */
 P.paintHub = function(){
   if (!root.document) return;
-  var els = document.querySelectorAll(".pz-hub"); if (!els.length) return;
+  var els = document.querySelectorAll(".pz-hub:not(.md-hub)"); if (!els.length) return;
   var st = P.load();
   Array.prototype.forEach.call(els, function(a){
     var t = a.querySelector("[data-pz-tickets]"); if (t) t.textContent = String(st.tickets);

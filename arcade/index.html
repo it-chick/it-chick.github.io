@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
 <script src="../shared/catalog.js?v=h72e5391c5f"></script>
-<script src="../shared/engine.js?v=h49cb02acb1"></script>
+<script src="../shared/engine.js?v=h05c4f07f75"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
 <script src="../shared/score.js?v=hf9848f8c26"></script>
@@ -30,14 +30,15 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=h86a89d2234"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
-<script src="../shared/arcadefx.js?v=hcbf83c6de6"></script>
+<script src="../shared/arcadefx.js?v=he31a841fad"></script>
 <script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
-<link rel="stylesheet" href="prizes.css?v=ha82675f615">
+<link rel="stylesheet" href="prizes.css?v=h1a684471e7">
 <script src="../shared/mosaics.js?v=h7327160323"></script>
 <script src="../shared/gamesystem.js?v=hdd7a44ad26"></script>
-<script src="../shared/prizes.js?v=hec0716b7f0"></script>
+<script src="../shared/prizes.js?v=hd9f3f3c9c7"></script>
 <script src="../shared/critters.js?v=hbe2be4b3ad"></script>
+<script src="../shared/friends.js?v=h8ea78ea891"></script>
 <script src="../shared/arcadebank.js?v=h2d1fa90525"></script>
 <script src="../data/arcade-bank.js?v=h53c8a689e3"></script>
 <script src="daily.js"></script>
@@ -1256,6 +1257,8 @@ function setLang(l){ var st = ICA.load(); if (st.settings.lang === l) return; st
   var t = document.querySelector("[data-grp=jp]"); if (t) t.querySelector("span").textContent = grpLabel(t.getAttribute("aria-expanded") === "true"); }
 /* the lesson games, as on lessongames.html */
 var LGAMES = [["chicks","Runaway chicks","Sort them"],["swing","Swing gate","Left or right?"],["post","Parcel post","Match, on foot"],["cave","Dark cave","Find the pairs"],["bridge","Plank bridge","Put in order"],["train","Farm train","Arrange, then test"],["paws","Paw prints","Spot the signs"],["scale","Apple scale","Build the number"],["gate","Locked gate","Type the answer"],["any","Surprise me","A little of everything"]];
+/* the strip to the meadow: the newest friend and how many there are; without friends it says how to get the first one */
+function mdHub(){ var a = document.querySelector(".md-hub"); if (!a) return; if (!window.Friends){ a.remove(); return; } try { var L = Friends.list(), n = L.length, t = a.querySelector("[data-md]"), c = a.querySelector("canvas"); if (n) Friends.paint(c, L[n - 1]); else { var g = c.getContext("2d"); g.clearRect(0, 0, 44, 52); ChickPix.use(g); ChickPix.tree(12, 26, 0); } t.textContent = n ? n + (n === 1 ? " friend lives" : " friends live") + " here." : "The animals you befriend live here."; } catch(e){} }
 function home(){
   stopGame(); cur = {s:"home", hs:{s:"home", d:depth()}}; setTitle("Arcade"); barCtl(true);
   var st = ICA.load(), due = ICA.dueCards(), T = todayInfo(), jo = grpOpen("jp");
@@ -1268,6 +1271,8 @@ function home(){
     /* Arcade prizes: the Prize Counter strip (shared/prizes.js fills in the chick, the tickets and the stickers) */
     '<a class="pz-hub" href="prizes.html" aria-label="Prize counter"><canvas class="pz-chick" width="44" height="52" aria-hidden="true"></canvas><span class="pz-hb"><span class="pz-hl">Prize counter</span>'+
       '<span class="pz-ht"><b data-pz-tickets>0</b><small>tickets</small><span data-pz-stickers aria-hidden="true"></span></span><span class="pz-hint" data-pz-hint hidden>Play any game to win tickets.</span></span><span class="pz-go" aria-hidden="true">Prizes ▶</span></a>'+
+    /* the meadow: the animals you have made friends with (arcade/meadow.html, 25 Dec 2026) */
+    '<a class="pz-hub md-hub" href="meadow.html"><canvas width="44" height="52" aria-hidden="true"></canvas><span class="pz-hb"><span class="pz-hl">The meadow</span><span class="pz-hint" data-md></span></span><span class="pz-go" aria-hidden="true">Visit ▶</span></a>'+
     '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just for fun</h2><span class="tagc tg-g">No questions</span></div>'+tokHub()+
     '<div class="games jgrid">'+bigCard("Coop Corners: Just for fun", "Maze", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to make them fall asleep.", "coop.html#play", "coopplay.normal", "coop")+
       bigCard("Dye Shed: Just for fun", "Catch", "A color appears in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("colorplay"), "color")+'</div></section>'+
@@ -1290,6 +1295,7 @@ function home(){
     '<div class="games kgrid" id="jpg"'+(jo ? '' : ' hidden')+'>'+langTiles()+
     '</div></section>'+shelf()+
   '</div>';
+  mdHub(); if (window.Friends) Friends.sync().then(function(n){ if (n) mdHub(); });
   drawPics(); var fc = document.getElementById("fence"); fenceW = fc ? fc.clientWidth : 0;
 }
 

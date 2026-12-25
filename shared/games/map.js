@@ -24,6 +24,8 @@ root.Adventure.add("map", {guide: guideOf, homes: homesOf, make: function(S, st,
   var EB = M.boss && M.boss.end ? M.boss : null; if (EB) places.push({boss: 1});   /* the boss of the course: the last place, in front of the house */
   var cam3 = !mkt && no(M.id) % 3 === 0 ? no(M.id) % 2 ? "bluedog" : "hstoat" : null, rest = null;
   var homes = homesOf(M.id, M.stops.length, [M.guide, M.boss && M.boss.who, M.chief]), new1 = st.won && !st.won.boss && st.fresh ? st.won.id : null;
+  /* whoever has moved in is a friend and lives in the meadow, too (the ones with a boss round become friends there) */
+  var pals = 0; if (root.AdvLink && root.AdvLink.pal) M.stops.forEach(function(s, i){ if (mem.clear[s.id] && !root.AdvLink.BOSSES[homes[i]] && root.AdvLink.pal(homes[i])) pals = homes[i]; }); if (pals) root.ICA.save();
   function cleared(p){ return p.boss ? mem.boss > 0 : !!mem.clear[p.s.id]; }
   function nClear(){ return M.stops.filter(function(s){ return mem.clear[s.id]; }).length; }
   function open(p){ return p.boss ? mem.boss > 0 || nClear() >= M.boss.after : p.s.open || !!mem.clear[p.s.id]; }
@@ -131,7 +133,7 @@ root.Adventure.add("map", {guide: guideOf, homes: homesOf, make: function(S, st,
   G.lay = function(){ var first = !me.set; lay(); if (!first) return; S.who = M.guide; var left = M.stops.filter(function(s){ return !mem.clear[s.id]; }).length;
     if (st.won){ var tk = M.won(st.won, S.res(true)); marks(); if (st.won.boss) return S.say(M.boss.bye + tk, "yay", M.boss.who, M.back || null, end);
       var i = me.i, w = homes[places[i].i]; if (st.fresh){ arrive = {i: i, t: S.t + .35, k: 0}; if (S.rm) arrive.in = true; }
-      var boss = M.boss && !mem.boss && nClear() === M.boss.after && st.fresh; S.say((st.fresh ? "<b>" + H.name(w) + (mkt ? " can open this stall now!</b>" : " moved in!</b>") + (left ? "" : "<br>" + (mkt ? "The whole market is open!" : "Everyone has a home now!")) : "<b>Well played!</b>") + tk + (boss ? EB ? "<br><b>" + H.name(EB.who) + " is ready for you at the end of the path!</b>" : "<br>But who is rustling in that bush?" : ""), "yay", st.fresh ? w : null, M.back || null, end); return; }
+      var boss = M.boss && !mem.boss && nClear() === M.boss.after && st.fresh; S.say((st.fresh ? "<b>" + H.name(w) + (mkt ? " can open this stall now!</b>" : " moved in!</b>") + (pals === w ? "<br>You’ll find " + H.name(w) + " in your meadow now, too." : "") + (left ? "" : "<br>" + (mkt ? "The whole market is open!" : "Everyone has a home now!")) : "<b>Well played!</b>") + tk + (boss ? EB ? "<br><b>" + H.name(EB.who) + " is ready for you at the end of the path!</b>" : "<br>But who is rustling in that bush?" : ""), "yay", st.fresh ? w : null, M.back || null, end); return; }
     if (st.go && idx(st.go) >= 0){ var t = idx(st.go), was = idx(mem.at); if (was < 0 || was === t) was = t ? t - 1 : 0; me.i = was; me.x = pt[was].x; me.y = pt[was].y; trail = [[me.x - 26, me.y + 2]]; cam = want(me.y); me.gx = null; S.say(M.hello || "This way!"); if (was === t) ask(places[t]); else { S.busy = true; S.after(S.rm ? .05 : document.querySelector(".gs") ? .72 : .25, function(){ S.say("This way!"); walk(t, function(){ ask(places[t]); }); }); } return; }
     S.say(nClear() ? (mkt ? "Welcome back! Tap a lantern that’s lit." : "Welcome back! Where shall we go?") : M.hello || "Tap a stop to walk there."); };
   function end(){ off(); S.skip(); }

@@ -154,3 +154,21 @@
 .pz-tradet{font-size:.95em}
 .pz-tradet b{font-family:var(--pzpx);font-size:.9em;text-transform:uppercase;letter-spacing:.03em;color:var(--pzName)}
 .pz-trade .pz-act{min-width:96px}
+
+/* 25 Dec 2026: animal friends (tab), the way to the meadow and the card */
+.pz-tile.pal canvas{width:90px;height:90px;background:#a8d68c;box-shadow:inset 0 0 0 2px #7fb566}
+.pz-what{font-size:.8em;line-height:1.2;color:var(--pzSoft);text-wrap:balance}
+.pz-tile.pal .pz-act{align-self:end}
+.pz-door{display:grid;justify-items:center;gap:3px;min-height:60px;align-content:center;padding:10px;text-align:center;text-decoration:none;background:#a8d68c;color:#2b1a12;border:3px solid #3b2419;border-radius:8px;box-shadow:0 4px 0 #3b2419}
+.pz-door b{font-family:var(--pzpx);font-weight:700;font-size:.95em;text-transform:uppercase}.pz-door span{font-size:.92em}
+.pz-door:active{transform:translateY(2px);box-shadow:0 2px 0 #3b2419}
+#p-pal .pz-grp h2,#p-pal .pz-note{text-align:center;text-wrap:balance}
+.pz-dlg{border:4px solid #3b2419;border-radius:14px;padding:18px;max-width:min(330px,calc(100vw - 32px));background:var(--pzCream);color:var(--pzInk);text-align:center;box-shadow:0 6px 0 #3b2419}
+.pz-dlg::backdrop{background:rgba(30,18,12,.62)}
+.pz-dlg form{display:grid;justify-items:center;gap:10px}.pz-dlg canvas{width:90px;height:90px;image-rendering:pixelated;background:#a8d68c;border:3px solid #3b2419;border-radius:10px}
+.pz-dlg h2{margin:0;font-family:var(--pzpx);font-weight:700;font-size:1.05em;text-transform:uppercase;color:var(--pzName)}.pz-dlg p{margin:0;line-height:1.4;text-wrap:balance}
+.pz-dlg label{font-family:var(--pzpx);font-size:.8em;text-transform:uppercase}.pz-dlg input{width:100%;min-height:46px;padding:6px 10px;text-align:center;font:inherit;font-size:1.1em;color:var(--pzInk);background:var(--pzRow);border:3px solid var(--pzEdge);border-radius:8px}.pz-dlg .pz-act{min-width:130px}
+.pz-dlg [hidden]{display:none}
+/* the strip to the meadow on the Arcade home */
+.pz-hub.md-hub canvas{width:44px;height:52px;flex:none;image-rendering:pixelated;background:#a8d68c;border:2px solid var(--pzEdge);border-radius:4px}
+#t-pal{grid-column:1/-1}

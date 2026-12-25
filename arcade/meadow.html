@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<title>The Meadow · Arcade · IT CHICK Academy</title>
+<meta name="description" content="Your meadow in Mugi’s Arcade: the animals you make friends with in the lesson games live here.">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../shared/icons/favicon.png">
+<link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
+<link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
+<link rel="stylesheet" href="prizes.css?v=h1a684471e7">
+<script src="../shared/engine.js?v=h05c4f07f75"></script>
+<script src="../shared/icons.js?v=hf4cc389c02"></script>
+<script src="../shared/arcadefx.js?v=he31a841fad"></script>
+<script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
+<script src="../shared/prizes.js?v=hd9f3f3c9c7"></script>
+<script src="../shared/critters.js?v=hbe2be4b3ad"></script>
+<script src="../shared/friends.js?v=h8ea78ea891"></script>
+<script src="../shared/advart.js?v=he7c4737057"></script>
+<script src="../shared/games/scenery.js?v=h2f64b41842"></script>
+<style>
+.md{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.md-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.md-top .btn{min-height:44px}
+.md h1{margin:0;font-family:var(--pzpx);font-weight:700;text-transform:uppercase;font-size:clamp(22px,6.6vw,30px);text-align:center;color:var(--pzName);line-height:1.1}
+.md-n{margin:-8px 0 0;text-align:center;color:var(--pzSoft)}
+.md-f{position:relative;border:4px solid #3b2419;border-radius:10px;overflow:hidden;background:#98cc7c;box-shadow:0 4px 0 #3b2419}
+.md-f canvas{display:block;width:100%;image-rendering:pixelated;cursor:pointer;touch-action:manipulation}
+.md-say{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(230px,80%);background:#fffdf4;color:#3b2419;border:3px solid #3b2419;border-radius:12px;padding:6px 12px 8px;font-size:15.5px;line-height:1.3;text-align:center;text-wrap:balance;pointer-events:none;z-index:3}
+.md-say .pz-act{pointer-events:auto;margin:7px auto 2px;display:flex}
+.md-sign{position:absolute;transform:translate(-50%,-100%);z-index:2;min-height:44px;padding:4px 10px 6px;background:#fff1c7;color:#3b2419;border:3px solid #3b2419;border-radius:7px;font-family:var(--pzpx);font-weight:700;font-size:.8em;line-height:1.25;text-transform:uppercase;text-align:center;cursor:pointer;white-space:nowrap}
+.md-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}.md-nav .pz-act{width:100%;min-height:52px;white-space:normal;line-height:1.15;padding:5px 8px}
+.md-say b{display:block;font-family:var(--pzpx);font-size:.8em;text-transform:uppercase;color:#a5492c}
+.md-empty{position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);width:min(290px,calc(100% - 28px));display:grid;justify-items:center;gap:10px;background:#fff1c7;color:#3b2419;border:4px solid #3b2419;border-radius:12px;padding:16px;text-align:center}
+.md-empty h2{margin:0;font-family:var(--pzpx);font-weight:700;font-size:1em;text-transform:uppercase;color:#a5492c}.md-empty p{margin:0;line-height:1.4;text-wrap:balance}
+.md-empty a{text-decoration:none}
+.md-who{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}.md-who .pz-act{text-transform:none;font-family:inherit;font-weight:400;font-size:.95em}
+.md [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="wrap md" id="app">
+  <div class="md-top"><a class="btn small" href="./">‹ Back to the Arcade</a><a class="btn small" href="prizes.html#friends">Find new friends</a></div>
+  <h1 id="title">The meadow</h1>
+  <p class="md-n" id="count" role="status"></p>
+  <nav class="md-nav" id="nav" aria-label="Places" hidden><button type="button" class="pz-act" id="prev"></button><button type="button" class="pz-act" id="next"></button></nav>
+  <div class="md-f" id="field"><canvas id="c" role="img" aria-label="A meadow with a pond and a path"></canvas>
+    <div class="md-say" id="say" hidden><b id="say-n"></b><span id="say-t"></span><button type="button" class="pz-act buy" id="ask" hidden></button></div>
+    <button type="button" class="md-sign" id="sign" hidden></button>
+    <div class="md-empty" id="empty" hidden><h2>It’s quiet here</h2><p>Nobody lives in your meadow yet. Clear the stops on your lesson maps or win a boss round, and your first friend moves in!</p><a class="pz-act buy" href="prizes.html#friends">Who can I meet?</a></div></div>
+  <ul class="md-who" id="who" aria-label="Say hello to your friends"></ul>
+  <p class="pz-sr" id="live" role="status"></p>
+  <dialog class="pz-dlg" id="dlg" aria-labelledby="dlg-h"><form method="dialog"><canvas id="dlg-c" width="90" height="90" aria-hidden="true"></canvas><h2 id="dlg-h"></h2><p id="dlg-p"></p><button class="pz-act buy" id="dlg-y" value="yes"></button><button class="pz-act" id="dlg-n" value="no"></button></form></dialog>
+</main>
+<noscript><p style="padding:16px">The meadow needs JavaScript to run.</p></noscript>
+<script src="meadow.js?v=h0374f7842c"></script>
+</body>
+</html>
