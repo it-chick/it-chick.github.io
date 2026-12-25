@@ -34,7 +34,7 @@ M.stop = function(){ want = null; sync(); if (desk){ desk = false; try { root.IC
 /* one step of Adventure.play: the map, a game or a boss */
 M.step = function(o, s){
   var w = /^boss-(.+)/.exec(s.kind), B = w && root.AdvBoss && root.AdvBoss.DEF[w[1]]; if (B && B.music === "own"){ want = null; sync(); return; }   /* Cocoa's band plays its own music */
-  var world = o.theme === "market" ? "night" : o.map ? o.map.world || "farm" : M.home(s.kind);
+  var world = o.theme === "market" ? "night" : o.world ? o.world : o.map ? o.map.world || "farm" : M.home(s.kind);
   M.play(world, s.kind === "map" ? "map" : w || s.boss || s.night || s.kind === "ponzu" ? "boss" : "game");
 };
 document.addEventListener("visibilitychange", sync);

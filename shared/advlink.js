@@ -12,7 +12,7 @@ var FILES = ["shared/arcadefx.js?v=1", "shared/chickpix.js?v=1", "shared/critter
 /* games in files of their own; each brings its card picture (ADV_PICS) */
 var OWN = {swing: 1, post: 1, train: 1, scale: 1, map: 1};
 /* bosses with a round of their own (shared/games/boss-<who>.js); the referee is shared/games/boss.js */
-var BOSSES = {hen: 1, fox: 1, goose: 1};
+var BOSSES = {}; "hen hedgehog squirrel owl frog fox ermine corgi cat2 redpanda rabbit goose cow husky bear wolf otter sheep poodle shimaenaga collie".split(" ").forEach(function(w){ BOSSES[w] = 1; });
 function bossOf(u){ var w = root.AdvPick.guard(u.track); return u.id !== "e3u3" && BOSSES[w] ? w : null; }
 function loadBoss(u){ var w = bossOf(u); if (!w) return 0; return (root.AdvBoss ? Promise.resolve() : script("shared/games/boss.js")).then(function(){ return root.AdvBoss.DEF[w] ? 0 : script("shared/games/boss-" + w + ".js"); }).catch(function(){ return 0; }); }   /* a boss that does not load is just not there */
 function load(kind){ return base().then(function(){ if (!OWN[kind] || root.Adventure.KIND[kind]) return; return script("shared/games/" + kind + ".js"); }); }
