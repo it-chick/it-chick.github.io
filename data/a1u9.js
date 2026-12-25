@@ -1108,7 +1108,7 @@ ICA.addUnit({
       {t:"“Not quite.”", why:"The learner doesn’t know what to change."},
       {t:"“The stitches are even at the start. Keep them the same size to the end.”", ok:true, why:"The learner hears what went well and gets one clear thing to change."},
       {t:"“Let me just do it for you.”", why:"If you do it yourself, the learner can’t practice anymore."},
-      {t:"“Everything is wrong; watch me again from the beginning.”", why:"The learner doesn’t find out what exactly was wrong, and may lose heart."}]},
+      {t:"“Everything is wrong; watch me again from the beginning.”", why:"The learner doesn’t find out what exactly was wrong, and may want to give up."}]},
     {id:"a1u9-l8-x7", after:7, type:"mcq", q:"Ama helps her father change a setting on his phone, by phone call. Which line is the best checkpoint?", options:[
       {t:"“It’s easy, you’ll see.”", why:"After this sentence, Ama still doesn’t know what her father sees."},
       {t:"“What do you see on the screen now?”", ok:true, why:"From his answer, Ama can tell if the last step worked."},

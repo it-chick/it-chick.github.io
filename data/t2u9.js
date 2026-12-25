@@ -152,7 +152,7 @@ ICA.addUnit({
        table:[
         ["Mode", "Means", "If the file exists", "If it doesn’t"],
         ["`\"r\"`", "Read (the default)", "Reads it", "`FileNotFoundError`"],
-        ["`\"w\"`", "Write from scratch", "**Empties it straight away**", "Creates it"]
+        ["`\"w\"`", "Write from scratch", "**Empties it right away**", "Creates it"]
        ]
       },
       {warn:"Never open a file you want to keep with `\"w\"`. Lesson 3 shows mode `\"a\"`, which adds to the end of a file instead."},
@@ -636,7 +636,7 @@ ICA.addUnit({
        table:[
         ["Mode", "Means", "If the file exists", "If it doesn’t"],
         ["`\"r\"`", "Read (the default)", "Reads it", "`FileNotFoundError`"],
-        ["`\"w\"`", "Write from scratch", "**Empties it straight away**", "Creates it"],
+        ["`\"w\"`", "Write from scratch", "**Empties it right away**", "Creates it"],
         ["`\"a\"`", "Append", "Adds to the end", "Creates it"],
         ["`\"x\"`", "Create only", "`FileExistsError`", "Creates it"]
        ]
@@ -1150,7 +1150,7 @@ ICA.addUnit({
       {code:"date,qty\n2026-11-01,3\n2026-11-02,2", lang:"txt", label:"Output"},
       "In the Lab you also see `Files created: bread.csv, sales.csv`. Now change it to write the samosa rows with three columns, `date`, `qty` and `price`. Expected: `date,qty,price`, then `2026-11-02,10,1.50`.",
       {
-       warn:"Write to a **new** file name, never the file you are reading. Opening the input with `\"w\"` empties it straight away, so a bug can destroy your only copy. Check the new file, and only then decide whether to replace anything."
+       warn:"Write to a **new** file name, never the file you are reading. Opening the input with `\"w\"` empties it right away, so a bug can destroy your only copy. Check the new file, and only then decide whether to replace anything."
       }
      ]
     },
@@ -3323,12 +3323,12 @@ ICA.addUnit({
      type:"explain",
      q:"Explain what a minimal reproducible example is. Explain why making one often helps even before you ask anyone for help.",
      hint:"What do you do to your script to make one? What might you notice along the way?",
-     model:"A minimal reproducible example is the smallest complete piece of code that still shows the problem. Anyone can run it on their own computer and see the same thing. You make one by removing everything that isn’t needed (other functions, most of the data, the file reading). While you do this, check that the problem still happens. Very often you find the cause yourself along the way. If not, you share it as text, not a screenshot. Include what you expected, what you got and the full traceback. Remove passwords and personal data first. Helpers can then run it straight away.",
+     model:"A minimal reproducible example is the smallest complete piece of code that still shows the problem. Anyone can run it on their own computer and see the same thing. You make one by removing everything that isn’t needed (other functions, most of the data, the file reading). While you do this, check that the problem still happens. Very often you find the cause yourself along the way. If not, you share it as text, not a screenshot. Include what you expected, what you got and the full traceback. Remove passwords and personal data first. Helpers can then run it right away.",
      points:[
       "Says it is the smallest complete code that still shows the problem",
       "Says you build it by removing things while checking the bug remains",
       "Says you often find the cause yourself while doing this",
-      "Says anyone can run it and see the same problem, so helpers can start straight away"
+      "Says anyone can run it and see the same problem, so helpers can start right away"
      ]
     },
     {
@@ -3371,7 +3371,7 @@ ICA.addUnit({
        why:"Sione should check that the package exists, that it’s the one he wants and that it’s well maintained. AI tools sometimes invent package names, and attackers register those names with harmful code inside. The built-in `csv` module may be all he needs."
       },
       {
-       t:"Install it straight away: the assistant wouldn’t suggest something harmful",
+       t:"Install it right away: the assistant wouldn’t suggest something harmful",
        why:"An assistant can invent a package name or remember it wrong, and it can’t check what a package does today. Verify a package before you install it."
       },
       {

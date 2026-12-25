@@ -2400,7 +2400,7 @@ ICA.addUnit({
      {t:"Read her email in a private window", why:"The image still loads in a private window, so the store still learns that Esi opened the email."}
    ]},
    {id:"t1u5-q48", lesson:"t1u5-l6", level:1, q:"A script sets a cookie with `max-age=0`. What happens to that cookie?", options:[
-     {t:"The browser deletes it straight away", ok:true, why:"`max-age` says how many seconds the browser keeps the cookie. With 0, the browser removes it now."},
+     {t:"The browser deletes it right away", ok:true, why:"`max-age` says how many seconds the browser keeps the cookie. With 0, the browser removes it now."},
      {t:"The browser keeps it forever", why:"`max-age` counts seconds, so 0 means that the cookie isn’t kept at all."},
      {t:"It is kept until the phone restarts", why:"The browser doesn’t wait for a restart. It removes the cookie right away."},
      {t:"It is sent to every website you visit", why:"Cookies only go back to the site that set them, and this one is deleted right away."}

@@ -158,7 +158,7 @@ ICA.addUnit({
       {lead:"Reading a paper from the first word to the last, at the same speed, is the slowest way to understand it."},
       "Experienced readers start by asking what they need from the paper. The answer changes how deeply they read.",
       {table:[["Your purpose","How deeply to read"],["Is this paper relevant to my question?","Title, abstract, figures, conclusion: a few minutes"],["What did they find, and roughly how?","Most of the paper, skipping technical detail"],["Can I rely on this finding or use this method?","Everything, including the methods, tables and supplementary material"],["What is this author arguing? (humanities)","The whole article, in order, because the argument builds"]]},
-      "This isn’t cutting corners. You may meet dozens of papers on a topic and only a handful will deserve a deep read. Spending ten minutes on each to find those few is how researchers keep up."
+      "This isn’t cheating. You may meet dozens of papers on a topic and only a handful will deserve a deep read. Spending ten minutes on each to find those few is how researchers keep up."
     ]},
     {h:"Three passes", body:[
       "A widely used approach comes from computer scientist S. Keshav’s short guide “How to Read a Paper” (2007). He suggests reading in up to three passes.",

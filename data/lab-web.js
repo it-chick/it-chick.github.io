@@ -401,7 +401,7 @@ window.WLAB = [
         {code:{js:"const btn = document.querySelector(\"#btn\");\nbtn.addEventListener(\"onclick\", () => {\n  document.querySelector(\"#msg\").textContent = \"Good morning!\";\n});"}, expect:"onclick"},
         {code:{js:"document.querySelector(\"#msg\").textContent = \"Good morning!\";"}, expect:"click"},
         {code:{js:"const btn = document.querySelector(\"#btn\");\nbtn.addEventListener(\"click\", () => {\n  document.querySelector(\"#msg\").textContent = \"Good morning!\";\n}"}, expect:"missing"}],
- checks:[{t:"Before a click, it still says Hello!", el:"#msg", text:/^hello!$/i, msg:"The text should only change after a click, not straight away. Put the change inside the click listener."},
+ checks:[{t:"Before a click, it still says Hello!", el:"#msg", text:/^hello!$/i, msg:"The text should only change after a click, not right away. Put the change inside the click listener."},
          {t:"After a click, it says Good morning!", act:[{click:"#btn"}], el:"#msg", text:/^good morning!?$/i, msg:"After clicking the button, #msg should say “Good morning!”."}],
  hints:["document.querySelector(\"#btn\") finds the button (# means id).", "btn.addEventListener(\"click\", () => { … }); runs the code inside on every click.", "msg.textContent = \"Good morning!\"; changes the text."],
  explain:"Three steps you’ll use constantly: **find** elements with `document.querySelector`, **listen** for an event with `addEventListener`, and **change** the page (here, `textContent`). `textContent` is safer than `innerHTML` for plain text."},

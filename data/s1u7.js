@@ -1091,7 +1091,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "A and C make a good pair: videos at home, hands and feedback at the weekend. Each offer had to answer to one line: *I want to do simple repairs in a shop.*",
+      "A and C make a good pair: videos at home, hands and feedback on the weekend. Each offer had to answer to one line: *I want to do simple repairs in a shop.*",
       {
        "h": "Common mistakes"
       },

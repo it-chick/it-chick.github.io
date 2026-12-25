@@ -642,7 +642,7 @@ ICA.addUnit({id:"e3u8",
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["曜", "day of the week", "On ヨウ", "[曜]{よう}[日]{び} day of the week · [日]{にち}[曜]{よう}[日]{び} Sunday · [何]{なん}[曜]{よう}[日]{び} what day of the week"],
                 ["週", "week", "On シュウ", "[今]{こん}[週]{しゅう} this week · [毎]{まい}[週]{しゅう} every week · [週]{しゅう}[末]{まつ} weekend"],
-                ["早", "early; fast", "On ソウ, サッ · Kun はや(い)", "[早]{はや}い early · [早]{はや}く early, quickly · [早]{さっ}[速]{そく} straight away"]
+                ["早", "early; fast", "On ソウ, サッ · Kun はや(い)", "[早]{はや}い early · [早]{はや}く early, quickly · [早]{さっ}[速]{そく} right away"]
               ]},
             "曜 has 18 strokes, which makes it one of the longest kanji at this level. You have read it in every day of the week since Units 3 and 4: [月]{げつ}[曜]{よう}[日]{び}, [火]{か}[曜]{よう}[日]{び}… Calendars and notices often shorten the days to one kanji in parentheses, such as (月) or (土)."
           ]},

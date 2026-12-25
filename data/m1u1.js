@@ -6113,7 +6113,7 @@ ICA.addUnit({
        "why": "Tab shows you both the string and the fret."
       },
       {
-       "t": "Your aunt plays a tune, and you copy her straight away.",
+       "t": "Your aunt plays a tune, and you copy her right away.",
        "b": 2,
        "why": "You listen and copy, so you don’t need any paper."
       },

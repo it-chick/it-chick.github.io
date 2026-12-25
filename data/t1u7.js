@@ -618,7 +618,7 @@ ICA.addUnit({
       {t:"That mobile data is switched on and her monthly data isn’t used up", ok:true, why:"Her phone works on Wi-Fi, so the phone itself is fine. Mobile data has its own switch and its own monthly limit, and both are quick to check."},
       {t:"Reset her home router", why:"Her home router works. The problem is with mobile data, which she uses away from home."},
       {t:"Factory reset the phone", why:"A factory reset is far too drastic. She should check the simple settings first."},
-      {t:"Reset network settings straight away, before checking anything else", why:"A network reset wipes her saved Wi-Fi networks. She should look at the mobile data switch and her data balance first."}
+      {t:"Reset network settings right away, before checking anything else", why:"A network reset wipes her saved Wi-Fi networks. She should look at the mobile data switch and her data balance first."}
     ]}
    ],
    apply:{intro:"Prepare for the next outage while your internet works.", tasks:[
@@ -702,7 +702,7 @@ ICA.addUnit({
       {list:[
         "**“Clear cache and clear storage are the same thing.”** Clearing the cache removes temporary files; clearing storage wipes the app’s data and sign-ins on that device.",
         "**“Reinstalling an app always deletes my stuff.”** Not if your data syncs to an account. It can, if the data is stored only in the app on that device.",
-        "**“A frozen app should be force quit straight away.”** Wait a minute first; the app may recover with your work.",
+        "**“A frozen app should be force quit right away.”** Wait a minute first; the app may recover with your work.",
         "**“A cache-cleaner app will help.”** Phones and computers have the tools built in; cleaner apps from ads can be harmful."
       ]}
     ]}
@@ -1952,7 +1952,7 @@ ICA.addUnit({
    {id:"t1u7-q56", lesson:"t1u7-l8", level:2, q:"Ana’s phone works on Wi-Fi but shows “No SIM” and no signal for mobile data. What should she try first?", options:[
      {t:"Restart the phone; then take out the SIM card and put it back", ok:true, why:"These two steps are the cheap ones to try first when a phone shows “No SIM”. If the phone uses an eSIM, or if the problem stays, Ana should contact her provider."},
      {t:"Restart her home router", why:"Her Wi-Fi works, so the router is fine. The problem is in the mobile network connection."},
-     {t:"Reset network settings straight away, before trying anything else", why:"A network reset is a last resort, because it wipes the saved Wi-Fi networks. Ana should try the simple steps first."},
+     {t:"Reset network settings right away, before trying anything else", why:"A network reset is a last resort, because it wipes the saved Wi-Fi networks. Ana should try the simple steps first."},
      {t:"Buy a new phone", why:"Buying a new phone is far too drastic when she hasn’t done the simple checks yet."}
    ]},
    {id:"t1u7-q57", lesson:"t1u7-l8", level:3, q:"No device at Sione’s home can load anything. He restarted the router and modem in the right order, and nothing changed. What is his next step?", options:[

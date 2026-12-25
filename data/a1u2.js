@@ -426,7 +426,7 @@ ICA.addUnit({
       ["“Just look online.”","“Stop talking. Here’s the answer.”","If advice comes too soon, the speaker feels that the conversation is over."],
       ["“You should have saved more.”","“You’re wrong.”","The listener has stopped listening and started to judge."],
       ["“Same thing happened to me…”","“My story matters more.”","The listener starts to talk about themselves, so the attention moves away from the speaker."],
-      ["“Don’t worry, it’ll be fine!”","“Your feeling is too big.”","If you make light of a problem, the speaker may feel that you don’t take it seriously."]
+      ["“Don’t worry, it’ll be fine!”","“Your feeling is too big.”","If you say that a problem is small, the speaker may feel that you don’t take it seriously."]
     ]},
     {id:"a1u2-l3-x7", after:9, type:"order", q:"Put these listener moves in a helpful order for a friend who is upset.", items:[
       {t:"Attend: stop what you’re doing and turn toward them", why:"Give your friend your full attention first. If you don’t, everything else will sound automatic."},
@@ -2061,7 +2061,7 @@ ICA.addUnit({
      {t:"Change the subject to cheer them up", why:"Your friend may feel that nobody hears them, at a very dangerous moment."},
      {t:"Tell them it isn’t as bad as they think", why:"Your friend won’t feel understood, and the danger is still there."}]},
    {id:"a1u2-q36", lesson:"a1u2-l6", level:2, q:"Why is “At least you still have a job” often unhelpful when someone is upset about a pay cut?", options:[
-     {t:"It compares and makes light of the feeling", ok:true, why:"“At least…” tells the person that their feeling is too big. It’s better to say what is hard about the situation."},
+     {t:"It compares, and it makes the feeling seem small", ok:true, why:"“At least…” tells the person that their feeling is too big. It’s better to say what is hard about the situation."},
      {t:"It is grammatically incorrect in formal English", why:"The grammar is fine. The problem is how it makes the person feel."},
      {t:"It gives too much advice", why:"The sentence doesn’t give any advice. It compares the situation with a worse one."},
      {t:"It is a follow-up question", why:"This sentence isn’t a question at all."}]},

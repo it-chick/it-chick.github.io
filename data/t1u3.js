@@ -848,7 +848,7 @@ ICA.addUnit({
         ["[[quishing|Quishing]]","QR code","A sticker over the real code on a parking meter."],
         ["[[spear-phishing|Spear phishing]]","Any, aimed at one person","Uses your name, your manager’s name or a real project."]
       ]},
-      "You don’t need to remember the names. The tricks are the same in every channel. The UK NCSC lists five that scammers lean on:",
+      "You don’t need to remember the names. The tricks are the same in every channel. The UK NCSC lists five that scammers often use:",
       {list:[
         "**Authority**: it claims to be from a bank, a government office, a doctor or your boss.",
         "**Urgency**: “within 24 hours”, “immediately”, or a threat of fines or closure.",
@@ -965,7 +965,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 9 · Updates and safe apps ===================== */
   {id:"t1u3-l5", title:"Updates, safe apps and permissions", minutes:75,
-   hook:{q:"A lock maker finds that one model of door lock opens with a hairpin, and sends owners a free replacement part. Which owners are now at most risk?", options:["Owners who fitted the new part straight away","Owners who never fitted it, now that the hairpin method is public","Owners of a different lock model","Nobody: the problem is fixed"], answer:1, reveal:"**The owners who never fitted it.** Once a fix is announced, burglars know exactly which locks to try. Software works the same way. This lesson covers updates, what to do if your device no longer gets them (including Windows 10), the protection already built into your devices, and which apps should get to see your location, camera and contacts."},
+   hook:{q:"A lock maker finds that one model of door lock opens with a hairpin, and sends owners a free replacement part. Which owners are now at most risk?", options:["Owners who fitted the new part right away","Owners who never fitted it, now that the hairpin method is public","Owners of a different lock model","Nobody: the problem is fixed"], answer:1, reveal:"**The owners who never fitted it.** Once a fix is announced, burglars know exactly which locks to try. Software works the same way. This lesson covers updates, what to do if your device no longer gets them (including Windows 10), the protection already built into your devices, and which apps should get to see your location, camera and contacts."},
    goals:[
      "Explain what updates fix and why installing them soon matters",
      "Find out whether your phone and computer still get security updates",

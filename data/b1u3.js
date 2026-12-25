@@ -2973,7 +2973,7 @@ ICA.addUnit({
         ],
         [
          "10. Time",
-         "You may read, ask and sleep on it"
+         "You may read it, ask questions and take a day to think"
         ]
        ]
       },

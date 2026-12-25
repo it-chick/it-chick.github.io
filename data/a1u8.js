@@ -334,7 +334,7 @@ ICA.addUnit({
     {id:"a1u8-l2-x2", after:1, type:"mcq", q:"Which question is most likely to change the first minute of your talk?", options:[
       {t:"How many chairs does the room have, and are they in rows or around tables?", why:"It’s useful to know about the chairs, but they rarely change what you say first."},
       {t:"What color are the walls?", why:"The color of the walls doesn’t affect your message."},
-      {t:"How do the listeners feel about the topic right now?", ok:true, why:"You’d start differently for worried, bored or opposed listeners than for keen ones."},
+      {t:"How do the listeners feel about the topic right now?", ok:true, why:"You’d start differently for worried, bored or opposed listeners than for interested ones."},
       {t:"What is the exact average age of the listeners in years?", why:"You don’t need an exact number. It matters more what the listeners think."}]},
     {id:"a1u8-l2-x3", after:2, type:"mcq", q:"The organizer tells Omar that most of his listeners are over 70. How should he use this fact?", options:[
       {t:"Ask the organizer which apps and devices the group already uses", ok:true, why:"Omar doesn’t guess from their age. He asks about something that he can find out."},

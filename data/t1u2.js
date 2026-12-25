@@ -453,7 +453,7 @@ ICA.addUnit({
         "Windows: hold [[kbd:Ctrl]] while dragging to force a copy, or [[kbd:Shift]] to force a move. Mac: hold [[kbd:Option]] to force a copy, or [[kbd:Cmd]] to move to another drive."
       ]},
       "While you drag, a small label next to the pointer says “Move to Documents” or “Copy to USB drive”. On a Mac, a green plus sign means copy. It tells you what will happen before you let go.",
-      "Made a mistake? Press [[kbd:Ctrl]] + [[kbd:Z]] (Mac: [[kbd:Cmd]] + [[kbd:Z]]) straight away in File Explorer or Finder. It undoes the last move, rename or delete. Phone file apps usually show an **Undo** button for a few seconds instead.",
+      "Made a mistake? Press [[kbd:Ctrl]] + [[kbd:Z]] (Mac: [[kbd:Cmd]] + [[kbd:Z]]) right away in File Explorer or Finder. It undoes the last move, rename or delete. Phone file apps usually show an **Undo** button for a few seconds instead.",
       {warn:"Copying files to a USB stick and then deleting them from the computer leaves only one copy, on the stick, the easiest thing you own to lose. It is not a backup unless two copies remain (Lesson 9)."},
       {h:"Your turn 2 · needs a computer"},
       "Watch the label. In your `practice` folder on the computer (make one in **Documents** if you only made it on your phone), make a second folder called `test`. Drag `hello.txt` (or any file) onto `test`, but **don’t let go** yet. Read the label. Let go, then press [[kbd:Ctrl]] + [[kbd:Z]] (Mac: [[kbd:Cmd]] + [[kbd:Z]]).",

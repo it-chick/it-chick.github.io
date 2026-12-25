@@ -2072,7 +2072,7 @@ ICA.addUnit({
      {t:"A state with no nation inside it", why:"Every state has people. A stateless nation is the reverse: it’s a nation without a state."},
      {t:"A person who has no citizenship of any state, also called a stateless person", why:"A person without any citizenship is a stateless person. A stateless nation is a whole people without its own state."},
      {t:"A nation that refuses to join the UN", why:"Only states can join the UN, so a stateless nation couldn’t join even if it wanted to."}]},
-   {id:"e2u21-q56", lesson:"e2u21-l8", level:2, q:"A party says only people whose ancestors were born in the country can ever be “real” members of the nation. Which idea does this lean on?", options:[
+   {id:"e2u21-q56", lesson:"e2u21-l8", level:2, q:"A party says only people whose ancestors were born in the country can ever be “real” members of the nation. Which idea is this based on?", options:[
      {t:"Ethnic nationalism", ok:true, why:"Ethnic nationalism bases belonging on descent, so newcomers can never fully join."},
      {t:"Civic nationalism", why:"In civic nationalism, people belong because they share citizenship and law, so newcomers can join. This party wants to keep them out."},
      {t:"Self-determination", why:"Self-determination is a people’s right to choose its political status. It doesn’t say who belongs to the people."},

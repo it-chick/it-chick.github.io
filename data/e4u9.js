@@ -898,7 +898,7 @@ ICA.addUnit({
     summary:"Treats member states as principals who delegate tasks to IO staff as agents, and studies how they control agency slack.",
     levels:{
      starter:[
-      "When you hire a builder, you gain expertise and save time, but you also take a risk: the builder may cut corners or do things their own way. You protect yourself with a contract, payments in stages and inspections.",
+      "When you hire a builder, you gain expertise and save time, but you also take a risk: the builder may do poor work or do things their own way. You protect yourself with a contract, payments in stages and inspections.",
       "**Principal–agent theory** applies this to IOs. Member states (**principals**) delegate tasks to an IO and its staff (the **agent**). The agent has expertise and information the principals lack, and may pursue its own goals, a problem called **agency slack**.",
       {key:"Delegation brings benefits and risks; states use controls to keep the benefits and limit the risks."}
      ],

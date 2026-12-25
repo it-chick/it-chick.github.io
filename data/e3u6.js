@@ -2835,7 +2835,7 @@ ICA.addUnit({
                 ["くださります", "くださいます", "くださる has an irregular ます-form."]
               ]
             },
-            "Favors are where Japanese shows feeling. When someone does something for you, add ～てくれる or ～てもらう, and your Japanese will sound warmer straight away."
+            "Favors are where Japanese shows feeling. When someone does something for you, add ～てくれる or ～てもらう, and your Japanese will sound warmer right away."
           ]
         },
         {h:"Key words", body:[

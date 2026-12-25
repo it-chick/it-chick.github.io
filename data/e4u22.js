@@ -1555,7 +1555,7 @@ ICA.addUnit({
     ]},
     {h:"Going beyond “do no harm”", body:[
       "Catriona Mackenzie, Christopher McDowell and Eileen Pittaway (2007) argued that refugee research must go **beyond “do no harm”**. In their view, it should build respectful relationships, give something back and involve people as partners, not just sources.",
-      "Karen Jacobsen and Loren Landau (2003) wrote about the **dual imperative** in research with refugees. Research should be sound, and also useful to the people who make policy. Neither goal should be a reason to cut corners on ethics or method. Oliver Bakewell (2008) added a warning about categories. If researchers study only the groups that officials define, such as “refugees” in camps, they may miss people who move in other ways."
+      "Karen Jacobsen and Loren Landau (2003) wrote about the **dual imperative** in research with refugees. Research should be sound, and also useful to the people who make policy. Neither goal should be a reason to be careless about ethics or method. Oliver Bakewell (2008) added a warning about categories. If researchers study only the groups that officials define, such as “refugees” in camps, they may miss people who move in other ways."
     ]},
     {h:"Positionality", body:[
       "Who you are shapes what people tell you. An insider may be trusted, or feared as a gossip. An outsider may miss meanings or be mistaken for an official. Reflect on your [[positionality]] and practice [[reflexivity]]: notice how you may be affecting the research.",
@@ -2406,7 +2406,7 @@ ICA.addUnit({
      {t:"A participant who refuses to answer questions and stops others from taking part", why:"Every participant has the right to refuse. A gatekeeper controls whether researchers can reach other people."},
      {t:"The ethics committee", why:"An ethics committee reviews research plans. A gatekeeper controls access to people."}]},
    {id:"e4u22-q76", lesson:"e4u22-l13", level:2, q:"What did Jacobsen and Landau (2003) call the “dual imperative” in refugee research?", options:[
-     {t:"Research should be sound and also useful for policy, without cutting corners", ok:true, why:"Jacobsen and Landau argued that researchers with these two goals must not cut corners in their ethics or their methods."},
+     {t:"Research should be sound and also useful for policy, without careless ethics or methods", ok:true, why:"Jacobsen and Landau argued that researchers with these two goals must not be careless about their ethics or their methods."},
      {t:"Researchers must interview two people for every question", why:"The word “dual” refers to two goals of research. It has nothing to do with the number of interviews."},
      {t:"Refugees must give consent twice", why:"Consent does continue through a whole study, but “dual imperative” doesn’t refer to that."},
      {t:"Research must be published in two languages", why:"It’s good practice to share findings in a way people can understand. But the term refers to research that is both sound and useful."}]},

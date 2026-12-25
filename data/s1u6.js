@@ -3431,7 +3431,7 @@ ICA.addUnit({
    "q": "Tomás listened to a clip twice, and then read along. What should he do next?",
    "options": [
     {
-     "t": "Choose a new and longer clip straight away",
+     "t": "Choose a new and longer clip right away",
      "why": "Tomás would miss the round in which his ears have to understand the clip alone."
     },
     {

@@ -862,7 +862,7 @@ ICA.addUnit({
       "**Answer to Your turn 3.** Town C: 45 ÷ 90,000 × 100,000 = **50 per 100,000**. Town D: 60 ÷ 200,000 × 100,000 = **30 per 100,000**. Town D has more burglaries, but Town C has the higher risk per resident.",
       "When you read a claim about society, ask five questions:",
       {list:[
-        "**Who was studied, and how were they chosen?** Suppose a pet-care website runs an online poll. The people who choose to answer are probably keen pet owners, so they may not represent anyone else. Lesson 8 explains how to choose people well.",
+        "**Who was studied, and how were they chosen?** Suppose a pet-care website runs an online poll. The people who choose to answer are probably very interested in pets, so they may not represent anyone else. Lesson 8 explains how to choose people well.",
         "**Counts or rates?** Bigger places have bigger counts.",
         "**Correlation or cause?** Check time order and third variables.",
         "**How was it measured?** Look for the operational definition (Lesson 6).",
@@ -894,7 +894,7 @@ ICA.addUnit({
       "“A new study shows that ",
       {t:"people who own pets are happier.", flag:false, why:"It’s fine to report that the study found this link. The problems are in how the data were gathered and interpreted."},
       " Researchers asked ",
-      {t:"2,000 people who answered an online poll on a pet-care website", flag:true, why:"People who visit a pet-care website and choose to answer are probably keen pet owners. This sample is biased because they don’t represent the whole population."},
+      {t:"2,000 people who answered an online poll on a pet-care website", flag:true, why:"People who visit a pet-care website and choose to answer are probably very interested in pets. This sample is biased because they don’t represent the whole population."},
       " to rate their happiness ",
       {t:"on a standard 0–10 life-satisfaction scale.", flag:false, why:"Many researchers use the same standard scale, which is good practice. It makes the results more reliable and easier to compare."},
       " Pet owners scored higher on average. ",
@@ -1477,7 +1477,7 @@ ICA.addUnit({
         ["Dysfunction","Undesirable consequence for society","Violence between rival fans; public money spent on stadiums instead of other needs"]
       ]},
       "Functionalists describe a healthy society as being in *dynamic equilibrium*: stable, but adjusting as conditions change.",
-      "Durkheim’s idea of social solidarity is central: the ties of kinship, shared place, religion and shared values that bind people together. Functionalists ask how institutions produce solidarity and what happens when it weakens. They also stress interdependence: a change in one institution, such as more women in paid work, has knock-on effects on others, such as families, schools and childcare services.",
+      "Durkheim’s idea of social solidarity is central: the ties of kinship, shared place, religion and shared values that bind people together. Functionalists ask how institutions produce solidarity and what happens when it weakens. They also stress interdependence: a change in one institution, such as more women in paid work, also affects others, such as families, schools and childcare services.",
       "To analyze any institution functionally, ask three questions: what is it supposed to do, what else does it do, and what problems does it cause, and for whom?"
      ],
      pro:[

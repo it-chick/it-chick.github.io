@@ -614,7 +614,7 @@ ICA.addUnit({
       {list:[
         "**Core general journals**, such as *International Organization*, *International Studies Quarterly*, *European Journal of International Relations*, *Review of International Studies*, *Security Studies* and *Journal of Peace Research*. *Global Studies Quarterly* is free to read.",
         "**Regional journals**, such as *International Relations of the Asia-Pacific*, *The Pacific Review*, *Asian Survey* and *Journal of East Asian Studies*.",
-        "**Gray literature** from governments, international organizations and [[think-tank|think tanks]] ({{grey-literature}}). Check who funds a think tank before you lean on it.",
+        "**Gray literature** from governments, international organizations and [[think-tank|think tanks]] ({{grey-literature}}). Check who funds a think tank before you rely on it.",
         "**Literatures in other languages.** Work published in Japanese, Chinese, Korean, Spanish or Arabic often answers questions the English-language literature hasn’t asked. The academic Japanese unit shows how to search Japanese research ({{finding-japanese-research}})."
       ]}
      ]},

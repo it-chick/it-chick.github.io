@@ -1742,7 +1742,7 @@ ICA.addUnit({
      "id": "s1u3-l5-x5",
      "after": 5,
      "type": "mcq",
-     "q": "Someone goes through their page of questions, looks at each answer straight away and nods. What should change first?",
+     "q": "Someone goes through their page of questions, looks at each answer right away and nods. What should change first?",
      "options": [
       {
        "t": "They should write longer and more detailed questions",

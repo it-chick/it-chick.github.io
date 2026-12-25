@@ -747,7 +747,7 @@ ICA.addUnit({
         "**A housing boom.** In the early 2000s, house prices in the United States and several other countries rose fast. Lenders gave many mortgages to borrowers with weak credit histories, often called subprime loans.",
         "**Loans were packaged and sold.** Banks bundled many mortgages into securities and sold them to investors around the world. Many buyers didn’t understand the risks inside, and credit ratings often made them look safer than they were.",
         "**Thin cushions and short-term funding.** Many banks and similar firms held little capital and borrowed heavily for short periods, which made them fragile.",
-        "**Prices fell.** From 2006–07 US house prices fell and many borrowers stopped paying. The securities lost value, and lenders stopped trusting each other. In September 2007, depositors queued outside Northern Rock in the United Kingdom. A UK parliamentary committee called it the first bank run in the country since Victorian times, more than 100 years before.",
+        "**Prices fell.** From 2006–07 US house prices fell and many borrowers stopped paying. The securities lost value, and lenders stopped trusting each other. In September 2007, depositors lined up outside Northern Rock in the United Kingdom. A UK parliamentary committee called it the first bank run in the country since Victorian times, more than 100 years before.",
         "**Panic.** On 15 September 2008 the US investment bank Lehman Brothers filed for bankruptcy. Lending between banks almost stopped worldwide.",
         "**Recession.** World trade and output fell sharply in 2008–09. Governments rescued banks, central banks cut rates and began QE (Lesson 5), and many governments used stimulus (Lesson 11)."
       ]},
@@ -786,7 +786,7 @@ ICA.addUnit({
       {t:"House prices rise fast and lenders give many risky mortgages.", why:"The boom came first, in the early 2000s."},
       {t:"Mortgages are bundled into securities and sold worldwide.", why:"When the mortgages were bundled and sold, the risk spread to investors around the world."},
       {t:"House prices fall and many borrowers stop paying.", why:"From 2006–07, house prices fell, and people could see how weak the loans were."},
-      {t:"Depositors queue outside Northern Rock in the UK.", why:"The run on Northern Rock happened in September 2007."},
+      {t:"Depositors line up outside Northern Rock in the UK.", why:"The run on Northern Rock happened in September 2007."},
       {t:"Lehman Brothers files for bankruptcy.", why:"Lehman Brothers filed for bankruptcy on 15 September 2008, at the peak of the panic."},
       {t:"World output and trade fall sharply.", why:"After the panic came the recession of 2008–09."}
     ]},

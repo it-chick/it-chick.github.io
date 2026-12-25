@@ -1030,7 +1030,7 @@ ICA.addUnit({
       {t:"“Does anyone else want to say something before we move on to the next item?”", why:"Anyone can answer this, but people who wait for a clear invitation may stay silent."},
       {t:"“Ji-woo, you worked on the last version. What do you think?”", ok:true, why:"With a name and a question, you clearly give her the turn."},
       {t:"Look at her across the table and wait until she decides to speak", why:"She may not notice your look, or others may speak first."},
-      {t:"“Ji-woo never talks.”", why:"This is unkind, because it puts her on the spot."}]},
+      {t:"“Ji-woo never talks.”", why:"This is unkind, because it embarrasses her in front of everyone."}]},
     {id:"a1u6-l6-x5", after:4, type:"match", q:"Match each overlap with what it is doing.", pairs:[
       ["“…and we won!” “You won! Amazing!”","Supportive overlap","The overlap is short, and it stays on the speaker’s topic."],
       ["“…the budget is—” “Forget the budget, what about the party?”","Interruption that changes the topic","The second speaker takes the turn and changes the topic."],
@@ -1170,7 +1170,7 @@ ICA.addUnit({
       {t:"“So, the new job?”", why:"The question comes a bit suddenly, because there’s no link and no signal."},
       {t:"“Gardens are boring. Tell me about your job.”", why:"You’d be telling your friend that her topic isn’t worth talking about."},
       {t:"“On a different note, how’s the new job going?”", ok:true, why:"“On a different note” is a signal, so she knows that the topic is about to change."},
-      {t:"Wait until she stops talking about gardens forever", why:"You don’t have to wait forever. When a topic has run its course, you can politely change it."}]},
+      {t:"Wait until she stops talking about gardens forever", why:"You don’t have to wait forever. When there’s nothing new to say about a topic, you can politely change it."}]},
     {id:"a1u6-l7-x2", after:0, type:"sort", q:"Sort the topic changes.", buckets:["Link to what was said","Signal with no link"], items:[
       {t:"“Speaking of rain, did your roof get fixed?”", b:0, why:"The speaker picks up the word “rain” from the conversation."},
       {t:"“By the way, are you free on Thursday?”", b:1, why:"“By the way” signals a change, but there’s no link to what was said."},
@@ -1326,7 +1326,7 @@ ICA.addUnit({
       "The catch-up is short and gives Lina something to answer. Tomoko’s question is about something she knows. Raj gets a warm acknowledgment before the turn moves on."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Joining a group with a new topic or a long introduction","Listen, then add to their topic"],["Pushing into a closed pair","Look for an open circle"],["Inside jokes with a newcomer present","Explain in one sentence, or skip it"],["Talking only to the person you know","Share your eye contact around the group"],["Putting a quiet person on the spot with a hard question","Ask an easy question about something they know"],["Cutting off a talkative person coldly","Acknowledge, then move on: “Good point. Tomoko?”"]]}
+      {table:[["Mistake","Better"],["Joining a group with a new topic or a long introduction","Listen, then add to their topic"],["Pushing into a closed pair","Look for an open circle"],["Inside jokes with a newcomer present","Explain in one sentence, or skip it"],["Talking only to the person you know","Share your eye contact around the group"],["Surprising a quiet person with a hard question","Ask an easy question about something they know"],["Cutting off a talkative person coldly","Acknowledge, then move on: “Good point. Tomoko?”"]]}
     ]},
     {h:"Key words", body:[
       {terms:["f-formation","catch-up-summary"]},
@@ -1374,7 +1374,7 @@ ICA.addUnit({
       {t:"Switch back to a shared language, or give a quick summary", ok:true, why:"Now everyone can follow the conversation again."}]},
     {id:"a1u6-l8-x8", after:6, type:"mcq", q:"In a group, Raj has talked for ten minutes and Mai hasn’t spoken. Which line redirects kindly?", options:[
       {t:"“Raj, stop talking.”", why:"This is direct, but it’s harsh."},
-      {t:"“Mai, say something! You’ve been sitting there all evening without saying a word.”", why:"You’d put Mai on the spot in front of everyone."},
+      {t:"“Mai, say something! You’ve been sitting there all evening without saying a word.”", why:"You’d embarrass Mai in front of everyone."},
       {t:"“That’s a great story, Raj. Mai, you’ve been to Hanoi too. What did you think?”", ok:true, why:"You say something nice about Raj’s story, and then you give the turn to Mai by name."},
       {t:"Wait for Raj to finish, however long it takes, then ask Mai if she has anything to add", why:"If you wait that long, Mai may never get a turn."}]},
     {id:"a1u6-l8-x9", after:6, type:"mcq", q:"Arnav is quiet in group conversations. You ask him an easy question, and he answers briefly and smiles. What should you do?", options:[
@@ -2256,7 +2256,7 @@ ICA.addUnit({
      {t:"A new topic of your own", why:"A new topic pushes their conversation aside."},
      {t:"A question about their salaries, to find common ground", why:"Salaries are private."}]},
    {id:"a1u6-q48", lesson:"a1u6-l8", level:2, q:"In your group, Hye-jin has been quiet. What is a good way to include her?", options:[
-     {t:"“Hye-jin, why are you so quiet tonight? Is something wrong with you?”", why:"This puts her on the spot."},
+     {t:"“Hye-jin, why are you so quiet tonight? Is something wrong with you?”", why:"This could embarrass her in front of everyone."},
      {t:"“Hye-jin, you said you’ve been to Lisbon. What should we see there?”", ok:true, why:"You ask her by name about something she knows, so it’s easy to answer."},
      {t:"Talk about her to the others", why:"If you talk about her, she still isn’t part of the conversation."},
      {t:"Ignore her for the rest of the evening, so she isn’t embarrassed in front of others", why:"She’d still be left out."}]},

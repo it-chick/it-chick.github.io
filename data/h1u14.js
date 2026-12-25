@@ -3673,7 +3673,7 @@ ICA.addUnit({
      "why": "The second shift happens at home, not in a factory."
     },
     {
-     "t": "A second paid job that people take at the weekend",
+     "t": "A second paid job that people take on weekends",
      "why": "Nobody gets paid for the second shift."
     },
     {

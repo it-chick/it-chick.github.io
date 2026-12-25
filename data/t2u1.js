@@ -611,7 +611,7 @@ ICA.addUnit({
         "**“A page without CSS is broken.”** It’s plain, but if the HTML is well structured it still works, and it’s still readable with a screen reader.",
         "**“If there’s no error message, the code is right.”** HTML and CSS almost never show errors; they guess or skip. Look at the result, and use the tools in Lessons 8 and 9.",
         "**“A JavaScript mistake only breaks its own line.”** A syntax error stops the whole script, even the lines above it.",
-        "**“`defer` makes a script slower.”** The script still downloads straight away. It only waits to **run** until the HTML has been read."
+        "**“`defer` makes a script slower.”** The script still downloads right away. It only waits to **run** until the HTML has been read."
       ]}
     ]}
    ],
@@ -1613,7 +1613,7 @@ ICA.addUnit({
       {table:[["Tool","Chrome, Edge","Firefox","Safari"],["HTML and CSS","Elements","Inspector","Elements"],["Errors and JavaScript","Console","Console","Console"],["Files and requests","Network","Network","Network"],["Step through scripts","Sources","Debugger","Sources"]]},
       "Direct shortcuts (Windows and ChromeOS; Mac in parentheses): Chrome and Edge open the Console with Ctrl + Shift + J (Cmd + Option + J); Firefox with Ctrl + Shift + K (Cmd + Option + K) and the Network panel with Ctrl + Shift + E (Cmd + Option + E). Ctrl + Shift + C (Cmd + Shift + C) starts picking an element on the page.",
       "**Habits that save time:**",
-      {list:["Open the Network panel **before** reloading; it only records while open. Check **Disable cache** to see a first-time visit. On a page opened from your own drive there is no server, so a missing file shows **(failed)** instead of 404.","Read the first Console error first; later ones are often knock-on effects.","In the styles pane, crossed-out declarations were overridden by another rule, and declarations with a warning icon weren’t understood.","Use device mode (Chrome, Edge) or Responsive Design Mode (Firefox, Safari) to try phone widths, then confirm on a real phone."]},
+      {list:["Open the Network panel **before** reloading; it only records while open. Check **Disable cache** to see a first-time visit. On a page opened from your own drive there is no server, so a missing file shows **(failed)** instead of 404.","Read the first Console error first; the first one often causes the later ones.","In the styles pane, crossed-out declarations were overridden by another rule, and declarations with a warning icon weren’t understood.","Use device mode (Chrome, Edge) or Responsive Design Mode (Firefox, Safari) to try phone widths, then confirm on a real phone."]},
       "Mobile browsers have no built-in DevTools. Android pages can be inspected from Chrome on a computer at `chrome://inspect` with USB debugging on; iPhone and iPad pages from Safari on a Mac after turning on **Settings → Apps → Safari → Advanced → Web Inspector**."
      ],
      pro:[

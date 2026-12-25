@@ -395,7 +395,7 @@ ICA.addUnit({
       "Try to give a `const` a new value and JavaScript stops with a TypeError:",
       {code:'const city = "Lima";\nconsole.log(city);\ncity = "Cusco";\nconsole.log(city);', lang:"js", label:"Not allowed", weblab:"wl-scratch"},
       {ex:"JavaScript · line 3\nTypeError: Assignment to constant variable.", label:"What Check my code shows", mono:true},
-      "Console output shows `Lima`, and then the script stops on line 3. A `const` must also get its value straight away: `const total;` on its own is a SyntaxError (`Missing initializer in const declaration`). An initializer is the `= value` part.",
+      "Console output shows `Lima`, and then the script stops on line 3. A `const` must also get its value right away: `const total;` on its own is a SyntaxError (`Missing initializer in const declaration`). An initializer is the `= value` part.",
       {key:"Use `const` by default. Switch to `let` only when you know the value will change. MDN gives the same advice: “Use const when you can, and use let when you have to.”"},
       {h:"Your turn 3"},
       {ol:[
@@ -1151,7 +1151,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Return values", body:[
-      "So far, the functions only **showed** their answers with `console.log`. Usually you want the answer **back**, so the program can use it. The word **`return`** does two things: it sends a value back to the code that called the function, and it **ends** the function straight away. The value that comes back is the **[[return-value|return value]]**.",
+      "So far, the functions only **showed** their answers with `console.log`. Usually you want the answer **back**, so the program can use it. The word **`return`** does two things: it sends a value back to the code that called the function, and it **ends** the function right away. The value that comes back is the **[[return-value|return value]]**.",
       {code:'function splitBill(total, people) {\n  return total / people;\n}\n\nconst share = splitBill(60, 4);\nconsole.log(share);\nconsole.log(`With a 5 tip each: ${share + 5}`);', lang:"js", label:"Returning a value"},
       {ex:"15\nWith a 5 tip each: 20", label:"Console output", mono:true},
       "`splitBill(60, 4)` is replaced by its return value, 15. `const share` stores it, and the next lines can use it in a calculation, like any other value.",
@@ -1227,7 +1227,7 @@ ICA.addUnit({
     {id:"t2u4-l4-x4", type:"spot", after:3, q:"Running this script gives `ReferenceError: tip is not defined`. Tap the line that causes it.", ask:"causes the ReferenceError", mono:true, parts:[
       {t:"function addTip(bill) {", flag:false, why:"This line declares the function in the ordinary way, so it’s fine."}, "\n  ", {t:"const tip = bill * 0.2;", flag:false, why:"You can create `tip` here without any trouble, but it only exists inside this function."}, "\n  ", {t:"return bill + tip;", flag:false, why:"This line is inside the function, where `tip` exists, so it works."}, "\n}\n", {t:"console.log(addTip(50));", flag:false, why:"This line calls the function and logs 60, so it’s fine."}, "\n", {t:"console.log(tip);", flag:true, why:"`tip` was created inside `addTip`, and it doesn’t exist outside that function, so this line throws the ReferenceError. Use the value that the function returns instead."}
     ]},
-    {id:"t2u4-l4-x8", type:"explain", after:2, q:"Explain the difference between a function that `return`s its result and one that only `console.log`s it. Use `splitBill(60, 4)` as your example.", hint:"Can the rest of the program use what appears in the Console?", model:"`console.log` only shows a value to a human in the Console. The program can’t use it. Suppose `splitBill` only logged its answer. Then `const share = splitBill(60, 4)` would give `undefined`, because a function with no `return` hands back `undefined`. The code couldn’t show 15 on the page or add a tip to it. `return` sends the value back to the code that called the function, and ends the function straight away. With `return total / people`, `share` holds 15 and the program can use it however it likes.", points:["Says console.log only displays a value for a person", "Says a function without `return` gives back `undefined`", "Says `return` hands the value back to the calling code", "Uses the example to show the returned value (15) can be stored or reused"]}
+    {id:"t2u4-l4-x8", type:"explain", after:2, q:"Explain the difference between a function that `return`s its result and one that only `console.log`s it. Use `splitBill(60, 4)` as your example.", hint:"Can the rest of the program use what appears in the Console?", model:"`console.log` only shows a value to a human in the Console. The program can’t use it. Suppose `splitBill` only logged its answer. Then `const share = splitBill(60, 4)` would give `undefined`, because a function with no `return` hands back `undefined`. The code couldn’t show 15 on the page or add a tip to it. `return` sends the value back to the code that called the function, and ends the function right away. With `return total / people`, `share` holds 15 and the program can use it however it likes.", points:["Says console.log only displays a value for a person", "Says a function without `return` gives back `undefined`", "Says `return` hands the value back to the calling code", "Uses the example to show the returned value (15) can be stored or reused"]}
    ],
    apply:{intro:"Write three small functions that return values, and use their results. Use the Web Lab, or `script.js` on a computer.", tasks:[
      {t:"Three small functions", how:[
@@ -1499,7 +1499,7 @@ ICA.addUnit({
       {t:"Finishes reading the whole page", why:"A script with `defer` waits until the browser has read the whole page."},
       {t:"Runs `script.js`, which can now find any element on the page", why:"The script runs last, so `document.querySelector` can find the elements in the body."}
     ]},
-    {id:"t2u4-l1-x8", type:"explain", after:4, q:"A script linked in the `<head>` without `defer` tries to change a paragraph in the `<body>` and fails with “Cannot set properties of null”. Explain why, and what adding `defer` changes.", hint:"The browser reads HTML from top to bottom. What has it read when the script runs?", model:"A browser reads HTML from top to bottom. When it meets a plain `<script>` without `defer`, it stops reading, downloads the script and runs it straight away. At that moment the `<body>` hasn’t been read, so the paragraph doesn’t exist yet. `querySelector` finds nothing and returns `null`. Setting a property on `null` causes the error. With `defer`, the browser downloads the script while it keeps reading the HTML. It runs the script only once the whole page has been read, so the paragraph is there to find.", points:["Says a plain script runs as soon as the browser reaches it", "Says the body (the paragraph) doesn’t exist yet at that point", "Links the error to `querySelector` returning `null`", "Says `defer` runs the script after the whole page has been read"]}
+    {id:"t2u4-l1-x8", type:"explain", after:4, q:"A script linked in the `<head>` without `defer` tries to change a paragraph in the `<body>` and fails with “Cannot set properties of null”. Explain why, and what adding `defer` changes.", hint:"The browser reads HTML from top to bottom. What has it read when the script runs?", model:"A browser reads HTML from top to bottom. When it meets a plain `<script>` without `defer`, it stops reading, downloads the script and runs it right away. At that moment the `<body>` hasn’t been read, so the paragraph doesn’t exist yet. `querySelector` finds nothing and returns `null`. Setting a property on `null` causes the error. With `defer`, the browser downloads the script while it keeps reading the HTML. It runs the script only once the whole page has been read, so the paragraph is there to find.", points:["Says a plain script runs as soon as the browser reaches it", "Says the body (the paragraph) doesn’t exist yet at that point", "Links the error to `querySelector` returning `null`", "Says `defer` runs the script after the whole page has been read"]}
    ],
    apply:{intro:"Make a page that JavaScript changes as it opens. Use the Web Lab, or the `js-practice` folder from Lesson 2 on a computer.", tasks:[
      {t:"A garden bulletin board", how:[
@@ -1645,7 +1645,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t2u4-l5-x3", type:"mcq", after:2, q:"Kaito writes `button.addEventListener(\"click\", showTotal());`. When the page loads, the total appears straight away, and later clicks do nothing. Why?", options:[
+    {id:"t2u4-l5-x3", type:"mcq", after:2, q:"Kaito writes `button.addEventListener(\"click\", showTotal());`. When the page loads, the total appears right away, and later clicks do nothing. Why?", options:[
       {t:"The parentheses call `showTotal` immediately", ok:true, why:"`showTotal()` runs once, right away, and returns `undefined`. The listener gets that result instead of the function, so later clicks have nothing to run. Pass the function itself: `addEventListener(\"click\", showTotal)`."},
       {t:"The event name should be `\"onclick\"`", why:"The event is called `\"click\"`, and `onclick` is the name of the old HTML attribute. Look at the parentheses instead."},
       {t:"A button can only be clicked once", why:"A listener runs on every click. This one never got a function that it could run."},
@@ -2042,7 +2042,7 @@ ICA.addUnit({
      starter:[
       "Pages respond to **events**: a tap, a click, a key press, typing in a box. You tell the browser “when this happens to that element, run this function” with `addEventListener`:",
       {code:['const button = document.querySelector("#more");','button.addEventListener("click", () => {','  document.querySelector("#extra").classList.toggle("hidden");','});'].join("\n"), lang:"js"},
-      "The function doesn’t run straight away. The browser keeps it and runs it **every time** the button is clicked.",
+      "The function doesn’t run right away. The browser keeps it and runs it **every time** the button is clicked.",
       "Use a real `<button>` for things people click: it works with a keyboard, a mouse, a touch screen and a screen reader without extra work.",
       {key:"Find the element, listen for the event, change the page in the function."},
       "Common events include `\"click\"` (a tap or click, or Enter on a focused button), `\"input\"` (the text in a box changed) and `\"submit\"` (a form was sent). Each listener runs only when its event happens, so a page can do nothing until someone does something."

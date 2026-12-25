@@ -3465,7 +3465,7 @@ ICA.addUnit({id:"e3u11",
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["冷", "cold (to the touch)", "On レイ · Kun つめ(たい), さ(める), さ(ます)", "[冷]{れい}[静]{せい} calm · [冷]{つめ}たい cold (to the touch)"],
                 ["寒", "cold (weather)", "On カン · Kun さむ(い)", "[寒]{さむ}い cold (weather)"],
-                ["熱", "heat; fever", "On ネツ · Kun あつ(い)", "[熱]{ねっ}[心]{しん} keen, enthusiastic · [熱]{あつ}い hot (to the touch)"]
+                ["熱", "heat; fever", "On ネツ · Kun あつ(い)", "[熱]{ねっ}[心]{しん} eager, enthusiastic · [熱]{あつ}い hot (to the touch)"]
               ]},
             "Three “cold” and “hot” words depend on what is cold or hot. [寒]{さむ}い is the air and the weather: 今日は[寒]{さむ}い. [冷]{つめ}たい is something you touch or drink: [冷]{つめ}たい水, and a cold person too. For heat, [熱]{あつ}い is a thing you touch ([熱]{あつ}いお茶), and the weather is [暑]{あつ}い, with a kanji that is not on this course’s N3 list."
           ]},

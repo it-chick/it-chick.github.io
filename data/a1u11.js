@@ -927,7 +927,7 @@ ICA.addUnit({
     {h:"Keeping the balance", body:[
       {lead:"In most groups, a few people do most of the talking. A leader can change that without embarrassing anyone."},
       {list:["**Make a speaking order:** “Sofia, then Amir, then Leila.” People relax when they know they’ll get a turn.","**Invite by name, with an easy question:** “Kenji, you work on the late shift. How would this affect you?”","**Hold back a strong speaker kindly:** “Thanks, Bruno. Let me hold that and hear from a few others first.”","**Ask for doubts directly:** “What would make this a bad idea?” This is the leader’s answer to the Abilene paradox from lesson 6.","**Use writing:** for a big or sensitive question, give everyone two minutes to write their view first. Then go around."]},
-      {tip:"Don’t put a quiet person on the spot with a hard question. Ask them something they know about, or let them pass: “Kenji, anything to add, or shall we come back to you?”"}
+      {tip:"Don’t surprise a quiet person with a hard question. Ask them something they know about, or let them pass: “Kenji, anything to add, or shall we come back to you?”"}
     ]},
     {h:"Keeping it on track", body:[
       {list:["**Bring back the question:** “That’s interesting. How does it help us decide about the room?”","**Use a [[discussion-parking-lot|parking lot]]:** write side topics on a list everyone can see, and come back to them at the end or at another meeting. Unit 9 (“Explaining and informing”) used the same idea for audience questions.","**Summarize at turning points:** “So far, three needs: bikes, tools and the garden chairs. Anything missing?”","**Check the time out loud:** “We have ten minutes left. Let’s move to choosing.”","**Cool it down:** if the talk turns into a quarrel, use the moves from lesson 1. Name the question and ask for reasons."]}
@@ -1892,7 +1892,7 @@ ICA.addUnit({
    {id:"a1u11-q11", lesson:"a1u11-l2", level:3, q:"Which version of the claim is hardest for one counterexample to knock down?", options:[
      {t:"“Nobody reads the newsletter.”", why:"If you find one reader, this claim is false."},
      {t:"“The newsletter is completely useless to every single member.”", why:"This claim is very strong, so it’s easy to challenge."},
-     {t:"“Fewer than half of our members read it most months.”", ok:true, why:"The claim is limited, and you can check it. One keen reader doesn’t disprove it."},
+     {t:"“Fewer than half of our members read it most months.”", ok:true, why:"The claim is limited, and you can check it. One person who reads it often doesn’t disprove it."},
      {t:"“Everyone hates the newsletter.”", why:"If you find one person who loves the newsletter, this claim is false."}]},
    {id:"a1u11-q12", lesson:"a1u11-l2", level:2, q:"Which phrase invites others to check your warrant?", options:[
      {t:"“Obviously…”", why:"“Obviously” makes people feel that they shouldn’t check."},

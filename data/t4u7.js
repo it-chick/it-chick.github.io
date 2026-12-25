@@ -770,7 +770,7 @@ ICA.addUnit({
      builder:[
       "**Planning:** write an interview guide ({{interview-guide}}), pilot it, and decide on face-to-face, video or phone. Hurst gives one to two hours as the conventional length, ninety minutes as the optimum, and recommends two separate sessions where possible, the second slightly shorter.",
       "**On the day:** explain the study, confirm consent, ask about recording separately, start with easy questions, listen more than you talk, follow the participant’s words with probes, and close with an open question such as “Is there anything I haven’t asked?”.",
-      "**Afterwards:** write a short note about the interview straight away (setting, mood, anything not captured on the recording), store the recording securely under an ID number, and transcribe it ({{transcription}}).",
+      "**Afterwards:** write a short note about the interview right away (setting, mood, anything not captured on the recording), store the recording securely under an ID number, and transcribe it ({{transcription}}).",
       "**Remote interviews** save travel and widen who can take part, but lose some non-verbal cues and depend on reliable connections. Check where the platform stores recordings and automatic transcripts.",
       "**Recording without permission** is never acceptable in research, whatever local law allows. If someone declines recording, take notes and write them up fully the same day.",
       "**Who to interview:** choose participants for what they can tell you (purposive sampling), and think about whose voices you might be missing. **Practice:** your first interviews will feel awkward; piloting with a willing friend or family member, who knows they can skip questions or stop, is the best way to improve. Listen back to your own recordings (with permission) and notice where you interrupted, led or missed a cue to probe."
@@ -833,7 +833,7 @@ ICA.addUnit({
       "**Roles:** the moderator keeps the discussion on topic, draws in quieter people and gently manages anyone who dominates. A note-taker records who spoke and the mood.",
       "**Recording:** everyone must agree to recording. Transcribing groups is harder than interviews because of overlapping speech; note-takers’ records of speaker order help.",
       "**Confidentiality:** ask members to keep the discussion private and say plainly that this can’t be guaranteed.",
-      "**Prompts that work:** ask about shared experiences (“What do people around here usually say about…?”), use short activities such as ranking cards or reacting to an example, and invite disagreement. **After the session:** write notes straight away about mood, dynamics and anything the recording won’t show, and debrief with the note-taker while memories are fresh."
+      "**Prompts that work:** ask about shared experiences (“What do people around here usually say about…?”), use short activities such as ranking cards or reacting to an example, and invite disagreement. **After the session:** write notes right away about mood, dynamics and anything the recording won’t show, and debrief with the note-taker while memories are fresh."
      ],
      pro:[
       "Analyzing focus groups well means analyzing **interaction**, not just pooling individual quotes: who changes their view, which statements go unchallenged, how humor or silence works, and how a group reaches apparent consensus. Treating a focus group as six interviews at once wastes its main strength.",
@@ -1139,7 +1139,7 @@ ICA.addUnit({
      {t:"A national survey", why:"A survey wouldn’t show Cheska how farmers talk to each other."},
      {t:"Reading the project’s official brochure", why:"A brochure gives the official view, but Cheska wants to know what farmers say to each other."}]},
    {id:"t4u7-q17", lesson:"t4u7-l2", level:2, q:"A participant agrees to an interview but says, “Please don’t record me.” What is correct?", options:[
-     {t:"Interview without recording, take notes, and write them up fully straight away", ok:true, why:"Someone can agree to an interview without agreeing to be recorded. Taking notes is a legitimate alternative."},
+     {t:"Interview without recording, take notes, and write them up fully right away", ok:true, why:"Someone can agree to an interview without agreeing to be recorded. Taking notes is a legitimate alternative."},
      {t:"Record on a hidden device", why:"A hidden recording breaks consent."},
      {t:"Refuse to interview them", why:"There’s no need to refuse. You can still gather useful data by taking notes."},
      {t:"Record only the parts you think are most important, and switch off for the rest", why:"You need consent for any recording, even a short one."}]},

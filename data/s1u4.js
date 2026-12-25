@@ -2732,7 +2732,7 @@ ICA.addUnit({
          "Monday and Thursday, on the 7:40 bus: say yesterday’s words from memory"
         ],
         [
-         "Work on the course at the weekend",
+         "Work on the course on the weekend",
          "Saturday, after the market, on the sofa: watch one video and write three questions"
         ]
        ]

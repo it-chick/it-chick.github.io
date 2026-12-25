@@ -1366,7 +1366,7 @@ ICA.addUnit({
      "body": [
       "Here is a habit that costs nothing. After a try, wait for a moment before you look at the answer, the recording or the teacher’s face. Say to yourself: *I think that my start was good, and the last part was too quick.* Then check.",
       "You learn two things. You learn how the try went. You also learn how good your own judgment is, and one day you’ll have to work without the teacher.",
-      "It’s the same idea as closing the page before you check, in Unit 2. If the answer is always in front of you, you may lean on it. A person who only parks with the camera on may learn to follow the camera, not the street.",
+      "It’s the same idea as closing the page before you check, in Unit 2. If the answer is always in front of you, you may depend on it. A person who only parks with the camera on may learn to follow the camera, not the street.",
       "**How often should you check?** At the start, often, because a wrong movement that you repeat a hundred times becomes a habit. Later, try three or four times, and then check them together. If the skill can hurt you or somebody else, a trained person should watch from the beginning."
      ]
     },

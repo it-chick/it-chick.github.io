@@ -1686,7 +1686,7 @@ ICA.addUnit({
       ]},
       {h:"Reading Dmitri’s profile", body:[
         "The descriptors decide each level. Failing text makes color and contrast a 1, because level 2 needs all text to pass, and text too faint to read makes accessibility a 1 as well. The dots are a 2 for images, not a 1: level 1 is for images that are stretched, blurry, misleading or used without permission.",
-        "Blind comparison: his sister chose the Unit 15 flyer “because I can see straight away it’s on Saturday”. Notice that craft didn’t improve, and Dmitri says so. An honest comparison is more convincing than a perfect one."
+        "Blind comparison: his sister chose the Unit 15 flyer “because I can see right away it’s on Saturday”. Notice that craft didn’t improve, and Dmitri says so. An honest comparison is more convincing than a perfect one."
       ]},
       {h:"What change looks like", body:[
         "Look for changes in these places:",

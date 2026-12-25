@@ -920,7 +920,7 @@ ICA.addUnit({
       {
        "list": [
         "**“I have to finish one slide before starting the next.”** Put all the headlines in first. Then you can see the whole talk and fix the order.",
-        "**“Deleting a slide is permanent.”** Undo brings it back straight away. In Google Slides, **File → Version history** also keeps older versions of the whole deck.",
+        "**“Deleting a slide is permanent.”** Undo brings it back right away. In Google Slides, **File → Version history** also keeps older versions of the whole deck.",
         "**“The audience will see my notes.”** Not when you play the deck. They can read them only if you share the file itself.",
         "**“An AI tool can plan the talk for me.”** It can draft wording. Only you know who is listening and what should change for them."
        ]
@@ -7006,7 +7006,7 @@ ICA.addUnit({
      "why": "Your slides don’t need movement, and adding it doesn’t tell you whether the story works."
     },
     {
-     "t": "Email the deck to everyone straight away",
+     "t": "Email the deck to everyone right away",
      "why": "You haven’t checked or rehearsed the deck yet, so it’s too early to send it."
     },
     {

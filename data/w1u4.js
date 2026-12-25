@@ -266,7 +266,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Repotting a plant gives its roots room to grow, and it takes about ten minutes. First, choose a pot that is a little wider than the old one. The new pot needs a hole in the bottom, so that extra water can drain away. Put a layer of fresh soil in it. Then ease the plant out of its old pot, holding it near the base of the stem. Its roots may be tightly wound; if they are, loosen them gently with your fingers. Set the plant in the new pot, fill the gaps with soil, and water it well.", label:"Model answer to Your turn 2"},
-      "**Why it works.** The paragraph is mostly a chain: each sentence picks up something from the one before, from *the old one* to *the new pot*, *it* (the pot), *the plant*, *its roots* and *the plant* again. Each step ends with its new action or detail: wider, a hole, fresh soil, the base of the stem. Two sentences start straight away with a verb (*Put*, *Set*), and two more start with a verb after *First* or *Then*. In instructions, the reader (*you*) is the known starting point, so that works too."
+      "**Why it works.** The paragraph is mostly a chain: each sentence picks up something from the one before, from *the old one* to *the new pot*, *it* (the pot), *the plant*, *its roots* and *the plant* again. Each step ends with its new action or detail: wider, a hole, fresh soil, the base of the stem. Two sentences start right away with a verb (*Put*, *Set*), and two more start with a verb after *First* or *Then*. In instructions, the reader (*you*) is the known starting point, so that works too."
     ]},
     {h:"Hear the string", body:[
       {h:"Your turn 3"},

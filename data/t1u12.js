@@ -1158,7 +1158,7 @@ ICA.addUnit({
         ["Turning messy notes into a table or a list","Anything about real people, especially private individuals"]
       ]},
       "Built-in assistants can often see your open document, email, calendar or files. That makes them more useful, and it raises the stakes. A summary can be confidently wrong about a document you haven’t read. An assistant that reads an email or web page can be tricked by instructions hidden in it. This is called [[prompt-injection|prompt injection]]. Review anything an assistant does on its own, such as sending, deleting or booking.",
-      "Assistants can also repeat the [[algorithmic-bias|bias]] in the data they learned from. A job ad they draft may lean on stereotypes, or a summary may give more weight to some voices than to others. Reading critically is part of checking."
+      "Assistants can also repeat the [[algorithmic-bias|bias]] in the data they learned from. A job ad they draft may rely on stereotypes, or a summary may give more weight to some voices than to others. Reading critically is part of checking."
     ]},
     {h:"Asking well: the parts of a good prompt", body:[
       "What you type into an AI tool is called a [[ai-prompt|prompt]]. Vague prompts get generic answers. Good prompts give the same information you’d give a new colleague:",

@@ -283,7 +283,7 @@ ICA.addUnit({
    "id": "h1u1-cp11",
    "lesson": "h1u1-l4",
    "level": 3,
-   "q": "A guide for renters says, “Test your smoke alarm regularly.” A tenant says, “In my culture we don’t fuss about such things.” What’s the best reply, using the chart?",
+   "q": "A guide for renters says, “Test your smoke alarm regularly.” A tenant says, “In my culture we don’t worry about such things.” What’s the best reply, using the chart?",
    "options": [
     {
      "t": "Culture always comes first, so skip it",
@@ -308,7 +308,7 @@ ICA.addUnit({
    "id": "h1u1-cp12",
    "lesson": "h1u1-l5",
    "level": 3,
-   "q": "Someone’s map shows a scramble every weekday before work. They have one free hour on Sunday, marked R. What’s the wisest first idea?",
+   "q": "Someone’s map shows a rush every weekday before work. They have one free hour on Sunday, marked R. What’s the wisest first idea?",
    "options": [
     {
      "t": "Use all of the free hour on Sunday to prepare the whole week",
@@ -349,7 +349,7 @@ ICA.addUnit({
      "Testing the drinking water of a whole state"
     ],
     "answer": 2,
-    "reveal": "**Testing water.** Ellen Swallow Richards and her team studied water samples from all over Massachusetts. For her, clean water, good food and a healthy home were one subject. So if “home economics” makes you think of one wobbly school apron, there’s a lot more to enjoy."
+    "reveal": "**Testing water.** Ellen Swallow Richards and her team studied water samples from all over Massachusetts. For her, clean water, good food and a healthy home were one subject. So if “home economics” makes you think only of sewing an apron at school, there’s a lot more to enjoy."
    },
    "learn": [
     {
@@ -383,7 +383,7 @@ ICA.addUnit({
          "What helps you answer it"
         ],
         [
-         "Why did my bread turn out like a brick?",
+         "Why is my bread as hard as a brick?",
          "Chemistry and biology"
         ],
         [
@@ -435,7 +435,7 @@ ICA.addUnit({
         ],
         [
          "Ghana",
-         "Senior high school students can choose home economics. *Management in Living*, *Food and Nutrition* and clothing are part of the family."
+         "Senior high school students can choose home economics. *Management in Living*, *Food and Nutrition* and clothing are among the courses."
         ],
         [
          "Costa Rica",
@@ -474,7 +474,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Many people inside the field agreed, and changed it. In 1994 the American association even took a new name, with *family and consumer sciences* in it. This track keeps the old, friendly words, *everyday life*, and remembers the critics while we stir the soup."
+      "Many people inside the field agreed, and changed it. In 1994 the American association even took a new name, with *family and consumer sciences* in it. This track keeps the old, friendly words, *everyday life*, and remembers what the critics said."
      ]
     },
     {
@@ -843,14 +843,14 @@ ICA.addUnit({
     "Find the part of your own week where a little help would go furthest"
    ],
    "hook": {
-    "q": "Imagine a week when the fridge breaks, dinners get expensive, and everyone is a bit snappy. Where would one small fix help the most?",
+    "q": "Imagine a week when the fridge breaks, dinners get expensive, and everyone is in a bad mood. Where would one small fix help the most?",
     "options": [
      "With the food: find cheaper meals that need no fridge",
-     "With the snappy people: ask everyone to be nicer",
+     "With people’s moods: ask everyone to be nicer",
      "With the money: write down every coin for a month"
     ],
     "answer": 0,
-    "reveal": "**Start with the food, for now.** Beans, rice, bread, fruit and fresh vegetables can carry you while you sort out the fridge. The money leak slows down tonight, and people who’ve eaten are nicer company. The parts of a life are joined together, so help in one place travels to the others."
+    "reveal": "**Start with the food, for now.** Beans, rice, bread, fruit and fresh vegetables can carry you while you sort out the fridge. You also spend less tonight, and people who’ve eaten are in a better mood. The parts of a life are joined together, so help in one place travels to the others."
    },
    "learn": [
     {
@@ -865,7 +865,7 @@ ICA.addUnit({
        "alt": "A circle in the middle says Tuesday’s soup. Five boxes are joined to it. Home: a warm, dry place. Food: lentils and onions. Money: enough for the bag. Making: knowing how. People: someone to feed.",
        "cap": "One bowl, five parts."
       },
-      "This track follows those five parts: **home, food, money, making and people**. You don’t need to learn them in order. You can start with the one that makes you smile, or with the one that keeps you awake."
+      "This track follows those five parts: **home, food, money, making and people**. You don’t need to learn them in order. You can start with the one that makes you smile, or with the one that worries you most."
      ]
     },
     {
@@ -906,7 +906,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "*Home* can be a rented bed in a shared room. *People* can be family, friends, neighbors, a choir or a cousin on the phone. If you live alone and like it, wonderful. The part still counts, because even a happy hermit needs somebody with a spare key.",
+      "*Home* can be a rented bed in a shared room. *People* can be family, friends, neighbors, a choir or a cousin on the phone. If you live alone and like it, wonderful. The part still counts, because even people who love living alone need somebody who keeps a spare key.",
       {
        "h": "Steady doesn’t mean perfect"
       },
@@ -921,7 +921,7 @@ ICA.addUnit({
       {
        "ol": [
         "**Home:** the lock on the window is broken, so the room is cold and noisy.",
-        "**People:** you sleep badly, and you’re short with your sister.",
+        "**People:** you sleep badly, and you’re impatient with your sister.",
         "**Food:** you’re too tired to cook, so you buy something on the way home.",
         "**Money:** by Friday, there’s less left than you planned."
        ]
@@ -931,13 +931,13 @@ ICA.addUnit({
       {
        "tip": "Can’t find the start? Choose the link that’s easiest to reach. A chain moves when you pull it anywhere."
       },
-      "Some problems are bigger than any routine. Low pay, high rent, illness or an unsafe home aren’t things that you can tidy away. Help from outside belongs in this picture as well: a tenants’ group, a health worker, a community kitchen, a friend with a van."
+      "Some problems are bigger than any routine. Low pay, high rent, illness or an unsafe home aren’t things that you can solve with better habits. Help from outside belongs in this picture as well: a tenants’ group, a health worker, a community kitchen, a friend with a van."
      ]
     },
     {
      "h": "Why is “making” on the list?",
      "body": [
-      "Home, food, money and people look serious. Knitting looks like dessert. So why does it get a place?",
+      "Home, food, money and people look serious. Knitting looks like an extra, something nice that you don’t really need. So why is it on the list?",
       "There’s a practical reason. When you can sew a button or bake a flat bread, small troubles stay small. There’s also a happier reason. You start with a ball of yarn, and an hour later there’s a *thing* that wasn’t there before.",
       "In 2024, researchers published a study that used a large national survey of adults in England. People who had done crafts or other arts in the past year were a little more likely to say that they were happy and that life felt worthwhile.",
       "That’s a lovely finding, and it’s worth reading with care:",
@@ -993,7 +993,7 @@ ICA.addUnit({
        ]
       },
       "Notice what these pictures share. None of them is about owning more things. All of them join a person to others.",
-      "Is something important to you missing from our five, such as faith, nature, learning or music? Add it. You can write a sixth part, and nobody will take away your pencil."
+      "Is something important to you missing from our five, such as faith, nature, learning or music? Add it as a sixth part."
      ]
     },
     {
@@ -1084,7 +1084,7 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**On a hard day:** you’re hungry, tired and cross, and it’s hard to say which came first.",
+        "**On a hard day:** you’re hungry, tired and annoyed, and it’s hard to say which came first.",
         "**In a new place:** you find a market, a pharmacy, a library and one friendly face. You’re building the five parts again.",
         "**In community work:** good projects often join parts, such as a repair café with cake."
        ]
@@ -1348,7 +1348,7 @@ ICA.addUnit({
       {
        "lead": "It’s evening. You’ve been on your feet since you woke up, and somebody asks, “So, what did you do today?” You think, and you say, “Um… nothing much.”"
       },
-      "Of course you did something. Days are slippery. That’s why many countries use **[[time-use-survey|time-use surveys]]**. They don’t ask, “How many hours do you clean?” Hardly anyone knows. They ask people to fill in a **[[life-time-diary|time diary]]**.",
+      "Of course you did something. It’s hard to remember a whole day. That’s why many countries use **[[time-use-survey|time-use surveys]]**. They don’t ask, “How many hours do you clean?” Hardly anyone knows. They ask people to fill in a **[[life-time-diary|time diary]]**.",
       "The day is cut into short pieces, often ten minutes each. For each piece, you write what you were doing. Many diaries also ask what *else* you were doing, where you were, and who was with you.",
       {
        "table": [
@@ -1379,7 +1379,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Look at the last column. That’s where a lot of tiredness hides. One person was cooking *and* teaching fractions.",
+      "Look at the last column. It explains a lot of tiredness. One person was cooking *and* teaching fractions.",
       "The United Nations and the OECD, a group of mostly richer countries, collect results like these. One pattern appears again and again. Women do more of the unpaid work at home than men, in nearly every country with figures. Mexico’s survey from 2024, for example, found that women did about twice as many hours. You can read why that matters in {{unpaid-care-work}}.",
       "Everyone gets 1,440 minutes a day. But not everyone gets to choose what happens in them. Keep that in mind when somebody says, “We all have the same 24 hours.”"
      ]
@@ -1387,13 +1387,13 @@ ICA.addUnit({
     {
      "h": "Time and energy are two different things",
      "body": [
-      "Two free hours after a good night’s sleep are gold. Two free hours after a night shift are for soup and a blanket. The clock says the same thing, and your body doesn’t.",
-      "So before you plan a task, ask how much energy it wants:",
+      "After a good night’s sleep, you can do a lot in two free hours. After a night shift, the same two hours are for soup and a blanket. The time is the same, but your energy isn’t.",
+      "So before you plan a task, ask how much energy it needs:",
       {
        "table": [
         [
          "When your energy is…",
-         "Good company for it"
+         "Good tasks for it"
         ],
         [
          "High",
@@ -1471,11 +1471,11 @@ ICA.addUnit({
         ]
        ]
       },
-      "The **[[life-tiny-version|tiny version]]** is the real routine, dressed for a hard day. Tomorrow you’ll find a pot that’s easy to clean, and you’ll thank yourself."
+      "The **[[life-tiny-version|tiny version]]** is still the real routine. It’s the version for a hard day. Tomorrow you’ll find a pot that’s easy to clean, and you’ll thank yourself."
      ]
     },
     {
-     "h": "When the clock won’t hold still",
+     "h": "When your hours keep changing",
      "body": [
       "“Get up at six and drink lemon water.” Advice like that is written for somebody with quiet mornings. Perhaps you work nights, drive a taxi, wake up for a baby, or live with pain. Then use **[[life-anchor|anchors]]** instead of clock times.",
       {
@@ -1585,7 +1585,7 @@ ICA.addUnit({
         ],
         [
          "“I missed a day, so I have to start again.”",
-         "One gap hardly matters. Meet the next cue."
+         "One gap hardly matters. Start again at the next cue."
         ],
         [
          "“A good routine starts early in the morning.”",
@@ -1606,7 +1606,7 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**In an app** that promises a new you in three weeks. Now you know how to smile at it.",
+        "**In an app** that promises a new you in three weeks. Now you know that it usually takes longer.",
         "**In the news:** “People spend this many hours on housework.” Somebody filled in a diary.",
         "**At a pharmacy:** “Take it with breakfast.” That’s an anchor."
        ]
@@ -1913,7 +1913,7 @@ ICA.addUnit({
       "Now imagine that a kind stranger brings you dinner instead. It’s warm, cheap and full of good things. It also tastes of nothing that you know.",
       "That’s more or less what happened at **Hull-House** in Chicago. Jane Addams and Ellen Gates Starr had opened it in 1889 as a place for neighbors to meet, learn and get help. They saw that many families worked very long hours and had little time to cook.",
       "So they looked for the best science of the day, and found it in Boston. The New England Kitchen there sold plain, nourishing dishes. One of the people behind it was Ellen Swallow Richards, whom you met in lesson 1. Hull-House sent somebody to learn the method, and then opened a kitchen of its own.",
-      "The soups were honest and the prices were fair, and nearby factories bought some. But the neighbors came from Italy, Germany, Ireland, Greece, Russia and other places. They already had cuisines that they loved.",
+      "The soups were healthy and the prices were fair, and nearby factories bought some. But the neighbors came from Italy, Germany, Ireland, Greece, Russia and other places. They already had cuisines that they loved.",
       "Addams wrote about it openly in her book, *Twenty Years at Hull-House*. She had learned that you can’t plan someone’s dinner without knowing their tastes. And here’s the cheerful end of the story: the kitchen grew into a coffeehouse, and that soon became a favorite place to meet."
      ]
     },
@@ -1947,7 +1947,7 @@ ICA.addUnit({
       },
       "See how many ways there are to make a guest feel welcome? Three dishes can do it. So can tea, a clean chair and a phone in your pocket instead of in your hand.",
       "When you know the value, you can change the rule and lose nothing. When you know only the rule, every change feels like breaking something. That’s why values come first.",
-      "The question to ask is short: ***What is this rule for?*** If nobody remembers, you may have found a rule that’s ready to retire."
+      "The question to ask is short: ***What is this rule for?*** If nobody remembers, you may have found a rule that you can drop."
      ]
     },
     {
@@ -1997,7 +1997,7 @@ ICA.addUnit({
       },
       "For example: “Never mix bleach with other cleaning products.” That isn’t a matter of style. Some mixtures make a poisonous gas, in every kitchen on earth. The same goes for “keep medicine away from small children”, and for a promise in your rental agreement.",
       {
-       "tip": "Not sure which kind of rule you have? Ask what could happen if nobody followed it. If the answer is “someone could get hurt”, keep it and check the details with an official source. If it’s “an aunt might raise one eyebrow”, you have some room."
+       "tip": "Not sure which kind of rule you have? Ask what could happen if nobody followed it. If the answer is “someone could get hurt”, keep it and check the details with an official source. If it’s “an aunt might not like it”, you have some room."
       },
       "Rules of faith are a different matter again. For many people they belong to the first group, because they hold up everything else. Only you can say where yours belong."
      ]
@@ -2005,7 +2005,7 @@ ICA.addUnit({
     {
      "h": "One need, many beautiful answers",
      "body": [
-      "Here’s the best part of looking for the value. You start to see the same human need everywhere, dressed in different clothes. Take the need for **a pause in the day**:",
+      "Here’s the best part of looking for the value. You start to see the same human need everywhere, and many different ways to meet it. Take the need for **a pause in the day**:",
       {
        "table": [
         [
@@ -2118,7 +2118,7 @@ ICA.addUnit({
         ],
         [
          "“If I change it, I’m giving up.”",
-         "You’re tailoring it. That’s a skill."
+         "You’re making it fit. That’s a skill."
         ]
        ]
       },
@@ -2129,7 +2129,7 @@ ICA.addUnit({
        "list": [
         "**In a video** with a huge kitchen and nine matching jars. Which value is in there? Probably “I can find the rice”.",
         "**In a new country**, when you decide which customs to keep, which to borrow and which to mix.",
-        "**In this track.** Every lesson from here on is a coat to try on."
+        "**In this track.** Try on the advice in every lesson, as you would try on a coat, and keep what fits."
        ]
       },
       {
@@ -2346,7 +2346,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Now tailor something of your own. Nobody will mark it. You’re the one who has to wear it.",
+    "intro": "Now find what fits your own life. Nobody will grade it.",
     "tasks": [
      {
       "t": "Three values for this season",
@@ -2358,7 +2358,7 @@ ICA.addUnit({
       "write": "It matters to me that… Most of all this month… One tiny thing…"
      },
      {
-      "t": "Tailor one rule",
+      "t": "Make one rule fit you",
       "how": [
        "Choose a piece of advice that you’ve been trying to follow.",
        "Check first that it isn’t a safety rule.",
@@ -2416,7 +2416,7 @@ ICA.addUnit({
       {
        "lead": "Get a sheet of paper, a pen, and something nice to drink. Today you’ll draw your week so that you can see it all at once."
       },
-      "You’ll finish with two things: **a map of one ordinary week**, and **one small change** that makes it easier or cozier. That’s all. We’re not building a new you. The old one is good company.",
+      "You’ll finish with two things: **a map of one ordinary week**, and **one small change** that makes it easier or cozier. That’s all. We’re not trying to change who you are.",
       {
        "table": [
         [
@@ -2445,7 +2445,7 @@ ICA.addUnit({
      "body": [
       "Make seven columns, one for each day. Start with the day that feels like the beginning to you. It could be Saturday, Sunday or Monday.",
       "Then make four rows. Most people can use *morning, afternoon, evening* and *night*. If your days don’t follow the sun, name the rows by events instead: *after I wake up, before work, work, after work*.",
-      "Four big rows are enough. You’re drawing a map, not a train schedule. A map leaves out most of the trees."
+      "Four big rows are enough. You’re drawing a map, not a train schedule. A map leaves out the small details."
      ]
     },
     {
@@ -2473,7 +2473,7 @@ ICA.addUnit({
        "alt": "A weekly map with seven days and four rows. Morning: home jobs, sleep, sleep, home jobs, rest, sleep, sleep. Afternoon: sleep, care, care, care, sleep, home jobs, rest. Evening: care, home jobs, rest, care, care, rest, care. Night: work on Monday, Tuesday, Friday and Saturday, and sleep on the other three nights.",
        "cap": "One letter for each box. Work happens at night here, so the mornings are full of S."
       },
-      "Look at Tuesday, from top to bottom: sleep, school pickup, home jobs, work. That evening is a scramble. Dinner has to be cooked, the uniform is still damp, and the bus won’t wait.",
+      "Look at Tuesday, from top to bottom: sleep, school pickup, home jobs, work. That evening is a rush. Dinner has to be cooked, the uniform is still damp, and the bus won’t wait.",
       "Now look at Monday morning. It’s calm, and it already says H. So here’s the idea: **on Monday morning, pack two work bags instead of one.** Two clean uniforms, two snacks that keep well, one charger for each.",
       "It’s a tiny thing. But on Tuesday evening there’s one less job, and maybe even a story with the boy before the bus."
      ]
@@ -2547,7 +2547,7 @@ ICA.addUnit({
        "ex": "When I’ve had breakfast on Monday, I’ll pack two work bags. I’ll look back in two weeks. The tiny version: I pack only the second uniform.",
        "label": "Example"
       },
-      "When you look back, you have three good answers: **keep it**, **change it** or **let it go**. Letting go is fine too. You tried on a coat, and it wasn’t yours."
+      "When you look back, you have three good answers: **keep it**, **change it** or **let it go**. Letting go is fine too. You tried something, and it didn’t suit you."
      ]
     },
     {
@@ -2611,7 +2611,7 @@ ICA.addUnit({
        ]
       },
       "Messy handwriting, arrows and question marks are all fine. A map with no question marks may be a little too tidy to be true.",
-      "And put it where you’ll see it. A map in a drawer helps only the drawer."
+      "And put it where you’ll see it. If it’s in a drawer, you’ll forget it."
      ]
     },
     {
@@ -2629,7 +2629,7 @@ ICA.addUnit({
         ],
         [
          "You fill every empty box",
-         "Leave some empty. Life brings its own plans."
+         "Leave some empty. Something unplanned always comes up."
         ],
         [
          "You choose the biggest problem first",
@@ -2861,7 +2861,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Now let your change meet a real week. Be curious, like a scientist with slippers on.",
+    "intro": "Now test your change in a real week. Be curious, like a scientist.",
     "tasks": [
      {
       "t": "Test one small thing",

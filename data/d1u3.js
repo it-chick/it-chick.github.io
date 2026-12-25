@@ -1993,7 +1993,7 @@ ICA.addUnit({
       {tip:"Keep the toolbox table from lesson 12. When a design feels wrong, go through it one row at a time."}
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Building straight away, without a plan","Rank the facts and sketch thumbnails first"],["Copying your first poster and polishing it","Start fresh, then compare"],["Judging only by taste: “I like the blue one”","Judge against the job: what do people see first?"],["Changing everything at once","Name the one or two principles that made the biggest difference"],["Stopping at the comparison","Note what you still find hard, and practice it in the next unit"]]}
+      {table:[["Mistake","Better"],["Building right away, without a plan","Rank the facts and sketch thumbnails first"],["Copying your first poster and polishing it","Start fresh, then compare"],["Judging only by taste: “I like the blue one”","Judge against the job: what do people see first?"],["Changing everything at once","Name the one or two principles that made the biggest difference"],["Stopping at the comparison","Note what you still find hard, and practice it in the next unit"]]}
     ]},
     {h:"Key words", body:[
       {terms:["visual-hierarchy","visual-composition","design-critique","focal-point"]},

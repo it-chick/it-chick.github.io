@@ -1509,7 +1509,7 @@ ICA.addUnit({
     {
      h:"Check Your turn 2",
      body:[
-      {ex:"Who: 10 members, some keen and some doubtful. 10 others keep the notebook.\nHow long: one harvest, about six weeks.\nWhat we count: missing records, minutes per day, broken tablets.\nWe stop if: records are no better than in the notebook, or half of the ten want to go back.", label:"Model answer"},
+      {ex:"Who: 10 members, some interested and some doubtful. 10 others keep the notebook.\nHow long: one harvest, about six weeks.\nWhat we count: missing records, minutes per day, broken tablets.\nWe stop if: records are no better than in the notebook, or half of the ten want to go back.", label:"Model answer"},
       "Did you include people with doubts? They find problems that fans forgive. And a rule for stopping is much easier to write **before** everyone has fallen in love with the tablets."
      ]
     },

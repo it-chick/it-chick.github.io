@@ -1895,7 +1895,7 @@ ICA.addUnit({
       [
        "Shops",
        "Basic food was cheap",
-       "Queues and shortages; party officials had special shops"
+       "Long lines and shortages; party officials had special shops"
       ]
      ]
     }
@@ -2670,7 +2670,7 @@ ICA.addUnit({
  "levels": {
   "starter": [
    "From the late 1940s to 1989, communist parties ruled much of Eastern Europe, as they already ruled the Soviet Union. Almost everyone had a job. Education and health care were free, and millions of families moved into new apartments.",
-   "People also queued for goods and waited years for a home or a car. One party controlled the news and the courts. Secret police watched citizens, and travel to the West was limited.",
+   "People also stood in line for goods and waited years for a home or a car. One party controlled the news and the courts. Secret police watched citizens, and travel to the West was limited.",
    "Many people found small ways around the rules. They told jokes, listened to foreign radio and passed on banned texts, called *samizdat*.",
    {
     "key": "Security and control came from the same system. A fair account describes both."

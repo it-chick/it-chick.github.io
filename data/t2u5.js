@@ -120,7 +120,7 @@ ICA.addUnit({
     ]},
     {id:"t2u5-l1-x1", type:"sort", after:2, q:"Priya is planning features for a community library’s site. Which can run on a static host as plain files, and which need a server program or an outside service?", buckets:["Works as a static site","Needs a server or a service"], items:[
       {t:"Opening hours and a map image", b:0, why:"The text and the image are ready-made, so the host just sends the files."},
-      {t:"A JavaScript quiz that shows your score straight away", b:0, why:"The quiz runs in the visitor’s browser, and the server doesn’t have to store anything."},
+      {t:"A JavaScript quiz that shows your score right away", b:0, why:"The quiz runs in the visitor’s browser, and the server doesn’t have to store anything."},
       {t:"A dark-mode button that toggles a CSS class", b:0, why:"JavaScript changes the page in the browser, so the server has no extra work."},
       {t:"A members’ area where people log in", b:1, why:"To log people in, a site has to check passwords and remember who is signed in. It needs a server program and a database for that."},
       {t:"A form that stores book reviews for everyone to read", b:1, why:"The site has to keep the reviews that visitors send and show them to others. It needs storage on a server, or a service that provides it."},
@@ -1471,7 +1471,7 @@ ICA.addUnit({
       {t:"Yes, as long as the repository has few visitors", why:"Programs search public repositories for keys all the time, so it doesn’t matter how many people visit."},
       {t:"He should make the repository private and keep the key", why:"On the free plan, his Pages site would stop working too. Someone may already have copied the key, so he must revoke it."}
     ]},
-    {id:"t2u5-l5-x8", type:"explain", after:4, q:"Someone commits a file containing an API key to a public GitHub repository, notices, and deletes the file in the next commit. Explain why the key is still exposed and what they must do.", size:"2–3 sentences", hint:"What does a repository remember?", model:"A public repository shows every file and every past version. Deleting a file only adds a new commit. The old version, key included, stays in the history where anyone can find it. So the key must be treated as stolen. They should revoke or change it at the service straight away, so the leaked key stops working. From then on, they should keep secrets out of the repository.", points:["Says the repository keeps every past version in its history", "Says deleting the file doesn’t remove the old version", "Says to treat the key as stolen and revoke or change it at the service", "Says never to commit secrets"]}
+    {id:"t2u5-l5-x8", type:"explain", after:4, q:"Someone commits a file containing an API key to a public GitHub repository, notices, and deletes the file in the next commit. Explain why the key is still exposed and what they must do.", size:"2–3 sentences", hint:"What does a repository remember?", model:"A public repository shows every file and every past version. Deleting a file only adds a new commit. The old version, key included, stays in the history where anyone can find it. So the key must be treated as stolen. They should revoke or change it at the service right away, so the leaked key stops working. From then on, they should keep secrets out of the repository.", points:["Says the repository keeps every past version in its history", "Says deleting the file doesn’t remove the old version", "Says to treat the key as stolen and revoke or change it at the service", "Says never to commit secrets"]}
    ],
    apply:{intro:"Check your own site for privacy and safety. You can do all of it in a browser.", tasks:[
      {t:"A privacy and security check", how:[
@@ -1629,7 +1629,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "A custom domain gives your site its own name, such as `riverside-garden.org`, instead of the host’s address. It’s easier to remember and it stays the same if you change host.",
-      "You register a domain through a [[registrar]] for a period, typically one to ten years, and renew it to keep it. If it expires, the website and any email at that name stop working (straight away or after a short while), and eventually anyone can register it.",
+      "You register a domain through a [[registrar]] for a period, typically one to ten years, and renew it to keep it. If it expires, the website and any email at that name stop working (right away or after a short while), and eventually anyone can register it.",
       "Connecting it to your site has two halves: tell your host the domain (in GitHub Pages, **Settings → Pages → Custom domain**), and add DNS records at your DNS provider so the name points to the host.",
       {key:"Turn on auto-renew, keep the registrar’s contact email current, and protect the account with two-step verification."}
      ],
@@ -2112,7 +2112,7 @@ ICA.addUnit({
      {t:"It must be public", ok:true, why:"On GitHub Free, Pages works only with public repositories. For private ones, you need a paid plan."},
      {t:"It must be private", why:"Private repositories can’t publish with Pages on the free plan."},
      {t:"It must contain at least 100 files", why:"There’s no minimum. One `index.html` is enough."},
-     {t:"It must be older than a week", why:"A new repository can publish straight away."}
+     {t:"It must be older than a week", why:"A new repository can publish right away."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"t2u5-q19", lesson:"t2u5-l3", level:1, q:"What does a registrar do?", options:[

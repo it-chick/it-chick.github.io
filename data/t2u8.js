@@ -126,7 +126,7 @@ ICA.addUnit({
       "On a computer, you write scripts in a **[[code-editor|code editor]]**: an app that colors the code, indents for you and has a **Run** button. Three free choices:",
       {table:[
         ["Editor","Good for","Notes"],
-        ["IDLE","Starting straight away","Comes with Python from python.org. **File → New File** for a script, **Run → Run Module** ([[kbd:F5]]) to run it. At the time of writing (late 2026), IDLE can freeze on macOS 27 when a menu opens a window; if that happens, use Thonny or VS Code"],
+        ["IDLE","Starting right away","Comes with Python from python.org. **File → New File** for a script, **Run → Run Module** ([[kbd:F5]]) to run it. At the time of writing (late 2026), IDLE can freeze on macOS 27 when a menu opens a window; if that happens, use Thonny or VS Code"],
         ["Thonny","Complete beginners","Includes its own Python and a simple layout"],
         ["VS Code","Bigger projects later","Add Microsoft’s **Python** extension"]
       ]},
@@ -1226,7 +1226,7 @@ ICA.addUnit({
       "A function that only prints is like a calculator that shows the answer on its screen but won’t let you copy it. As a rule, functions that **work something out** should `return` the result, and let the caller decide whether to print it.",
       "Three details:",
       {list:[
-        "`return` **ends the function** straight away. Any lines after it in the body don’t run.",
+        "`return` **ends the function** right away. Any lines after it in the body don’t run.",
         "A function with no `return`, or one that reaches its end without meeting a `return`, gives back **[[py-none|None]]**. That is why the **Guess first** question at the start of this lesson showed `5`, then `None`: `add()` printed the sum but returned nothing.",
         "The value a function sends back is its **[[py-return|return value]]**."
       ]},

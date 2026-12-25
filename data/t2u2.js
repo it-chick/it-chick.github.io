@@ -1703,7 +1703,7 @@ ICA.addUnit({
       "MDN’s format guide notes support details: AVIF arrived in Chrome 85, Firefox 93, Safari 16.1 and Edge 121; WebP is supported by current major browsers, though Safari on macOS needs macOS 11 or later. SVG files can contain scripts, so treat SVGs from untrusted sources with care.",
       "Alt and WCAG 2.2: 1.1.1 Non-text Content (level A). Complex images such as charts need a short alt plus a longer description nearby (in text, a table or a linked page). The `title` attribute is not a substitute for alt: it’s shown only on mouse hover and inconsistently announced.",
       "Copyright applies automatically; no notice is required. MDN calls pointing `src` at someone else’s server without permission “hotlinking”: it uses their bandwidth and leaves your page at their mercy. See {{copyright-basics}} and {{creative-commons}} (which covers TASL attribution).",
-      "`loading=\"lazy\"` asks the browser to wait until the reader scrolls near an image before downloading it; avoid it for images at the top of the page, which should appear straight away."
+      "`loading=\"lazy\"` asks the browser to wait until the reader scrolls near an image before downloading it; avoid it for images at the top of the page, which should appear right away."
      ]
     },
     related:["alt-text","html-links","file-formats","creative-commons","html-accessibility"],
@@ -2300,7 +2300,7 @@ ICA.addUnit({
      {t:"Her browser fixed the other errors", why:"The validator only looks at the code you paste, so the browser isn’t involved. A browser’s repairs never change your file."}
    ]},
    {id:"t2u2-q45", lesson:"t2u2-l11", level:2, q:"Which of these problems does the W3C validator report?", options:[
-     {t:"An `<h2>` followed straight away by an `<h4>`", ok:true, why:"The validator reports an error when you go down and skip a heading level."},
+     {t:"An `<h2>` followed right away by an `<h4>`", ok:true, why:"The validator reports an error when you go down and skip a heading level."},
      {t:"`alt=\"photo\"` on a photo of a cake", why:"The alt attribute is there, so the code follows the rules. Only a person can judge whether it’s useful."},
      {t:"A link whose text is “click here”", why:"This code is valid. A person has to check whether link text makes sense."},
      {t:"Headings that don’t describe the sections that come after them", why:"A validator can’t judge what words mean. You have to check that yourself, by reading the headings as a table of contents."}

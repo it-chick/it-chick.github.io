@@ -1198,7 +1198,7 @@ ICA.addUnit({
                 ["〜ずに", "Without doing", "朝ごはんを食べずに出かけた。"]
               ]
             },
-            "〜ないことはない is a yes: the speaker can, but isn’t keen or isn’t sure. 〜わけではない is taught in Unit 10, Lesson 7 ({{partial-negation}}); 〜とは[限]{かぎ}らない works the same way, saying “not always”."
+            "〜ないことはない is a yes: the speaker can, but isn’t eager or isn’t sure. 〜わけではない is taught in Unit 10, Lesson 7 ({{partial-negation}}); 〜とは[限]{かぎ}らない works the same way, saying “not always”."
           ]
         },
         {
@@ -1207,7 +1207,7 @@ ICA.addUnit({
             "Say each sentence in Japanese with the pattern in parentheses.",
             {
               ol:[
-                "I could eat it (but I’m not keen). (〜ないことはない, 食べられる)",
+                "I could eat it (but I don’t really want to). (〜ないことはない, 食べられる)",
                 "Expensive restaurants aren’t necessarily good. (〜とは[限]{かぎ}らない)",
                 "You don’t have to book. (〜なくてもいい)"
               ]
@@ -1340,7 +1340,7 @@ ICA.addUnit({
           id:"e3u12-l8-x3",
           after:12,
           type:"type",
-          q:"A friend asks if you can come on Sunday. You could, but you aren’t keen. Type the ending: 「行け（　）けど……。」",
+          q:"A friend asks if you can come on Sunday. You could, but you don’t really want to. Type the ending: 「行け（　）けど……。」",
           answer:["ないことはない", "ないこともない"],
           hint2:"Can + ない + ことはない: “it’s not that I can’t”.",
           hint:"A double negative: not + it’s not that.",
@@ -2035,7 +2035,7 @@ ICA.addUnit({
       minutes:50,
       hook:{
         q:"You invite a friend to a party. She answers: 「行けないことはないんだけど……。」 What is she telling you?",
-        options:["She can come, but she is hesitating", "She definitely can’t come", "She is very keen to come", "She has already decided to come"],
+        options:["She can come, but she is hesitating", "She definitely can’t come", "She is very eager to come", "She has already decided to come"],
         answer:0,
         reveal:"**She can come, but she is hesitating.** 〜ないことはない is a double negative: “it’s not that I can’t go”, so she could. The けど…… trailing off shows a “but” she leaves unsaid, and often means she would rather not. Real speech is full of fillers, contractions and unfinished sentences like this. This lesson teaches you to hear fillers, listening signals and unfinished sentences, and to use a few yourself."
       },
@@ -4882,7 +4882,7 @@ ICA.addUnit({
       q:"「行けないことはない。」 What does the speaker mean?",
       options:[
         {
-          t:"I could go, but I’m not keen",
+          t:"I could go, but I don’t really want to",
           ok:true,
           why:"〜ないことはない is a double negative. It’s not that the speaker can’t go, so they can, but they have some doubts."
         },

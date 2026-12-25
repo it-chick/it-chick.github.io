@@ -757,7 +757,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u4-l5-x1", type:"mcq", q:"Priya arrives at drop-in office hours. The lecturer, Dr Haddad, doesn’t know her yet. Which opening is best?", options:[
-      {t:"“Hello, Dr Haddad. I’m Priya, from the Monday seminar on public health. Do you have a few minutes to talk about the essay?”", ok:true, why:"Priya greets Dr Haddad, says who she is and which class she’s in, and explains what she needs. Dr Haddad can start helping straight away."},
+      {t:"“Hello, Dr Haddad. I’m Priya, from the Monday seminar on public health. Do you have a few minutes to talk about the essay?”", ok:true, why:"Priya greets Dr Haddad, says who she is and which class she’s in, and explains what she needs. Dr Haddad can start helping right away."},
       {t:"“Hi. I don’t understand anything.”", why:"This is too vague to answer, and Priya doesn’t say who she is or which course she’s taking."},
       {t:"“Can you check my whole essay now?”", why:"This is a very large request, and Priya hasn’t prepared for it. Most lecturers can give feedback on a specific question or a short section, if the course allows it."},
       {t:"She waits silently at the door until the lecturer guesses why she came.", why:"Dr Haddad can’t help without knowing what Priya needs. One short opening sentence would solve this."}

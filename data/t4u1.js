@@ -1197,7 +1197,7 @@ ICA.addUnit({
    ]},
    {id:"t4u1-q06", lesson:"t4u1-l1", level:3, q:"Mei wants to know whether a new reading program helps children. She finds one exciting study from a single school. What should she do before recommending it?", options:[
      {t:"Look for other studies and reviews, and see where this one fits among them", ok:true, why:"Mei has found only one study so far, and it may not show the whole picture. Reviews of many studies give a better one."},
-     {t:"Recommend it straight away: one positive study from a real school is proof", why:"Research gives us evidence, not proof. What worked in one school may not work in others."},
+     {t:"Recommend it right away: one positive study from a real school is proof", why:"Research gives us evidence, not proof. What worked in one school may not work in others."},
      {t:"Reject it completely, because a study from only one school can’t tell her anything", why:"One study is weak evidence, but it still tells Mei something. She should look for more before she decides."},
      {t:"Ask a chatbot whether the program works and use its answer", why:"A chatbot may summarize real studies or invent some. Mei still needs to check the studies themselves."}
    ]},

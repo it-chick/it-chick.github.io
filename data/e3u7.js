@@ -1119,7 +1119,7 @@ ICA.addUnit({
             {t:"A little time to think", ok:true, why:"[考]{かんが}えさせてください is the て-form of the causative + ください: “please let me think”."},
             {t:"Someone else to think about it", why:"With ～させてください, you ask to be allowed to do something yourself, so the speaker wants to do the thinking."},
             {t:"A little help with the thinking", why:"To ask for help, you’d use ～てください or [手伝]{てつだ}ってください."},
-            {t:"An answer straight away", why:"The speaker doesn’t want an answer right away. They want time before they answer."}
+            {t:"An answer right away", why:"The speaker doesn’t want an answer right away. They want time before they answer."}
           ],
           why:"You heard: [少]{すこ}し[考]{かんが}えさせてください。 (Let me think about it a little.) It is also a polite way to say “not yet” to an offer.",
           book:"In the app you hear: 少し考えさせてください。(すこしかんがえさせてください。) What is the speaker asking for?"

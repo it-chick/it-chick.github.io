@@ -174,7 +174,7 @@ window.PLAB = [
         {t:"Tidies “ana lima”", inputs:["ana lima"], out:"Ana Lima\nUsername: ana.lima"},
         {t:"Tidies “KOFI MENSAH  ”", inputs:["KOFI MENSAH  "], out:"Kofi Mensah\nUsername: kofi.mensah"}],
  hints:["String methods make a new string: .strip() removes spaces at both ends, .title() capitalizes each word, .lower() makes everything lowercase.", ".replace(\" \", \".\") swaps every space for a dot. You can chain methods: text.strip().lower()."],
- explain:"Strings never change in place: `full.strip()` gives back a **new** string, so save it (`clean = full.strip()`) or use it straight away. Chaining, like `clean.lower().replace(\" \", \".\")`, runs left to right."},
+ explain:"Strings never change in place: `full.strip()` gives back a **new** string, so save it (`clean = full.strip()`) or use it right away. Chaining, like `clean.lower().replace(\" \", \".\")`, runs left to right."},
 
 /* ---------------- Unit 8, Lessons 6–10 ---------------- */
 {id:"pl-list", group:"loops", title:"Total and average", lesson:"t2u8-l4",
@@ -272,7 +272,7 @@ window.PLAB = [
         {t:"From 0: only Lift off!", inputs:["0"], out:"Lift off!", msg:"Starting from 0, the loop shouldn’t run at all: print only Lift off!."},
         {t:"Uses a while loop", src:"^\\s*while\\b", msg:"Use a while loop for this one (for and range() come in another challenge)."}],
  hints:["while count > 0: keeps going as long as count is bigger than 0. Inside, print count, then take 1 off it: count -= 1.", "Lift off! goes after the loop, at the left edge, so it prints once."],
- explain:"A `while` loop with a counter needs three things: a starting value, a condition (`count > 0`), and a line inside the loop that moves toward the end (`count -= 1`). Leave out that last line and the condition never becomes False: an infinite loop. With 0 the condition is False straight away, so the loop body never runs."},
+ explain:"A `while` loop with a counter needs three things: a starting value, a condition (`count > 0`), and a line inside the loop that moves toward the end (`count -= 1`). Leave out that last line and the condition never becomes False: an infinite loop. With 0 the condition is False right away, so the loop body never runs."},
 
 {id:"pl-while-input", group:"loops", title:"Add items until done", lesson:"t2u8-l9",
  task:"Keep asking for items until the person types `done`. Add each item to the list `items` (but not the word `done`). Then print how many items there are, and the items joined with commas. For milk, eggs, bread, done:\n\n`Items: 3`\n`milk, eggs, bread`\n\nIf the first answer is `done`, it prints `Items: 0`.",
@@ -286,7 +286,7 @@ window.PLAB = [
         {code:"items = []\nfor n in range(3):\n    items.append(input(\"Add an item (or done): \"))\nprint(f\"Items: {len(items)}\")\nprint(\", \".join(items))", expect:"didn’t ask for all the input"}],
  tests:[{t:"milk, eggs, bread, done: 3 items", inputs:["milk", "eggs", "bread", "done"], out:"Items: 3\nmilk, eggs, bread"},
         {t:"tea, done: 1 item", inputs:["tea", "done"], out:"Items: 1\ntea"},
-        {t:"done straight away: 0 items", inputs:["done"], out:"Items: 0", msg:"When the first answer is done, the loop shouldn’t add anything."},
+        {t:"done right away: 0 items", inputs:["done"], out:"Items: 0", msg:"When the first answer is done, the loop shouldn’t add anything."},
         {t:"items holds the items, without done", inputs:["milk", "eggs", "bread", "done"], var:"items", expect:["milk", "eggs", "bread"], msg:"items should hold only the real items. Check for done before you append."},
         {t:"Uses a while loop", src:"^\\s*while\\b", msg:"Use a while loop: you don’t know in advance how many items there will be."}],
  hints:["while item != \"done\": runs as long as the answer isn’t done. Inside: items.append(item), then ask again with the same input line.", "After the loop: len(items) counts the items, and \", \".join(items) joins them with a comma and a space."],
@@ -623,7 +623,7 @@ window.PLAB = [
         {t:"The old name p is gone", py:"'p' not in ns", msg:"The old name p is still there. Rename it everywhere (the def line and the print line) rather than keeping both."},
         {t:"Every name inside weekly_pay is clear", py:"all(len(v) >= 3 for v in ns['weekly_pay'].__code__.co_varnames)", msg:"Some names inside weekly_pay are still one or two letters. Give each parameter and variable a name that says what it holds, like hourly_rate."}],
  hints:["Start with the function: change p to weekly_pay on the def line and on the print line, then press ▶ Run.", "Then one letter at a time: w is a list of hours for each day, r is the pay per hour, t adds up the hours, and h is one day’s hours. Change every place each one appears."],
- explain:"Renaming is a **refactoring**: the code reads better and the behavior stays the same. Good names say what a value holds (`hourly_rate`) or what a function does (`weekly_pay`), so a reader doesn’t have to work it out. Changing one name at a time and running after each change means a mistake shows up straight away, on the line you just touched."},
+ explain:"Renaming is a **refactoring**: the code reads better and the behavior stays the same. Good names say what a value holds (`hourly_rate`) or what a function does (`weekly_pay`), so a reader doesn’t have to work it out. Changing one name at a time and running after each change means a mistake shows up right away, on the line you just touched."},
 
 {id:"pl-extract", group:"fix", title:"Extract a function", lesson:"t2u10-l6",
  task:"This program picks out the words longer than 4 letters. Move that job into a function `find_long(words)` that **returns** the list of long words. Then change the last line so it uses the function:\n\n`print(\"Long words:\", \", \".join(find_long(words)))`\n\nThe output must stay:\n\n`Long words: garden, notebook`",
@@ -679,7 +679,7 @@ window.PLAB = [
         {t:"2024 is, 2023 isn’t", py:"ns['is_leap_year'](2024) is True and ns['is_leap_year'](2023) is False", msg:"is_leap_year(2024) should still be True and is_leap_year(2023) False."},
         {t:"2100 isn’t, 1600 is", py:"ns['is_leap_year'](2100) is False and ns['is_leap_year'](1600) is True", msg:"Check the special cases first: divides by 400 → True; otherwise divides by 100 → False; otherwise divides by 4."}],
  hints:["The new tests: assert not is_leap_year(1900) and assert is_leap_year(2000). Run: the 1900 one fails, which proves the bug.", "Check the special cases first: if year % 400 == 0: return True. Then if year % 100 == 0: return False. Last: return year % 4 == 0."],
- explain:"Tests only check the questions they ask. The first two passed because neither asked about a century year, the **edge cases** of this rule. Good tests cover the normal case, each exception, and the exception to the exception (1900 and 2000). Then any later change that breaks the rule is caught straight away."},
+ explain:"Tests only check the questions they ask. The first two passed because neither asked about a century year, the **edge cases** of this rule. Good tests cover the normal case, each exception, and the exception to the exception (1900 and 2000). Then any later change that breaks the rule is caught right away."},
 
 {id:"pl-ai-average", group:"fix", title:"Check AI-written code", lesson:"t2u10-l11",
  task:"Mei asked an AI assistant for a function that averages quiz scores. `None` means a student missed the quiz and should be **skipped**, but `0` is a real score. If there are no real scores, the function should return `None`.\n\nThe suggestion runs, but it’s wrong. Write `assert` tests for what Mei wants, then fix `average` so they pass:\n\n- `average([8, None, 6])` is `7`\n- `average([0, 10])` is `5`\n- `average([])` is `None` (test it with `is None`)",

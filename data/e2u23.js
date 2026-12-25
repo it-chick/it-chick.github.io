@@ -803,10 +803,10 @@ ICA.addUnit({
       "The AU and others criticized the ICC’s early focus on African situations. Defenders note that the African governments concerned referred several of those cases to the Court themselves, and that it has since opened investigations on other continents. Critics also point to long, costly trials and to warrants that are not carried out. Supporters point to convictions, for example for using child soldiers.",
       {h:"Your turn 3"},
       "Read this practice opinion. In your notes, write (a) the main **claim**, (b) the **evidence** the writer gives, and (c) one fact from this lesson that the writer leaves out. The answers are at the start of the next part.",
-      {ex:"“The ICC is unfair to Africa. For its first ten years, almost all its cases came from African countries. That proves the Court picks on African leaders.”", label:"Your turn 3: an opinion"}
+      {ex:"“The ICC is unfair to Africa. For its first ten years, almost all its cases came from African countries. That proves the Court treats African leaders unfairly.”", label:"Your turn 3: an opinion"}
     ]},
     {h:"Common misconceptions", body:[
-      "**Answers to Your turn 3.** (a) Claim: the ICC is unfair to Africa and picks on African leaders. (b) Evidence: in its first ten years, almost all its cases came from African countries. (c) Left out: several of those cases were referred by the African governments themselves, and the Court has since opened investigations on other continents. The evidence is real, but it doesn’t prove the claim on its own.",
+      "**Answers to Your turn 3.** (a) Claim: the ICC is unfair to Africa and treats African leaders unfairly. (b) Evidence: in its first ten years, almost all its cases came from African countries. (c) Left out: several of those cases were referred by the African governments themselves, and the Court has since opened investigations on other continents. The evidence is real, but it doesn’t prove the claim on its own.",
       {list:[
         "“**The ICJ tries war criminals.**” No: it hears cases between states. Individuals are tried by the ICC, special tribunals or national courts.",
         "“**The ICC is the UN’s court.**” It is an independent treaty body, though the Security Council can refer situations to it.",

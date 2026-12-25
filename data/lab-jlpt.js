@@ -363,7 +363,7 @@ sections: [
     why: "The next sentence explains it: the writer couldn’t tell where work time ended and personal time began (「どこまでが仕事の時間で、どこからが自分の時間なのか、わからなくなってしまった」): answer 3. The writer has a work room (1 is wrong); an old computer (2) and email problems (4) are never mentioned."},
    {id: "n3b-r05", q: "②__家と会社、それぞれのいいところを生かして__とあるが、会社のいいところは何か。",
     options: ["仕事の部屋と、ほかの部屋を分けられること", "通勤の時間を、自分のために使えること", "オンライン会議に参加しやすいこと", "近くにいる人に、すぐに相談できること"], ok: 3,
-    why: "In the office you can ask 「これ、どう思う？」 straight away, while email and online meetings make small questions hard: answer 4. Separate rooms (1) and free commuting time (2) are good points of working at home, and online meetings (3) are what makes quick questions harder."}
+    why: "In the office you can ask 「これ、どう思う？」 right away, while email and online meetings make small questions hard: answer 4. Separate rooms (1) and free commuting time (2) are good points of working at home, and online meetings (3) are what makes quick questions harder."}
   ]},
  {instr: "問題６　つぎの文章を読んで、質問に答えなさい。答えは、１・２・３・４から最もよいものを一つえらびなさい。",
   en: "Long text. Read the text and answer the questions.",

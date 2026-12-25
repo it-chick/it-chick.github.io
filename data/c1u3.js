@@ -1774,7 +1774,7 @@ ICA.addUnit({
         {
           h:"The oven that stayed cold",
           body:[
-            "It’s Saturday morning. Ten neighbors have shaped ten beautiful loaves, and the oven is cold. A fuse has gone. The baker’s plan says “Bake, 35 minutes”, and all the faces turn to the front.",
+            "It’s Saturday morning. Ten neighbors have shaped ten beautiful loaves, and the oven is cold. A fuse has blown. The baker’s plan says “Bake, 35 minutes”, and all the faces turn to the front.",
             "The baker takes a breath and says, “Well. The oven is on strike, so we’ll do the baking in our heads. In pairs: what would we see after five minutes? After twenty? How would we know that it’s ready?” Then everybody wraps a loaf in a cloth, takes it home and bakes it there. In the evening, somebody sends the group a photo of a very black loaf. It becomes the start of the next lesson.",
             "Not every rescue is so tidy. But look at what changed and what didn’t. The plan was gone. The **goal**, knowing when bread is ready, was still there. When a lesson falls apart, hold on to the goal and let go of the rest."
           ]

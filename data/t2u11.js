@@ -576,7 +576,7 @@ ICA.addUnit({
           {lab:"pl-sortkey", t:"The **Sort books by pages** challenge: longest first, ties in their original order"}
         ]},
       {h:"Common misconceptions", body:[
-          {list:["**“`sorted()` and `.sort()` are the same.”** `sorted()` returns a new list and leaves the old one alone; `.sort()` changes the list and returns `None`.", "**“Sorting text is alphabetical.”** It’s by character codes: capitals first, and digits compared one character at a time. Use `key=str.lower` or `key=int` to get the order people expect.", "**“The key needs parentheses: `key=len()`.”** Pass the function itself, `key=len`. With parentheses, Python tries to call `len` straight away, with nothing to measure, and stops with a TypeError.", "**“A key function changes the items.”** It only decides the order. The result holds the original items.", "**“Sorting scrambles items that tie.”** Python’s sort is stable: ties keep their original order."]}
+          {list:["**“`sorted()` and `.sort()` are the same.”** `sorted()` returns a new list and leaves the old one alone; `.sort()` changes the list and returns `None`.", "**“Sorting text is alphabetical.”** It’s by character codes: capitals first, and digits compared one character at a time. Use `key=str.lower` or `key=int` to get the order people expect.", "**“The key needs parentheses: `key=len()`.”** Pass the function itself, `key=len`. With parentheses, Python tries to call `len` right away, with nothing to measure, and stops with a TypeError.", "**“A key function changes the items.”** It only decides the order. The result holds the original items.", "**“Sorting scrambles items that tie.”** Python’s sort is stable: ties keep their original order."]}
         ]}
     ],
    try:[
@@ -795,7 +795,7 @@ ICA.addUnit({
   {id:"t2u11-l5",
    title:"Recursion: functions that call themselves",
    minutes:85,
-   hook:{q:"What happens when this runs?\n\n`def countdown(n):`\n`    print(n)`\n`    countdown(n - 1)`\n\n`countdown(3)`", options:["It prints 3, 2, 1, then stops", "It prints 3, 2, 1, 0, then stops", "It prints 3, 2, 1, 0, -1, -2… until Python stops it with an error", "An error straight away: a function can’t call itself"], answer:2, reveal:"It keeps counting into negative numbers until Python gives up with a `RecursionError`, after about a thousand calls. A function **can** call itself, but nothing here tells it when to stop. Add “if n is 0, stop” and it becomes a neat countdown. This lesson is about functions that call themselves, which is called recursion."},
+   hook:{q:"What happens when this runs?\n\n`def countdown(n):`\n`    print(n)`\n`    countdown(n - 1)`\n\n`countdown(3)`", options:["It prints 3, 2, 1, then stops", "It prints 3, 2, 1, 0, then stops", "It prints 3, 2, 1, 0, -1, -2… until Python stops it with an error", "An error right away: a function can’t call itself"], answer:2, reveal:"It keeps counting into negative numbers until Python gives up with a `RecursionError`, after about a thousand calls. A function **can** call itself, but nothing here tells it when to stop. Add “if n is 0, stop” and it becomes a neat countdown. This lesson is about functions that call themselves, which is called recursion."},
    goals:["Explain recursion, and write a recursive function with a base case and a recursive case that moves toward it", "Trace a recursive call on the call stack, and explain what a `RecursionError` means and how to fix it", "Use a list slice such as `items[1:]` to pass a smaller list to a recursive call", "Choose between recursion and a loop for a task, and use recursion on lists inside lists"],
    learn:[
       {h:"A function that calls itself", body:[
@@ -1368,7 +1368,7 @@ ICA.addUnit({
         {t:"It still works, only a little more slowly than usual", why:"The search doesn’t always work, because `mid` can come out the same on every round."},
         {t:"It returns the wrong position", why:"The danger is that Dmitri gets no answer at all, rather than a wrong one."},
         {t:"The loop may never end, because `low` stops moving", ok:true, why:"With two items left, `mid` equals `low`. Then `low = mid` changes nothing, so the same check repeats forever."},
-        {t:"It crashes straight away with an IndexError", why:"`mid` stays inside the list, so there’s no IndexError."}
+        {t:"It crashes right away with an IndexError", why:"`mid` stays inside the list, so there’s no IndexError."}
       ]},
    {id:"t2u11-q17", lesson:"t2u11-l2", level:3, q:"A library app looks up books by ISBN thousands of times a day in a list of 50,000 ISBNs that changes once a month. Which plan makes sense?", options:[
         {t:"Linear search every time, because sorting is expensive", why:"The app would only need to sort once a month. That costs little compared with thousands of slow searches a day."},

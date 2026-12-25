@@ -2335,7 +2335,7 @@ ICA.addUnit({
    {id:"d1u14-q10", lesson:"d1u14-l11", level:2, q:"Kenji makes one moodboard with every image he likes. The client can’t say what she wants. What would help?", options:[
      {t:"Two or three boards, each a clear direction with three feeling words", ok:true, why:"If the directions are clear and different, it’s much easier for the client to choose."},
      {t:"A bigger board with even more images", why:"With even more images, the direction would be even less clear."},
-     {t:"Skipping moodboards and making the final design straight away", why:"If the client doesn’t like the final design, you lose much more time."},
+     {t:"Skipping moodboards and making the final design right away", why:"If the client doesn’t like the final design, you lose much more time."},
      {t:"Asking her to bring her own moodboard, made at home with images from magazines", why:"It’s part of Kenji’s job to suggest a direction."}
    ]},
    {id:"d1u14-q11", lesson:"d1u14-l11", level:2, q:"Why put moodboards away while you sketch?", options:[

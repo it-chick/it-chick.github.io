@@ -1268,7 +1268,7 @@ ICA.addUnit({
     {
      "h": "The missing ninety",
      "body": [
-      "Remember the trick in that story, because you’ll meet it again. “Regular users”, “those who followed our plan”, “schools that used it fully”: each of these groups was chosen *after* the start. The keen, the healthy and the well-rested are often in it.",
+      "Remember the trick in that story, because you’ll meet it again. “Regular users”, “those who followed our plan”, “schools that used it fully”: each of these groups was chosen *after* the start. People who are motivated, healthy and well rested are often in it.",
       "The fair question is less exciting: **what happened to everybody who was given the tool?** You need a second group too, similar people who didn’t get it. That’s the **[[teach-comparison-group|comparison group]]**. Without one, you can’t tell the tool’s work from ordinary growth. Children get better at reading in a year with or without an app."
      ]
     },
@@ -1617,7 +1617,7 @@ ICA.addUnit({
       {
        "t": "Only 18 people took part, all volunteers",
        "b": 0,
-       "why": "Large results are more common in small studies, and volunteers are often keen."
+       "why": "Large results are more common in small studies, and volunteers are often very motivated."
       },
       {
        "t": "The people who graded didn’t know who had used the tool",
@@ -4727,7 +4727,7 @@ ICA.addUnit({
    "id": "c1u6-q26",
    "lesson": "c1u6-l5",
    "level": 1,
-   "q": "What does a *preprint* need before you lean on it heavily?",
+   "q": "What does a *preprint* need before you rely on it?",
    "options": [
     {
      "t": "Checking by other researchers",

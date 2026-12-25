@@ -375,7 +375,7 @@ ICA.addUnit({
       {t:"After being called “a thief” at school, she starts to see herself as one.", b:2, why:"Labeling theory says that a label can change someone’s self-concept and lead to secondary deviance. It’s an interactionist idea."},
       {t:"Laws protecting property were written mainly by and for those who own the most property.", b:1, why:"The conflict perspective links the law to the interests of powerful people."}
     ], why:"You can explain the same act at three levels. Functionalists look at society’s needs, conflict theorists look at power and inequality, and interactionists look at everyday learning and labels."},
-    {id:"e2u3-l7-x1", after:2, type:"mcq", q:"Dmitri is a nurse, a father and a keen chess player. Ten years ago he was convicted of a minor offense. At a new job, a colleague finds out, and soon everyone refers to him as “the one with a record”. Which concept fits best?", options:[
+    {id:"e2u3-l7-x1", after:2, type:"mcq", q:"Dmitri is a nurse, a father and an enthusiastic chess player. Ten years ago he was convicted of a minor offense. At a new job, a colleague finds out, and soon everyone refers to him as “the one with a record”. Which concept fits best?", options:[
       {t:"His record has become a master status.", ok:true, why:"Dmitri is also a nurse, a father and a chess player, but his record now overshadows those statuses. Goffman would also call the record a stigma."},
       {t:"This is primary deviance.", why:"Primary deviance is a rule-breaking act that leaves a person’s self-image unchanged. This question is about how others see Dmitri, not about an act."},
       {t:"This is a formal positive sanction.", why:"Dmitri isn’t being rewarded, and his colleagues’ talk is informal."},

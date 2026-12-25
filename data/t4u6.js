@@ -804,7 +804,7 @@ ICA.addUnit({
         ["Testing","Taking a test changes later scores","People do better on the second quiz because they’ve seen the first"],
         ["Instrumentation","The measure changes","A new data system starts recording more minor injuries"],
         ["Regression to the mean","Extreme scores drift back toward average","A support program for the worst-scoring students “works” partly because unusually low scores tend to rise anyway"],
-        ["Selection","Groups differed from the start","Keen volunteers join the program; the comparison group didn’t want to"],
+        ["Selection","Groups differed from the start","Motivated volunteers join the program; the comparison group didn’t want to"],
         ["Attrition","People drop out unevenly","The least satisfied participants leave the study before the end"],
         ["Unclear time order","It’s unclear which came first","Do lonely people use social media more, or does use make them lonelier?"]
       ]},

@@ -772,8 +772,8 @@ ICA.addUnit({
       {t:"A few small studies, with benefits reported and a call for more research", ok:true, why:"The review found seven studies with 185 participants, and the authors asked for stronger research."},
       {t:"No studies at all", why:"The review did find some studies: seven of them."},
       {t:"That NVC makes relationships worse", why:"The studies in the review reported benefits."}]},
-    {id:"a1u7-l5-x9", after:11, type:"mcq", q:"Dana’s manager often says, “I have a need for you to stay late tonight,” and gets cold when she says no. Which criticism of NVC does this show?", options:[
-      {t:"NVC words can be used to pressure people", ok:true, why:"The manager calls it a “need,” but gets cold after a no. So it’s really a demand in gentle words."},
+    {id:"a1u7-l5-x9", after:11, type:"mcq", q:"Dana’s manager often says, “I have a need for you to stay late tonight,” and becomes unfriendly when she says no. Which criticism of NVC does this show?", options:[
+      {t:"NVC words can be used to pressure people", ok:true, why:"The manager calls it a “need,” but becomes unfriendly after a no. So it’s really a demand in gentle words."},
       {t:"NVC has no research at all", why:"There is some research on NVC, although it’s small."},
       {t:"NVC only works between close family members, not in workplaces", why:"Critics don’t say this. The problem in this example is pressure."},
       {t:"Feelings should never be named at work", why:"It’s fine to name a feeling at work. The problem here is the pressure."}]}

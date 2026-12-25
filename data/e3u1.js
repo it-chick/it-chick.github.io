@@ -2244,7 +2244,7 @@ ICA.addUnit({
         "**Hiragana** is the first Japanese script most learners study. It has **46 basic symbols**, each for one sound, arranged in the **[五十音]{ごじゅうおん}** (*gojūon*) table: five vowel columns (a i u e o) crossed with rows for k, s, t, n, h, m, y, r and w, plus ん.",
         "You use hiragana for the grammar of every sentence: particles like は and を, verb endings like ～ます, and many native words, such as ありがとう. You can also write **any** word in hiragana if you don’t know its kanji.",
         "Hiragana looks round and flowing, because it grew out of handwritten, cursive kanji.",
-        "Learn it row by row, saying each sound aloud as you write it, and start reading simple words such as いぬ (dog) and ねこ (cat) straight away.",
+        "Learn it row by row, saying each sound aloud as you write it, and start reading simple words such as いぬ (dog) and ねこ (cat) right away.",
         {tip:"Daily short review is the fastest way to make hiragana automatic. The Kanji Lab’s hiragana deck does this for you."}
       ],
       builder:[

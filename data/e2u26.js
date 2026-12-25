@@ -3568,7 +3568,7 @@ ICA.addUnit({
         ],
         [
          "Only one number counts",
-         "Add what the number misses. Under pressure, people can start to cheat or cut corners"
+         "Add what the number misses. Under pressure, people can start to cheat or do careless work"
         ]
        ]
       },

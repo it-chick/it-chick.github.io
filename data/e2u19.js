@@ -1093,7 +1093,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l10-x1", after:1, type:"mcq", q:"A TV channel asks viewers to vote by text message on a policy, and 80,000 people reply. Why is this a poor measure of public opinion?", options:[
-      {t:"The people who reply chose themselves, so they may differ a lot from the population.", ok:true, why:"This is a self-selected sample. It shows what keen viewers think, not what the whole population thinks."},
+      {t:"The people who reply chose themselves, so they may differ a lot from the population.", ok:true, why:"This is a self-selected sample. It shows what very interested viewers think, not what the whole population thinks."},
       {t:"80,000 is too small a sample.", why:"80,000 is a very large sample. The problem is how these people were selected, not how many there are."},
       {t:"Text messages are always counted wrongly, so the channel can’t know how many people replied.", why:"The channel may count the messages correctly. The problem is who sends them."},
       {t:"Polls can only be done in person.", why:"Polls by phone or online can be good if the sample is well chosen."}

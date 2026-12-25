@@ -5,7 +5,7 @@ ICA.addUnit({
   goals:[
     "Explain what research does and doesn’t show about stories, and choose a story that carries a clear point",
     "Shape a short spoken story with a clear setting, a turn and an ending, using details, a line of dialogue and changes of pace",
-    "Use kind humor that laughs with people, not at them, and drop a joke that falls flat",
+    "Use kind humor that laughs with people, not at them, and move on when nobody laughs at a joke",
     "Answer an unexpected question with a simple framework instead of starting at random",
     "Give a short toast, thank-you or tribute that fits the occasion and the customs of the people there",
     "Describe what the stress response does in your body, and use methods with evidence to manage speaking nerves",
@@ -510,7 +510,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.**",
-      {ol:["U: it puts down the speaker’s accent and country. Accents are part of how people speak; they are nothing to apologize for. Better: “If I speak too fast, wave at me.”","K: a shared situation, and harmless.","U: it puts a real person on the spot. Leave it out, or check with Daniel first and make it about the projector, not him.","U: a stereotype about age. Leave it out.","K: light self-deprecation.","K: a list of three with a gentle twist."]}
+      {ol:["U: it puts down the speaker’s accent and country. Accents are part of how people speak; they are nothing to apologize for. Better: “If I speak too fast, wave at me.”","K: a shared situation, and harmless.","U: it could embarrass a real person. Leave it out, or check with Daniel first and make it about the projector, not him.","U: a stereotype about age. Leave it out.","K: light self-deprecation.","K: a list of three with a gentle twist."]}
     ]},
     {h:"Delivering a light line", body:[
       {list:["**Don’t announce it.** “Here’s a funny one…” raises expectations. Just say it.","**Put the surprise at the end.** “…and find out who keeps taking the last coffee.” The twist is the last few words.","**Pause after it.** Give people a second to smile or laugh.","**If it falls flat, move on.** *Exploring Public Speaking* advises not to repeat or explain the joke. Go straight to your next sentence.","**One or two lines is enough.** Humor in a talk is a side dish, not the main course."]},
@@ -565,7 +565,7 @@ ICA.addUnit({
       {t:"“Who else got stuck in that traffic this morning?”", flag:false, why:"The traffic is something people in the room share, so the line is fine."},
       " ",{t:"“Typical engineers, they can’t talk to people.”", flag:true, why:"The line repeats a stereotype about people who do one job."},
       " ",{t:"“My slides are simpler than my cooking, and that’s saying something.”", flag:false, why:"The speaker makes light fun of their own cooking, so the line is fine."},
-      " ",{t:"“Ask Wen, she knows all about losing things, right, Wen?”", flag:true, why:"Wen is a real person in the room, and the joke puts her on the spot."},
+      " ",{t:"“Ask Wen, she knows all about losing things, right, Wen?”", flag:true, why:"Wen is a real person in the room, and the joke could embarrass her."},
       " ",{t:"“Some of you look like you need coffee. So do I.”", flag:false, why:"Many people share this feeling, and the speaker includes herself."}]},
     {id:"a1u12-l4-x5", after:4, type:"mcq", q:"You will speak to an international group, many in their second or third language. Which humor is most likely to work?", options:[
       {t:"A pun on two English words that sound alike", why:"Wordplay rarely survives translation, so many listeners would miss the pun."},
@@ -1618,7 +1618,7 @@ ICA.addUnit({
       {t:"Skip the topic until you feel calm", why:"If you skip the topic, you avoid it, and that keeps the fear going."},
       {t:"Take a slow breath, say “I’m excited,” and choose a framework", ok:true, why:"You use three tools from the unit here: breathing, reappraisal and a shape."},
       {t:"Tell yourself to calm down, and keep telling yourself until it works", why:"Brooks found that trying to calm down helps less than reappraisal."},
-      {t:"Start talking straight away, before you have time to lose your nerve", why:"It helps more to pause briefly and choose a shape first."}]},
+      {t:"Start talking right away, before you have time to lose your nerve", why:"It helps more to pause briefly and choose a shape first."}]},
     {id:"a1u12-l11-x5", after:7, type:"mcq", q:"In the model for topic 5, which line is the “so what”?", options:[
       {t:"“The coffee machine broke this morning.”", why:"This line gives the facts, so it’s the “what”."},
       {t:"“Mornings may feel slow.”", ok:true, why:"Slow mornings are the reason why the news matters to people."},
@@ -2042,7 +2042,7 @@ ICA.addUnit({
      {t:"Drop all humor, since humor never works in international groups of any kind or size", why:"That goes too far, because kind humor about a shared situation can work."}]},
    {id:"a1u12-q24", lesson:"a1u12-l4", level:2, q:"Why is “Ask Lin, she always loses her keys, right, Lin?” a risky line in a talk?", options:[
      {t:"It is too long for a spoken talk, and it slows down the start too much", why:"The line is short, so length isn’t the problem."},
-     {t:"It puts a real person on the spot, and it may not feel harmless to her", ok:true, why:"The joke may not feel “benign” to Lin, because she’s the target."},
+     {t:"It’s about a real person in the room, and it may not feel harmless to her", ok:true, why:"The joke may not feel “benign” to Lin, because she’s the target."},
      {t:"It is a pun", why:"The line doesn’t play with words, so it isn’t a pun."},
      {t:"Questions to the audience are never allowed in talks, even short informal ones", why:"You’re allowed to ask the audience questions in a talk."}]},
    /* ---- Lesson 5 ---- */
@@ -2229,7 +2229,7 @@ ICA.addUnit({
    {id:"a1u12-q60", lesson:"a1u12-l10", level:2, q:"In the middle of your talk, a loud phone rings. What should you do?", options:[
      {t:"Keep talking over it", why:"People can’t hear you over a loud phone."},
      {t:"Pause, smile, wait, then repeat your last sentence", ok:true, why:"You stay calm, and the repeated sentence brings everyone back to your talk."},
-     {t:"Stop and ask, politely, who owns the phone that is ringing", why:"The question puts someone on the spot in front of everyone."},
+     {t:"Stop and ask, politely, who owns the phone that is ringing", why:"The question embarrasses someone in front of everyone."},
      {t:"Start the talk again from the beginning, so that everyone can follow", why:"You don’t need to go back to the beginning after a short interruption."}]},
    /* ---- Lesson 11 ---- */
    {id:"a1u12-q61", lesson:"a1u12-l11", level:1, q:"In this unit’s practice, how long can you plan before each impromptu topic?", options:[

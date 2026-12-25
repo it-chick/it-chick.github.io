@@ -5237,7 +5237,7 @@ ICA.addUnit({
           "**Two jobs.** ～わけではない can deny an **inference** (お金があれば[幸]{しあわ}せになれるわけではない: money doesn’t automatically bring happiness) or give a **partial denial** ([全部]{ぜんぶ}～わけではない, いつも～わけではない). Words such as 特に, 別に, [必]{かなら}ずしも and だからといって often come with it.",
           "**Related わけ patterns.** ～わけだ: so that’s why (Unit 9). ～わけがない: there’s no way that… ([彼]{かれ}が[嘘]{うそ}をつくわけがない). ～わけにはいかない: I can’t, for social or moral reasons ([約束]{やくそく}したから休むわけにはいかない).",
           "**～ことはない** follows the dictionary form: わざわざ[来]{く}ることはない, [謝]{あやま}ることはない. Polite: ことはありません. It gives advice or comfort to the listener, often with わざわざ or そんなに.",
-          "**～ないことはない** is a weak yes: 食べられないことはない (I can eat it, though I’m not keen). **～たことはない** is the experience pattern with は: 食べたことはない (I’ve never eaten it)."
+          "**～ないことはない** is a weak yes: 食べられないことはない (I can eat it, though I don’t really want to). **～たことはない** is the experience pattern with は: 食べたことはない (I’ve never eaten it)."
         ],
         pro:[
           "**Scope of negation.** [全部]{ぜんぶ}わからなかった is ambiguous in speech between “I understood none of it” and “I didn’t understand all of it”, depending on stress; [全部]{ぜんぶ}わかったわけではない is unambiguous partial negation, and [全然]{ぜんぜん}わからなかった is unambiguous total negation. This is one reason ～わけではない is so common in careful speech and writing.",
