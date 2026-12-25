@@ -213,7 +213,13 @@ var NAMES = {"cat0":["Nacho","Orange cat","茶トラ猫","The barn"],"cat1":["Pe
 function store(){ try { var a = root.ICA.load().arcade; a.pets = a.pets || {}; return a.pets; } catch(e){ return {}; } }
 /* an animal without a walk of its own bounces along: two little hops for every eight frames */
 function hop(n, f){ var a = F3.act(n, "rest", 0), b = {}, k; for (k in a) b[k] = a[k]; b.dy = [0, 2, 3, 1][f % 4]; return b; }
+/* the owner's portrait (24 Dec): a close-up where every head is about equally wide, the face in the middle and a little above the center, with the ears inside.
+   HEAD = in each drawing: the middle of the head, the height of the eyes, the top of the ears, the width of the head. im = the drawing in any color or mood */
+var HEAD = {chick: [9.5, 9, 0, 18], cat0: [16, 5, 0, 14], cat1: [16, 5, 0, 14], cat2: [16, 5, 0, 14], hen: [9, 5, 0, 16], baby0: [7, 7, 0, 14], baby1: [7, 7, 0, 14], baby2: [7, 7, 0, 14], baby3: [7, 7, 0, 14], bluedog: [29, 9, 1, 24], pyrenees: [14, 10, 1, 28], collie: [19, 6, 0, 14], golden: [10, 5, 0, 20], husky: [22, 7.5, 0, 18], dachshund: [23, 5, 0, 16], corgi: [18, 6, 0, 14], poodle: [9, 7, 0, 20], shiba: [19, 6, 0, 14], kuroshiba: [19, 6, 0, 14], hstoat: [7, 6, 0, 16], hstoatw: [7, 6, 0, 16], wolf: [22, 8.5, 0, 18], fox: [22, 7.5, 0, 18], redpanda: [9, 8.5, 0, 20], tanuki: [8.5, 9, 0, 19], moonbear: [17, 10.5, 1, 28], bear: [17, 10.5, 1, 28], hedgehog: [13, 6, 0, 16], squirrel: [18, 7, 1, 16], uribo: [19.5, 5, 0, 16], owl: [8.5, 7.5, 0, 19], shimaenaga: [7.5, 4, 0, 15], momonga: [8, 5.5, 0, 18], rabbit: [8, 9, 0, 16], rabbitw: [8, 9, 0, 16], stoat: [6, 5, 0, 12], ermine: [6, 5, 0, 12], otter: [8, 5, 0, 16], duck: [15.5, 5, 0, 15], frog: [6.5, 2.5, 0, 15], goose: [15, 4, 0, 16], beaver: [8, 5, 0, 16], river: [8, 5, 0, 16], cow: [19.5, 8, 0, 20], sheep: [10.5, 7, 0, 21], pig: [10.5, 6.5, 0, 20]};
+function portrait(c, w, im){ var N = 204, u = N / 34, h = HEAD[w], b = w === "chick" ? 0 : 1, up = h[1] + b - h[2], z = Math.min(31 / h[3], 18 / up), y = Math.max(12.5, Math.min(19, up * z + 1)), g;
+  if (c.width !== N || c.height !== N) c.width = c.height = N; g = c.getContext("2d"); g.clearRect(0, 0, N, N); g.imageSmoothingEnabled = false; g.drawImage(im, N / 2 - (h[0] + b) * z * u, (y - (h[1] + b) * z) * u, im.width * z * u, im.height * z * u); }
 root.Critters = {
+  HEAD: HEAD, portrait: portrait,
   NAMES: NAMES, has: function(n){ return !!NAMES[n]; },
   frame: function(n, mode, f){ var k = n + mode + f; return cache[k] || (cache[k] = mode === "move" && !F3.poses(n).kind ? hop(n, f) : F3.act(n, mode, f)); },
   /* the drawing itself with another face, standing still: "idle" | "happy" | "oops" | "blink" */

@@ -110,7 +110,8 @@
 .pz-tile canvas{width:64px;height:64px;image-rendering:pixelated;background:#f6ead2;border-radius:8px;box-shadow:inset 0 0 0 2px #e2cfae}
 /* items you don't own yet show in full color so you can see what you're buying (owner, 14 Dec 2026) */
 .pz-tile b{font-family:var(--pzvt);font-weight:400;font-size:21px;line-height:1}
-.pz-tile .pz-act{width:100%;min-width:0}
+.pz-tile .pz-act{width:100%;min-width:0;padding:0 4px;letter-spacing:0;box-sizing:border-box}.pz-tile .pz-act.sure .pz-tk{display:none}
+/* the words always fit: prizes.html makes them smaller where a button is too narrow (owner, 26 Dec 2026) */
 .pz-own{font-family:var(--pzpx);font-weight:700;font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:var(--pzSoft);line-height:1}
 .pz-tile.worn .pz-own{color:var(--pzOn)}
 
@@ -170,5 +171,5 @@
 .pz-dlg label{font-family:var(--pzpx);font-size:.8em;text-transform:uppercase}.pz-dlg input{width:100%;min-height:46px;padding:6px 10px;text-align:center;font:inherit;font-size:1.1em;color:var(--pzInk);background:var(--pzRow);border:3px solid var(--pzEdge);border-radius:8px}.pz-dlg .pz-act{min-width:130px}
 .pz-dlg [hidden]{display:none}
 /* the strip to the meadow on the Arcade home */
-.pz-hub.md-hub canvas{width:44px;height:52px;flex:none;image-rendering:pixelated;background:#a8d68c;border:2px solid var(--pzEdge);border-radius:4px}
+.pz-hub.md-hub canvas{object-fit:contain;width:50px;height:50px;flex:none;image-rendering:pixelated;background:#a8d68c;border:2px solid var(--pzEdge);border-radius:4px}
 #t-pal{grid-column:1/-1}

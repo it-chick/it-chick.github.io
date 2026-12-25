@@ -37,41 +37,82 @@ var CHICK = [
 "....KyyYYYYYYyyK....",
 ".....KKKKKKKKKK.....",
 "......KOK..KOK......"];
-/* Mugi, standing: dark hair, round glasses, cream shirt, dark knit vest, wide brown trousers, mustard socks, loafers. Single-letter palette keys; "Cr" is written as "C" here. Shoulder-length hair; no bag (brown on brown did not read). */
+/* Mugi, standing (20 x 32): since 26 Dec 2026 the same Mugi as at the start of the Arcade (MUGI_HI below: art by the owner with Gemini), cut to the size the games use. Single-letter palette keys; "Cr" is written as "C" here. */
 var MUGI = [
-".......KKKKKK.......",
-".....KKHHHHHHKK.....",
-"....KHHhhHHHHHHK....",
-"...KHHhHHHHHHHHHK...",
-"...KHHHHHHHHHHHHK...",
+"......KKKKKKKK......",
+"....KKHHHHHHHHKK....",
+"...KHHhhhHHHHHHHK...",
+"..KHHhHHHHHHHHHHHK..",
 "..KHHHHHHHHHHHHHHK..",
-"..KHHHSHHHHSSHHHHK..",
-"..KHHSSSSSSSSSSHHK..",
-"..KHSFFFSSSSFFFSHK..",
-"..KHFSESFFFFSESFHK..",
-"..KHFSESFSSFSESFHK..",
-"..KHSFFFSSSSFFFSHK..",
-"..KHHPSSSssSSSPHHK..",
-"..KHHHSSSSSSSSHHHK..",
-".KHHHHKSSSSSSKHHHHK.",
-".KHHHKCCWCCWCCKHHHK.",
-"..KHKCCVVVVVVCCKHK..",
-"...KCCVVvVVvVVCCK...",
+".KHHHHHHHHHHHHHHHHK.",
+".KHHHSSHHHHHHSSHHHK.",
+".KHHSSSSSHHSSSSSHHK.",
+".KHHSFFFSSSSFFFSHHK.",
+".KHHFSWEFFFFWESFHHK.",
+".KHHFSEEFSSFEESFHHK.",
+".KHHSFFFSSSSFFFSHHK.",
+".KHHSPPSSssSSPPSHHK.",
+"KHHHHHSSSSSSSSHHHHHK",
+"KHHHHHKKsSSsKKHHHHHK",
+"KKKKKCVWWVVWWVCKKKKK",
 "...KCCVVVVVVVVCCK...",
-"...KSCVVVVVVVVCSK...",
-"....KcVVVVVVVVcK....",
+"...KCCVVVVVVVVCCK...",
+"...KCCVVVVVVVVCCK...",
+"...KcCVvVvVvVvCcK...",
+"...KSKCCcCCcCCKSK...",
+"....KKTTTTTTTTKK....",
 "....KTTTTTTTTTTK....",
-"....KTTTTTTTTTTK....",
-"....KTTTTtTTTTTK....",
-"...KTTTTTtTTTTTTK...",
-"...KTTTTKtKTTTTTK...",
-"..KTTTTTK.KTTTTTTK..",
-"..KTTTTTK.KTTTTTTK..",
-"..KKKKKKK.KKKKKKKK..",
-"....KMMK...KMMK.....",
-"...KLLLLK.KLLLLK....",
-"...KKKKKK.KKKKKK...."];
+"...KTTTTTttTTTTTK...",
+"...KTTTTTttTTTTTK...",
+"...KTTTTTttTTTTTK...",
+"..KTTTTTtKKtTTTTTK..",
+"..KTTTTttKKttTTTTK..",
+"..KKKKKKKKKKKKKKKK..",
+"....KMMK....KMMK....",
+"...KLLLLK..KLLLLK...",
+"...KKKKKK..KKKKKK..."];
 function variant(base, edits){ var g = base.slice(); edits.forEach(function(e){ var r = g[e[0]].split(""); for (var i = 0; i < e[2].length; i++) if (e[2][i] !== "_") r[e[1] + i] = e[2][i]; g[e[0]] = r.join(""); }); return g; }
+/* Mugi blinks and smiles (25 Dec 2026): the same drawing with other eyes. */
+var MUGI_BLINK = variant(MUGI, [[9, 5, "SSS"], [10, 5, "SEE"], [9, 12, "SSS"], [10, 12, "EES"]]), MUGI_HAPPY = variant(MUGI, [[9, 5, "SES"], [10, 5, "ESE"], [9, 12, "SES"], [10, 12, "ESE"]]);
+/* Mugi at the start of the Arcade (28 x 32): standing, and saying hello with one hand. Art by the owner with Gemini (25 Dec 2026), the seam of the trousers put in the middle. */
+var MUGI_HI = [
+"..........KKKKKKKK..........",
+"........KKHHHHHHHHKK........",
+".......KHHhhhHHHHHHHK.......",
+"......KHHhHHHHHHHHHHHK......",
+"......KHHHHHHHHHHHHHHK......",
+".....KHHHHHHHHHHHHHHHHK.....",
+".....KHHHSSHHHHHHSSHHHK.....",
+".....KHHSSSSSHHSSSSSHHK.....",
+".....KHHSFFFSSSSFFFSHHK.....",
+".....KHHFSWEFFFFWESFHHK.....",
+".....KHHFSEEFSSFEESFHHK.....",
+".....KHHSFFFSSSSFFFSHHK.....",
+".....KHHSPPSSssSSPPSHHK.....",
+"....KHHHHHSSSSSSSSHHHHHK....",
+"...KHHHHHHKKsSSsKKHHHHHHK...",
+"....KKKKKCVWWVVWWVCKKKKK....",
+".......KCCVVVVVVVVCCK.......",
+".......KCCVVVVVVVVCCK.......",
+".......KCCVVVVVVVVCCK.......",
+".......KcCVvVvVvVvCcK.......",
+".......KSKCCcCCcCCKSK.......",
+"........KKTTTTTTTTKK........",
+"........KTTTTTTTTTTK........",
+".......KTTTTTttTTTTTK.......",
+".......KTTTTTttTTTTTK.......",
+".......KTTTTTttTTTTTK.......",
+"......KTTTTTtKKtTTTTTK......",
+"......KTTTTttKKttTTTTK......",
+"......KKKKKKKKKKKKKKKK......",
+"........KMMK....KMMK........",
+".......KLLLLK..KLLLLK.......",
+".......KKKKKK..KKKKKK......."];
+var MUGI_HI_WAVE = [
+  [[11, 0, ".....KHHSFFFSSSSFFFSHHKKK..."], [12, 0, ".....KHHSPPSSssSSPPSHHKSSK.."], [13, 0, "....KHHHHHSSSSSSSSHHHHKSSK.."], [14, 0, "...KHHHHHHKKsSSsKKHHHKKCcK.."], [15, 0, "....KKKKKCVWWVVWWVCKKKCCK..."], [16, 0, ".......KCCVVVVVVVVCCKCCcK..."], [17, 0, ".......KCCVVVVVVVVKCCCcK...."], [18, 0, ".......KCCVVVVVVVVKKKKK....."], [19, 0, ".......KcCVvVvVvVvK........."], [20, 0, ".......KSKCCcCCcCCK........."], [21, 0, "........KKTTTTTTTTK........."]],
+  [[11, 0, ".....KHHSFFFSSSSFFFSHHK.KK.."], [12, 0, ".....KHHSPPSSssSSPPSHHKKSSK."], [13, 0, "....KHHHHHSSSSSSSSHHHHHKSSK."], [14, 0, "...KHHHHHHKKsSSsKKHHHHKKCcK."], [15, 0, "....KKKKKCVWWVVWWVCKKKKCCK.."], [16, 0, ".......KCCVVVVVVVVCCKKCCcK.."], [17, 0, ".......KCCVVVVVVVVKCCCCcK..."], [18, 0, ".......KCCVVVVVVVVKKKKKK...."], [19, 0, ".......KcCVvVvVvVvK........."], [20, 0, ".......KSKCCcCCcCCK........."], [21, 0, "........KKTTTTTTTTK........."]],
+  [[9, 0, ".....KHHFSESFFFFSESFHHK....."], [10, 0, ".....KHHFESEFSSFESEFHHK....."], [11, 0, ".....KHHSFFFSSSSFFFSHHK..KK."], [12, 0, ".....KHHSPPSSPPSSPPSHHK.KSSK"], [13, 0, "....KHHHHHSSSSSSSSHHHHHKKSSK"], [14, 0, "...KHHHHHHKKsSSsKKHHHHHKCCK."], [15, 0, "....KKKKKCVWWVVWWVCKKKKCCcK."], [16, 0, ".......KCCVVVVVVVVCCKKCCcK.."], [17, 0, ".......KCCVVVVVVVVKCCCCcK..."], [18, 0, ".......KCCVVVVVVVVKKKKKK...."], [19, 0, ".......KcCVvVvVvVvK........."], [20, 0, ".......KSKCCcCCcCCK........."], [21, 0, "........KKTTTTTTTTK........."]],
+  [[9, 0, ".....KHHFSESFFFFSESFHHK....."], [10, 0, ".....KHHFESEFSSFESEFHHK..KK."], [11, 0, ".....KHHSFFFSSSSFFFSHHK.KSSK"], [12, 0, ".....KHHSPPSSPPSSPPSHHK.KSSK"], [13, 0, "....KHHHHHSSSSSSSSHHHHHKCCK."], [14, 0, "...KHHHHHHKKsSSsKKHHHHHKCCK."], [15, 0, "....KKKKKCVWWVVWWVCKKKKCCcK."], [16, 0, ".......KCCVVVVVVVVCCKKCCcK.."], [17, 0, ".......KCCVVVVVVVVKCCCCcK..."], [18, 0, ".......KCCVVVVVVVVKKKKKK...."], [19, 0, ".......KcCVvVvVvVvK........."], [20, 0, ".......KSKCCcCCcCCK........."], [21, 0, "........KKTTTTTTTTK........."]]];
 var CHICK_STEP = variant(CHICK, [[19, 6, "..KOK.KOK..."]]);
 var CHICK_HAPPY = variant(CHICK, [[8, 5, "WKY"], [9, 5, "KYK"], [8, 12, "WKY"], [9, 12, "KYK"]]);
 var CHICK_WINGS = variant(CHICK_HAPPY, [[9, 0, "K"], [10, 0, "KY"], [9, 19, "K"], [10, 18, "YK"], [11, 0, ".K"], [11, 18, "K."]]);
@@ -86,7 +127,7 @@ var SP = {};
 function sprites(){
   if (SP.chick) return;
   SP.chick = sprite(CHICK); SP.step = sprite(CHICK_STEP); SP.happy = sprite(CHICK_HAPPY); SP.wings = sprite(CHICK_WINGS); SP.bonk = sprite(CHICK_BONK);
-  SP.mugi = sprite(MUGI);
+  SP.mugi = sprite(MUGI); SP.mugiBlink = sprite(MUGI_BLINK); SP.mugiHappy = sprite(MUGI_HAPPY); SP.mugiHi = sprite(MUGI_HI); SP.mugiWave = MUGI_HI_WAVE.map(function(d){ return sprite(MUGI_HI.map(function(r, i){ var e = d.filter(function(q){ return q[0] === i; })[0]; return e ? e[2] : r; })); });
 }
 
 /* ---------- tiles, drawn with a tiny pixel pen ---------- */
@@ -180,23 +221,41 @@ function pond(t){
   g.drawImage(P.c, 0, 0);
   if (!RM) P.balls.forEach(function(b, i){ if (Math.floor(t / 650 + i * 1.7) % 4 === 0) px(Math.round(b[0]) + 4, Math.round(b[1]) - 1, 1, 1, C.W); });
 }
-function building(X, Y, w, h){   // the Academy: cream walls, tiled roof, a < > sign with the chick, windows, door, two potted plants
-  var wy = Y + 9;
-  px(X, wy, w, h - 9, C.wall);
-  for (var r = wy + 4; r < Y + h - 3; r += 5) for (var c = X + 1 + ((r / 5) % 2) * 4; c < X + w - 2; c += 9) px(c, r, 4, 1, C.wall2);
-  px(X, Y + h - 3, w, 3, C.wall2); px(X, wy, 1, h - 9, C.K); px(X + w - 1, wy, 1, h - 9, C.K); px(X, Y + h - 1, w, 1, C.K);
-  for (var i = 0; i < 10; i++){ var rx = X - 3 + i, rw = w + 6 - i * 2; px(rx, wy - i, rw, 1, i % 3 === 0 ? C.roof3 : i % 3 === 1 ? C.roof : C.roof2); px(rx, wy - i, 1, 1, C.K); px(rx + rw - 1, wy - i, 1, 1, C.K); }
-  px(X - 3, wy, w + 6, 1, C.K); px(X + 7, Y - 1, w - 14, 1, C.K);
-  var sx = X + w / 2 - 10, sy = wy + 2;
-  px(sx, sy, 20, 9, C.W); px(sx, sy, 20, 1, C.K); px(sx, sy + 8, 20, 1, C.K); px(sx, sy, 1, 9, C.K); px(sx + 19, sy, 1, 9, C.K);
-  [[3, 4], [4, 3], [4, 5], [5, 2], [5, 6]].forEach(function(p){ px(sx + p[0], sy + p[1], 1, 1, C.F); });
-  [[16, 4], [15, 3], [15, 5], [14, 2], [14, 6]].forEach(function(p){ px(sx + p[0], sy + p[1], 1, 1, C.F); });
-  px(sx + 8, sy + 2, 4, 5, C.Y); px(sx + 8, sy + 3, 1, 1, C.K); px(sx + 11, sy + 3, 1, 1, C.K); px(sx + 9, sy + 4, 2, 1, C.O); px(sx + 9, sy + 1, 1, 1, C.Y);
-  for (var k = 0; k < 2; k++){ var wx = X + 5 + k * (w - 16);
-    px(wx, wy + 13, 6, 7, C.win); px(wx + 1, wy + 14, 2, 2, C.win2); px(wx, wy + 13, 6, 1, C.K); px(wx, wy + 19, 6, 1, C.K); px(wx, wy + 13, 1, 7, C.K); px(wx + 5, wy + 13, 1, 7, C.K); px(wx + 3, wy + 14, 1, 5, C.K); px(wx - 1, wy + 20, 8, 1, C.wall2); }
-  var dx = X + w / 2 - 5; px(dx, Y + h - 13, 10, 12, C.door); px(dx + 5, Y + h - 12, 1, 11, C.door2); px(dx, Y + h - 13, 10, 1, C.K); px(dx, Y + h - 13, 1, 12, C.K); px(dx + 9, Y + h - 13, 1, 12, C.K); px(dx + 3, Y + h - 7, 1, 1, C.Y); px(dx + 6, Y + h - 7, 1, 1, C.Y);
-  [dx - 6, dx + 12].forEach(function(px0){ px(px0, Y + h - 5, 4, 4, C.pot); px(px0, Y + h - 5, 4, 1, C.K); blob(px0 + 2, Y + h - 8, 3, 3, C.bm, C.K); px(px0 + 1, Y + h - 9, 1, 1, C.bl); });
-}
+/* ---------- the IT CHICK Academy (painted anew 26 Dec 2026, owner: nicer than the plain house) ---------- */
+function ob(x, y, w, h, c){ px(x - 1, y - 1, w + 2, h + 2, "#3b2419"); px(x, y, w, h, c); }
+var RF = ["#e08a5c", "#d2643f", "#c2573a", "#a8482f"];
+/* the head of the Academy, from the logo: a round face with glasses, book-shaped brackets beside it */
+function crest(cx, cy, r){ blob(cx, cy, r, r, "#fff6e0", "#3b2419"); var s = r > 6 ? ["..YY.Y..", "...YY...", ".YYYYYY.", "YYYYYYYY", "YFFYYFFY", "YFKYYKFY", "PFFOOFFP", "YYYOOYYY", ".YYYYYY."] : [".YY..", "YYYYY", "KYYYK", "YYOYY", ".YYY."], pal = {Y: "#ffd65c", F: "#8c5c3e", K: "#2b1a12", O: "#f28434", P: "#f6968c"}; s.forEach(function(q, b){ for (var a = 0; a < q.length; a++) if (pal[q[a]]) px(cx - (q.length >> 1) + a, cy - (s.length >> 1) + b, 1, 1, pal[q[a]]); }); }
+function bracket(x, y, d, n){ for (var k = 0; k < n * 2 - 1; k++){ var o = n - 1 - Math.abs(k - n + 1); px(x + (d < 0 ? n - 1 - o : o), y + k, 2, 1, "#8c4a2e"); } }
+/* a tall window with a round top and warm light; books or curtains inside */
+function arch(x, y, w, h, k){ ob(x + 2, y, w - 4, 4, "#ffe07a"); ob(x, y + 3, w, h - 3, "#ffe07a"); px(x + 1, y + 2, w - 2, 2, "#ffe07a"); px(x, y + 2, 1, 1, "#3b2419"); px(x + w - 1, y + 2, 1, 1, "#3b2419"); px(x + 2, y + 1, 2, 3, "#fff6cc"); if (k) for (var i = 0; i < w - 1; i += 2) px(x + i, y + h - 4 - (i % 3), 2, 4 + (i % 3), ["#c0503c", "#4a7fb5", "#5e9e58", "#8a5a9e"][(i / 2) % 4]); px(x + (w >> 1), y, 1, h, "#8c5c3e"); px(x, y + (h >> 1) + 1, w, 1, "#8c5c3e"); }
+function wall(x, y, w, h, s){ ob(x, y, w, h, "#fbeccb"); for (var r = 3; r < h - 2; r += 5) for (var c = 2 + (r + s) % 3 * 3; c < w - 4; c += 9) px(x + c, y + r, 4, 1, "#ecd6a8"); px(x + w - 3, y, 3, h, "#ecd6a8"); px(x, y + h - 4, w, 4, "#c9b8a6"); px(x, y + h - 4, w, 1, "#a8968a"); for (c = 4; c < w; c += 7) px(x + c, y + h - 3, 1, 3, "#a8968a"); }
+function eaves(x, y, w, n, k){ for (var i = 0; i < n; i++){ var a = Math.round(x + i * k), b = Math.round(w - i * k * 2); px(a - 1, y - i, b + 2, 1, "#3b2419"); px(a, y - i, b, 1, RF[i % 4 === 0 ? 3 : i > n - 3 ? 0 : i % 2 ? 1 : 2]); } px(Math.round(x + n * k) - 1, y - n, Math.round(w - n * k * 2) + 2, 1, "#3b2419"); px(x - 2, y, w + 4, 2, "#3b2419"); px(x - 1, y, w + 2, 1, "#ffd65c"); }
+/* cx = the middle of the door, y = the foot of the steps; about 104 wide and 84 high. t = seconds (flag, smoke), faces = up to two pictures of friends for the windows */
+function academy(cx, y, t, faces){ cx = Math.round(cx); y = Math.round(y); var i, f = RM ? 0 : Math.floor((t || 0) * 3) % 2, G = y - 3; shadow(cx, y - 1, 52, 4);
+  /* the turret on the left */
+  wall(cx - 50, G - 41, 18, 41, 1); for (i = 0; i < 21; i++){ var w = Math.round(12 - i * .56); px(cx - 41 - w - 1, G - 42 - i, w * 2 + 3, 1, "#3b2419"); px(cx - 41 - w, G - 42 - i, w * 2 + 1, 1, RF[i % 5 === 0 ? 3 : i % 5 > 2 ? 1 : 2]); px(cx - 41 - w, G - 42 - i, Math.max(1, w >> 1), 1, RF[i % 5 === 0 ? 2 : 0]); } px(cx - 54, G - 42, 27, 2, "#3b2419"); px(cx - 53, G - 42, 25, 1, "#ffd65c");
+  px(cx - 41, G - 73, 1, 10, "#3b2419"); for (i = 0; i < 9; i++) px(cx - 40 + i, G - 73 + (i > 4 ? f : 0), 1, 6 - (i > 6 ? 2 : 0), i % 9 < 1 ? "#3b2419" : "#ffd65c"); arch(cx - 45, G - 34, 8, 12); px(cx - 46, G - 21, 10, 2, "#3b2419"); px(cx - 45, G - 21, 8, 1, "#a87650"); [0, 3, 6].forEach(function(q, k){ px(cx - 45 + q, G - 23, 2, 2, ["#f6968c", "#fffcf0", "#ffd65c"][k]); });
+  /* the observatory on the right */
+  wall(cx + 32, G - 29, 19, 29, 2); for (i = 0; i <= 12; i++){ w = Math.round(Math.sqrt(1 - i * i / 169) * 11); px(cx + 41 - w - 1, G - 31 - i, w * 2 + 3, 1, "#3b2419"); px(cx + 41 - w, G - 31 - i, w * 2 + 1, 1, "#4f9aa0"); px(cx + 41 - w + 1, G - 31 - i, Math.max(1, Math.round(w * .5)), 1, "#7cc4c2"); px(cx + 41 + w - 2, G - 31 - i, 3, 1, "#357278"); } px(cx + 41 - 5, G - 44, 11, 1, "#3b2419"); px(cx + 29, G - 31, 25, 2, "#3b2419"); px(cx + 30, G - 31, 23, 1, "#ffd65c");
+  px(cx + 41, G - 43, 5, 11, "#241a3c"); px(cx + 42, G - 41, 1, 1, "#fff6d6"); px(cx + 44, G - 38, 1, 1, "#ffd65c"); for (i = 0; i < 9; i++){ px(cx + 43 + i, G - 41 - i, 5, 4, "#3b2419"); } for (i = 0; i < 9; i++) px(cx + 44 + i, G - 40 - i, 3, 2, i > 6 ? "#ffd65c" : "#8a5a9e"); blob(cx + 41, G - 17, 5, 5, "#ffe07a", "#3b2419"); px(cx + 41, G - 21, 1, 9, "#8c5c3e"); px(cx + 37, G - 17, 9, 1, "#8c5c3e"); px(cx + 38, G - 20, 2, 2, "#fff6cc");
+  /* the two wings with the library windows */
+  ob(cx + 21, G - 47, 6, 14, "#b87a60"); px(cx + 20, G - 49, 8, 2, "#3b2419"); px(cx + 21, G - 48, 6, 1, "#8c4234"); [-33, 15].forEach(function(d, k){ wall(cx + d, G - 26, 19, 26, k); eaves(cx + d - 2, G - 27, 23, 11, k ? .2 : .2); arch(cx + d + 4, G - 21, 11, 15, !(faces && faces[k])); if (faces && faces[k]){ var im = faces[k]; g.save(); g.beginPath(); g.rect(cx + d + 4, G - 17, 11, 11); g.clip(); g.drawImage(im, 0, 0, im.width, 13, Math.round(cx + d + 9.5 - im.width / 2), G - 16, im.width, 13); g.restore(); } });
+  /* the hall in the middle: gable with a gold edge, the chick of the logo, the door under an open book */
+  wall(cx - 15, G - 41, 31, 41, 0); for (i = 0; i < 21; i++){ w = Math.round(20 - i * .95); px(cx - w - 1, G - 41 - i, w * 2 + 3, 1, "#3b2419"); px(cx - w, G - 41 - i, w * 2 + 1, 1, "#ffd65c"); px(cx - w + 2, G - 41 - i, Math.max(0, w * 2 - 3), 1, "#3b2419"); px(cx - w + 3, G - 41 - i, Math.max(0, w * 2 - 5), 1, "#fbeccb"); } px(cx - 21, G - 41, 43, 2, "#3b2419"); px(cx - 20, G - 41, 41, 1, "#ffd65c");
+  crest(cx, G - 43, 8); bracket(cx - 14, G - 34, -1, 3); bracket(cx + 11, G - 34, 1, 3); px(cx - 6, G - 32, 13, 1, "#ecd6a8");
+  px(cx, G - 68, 1, 7, "#3b2419"); px(cx - 4, G - 65, 9, 1, "#3b2419"); ["..kk....", ".kYYk...", "kOYYYkk.", ".kYYYYYk", ".kYYYYk.", "..kkkk.."].forEach(function(q, b){ for (var a = 0; a < 8; a++) if (q[a] !== ".") px(cx - 3 + a, G - 74 + b, 1, 1, {k: "#3b2419", Y: "#ffd65c", O: "#f28434"}[q[a]]); });
+  ob(cx - 7, G - 17, 15, 17, "#6e4630"); ob(cx - 5, G - 20, 11, 4, "#6e4630"); px(cx - 5, G - 18, 11, 3, "#ffe07a"); px(cx - 3, G - 19, 7, 1, "#ffe07a"); px(cx - 7, G - 15, 15, 1, "#3b2419"); px(cx - 7, G - 14, 7, 14, "#a86a3e"); px(cx + 1, G - 14, 7, 14, "#a86a3e"); px(cx, G - 14, 1, 14, "#3b2419"); [-6, 2].forEach(function(d){ px(cx + d, G - 12, 5, 4, "#8c5232"); px(cx + d, G - 6, 5, 4, "#8c5232"); }); px(cx - 2, G - 7, 1, 2, "#ffd65c"); px(cx + 2, G - 7, 1, 2, "#ffd65c");
+  px(cx - 12, G - 25, 25, 4, "#3b2419"); px(cx - 11, G - 23, 23, 2, "#c0503c"); [-1, 1].forEach(function(d){ for (i = 0; i < 11; i++){ var X = d < 0 ? cx - 1 - i : cx + 1 + i, q = i < 2 ? 1 : i < 5 ? 0 : i < 9 ? 0 : 1; px(X, G - 28 + q, 1, 5, "#fffdf4"); px(X, G - 29 + q, 1, 1, "#3b2419"); if (i > 1 && i < 10){ px(X, G - 26 + q, 1, 1, "#c9b8a6"); } } }); px(cx, G - 27, 1, 5, "#3b2419"); px(cx - 13, G - 28, 1, 6, "#3b2419"); px(cx + 13, G - 28, 1, 6, "#3b2419");
+  /* steps, lanterns, ivy, hedges */
+  ob(cx - 10, G, 21, 2, "#d8cabb"); ob(cx - 13, G + 2, 27, 2, "#c9b8a6"); px(cx - 13, G + 2, 27, 1, "#e6dccf"); [-12, 11].forEach(function(d){ ob(cx + d, G - 15, 2, 4, "#ffe07a"); px(cx + d - 1, G - 17, 4, 1, "#3b2419"); });
+  [[-49, -6, 5], [-47, -11, 4], [-49, -15, 3], [-46, -4, 4], [-49, -20, 2], [-35, -3, 4], [-34, -8, 2]].forEach(function(q){ blob(cx + q[0], G + q[1], q[2] - 1, q[2] - 1, "#4e8f4a", null); px(cx + q[0] - 1, G + q[1] - 1, 1, 1, "#86c072"); }); [[-26, 7], [-19, 5], [21, 5], [28, 7], [44, 6]].forEach(function(q, k){ blob(cx + q[0], G - 1, q[1], 4, "#5e9e58", "#2f5a38"); px(cx + q[0] - 3, G - 3, 3, 1, "#8cc878"); px(cx + q[0] + 1, G - 2, 1, 1, ["#f6968c", "#ffd65c", "#fffcf0"][k % 3]); px(cx + q[0] - 1, G, 1, 1, ["#ffd65c", "#fffcf0", "#f6968c"][k % 3]); });
+  for (i = 0; i < 3; i++){ var u = ((RM ? .3 : (t || 0) * .3) + i / 3) % 1, r = Math.round(1.5 + u * 3); blob(Math.round(cx + 24 + Math.sin(u * 4 + i) * 2 + u * 5), Math.round(G - 52 - u * 16), r, Math.max(1, Math.round(r * .8)), "#fffcf4", null); } }
+/* the same Academy, small: for the maps of the welcome and of Chick Code (X, Y = top left; as wide and high as its tiles) */
+function building(X, Y, w, h){ var c = Math.round(X + w / 2), G = Math.round(Y + h) - 1, i, hw = Math.min(11, Math.round(w * .19)), side = Math.round(w / 2) - 1, top = Math.min(h - 13, 25), low = Math.min(17, h - 12); shadow(c, G, side, 2);
+  [[c - side, side - hw + 1], [c + hw, side - hw + 1]].forEach(function(b, k){ wall(b[0], G - low, b[1], low, k); for (i = 0; i < 7; i++){ px(b[0] - 2 + (k ? 0 : i >> 1), G - low - 1 - i, b[1] + 3 - (i >> 1), 1, "#3b2419"); px(b[0] - 1 + (k ? 0 : i >> 1), G - low - 1 - i, b[1] + 1 - (i >> 1), 1, RF[i ? i % 3 : 3]); } px(b[0] - 1 + (k ? 0 : 3), G - low - 8, b[1] - 1, 1, "#3b2419"); var n = b[1] > 26 ? 2 : 1; for (i = 0; i < n; i++){ var wx = Math.round(b[0] + b[1] * (i + .5) / n) - 4; ob(wx, G - low + 4, 8, 8, "#ffe07a"); px(wx + 1, G - low + 3, 6, 1, "#3b2419"); px(wx + 4, G - low + 4, 1, 8, "#8c5c3e"); px(wx, G - low + 8, 8, 1, "#8c5c3e"); px(wx + 1, G - low + 5, 2, 2, "#fff6cc"); } });
+  wall(c - hw, G - top + 1, hw * 2, top - 1, 0); for (i = 0; i < 12; i++){ var q = Math.max(0, Math.round((hw + 3) * (1 - i / 12))); px(c - q - 1, G - top - i, q * 2 + 2, 1, "#3b2419"); px(c - q, G - top - i, q * 2, 1, i < 1 ? "#ffd65c" : RF[i % 4]); } crest(c, G - top + 2, 5); px(c, G - top - 13, 1, 2, "#ffd65c");
+  ob(c - 5, G - 11, 10, 11, "#a86a3e"); px(c - 4, G - 13, 8, 1, "#3b2419"); px(c - 4, G - 12, 8, 2, "#ffe07a"); px(c, G - 10, 1, 10, "#3b2419"); px(c - 2, G - 5, 1, 1, "#ffd65c"); px(c + 2, G - 5, 1, 1, "#ffd65c"); [c - hw - 3, c + hw + 2].forEach(function(p){ blob(p, G - 2, 3, 3, "#5e9e58", "#2f5a38"); px(p - 1, G - 3, 1, 1, "#f6968c"); }); }
 function goal(X, Y, t){
   var on = RM || Math.floor(t / 300) % 2;
   px(X + 9, Y + 3, 2, 14, on ? C.W : C.Y); px(X + 3, Y + 9, 14, 2, on ? C.W : C.Y); px(X + 7, Y + 7, 6, 6, C.Y); px(X + 8, Y + 8, 4, 4, C.W);
@@ -237,9 +296,9 @@ function yarn(col, size, flat, outline){
   rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var p = pal[r[i]]; if (!p) continue; q.fillStyle = p; q.fillRect(i, j, 1, 1); } });
   return (yarnC[k] = c);
 }
-window.ChickPix = {bigTree: bigTree, W: W, YARN12: YARN12, YARN10: YARN10, yarn: yarn, H: H, T: T, RM: RM, C: C, SP: SP, CHICK: CHICK, MUGI: MUGI, PATHS: null,
+window.ChickPix = {bigTree: bigTree, academy: academy, W: W, YARN12: YARN12, YARN10: YARN10, yarn: yarn, H: H, T: T, RM: RM, C: C, SP: SP, CHICK: CHICK, MUGI: MUGI, PATHS: null,
   use: function(ctx, map){ g = ctx; if (map) lvlRef = {map: map}; }, setMap: function(map){ lvlRef = {map: map}; },
   sprite: sprite, sprites: function(){ sprites(); return SP; }, variant: variant,
   px: px, blob: blob, shadow: shadow, hash: hash, grass: grass, pathTile: pathTile, bush: bush, tree: tree, flowers: flowers,
-  puddle: puddle, pond: pond, building: building, goal: goal, grain: grain};
+  puddle: puddle, pond: pond, building: building, crest: crest, goal: goal, grain: grain};
 })();

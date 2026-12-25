@@ -19,7 +19,7 @@ var MQ = root.matchMedia ? root.matchMedia("(prefers-reduced-motion: reduce)") :
 R.reduced = function(){ return !!(MQ && MQ.matches); };
 
 /* ---------- palette: Chick Code's colors (shared/chickpix.js), plus a few for the arcade screen ---------- */
-R.PAL = {ink:"#3b2419", night:"#2b1a12", night2:"#22140e", dot:"#3f2a1f", wood:"#8c5c3e", wood2:"#a8744f", woodDk:"#6e4630",
+R.PAL = {ink:"#3b2419", night:"#1c1636", night2:"#120e24", dot:"#2d2450", wood:"#8c5c3e", wood2:"#a8744f", woodDk:"#6e4630",
   gold:"#ffd65c", gold2:"#ecaa3e", orange:"#f28434", pink:"#f6968c", cream:"#fffcf0", paper:"#f6ead2", paper2:"#e2cfae",
   stone:"#8d8079", stone2:"#6f635d", stone3:"#a99d95", teal:"#7cc4c2", sage:"#a3c79a", red:"#e0583a"};
 

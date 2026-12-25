@@ -155,7 +155,7 @@ P.PALS = [
   {id: "p-goose", of: "goose", name: "Goldie", what: "Golden goose", price: 500, c: ["#d6ab5a", "#eed28c", "#fdf4d2"], lo: .66, hi: 1, cool: 60}
 ];
 /* the house in the meadow (owner: 1,000 tickets, 25 Dec 2026) with the room inside */
-P.PLACES = [{id: "house", name: "The house", price: 1000}];
+P.PLACES = [{id: "house", name: "IT CHICK Academy", price: 1000}];
 var BY = {};
 P.MUSIC.forEach(function(x){ x.kind = "music"; BY[x.id] = x; });
 P.STICKERS.forEach(function(x){ x.kind = "sticker"; BY[x.id] = x; });

@@ -13,8 +13,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
-<link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
-<link rel="stylesheet" href="retro.css?v=ha4bb02f79e">
+<link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
+<link rel="stylesheet" href="retro.css?v=h77ac072d00">
 <style>
 /* Coop Corners' own bits on top of the retro shell (retro.css): the text layer over the canvas (question strip, the four
    answer signs, the reading and answer cards), the thumb pad, the course picker and the question list on the results.
@@ -103,17 +103,20 @@ html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justi
 @media (prefers-reduced-motion:reduce){.cc-card .cgo:active{transform:none}}
 .cc-rules{padding-left:1.1em;display:grid;gap:.3em}
 </style>
-<script src="../shared/engine.js?v=ha4596cf4dc"></script>
+<script src="../shared/engine.js?v=hec96b0d9ef"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
 <script src="../shared/chipmusic-styles.js?v=hd8deddb4ed"></script>
-<script src="../shared/arcadefx.js?v=he31a841fad"></script>
-<script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
-<script src="../shared/prizes.js?v=hd9f3f3c9c7"></script>
-<script src="retro.js?v=h19671f8dfb"></script>
+<script src="../shared/arcadefx.js?v=h61b5709bc7"></script>
+<script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
+<script src="../shared/prizes.js?v=he45f933942"></script>
+<script src="../shared/gamesystem.js?v=h7d89397754"></script>
+<script src="retro.js?v=h6bd2517e2b"></script>
 <script src="coop.js?v=hf657f32faa"></script>
+<link rel="stylesheet" href="os.css?v=h2a6e97736f">
+<link rel="stylesheet" href="osgame.css?v=hbd1c4f054b">
 </head>
-<body>
+<body class="os og">
 <h1 class="sr-only">Coop Corners</h1>
 <main class="wrap rg" id="app"><p class="muted">Loading…</p></main>
 <noscript><p style="padding:16px">Coop Corners needs JavaScript to run.</p></noscript>
@@ -124,5 +127,6 @@ ICA.topbar("Coop Corners");
 ICA.applySettings && ICA.applySettings();
 CoopCorners.mount();
 </script>
+<script src="os.js?v=h207f8c2fa4"></script>
 </body>
 </html>

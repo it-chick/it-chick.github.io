@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v360";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v361";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -148,8 +148,10 @@ ICA.loadingDone = function(ui){ setTimeout(function(){ if (ui.melt) return ui.me
 ICA.loadingScreen = function(pixel){
   var d = document.createElement("div"); d.className = "loadscr" + (pixel ? " px" : ""); d.setAttribute("role", "status");
   d.innerHTML = '<img src="' + ICA.base + 'shared/mascot/' + (pixel ? 'pixel/mugi-px-think.webp' : 'think.webp') + '" alt="">' +
-    '<b>' + (pixel ? 'LOADING...' : 'Getting your lessons ready…') + '</b><span class="lbar"><i></i></span><span class="lc small muted"></span>';
-  if (pixel){ var th = document.documentElement.getAttribute("data-theme"); if (th === "dark" || th !== "light" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) d.className += " dk"; d.innerHTML = '<div class="lcard">' + d.innerHTML + '</div>'; if (window.GameSystem && GameSystem.loadArt) GameSystem.loadArt(d); }   /* Mugi in the middle of the big pixels (owner, 25 Dec 2026) */
+    '<b>' + (pixel ? 'LOADING..' : 'Getting your lessons ready…') + '</b><span class="lbar"><i></i></span><span class="lc small muted"></span>';
+  if (pixel){ var th = document.documentElement.getAttribute("data-theme"); if (document.body.classList.contains("os") || th === "dark" || th !== "light" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) d.className += " dk"; d.innerHTML = '<div class="lcard">' + d.innerHTML + '</div>'; if (window.GameSystem && GameSystem.loadArt) GameSystem.loadArt(d); }   /* Mugi in the middle of the big pixels (owner, 25 Dec 2026) */
+  /* the Arcade has the real pixel Mugi (chickpix.js), so no scaled picture there (owner, 25 Dec 2026) */
+  if (pixel && window.ChickPix){ var mi = d.querySelector("img[src*='mugi-px']"), mc = document.createElement("canvas"), mg = mc.getContext("2d"), sp = ChickPix.sprites(); if (mi && sp.mugi){ mc.width = 32; mc.height = 32; mg.drawImage(sp.mugiHi || sp.mugi, 2, 0); mi.src = mc.toDataURL(); mi.style.imageRendering = "pixelated"; mi.style.objectFit = "contain"; } }
   d.since = Date.now(); document.body.appendChild(d); return d;
 };
 

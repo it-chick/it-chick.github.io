@@ -3,27 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#3b2419">
+<meta name="theme-color" content="#120e24">
 <title>Prize Counter · Arcade · IT CHICK Academy</title>
-<meta name="description" content="Mugi’s Arcade Prize Counter: spend the tickets you win in the arcade on game music, stickers, hats, chick colors, peck sparkles, colorful animal friends and a new look for your desk game device.">
+<meta name="description" content="IT CHICK Arcade Prize Counter: spend the tickets you win in the arcade on game music, stickers, hats, chick colors, peck sparkles, colorful animal friends and a new look for your desk game device.">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" href="../shared/icons/favicon.png">
 <link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
-<link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
+<link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
 <link rel="stylesheet" href="../shared/device.css?v=h252e914b33">
-<link rel="stylesheet" href="prizes.css?v=h1a684471e7">
-<script src="../shared/engine.js?v=ha4596cf4dc"></script>
+<link rel="stylesheet" href="prizes.css?v=h735b8ca063">
+<script src="../shared/engine.js?v=hec96b0d9ef"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
 <script src="../shared/chipmusic-styles.js?v=hd8deddb4ed"></script>
-<script src="../shared/arcadefx.js?v=he31a841fad"></script>
-<script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
-<script src="../shared/prizes.js?v=hd9f3f3c9c7"></script>
-<script src="../shared/critters.js?v=hbe2be4b3ad"></script>
-<script src="../shared/friends.js?v=h8ea78ea891"></script>
+<script src="../shared/arcadefx.js?v=h61b5709bc7"></script>
+<script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
+<script src="../shared/prizes.js?v=he45f933942"></script>
+<script src="../shared/critters.js?v=h66c6faf01c"></script>
+<script src="../shared/friends.js?v=h1a3afc477c"></script>
+<link rel="stylesheet" href="os.css?v=h2a6e97736f">
 </head>
-<body>
+<body class="os">
 <main class="wrap pz" id="app">
   <a class="btn small pz-back" href="./">‹ Back to the Arcade</a>
   <div class="pz-sign"><div class="pz-lamps" aria-hidden="true"><i></i><i></i></div><h1>Prize counter</h1><p>Trade tickets for prizes</p></div>
@@ -35,18 +36,6 @@
       <span class="pz-lbl">Wearing</span>
       <div class="pz-wearing" id="wearing"></div>
     </div>
-  </section>
-  <!-- play tokens (Dec 2026, shared/prizes.js): the count, how tokens work, and the ticket trade -->
-  <section class="pz-tok" id="tokens" aria-labelledby="tok-h">
-    <h2 class="pz-h" id="tok-h">Play tokens</h2>
-    <div class="pz-tokrow">
-      <span id="tokicon" aria-hidden="true"></span>
-      <div class="pz-count pz-tokn" role="group" aria-labelledby="tok-l"><b data-tk-n aria-live="polite">0</b></div>
-      <div class="pz-tokx"><span class="pz-lbl" id="tok-l">Your tokens</span><span class="pz-toks"><span data-tk-free>0</span> free today · <span data-tk-earned>0</span> earned</span></div>
-    </div>
-    <p class="pz-note">Just for fun games cost 1 token a run. You get 3 free tokens every day (unused ones don’t carry over). Earned tokens never expire: you get 1 for each lesson you finish and 3 for each unit. Learning games are always free.</p>
-    <div class="pz-trade"><span class="pz-tradet"><b>Trade 50 tickets</b> for 3 tokens</span><button type="button" class="pz-act buy" id="trade"></button></div>
-    <p class="pz-sr" id="tradesay" role="status"></p>
   </section>
   <div class="pz-tabs" role="tablist" aria-label="Prizes">
     <button role="tab" id="t-music" aria-controls="p-music" aria-selected="true">Music</button>
@@ -102,13 +91,25 @@
     <section class="pz-grp" aria-labelledby="g-dstyle"><h2 id="g-dstyle">Style</h2><div class="pz-tiles" id="dstyles"></div></section>
   </section>
   <section class="pz-panel" id="p-pal" role="tabpanel" aria-labelledby="t-pal" hidden>
-    <a class="pz-door" href="meadow.html"><b>Go to the meadow ▶</b><span id="palcount"></span></a>
+    <a class="pz-door" href="meadow.html"><b>Go to Cheep Town ▶</b><span id="palcount"></span></a>
     <section class="pz-grp" aria-labelledby="g-pals"><h2 id="g-pals">Colorful friends</h2>
-      <p class="pz-note">They move to your meadow when you trade tickets for them. You choose their names.</p>
+      <p class="pz-note">They move to Cheep Town when you trade tickets for them. You choose their names.</p>
       <div class="pz-tiles" id="pals"></div></section>
     <section class="pz-grp" aria-labelledby="g-named"><h2 id="g-named">Animal friends</h2>
       <p class="pz-note">These animals aren’t for sale. You can only make friends with them.</p>
       <div class="pz-tiles" id="named"></div></section>
+  </section>
+  <!-- play tokens (Dec 2026, shared/prizes.js): the count, how tokens work, and the ticket trade -->
+  <section class="pz-tok" id="tokens" aria-labelledby="tok-h">
+    <h2 class="pz-h" id="tok-h">Play tokens</h2>
+    <div class="pz-tokrow">
+      <span id="tokicon" aria-hidden="true"></span>
+      <div class="pz-count pz-tokn" role="group" aria-labelledby="tok-l"><b data-tk-n aria-live="polite">0</b></div>
+      <div class="pz-tokx"><span class="pz-lbl" id="tok-l">Your tokens</span><span class="pz-toks"><span data-tk-free>0</span> free today · <span data-tk-earned>0</span> earned</span></div>
+    </div>
+    <p class="pz-note">Just for fun games cost 1 token a run. You get 3 free tokens every day (unused ones don’t carry over). Earned tokens never expire: you get 1 for each lesson you finish and 3 for each unit. Learning games are always free.</p>
+    <div class="pz-trade"><span class="pz-tradet"><b>Trade 50 tickets</b> for 3 tokens</span><button type="button" class="pz-act buy" id="trade"></button></div>
+    <p class="pz-sr" id="tradesay" role="status"></p>
   </section>
   <dialog class="pz-dlg" id="dlg" aria-labelledby="dlg-h"><form method="dialog"><canvas id="dlg-c" width="90" height="90" aria-hidden="true"></canvas><h2 id="dlg-h"></h2><p id="dlg-p"></p><label id="dlg-l" for="dlg-i" hidden>Name</label><input id="dlg-i" type="text" maxlength="16" autocomplete="off" hidden><button class="pz-act buy" id="dlg-b" value="ok">Okay</button></form></dialog>
   <details class="pz-how" id="how">
@@ -254,7 +255,7 @@ function paintPals(){
 var dlgId = null;
 function card(id, naming){ var d = $("dlg"), p = FR.pal(id), i = $("dlg-i"); dlgId = naming ? id : null; FR.paint($("dlg-c"), id, naming || FR.has(id) ? "happy" : "idle");
   $("dlg-h").textContent = naming ? (naming === "new" ? "Hello, new friend!" : "A new name?") : FR.name(id);
-  $("dlg-p").textContent = naming ? "What’s this " + p.what.toLowerCase().replace("shiba", "Shiba") + " called?" : FR.has(id) ? "I live in your meadow. Come and visit me!" : "I’m not for sale! " + FR.how(id);
+  $("dlg-p").textContent = naming ? "What’s this " + p.what.toLowerCase().replace("shiba", "Shiba") + " called?" : FR.has(id) ? "I live in Cheep Town. Come and visit me!" : "I’m not for sale! " + FR.how(id);
   i.hidden = $("dlg-l").hidden = !naming; i.value = naming ? FR.name(id) : ""; $("dlg-b").textContent = naming ? "That’s it!" : "Okay";
   if (d.showModal) d.showModal(); else d.setAttribute("open", ""); if (naming){ i.focus(); i.select(); } }
 $("dlg").addEventListener("close", function(){ var id = dlgId, v = $("dlg-i").value.trim(); dlgId = null; if (id){ window.Critters.rename(id, v || FR.pal(id).name); AFX && AFX.sfx("flip"); paintPals(); focusBack(id, "name"); } });
@@ -290,6 +291,10 @@ function gameName(k){ var f = String(k).split(".")[0]; return GN[f] || "Arcade g
 function slot(n){ return PZ.DEVICE.filter(function(d){ return d.slot === n; }); }
 function paintAll(){ paintMe(); paintTokens(); paintPlayer(); paintMusic(); paintTiles($("stickers"), PZ.STICKERS); paintTiles($("hats"), PZ.HATS);
   paintTiles($("colors"), PZ.COLORS); paintTiles($("fxs"), PZ.FX); paintTiles($("dcolors"), slot("dcolor")); paintTiles($("dstyles"), slot("dstyle")); paintPals(); fxGo(); }
+/* no word ever spills out of its button: too wide = a smaller size, never under 9 px, and then on two lines */
+function fit(){ [].forEach.call(document.querySelectorAll(".pz-act,.pz-tabs button,.pz-tile b,.pz-own"), function(b){ if (!b.clientWidth) return; b.style.fontSize = b.style.whiteSpace = ""; var f = parseFloat(getComputedStyle(b).fontSize); while (b.scrollWidth > b.clientWidth && f > 9) b.style.fontSize = (f -= .5) + "px"; if (b.scrollWidth > b.clientWidth) b.style.whiteSpace = "normal"; }); }
+var fitT = 0; function fitSoon(){ if (!fitT) fitT = requestAnimationFrame(function(){ fitT = 0; fit(); }); }
+new MutationObserver(fitSoon).observe(document.body, {childList: true, subtree: true, attributes: true, attributeFilter: ["hidden", "class", "open"]}); addEventListener("resize", fitSoon); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitSoon);
 $("tkicon").innerHTML = TK;
 $("tokicon").innerHTML = PZ.TOKEN_SVG;
 /* ---------- play tokens: the trade (a second tap to confirm, like a buy) ---------- */
@@ -354,5 +359,7 @@ paintAll();
 FR.sync().then(function(n){ if (n) paintPals(); });
 })();
 </script>
+<script src="../shared/gamesystem.js?v=h7d89397754"></script>
+<script src="os.js?v=h207f8c2fa4"></script>
 </body>
 </html>
